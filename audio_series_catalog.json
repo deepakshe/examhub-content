@@ -1,13 +1,13 @@
 {
-  "version": 2,
+  "version": 4,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
-    "title": "Daily CA Audio + YouTube Marathon Hub",
+    "title": "Dec 2026 Verified CA Audio (RBI 6%, Vijay Diwas, Kuno 66)",
     "subtitle": "New 20-min daily episode auto-updates from Jan 1 • Tap Audio or Watch Video",
     "seriesId": "series_daily_ca",
     "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
-    "featuredTrackId": "gk_pack_1"
+    "featuredTrackId": "ca_dec2026_pack_1"
   },
   "series": [
     {
@@ -18,9 +18,19 @@
       "accentHex": "#1E3A8A",
       "episodes": [
         {
-          "id": "ca_starter_1",
+          "id": "ca_dec2026_pack_1",
           "packNumber": 1,
-          "title": "Pack 1: Top 15 Constitutional Articles (Polity Revision)",
+          "title": "Pack 1: Dec 2026 Top 10 Verified CA + Static GK Tricks",
+          "durationSec": 148.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_dec2026_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "RBI Repo 6.00%, Ayushman 50Cr Cards, 55th Vijay Diwas, Bollaram Rare Earth Plant, AK-203 SHER, UN SIDS India-Fiji, Kuno 66 Cheetahs, Neemuch Nuclear Project."
+        },
+        {
+          "id": "ca_starter_1",
+          "packNumber": 2,
+          "title": "Pack 2: Top 15 Constitutional Articles (Polity Revision)",
           "durationSec": 96.6,
           "rawResName": "audio_static_gk_pack1",
           "streamUrl": "",
@@ -55,6 +65,26 @@
           "streamUrl": "",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Lucid, Obstinate, Laconic, Copious, Diligent, Enigma, Benevolent, Candid, Phlegmatic, Pragmatic."
+        },
+        {
+          "id": "vocab_pack_3",
+          "packNumber": 3,
+          "title": "Pack 3: Brevity to Quixotic (15 New Words + Desi Tricks)",
+          "durationSec": 175.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 high-frequency SSC & Banking words from Brevity to Quixotic with instant Hindi desi mnemonics."
+        },
+        {
+          "id": "vocab_pack_4",
+          "packNumber": 4,
+          "title": "Pack 4: Resilient to Impetuous (15 New Words + Desi Tricks)",
+          "durationSec": 160.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 exam-repeated SSC & Banking words from Resilient to Impetuous with memorable Hinglish tricks."
         }
       ]
     },
@@ -74,6 +104,16 @@
           "streamUrl": "",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "10 must-know SSC & Banking idioms with Hindi meaning."
+        },
+        {
+          "id": "idioms_pack_2",
+          "packNumber": 2,
+          "title": "Pack 2: Add Fuel to the Fire to Once and for All (15 Idioms)",
+          "durationSec": 102.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 most repeated SSC CGL, CHSL & Banking idioms with Hindi meanings and quick recall cues."
         }
       ]
     },
@@ -103,13 +143,33 @@
           "streamUrl": "",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Jim Corbett, Kaziranga, Gir, Kuno, Hemis, Keibul Lamjao, Simlipal, Dachigam, Namdapha & more."
+        },
+        {
+          "id": "gk_pack_3",
+          "packNumber": 3,
+          "title": "Pack 3: Classical Dances, Exponents, Folk Dances & Festivals",
+          "durationSec": 117.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "All 8 Classical Dances, famous exponents, state folk dances, and major Indian festivals."
+        },
+        {
+          "id": "gk_pack_4",
+          "packNumber": 4,
+          "title": "Pack 4: Major Rivers, Dams, Lakes, Ramsar Sites & UNESCO Temples",
+          "durationSec": 130.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "High-yield Indian Geography & Static GK: rivers, dams, lakes, Ramsar wetlands, and UNESCO temples."
         }
       ]
     },
     {
       "id": "series_maths_speed",
       "title": "Maths Formulas",
-      "subtitle": "Squares, Cubes & Fraction-to-% Drill",
+      "subtitle": "Squares, Cubes, Fractions, Arithmetic & Advance Formulas",
       "category": "Speed Maths",
       "accentHex": "#0369A1",
       "episodes": [
@@ -142,6 +202,26 @@
           "streamUrl": "",
           "youtubeUrl": "",
           "description": "1/2 to 1/20 + 3/8, 5/8, 7/8, 5/6 instant recall."
+        },
+        {
+          "id": "maths_pack_4",
+          "packNumber": 4,
+          "title": "Pack 4: Complete Arithmetic Formulas & Zero-x Shortcuts",
+          "durationSec": 113.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_maths_arithmetic_formulas.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Percentage, Profit & Loss, SI/CI, Ratio, Time & Work, Pipes, TSD, Boats & Average formulas."
+        },
+        {
+          "id": "maths_pack_5",
+          "packNumber": 5,
+          "title": "Pack 5: Complete Advance Maths Formulas (Algebra, Trig, Geo, 3D)",
+          "durationSec": 114.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_maths_advance_formulas.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Algebra identities, Trigonometry values, Geometry theorems, and 2D/3D Mensuration formulas."
         }
       ]
     }
