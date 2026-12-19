@@ -2,120 +2,855 @@
   "id": "eng_vocab_idioms_pyq",
   "section": "english",
   "subject": "English Vocab & Idioms",
-  "title": "High-Freq Vocab & Idioms PYQs",
-  "subtitle": "Bilingual Meaning + Desi Mnemonics for Instant Recall",
+  "title": "High-Freq Vocab, Idioms & One-Word Substitutions (100 PYQs)",
+  "subtitle": "40 Synonyms/Antonyms + 30 Idioms + 30 OWS • Bilingual + Desi Tricks",
   "questions": [
     {
-      "id": "eng_vi_001",
+      "id": "eng_voc_001",
       "ruleId": 0,
-      "topic": "Vocab",
-      "questionEn": "Choose the synonym of 'EPHEMERAL':",
-      "questionHi": "'EPHEMERAL' का समानार्थी (Synonym) चुनें:",
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: EPHEMERAL",
+      "questionHi": "'EPHEMERAL' का सबसे सटीक पर्यायवाची (Synonym) चुनें:",
       "optionsEn": [
         "Permanent",
-        "Short-lived",
-        "Enormous",
-        "Ancient"
+        "Short-lived / Transitory",
+        "Ancient",
+        "Enormous"
       ],
       "optionsHi": [
         "स्थायी",
-        "क्षणिक (थोड़ी देर टिकने वाला)",
-        "विशाल",
-        "प्राचीन"
+        "क्षणभंगुर / अल्पकालिक (Short-lived)",
+        "प्राचीन",
+        "विशाल"
       ],
       "correctIndex": 1,
-      "trick": "Trick: FM radio par gaana thodi der chalta hai -> Short-lived."
+      "trick": "Ephemeral = kshanbhangur (short-lived). Trick: 'E-phir-kal' gayab ho gaya!"
     },
     {
-      "id": "eng_vi_002",
+      "id": "eng_voc_002",
       "ruleId": 0,
-      "topic": "Vocab",
-      "questionEn": "Choose the synonym of 'PERNICIOUS':",
-      "questionHi": "'PERNICIOUS' का समानार्थी (Synonym) चुनें:",
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: UBIQUITOUS",
+      "questionHi": "'UBIQUITOUS' का सबसे सटीक पर्यायवाची चुनें:",
       "optionsEn": [
-        "Beneficial",
-        "Harmful",
-        "Cheerful",
-        "Cautious"
+        "Rare",
+        "Omnipresent (Everywhere)",
+        "Hidden",
+        "Harmful"
       ],
       "optionsHi": [
-        "लाभदायक",
-        "हानिकारक / घातक",
-        "प्रसन्न",
-        "सतर्क"
+        "दुर्लभ",
+        "सर्वव्यापी (Omnipresent)",
+        "छिपा हुआ",
+        "हानिकारक"
       ],
       "correctIndex": 1,
-      "trick": "Trick: Baasi Paneer pet ke liye Pernicious (harmful) hota hai."
+      "trick": "Ubiquitous = har jagah maujood (Omnipresent)."
     },
     {
-      "id": "eng_vi_003",
+      "id": "eng_voc_003",
       "ruleId": 0,
-      "topic": "Vocab",
-      "questionEn": "Choose the synonym of 'LOQUACIOUS':",
-      "questionHi": "'LOQUACIOUS' का समानार्थी (Synonym) चुनें:",
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: LOQUACIOUS",
+      "questionHi": "'LOQUACIOUS' का सबसे सटीक पर्यायवाची चुनें:",
       "optionsEn": [
         "Silent",
-        "Talkative",
+        "Talkative / Garrulous",
         "Shy",
         "Angry"
       ],
       "optionsHi": [
         "शांत",
-        "बातूनी (अधिक बोलने वाला)",
+        "बातूनी (Talkative)",
         "शर्मीला",
         "क्रोधित"
       ],
       "correctIndex": 1,
-      "trick": "Trick: Lok (logon) se har waqt batiyane wala = Talkative."
+      "trick": "Root 'LOQ' = bolna (Loquacious, Eloquent, Soliloquy)."
     },
     {
-      "id": "eng_vi_004",
+      "id": "eng_voc_004",
       "ruleId": 0,
-      "topic": "Vocab",
-      "questionEn": "Choose the antonym of 'FRUGAL':",
-      "questionHi": "'FRUGAL' का विलोम (Antonym) चुनें:",
+      "topic": "Antonym",
+      "questionEn": "Select the closest ANTONYM of: FRUGAL",
+      "questionHi": "'FRUGAL' (मितव्ययी) का सही विलोम (Antonym) चुनें:",
       "optionsEn": [
-        "Economical",
         "Thrifty",
-        "Extravagant",
-        "Careful"
+        "Extravagant / Lavish",
+        "Economical",
+        "Wise"
       ],
       "optionsHi": [
-        "किफ़ायती",
+        "किफायती",
+        "फिजूलखर्च (Extravagant)",
         "मितव्ययी",
-        "फ़िज़ूलख़र्च",
-        "सावधान"
+        "बुद्धिमान"
       ],
-      "correctIndex": 2,
-      "trick": "Trick: Frugal = kifayati; opposite = Extravagant (fizoolkharch)."
+      "correctIndex": 1,
+      "trick": "Frugal = soch-samajh kar kharch karne wala; Antonym = Extravagant / Spendthrift."
     },
     {
-      "id": "eng_vi_005",
+      "id": "eng_voc_005",
       "ruleId": 0,
-      "topic": "Vocab",
-      "questionEn": "Choose the synonym of 'DILIGENT':",
-      "questionHi": "'DILIGENT' का समानार्थी (Synonym) चुनें:",
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: MITIGATE",
+      "questionHi": "'MITIGATE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Aggravate",
+        "Lessen / Alleviate",
+        "Destroy",
+        "Ignore"
+      ],
+      "optionsHi": [
+        "भड़काना",
+        "कम करना / शांत करना (Alleviate)",
+        "नष्ट करना",
+        "नज़रअंदाज़ करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 'Mitti dalna' = dard ya gusse ko kam (Mitigate/Alleviate) karna."
+    },
+    {
+      "id": "eng_voc_006",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: PERNICIOUS",
+      "questionHi": "'PERNICIOUS' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Beneficial",
+        "Harmful / Deadly",
+        "Pleasant",
+        "Careless"
+      ],
+      "optionsHi": [
+        "लाभदायक",
+        "हानिकारक / घातक (Harmful)",
+        "सुखद",
+        "लापरवाह"
+      ],
+      "correctIndex": 1,
+      "trick": "Pernicious = behad hanikarak (Deleterious / Noxious)."
+    },
+    {
+      "id": "eng_voc_007",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: CAPRICIOUS",
+      "questionHi": "'CAPRICIOUS' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Steady",
+        "Fickle / Unpredictable",
+        "Generous",
+        "Brave"
+      ],
+      "optionsHi": [
+        "स्थिर",
+        "चंचल / अस्थिर (Fickle)",
+        "उदार",
+        "बहादुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 'Cap + Price' roz badalta rehta hai -> Fickle/Whimsical."
+    },
+    {
+      "id": "eng_voc_008",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: ALACRITY",
+      "questionHi": "'ALACRITY' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Laziness",
+        "Eagerness / Brisk readiness",
+        "Anger",
+        "Fear"
+      ],
+      "optionsHi": [
+        "आलस्य",
+        "तत्परता / उत्साह (Eagerness)",
+        "क्रोध",
+        "डर"
+      ],
+      "correctIndex": 1,
+      "trick": "Alacrity = furti aur utsah ke saath ready rehna."
+    },
+    {
+      "id": "eng_voc_009",
+      "ruleId": 0,
+      "topic": "Antonym",
+      "questionEn": "Select the closest ANTONYM of: LUCID",
+      "questionHi": "'LUCID' (स्पष्ट) का सही विलोम (Antonym) चुनें:",
+      "optionsEn": [
+        "Clear",
+        "Obscure / Ambiguous",
+        "Bright",
+        "Simple"
+      ],
+      "optionsHi": [
+        "स्पष्ट",
+        "अस्पष्ट / धुंधला (Obscure)",
+        "चमकीला",
+        "सरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Lucid = crystal clear; Antonym = Obscure / Nebulous / Vague."
+    },
+    {
+      "id": "eng_voc_010",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: OBSTINATE",
+      "questionHi": "'OBSTINATE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Flexible",
+        "Stubborn / Adamant",
+        "Polite",
+        "Weak"
+      ],
+      "optionsHi": [
+        "लचीला",
+        "ज़िद्दी / हठी (Stubborn)",
+        "विनम्र",
+        "कमज़ोर"
+      ],
+      "correctIndex": 1,
+      "trick": "Obstinate = Stubborn / Obdurate / Headstrong (ziddi)."
+    },
+    {
+      "id": "eng_voc_011",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: LACONIC",
+      "questionHi": "'LACONIC' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Wordy",
+        "Brief / Concise",
+        "Loud",
+        "Slow"
+      ],
+      "optionsHi": [
+        "शब्दबहुल",
+        "संक्षिप्त (Brief / Concise)",
+        "तेज़",
+        "धीमा"
+      ],
+      "correctIndex": 1,
+      "trick": "Laconic = kam shabdon me baat kehna (Succinct / Terse). Antonym = Verbose."
+    },
+    {
+      "id": "eng_voc_012",
+      "ruleId": 0,
+      "topic": "Antonym",
+      "questionEn": "Select the closest ANTONYM of: COPIOUS",
+      "questionHi": "'COPIOUS' (प्रचुर) का सही विलोम (Antonym) चुनें:",
+      "optionsEn": [
+        "Abundant",
+        "Scarce / Meagre",
+        "Plentiful",
+        "Rich"
+      ],
+      "optionsHi": [
+        "प्रचुर",
+        "कम / दुर्लभ (Scarce)",
+        "भरपूर",
+        "समृद्ध"
+      ],
+      "correctIndex": 1,
+      "trick": "Copious = bharpoor (Abundant); Antonym = Scarce / Paucity."
+    },
+    {
+      "id": "eng_voc_013",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: DILIGENT",
+      "questionHi": "'DILIGENT' का सबसे सटीक पर्यायवाची चुनें:",
       "optionsEn": [
         "Lazy",
-        "Hardworking",
+        "Hardworking / Assiduous",
         "Careless",
         "Rude"
       ],
       "optionsHi": [
         "आलसी",
-        "मेहनती",
+        "मेहनती (Hardworking / Assiduous)",
         "लापरवाह",
-        "अशिष्ट"
+        "असभ्य"
       ],
       "correctIndex": 1,
-      "trick": "Trick: Delhi ke agent din-raat mehnat karte hain -> Hardworking."
+      "trick": "Trick: 'Dilli ke gent' bahut hardworking (Diligent/Industrious) hote hain!"
     },
     {
-      "id": "eng_vi_006",
+      "id": "eng_voc_014",
       "ruleId": 0,
-      "topic": "Idioms",
-      "questionEn": "Meaning of the idiom 'Burn the midnight oil':",
-      "questionHi": "मुहावरे 'Burn the midnight oil' का सही अर्थ है:",
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: ENIGMA",
+      "questionHi": "'ENIGMA' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Solution",
+        "Mystery / Puzzle",
+        "Truth",
+        "Fact"
+      ],
+      "optionsHi": [
+        "समाधान",
+        "पहेली / रहस्य (Mystery)",
+        "सत्य",
+        "तथ्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Enigma = Paheli (Riddle / Conundrum)."
+    },
+    {
+      "id": "eng_voc_015",
+      "ruleId": 0,
+      "topic": "Antonym",
+      "questionEn": "Select the closest ANTONYM of: BENEVOLENT",
+      "questionHi": "'BENEVOLENT' (परोपकारी) का सही विलोम (Antonym) चुनें:",
+      "optionsEn": [
+        "Kind",
+        "Malevolent / Cruel",
+        "Generous",
+        "Helpful"
+      ],
+      "optionsHi": [
+        "दयालु",
+        "दुष्ट / द्वेषपूर्ण (Malevolent)",
+        "उदार",
+        "सहायक"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'BENE' = accha; Root 'MAL' = bura (Malevolent)."
+    },
+    {
+      "id": "eng_voc_016",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: CANDID",
+      "questionHi": "'CANDID' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Secretive",
+        "Frank / Outspoken",
+        "Dishonest",
+        "Timid"
+      ],
+      "optionsHi": [
+        "गुप्त",
+        "स्पष्टवादी / सच्चा (Frank)",
+        "बेईमान",
+        "डरपोक"
+      ],
+      "correctIndex": 1,
+      "trick": "Candid = seedha aur sach bolne wala (Forthright / Frank)."
+    },
+    {
+      "id": "eng_voc_017",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: PRAGMATIC",
+      "questionHi": "'PRAGMATIC' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Idealistic",
+        "Practical / Realistic",
+        "Foolish",
+        "Emotional"
+      ],
+      "optionsHi": [
+        "आदर्शवादी",
+        "व्यावहारिक (Practical)",
+        "मूर्ख",
+        "भावुक"
+      ],
+      "correctIndex": 1,
+      "trick": "Pragmatic = practical approach rakhne wala."
+    },
+    {
+      "id": "eng_voc_018",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: BREVITY",
+      "questionHi": "'BREVITY' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Lengthiness",
+        "Conciseness / Shortness",
+        "Bravery",
+        "Clarity"
+      ],
+      "optionsHi": [
+        "लंबाई",
+        "संक्षिप्तता (Conciseness)",
+        "बहादुरी",
+        "स्पष्टता"
+      ],
+      "correctIndex": 1,
+      "trick": "Brevity = brief hone ka gun ('Brevity is the soul of wit')."
+    },
+    {
+      "id": "eng_voc_019",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: AUDACIOUS",
+      "questionHi": "'AUDACIOUS' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Timid",
+        "Bold / Daring",
+        "Weak",
+        "Polite"
+      ],
+      "optionsHi": [
+        "डरपोक",
+        "साहसी / निडर (Bold)",
+        "कमज़ोर",
+        "विनम्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Audacious = Intrepid / Daring. Antonym = Timid / Cowardly."
+    },
+    {
+      "id": "eng_voc_020",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: BELLIGERENT",
+      "questionHi": "'BELLIGERENT' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Peaceful",
+        "Hostile / Aggressive",
+        "Friendly",
+        "Calm"
+      ],
+      "optionsHi": [
+        "शांतिपूर्ण",
+        "लड़ाकू / आक्रामक (Hostile)",
+        "मिलनसार",
+        "शांत"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'BELLI' = yuddh/war (Belligerent, Bellicose, Antebellum)."
+    },
+    {
+      "id": "eng_voc_021",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: CACOPHONY",
+      "questionHi": "'CACOPHONY' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Melody",
+        "Harsh discordant noise",
+        "Silence",
+        "Harmony"
+      ],
+      "optionsHi": [
+        "मधुर संगीत",
+        "कर्कश शोर (Harsh noise)",
+        "सन्नाटा",
+        "सामंजस्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'CACO' = bura, 'PHON' = awaz -> bura shor. Antonym = Euphony."
+    },
+    {
+      "id": "eng_voc_022",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: CLANDESTINE",
+      "questionHi": "'CLANDESTINE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Open",
+        "Secret / Covert",
+        "Legal",
+        "Famous"
+      ],
+      "optionsHi": [
+        "खुला",
+        "गुप्त / गोपनीय (Secret / Covert)",
+        "कानूनी",
+        "प्रसिद्ध"
+      ],
+      "correctIndex": 1,
+      "trick": "Clandestine = Surreptitious / Furtive / Covert (gupt)."
+    },
+    {
+      "id": "eng_voc_023",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: DEBILITATE",
+      "questionHi": "'DEBILITATE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Strengthen",
+        "Weaken / Enfeeble",
+        "Encourage",
+        "Heal"
+      ],
+      "optionsHi": [
+        "मज़बूत करना",
+        "कमज़ोर करना (Weaken)",
+        "प्रोत्साहित करना",
+        "ठीक करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Debilitate = kamzor kar dena; Antonym = Invigorate / Fortify."
+    },
+    {
+      "id": "eng_voc_024",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: ELUCIDATE",
+      "questionHi": "'ELUCIDATE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Confuse",
+        "Clarify / Explain",
+        "Hide",
+        "Reject"
+      ],
+      "optionsHi": [
+        "उलझाना",
+        "स्पष्ट करना / समझाना (Clarify)",
+        "छिपाना",
+        "अस्वीकार करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Elucidate = saaf-saaf samjhana (Root 'LUC' = light)."
+    },
+    {
+      "id": "eng_voc_025",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: IMPECCABLE",
+      "questionHi": "'IMPECCABLE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Flawed",
+        "Flawless / Faultless",
+        "Dirty",
+        "Ordinary"
+      ],
+      "optionsHi": [
+        "दोषपूर्ण",
+        "त्रुटिहीन / बिल्कुल सही (Flawless)",
+        "गंदा",
+        "साधारण"
+      ],
+      "correctIndex": 1,
+      "trick": "Impeccable = jisme koi kami/fault na ho."
+    },
+    {
+      "id": "eng_voc_026",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: JUDICIOUS",
+      "questionHi": "'JUDICIOUS' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Foolish",
+        "Wise / Prudent",
+        "Careless",
+        "Hasty"
+      ],
+      "optionsHi": [
+        "मूर्ख",
+        "विवेकपूर्ण / समझदार (Wise / Prudent)",
+        "लापरवाह",
+        "जल्दबाज़"
+      ],
+      "correctIndex": 1,
+      "trick": "Judicious = judge ki tarah samajhdari se faisla lene wala (Prudent / Sagacious)."
+    },
+    {
+      "id": "eng_voc_027",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: MAGNANIMOUS",
+      "questionHi": "'MAGNANIMOUS' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Selfish",
+        "Generous / Noble-minded",
+        "Cruel",
+        "Greedy"
+      ],
+      "optionsHi": [
+        "स्वार्थी",
+        "उदार / बड़े दिल वाला (Generous)",
+        "क्रूर",
+        "लालची"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'MAGNA' = bada, 'ANIM' = dil/spirit -> bada dil wala."
+    },
+    {
+      "id": "eng_voc_028",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: METICULOUS",
+      "questionHi": "'METICULOUS' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Careless",
+        "Very careful / Scrupulous",
+        "Hasty",
+        "Rude"
+      ],
+      "optionsHi": [
+        "लापरवाह",
+        "अत्यंत सावधान / सूक्ष्म (Very careful)",
+        "जल्दबाज़",
+        "असभ्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Meticulous = har chhoti detail par dhyan dene wala (Fastidious)."
+    },
+    {
+      "id": "eng_voc_029",
+      "ruleId": 0,
+      "topic": "Antonym",
+      "questionEn": "Select the closest ANTONYM of: PARSIMONIOUS",
+      "questionHi": "'PARSIMONIOUS' (कंजूस) का सही विलोम (Antonym) चुनें:",
+      "optionsEn": [
+        "Stingy",
+        "Generous / Lavish",
+        "Miserly",
+        "Frugal"
+      ],
+      "optionsHi": [
+        "कंजूस",
+        "उदार / खर्चीला (Generous)",
+        "कृपण",
+        "मितव्ययी"
+      ],
+      "correctIndex": 1,
+      "trick": "Parsimonious = kanjoos (purse se money na nikalne wala); Antonym = Generous / Munificent."
+    },
+    {
+      "id": "eng_voc_030",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: PROCRASTINATE",
+      "questionHi": "'PROCRASTINATE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Hurry",
+        "Delay / Postpone",
+        "Complete",
+        "Begin"
+      ],
+      "optionsHi": [
+        "जल्दी करना",
+        "टालना / देरी करना (Delay)",
+        "पूरा करना",
+        "शुरू करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Procrastinate = kaam ko kal par talte rehna (Defer / Postpone)."
+    },
+    {
+      "id": "eng_voc_031",
+      "ruleId": 0,
+      "topic": "Antonym",
+      "questionEn": "Select the closest ANTONYM of: RETICENT",
+      "questionHi": "'RETICENT' (कम बोलने वाला) का सही विलोम (Antonym) चुनें:",
+      "optionsEn": [
+        "Reserved",
+        "Talkative / Voluble",
+        "Quiet",
+        "Taciturn"
+      ],
+      "optionsHi": [
+        "संकोची",
+        "बातूनी (Talkative)",
+        "शांत",
+        "मितभाषी"
+      ],
+      "correctIndex": 1,
+      "trick": "Reticent = Taciturn = kam bolne wala; Antonym = Talkative / Loquacious / Garrulous."
+    },
+    {
+      "id": "eng_voc_032",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: ZEALOUS",
+      "questionHi": "'ZEALOUS' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Envious",
+        "Enthusiastic / Passionate",
+        "Apathetic",
+        "Bored"
+      ],
+      "optionsHi": [
+        "ईर्ष्यालु",
+        "उत्साही / जोशीला (Enthusiastic)",
+        "उदासीन",
+        "ऊबा हुआ"
+      ],
+      "correctIndex": 1,
+      "trick": "Zealous (Z) = joshila (Ardent / Fervent); Jealous (J) = irshyalu!"
+    },
+    {
+      "id": "eng_voc_033",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: AMICABLE",
+      "questionHi": "'AMICABLE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Hostile",
+        "Friendly / Cordial",
+        "Bitter",
+        "Harsh"
+      ],
+      "optionsHi": [
+        "शत्रुतापूर्ण",
+        "मैत्रीपूर्ण / मिलनसार (Friendly)",
+        "कड़वा",
+        "कठोर"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'AMI' = dost (Amicable, Amiable)."
+    },
+    {
+      "id": "eng_voc_034",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: ADMONISH",
+      "questionHi": "'ADMONISH' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Praise",
+        "Reprimand / Scold",
+        "Reward",
+        "Ignore"
+      ],
+      "optionsHi": [
+        "प्रशंसा करना",
+        "डांटना / चेतावनी देना (Reprimand)",
+        "पुरस्कार देना",
+        "नज़रअंदाज़ करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Admonish = Reprimand / Rebuke / Reproach (daantna)."
+    },
+    {
+      "id": "eng_voc_035",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: APATHY",
+      "questionHi": "'APATHY' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Passion",
+        "Indifference / Lack of interest",
+        "Sympathy",
+        "Joy"
+      ],
+      "optionsHi": [
+        "जुनून",
+        "उदासीनता (Indifference)",
+        "सहानुभूति",
+        "खुशी"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'A' (no) + 'PATHY' (feeling) = koi feeling/interest na hona."
+    },
+    {
+      "id": "eng_voc_036",
+      "ruleId": 0,
+      "topic": "Antonym",
+      "questionEn": "Select the closest ANTONYM of: NOVICE",
+      "questionHi": "'NOVICE' (नौसिखिया) का सही विलोम (Antonym) चुनें:",
+      "optionsEn": [
+        "Beginner",
+        "Veteran / Expert",
+        "Amateur",
+        "Tyro"
+      ],
+      "optionsHi": [
+        "नया सीखने वाला",
+        "अनुभवी / विशेषज्ञ (Veteran)",
+        "शौकिया",
+        "नौसिखिया"
+      ],
+      "correctIndex": 1,
+      "trick": "Novice = Tyro / Neophyte (naya); Antonym = Veteran / Adept."
+    },
+    {
+      "id": "eng_voc_037",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: RESILIENT",
+      "questionHi": "'RESILIENT' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Fragile",
+        "Tough / Able to recover quickly",
+        "Rigid",
+        "Weak"
+      ],
+      "optionsHi": [
+        "नाज़ुक",
+        "लचीला / जल्दी उबरने वाला (Tough)",
+        "कठोर",
+        "कमज़ोर"
+      ],
+      "correctIndex": 1,
+      "trick": "Resilient = mushkil ke baad turant bounce back karne wala."
+    },
+    {
+      "id": "eng_voc_038",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: HARBINGER",
+      "questionHi": "'HARBINGER' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Follower",
+        "Forerunner / Sign of things to come",
+        "Enemy",
+        "Obstacle"
+      ],
+      "optionsHi": [
+        "अनुयायी",
+        "अग्रदूत / पूर्व संकेत (Forerunner)",
+        "शत्रु",
+        "बाधा"
+      ],
+      "correctIndex": 1,
+      "trick": "Harbinger = aane wale badlav ka sanket (Herald / Precursor)."
+    },
+    {
+      "id": "eng_voc_039",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: MOROSE",
+      "questionHi": "'MOROSE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Cheerful",
+        "Gloomy / Sullen",
+        "Active",
+        "Kind"
+      ],
+      "optionsHi": [
+        "हंसमुख",
+        "उदास / चिड़चिड़ा (Gloomy)",
+        "सक्रिय",
+        "दयालु"
+      ],
+      "correctIndex": 1,
+      "trick": "Morose = udas aur chidchida (Sullen / Melancholic)."
+    },
+    {
+      "id": "eng_voc_040",
+      "ruleId": 0,
+      "topic": "Synonym",
+      "questionEn": "Select the closest SYNONYM of: OBSOLETE",
+      "questionHi": "'OBSOLETE' का सबसे सटीक पर्यायवाची चुनें:",
+      "optionsEn": [
+        "Modern",
+        "Outdated / Archaic",
+        "Useful",
+        "Popular"
+      ],
+      "optionsHi": [
+        "आधुनिक",
+        "अप्रचलित / पुराना (Outdated)",
+        "उपयोगी",
+        "लोकप्रिय"
+      ],
+      "correctIndex": 1,
+      "trick": "Obsolete = jo ab use me na ho (Outdated / Outmoded)."
+    },
+    {
+      "id": "eng_voc_041",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does the idiom 'Burn the midnight oil' mean?",
+      "questionHi": "'Burn the midnight oil' मुहावरे का सही अर्थ क्या है?",
       "optionsEn": [
         "Waste fuel",
         "Work or study late into the night",
@@ -124,96 +859,1251 @@
       ],
       "optionsHi": [
         "ईंधन बर्बाद करना",
-        "देर रात तक जागकर कड़ी मेहनत/पढ़ाई करना",
+        "देर रात तक कड़ी मेहनत या पढ़ाई करना",
         "आग लगाना",
-        "जल्दी सोना"
+        "जल्दी सो जाना"
       ],
       "correctIndex": 1,
-      "trick": "Der raat tak jaag kar padhai karna."
+      "trick": "Exam season me raat bhar jagkar padhna = Burn the midnight oil."
     },
     {
-      "id": "eng_vi_007",
+      "id": "eng_voc_042",
       "ruleId": 0,
-      "topic": "Idioms",
-      "questionEn": "Meaning of 'Spill the beans':",
-      "questionHi": "'Spill the beans' का सही अर्थ क्या है?",
+      "topic": "Idiom",
+      "questionEn": "What does 'Throw in the towel' mean?",
+      "questionHi": "'Throw in the towel' मुहावरे का सही अर्थ क्या है?",
       "optionsEn": [
-        "Cook dinner",
-        "Reveal a secret",
-        "Drop groceries",
-        "Stay quiet"
+        "Take a bath",
+        "Admit defeat / Give up",
+        "Win a match",
+        "Clean the room"
       ],
       "optionsHi": [
-        "खाना पकाना",
-        "कोई राज़ खोल देना",
-        "सामान गिराना",
-        "चुप रहना"
+        "नहाना",
+        "हार मान लेना (Admit defeat)",
+        "मैच जीतना",
+        "कमरा साफ करना"
       ],
       "correctIndex": 1,
-      "trick": "Galti ya jaan-bujh kar koi secret bata dena."
+      "trick": "Boxing me coach haar manne par ring me towel fekta hai -> Give up!"
     },
     {
-      "id": "eng_vi_008",
+      "id": "eng_voc_043",
       "ruleId": 0,
-      "topic": "Idioms",
-      "questionEn": "Meaning of 'Once in a blue moon':",
-      "questionHi": "'Once in a blue moon' का अर्थ है:",
+      "topic": "Idiom",
+      "questionEn": "What does 'A blessing in disguise' mean?",
+      "questionHi": "'A blessing in disguise' मुहावरे का अर्थ क्या है?",
       "optionsEn": [
-        "Every night",
-        "Very rarely",
-        "Once a month",
-        "Frequently"
+        "A curse",
+        "Something that seems bad at first but turns out good",
+        "A hidden enemy",
+        "A religious ceremony"
       ],
       "optionsHi": [
-        "हर रात",
-        "बहुत ही कम (ईद का चाँद)",
-        "महीने में एक बार",
-        "बार-बार"
+        "एक अभिशाप",
+        "छिपा हुआ वरदान (जो पहले बुरा लगे पर बाद में अच्छा निकले)",
+        "छिपा हुआ दुश्मन",
+        "धार्मिक अनुष्ठान"
       ],
       "correctIndex": 1,
-      "trick": "Bahut kam hone wali ghatna."
+      "trick": "Pehle bura laga, baad me fayda hua = Blessing in disguise."
     },
     {
-      "id": "eng_vi_009",
+      "id": "eng_voc_044",
       "ruleId": 0,
-      "topic": "Idioms",
-      "questionEn": "Meaning of 'Break the ice':",
-      "questionHi": "'Break the ice' का सही अर्थ है:",
+      "topic": "Idiom",
+      "questionEn": "What does 'Beat around the bush' mean?",
+      "questionHi": "'Beat around the bush' मुहावरे का अर्थ क्या है?",
       "optionsEn": [
-        "Melt snow",
-        "Start a conversation to ease awkwardness",
-        "End a friendship",
-        "Make noise"
+        "Cut trees",
+        "Avoid the main point / Talk indirectly",
+        "Speak clearly",
+        "Hunt animals"
       ],
       "optionsHi": [
-        "बर्फ़ पिघलाना",
-        "चुप्पी तोड़कर बातचीत शुरू करना",
-        "दोस्ती तोड़ना",
-        "शोर मचाना"
+        "पेड़ काटना",
+        "मुख्य बात छोड़कर घुमा-फिराकर बात करना",
+        "साफ बोलना",
+        "शिकार करना"
       ],
       "correctIndex": 1,
-      "trick": "Ajnabiyon ke beech chuppi tod kar baat shuru karna."
+      "trick": "Sidhi baat na karke gol-mol ghumana = Beat around the bush."
     },
     {
-      "id": "eng_vi_010",
+      "id": "eng_voc_045",
       "ruleId": 0,
-      "topic": "Idioms",
-      "questionEn": "Meaning of 'Throw in the towel':",
-      "questionHi": "'Throw in the towel' का सही अर्थ है:",
+      "topic": "Idiom",
+      "questionEn": "What does 'Bite the bullet' mean?",
+      "questionHi": "'Bite the bullet' मुहावरे का अर्थ क्या है?",
       "optionsEn": [
-        "Clean the room",
-        "Admit defeat and give up",
+        "Eat fast",
+        "Face a difficult situation bravely",
+        "Run away from danger",
+        "Speak harshly"
+      ],
+      "optionsHi": [
+        "तेज़ खाना",
+        "कठिन या अनचाहे काम को हिम्मत से स्वीकार करना",
+        "खतरे से भागना",
+        "कठोर बोलना"
+      ],
+      "correctIndex": 1,
+      "trick": "Mushkil kaam himmat karke kar lena = Bite the bullet."
+    },
+    {
+      "id": "eng_voc_046",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Break the ice' mean?",
+      "questionHi": "'Break the ice' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
         "Start a fight",
-        "Win easily"
+        "Initiate conversation and remove awkwardness",
+        "Melt snow",
+        "Cancel a plan"
       ],
       "optionsHi": [
-        "कमरा साफ़ करना",
-        "हार मान लेना",
-        "लड़ाई शुरू करना",
+        "झगड़ा शुरू करना",
+        "चुप्पी तोड़कर बातचीत शुरू करना",
+        "बर्फ पिघलाना",
+        "योजना रद्द करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Anjaan logon ke beech chuppi todna = Break the ice."
+    },
+    {
+      "id": "eng_voc_047",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'By leaps and bounds' mean?",
+      "questionHi": "'By leaps and bounds' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Very slowly",
+        "Very rapidly / At a fast pace",
+        "Secretly",
+        "Accidentally"
+      ],
+      "optionsHi": [
+        "बहुत धीरे",
+        "बहुत तेज़ी से (दिन दूनी रात चौगुनी)",
+        "चुपके से",
+        "गलती से"
+      ],
+      "correctIndex": 1,
+      "trick": "Din duni raat chauguni tarakki = By leaps and bounds."
+    },
+    {
+      "id": "eng_voc_048",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Crocodile tears' mean?",
+      "questionHi": "'Crocodile tears' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "True grief",
+        "False or insincere display of sorrow",
+        "Tears of joy",
+        "Heavy rain"
+      ],
+      "optionsHi": [
+        "सच्चा दुख",
+        "मगरमच्छ के आंसू (झूठा दुख दिखाना)",
+        "खुशी के आंसू",
+        "भारी बारिश"
+      ],
+      "correctIndex": 1,
+      "trick": "Magarmach ke aansu = Fake sympathy / Hypocritical tears."
+    },
+    {
+      "id": "eng_voc_049",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Cut corners' mean?",
+      "questionHi": "'Cut corners' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Draw a circle",
+        "Do something cheaply or carelessly to save time/money",
+        "Work very carefully",
+        "Walk fast"
+      ],
+      "optionsHi": [
+        "वृत्त बनाना",
+        "समय/पैसे बचाने के लिए काम में शॉर्टकट या लापरवाही करना",
+        "बहुत सावधानी से काम करना",
+        "तेज़ चलना"
+      ],
+      "correctIndex": 1,
+      "trick": "Quality gira kar saste me niptana = Cut corners."
+    },
+    {
+      "id": "eng_voc_050",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Face the music' mean?",
+      "questionHi": "'Face the music' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Attend a concert",
+        "Accept the unpleasant consequences of one's actions",
+        "Dance happily",
+        "Sing loudly"
+      ],
+      "optionsHi": [
+        "संगीत कार्यक्रम में जाना",
+        "अपनी गलती का नतीजा या सजा भुगतना",
+        "खुशी से नाचना",
+        "ज़ोर से गाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Galti ki saza ya consequences bhugatna = Face the music."
+    },
+    {
+      "id": "eng_voc_051",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Hit the nail on the head' mean?",
+      "questionHi": "'Hit the nail on the head' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Injure oneself",
+        "Say or do something exactly right",
+        "Make a big mistake",
+        "Build a house"
+      ],
+      "optionsHi": [
+        "खुद को चोट लगाना",
+        "बिल्कुल सटीक बात कहना या सही कारण पकड़ना",
+        "बड़ी गलती करना",
+        "घर बनाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha nishane par lagna / bilkul sahi point pakadna."
+    },
+    {
+      "id": "eng_voc_052",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Let the cat out of the bag' mean?",
+      "questionHi": "'Let the cat out of the bag' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Free a pet",
+        "Reveal a secret accidentally",
+        "Buy a bag",
+        "Hide the truth"
+      ],
+      "optionsHi": [
+        "पालतू जानवर छोड़ना",
+        "अनजाने में कोई राज़/सीक्रेट खोल देना",
+        "बैग खरीदना",
+        "सच छिपाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Secret leak kar dena = Let the cat out of the bag / Spill the beans."
+    },
+    {
+      "id": "eng_voc_053",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Once in a blue moon' mean?",
+      "questionHi": "'Once in a blue moon' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Every month",
+        "Very rarely (Almost never)",
+        "Every night",
+        "Twice a year"
+      ],
+      "optionsHi": [
+        "हर महीने",
+        "ईद का चांद होना (बहुत ही कम / कभी-कभार)",
+        "हर रात",
+        "साल में दो बार"
+      ],
+      "correctIndex": 1,
+      "trick": "Eid ka chaand = Very rarely."
+    },
+    {
+      "id": "eng_voc_054",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'At the eleventh hour' mean?",
+      "questionHi": "'At the eleventh hour' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "At 11 AM",
+        "At the very last moment",
+        "Very early",
+        "After the deadline"
+      ],
+      "optionsHi": [
+        "सुबह 11 बजे",
+        "बिल्कुल आखिरी वक्त पर",
+        "बहुत जल्दी",
+        "समय सीमा के बाद"
+      ],
+      "correctIndex": 1,
+      "trick": "12 bajne se theek pehle (11th hour) = Bilkul last moment par."
+    },
+    {
+      "id": "eng_voc_055",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Barking up the wrong tree' mean?",
+      "questionHi": "'Barking up the wrong tree' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Shouting loudly",
+        "Pursuing a mistaken or misguided course of action",
+        "Climbing a tree",
+        "Winning easily"
+      ],
+      "optionsHi": [
+        "ज़ोर से चिल्लाना",
+        "गलत दिशा में कोशिश करना या गलत व्यक्ति पर शक करना",
+        "पेड़ पर चढ़ना",
         "आसानी से जीतना"
       ],
       "correctIndex": 1,
-      "trick": "Boxing mein coach towel phenk kar haar maan leta hai."
+      "trick": "Galat jagah mehnat karna ya galat bande par shaq karna."
+    },
+    {
+      "id": "eng_voc_056",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Cry over spilt milk' mean?",
+      "questionHi": "'Cry over spilt milk' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Buy more milk",
+        "Regret uselessly over something that cannot be undone",
+        "Be very happy",
+        "Cook food"
+      ],
+      "optionsHi": [
+        "और दूध खरीदना",
+        "बीती बात पर बेकार पछताना जिसे बदला न जा सके",
+        "बहुत खुश होना",
+        "खाना बनाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Ab pachhtaye hot kya jab chidiya chug gayi khet."
+    },
+    {
+      "id": "eng_voc_057",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Feather in one's cap' mean?",
+      "questionHi": "'Feather in one's cap' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "A fashion style",
+        "A new achievement to be proud of",
+        "A heavy burden",
+        "A funny hat"
+      ],
+      "optionsHi": [
+        "एक फैशन शैली",
+        "एक और बड़ी उपलब्धि जिस पर गर्व हो",
+        "भारी बोझ",
+        "अजीब टोपी"
+      ],
+      "correctIndex": 1,
+      "trick": "Nayi achievement add hona = Feather in one's cap."
+    },
+    {
+      "id": "eng_voc_058",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Give the cold shoulder' mean?",
+      "questionHi": "'Give the cold shoulder' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Offer winter clothes",
+        "Deliberately ignore or snub someone",
+        "Help warmly",
+        "Massage shoulders"
+      ],
+      "optionsHi": [
+        "सर्दियों के कपड़े देना",
+        "किसी को जानबूझकर नज़रअंदाज़ करना",
+        "दिल से मदद करना",
+        "कंधे की मालिश करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Jaanboojh kar ignore karna = Give the cold shoulder."
+    },
+    {
+      "id": "eng_voc_059",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Keep at arm's length' mean?",
+      "questionHi": "'Keep at arm's length' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Hug tightly",
+        "Avoid becoming too close / Maintain safe distance",
+        "Measure length",
+        "Fight closely"
+      ],
+      "optionsHi": [
+        "कसकर गले लगाना",
+        "सुरक्षित दूरी बनाकर रखना",
+        "लंबाई मापना",
+        "करीब से लड़ना"
+      ],
+      "correctIndex": 1,
+      "trick": "Kisi se ek haath ki doori bana kar rakhna."
+    },
+    {
+      "id": "eng_voc_060",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Leave no stone unturned' mean?",
+      "questionHi": "'Leave no stone unturned' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Break rocks",
+        "Make every possible effort to achieve a goal",
+        "Give up easily",
+        "Ignore details"
+      ],
+      "optionsHi": [
+        "पत्थर तोड़ना",
+        "लक्ष्य पाने के लिए हर संभव कोशिश कर डालना",
+        "आसानी से हार मानना",
+        "विवरण अनदेखा करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Koi kasar na chhodna = Leave no stone unturned."
+    },
+    {
+      "id": "eng_voc_061",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Under the weather' mean?",
+      "questionHi": "'Under the weather' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Standing in rain",
+        "Feeling slightly ill or unwell",
+        "Very rich",
+        "Extremely angry"
+      ],
+      "optionsHi": [
+        "बारिश में खड़ा होना",
+        "तबीयत ठीक न लगना / थोड़ा बीमार होना",
+        "बहुत अमीर",
+        "अत्यधिक क्रोधित"
+      ],
+      "correctIndex": 1,
+      "trick": "Thoda beemar feel karna = Under the weather."
+    },
+    {
+      "id": "eng_voc_062",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Add fuel to the fire' mean?",
+      "questionHi": "'Add fuel to the fire' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Cook faster",
+        "Make a bad situation even worse",
+        "Solve a dispute",
+        "Warm a room"
+      ],
+      "optionsHi": [
+        "तेज़ खाना पकाना",
+        "आग में घी डालना (स्थिति और बिगाड़ना)",
+        "विवाद सुलझाना",
+        "कमरा गर्म करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Aag me ghee dalna = Add fuel to the fire."
+    },
+    {
+      "id": "eng_voc_063",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'A white elephant' mean?",
+      "questionHi": "'A white elephant' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "A rare gift",
+        "A costly possession that is useless or burdensome to maintain",
+        "A huge profit",
+        "A lucky charm"
+      ],
+      "optionsHi": [
+        "दुर्लभ उपहार",
+        "सफेद हाथी (बहुत महंगी पर बेकार व बोझिल चीज़)",
+        "बड़ा मुनाफा",
+        "शुभ चिह्न"
+      ],
+      "correctIndex": 1,
+      "trick": "Kharcha bahut, kaam kuch nahi = White elephant."
+    },
+    {
+      "id": "eng_voc_064",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'At daggers drawn' mean?",
+      "questionHi": "'At daggers drawn' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Best friends",
+        "Bitterly hostile / Ready to fight",
+        "Drawing pictures",
+        "Peaceful talks"
+      ],
+      "optionsHi": [
+        "पक्के दोस्त",
+        "कट्टर दुश्मनी / लड़ने को तैयार",
+        "चित्र बनाना",
+        "शांति वार्ता"
+      ],
+      "correctIndex": 1,
+      "trick": "Talwar khinchi hona = Bitter enmity."
+    },
+    {
+      "id": "eng_voc_065",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Bolt from the blue' mean?",
+      "questionHi": "'Bolt from the blue' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Expected news",
+        "A sudden and completely unexpected shock/event",
+        "A sunny day",
+        "A fast runner"
+      ],
+      "optionsHi": [
+        "अपेक्षित खबर",
+        "अचानक और अप्रत्याशित झटका/घटना",
+        "धूप वाला दिन",
+        "तेज़ धावक"
+      ],
+      "correctIndex": 1,
+      "trick": "Saaf aasman se bijli girna = Unexpected shock."
+    },
+    {
+      "id": "eng_voc_066",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Bury the hatchet' mean?",
+      "questionHi": "'Bury the hatchet' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Hide a weapon",
+        "End a quarrel and make peace",
+        "Start a war",
+        "Dig a garden"
+      ],
+      "optionsHi": [
+        "हथियार छिपाना",
+        "पुरानी दुश्मनी खत्म करके सुलह करना",
+        "युद्ध शुरू करना",
+        "बगीचा खोदना"
+      ],
+      "correctIndex": 1,
+      "trick": "Purani dushmani dafna kar dosti karna = Bury the hatchet."
+    },
+    {
+      "id": "eng_voc_067",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Call a spade a spade' mean?",
+      "questionHi": "'Call a spade a spade' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Play cards",
+        "Speak plainly and honestly without mincing words",
+        "Tell lies",
+        "Dig soil"
+      ],
+      "optionsHi": [
+        "ताश खेलना",
+        "दो-टूक और सीधी सच्ची बात कहना",
+        "झूठ बोलना",
+        "मिट्टी खोदना"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha aur saaf bolna = Call a spade a spade."
+    },
+    {
+      "id": "eng_voc_068",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'In black and white' mean?",
+      "questionHi": "'In black and white' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Old television",
+        "In written or printed form",
+        "Confusing",
+        "Verbal promise"
+      ],
+      "optionsHi": [
+        "पुराना टीवी",
+        "लिखित रूप में (In writing)",
+        "भ्रमित करने वाला",
+        "मौखिक वादा"
+      ],
+      "correctIndex": 1,
+      "trick": "Kagaz par likhit me = In black and white."
+    },
+    {
+      "id": "eng_voc_069",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'Wild goose chase' mean?",
+      "questionHi": "'Wild goose chase' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Hunting birds",
+        "A foolish and hopeless search for something impossible",
+        "A fast race",
+        "A successful mission"
+      ],
+      "optionsHi": [
+        "पक्षियों का शिकार",
+        "बेकार और निरर्थक प्रयास (असंभव चीज़ की तलाश)",
+        "तेज़ दौड़",
+        "सफल मिशन"
+      ],
+      "correctIndex": 1,
+      "trick": "Niralrthak koshish = Wild goose chase."
+    },
+    {
+      "id": "eng_voc_070",
+      "ruleId": 0,
+      "topic": "Idiom",
+      "questionEn": "What does 'To smell a rat' mean?",
+      "questionHi": "'To smell a rat' मुहावरे का अर्थ क्या है?",
+      "optionsEn": [
+        "Clean the house",
+        "Suspect foul play or something wrong",
+        "Catch a mouse",
+        "Cook bad food"
+      ],
+      "optionsHi": [
+        "घर साफ करना",
+        "दाल में कुछ काला लगना (धोखे का शक होना)",
+        "चूहा पकड़ना",
+        "खराब खाना पकाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Daal me kuch kala lagna = Suspect foul play."
+    },
+    {
+      "id": "eng_voc_071",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "One who can use both hands equally well:",
+      "questionHi": "वह व्यक्ति जो दोनों हाथों से समान कुशलता से काम कर सके:",
+      "optionsEn": [
+        "Ambiguous",
+        "Ambidextrous",
+        "Ambivalent",
+        "Altruist"
+      ],
+      "optionsHi": [
+        "अस्पष्ट",
+        "उभयहस्त (Ambidextrous)",
+        "द्विधाग्रस्त",
+        "परोपकारी"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'AMBI' = dono, 'DEXTER' = right/skilful -> Ambidextrous."
+    },
+    {
+      "id": "eng_voc_072",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who selflessly works for the welfare of others:",
+      "questionHi": "वह व्यक्ति जो बिना स्वार्थ दूसरों की भलाई के लिए काम करे:",
+      "optionsEn": [
+        "Egoist",
+        "Altruist",
+        "Cynic",
+        "Misanthrope"
+      ],
+      "optionsHi": [
+        "अहंकारी",
+        "परोपकारी (Altruist)",
+        "निंदक",
+        "मानवद्वेषी"
+      ],
+      "correctIndex": 1,
+      "trick": "Altruist = Philanthropist / Paropkari."
+    },
+    {
+      "id": "eng_voc_073",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who does not believe in the existence of God:",
+      "questionHi": "वह व्यक्ति जो ईश्वर के अस्तित्व में विश्वास नहीं करता:",
+      "optionsEn": [
+        "Theist",
+        "Atheist",
+        "Agnostic",
+        "Fanatic"
+      ],
+      "optionsHi": [
+        "आस्तिक",
+        "नास्तिक (Atheist)",
+        "अज्ञेयवादी",
+        "कट्टरपंथी"
+      ],
+      "correctIndex": 1,
+      "trick": "Theist = Aastik; Atheist = Nastik; Agnostic = jise confirm nahi hai."
+    },
+    {
+      "id": "eng_voc_074",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "The life history of a person written by himself/herself:",
+      "questionHi": "किसी व्यक्ति द्वारा स्वयं लिखी गई अपनी जीवन कथा:",
+      "optionsEn": [
+        "Biography",
+        "Autobiography",
+        "Calligraphy",
+        "Bibliography"
+      ],
+      "optionsHi": [
+        "जीवनी",
+        "आत्मकथा (Autobiography)",
+        "सुलेख",
+        "ग्रंथसूची"
+      ],
+      "correctIndex": 1,
+      "trick": "Auto (self) + Bio (life) + Graphy (writing) = Autobiography."
+    },
+    {
+      "id": "eng_voc_075",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A great lover and collector of books:",
+      "questionHi": "किताबों से बहुत प्यार करने वाला व्यक्ति:",
+      "optionsEn": [
+        "Bibliophile",
+        "Pedant",
+        "Stoic",
+        "Polyglot"
+      ],
+      "optionsHi": [
+        "पुस्तक प्रेमी (Bibliophile)",
+        "नियमवादी",
+        "संयमी",
+        "बहुभाषी"
+      ],
+      "correctIndex": 1,
+      "trick": "Root 'BIBLIO' = books, 'PHILE' = lover -> Bibliophile."
+    },
+    {
+      "id": "eng_voc_076",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "The art of beautiful handwriting:",
+      "questionHi": "सुंदर लिखावट की कला:",
+      "optionsEn": [
+        "Cacography",
+        "Calligraphy",
+        "Cartography",
+        "Choreography"
+      ],
+      "optionsHi": [
+        "खराब लिखावट",
+        "सुलेख कला (Calligraphy)",
+        "मानचित्र कला",
+        "नृत्य कला"
+      ],
+      "correctIndex": 1,
+      "trick": "Calli (beautiful) + Graphy = Calligraphy; Caco (bad) + Graphy = Cacography."
+    },
+    {
+      "id": "eng_voc_077",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "The science or art of drawing maps:",
+      "questionHi": "नक्शे (Maps) बनाने की कला या विज्ञान:",
+      "optionsEn": [
+        "Demography",
+        "Cartography",
+        "Lexicography",
+        "Topography"
+      ],
+      "optionsHi": [
+        "जनसांख्यिकी",
+        "मानचित्रकला (Cartography)",
+        "कोशविज्ञान",
+        "स्थलाकृति"
+      ],
+      "correctIndex": 1,
+      "trick": "Cartography = Maps; Lexicography = Dictionary banana; Demography = Population study."
+    },
+    {
+      "id": "eng_voc_078",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who regards the whole world as his/her country:",
+      "questionHi": "वह व्यक्ति जो पूरी दुनिया को अपना देश मानता है:",
+      "optionsEn": [
+        "Patriot",
+        "Cosmopolitan",
+        "Expatriate",
+        "Immigrant"
+      ],
+      "optionsHi": [
+        "देशभक्त",
+        "विश्वनागरिक (Cosmopolitan)",
+        "प्रवासी",
+        "आप्रवासी"
+      ],
+      "correctIndex": 1,
+      "trick": "Cosmopolitan = Citizen of the world."
+    },
+    {
+      "id": "eng_voc_079",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "One who is incapable of making mistakes:",
+      "questionHi": "वह जो कभी कोई गलती न कर सके:",
+      "optionsEn": [
+        "Incorrigible",
+        "Infallible",
+        "Invincible",
+        "Inevitable"
+      ],
+      "optionsHi": [
+        "असुधार्य",
+        "अचूक (Infallible)",
+        "अजेय",
+        "अपरिहार्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Infallible = never fails/errs; Incorrigible = jise sudhara na ja sake; Invincible = jise haraya na ja sake."
+    },
+    {
+      "id": "eng_voc_080",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "One who is beyond reform or cannot be corrected:",
+      "questionHi": "जिसे सुधारा न जा सके:",
+      "optionsEn": [
+        "Infallible",
+        "Incorrigible",
+        "Illegible",
+        "Inaudible"
+      ],
+      "optionsHi": [
+        "अचूक",
+        "असुधार्य (Incorrigible)",
+        "अपठनीय",
+        "अश्रव्य"
+      ],
+      "correctIndex": 1,
+      "trick": "In + Corrig (correct) + ible = Incorrigible."
+    },
+    {
+      "id": "eng_voc_081",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "Inability to sleep:",
+      "questionHi": "नींद न आने की बीमारी:",
+      "optionsEn": [
+        "Amnesia",
+        "Insomnia",
+        "Somnambulism",
+        "Anorexia"
+      ],
+      "optionsHi": [
+        "स्मृति लोप",
+        "अनिद्रा (Insomnia)",
+        "नींद में चलना",
+        "भूख न लगना"
+      ],
+      "correctIndex": 1,
+      "trick": "Insomnia = neend na aana; Amnesia = yaddasht jana; Somnambulism = neend me chalna."
+    },
+    {
+      "id": "eng_voc_082",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who hates women:",
+      "questionHi": "महिलाओं से नफरत करने वाला व्यक्ति:",
+      "optionsEn": [
+        "Misanthrope",
+        "Misogynist",
+        "Misogamist",
+        "Feminist"
+      ],
+      "optionsHi": [
+        "मानवद्वेषी",
+        "स्त्रीद्वेषी (Misogynist)",
+        "विवाहद्वेषी",
+        "नारीवादी"
+      ],
+      "correctIndex": 1,
+      "trick": "Miso (hate) + Gyne (woman) = Misogynist; Misogamist = shaadi se nafrat; Misanthrope = insaanon se nafrat."
+    },
+    {
+      "id": "eng_voc_083",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A universal remedy or cure for all diseases:",
+      "questionHi": "सभी बीमारियों का एक रामबाण इलाज:",
+      "optionsEn": [
+        "Placebo",
+        "Panacea",
+        "Antidote",
+        "Antibiotic"
+      ],
+      "optionsHi": [
+        "प्लेसीबो",
+        "रामबाण औषधि (Panacea)",
+        "विषहर",
+        "एंटीबायोटिक"
+      ],
+      "correctIndex": 1,
+      "trick": "Pan (all) + Acea (cure) = Panacea (Ramban ilaj)."
+    },
+    {
+      "id": "eng_voc_084",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "One who is present everywhere at the same time:",
+      "questionHi": "जो एक ही समय में हर जगह मौजूद हो:",
+      "optionsEn": [
+        "Omnipotent",
+        "Omnipresent",
+        "Omniscient",
+        "Omnivorous"
+      ],
+      "optionsHi": [
+        "सर्वशक्तिमान",
+        "सर्वव्यापी (Omnipresent)",
+        "सर्वज्ञ",
+        "सर्वाहारी"
+      ],
+      "correctIndex": 1,
+      "trick": "Omni = all: Present = Omnipresent; Potent (power) = Omnipotent; Scient (know) = Omniscient."
+    },
+    {
+      "id": "eng_voc_085",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "One who knows everything:",
+      "questionHi": "जो सब कुछ जानता हो (सर्वज्ञ):",
+      "optionsEn": [
+        "Omnipotent",
+        "Omniscient",
+        "Omnipresent",
+        "Polymath"
+      ],
+      "optionsHi": [
+        "सर्वशक्तिमान",
+        "सर्वज्ञ (Omniscient)",
+        "सर्वव्यापी",
+        "बहुविज्ञ"
+      ],
+      "correctIndex": 1,
+      "trick": "Omni (all) + Scient (knowledge) = Omniscient."
+    },
+    {
+      "id": "eng_voc_086",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "One who speaks many languages:",
+      "questionHi": "जो कई भाषाएं बोल सकता हो:",
+      "optionsEn": [
+        "Monoglot",
+        "Polyglot / Linguist",
+        "Orator",
+        "Reticent"
+      ],
+      "optionsHi": [
+        "एकभाषी",
+        "बहुभाषी (Polyglot)",
+        "वक्ता",
+        "कम बोलने वाला"
+      ],
+      "correctIndex": 1,
+      "trick": "Poly (many) + Glot (tongue/language) = Polyglot."
+    },
+    {
+      "id": "eng_voc_087",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who is indifferent to pleasure or pain:",
+      "questionHi": "सुख और दुख दोनों में समान और शांत रहने वाला व्यक्ति:",
+      "optionsEn": [
+        "Epicure",
+        "Stoic",
+        "Cynic",
+        "Hedonist"
+      ],
+      "optionsHi": [
+        "भोगवादी",
+        "संयमी / स्थितप्रज्ञ (Stoic)",
+        "निंदक",
+        "सुखवादी"
+      ],
+      "correctIndex": 1,
+      "trick": "Stoic = sukh-dukh me sthir rehne wala; Hedonist = sirf pleasure ke peeche bhagne wala."
+    },
+    {
+      "id": "eng_voc_088",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A speech delivered without any previous preparation:",
+      "questionHi": "बिना किसी पूर्व तैयारी के दिया गया भाषण:",
+      "optionsEn": [
+        "Maiden speech",
+        "Extempore / Impromptu",
+        "Soliloquy",
+        "Monologue"
+      ],
+      "optionsHi": [
+        "पहला भाषण",
+        "तात्कालिक भाषण (Extempore)",
+        "स्वगत भाषण",
+        "एकालाप"
+      ],
+      "correctIndex": 1,
+      "trick": "Extempore = bina taiyari ke speech; Maiden speech = zindagi ka pehla speech."
+    },
+    {
+      "id": "eng_voc_089",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "Government by the wealthy / rich class:",
+      "questionHi": "धनी वर्ग द्वारा चलाया जाने वाला शासन:",
+      "optionsEn": [
+        "Oligarchy",
+        "Plutocracy",
+        "Aristocracy",
+        "Theocracy"
+      ],
+      "optionsHi": [
+        "अल्पतंत्र",
+        "धनिकतंत्र (Plutocracy)",
+        "कुलीनतंत्र",
+        "धर्मतंत्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Pluto (wealth) + Cracy (rule) = Plutocracy; Theocracy = dharm guruon ka rule; Oligarchy = kuch logon ka rule."
+    },
+    {
+      "id": "eng_voc_090",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "Murder of one's own brother:",
+      "questionHi": "अपने ही भाई की हत्या:",
+      "optionsEn": [
+        "Patricide",
+        "Fratricide",
+        "Matricide",
+        "Regicide"
+      ],
+      "optionsHi": [
+        "पितृहत्या",
+        "भ्रातृहत्या (Fratricide)",
+        "मातृहत्या",
+        "राजहत्या"
+      ],
+      "correctIndex": 1,
+      "trick": "Fratri = brother; Patri = father; Matri = mother; Regi = king; Uxor = wife!"
+    },
+    {
+      "id": "eng_voc_091",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A place where birds are kept:",
+      "questionHi": "वह स्थान जहाँ पक्षियों को रखा जाता है:",
+      "optionsEn": [
+        "Apiary",
+        "Aviary",
+        "Aquarium",
+        "Sanctuary"
+      ],
+      "optionsHi": [
+        "मधुमक्खी पालन स्थल",
+        "पक्षीशाला (Aviary)",
+        "मछलीघर",
+        "अभयारण्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Trap alert: AVIARY = Birds (Aviation yaad rakho); APIARY = Bees!"
+    },
+    {
+      "id": "eng_voc_092",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A place where bees are kept:",
+      "questionHi": "वह स्थान जहाँ मधुमक्खियों को पाला जाता है:",
+      "optionsEn": [
+        "Aviary",
+        "Apiary",
+        "Kennel",
+        "Hutch"
+      ],
+      "optionsHi": [
+        "पक्षीशाला",
+        "मधुमक्खीशाला (Apiary)",
+        "कुत्ताघर",
+        "खरगोश घर"
+      ],
+      "correctIndex": 1,
+      "trick": "Apiary = Bees (Apiculture); Aviary = Birds."
+    },
+    {
+      "id": "eng_voc_093",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "Something that cannot be read clearly:",
+      "questionHi": "जिसे स्पष्ट रूप से पढ़ा न जा सके:",
+      "optionsEn": [
+        "Illiterate",
+        "Illegible",
+        "Ineligible",
+        "Indelible"
+      ],
+      "optionsHi": [
+        "निरक्षर",
+        "अपठनीय (Illegible)",
+        "अपात्र",
+        "अमिट"
+      ],
+      "correctIndex": 1,
+      "trick": "Illegible = kharab handwriting jo padhi na jaye; Indelible = jise mitaya na ja sake."
+    },
+    {
+      "id": "eng_voc_094",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who looks at the bright side of things:",
+      "questionHi": "चीज़ों के सकारात्मक पहलू को देखने वाला व्यक्ति:",
+      "optionsEn": [
+        "Pessimist",
+        "Optimist",
+        "Fatalist",
+        "Realist"
+      ],
+      "optionsHi": [
+        "निराशावादी",
+        "आशावादी (Optimist)",
+        "भाग्यवादी",
+        "यथार्थवादी"
+      ],
+      "correctIndex": 1,
+      "trick": "Optimist = Ashawadi; Pessimist = Nirashawadi."
+    },
+    {
+      "id": "eng_voc_095",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who believes everything is pre-decided by fate:",
+      "questionHi": "वह जो मानता है कि सब कुछ भाग्य से पहले तय है:",
+      "optionsEn": [
+        "Optimist",
+        "Fatalist",
+        "Atheist",
+        "Egoist"
+      ],
+      "optionsHi": [
+        "आशावादी",
+        "भाग्यवादी (Fatalist)",
+        "नास्तिक",
+        "अहंकारी"
+      ],
+      "correctIndex": 1,
+      "trick": "Fate (bhagya) -> Fatalist."
+    },
+    {
+      "id": "eng_voc_096",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "One who eats both plants and meat:",
+      "questionHi": "जो पौधे और मांस दोनों खाता हो:",
+      "optionsEn": [
+        "Herbivore",
+        "Carnivore",
+        "Omnivore",
+        "Cannibal"
+      ],
+      "optionsHi": [
+        "शाकाहारी",
+        "मांसाहारी",
+        "सर्वाहारी (Omnivore)",
+        "नरभक्षी"
+      ],
+      "correctIndex": 2,
+      "trick": "Omnivore = sab kuch khane wala; Cannibal = jo insaan ka maans khaye."
+    },
+    {
+      "id": "eng_voc_097",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A person who is new to a profession or activity:",
+      "questionHi": "किसी पेशे या काम में बिल्कुल नया व्यक्ति:",
+      "optionsEn": [
+        "Veteran",
+        "Novice / Tyro",
+        "Connoisseur",
+        "Maestro"
+      ],
+      "optionsHi": [
+        "अनुभवी",
+        "नौसिखिया (Novice)",
+        "पारखी",
+        "उस्ताद"
+      ],
+      "correctIndex": 1,
+      "trick": "Novice = Tyro / Amateur; Connoisseur = kala/khane ka expert parkhi."
+    },
+    {
+      "id": "eng_voc_098",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "An office or post with high salary but very little or no work:",
+      "questionHi": "ऐसा पद जिसमें वेतन अच्छा हो लेकिन काम बहुत कम या न के बराबर हो:",
+      "optionsEn": [
+        "Honorary",
+        "Sinecure",
+        "Mercenary",
+        "Bureaucracy"
+      ],
+      "optionsHi": [
+        "मानद (बिना वेतन)",
+        "बिना काम का वेतनभोगी पद (Sinecure)",
+        "भाड़े का सैनिक",
+        "नौकरशाही"
+      ],
+      "correctIndex": 1,
+      "trick": "Sinecure = salary + no work; Honorary = work + no salary!"
+    },
+    {
+      "id": "eng_voc_099",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "A fear of confined or closed spaces:",
+      "questionHi": "बंद या संकरी जगहों से लगने वाला डर:",
+      "optionsEn": [
+        "Acrophobia",
+        "Claustrophobia",
+        "Hydrophobia",
+        "Xenophobia"
+      ],
+      "optionsHi": [
+        "ऊंचाई का डर",
+        "बंद जगह का डर (Claustrophobia)",
+        "पानी का डर",
+        "विदेशियों का डर"
+      ],
+      "correctIndex": 1,
+      "trick": "Claustro (closed) = band jagah; Acro = height; Hydro = water; Xeno = foreigners."
+    },
+    {
+      "id": "eng_voc_100",
+      "ruleId": 0,
+      "topic": "One-Word",
+      "questionEn": "Something that is certain to happen and cannot be avoided:",
+      "questionHi": "जो घटित होना निश्चित हो और जिसे टाला न जा सके:",
+      "optionsEn": [
+        "Improbable",
+        "Inevitable",
+        "Inaudible",
+        "Invincible"
+      ],
+      "optionsHi": [
+        "असंभव",
+        "अपरिहार्य / अटल (Inevitable)",
+        "अश्रव्य",
+        "अजेय"
+      ],
+      "correctIndex": 1,
+      "trick": "Inevitable = jise tala na ja sake (Unavoidable)."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -112,9 +112,9 @@
         {
           "id": "eng_rule_group_sva",
           "subject": "English Grammar",
-          "title": "Subject-Verb Agreement PYQs (Rules 1–20)",
+          "title": "Subject-Verb Agreement PYQs (Rules 1–20 • 50 PYQs)",
           "subtitle": "Linked to 120 Golden Rules #1–20 • SSC & Banking Errors",
-          "questionCount": 8,
+          "questionCount": 50,
           "assetPath": "chapters/eng_rule_group_sva.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_rule_group_sva.json",
           "ruleRange": [
@@ -125,9 +125,9 @@
         {
           "id": "eng_rule_group_tenses_cond",
           "subject": "English Grammar",
-          "title": "Tenses & Conditionals PYQs (Rules 21–38)",
+          "title": "Tenses & Conditionals PYQs (Rules 21–38 • 50 PYQs)",
           "subtitle": "Linked to 120 Golden Rules #21–38 • SSC & Banking Errors",
-          "questionCount": 8,
+          "questionCount": 50,
           "assetPath": "chapters/eng_rule_group_tenses_cond.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_rule_group_tenses_cond.json",
           "ruleRange": [
@@ -138,9 +138,9 @@
         {
           "id": "eng_rule_group_prep_conj",
           "subject": "English Grammar",
-          "title": "Prepositions & Conjunctions PYQs (Rules 71–102)",
+          "title": "Prepositions & Conjunctions PYQs (Rules 71–102 • 50 PYQs)",
           "subtitle": "Linked to 120 Golden Rules #71–102 • Guaranteed Exam Errors",
-          "questionCount": 8,
+          "questionCount": 50,
           "assetPath": "chapters/eng_rule_group_prep_conj.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_rule_group_prep_conj.json",
           "ruleRange": [
@@ -151,9 +151,9 @@
         {
           "id": "eng_vocab_idioms_pyq",
           "subject": "English Vocab & Idioms",
-          "title": "High-Freq Vocab & Idioms PYQs",
-          "subtitle": "Bilingual Meaning + Desi Mnemonics for Instant Recall",
-          "questionCount": 10,
+          "title": "High-Freq Vocab, Idioms & One-Word Substitutions (100 PYQs)",
+          "subtitle": "40 Synonyms/Antonyms + 30 Idioms + 30 OWS • Bilingual + Desi Tricks",
+          "questionCount": 100,
           "assetPath": "chapters/eng_vocab_idioms_pyq.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_idioms_pyq.json"
         }

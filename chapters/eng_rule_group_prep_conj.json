@@ -2,176 +2,1058 @@
   "id": "eng_rule_group_prep_conj",
   "section": "english",
   "subject": "English Grammar",
-  "title": "Prepositions & Conjunctions PYQs (Rules 71–102)",
+  "title": "Prepositions & Conjunctions PYQs (Rules 71–102 • 50 PYQs)",
   "subtitle": "Linked to 120 Golden Rules #71–102 • Guaranteed Exam Errors",
   "questions": [
     {
-      "id": "eng_pc_001",
-      "ruleId": 73,
-      "topic": "Rule 73: Despite",
-      "questionEn": "Spot the error: 'Despite of hard work, he missed the cutoff.'",
-      "questionHi": "त्रुटि पहचानें: 'Despite of hard work, he missed the cutoff.'",
-      "optionsEn": [
-        "Despite of",
-        "hard work",
-        "he missed",
-        "No error"
-      ],
-      "optionsHi": [
-        "Despite of",
-        "hard work",
-        "he missed",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 0,
-      "trick": "Rule 73: 'Despite' kabhi 'of' nahi leta (Despite = In spite of)."
-    },
-    {
-      "id": "eng_pc_002",
-      "ruleId": 53,
-      "topic": "Rule 53: Senior to",
-      "questionEn": "Spot the error: 'He is more senior than me in this office.'",
-      "questionHi": "त्रुटि पहचानें: 'He is more senior than me in this office.'",
-      "optionsEn": [
-        "He is",
-        "more senior than",
-        "me in this office",
-        "No error"
-      ],
-      "optionsHi": [
-        "He is",
-        "more senior than",
-        "me in this office",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 1,
-      "trick": "Rule 53: Senior/Junior/Superior/Prefer hamesha 'to' lete hain aur 'more' nahi."
-    },
-    {
-      "id": "eng_pc_003",
-      "ruleId": 92,
-      "topic": "Rule 92: Unless",
-      "questionEn": "Spot the error: 'Unless you do not revise daily, you will forget.'",
-      "questionHi": "त्रुटि पहचानें: 'Unless you do not revise daily, you will forget.'",
-      "optionsEn": [
-        "Unless you",
-        "do not revise",
-        "you will forget",
-        "No error"
-      ],
-      "optionsHi": [
-        "Unless you",
-        "do not revise",
-        "you will forget",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 1,
-      "trick": "Rule 92: Unless/Until pehle se negative hain — 'do not' hatao."
-    },
-    {
-      "id": "eng_pc_004",
-      "ruleId": 89,
-      "topic": "Rule 89: Although...yet",
-      "questionEn": "Spot the error: 'Although he was tired, but he finished the mock.'",
-      "questionHi": "त्रुटि पहचानें: 'Although he was tired, but he finished the mock.'",
-      "optionsEn": [
-        "Although he was",
-        "tired",
-        "but he finished",
-        "No error"
-      ],
-      "optionsHi": [
-        "Although he was",
-        "tired",
-        "but he finished",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 2,
-      "trick": "Rule 89: Although/Though ke baad 'but' kabhi nahi aata ('yet' ya comma use karo)."
-    },
-    {
-      "id": "eng_pc_005",
-      "ruleId": 85,
-      "topic": "Rule 85: Cope with",
-      "questionEn": "Spot the error: 'Students must cope up with exam pressure.'",
-      "questionHi": "त्रुटि पहचानें: 'Students must cope up with exam pressure.'",
-      "optionsEn": [
-        "Students must",
-        "cope up with",
-        "exam pressure",
-        "No error"
-      ],
-      "optionsHi": [
-        "Students must",
-        "cope up with",
-        "exam pressure",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 1,
-      "trick": "Rule 85: Sahi phrase sirf 'cope WITH' hota hai ('up' galat hai)."
-    },
-    {
-      "id": "eng_pc_006",
-      "ruleId": 84,
-      "topic": "Rule 84: Look forward to",
-      "questionEn": "Choose the correct form: 'I look forward to ___ you soon.'",
-      "questionHi": "सही रूप चुनें: 'I look forward to ___ you soon.'",
-      "optionsEn": [
-        "meet",
-        "meeting",
-        "met",
-        "have met"
-      ],
-      "optionsHi": [
-        "meet",
-        "meeting",
-        "met",
-        "have met"
-      ],
-      "correctIndex": 1,
-      "trick": "Rule 84: 'look forward to' + V-ing (Gerund = 'meeting')."
-    },
-    {
-      "id": "eng_pc_007",
+      "id": "eng_prep_001",
       "ruleId": 71,
-      "topic": "Rule 71: Discuss",
-      "questionEn": "Spot the error: 'We discussed about the new syllabus in class.'",
-      "questionHi": "त्रुटि पहचानें: 'We discussed about the new syllabus in class.'",
+      "topic": "Senior/Junior/Prefer + to",
+      "questionEn": "He is senior ____ me by three years in the department.",
+      "questionHi": "He is senior ____ me by three years in the department.",
       "optionsEn": [
-        "We discussed",
-        "about the",
-        "new syllabus",
+        "than",
+        "to",
+        "from",
+        "over"
+      ],
+      "optionsHi": [
+        "than",
+        "to",
+        "from",
+        "over"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #71: Senior, Junior, Superior, Inferior, Prior, Prefer ke saath hamesha 'TO' lagta hai, 'than' kabhi nahi!"
+    },
+    {
+      "id": "eng_prep_002",
+      "ruleId": 71,
+      "topic": "Prefer + to",
+      "questionEn": "I prefer coffee ____ tea in the morning.",
+      "questionHi": "I prefer coffee ____ tea in the morning.",
+      "optionsEn": [
+        "than",
+        "over",
+        "to",
+        "from"
+      ],
+      "optionsHi": [
+        "than",
+        "over",
+        "to",
+        "from"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #71: 'Prefer + Noun/V-ing + TO + Noun/V-ing' ('prefer coffee to tea')."
+    },
+    {
+      "id": "eng_prep_003",
+      "ruleId": 72,
+      "topic": "No Preposition Verbs",
+      "questionEn": "Let us discuss ____ the exam strategy in detail.",
+      "questionHi": "Let us discuss ____ the exam strategy in detail.",
+      "optionsEn": [
+        "about",
+        "on",
+        "over",
+        "No preposition needed"
+      ],
+      "optionsHi": [
+        "about",
+        "on",
+        "over",
+        "किसी प्रेपोज़िशन की आवश्यकता नहीं"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule #72: Discuss, Describe, Order, Attack, Enter, Comprise, Resemble ke baad Active voice me KOI preposition nahi lagta!"
+    },
+    {
+      "id": "eng_prep_004",
+      "ruleId": 72,
+      "topic": "Comprise Trap",
+      "questionEn": "The syllabus comprises ____ four main sections.",
+      "questionHi": "The syllabus comprises ____ four main sections.",
+      "optionsEn": [
+        "of",
+        "with",
+        "from",
+        "No preposition needed"
+      ],
+      "optionsHi": [
+        "of",
+        "with",
+        "from",
+        "किसी प्रेपोज़िशन की आवश्यकता नहीं"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule #72: Active me 'Comprise' = 'Consist OF' (Comprise of galat hai! Passive me 'is comprised of' chalta hai)."
+    },
+    {
+      "id": "eng_prep_005",
+      "ruleId": 72,
+      "topic": "Enter Trap",
+      "questionEn": "She entered ____ the examination hall five minutes early.",
+      "questionHi": "She entered ____ the examination hall five minutes early.",
+      "optionsEn": [
+        "into",
+        "in",
+        "to",
+        "No preposition needed"
+      ],
+      "optionsHi": [
+        "into",
+        "in",
+        "to",
+        "किसी प्रेपोज़िशन की आवश्यकता नहीं"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule #72: Physical entry ('enter the room/hall') me 'into' nahi lagta; agreement/alliance me 'enter into an agreement' lagta hai!"
+    },
+    {
+      "id": "eng_prep_006",
+      "ruleId": 73,
+      "topic": "Cope with",
+      "questionEn": "Students must learn to cope ____ exam pressure calmly.",
+      "questionHi": "Students must learn to cope ____ exam pressure calmly.",
+      "optionsEn": [
+        "up with",
+        "with",
+        "from",
+        "against"
+      ],
+      "optionsHi": [
+        "up with",
+        "with",
+        "from",
+        "against"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #73: 'Cope up with' sabse bada SSC error hai! Sahi sirf 'cope with' hota hai."
+    },
+    {
+      "id": "eng_prep_007",
+      "ruleId": 74,
+      "topic": "Abide by",
+      "questionEn": "Every citizen must abide ____ the laws of the country.",
+      "questionHi": "Every citizen must abide ____ the laws of the country.",
+      "optionsEn": [
+        "with",
+        "to",
+        "by",
+        "on"
+      ],
+      "optionsHi": [
+        "with",
+        "to",
+        "by",
+        "on"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #74: Abide BY = niyamon ka palan karna."
+    },
+    {
+      "id": "eng_prep_008",
+      "ruleId": 75,
+      "topic": "Die of vs Die from",
+      "questionEn": "The old man died ____ cancer last month.",
+      "questionHi": "The old man died ____ cancer last month.",
+      "optionsEn": [
+        "from",
+        "of",
+        "by",
+        "with"
+      ],
+      "optionsHi": [
+        "from",
+        "of",
+        "by",
+        "with"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #75: Disease/Hunger/Thirst -> DIE OF; Overwork/Wound -> DIE FROM; Accident -> DIE IN; Country -> DIE FOR."
+    },
+    {
+      "id": "eng_prep_009",
+      "ruleId": 75,
+      "topic": "Die in",
+      "questionEn": "Two passengers died ____ the road accident yesterday.",
+      "questionHi": "Two passengers died ____ the road accident yesterday.",
+      "optionsEn": [
+        "of",
+        "from",
+        "in",
+        "by"
+      ],
+      "optionsHi": [
+        "of",
+        "from",
+        "in",
+        "by"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #75: Accident/Battle -> 'died IN an accident'."
+    },
+    {
+      "id": "eng_prep_010",
+      "ruleId": 76,
+      "topic": "Agree with vs Agree to",
+      "questionEn": "I completely agree ____ you on this point.",
+      "questionHi": "I completely agree ____ you on this point.",
+      "optionsEn": [
+        "to",
+        "with",
+        "on",
+        "at"
+      ],
+      "optionsHi": [
+        "to",
+        "with",
+        "on",
+        "at"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #76: Agree WITH a person; Agree TO a proposal; Agree ON a point/matter."
+    },
+    {
+      "id": "eng_prep_011",
+      "ruleId": 76,
+      "topic": "Agree to",
+      "questionEn": "The board finally agreed ____ our new proposal.",
+      "questionHi": "The board finally agreed ____ our new proposal.",
+      "optionsEn": [
+        "with",
+        "to",
+        "by",
+        "for"
+      ],
+      "optionsHi": [
+        "with",
+        "to",
+        "by",
+        "for"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #76: Proposal/Plan ke saath 'agree TO' lagta hai."
+    },
+    {
+      "id": "eng_prep_012",
+      "ruleId": 77,
+      "topic": "Angry with vs Angry at",
+      "questionEn": "The manager was very angry ____ the clerk for his negligence.",
+      "questionHi": "The manager was very angry ____ the clerk for his negligence.",
+      "optionsEn": [
+        "at",
+        "with",
+        "on",
+        "upon"
+      ],
+      "optionsHi": [
+        "at",
+        "with",
+        "on",
+        "upon"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #77: Angry WITH a person; Angry AT a thing/behaviour."
+    },
+    {
+      "id": "eng_prep_013",
+      "ruleId": 77,
+      "topic": "Angry at",
+      "questionEn": "She was angry ____ his rude behaviour in the meeting.",
+      "questionHi": "She was angry ____ his rude behaviour in the meeting.",
+      "optionsEn": [
+        "with",
+        "at",
+        "to",
+        "for"
+      ],
+      "optionsHi": [
+        "with",
+        "at",
+        "to",
+        "for"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #77: Behaviour/Thing ke saath 'angry AT'."
+    },
+    {
+      "id": "eng_prep_014",
+      "ruleId": 78,
+      "topic": "Congratulate / Insist + on",
+      "questionEn": "I congratulate you ____ your grand success in IBPS Clerk.",
+      "questionHi": "I congratulate you ____ your grand success in IBPS Clerk.",
+      "optionsEn": [
+        "for",
+        "on",
+        "at",
+        "to"
+      ],
+      "optionsHi": [
+        "for",
+        "on",
+        "at",
+        "to"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #78: Congratulate ON ('for' galat hai!). Insist ON, Rely ON, Depend ON."
+    },
+    {
+      "id": "eng_prep_015",
+      "ruleId": 78,
+      "topic": "Insist on",
+      "questionEn": "He insisted ____ paying the entire dinner bill.",
+      "questionHi": "He insisted ____ paying the entire dinner bill.",
+      "optionsEn": [
+        "to pay",
+        "on paying",
+        "for paying",
+        "at paying"
+      ],
+      "optionsHi": [
+        "to pay",
+        "on paying",
+        "for paying",
+        "at paying"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #78: 'Insist ON + V-ing' ('insist on paying')."
+    },
+    {
+      "id": "eng_prep_016",
+      "ruleId": 79,
+      "topic": "Accused / Aware / Fond + of",
+      "questionEn": "He was accused ____ stealing confidential files.",
+      "questionHi": "He was accused ____ stealing confidential files.",
+      "optionsEn": [
+        "for",
+        "with",
+        "of",
+        "by"
+      ],
+      "optionsHi": [
+        "for",
+        "with",
+        "of",
+        "by"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #79: Accused OF, Guilty OF, Acquitted OF, Aware OF, Fond OF, Deprived OF."
+    },
+    {
+      "id": "eng_prep_017",
+      "ruleId": 79,
+      "topic": "Deprived of",
+      "questionEn": "No child should be deprived ____ primary education.",
+      "questionHi": "No child should be deprived ____ primary education.",
+      "optionsEn": [
+        "from",
+        "of",
+        "with",
+        "off"
+      ],
+      "optionsHi": [
+        "from",
+        "of",
+        "with",
+        "off"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #79: Deprived OF = vanchit hona."
+    },
+    {
+      "id": "eng_prep_018",
+      "ruleId": 80,
+      "topic": "Prevent / Abstain / Prohibit + from",
+      "questionEn": "The doctor advised him to abstain ____ smoking.",
+      "questionHi": "The doctor advised him to abstain ____ smoking.",
+      "optionsEn": [
+        "of",
+        "from",
+        "against",
+        "to"
+      ],
+      "optionsHi": [
+        "of",
+        "from",
+        "against",
+        "to"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #80: Abstain FROM, Refrain FROM, Prevent FROM, Prohibit FROM + V-ing."
+    },
+    {
+      "id": "eng_prep_019",
+      "ruleId": 80,
+      "topic": "Prevent from",
+      "questionEn": "Heavy rain prevented us ____ going to the stadium.",
+      "questionHi": "Heavy rain prevented us ____ going to the stadium.",
+      "optionsEn": [
+        "to go",
+        "from going",
+        "for going",
+        "of going"
+      ],
+      "optionsHi": [
+        "to go",
+        "from going",
+        "for going",
+        "of going"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #80: 'Prevent + Object + FROM + V-ing'."
+    },
+    {
+      "id": "eng_prep_020",
+      "ruleId": 81,
+      "topic": "Beside vs Besides",
+      "questionEn": "____ English, she can also speak French and German.",
+      "questionHi": "____ English, she can also speak French and German.",
+      "optionsEn": [
+        "Beside",
+        "Besides",
+        "Except",
+        "Between"
+      ],
+      "optionsHi": [
+        "Beside",
+        "Besides",
+        "Except",
+        "Between"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #81: Beside = bagal me (by the side of); Besides = ke alawa (in addition to)."
+    },
+    {
+      "id": "eng_prep_021",
+      "ruleId": 81,
+      "topic": "Beside",
+      "questionEn": "Come and sit ____ me so we can solve this puzzle together.",
+      "questionHi": "Come and sit ____ me so we can solve this puzzle together.",
+      "optionsEn": [
+        "besides",
+        "beside",
+        "between",
+        "among"
+      ],
+      "optionsHi": [
+        "besides",
+        "beside",
+        "between",
+        "among"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #81: Bagal me baithna = 'beside'."
+    },
+    {
+      "id": "eng_prep_022",
+      "ruleId": 82,
+      "topic": "Between vs Among",
+      "questionEn": "Distribute these revision notes ____ the five students.",
+      "questionHi": "Distribute these revision notes ____ the five students.",
+      "optionsEn": [
+        "between",
+        "among",
+        "beside",
+        "across"
+      ],
+      "optionsHi": [
+        "between",
+        "among",
+        "beside",
+        "across"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #82: Two = Between; More than two = Among (Exception: mutual treaty/alliance me 2+ ke saath bhi Between chalta hai)."
+    },
+    {
+      "id": "eng_prep_023",
+      "ruleId": 83,
+      "topic": "Deal in vs Deal with",
+      "questionEn": "My uncle deals ____ organic spices and dry fruits.",
+      "questionHi": "My uncle deals ____ organic spices and dry fruits.",
+      "optionsEn": [
+        "with",
+        "in",
+        "at",
+        "by"
+      ],
+      "optionsHi": [
+        "with",
+        "in",
+        "at",
+        "by"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #83: Deal IN = vyapar/business karna; Deal WITH = kisi person/problem ko handle karna."
+    },
+    {
+      "id": "eng_prep_024",
+      "ruleId": 83,
+      "topic": "Deal with",
+      "questionEn": "A good officer knows how to deal ____ difficult situations.",
+      "questionHi": "A good officer knows how to deal ____ difficult situations.",
+      "optionsEn": [
+        "in",
+        "with",
+        "on",
+        "to"
+      ],
+      "optionsHi": [
+        "in",
+        "with",
+        "on",
+        "to"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #83: Problem/Person handle karna = 'deal WITH'."
+    },
+    {
+      "id": "eng_prep_025",
+      "ruleId": 84,
+      "topic": "Good at / Weak in",
+      "questionEn": "Riya is very good ____ solving Data Interpretation sets.",
+      "questionHi": "Riya is very good ____ solving Data Interpretation sets.",
+      "optionsEn": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "optionsHi": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #84: Good AT / Bad AT / Adept AT; par Weak IN!"
+    },
+    {
+      "id": "eng_prep_026",
+      "ruleId": 85,
+      "topic": "In vs Into",
+      "questionEn": "The boy jumped ____ the swimming pool.",
+      "questionHi": "The boy jumped ____ the swimming pool.",
+      "optionsEn": [
+        "in",
+        "into",
+        "on",
+        "at"
+      ],
+      "optionsHi": [
+        "in",
+        "into",
+        "on",
+        "at"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #85: Rest/Position = IN; Motion from outside to inside = INTO."
+    },
+    {
+      "id": "eng_prep_027",
+      "ruleId": 86,
+      "topic": "By vs With",
+      "questionEn": "The tiger was shot ____ the hunter ____ a rifle.",
+      "questionHi": "The tiger was shot ____ the hunter ____ a rifle.",
+      "optionsEn": [
+        "with, by",
+        "by, with",
+        "from, by",
+        "by, from"
+      ],
+      "optionsHi": [
+        "with, by",
+        "by, with",
+        "from, by",
+        "by, from"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #86: Agent (person) = BY; Instrument/Tool (rifle, knife, pen) = WITH."
+    },
+    {
+      "id": "eng_prep_028",
+      "ruleId": 87,
+      "topic": "On time vs In time",
+      "questionEn": "The Shatabdi Express arrived right ____ time at 7:00 AM sharp.",
+      "questionHi": "The Shatabdi Express arrived right ____ time at 7:00 AM sharp.",
+      "optionsEn": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "optionsHi": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #87: Exact schedule = ON time; Samay se thoda pehle (not late) = IN time."
+    },
+    {
+      "id": "eng_prep_029",
+      "ruleId": 88,
+      "topic": "Married to",
+      "questionEn": "Ananya was married ____ a software engineer in Bengaluru.",
+      "questionHi": "Ananya was married ____ a software engineer in Bengaluru.",
+      "optionsEn": [
+        "with",
+        "to",
+        "by",
+        "from"
+      ],
+      "optionsHi": [
+        "with",
+        "to",
+        "by",
+        "from"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #88: Passive me 'married TO' ('with' galat hai!). Active me 'marry' ke baad koi preposition nahi lagta ('He married her')."
+    },
+    {
+      "id": "eng_prep_030",
+      "ruleId": 89,
+      "topic": "Different from / Similar to",
+      "questionEn": "This question pattern is completely different ____ last year's paper.",
+      "questionHi": "This question pattern is completely different ____ last year's paper.",
+      "optionsEn": [
+        "than",
+        "from",
+        "with",
+        "by"
+      ],
+      "optionsHi": [
+        "than",
+        "from",
+        "with",
+        "by"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #89: Different FROM ('than' galat hai); Similar TO."
+    },
+    {
+      "id": "eng_prep_031",
+      "ruleId": 90,
+      "topic": "Hardly...when",
+      "questionEn": "Hardly had I stepped out of the house ____ it started pouring.",
+      "questionHi": "Hardly had I stepped out of the house ____ it started pouring.",
+      "optionsEn": [
+        "than",
+        "when",
+        "then",
+        "that"
+      ],
+      "optionsHi": [
+        "than",
+        "when",
+        "then",
+        "that"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #90: Hardly / Scarcely + WHEN (or before); 'than' sabse common exam error hai!"
+    },
+    {
+      "id": "eng_prep_032",
+      "ruleId": 90,
+      "topic": "Scarcely...when",
+      "questionEn": "Scarcely had the chief guest arrived ____ the power went off.",
+      "questionHi": "Scarcely had the chief guest arrived ____ the power went off.",
+      "optionsEn": [
+        "than",
+        "when",
+        "then",
+        "but"
+      ],
+      "optionsHi": [
+        "than",
+        "when",
+        "then",
+        "but"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #90: Scarcely...WHEN."
+    },
+    {
+      "id": "eng_prep_033",
+      "ruleId": 91,
+      "topic": "No sooner...than",
+      "questionEn": "No sooner had the thief seen the police ____ he fled.",
+      "questionHi": "No sooner had the thief seen the police ____ he fled.",
+      "optionsEn": [
+        "when",
+        "then",
+        "than",
+        "that"
+      ],
+      "optionsHi": [
+        "when",
+        "then",
+        "than",
+        "that"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #91: No sooner...THAN (T-H-A-N, 'then' ya 'when' nahi!)."
+    },
+    {
+      "id": "eng_prep_034",
+      "ruleId": 92,
+      "topic": "Although/Though...yet",
+      "questionEn": "Although he worked day and night, ____ he could not finish on time.",
+      "questionHi": "Although he worked day and night, ____ he could not finish on time.",
+      "optionsEn": [
+        "but",
+        "yet",
+        "still",
+        "however"
+      ],
+      "optionsHi": [
+        "but",
+        "yet",
+        "still",
+        "however"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #92: Although / Though ke saath YET (ya sirf comma) lagta hai — 'but' KABHI nahi!"
+    },
+    {
+      "id": "eng_prep_035",
+      "ruleId": 92,
+      "topic": "Although + No But",
+      "questionEn": "Spot the error: 'Though he is rich (A) / but he is (B) / very humble (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'Though he is rich (A) / but he is (B) / very humble (C) / No error (D).'",
+      "optionsEn": [
+        "Part A",
+        "Part B (remove 'but', use comma/yet)",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "We discussed",
-        "about the",
-        "new syllabus",
+        "भाग A",
+        "भाग B ('but' हटाएं, comma/yet लगाएं)",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
       "correctIndex": 1,
-      "trick": "Rule 71: Discuss, describe, order, comprise ke baad koi preposition nahi lagta."
+      "trick": "Rule #92: Though/Although ke saath 'but' super-common error hai."
     },
     {
-      "id": "eng_pc_008",
-      "ruleId": 91,
-      "topic": "Rule 91: Between...and",
-      "questionEn": "Spot the error: 'The class runs between 7 AM to 9 AM daily.'",
-      "questionHi": "त्रुटि पहचानें: 'The class runs between 7 AM to 9 AM daily.'",
+      "id": "eng_prep_036",
+      "ruleId": 93,
+      "topic": "Lest...should",
+      "questionEn": "Walk carefully on the wet floor lest you ____ slip.",
+      "questionHi": "Walk carefully on the wet floor lest you ____ slip.",
       "optionsEn": [
-        "The class runs",
-        "between 7 AM",
-        "to 9 AM",
+        "may",
+        "will",
+        "should",
+        "should not"
+      ],
+      "optionsHi": [
+        "may",
+        "will",
+        "should",
+        "should not"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #93: Lest + SHOULD (no 'not', kyunki 'lest' khud negative hai: 'kahin aisa na ho ki')."
+    },
+    {
+      "id": "eng_prep_037",
+      "ruleId": 94,
+      "topic": "Both...and",
+      "questionEn": "Both Rahul ____ Priya have cleared the Prelims exam.",
+      "questionHi": "Both Rahul ____ Priya have cleared the Prelims exam.",
+      "optionsEn": [
+        "as well as",
+        "and",
+        "with",
+        "along with"
+      ],
+      "optionsHi": [
+        "as well as",
+        "and",
+        "with",
+        "along with"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #94: 'Both' hamesha 'AND' leta hai ('as well as' galat hai!)."
+    },
+    {
+      "id": "eng_prep_038",
+      "ruleId": 95,
+      "topic": "Between...and",
+      "questionEn": "The library remains open between 8:00 AM ____ 8:00 PM.",
+      "questionHi": "The library remains open between 8:00 AM ____ 8:00 PM.",
+      "optionsEn": [
+        "to",
+        "and",
+        "till",
+        "until"
+      ],
+      "optionsHi": [
+        "to",
+        "and",
+        "till",
+        "until"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #95: 'Between...AND' ('to' galat); 'From...TO' ('From 8 AM to 8 PM' sahi hai)."
+    },
+    {
+      "id": "eng_prep_039",
+      "ruleId": 96,
+      "topic": "Not only...but also",
+      "questionEn": "He is not only a brilliant mathematician ____ a humble mentor.",
+      "questionHi": "He is not only a brilliant mathematician ____ a humble mentor.",
+      "optionsEn": [
+        "and also",
+        "but also",
+        "as well as",
+        "yet also"
+      ],
+      "optionsHi": [
+        "and also",
+        "but also",
+        "as well as",
+        "yet also"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #96: Not only...BUT ALSO (parallel structure zaroori hai!)."
+    },
+    {
+      "id": "eng_prep_040",
+      "ruleId": 97,
+      "topic": "Neither...nor / Either...or",
+      "questionEn": "She is neither interested in cricket ____ in football.",
+      "questionHi": "She is neither interested in cricket ____ in football.",
+      "optionsEn": [
+        "or",
+        "nor",
+        "and",
+        "but"
+      ],
+      "optionsHi": [
+        "or",
+        "nor",
+        "and",
+        "but"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #97: Neither...NOR; Either...OR."
+    },
+    {
+      "id": "eng_prep_041",
+      "ruleId": 98,
+      "topic": "Unless vs Until",
+      "questionEn": "You will not succeed ____ you stop procrastinating.",
+      "questionHi": "You will not succeed ____ you stop procrastinating.",
+      "optionsEn": [
+        "until",
+        "unless",
+        "lest",
+        "without"
+      ],
+      "optionsHi": [
+        "until",
+        "unless",
+        "lest",
+        "without"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #98: Condition = UNLESS; Time = UNTIL. Dono ke saath 'not' nahi lagta!"
+    },
+    {
+      "id": "eng_prep_042",
+      "ruleId": 98,
+      "topic": "Until (Time)",
+      "questionEn": "Stay inside the classroom ____ the bell rings.",
+      "questionHi": "Stay inside the classroom ____ the bell rings.",
+      "optionsEn": [
+        "unless",
+        "until",
+        "lest",
+        "so that"
+      ],
+      "optionsHi": [
+        "unless",
+        "until",
+        "lest",
+        "so that"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #98: Time limit ('jab tak ghanti na baje') = UNTIL."
+    },
+    {
+      "id": "eng_prep_043",
+      "ruleId": 99,
+      "topic": "Reason why...that",
+      "questionEn": "The reason why he was late is ____ his bike broke down.",
+      "questionHi": "The reason why he was late is ____ his bike broke down.",
+      "optionsEn": [
+        "because",
+        "that",
+        "due to",
+        "since"
+      ],
+      "optionsHi": [
+        "because",
+        "that",
+        "due to",
+        "since"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #99: 'The reason (why)...is THAT' ('because / due to' lagana superfluous/error hai!)."
+    },
+    {
+      "id": "eng_prep_044",
+      "ruleId": 100,
+      "topic": "Because + No Therefore",
+      "questionEn": "Spot the error: 'Because he was ill (A) / therefore he could not (B) / attend the class (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'Because he was ill (A) / therefore he could not (B) / attend the class (C) / No error (D).'",
+      "optionsEn": [
+        "Part A",
+        "Part B (remove 'therefore')",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "The class runs",
-        "between 7 AM",
-        "to 9 AM",
+        "भाग A",
+        "भाग B ('therefore' हटाएं)",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
-      "correctIndex": 2,
-      "trick": "Rule 91: Pair: Between X AND Y; From X TO Y."
+      "correctIndex": 1,
+      "trick": "Rule #100: Since/As/Because ke saath 'so/therefore' kabhi ek hi sentence me nahi lagta!"
+    },
+    {
+      "id": "eng_prep_045",
+      "ruleId": 101,
+      "topic": "Else...but",
+      "questionEn": "It is nothing else ____ sheer hard work that brings selection.",
+      "questionHi": "It is nothing else ____ sheer hard work that brings selection.",
+      "optionsEn": [
+        "than",
+        "but",
+        "except",
+        "then"
+      ],
+      "optionsHi": [
+        "than",
+        "but",
+        "except",
+        "then"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #101: 'Else' ke saath hamesha 'BUT' aata hai; 'Other / Rather' ke saath 'THAN' aata hai!"
+    },
+    {
+      "id": "eng_prep_046",
+      "ruleId": 101,
+      "topic": "Rather...than",
+      "questionEn": "I would rather read a book ____ scroll reels all day.",
+      "questionHi": "I would rather read a book ____ scroll reels all day.",
+      "optionsEn": [
+        "but",
+        "than",
+        "to",
+        "then"
+      ],
+      "optionsHi": [
+        "but",
+        "than",
+        "to",
+        "then"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #101: 'Rather...THAN' / 'Other...THAN'."
+    },
+    {
+      "id": "eng_prep_047",
+      "ruleId": 102,
+      "topic": "So...that vs Too...to",
+      "questionEn": "The box was ____ heavy that nobody could lift it.",
+      "questionHi": "The box was ____ heavy that nobody could lift it.",
+      "optionsEn": [
+        "too",
+        "so",
+        "very",
+        "such"
+      ],
+      "optionsHi": [
+        "too",
+        "so",
+        "very",
+        "such"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #102: 'SO...THAT' (with clause); 'TOO...TO' ('too heavy to lift')."
+    },
+    {
+      "id": "eng_prep_048",
+      "ruleId": 102,
+      "topic": "Doubt (Affirmative vs Negative)",
+      "questionEn": "I doubt ____ he will reach before sunset.",
+      "questionHi": "I doubt ____ he will reach before sunset.",
+      "optionsEn": [
+        "that",
+        "whether / if",
+        "but",
+        "unless"
+      ],
+      "optionsHi": [
+        "that",
+        "whether / if",
+        "but",
+        "unless"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #102: Affirmative 'doubt' -> WHETHER/IF; Negative/Interrogative ('I have no doubt') -> THAT!"
+    },
+    {
+      "id": "eng_prep_049",
+      "ruleId": 74,
+      "topic": "Comply with",
+      "questionEn": "All coaching centres must comply ____ the new safety guidelines.",
+      "questionHi": "All coaching centres must comply ____ the new safety guidelines.",
+      "optionsEn": [
+        "by",
+        "with",
+        "to",
+        "on"
+      ],
+      "optionsHi": [
+        "by",
+        "with",
+        "to",
+        "on"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #74 Contrast: Abide BY, par Comply WITH! Dono ka meaning 'palan karna' hai."
+    },
+    {
+      "id": "eng_prep_050",
+      "ruleId": 79,
+      "topic": "Beware of",
+      "questionEn": "Beware ____ pickpockets while travelling in crowded trains.",
+      "questionHi": "Beware ____ pickpockets while travelling in crowded trains.",
+      "optionsEn": [
+        "from",
+        "of",
+        "with",
+        "against"
+      ],
+      "optionsHi": [
+        "from",
+        "of",
+        "with",
+        "against"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #79: Beware OF ('from' galat hai!)."
     }
   ]
 }

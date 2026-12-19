@@ -2,176 +2,1058 @@
   "id": "eng_rule_group_sva",
   "section": "english",
   "subject": "English Grammar",
-  "title": "Subject-Verb Agreement PYQs (Rules 1–20)",
+  "title": "Subject-Verb Agreement PYQs (Rules 1–20 • 50 PYQs)",
   "subtitle": "Linked to 120 Golden Rules #1–20 • SSC & Banking Errors",
   "questions": [
     {
       "id": "eng_sva_001",
-      "ruleId": 3,
-      "topic": "Rule 3: Along with",
-      "questionEn": "Spot the error: 'The captain along with his players were awarded.'",
-      "questionHi": "त्रुटि पहचानें: 'The captain along with his players were awarded.'",
+      "ruleId": 1,
+      "topic": "Each/Every",
+      "questionEn": "Each of the students ____ submitted the assignment on time.",
+      "questionHi": "Each of the students ____ submitted the assignment on time. (सही वर्ब चुनें)",
       "optionsEn": [
-        "The captain",
-        "along with",
-        "were awarded",
-        "No error"
+        "have",
+        "has",
+        "are",
+        "were"
       ],
       "optionsHi": [
-        "The captain",
-        "along with",
-        "were awarded",
-        "कोई त्रुटि नहीं"
+        "have",
+        "has",
+        "are",
+        "were"
       ],
-      "correctIndex": 2,
-      "trick": "Rule 3: 'along with / as well as' mein verb FIRST subject ('The captain') ke hisaab se 'was awarded' hoga."
+      "correctIndex": 1,
+      "trick": "Rule #1: Each/Every/Either/Neither + of + Plural Noun hamesha SINGULAR verb (has) leta hai."
     },
     {
       "id": "eng_sva_002",
-      "ruleId": 5,
-      "topic": "Rule 5: One of",
-      "questionEn": "Spot the error: 'One of my friend lives in Chandigarh.'",
-      "questionHi": "त्रुटि पहचानें: 'One of my friend lives in Chandigarh.'",
+      "ruleId": 1,
+      "topic": "Each/Every",
+      "questionEn": "Every boy and every girl ____ invited to the annual function.",
+      "questionHi": "Every boy and every girl ____ invited to the annual function.",
       "optionsEn": [
-        "One of",
-        "my friend",
-        "lives in",
-        "No error"
+        "are",
+        "were",
+        "was",
+        "have been"
       ],
       "optionsHi": [
-        "One of",
-        "my friend",
-        "lives in",
-        "कोई त्रुटि नहीं"
+        "are",
+        "were",
+        "was",
+        "have been"
       ],
-      "correctIndex": 1,
-      "trick": "Rule 5: Formula = One of + PLURAL Noun ('friends') + Singular Verb ('lives')."
+      "correctIndex": 2,
+      "trick": "Rule #1: 'Each/Every' repeat hone par bhi verb hamesha SINGULAR (was) lagta hai."
     },
     {
       "id": "eng_sva_003",
-      "ruleId": 7,
-      "topic": "Rule 7: The number of",
-      "questionEn": "Spot the error: 'The number of applicants are rising every year.'",
-      "questionHi": "त्रुटि पहचानें: 'The number of applicants are rising every year.'",
+      "ruleId": 1,
+      "topic": "Each/Every",
+      "questionEn": "Spot the error: 'Each of the players (A) / were given a medal (B) / by the chief guest (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'Each of the players (A) / were given a medal (B) / by the chief guest (C) / No error (D).'",
       "optionsEn": [
-        "The number of",
-        "applicants",
-        "are rising",
+        "Part A",
+        "Part B (were -> was)",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "The number of",
-        "applicants",
-        "are rising",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 2,
-      "trick": "Rule 7: 'The number of' = singular verb ('is rising'); 'A number of' = plural verb."
-    },
-    {
-      "id": "eng_sva_004",
-      "ruleId": 8,
-      "topic": "Rule 8: Many a",
-      "questionEn": "Spot the error: 'Many a student have failed this mock test.'",
-      "questionHi": "त्रुटि पहचानें: 'Many a student have failed this mock test.'",
-      "optionsEn": [
-        "Many a",
-        "student",
-        "have failed",
-        "No error"
-      ],
-      "optionsHi": [
-        "Many a",
-        "student",
-        "have failed",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 2,
-      "trick": "Rule 8: 'Many a' ke baad hamesha SINGULAR noun + SINGULAR verb ('has failed')."
-    },
-    {
-      "id": "eng_sva_005",
-      "ruleId": 14,
-      "topic": "Rule 14: Plural Nouns",
-      "questionEn": "Spot the error: 'My spectacles is missing from the study table.'",
-      "questionHi": "त्रुटि पहचानें: 'My spectacles is missing from the study table.'",
-      "optionsEn": [
-        "My spectacles",
-        "is missing",
-        "from the study table",
-        "No error"
-      ],
-      "optionsHi": [
-        "My spectacles",
-        "is missing",
-        "from the study table",
+        "भाग A",
+        "भाग B (were -> was)",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
       "correctIndex": 1,
-      "trick": "Rule 14: Spectacles, scissors, trousers hamesha PLURAL verb ('are missing') lete hain."
+      "trick": "Rule #1: 'Each of the players' ke saath 'was' aayega, 'were' nahi."
+    },
+    {
+      "id": "eng_sva_004",
+      "ruleId": 2,
+      "topic": "As well as / With",
+      "questionEn": "The captain, along with his teammates, ____ arrived at the stadium.",
+      "questionHi": "The captain, along with his teammates, ____ arrived at the stadium.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #2: 'along with / as well as / together with' me verb FIRST subject ('The captain' = singular) ke hisab se aata hai."
+    },
+    {
+      "id": "eng_sva_005",
+      "ruleId": 2,
+      "topic": "As well as / With",
+      "questionEn": "Silver as well as gold ____ fallen in price this week.",
+      "questionHi": "Silver as well as gold ____ fallen in price this week.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #2: 'as well as' me pehla subject ('Silver' = singular) decide karta hai -> 'has'."
     },
     {
       "id": "eng_sva_006",
-      "ruleId": 16,
-      "topic": "Rule 16: Uncountable",
-      "questionEn": "Spot the error: 'All the furnitures in the library were new.'",
-      "questionHi": "त्रुटि पहचानें: 'All the furnitures in the library were new.'",
+      "ruleId": 2,
+      "topic": "As well as / With",
+      "questionEn": "Spot the error: 'The teacher, together with her students, (A) / are going (B) / on a field trip (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'The teacher, together with her students, (A) / are going (B) / on a field trip (C) / No error (D).'",
       "optionsEn": [
-        "All the furnitures",
-        "in the library",
-        "were new",
+        "Part A",
+        "Part B (are -> is)",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "All the furnitures",
-        "in the library",
-        "were new",
+        "भाग A",
+        "भाग B (are -> is)",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
-      "correctIndex": 0,
-      "trick": "Rule 16: Furniture, luggage, advice uncountable hain — kabhi 's' nahi lagta ('furniture was')."
+      "correctIndex": 1,
+      "trick": "Rule #2: 'together with' me first subject 'The teacher' singular hai -> 'is going'."
     },
     {
       "id": "eng_sva_007",
-      "ruleId": 4,
-      "topic": "Rule 4: Neither...nor",
-      "questionEn": "Spot the error: 'Neither the mentor nor the students was late.'",
-      "questionHi": "त्रुटि पहचानें: 'Neither the mentor nor the students was late.'",
+      "ruleId": 3,
+      "topic": "Neither-Nor / Either-Or",
+      "questionEn": "Neither the manager nor the employees ____ aware of the new policy.",
+      "questionHi": "Neither the manager nor the employees ____ aware of the new policy.",
       "optionsEn": [
-        "Neither the mentor",
-        "nor the students",
-        "was late",
-        "No error"
+        "was",
+        "is",
+        "were",
+        "has been"
       ],
       "optionsHi": [
-        "Neither the mentor",
-        "nor the students",
-        "was late",
-        "कोई त्रुटि नहीं"
+        "was",
+        "is",
+        "were",
+        "has been"
       ],
       "correctIndex": 2,
-      "trick": "Rule 4: Neither...nor mein verb NEAREST subject ('students' -> 'were late') follow karta hai."
+      "trick": "Rule #3: Neither...nor / Either...or me verb NEAREST subject ('employees' = plural) ke hisab se -> 'were'."
     },
     {
       "id": "eng_sva_008",
-      "ruleId": 1,
-      "topic": "Rule 1: Bread & Butter",
-      "questionEn": "Choose the correct verb: 'Bread and butter ___ my daily breakfast.'",
-      "questionHi": "सही क्रिया चुनें: 'Bread and butter ___ my daily breakfast.'",
+      "ruleId": 3,
+      "topic": "Neither-Nor / Either-Or",
+      "questionEn": "Either the students or the principal ____ to sign the notice.",
+      "questionHi": "Either the students or the principal ____ to sign the notice.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #3: Nearest subject 'the principal' singular hai -> 'has'."
+    },
+    {
+      "id": "eng_sva_009",
+      "ruleId": 3,
+      "topic": "Neither-Nor / Either-Or",
+      "questionEn": "Not only the coach but also the players ____ celebrating the victory.",
+      "questionHi": "Not only the coach but also the players ____ celebrating the victory.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #3: Not only...but also me nearest subject 'the players' plural hai -> 'are'."
+    },
+    {
+      "id": "eng_sva_010",
+      "ruleId": 4,
+      "topic": "A number of vs The number of",
+      "questionEn": "A large number of candidates ____ applied for the SSC CGL exam.",
+      "questionHi": "A large number of candidates ____ applied for the SSC CGL exam.",
+      "optionsEn": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "optionsHi": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #4: 'A number of' + Plural Noun = PLURAL verb ('have')."
+    },
+    {
+      "id": "eng_sva_011",
+      "ruleId": 4,
+      "topic": "A number of vs The number of",
+      "questionEn": "The number of road accidents in the city ____ increased sharply.",
+      "questionHi": "The number of road accidents in the city ____ increased sharply.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #4: 'The number of' + Plural Noun = SINGULAR verb ('has')."
+    },
+    {
+      "id": "eng_sva_012",
+      "ruleId": 4,
+      "topic": "A number of vs The number of",
+      "questionEn": "Spot the error: 'The number of people (A) / who attended the rally (B) / were surprisingly small (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'The number of people (A) / who attended the rally (B) / were surprisingly small (C) / No error (D).'",
+      "optionsEn": [
+        "Part A",
+        "Part B",
+        "Part C (were -> was)",
+        "No error"
+      ],
+      "optionsHi": [
+        "भाग A",
+        "भाग B",
+        "भाग C (were -> was)",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #4: Main subject 'The number' singular hai -> 'was surprisingly small'."
+    },
+    {
+      "id": "eng_sva_013",
+      "ruleId": 5,
+      "topic": "Many a",
+      "questionEn": "Many a soldier ____ sacrificed his life for the nation.",
+      "questionHi": "Many a soldier ____ sacrificed his life for the nation.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #5: 'Many a / Many an' + Singular Noun + SINGULAR Verb ('has')."
+    },
+    {
+      "id": "eng_sva_014",
+      "ruleId": 5,
+      "topic": "Many a",
+      "questionEn": "Spot the error: 'Many a men (A) / have tried (B) / to climb Mount Everest (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'Many a men (A) / have tried (B) / to climb Mount Everest (C) / No error (D).'",
+      "optionsEn": [
+        "Part A & B (Many a man has)",
+        "Part C only",
+        "Part B only",
+        "No error"
+      ],
+      "optionsHi": [
+        "भाग A और B (Many a man has)",
+        "केवल भाग C",
+        "केवल भाग B",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule #5: 'Many a' ke baad singular noun ('man') aur singular verb ('has') dono lagte hain."
+    },
+    {
+      "id": "eng_sva_015",
+      "ruleId": 6,
+      "topic": "One of the",
+      "questionEn": "One of my closest friends ____ working in ISRO.",
+      "questionHi": "One of my closest friends ____ working in ISRO.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #6: 'One of the' + Plural Noun ('friends') + SINGULAR Verb ('is')."
+    },
+    {
+      "id": "eng_sva_016",
+      "ruleId": 6,
+      "topic": "One of the + Relative Pronoun",
+      "questionEn": "She is one of the teachers who ____ always helpful to students.",
+      "questionHi": "She is one of the teachers who ____ always helpful to students.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #6 Trap: 'one of the + Plural Noun + who/that' me verb antecedent ('teachers' = plural) ke hisab se -> 'are'!"
+    },
+    {
+      "id": "eng_sva_017",
+      "ruleId": 6,
+      "topic": "Only one of the",
+      "questionEn": "He is the ONLY one of the applicants who ____ qualified for the final interview.",
+      "questionHi": "He is the ONLY one of the applicants who ____ qualified for the final interview.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #6 Super Trap: 'THE ONLY one of the + Plural Noun + who' me verb SINGULAR ('has') aata hai!"
+    },
+    {
+      "id": "eng_sva_018",
+      "ruleId": 7,
+      "topic": "Singular-looking Plural Nouns",
+      "questionEn": "The cattle ____ grazing peacefully in the meadow.",
+      "questionHi": "The cattle ____ grazing peacefully in the meadow.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #7: Cattle, Police, People, Gentry, Peasantry hamesha PLURAL hote hain ('are')."
+    },
+    {
+      "id": "eng_sva_019",
+      "ruleId": 7,
+      "topic": "Singular-looking Plural Nouns",
+      "questionEn": "The police ____ investigating the cyber fraud case.",
+      "questionHi": "The police ____ investigating the cyber fraud case.",
       "optionsEn": [
         "is",
         "are",
-        "were",
-        "have"
+        "was",
+        "has"
       ],
       "optionsHi": [
         "is",
         "are",
+        "was",
+        "has"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #7: 'The police' hamesha plural verb ('are') leta hai."
+    },
+    {
+      "id": "eng_sva_020",
+      "ruleId": 8,
+      "topic": "Plural-looking Singular Nouns",
+      "questionEn": "No news ____ good news.",
+      "questionHi": "No news ____ good news.",
+      "optionsEn": [
+        "are",
         "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #8: News, Politics, Physics, Mathematics, Measles, Billiards, Summons hamesha SINGULAR hote hain."
+    },
+    {
+      "id": "eng_sva_021",
+      "ruleId": 8,
+      "topic": "Plural-looking Singular Nouns",
+      "questionEn": "Mathematics ____ my favourite subject in school.",
+      "questionHi": "Mathematics ____ my favourite subject in school.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
         "have"
       ],
-      "correctIndex": 0,
-      "trick": "Rule 1: Ek single dish/idea dikhaye toh singular verb ('is') lagta hai."
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #8: Subject ke naam (Mathematics, Economics, Physics) singular verb ('is') lete hain."
+    },
+    {
+      "id": "eng_sva_022",
+      "ruleId": 8,
+      "topic": "Possessive + Subject Name",
+      "questionEn": "His mathematics ____ very weak, so he needs extra practice.",
+      "questionHi": "His mathematics ____ very weak, so he needs extra practice.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #8 Exception: 'His/My/The + Mathematics/Politics' (calculations/views sense) PLURAL verb ('are') leta hai!"
+    },
+    {
+      "id": "eng_sva_023",
+      "ruleId": 9,
+      "topic": "Uncountable Nouns",
+      "questionEn": "The scenery of Kashmir ____ breathtaking.",
+      "questionHi": "The scenery of Kashmir ____ breathtaking.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #9: Scenery, Furniture, Luggage, Information, Advice, Poetry, Machinery uncountable -> hamesha SINGULAR ('is')."
+    },
+    {
+      "id": "eng_sva_024",
+      "ruleId": 9,
+      "topic": "Uncountable Nouns",
+      "questionEn": "All the furniture in this office ____ been replaced recently.",
+      "questionHi": "All the furniture in this office ____ been replaced recently.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #9: 'Furniture' uncountable hai (furnitures galat) -> singular verb 'has'."
+    },
+    {
+      "id": "eng_sva_025",
+      "ruleId": 9,
+      "topic": "Uncountable Nouns",
+      "questionEn": "The information provided by the witness ____ completely reliable.",
+      "questionHi": "The information provided by the witness ____ completely reliable.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #9: 'Information' uncountable singular hai -> 'is'."
+    },
+    {
+      "id": "eng_sva_026",
+      "ruleId": 10,
+      "topic": "Single Idea with 'and'",
+      "questionEn": "Bread and butter ____ his daily breakfast.",
+      "questionHi": "Bread and butter ____ his daily breakfast.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #10: Bread & butter, Rice & curry, Slow & steady, Time & tide (jab ek single unit ho) -> SINGULAR ('is')."
+    },
+    {
+      "id": "eng_sva_027",
+      "ruleId": 10,
+      "topic": "Single Idea with 'and'",
+      "questionEn": "Slow and steady ____ the race.",
+      "questionHi": "Slow and steady ____ the race.",
+      "optionsEn": [
+        "win",
+        "wins",
+        "are winning",
+        "have won"
+      ],
+      "optionsHi": [
+        "win",
+        "wins",
+        "are winning",
+        "have won"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #10: Single proverb/idea -> singular verb 'wins'."
+    },
+    {
+      "id": "eng_sva_028",
+      "ruleId": 11,
+      "topic": "Article Rule with 'and'",
+      "questionEn": "The poet and philosopher ____ dead.",
+      "questionHi": "The poet and philosopher ____ dead.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #11: Sirf EK baar 'The' laga hai -> SAME person -> SINGULAR ('is'). Do baar 'The' hota to 'are' lagta!"
+    },
+    {
+      "id": "eng_sva_029",
+      "ruleId": 11,
+      "topic": "Article Rule with 'and'",
+      "questionEn": "The director and the producer ____ arrived for the press conference.",
+      "questionHi": "The director and the producer ____ arrived for the press conference.",
+      "optionsEn": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "optionsHi": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #11: Dono nouns se pehle 'the' laga hai -> TWO different people -> PLURAL ('have')."
+    },
+    {
+      "id": "eng_sva_030",
+      "ruleId": 12,
+      "topic": "Collective Nouns",
+      "questionEn": "The jury ____ unanimous in its verdict.",
+      "questionHi": "The jury ____ unanimous in its verdict.",
+      "optionsEn": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "optionsHi": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #12: Collective noun (jury/committee/team) jab UNITED ho ('unanimous', 'its') -> SINGULAR ('was')."
+    },
+    {
+      "id": "eng_sva_031",
+      "ruleId": 12,
+      "topic": "Collective Nouns",
+      "questionEn": "The jury ____ divided in their opinions on the issue.",
+      "questionHi": "The jury ____ divided in their opinions on the issue.",
+      "optionsEn": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "optionsHi": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #12: Collective noun jab DIVIDED ho ('divided', 'their') -> PLURAL ('were')."
+    },
+    {
+      "id": "eng_sva_032",
+      "ruleId": 13,
+      "topic": "Distance, Weight & Amount",
+      "questionEn": "Fifty kilometres ____ a long distance to walk in one day.",
+      "questionHi": "Fifty kilometres ____ a long distance to walk in one day.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #13: Fixed distance, amount, weight, time jab ek single unit ho -> SINGULAR ('is')."
+    },
+    {
+      "id": "eng_sva_033",
+      "ruleId": 13,
+      "topic": "Distance, Weight & Amount",
+      "questionEn": "Ten thousand rupees ____ a handsome amount for a beginner.",
+      "questionHi": "Ten thousand rupees ____ a handsome amount for a beginner.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #13: Fixed sum of money as a unit -> SINGULAR ('is')."
+    },
+    {
+      "id": "eng_sva_034",
+      "ruleId": 14,
+      "topic": "Pair Nouns",
+      "questionEn": "My spectacles ____ broken while travelling.",
+      "questionHi": "My spectacles ____ broken while travelling.",
+      "optionsEn": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "optionsHi": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #14: Scissors, Trousers, Spectacles, Jeans, Pliers hamesha PLURAL ('were') — jab tak 'A pair of' na laga ho!"
+    },
+    {
+      "id": "eng_sva_035",
+      "ruleId": 14,
+      "topic": "A pair of",
+      "questionEn": "A pair of scissors ____ lying on the study table.",
+      "questionHi": "A pair of scissors ____ lying on the study table.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #14: 'A pair of' lagte hi verb SINGULAR ('is') ho jata hai!"
+    },
+    {
+      "id": "eng_sva_036",
+      "ruleId": 15,
+      "topic": "Indefinite Pronouns",
+      "questionEn": "Everyone in the hall ____ requested to maintain silence.",
+      "questionHi": "Everyone in the hall ____ requested to maintain silence.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #15: Everyone, Somebody, Nobody, Anything, Nothing hamesha SINGULAR verb ('is') lete hain."
+    },
+    {
+      "id": "eng_sva_037",
+      "ruleId": 15,
+      "topic": "Indefinite Pronouns",
+      "questionEn": "Nothing but trees ____ visible from the hilltop.",
+      "questionHi": "Nothing but trees ____ visible from the hilltop.",
+      "optionsEn": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "optionsHi": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #15: 'Nothing but + Singular/Plural Noun' hamesha SINGULAR verb ('was') leta hai!"
+    },
+    {
+      "id": "eng_sva_038",
+      "ruleId": 16,
+      "topic": "More than one",
+      "questionEn": "More than one student ____ failed the mock test.",
+      "questionHi": "More than one student ____ failed the mock test.",
+      "optionsEn": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "optionsHi": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #16: 'More than one + Singular Noun' -> SINGULAR verb ('has')."
+    },
+    {
+      "id": "eng_sva_039",
+      "ruleId": 16,
+      "topic": "More + Plural + than one",
+      "questionEn": "More students than one ____ absent yesterday.",
+      "questionHi": "More students than one ____ absent yesterday.",
+      "optionsEn": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "optionsHi": [
+        "was",
+        "is",
+        "were",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #16 Contrast: 'More + Plural Noun + than one' -> PLURAL verb ('were')."
+    },
+    {
+      "id": "eng_sva_040",
+      "ruleId": 17,
+      "topic": "The + Adjective",
+      "questionEn": "The rich ____ not always happy.",
+      "questionHi": "The rich ____ not always happy.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #17: 'The + Adjective' (the rich, the poor, the blind) poori class ko dikhata hai -> PLURAL verb ('are')."
+    },
+    {
+      "id": "eng_sva_041",
+      "ruleId": 17,
+      "topic": "The + Adjective",
+      "questionEn": "The poor ____ most affected during high inflation.",
+      "questionHi": "The poor ____ most affected during high inflation.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #17: 'The poor' = poor people -> PLURAL verb ('are')."
+    },
+    {
+      "id": "eng_sva_042",
+      "ruleId": 18,
+      "topic": "Fractions & Percentages",
+      "questionEn": "Two-thirds of the city ____ in ruins after the earthquake.",
+      "questionHi": "Two-thirds of the city ____ in ruins after the earthquake.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #18: Fraction/Percentage ke baad 'of' ke aage wala noun decide karta hai: 'the city' singular -> 'is'."
+    },
+    {
+      "id": "eng_sva_043",
+      "ruleId": 18,
+      "topic": "Fractions & Percentages",
+      "questionEn": "Half of the apples in the basket ____ rotten.",
+      "questionHi": "Half of the apples in the basket ____ rotten.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #18: 'of the apples' plural countable hai -> PLURAL verb ('are')."
+    },
+    {
+      "id": "eng_sva_044",
+      "ruleId": 19,
+      "topic": "There / Here Inversion",
+      "questionEn": "There ____ several reasons for the delay in the project.",
+      "questionHi": "There ____ several reasons for the delay in the project.",
+      "optionsEn": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #19: 'There/Here' dummy subject hai; asli subject baad me aata hai ('several reasons' = plural -> 'are')."
+    },
+    {
+      "id": "eng_sva_045",
+      "ruleId": 19,
+      "topic": "There / Here Inversion",
+      "questionEn": "Here ____ the list of shortlisted candidates.",
+      "questionHi": "Here ____ the list of shortlisted candidates.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #19: Asli subject 'the list' singular hai -> 'is'."
+    },
+    {
+      "id": "eng_sva_046",
+      "ruleId": 20,
+      "topic": "Gerund / Infinitive as Subject",
+      "questionEn": "Swimming in cold water ____ good for stamina.",
+      "questionHi": "Swimming in cold water ____ good for stamina.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #20: Gerund (V-ing) ya Infinitive (To + V1) jab subject bane -> SINGULAR verb ('is')."
+    },
+    {
+      "id": "eng_sva_047",
+      "ruleId": 20,
+      "topic": "Gerund / Infinitive as Subject",
+      "questionEn": "To err ____ human, to forgive divine.",
+      "questionHi": "To err ____ human, to forgive divine.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "be"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "be"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #20: Infinitive 'To err' singular subject hai -> 'is'."
+    },
+    {
+      "id": "eng_sva_048",
+      "ruleId": 2,
+      "topic": "None of",
+      "questionEn": "None of the money ____ wasted.",
+      "questionHi": "None of the money ____ wasted.",
+      "optionsEn": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "optionsHi": [
+        "were",
+        "are",
+        "was",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #18: 'None of' + Uncountable Noun ('money') hamesha SINGULAR verb ('was') leta hai."
+    },
+    {
+      "id": "eng_sva_049",
+      "ruleId": 10,
+      "topic": "Book/Country Titles",
+      "questionEn": "'The Arabian Nights' ____ still a great favourite among readers.",
+      "questionHi": "'The Arabian Nights' ____ still a great favourite among readers.",
+      "optionsEn": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "optionsHi": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #8: Book, movie ya country ka naam (Arabian Nights, Gulliver's Travels, United States) -> SINGULAR ('is')."
+    },
+    {
+      "id": "eng_sva_050",
+      "ruleId": 3,
+      "topic": "Not only...but also",
+      "questionEn": "Spot the error: 'Neither he (A) / nor his brothers (B) / was present at the meeting (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'Neither he (A) / nor his brothers (B) / was present at the meeting (C) / No error (D).'",
+      "optionsEn": [
+        "Part A",
+        "Part B",
+        "Part C (was -> were)",
+        "No error"
+      ],
+      "optionsHi": [
+        "भाग A",
+        "भाग B",
+        "भाग C (was -> were)",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #3: Nearest subject 'his brothers' plural hai -> 'were present'."
     }
   ]
 }

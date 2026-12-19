@@ -2,176 +2,1058 @@
   "id": "eng_rule_group_tenses_cond",
   "section": "english",
   "subject": "English Grammar",
-  "title": "Tenses & Conditionals PYQs (Rules 21–38)",
+  "title": "Tenses & Conditionals PYQs (Rules 21–38 • 50 PYQs)",
   "subtitle": "Linked to 120 Golden Rules #21–38 • SSC & Banking Errors",
   "questions": [
     {
-      "id": "eng_tc_001",
-      "ruleId": 22,
-      "topic": "Rule 22: Past Marker",
-      "questionEn": "Spot the error: 'I have met my friend yesterday at the station.'",
-      "questionHi": "त्रुटि पहचानें: 'I have met my friend yesterday at the station.'",
+      "id": "eng_tense_001",
+      "ruleId": 21,
+      "topic": "Simple Past Markers",
+      "questionEn": "I ____ him at the railway station yesterday.",
+      "questionHi": "I ____ him at the railway station yesterday. (सही विकल्प चुनें)",
       "optionsEn": [
-        "I have met",
-        "my friend",
-        "yesterday",
-        "No error"
+        "have seen",
+        "saw",
+        "had seen",
+        "see"
       ],
       "optionsHi": [
-        "I have met",
-        "my friend",
-        "yesterday",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 0,
-      "trick": "Rule 22: 'yesterday / ago / last' ke saath hamesha Simple Past ('I met') aata hai."
-    },
-    {
-      "id": "eng_tc_002",
-      "ruleId": 26,
-      "topic": "Rule 26: It is high time",
-      "questionEn": "Choose the correct verb: 'It is high time you ___ revising daily.'",
-      "questionHi": "सही क्रिया चुनें: 'It is high time you ___ revising daily.'",
-      "optionsEn": [
-        "start",
-        "started",
-        "will start",
-        "have started"
-      ],
-      "optionsHi": [
-        "start",
-        "started",
-        "will start",
-        "have started"
+        "have seen",
+        "saw",
+        "had seen",
+        "see"
       ],
       "correctIndex": 1,
-      "trick": "Rule 26: 'It is high time + subject' ke baad hamesha V2 ('started') aata hai."
+      "trick": "Rule #21: Yesterday, ago, last night/week/year ke saath hamesha Simple Past (V2 = 'saw') lagta hai, Present Perfect nahi!"
     },
     {
-      "id": "eng_tc_003",
-      "ruleId": 31,
-      "topic": "Rule 31: Type 2 Conditional",
-      "questionEn": "Spot the error: 'If I was a bird, I would fly to the Himalayas.'",
-      "questionHi": "त्रुटि पहचानें: 'If I was a bird, I would fly to the Himalayas.'",
+      "id": "eng_tense_002",
+      "ruleId": 21,
+      "topic": "Simple Past Markers",
+      "questionEn": "India ____ independence in 1947.",
+      "questionHi": "India ____ independence in 1947.",
       "optionsEn": [
-        "If I was",
-        "a bird",
-        "I would fly",
+        "has gained",
+        "gained",
+        "had gained",
+        "gains"
+      ],
+      "optionsHi": [
+        "has gained",
+        "gained",
+        "had gained",
+        "gains"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #21: Specific past year ('in 1947') -> hamesha Simple Past (V2 = 'gained')."
+    },
+    {
+      "id": "eng_tense_003",
+      "ruleId": 21,
+      "topic": "Simple Past Markers",
+      "questionEn": "Spot the error: 'He has completed (A) / his graduation (B) / two years ago (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'He has completed (A) / his graduation (B) / two years ago (C) / No error (D).'",
+      "optionsEn": [
+        "Part A (has completed -> completed)",
+        "Part B",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "If I was",
-        "a bird",
-        "I would fly",
+        "भाग A (has completed -> completed)",
+        "भाग B",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
       "correctIndex": 0,
-      "trick": "Rule 31: Imaginary condition mein har subject ke saath 'were' ('If I were') lagta hai."
+      "trick": "Rule #21: 'ago' hamesha Simple Past ('completed') leta hai, 'has completed' galat hai."
     },
     {
-      "id": "eng_tc_004",
-      "ruleId": 33,
-      "topic": "Rule 33: Type 3 Conditional",
-      "questionEn": "Spot the error: 'If you would have informed me, I would have helped.'",
-      "questionHi": "त्रुटि पहचानें: 'If you would have informed me, I would have helped.'",
+      "id": "eng_tense_004",
+      "ruleId": 22,
+      "topic": "Since / For",
+      "questionEn": "She ____ in Delhi since 2018.",
+      "questionHi": "She ____ in Delhi since 2018.",
       "optionsEn": [
-        "If you would have",
-        "informed me",
-        "I would have helped",
+        "is living",
+        "lives",
+        "has been living",
+        "was living"
+      ],
+      "optionsHi": [
+        "is living",
+        "lives",
+        "has been living",
+        "was living"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #22: 'Since / For + Time' ke saath Perfect / Perfect Continuous ('has been living') lagta hai, 'is living' galat hai."
+    },
+    {
+      "id": "eng_tense_005",
+      "ruleId": 22,
+      "topic": "Since / For",
+      "questionEn": "It ____ raining heavily for the last three hours.",
+      "questionHi": "It ____ raining heavily for the last three hours.",
+      "optionsEn": [
+        "is",
+        "was",
+        "has been",
+        "will be"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "has been",
+        "will be"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #22: 'for the last three hours' -> Present Perfect Continuous ('has been')."
+    },
+    {
+      "id": "eng_tense_006",
+      "ruleId": 22,
+      "topic": "Since vs For",
+      "questionEn": "He has been preparing for Banking exams ____ six months.",
+      "questionHi": "He has been preparing for Banking exams ____ six months.",
+      "optionsEn": [
+        "since",
+        "for",
+        "from",
+        "by"
+      ],
+      "optionsHi": [
+        "since",
+        "for",
+        "from",
+        "by"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #22: Period of time (six months, two hours) = FOR; Point of time (Monday, 2020, morning) = SINCE."
+    },
+    {
+      "id": "eng_tense_007",
+      "ruleId": 23,
+      "topic": "Past Perfect (Before/After)",
+      "questionEn": "The train ____ before we reached the station.",
+      "questionHi": "The train ____ before we reached the station.",
+      "optionsEn": [
+        "left",
+        "has left",
+        "had left",
+        "was leaving"
+      ],
+      "optionsHi": [
+        "left",
+        "has left",
+        "had left",
+        "was leaving"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #23: Past me do events ho to PEHLA action = Past Perfect ('had left'), DUSRA = Simple Past ('reached')."
+    },
+    {
+      "id": "eng_tense_008",
+      "ruleId": 23,
+      "topic": "Past Perfect (Before/After)",
+      "questionEn": "The patient ____ before the doctor arrived.",
+      "questionHi": "The patient ____ before the doctor arrived.",
+      "optionsEn": [
+        "died",
+        "had died",
+        "has died",
+        "dies"
+      ],
+      "optionsHi": [
+        "died",
+        "had died",
+        "has died",
+        "dies"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #23: Classic SSC formula: Had + V3 + BEFORE + V2."
+    },
+    {
+      "id": "eng_tense_009",
+      "ruleId": 23,
+      "topic": "Past Perfect (After)",
+      "questionEn": "She went to sleep after she ____ her homework.",
+      "questionHi": "She went to sleep after she ____ her homework.",
+      "optionsEn": [
+        "finished",
+        "has finished",
+        "had finished",
+        "finishes"
+      ],
+      "optionsHi": [
+        "finished",
+        "has finished",
+        "had finished",
+        "finishes"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #23: Formula: V2 + AFTER + Had + V3."
+    },
+    {
+      "id": "eng_tense_010",
+      "ruleId": 24,
+      "topic": "It is high time",
+      "questionEn": "It is high time we ____ preparing seriously for the exam.",
+      "questionHi": "It is high time we ____ preparing seriously for the exam.",
+      "optionsEn": [
+        "start",
+        "started",
+        "have started",
+        "will start"
+      ],
+      "optionsHi": [
+        "start",
+        "started",
+        "have started",
+        "will start"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #24: 'It is time / It is high time / It is about time + Subject' ke baad hamesha V2 ('started') aata hai!"
+    },
+    {
+      "id": "eng_tense_011",
+      "ruleId": 24,
+      "topic": "It is high time",
+      "questionEn": "Spot the error: 'It is high time (A) / that you go (B) / to bed now (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'It is high time (A) / that you go (B) / to bed now (C) / No error (D).'",
+      "optionsEn": [
+        "Part A",
+        "Part B (go -> went)",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "If you would have",
-        "informed me",
-        "I would have helped",
+        "भाग A",
+        "भाग B (go -> went)",
+        "भाग C",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #24: 'It is high time + Subject' + V2 -> 'went'."
+    },
+    {
+      "id": "eng_tense_012",
+      "ruleId": 25,
+      "topic": "Stative Verbs",
+      "questionEn": "I ____ a brand-new laptop right now.",
+      "questionHi": "I ____ a brand-new laptop right now.",
+      "optionsEn": [
+        "am owning",
+        "own",
+        "am having",
+        "having"
+      ],
+      "optionsHi": [
+        "am owning",
+        "own",
+        "am having",
+        "having"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #25: Stative verbs (own, know, believe, belong, resemble, love) ka Continuous (-ing) nahi banta -> 'own'."
+    },
+    {
+      "id": "eng_tense_013",
+      "ruleId": 25,
+      "topic": "Stative Verbs",
+      "questionEn": "She ____ her mother very closely.",
+      "questionHi": "She ____ her mother very closely.",
+      "optionsEn": [
+        "is resembling",
+        "resembles",
+        "has been resembling",
+        "was resembling"
+      ],
+      "optionsHi": [
+        "is resembling",
+        "resembles",
+        "has been resembling",
+        "was resembling"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #25: 'Resemble' stative verb hai (continuous nahi hota) aur iske baad 'with/to' bhi nahi lagta!"
+    },
+    {
+      "id": "eng_tense_014",
+      "ruleId": 25,
+      "topic": "Stative Verbs",
+      "questionEn": "Spot the error: 'I am knowing (A) / him for (B) / the last five years (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'I am knowing (A) / him for (B) / the last five years (C) / No error (D).'",
+      "optionsEn": [
+        "Part A (am knowing -> have known)",
+        "Part B",
+        "Part C",
+        "No error"
+      ],
+      "optionsHi": [
+        "भाग A (am knowing -> have known)",
+        "भाग B",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
       "correctIndex": 0,
-      "trick": "Rule 33: 'If' clause mein 'would have' kabhi nahi aata -> 'If you had informed me'."
+      "trick": "Rule #25 + #22: 'know' stative hai + 'for five years' hai -> 'have known'."
     },
     {
-      "id": "eng_tc_005",
-      "ruleId": 37,
-      "topic": "Rule 37: No sooner",
-      "questionEn": "Spot the error: 'No sooner had I reached the station when the train left.'",
-      "questionHi": "त्रुटि पहचानें: 'No sooner had I reached the station when the train left.'",
+      "id": "eng_tense_015",
+      "ruleId": 26,
+      "topic": "First Conditional",
+      "questionEn": "If it ____ tomorrow, we will cancel the picnic.",
+      "questionHi": "If it ____ tomorrow, we will cancel the picnic.",
       "optionsEn": [
-        "No sooner",
-        "had I reached",
-        "when the train left",
+        "will rain",
+        "rains",
+        "rained",
+        "had rained"
+      ],
+      "optionsHi": [
+        "will rain",
+        "rains",
+        "rained",
+        "had rained"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #26: Type 1 Conditional: If + Simple Present ('rains'), Subject + will + V1. ('If' clause me 'will' kabhi nahi aata!)"
+    },
+    {
+      "id": "eng_tense_016",
+      "ruleId": 26,
+      "topic": "First Conditional",
+      "questionEn": "Unless you ____ hard, you will not clear the Mains exam.",
+      "questionHi": "Unless you ____ hard, you will not clear the Mains exam.",
+      "optionsEn": [
+        "will work",
+        "do not work",
+        "work",
+        "worked"
+      ],
+      "optionsHi": [
+        "will work",
+        "do not work",
+        "work",
+        "worked"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #26: 'Unless' khud negative hai (do not galat) aur future me Simple Present ('work') leta hai."
+    },
+    {
+      "id": "eng_tense_017",
+      "ruleId": 26,
+      "topic": "First Conditional",
+      "questionEn": "Wait here until the manager ____ back.",
+      "questionHi": "Wait here until the manager ____ back.",
+      "optionsEn": [
+        "will come",
+        "comes",
+        "came",
+        "does not come"
+      ],
+      "optionsHi": [
+        "will come",
+        "comes",
+        "came",
+        "does not come"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #26: When/Until/Unless/As soon as/Before ke saath future sense me Simple Present ('comes') lagta hai."
+    },
+    {
+      "id": "eng_tense_018",
+      "ruleId": 27,
+      "topic": "Second Conditional (Imaginary)",
+      "questionEn": "If I ____ a bird, I would fly across the mountains.",
+      "questionHi": "If I ____ a bird, I would fly across the mountains.",
+      "optionsEn": [
+        "was",
+        "am",
+        "were",
+        "had been"
+      ],
+      "optionsHi": [
+        "was",
+        "am",
+        "were",
+        "had been"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #27: Unreal/Imaginary condition me har subject (I/he/she/it) ke saath 'were' lagta hai."
+    },
+    {
+      "id": "eng_tense_019",
+      "ruleId": 27,
+      "topic": "Second Conditional",
+      "questionEn": "If she ____ his phone number, she would call him immediately.",
+      "questionHi": "If she ____ his phone number, she would call him immediately.",
+      "optionsEn": [
+        "knows",
+        "knew",
+        "had known",
+        "will know"
+      ],
+      "optionsHi": [
+        "knows",
+        "knew",
+        "had known",
+        "will know"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #27: Type 2 Conditional: If + V2 ('knew'), Subject + would + V1 ('would call')."
+    },
+    {
+      "id": "eng_tense_020",
+      "ruleId": 27,
+      "topic": "As if / As though",
+      "questionEn": "He talks as if he ____ the CEO of the company.",
+      "questionHi": "He talks as if he ____ the CEO of the company.",
+      "optionsEn": [
+        "is",
+        "was",
+        "were",
+        "will be"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "were",
+        "will be"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #27: 'As if / As though / I wish' imaginary wish me hamesha 'were' lagta hai."
+    },
+    {
+      "id": "eng_tense_021",
+      "ruleId": 28,
+      "topic": "Third Conditional",
+      "questionEn": "If he had worked harder, he ____ the examination.",
+      "questionHi": "If he had worked harder, he ____ the examination.",
+      "optionsEn": [
+        "would pass",
+        "will pass",
+        "would have passed",
+        "passed"
+      ],
+      "optionsHi": [
+        "would pass",
+        "will pass",
+        "would have passed",
+        "passed"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #28: Golden Type 3 Formula: If + had + V3 -> would have + V3 ('would have passed')."
+    },
+    {
+      "id": "eng_tense_022",
+      "ruleId": 28,
+      "topic": "Third Conditional Inversion",
+      "questionEn": "____ informed me earlier, I would have helped you.",
+      "questionHi": "____ informed me earlier, I would have helped you.",
+      "optionsEn": [
+        "If you would have",
+        "Had you",
+        "Were you",
+        "Have you"
+      ],
+      "optionsHi": [
+        "If you would have",
+        "Had you",
+        "Were you",
+        "Have you"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #28 Inversion: 'If you had informed' = 'Had you informed' (SSC CGL Tier-2 favourite!)."
+    },
+    {
+      "id": "eng_tense_023",
+      "ruleId": 28,
+      "topic": "Third Conditional Error",
+      "questionEn": "Spot the error: 'If I would have known (A) / about your arrival (B) / I would have met you at the airport (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'If I would have known (A) / about your arrival (B) / I would have met you at the airport (C) / No error (D).'",
+      "optionsEn": [
+        "Part A (would have known -> had known)",
+        "Part B",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "No sooner",
-        "had I reached",
-        "when the train left",
+        "भाग A (would have known -> had known)",
+        "भाग B",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
-      "correctIndex": 2,
-      "trick": "Rule 37: Pair lock karo: No sooner... THAN (never 'when')."
+      "correctIndex": 0,
+      "trick": "Rule #28: 'If' clause me 'would have' KABHI nahi aata -> 'If I had known'."
     },
     {
-      "id": "eng_tc_006",
-      "ruleId": 38,
-      "topic": "Rule 38: Hardly...when",
-      "questionEn": "Spot the error: 'Hardly had he opened the book than the lights went out.'",
-      "questionHi": "त्रुटि पहचानें: 'Hardly had he opened the book than the lights went out.'",
-      "optionsEn": [
-        "Hardly had he",
-        "opened the book",
-        "than the lights",
-        "No error"
-      ],
-      "optionsHi": [
-        "Hardly had he",
-        "opened the book",
-        "than the lights",
-        "कोई त्रुटि नहीं"
-      ],
-      "correctIndex": 2,
-      "trick": "Rule 38: Hardly / Scarcely hamesha 'WHEN' leta hai ('than' nahi)."
-    },
-    {
-      "id": "eng_tc_007",
-      "ruleId": 36,
-      "topic": "Rule 36: Lest...should",
-      "questionEn": "Choose the correct word: 'Walk carefully lest you ___ fall.'",
-      "questionHi": "सही शब्द चुनें: 'Walk carefully lest you ___ fall.'",
-      "optionsEn": [
-        "will",
-        "may",
-        "should",
-        "should not"
-      ],
-      "optionsHi": [
-        "will",
-        "may",
-        "should",
-        "should not"
-      ],
-      "correctIndex": 2,
-      "trick": "Rule 36: 'Lest' ke saath hamesha 'should' (bina 'not' ke) aata hai."
-    },
-    {
-      "id": "eng_tc_008",
+      "id": "eng_tense_024",
       "ruleId": 29,
-      "topic": "Rule 29: Future Condition",
-      "questionEn": "Spot the error: 'If it will rain tomorrow, we will cancel the match.'",
-      "questionHi": "त्रुटि पहचानें: 'If it will rain tomorrow, we will cancel the match.'",
+      "topic": "By the time (Future Perfect)",
+      "questionEn": "By next December, she ____ her syllabus twice.",
+      "questionHi": "By next December, she ____ her syllabus twice.",
       "optionsEn": [
-        "If it will rain",
-        "tomorrow",
-        "we will cancel",
+        "completes",
+        "will complete",
+        "will have completed",
+        "completed"
+      ],
+      "optionsHi": [
+        "completes",
+        "will complete",
+        "will have completed",
+        "completed"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #29: 'By + future time' (By next month/2027) -> Future Perfect ('will have completed')."
+    },
+    {
+      "id": "eng_tense_025",
+      "ruleId": 29,
+      "topic": "By the time (Past Perfect)",
+      "questionEn": "By the time the firefighters arrived, the fire ____ the entire warehouse.",
+      "questionHi": "By the time the firefighters arrived, the fire ____ the entire warehouse.",
+      "optionsEn": [
+        "destroyed",
+        "has destroyed",
+        "had destroyed",
+        "was destroying"
+      ],
+      "optionsHi": [
+        "destroyed",
+        "has destroyed",
+        "had destroyed",
+        "was destroying"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #29: 'By the time + V2' -> Past Perfect ('had destroyed')."
+    },
+    {
+      "id": "eng_tense_026",
+      "ruleId": 30,
+      "topic": "Universal Truth / Sequence of Tenses",
+      "questionEn": "The teacher told us that the Earth ____ around the Sun.",
+      "questionHi": "The teacher told us that the Earth ____ around the Sun.",
+      "optionsEn": [
+        "revolved",
+        "revolves",
+        "had revolved",
+        "was revolving"
+      ],
+      "optionsHi": [
+        "revolved",
+        "revolves",
+        "had revolved",
+        "was revolving"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #30 Exception: Reporting verb past ('told') hone par bhi Universal Truth hamesha Simple Present ('revolves') me rehta hai!"
+    },
+    {
+      "id": "eng_tense_027",
+      "ruleId": 30,
+      "topic": "Sequence of Tenses",
+      "questionEn": "He said that he ____ finish the report the next day.",
+      "questionHi": "He said that he ____ finish the report the next day.",
+      "optionsEn": [
+        "will",
+        "would",
+        "shall",
+        "can"
+      ],
+      "optionsHi": [
+        "will",
+        "would",
+        "shall",
+        "can"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #30: Main clause Past ('said') -> subordinate clause bhi Past ('would')."
+    },
+    {
+      "id": "eng_tense_028",
+      "ruleId": 31,
+      "topic": "Present Perfect + Yet/Already/Just",
+      "questionEn": "She has not submitted the form ____.",
+      "questionHi": "She has not submitted the form ____.",
+      "optionsEn": [
+        "already",
+        "yet",
+        "ago",
+        "yesterday"
+      ],
+      "optionsHi": [
+        "already",
+        "yet",
+        "ago",
+        "yesterday"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #31: 'Yet' negative/interrogative Present Perfect ke end me aata hai."
+    },
+    {
+      "id": "eng_tense_029",
+      "ruleId": 31,
+      "topic": "Since + Simple Past",
+      "questionEn": "Ten years have passed since I ____ my hometown.",
+      "questionHi": "Ten years have passed since I ____ my hometown.",
+      "optionsEn": [
+        "have left",
+        "left",
+        "had left",
+        "leave"
+      ],
+      "optionsHi": [
+        "have left",
+        "left",
+        "had left",
+        "leave"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #31 Super Formula: Present Perfect + SINCE + Simple Past (V2 = 'left')!"
+    },
+    {
+      "id": "eng_tense_030",
+      "ruleId": 32,
+      "topic": "Hardly / Scarcely + Past Perfect",
+      "questionEn": "Hardly ____ the station when the train departed.",
+      "questionHi": "Hardly ____ the station when the train departed.",
+      "optionsEn": [
+        "I had reached",
+        "had I reached",
+        "did I reached",
+        "I reached"
+      ],
+      "optionsHi": [
+        "I had reached",
+        "had I reached",
+        "did I reached",
+        "I reached"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #32: Sentence 'Hardly/Scarcely/No sooner' se shuru ho to INVERSION lagta hai: 'had I reached' (aur 'did' ke saath V1 lagta hai)."
+    },
+    {
+      "id": "eng_tense_031",
+      "ruleId": 32,
+      "topic": "No sooner + Inversion",
+      "questionEn": "No sooner ____ the bell ring than the students rushed out.",
+      "questionHi": "No sooner ____ the bell ring than the students rushed out.",
+      "optionsEn": [
+        "had",
+        "did",
+        "was",
+        "has"
+      ],
+      "optionsHi": [
+        "had",
+        "did",
+        "was",
+        "has"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #32: Yahan 'ring' (V1) hai -> 'did' aayega! ('had' hota to 'rung' V3 aata)."
+    },
+    {
+      "id": "eng_tense_032",
+      "ruleId": 33,
+      "topic": "Used to vs Be used to",
+      "questionEn": "He is used to ____ early in the morning.",
+      "questionHi": "He is used to ____ early in the morning.",
+      "optionsEn": [
+        "wake up",
+        "waking up",
+        "woke up",
+        "woken up"
+      ],
+      "optionsHi": [
+        "wake up",
+        "waking up",
+        "woke up",
+        "woken up"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #33: 'Subject + used to + V1', par 'Subject + is/am/are/get + used to + V-ing' ('waking up')!"
+    },
+    {
+      "id": "eng_tense_033",
+      "ruleId": 33,
+      "topic": "Used to (Past Habit)",
+      "questionEn": "When I was a child, I ____ play cricket every evening.",
+      "questionHi": "When I was a child, I ____ play cricket every evening.",
+      "optionsEn": [
+        "use to",
+        "used to",
+        "am used to",
+        "was used to"
+      ],
+      "optionsHi": [
+        "use to",
+        "used to",
+        "am used to",
+        "was used to"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #33: Past discontinued habit -> 'used to + V1'."
+    },
+    {
+      "id": "eng_tense_034",
+      "ruleId": 34,
+      "topic": "While + Past Continuous",
+      "questionEn": "While I ____ TV, the power suddenly went out.",
+      "questionHi": "While I ____ TV, the power suddenly went out.",
+      "optionsEn": [
+        "watched",
+        "was watching",
+        "had watched",
+        "have watched"
+      ],
+      "optionsHi": [
+        "watched",
+        "was watching",
+        "had watched",
+        "have watched"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #34: Ongoing past action ('was watching') interrupted by short past action ('went out')."
+    },
+    {
+      "id": "eng_tense_035",
+      "ruleId": 34,
+      "topic": "Parallel Past Continuous",
+      "questionEn": "While the teacher was explaining the rule, the students ____ notes.",
+      "questionHi": "While the teacher was explaining the rule, the students ____ notes.",
+      "optionsEn": [
+        "took",
+        "were taking",
+        "had taken",
+        "take"
+      ],
+      "optionsHi": [
+        "took",
+        "were taking",
+        "had taken",
+        "take"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #34: Do simultaneous continuous actions -> dono Past Continuous ('were taking')."
+    },
+    {
+      "id": "eng_tense_036",
+      "ruleId": 35,
+      "topic": "Look forward to + V-ing",
+      "questionEn": "I look forward to ____ from you soon.",
+      "questionHi": "I look forward to ____ from you soon.",
+      "optionsEn": [
+        "hear",
+        "hearing",
+        "heard",
+        "have heard"
+      ],
+      "optionsHi": [
+        "hear",
+        "hearing",
+        "heard",
+        "have heard"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #35: Look forward to, with a view to, addicted to, accustomed to -> hamesha V-ing ('hearing')!"
+    },
+    {
+      "id": "eng_tense_037",
+      "ruleId": 35,
+      "topic": "With a view to + V-ing",
+      "questionEn": "She joined the coaching institute with a view to ____ SSC CGL.",
+      "questionHi": "She joined the coaching institute with a view to ____ SSC CGL.",
+      "optionsEn": [
+        "crack",
+        "cracking",
+        "cracked",
+        "cracks"
+      ],
+      "optionsHi": [
+        "crack",
+        "cracking",
+        "cracked",
+        "cracks"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #35: 'with a view to' + Gerund ('cracking')."
+    },
+    {
+      "id": "eng_tense_038",
+      "ruleId": 36,
+      "topic": "Had better + Bare Infinitive",
+      "questionEn": "You had better ____ a doctor before the fever worsens.",
+      "questionHi": "You had better ____ a doctor before the fever worsens.",
+      "optionsEn": [
+        "to consult",
+        "consult",
+        "consulted",
+        "consulting"
+      ],
+      "optionsHi": [
+        "to consult",
+        "consult",
+        "consulted",
+        "consulting"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #36: 'Had better / Would rather' ke baad hamesha Bare Infinitive (V1 without 'to' -> 'consult') lagta hai."
+    },
+    {
+      "id": "eng_tense_039",
+      "ruleId": 36,
+      "topic": "Would rather + Subject + V2",
+      "questionEn": "I would rather you ____ at home tonight.",
+      "questionHi": "I would rather you ____ at home tonight.",
+      "optionsEn": [
+        "stay",
+        "stayed",
+        "will stay",
+        "staying"
+      ],
+      "optionsHi": [
+        "stay",
+        "stayed",
+        "will stay",
+        "staying"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #36: 'Would rather + V1', par 'Would rather + Subject + V2' ('stayed')!"
+    },
+    {
+      "id": "eng_tense_040",
+      "ruleId": 37,
+      "topic": "Subjunctive Mood (Suggest/Insist)",
+      "questionEn": "The committee recommended that the report ____ published immediately.",
+      "questionHi": "The committee recommended that the report ____ published immediately.",
+      "optionsEn": [
+        "is",
+        "was",
+        "be",
+        "will be"
+      ],
+      "optionsHi": [
+        "is",
+        "was",
+        "be",
+        "will be"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #37: Suggest/Recommend/Insist/Demand + that + Subject + Base Verb ('be' / 'should be')."
+    },
+    {
+      "id": "eng_tense_041",
+      "ruleId": 37,
+      "topic": "Lest + should",
+      "questionEn": "Study regularly lest you ____ fail in the final exam.",
+      "questionHi": "Study regularly lest you ____ fail in the final exam.",
+      "optionsEn": [
+        "will",
+        "may",
+        "should",
+        "should not"
+      ],
+      "optionsHi": [
+        "will",
+        "may",
+        "should",
+        "should not"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #37: 'Lest' hamesha 'should' leta hai aur 'not' kabhi nahi lagta."
+    },
+    {
+      "id": "eng_tense_042",
+      "ruleId": 38,
+      "topic": "Causative Verbs (Make / Let / Have)",
+      "questionEn": "The teacher made the students ____ the entire essay again.",
+      "questionHi": "The teacher made the students ____ the entire essay again.",
+      "optionsEn": [
+        "to write",
+        "write",
+        "wrote",
+        "writing"
+      ],
+      "optionsHi": [
+        "to write",
+        "write",
+        "wrote",
+        "writing"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #38: Active voice me 'make / let' ke baad Bare Infinitive ('write'), Passive me 'made to write'."
+    },
+    {
+      "id": "eng_tense_043",
+      "ruleId": 38,
+      "topic": "Causative Verb (Get/Have something done)",
+      "questionEn": "I need to get my laptop ____ before the online test.",
+      "questionHi": "I need to get my laptop ____ before the online test.",
+      "optionsEn": [
+        "repair",
+        "repairing",
+        "repaired",
+        "to repair"
+      ],
+      "optionsHi": [
+        "repair",
+        "repairing",
+        "repaired",
+        "to repair"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #38: Get / Have + Object + V3 ('repaired') jab kaam kisi aur se karwaya jaye."
+    },
+    {
+      "id": "eng_tense_044",
+      "ruleId": 21,
+      "topic": "Did + V1 Trap",
+      "questionEn": "Spot the error: 'She did not went (A) / to the office (B) / yesterday (C) / No error (D).'",
+      "questionHi": "त्रुटि पहचानें: 'She did not went (A) / to the office (B) / yesterday (C) / No error (D).'",
+      "optionsEn": [
+        "Part A (went -> go)",
+        "Part B",
+        "Part C",
         "No error"
       ],
       "optionsHi": [
-        "If it will rain",
-        "tomorrow",
-        "we will cancel",
+        "भाग A (went -> go)",
+        "भाग B",
+        "भाग C",
         "कोई त्रुटि नहीं"
       ],
       "correctIndex": 0,
-      "trick": "Rule 29: If-clause mein 'will' nahi lagta -> 'If it rains tomorrow'."
+      "trick": "Rule #21: 'Did' ke baad hamesha Verb ki FIRST form (V1 = 'go') aati hai."
+    },
+    {
+      "id": "eng_tense_045",
+      "ruleId": 26,
+      "topic": "Zero Conditional",
+      "questionEn": "If you heat ice, it ____ into water.",
+      "questionHi": "If you heat ice, it ____ into water.",
+      "optionsEn": [
+        "will melt",
+        "melts",
+        "melted",
+        "would melt"
+      ],
+      "optionsHi": [
+        "will melt",
+        "melts",
+        "melted",
+        "would melt"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #26: Scientific fact (Zero Conditional): If + Simple Present, Simple Present ('melts')."
+    },
+    {
+      "id": "eng_tense_046",
+      "ruleId": 22,
+      "topic": "This is the first time",
+      "questionEn": "This is the first time I ____ such a tough puzzle.",
+      "questionHi": "This is the first time I ____ such a tough puzzle.",
+      "optionsEn": [
+        "saw",
+        "see",
+        "have seen",
+        "had seen"
+      ],
+      "optionsHi": [
+        "saw",
+        "see",
+        "have seen",
+        "had seen"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #31: 'This is the first/second/best time' + Present Perfect ('have seen')."
+    },
+    {
+      "id": "eng_tense_047",
+      "ruleId": 23,
+      "topic": "Past Perfect vs Simple Past",
+      "questionEn": "She realized that she ____ her wallet at home.",
+      "questionHi": "She realized that she ____ her wallet at home.",
+      "optionsEn": [
+        "forgot",
+        "has forgotten",
+        "had forgotten",
+        "forgets"
+      ],
+      "optionsHi": [
+        "forgot",
+        "has forgotten",
+        "had forgotten",
+        "forgets"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #23: Wallet pehle bhooli thi -> Past Perfect ('had forgotten')."
+    },
+    {
+      "id": "eng_tense_048",
+      "ruleId": 27,
+      "topic": "I wish + Past Tense",
+      "questionEn": "I wish I ____ more time to revise Static GK.",
+      "questionHi": "I wish I ____ more time to revise Static GK.",
+      "optionsEn": [
+        "have",
+        "had",
+        "will have",
+        "am having"
+      ],
+      "optionsHi": [
+        "have",
+        "had",
+        "will have",
+        "am having"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #27: Present unreal wish -> 'I wish + V2' ('had')."
+    },
+    {
+      "id": "eng_tense_049",
+      "ruleId": 28,
+      "topic": "Mixed / Type 3",
+      "questionEn": "If they had left on time, they ____ missed the flight.",
+      "questionHi": "If they had left on time, they ____ missed the flight.",
+      "optionsEn": [
+        "would not",
+        "will not have",
+        "would not have",
+        "had not"
+      ],
+      "optionsHi": [
+        "would not",
+        "will not have",
+        "would not have",
+        "had not"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule #28: If + had + V3 -> would not have + V3 ('would not have missed')."
+    },
+    {
+      "id": "eng_tense_050",
+      "ruleId": 38,
+      "topic": "Passive of Make",
+      "questionEn": "The witness was made ____ the truth in court.",
+      "questionHi": "The witness was made ____ the truth in court.",
+      "optionsEn": [
+        "speak",
+        "to speak",
+        "speaking",
+        "spoke"
+      ],
+      "optionsHi": [
+        "speak",
+        "to speak",
+        "speaking",
+        "spoke"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule #38 Trap: Active = 'made him speak'; Passive = 'was made TO speak'!"
     }
   ]
 }

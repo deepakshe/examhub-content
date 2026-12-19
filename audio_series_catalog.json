@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -95,6 +95,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack5.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 SSC & Banking vocab words from Abstain to Judicious with instant Hinglish desi tricks."
+        },
+        {
+          "id": "vocab_pack_6",
+          "packNumber": 6,
+          "title": "Pack 6: Magnanimous to Zealous (15 New Words + Desi Tricks)",
+          "durationSec": 175.2,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack6.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 SSC & Banking vocab words from Magnanimous to Zealous with memorable Hinglish tricks."
         }
       ]
     },
@@ -134,6 +144,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_science_pack1.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Vitamins A-K & deficiency diseases, Washing/Baking Soda/POP/Aqua Regia formulas, and Physics SI Units."
+        },
+        {
+          "id": "gs_geography_pack_1",
+          "packNumber": 4,
+          "title": "Pack 4: Indian Geography (Tropic of Cancer, Peaks, Passes & Soils)",
+          "durationSec": 153.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_geography_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Tropic of Cancer 8 states, IST 5 states, K2/Kanchenjunga/Anamudi/Guru Shikhar, Himalayan Passes & 4 major Soils."
         }
       ]
     },
@@ -173,6 +193,55 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack3.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 repeated SSC CGL/CHSL & Banking idioms with Hindi meaning and quick recall."
+        },
+        {
+          "id": "idioms_pack_4",
+          "packNumber": 4,
+          "title": "Pack 4: At the Eleventh Hour to Under the Weather (15 Idioms)",
+          "durationSec": 105.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 repeated SSC/Banking idioms with Hindi meanings and instant exam recall."
+        }
+      ]
+    },
+    {
+      "id": "series_english_grammar",
+      "title": "Grammar & OWS Audio",
+      "subtitle": "120 Golden Rules, Fixed Prepositions & One-Word Substitutions",
+      "category": "English",
+      "accentHex": "#2563EB",
+      "episodes": [
+        {
+          "id": "eng_grammar_pack_1",
+          "packNumber": 1,
+          "title": "Pack 1: Top 10 Subject-Verb Agreement & Conditional Rules",
+          "durationSec": 157.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_grammar_rules_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Each/Every, Along with, Neither-Nor, A/The number of, One of the, Imaginary Were & Type 3 Conditionals."
+        },
+        {
+          "id": "eng_grammar_pack_2",
+          "packNumber": 2,
+          "title": "Pack 2: 15 Guaranteed Fixed Prepositions & Conjunction Pairs",
+          "durationSec": 135.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_grammar_rules_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Hardly-When, No Sooner-Than, Lest-Should, Senior-To, Cope with, Comprise trap, Abide by & Agree with/to."
+        },
+        {
+          "id": "eng_ows_pack_1",
+          "packNumber": 3,
+          "title": "Pack 3: Top 15 Most Repeated One-Word Substitutions",
+          "durationSec": 111.2,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ambidextrous, Altruist, Atheist/Agnostic, Bibliophile, Calligraphy, Infallible, Incorrigible, Panacea & more."
         }
       ]
     },
