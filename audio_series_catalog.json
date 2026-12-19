@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -105,13 +105,23 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack6.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 SSC & Banking vocab words from Magnanimous to Zealous with memorable Hinglish tricks."
+        },
+        {
+          "id": "vocab_pack_7",
+          "packNumber": 7,
+          "title": "Pack 7: Abate to Venerate (15 New Words + Desi Tricks)",
+          "durationSec": 173.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack7.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 SSC & Banking vocab words from Abate to Venerate with instant Hinglish desi tricks."
         }
       ]
     },
     {
       "id": "series_gs_audio",
       "title": "GS Master Audio",
-      "subtitle": "Polity, Modern History & General Science Rapid Revision",
+      "subtitle": "Polity, History, Science, Geography & Economics Rapid Revision",
       "category": "GS",
       "accentHex": "#DC2626",
       "episodes": [
@@ -154,6 +164,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_geography_pack1.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Tropic of Cancer 8 states, IST 5 states, K2/Kanchenjunga/Anamudi/Guru Shikhar, Himalayan Passes & 4 major Soils."
+        },
+        {
+          "id": "gs_economics_pack_1",
+          "packNumber": 5,
+          "title": "Pack 5: Economics & RBI Banking (Repo, CRR/SLR, FYPs, GDP & GST)",
+          "durationSec": 157.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_economics_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "RBI Repo/Reverse Repo/CRR/SLR/MSF, 1st/2nd/5th/12th Five-Year Plans, GDP vs GNP & Direct/Indirect Taxes."
+        },
+        {
+          "id": "gs_ancient_medieval_pack_1",
+          "packNumber": 6,
+          "title": "Pack 6: Ancient & Medieval History (IVC, Buddhism, Sultanate & Mughals)",
+          "durationSec": 156.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_ancient_medieval_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Harappa/Mohenjodaro/Lothal, 4 Buddhist Councils trick, 5 Delhi Sultanate Dynasties & Panipat/Khanwa/Haldighati."
         }
       ]
     },
@@ -203,6 +233,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack4.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 repeated SSC/Banking idioms with Hindi meanings and instant exam recall."
+        },
+        {
+          "id": "idioms_pack_5",
+          "packNumber": 5,
+          "title": "Pack 5: A Piece of Cake to Through Thick and Thin (15 Idioms)",
+          "durationSec": 92.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack5.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 repeated SSC/Banking idioms including Dark Horse, Red Letter Day, Gift of the Gab & Lion's Share."
         }
       ]
     },
@@ -242,6 +282,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_pack1.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Ambidextrous, Altruist, Atheist/Agnostic, Bibliophile, Calligraphy, Infallible, Incorrigible, Panacea & more."
+        },
+        {
+          "id": "eng_ows_pack_2",
+          "packNumber": 4,
+          "title": "Pack 4: Top 15 One-Word Substitutions (Phobias, Cides & Cracies)",
+          "durationSec": 100.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Acro/Claustro/Hydro/Xenophobia, Patri/Matri/Fratri/Regi/Uxoricide, Pluto/Theo/Bureaucracy & Anarchy."
         }
       ]
     },
@@ -301,6 +351,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack5.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Geneva/Vienna/Paris/NYC HQ tricks, 10 most repeated Books & Authors, and 8 guaranteed National Days."
+        },
+        {
+          "id": "gk_pack_6",
+          "packNumber": 6,
+          "title": "Pack 6: Sports Trophies, Bharat Ratna & Indian Nobel Laureates",
+          "durationSec": 136.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack6.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Cricket/Football/Hockey/Badminton/Tennis/Golf cups, Bharat Ratna milestones & all Indian Nobel Prize winners."
         }
       ]
     },

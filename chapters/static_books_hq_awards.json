@@ -1,0 +1,2109 @@
+{
+  "id": "static_books_hq_awards",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "Books & Authors, Intl HQs, Awards, Days & Sports (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
+  "questions": [
+    {
+      "id": "sgk_bha_001",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the United Nations Organization (UNO) located?",
+      "questionHi": "संयुक्त राष्ट्र संघ (UNO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Geneva",
+        "New York (USA)",
+        "Vienna",
+        "Paris"
+      ],
+      "optionsHi": [
+        "जिनेवा",
+        "न्यूयॉर्क (अमेरिका)",
+        "वियना",
+        "पेरिस"
+      ],
+      "correctIndex": 1,
+      "trick": "UNO established: 24 Oct 1945 (UN Day); HQ: New York; 6 principal organs (ICJ ka HQ The Hague, Netherlands me hai!)."
+    },
+    {
+      "id": "sgk_bha_002",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the International Court of Justice (ICJ) located?",
+      "questionHi": "अंतर्राष्ट्रीय न्यायालय (ICJ) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New York",
+        "The Hague (Netherlands)",
+        "Geneva",
+        "London"
+      ],
+      "optionsHi": [
+        "न्यूयॉर्क",
+        "द हेग (नीदरलैंड)",
+        "जिनेवा",
+        "लंदन"
+      ],
+      "correctIndex": 1,
+      "trick": "UN ke 6 organs me se sirf ICJ New York se bahar hai — Peace Palace, The Hague (15 judges, 9-year term)."
+    },
+    {
+      "id": "sgk_bha_003",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the World Health Organization (WHO) located?",
+      "questionHi": "विश्व स्वास्थ्य संगठन (WHO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Rome",
+        "Geneva (Switzerland)",
+        "Paris",
+        "Washington D.C."
+      ],
+      "optionsHi": [
+        "रोम",
+        "जिनेवा (स्विट्ज़रलैंड)",
+        "पेरिस",
+        "वॉशिंगटन डी.सी."
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 'World ___ Organization' (WHO, WTO, WMO, WIPO) + ILO + Red Cross = Geneva! WHO est: 7 April 1948 (World Health Day)."
+    },
+    {
+      "id": "sgk_bha_004",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of UNESCO located?",
+      "questionHi": "यूनेस्को (UNESCO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New York",
+        "Paris (France)",
+        "Geneva",
+        "Rome"
+      ],
+      "optionsHi": [
+        "न्यूयॉर्क",
+        "पेरिस (फ्रांस)",
+        "जिनेवा",
+        "रोम"
+      ],
+      "correctIndex": 1,
+      "trick": "Paris = UNESCO, OECD, FATF, International Energy Agency (IEA)."
+    },
+    {
+      "id": "sgk_bha_005",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of UNICEF located?",
+      "questionHi": "यूनिसेफ (UNICEF) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Paris",
+        "New York (USA)",
+        "Geneva",
+        "Vienna"
+      ],
+      "optionsHi": [
+        "पेरिस",
+        "न्यूयॉर्क (अमेरिका)",
+        "जिनेवा",
+        "वियना"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: UNICEF = New York; UNESCO = Paris! Dono me confuse mat hona."
+    },
+    {
+      "id": "sgk_bha_006",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the World Bank and International Monetary Fund (IMF) located?",
+      "questionHi": "विश्व बैंक (World Bank) और अंतर्राष्ट्रीय मुद्रा कोष (IMF) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New York",
+        "Washington D.C. (USA)",
+        "Geneva",
+        "London"
+      ],
+      "optionsHi": [
+        "न्यूयॉर्क",
+        "वॉशिंगटन डी.सी. (अमेरिका)",
+        "जिनेवा",
+        "लंदन"
+      ],
+      "correctIndex": 1,
+      "trick": "Bretton Woods Twins (1944): World Bank & IMF -> dono ka HQ Washington D.C. me hai."
+    },
+    {
+      "id": "sgk_bha_007",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of OPEC and IAEA located?",
+      "questionHi": "ओपेक (OPEC) और अंतर्राष्ट्रीय परमाणु ऊर्जा एजेंसी (IAEA) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Geneva",
+        "Vienna (Austria)",
+        "Riyadh",
+        "Brussels"
+      ],
+      "optionsHi": [
+        "जिनेवा",
+        "वियना (ऑस्ट्रिया)",
+        "रियाद",
+        "ब्रुसेल्स"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Atomic (IAEA) + Petroleum (OPEC) + Industrial (UNIDO) = Vienna, Austria!"
+    },
+    {
+      "id": "sgk_bha_008",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the Food and Agriculture Organization (FAO) and World Food Programme (WFP)?",
+      "questionHi": "खाद्य एवं कृषि संगठन (FAO) और विश्व खाद्य कार्यक्रम (WFP) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Paris",
+        "Rome (Italy)",
+        "Geneva",
+        "Nairobi"
+      ],
+      "optionsHi": [
+        "पेरिस",
+        "रोम (इटली)",
+        "जिनेवा",
+        "नैरोबी"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Khane-peene (Food/Agriculture) wale organizations (FAO, WFP, IFAD) = Rome, Italy!"
+    },
+    {
+      "id": "sgk_bha_009",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the United Nations Environment Programme (UNEP)?",
+      "questionHi": "संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Geneva",
+        "Nairobi (Kenya)",
+        "New York",
+        "Bonn"
+      ],
+      "optionsHi": [
+        "जिनेवा",
+        "नैरोबी (केन्या)",
+        "न्यूयॉर्क",
+        "बॉन"
+      ],
+      "correctIndex": 1,
+      "trick": "UNEP (est: 5 June 1972 -> World Environment Day) ka HQ Nairobi, Kenya me hai."
+    },
+    {
+      "id": "sgk_bha_010",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the Asian Development Bank (ADB) located?",
+      "questionHi": "एशियाई विकास बैंक (ADB) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Beijing",
+        "Manila (Philippines)",
+        "Tokyo",
+        "Singapore"
+      ],
+      "optionsHi": [
+        "बीजिंग",
+        "मनीला (फिलीपींस)",
+        "टोक्यो",
+        "सिंगापुर"
+      ],
+      "correctIndex": 1,
+      "trick": "ADB = Mandaluyong, Manila (1966); AIIB = Beijing; NDB (BRICS Bank) = Shanghai!"
+    },
+    {
+      "id": "sgk_bha_011",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of SAARC located?",
+      "questionHi": "दक्षेस (SAARC) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Dhaka",
+        "Kathmandu (Nepal)",
+        "New Delhi",
+        "Colombo"
+      ],
+      "optionsHi": [
+        "ढाका",
+        "काठमांडू (नेपाल)",
+        "नई दिल्ली",
+        "कोलंबो"
+      ],
+      "correctIndex": 1,
+      "trick": "SAARC (1985, 8 members: MBBS PAIN — Maldives, Bhutan, Bangladesh, Sri Lanka, Pak, Afghan, India, Nepal) -> HQ: Kathmandu."
+    },
+    {
+      "id": "sgk_bha_012",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of ASEAN located?",
+      "questionHi": "आसियान (ASEAN) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Bangkok",
+        "Jakarta (Indonesia)",
+        "Singapore",
+        "Kuala Lumpur"
+      ],
+      "optionsHi": [
+        "बैंकॉक",
+        "जकार्ता (इंडोनेशिया)",
+        "सिंगापुर",
+        "कुआलालंपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "ASEAN (1967, Bangkok Declaration) -> HQ: Jakarta, Indonesia (India member NAHI hai!)."
+    },
+    {
+      "id": "sgk_bha_013",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the International Solar Alliance (ISA) located?",
+      "questionHi": "अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New Delhi",
+        "Gurugram (Haryana, India)",
+        "Paris",
+        "Abu Dhabi"
+      ],
+      "optionsHi": [
+        "नई दिल्ली",
+        "गुरुग्राम (हरियाणा, भारत)",
+        "पेरिस",
+        "अबू धाबी"
+      ],
+      "correctIndex": 1,
+      "trick": "India-France initiative (2015) — ekmatra major treaty-based international org jiska HQ India (Gurugram) me hai."
+    },
+    {
+      "id": "sgk_bha_014",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of NATO and the European Union (EU) located?",
+      "questionHi": "नाटो (NATO) और यूरोपीय संघ (EU) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "London",
+        "Brussels (Belgium)",
+        "Berlin",
+        "Geneva"
+      ],
+      "optionsHi": [
+        "लंदन",
+        "ब्रुसेल्स (बेल्जियम)",
+        "बर्लिन",
+        "जिनेवा"
+      ],
+      "correctIndex": 1,
+      "trick": "NATO (1949) & EU -> Brussels, Belgium."
+    },
+    {
+      "id": "sgk_bha_015",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the International Cricket Council (ICC) located?",
+      "questionHi": "अंतर्राष्ट्रीय क्रिकेट परिषद (ICC) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "London",
+        "Dubai (UAE)",
+        "Mumbai",
+        "Melbourne"
+      ],
+      "optionsHi": [
+        "लंदन",
+        "दुबई (यूएई)",
+        "मुंबई",
+        "मेलबर्न"
+      ],
+      "correctIndex": 1,
+      "trick": "ICC (1909) -> Dubai, UAE (2005 se pehle Lord's London me tha)."
+    },
+    {
+      "id": "sgk_bha_016",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of FIFA located?",
+      "questionHi": "फीफा (FIFA) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Paris",
+        "Zurich (Switzerland)",
+        "Lausanne",
+        "London"
+      ],
+      "optionsHi": [
+        "पेरिस",
+        "ज्यूरिख (स्विट्ज़रलैंड)",
+        "लॉज़ेन",
+        "लंदन"
+      ],
+      "correctIndex": 1,
+      "trick": "FIFA = Zurich; International Olympic Committee (IOC) & FIH (Hockey) = Lausanne, Switzerland!"
+    },
+    {
+      "id": "sgk_bha_017",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the International Olympic Committee (IOC) located?",
+      "questionHi": "अंतर्राष्ट्रीय ओलंपिक समिति (IOC) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Athens",
+        "Lausanne (Switzerland)",
+        "Paris",
+        "Geneva"
+      ],
+      "optionsHi": [
+        "एथेंस",
+        "लॉज़ेन (स्विट्ज़रलैंड)",
+        "पेरिस",
+        "जिनेवा"
+      ],
+      "correctIndex": 1,
+      "trick": "IOC (est: 23 June 1894 -> Olympic Day) -> Lausanne, Switzerland."
+    },
+    {
+      "id": "sgk_bha_018",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the World Trade Organization (WTO) located?",
+      "questionHi": "विश्व व्यापार संगठन (WTO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New York",
+        "Geneva (Switzerland)",
+        "Washington D.C.",
+        "Brussels"
+      ],
+      "optionsHi": [
+        "न्यूयॉर्क",
+        "जिनेवा (स्विट्ज़रलैंड)",
+        "वॉशिंगटन डी.सी.",
+        "ब्रुसेल्स"
+      ],
+      "correctIndex": 1,
+      "trick": "WTO (1 Jan 1995, Marrakesh Agreement, replaced GATT) -> HQ: Geneva."
+    },
+    {
+      "id": "sgk_bha_019",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the International Labour Organization (ILO) located?",
+      "questionHi": "अंतर्राष्ट्रीय श्रम संगठन (ILO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Paris",
+        "Geneva (Switzerland)",
+        "Vienna",
+        "London"
+      ],
+      "optionsHi": [
+        "पेरिस",
+        "जिनेवा (स्विट्ज़रलैंड)",
+        "वियना",
+        "लंदन"
+      ],
+      "correctIndex": 1,
+      "trick": "ILO (1919, Nobel Peace Prize 1969) -> HQ: Geneva."
+    },
+    {
+      "id": "sgk_bha_020",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of the Bank for International Settlements (BIS) located?",
+      "questionHi": "बैंक फॉर इंटरनेशनल सेटलमेंट्स (BIS) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Zurich",
+        "Basel (Switzerland)",
+        "Geneva",
+        "Frankfurt"
+      ],
+      "optionsHi": [
+        "ज्यूरिख",
+        "बासेल (स्विट्ज़रलैंड)",
+        "जिनेवा",
+        "फ्रैंकफर्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "BIS (1930) = Central Bank of Central Banks -> HQ: Basel (yahin se Basel I/II/III Banking norms aaye!)."
+    },
+    {
+      "id": "sgk_bha_021",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of ISRO (Indian Space Research Organisation) located?",
+      "questionHi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Sriharikota",
+        "Bengaluru (Karnataka)",
+        "Thiruvananthapuram",
+        "Hyderabad"
+      ],
+      "optionsHi": [
+        "श्रीहरिकोटा",
+        "बेंगलुरु (कर्नाटक)",
+        "तिरुवनंतपुरम",
+        "हैदराबाद"
+      ],
+      "correctIndex": 1,
+      "trick": "ISRO (15 Aug 1969, Vikram Sarabhai) -> HQ: Bengaluru; Launch pad = Satish Dhawan Space Centre, Sriharikota (AP)."
+    },
+    {
+      "id": "sgk_bha_022",
+      "ruleId": 0,
+      "topic": "Intl HQs",
+      "questionEn": "Where is the headquarters of DRDO (Defence Research and Development Organisation) located?",
+      "questionHi": "रक्षा अनुसंधान एवं विकास संगठन (DRDO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Bengaluru",
+        "New Delhi",
+        "Hyderabad",
+        "Pune"
+      ],
+      "optionsHi": [
+        "बेंगलुरु",
+        "नई दिल्ली",
+        "हैदराबाद",
+        "पुणे"
+      ],
+      "correctIndex": 1,
+      "trick": "DRDO (1 Jan 1958) -> HQ: DRDO Bhawan, New Delhi."
+    },
+    {
+      "id": "sgk_bha_023",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the ancient political treatise 'Arthashastra'?",
+      "questionHi": "प्राचीन राजनीतिक ग्रंथ 'अर्थशास्त्र' किसने लिखा था?",
+      "optionsEn": [
+        "Megasthenes",
+        "Kautilya (Chanakya / Vishnugupta)",
+        "Kalidasa",
+        "Banabhatta"
+      ],
+      "optionsHi": [
+        "मेगस्थनीज़",
+        "कौटिल्य (चाणक्य / विष्णुगुप्त)",
+        "कालिदास",
+        "बाणभट्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "Arthashastra (Sanskrit) = Statecraft & Economics par book, Chandragupta Maurya ke mentor Chanakya ne likhi."
+    },
+    {
+      "id": "sgk_bha_024",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Indica', describing the Mauryan Empire?",
+      "questionHi": "मौर्य साम्राज्य का वर्णन करने वाली पुस्तक 'इंडिका' किसने लिखी थी?",
+      "optionsEn": [
+        "Fa-Hien",
+        "Megasthenes",
+        "Hiuen Tsang",
+        "Al-Biruni"
+      ],
+      "optionsHi": [
+        "फाह्यान",
+        "मेगस्थनीज़",
+        "ह्वेनसांग",
+        "अल-बिरूनी"
+      ],
+      "correctIndex": 1,
+      "trick": "Megasthenes = Seleucus Nicator ka ambassador Chandragupta Maurya ke court me."
+    },
+    {
+      "id": "sgk_bha_025",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who is the author of 'Rajatarangini', the chronicle of the kings of Kashmir?",
+      "questionHi": "कश्मीर के राजाओं का इतिहास बताने वाली पुस्तक 'राजतरंगिणी' के लेखक कौन हैं?",
+      "optionsEn": [
+        "Bilhana",
+        "Kalhana",
+        "Banabhatta",
+        "Somadeva"
+      ],
+      "optionsHi": [
+        "बिल्हण",
+        "कल्हण",
+        "बाणभट्ट",
+        "सोमदेव"
+      ],
+      "correctIndex": 1,
+      "trick": "Kalhana (12th century, Sanskrit) = Rajatarangini (History of Kashmir)."
+    },
+    {
+      "id": "sgk_bha_026",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Ashtadhyayi', the foundational text of Sanskrit grammar?",
+      "questionHi": "संस्कृत व्याकरण का आधारभूत ग्रंथ 'अष्टाध्यायी' किसने लिखा था?",
+      "optionsEn": [
+        "Patanjali",
+        "Panini",
+        "Kalidasa",
+        "Valmiki"
+      ],
+      "optionsHi": [
+        "पतंजलि",
+        "पाणिनि",
+        "कालिदास",
+        "वाल्मीकि"
+      ],
+      "correctIndex": 1,
+      "trick": "Panini = Ashtadhyayi; Patanjali = Mahabhashya & Yoga Sutras."
+    },
+    {
+      "id": "sgk_bha_027",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Harshacharita' and 'Kadambari'?",
+      "questionHi": "'हर्षचरित' और 'कादंबरी' की रचना किसने की थी?",
+      "optionsEn": [
+        "Harshavardhana",
+        "Banabhatta",
+        "Kalidasa",
+        "Bhasa"
+      ],
+      "optionsHi": [
+        "हर्षवर्धन",
+        "बाणभट्ट",
+        "कालिदास",
+        "भास"
+      ],
+      "correctIndex": 1,
+      "trick": "Banabhatta (Harshavardhana ka court poet) ne Harshacharita & Kadambari likhi; khud Harshavardhana ne Ratnavali, Nagananda, Priyadarshika likhi."
+    },
+    {
+      "id": "sgk_bha_028",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Abhijnanashakuntalam', 'Meghaduta', and 'Raghuvamsha'?",
+      "questionHi": "'अभिज्ञान शाकुंतलम', 'मेघदूत' और 'रघुवंशम' के रचयिता कौन हैं?",
+      "optionsEn": [
+        "Tulsidas",
+        "Kalidasa",
+        "Vishakhadatta",
+        "Shudraka"
+      ],
+      "optionsHi": [
+        "तुलसीदास",
+        "कालिदास",
+        "विशाखदत्त",
+        "शूद्रक"
+      ],
+      "correctIndex": 1,
+      "trick": "Kalidasa = Shakespeare of India (Chandragupta II Vikramaditya ke Navratna)."
+    },
+    {
+      "id": "sgk_bha_029",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the Sanskrit play 'Mudrarakshasa'?",
+      "questionHi": "संस्कृत नाटक 'मुद्राराक्षस' किसने लिखा था?",
+      "optionsEn": [
+        "Shudraka",
+        "Vishakhadatta",
+        "Bharavi",
+        "Dandin"
+      ],
+      "optionsHi": [
+        "शूद्रक",
+        "विशाखदत्त",
+        "भारवि",
+        "दंडी"
+      ],
+      "correctIndex": 1,
+      "trick": "Vishakhadatta = Mudrarakshasa (Chandragupta Maurya ka rise); Shudraka = Mrichchhakatika."
+    },
+    {
+      "id": "sgk_bha_030",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Panchatantra'?",
+      "questionHi": "'पंचतंत्र' की रचना किसने की थी?",
+      "optionsEn": [
+        "Narayana Pandit",
+        "Vishnu Sharma",
+        "Kalidasa",
+        "Ved Vyasa"
+      ],
+      "optionsHi": [
+        "नारायण पंडित",
+        "विष्णु शर्मा",
+        "कालिदास",
+        "वेद व्यास"
+      ],
+      "correctIndex": 1,
+      "trick": "Vishnu Sharma = Panchatantra; Narayana Pandit = Hitopadesha."
+    },
+    {
+      "id": "sgk_bha_031",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Kitab-ul-Hind' (Tahqiq-i-Hind)?",
+      "questionHi": "'किताब-उल-हिंद' (तहकीक-ए-हिंद) किसने लिखी थी?",
+      "optionsEn": [
+        "Ibn Battuta",
+        "Al-Biruni",
+        "Amir Khusrau",
+        "Abul Fazl"
+      ],
+      "optionsHi": [
+        "इब्न बतूता",
+        "अल-बिरूनी",
+        "अमीर खुसरो",
+        "अबुल फज़ल"
+      ],
+      "correctIndex": 1,
+      "trick": "Al-Biruni (Mahmud Ghazni ke saath aaya) = Kitab-ul-Hind; Ibn Battuta (Morocco, MBT ke time) = Rihla."
+    },
+    {
+      "id": "sgk_bha_032",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Akbarnama' and 'Ain-i-Akbari'?",
+      "questionHi": "'अकबरनामा' और 'आइन-ए-अकबरी' किसने लिखी थी?",
+      "optionsEn": [
+        "Faizi",
+        "Abul Fazl",
+        "Badauni",
+        "Gulbadan Begum"
+      ],
+      "optionsHi": [
+        "फैज़ी",
+        "अबुल फज़ल",
+        "बदायूँनी",
+        "गुलबदन बेगम"
+      ],
+      "correctIndex": 1,
+      "trick": "Abul Fazl = Akbarnama / Ain-i-Akbari; Gulbadan Begum = Humayun-nama; Babur = Tuzuk-i-Baburi (Turkish me!)."
+    },
+    {
+      "id": "sgk_bha_033",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Anandamath', from which India's National Song 'Vande Mataram' is taken?",
+      "questionHi": "'आनंदमठ' किसने लिखा था, जिससे भारत का राष्ट्रीय गीत 'वंदे मातरम' लिया गया है?",
+      "optionsEn": [
+        "Rabindranath Tagore",
+        "Bankim Chandra Chatterjee",
+        "Sarat Chandra",
+        "Aurobindo Ghosh"
+      ],
+      "optionsHi": [
+        "रवींद्रनाथ टैगोर",
+        "बंकिम चंद्र चटर्जी",
+        "शरत चंद्र",
+        "अरबिंदो घोष"
+      ],
+      "correctIndex": 1,
+      "trick": "Bankim Chandra Chatterjee (1882, Sanyasi Rebellion par based)."
+    },
+    {
+      "id": "sgk_bha_034",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Discovery of India' and 'Glimpses of World History'?",
+      "questionHi": "'द डिस्कवरी ऑफ इंडिया' और 'ग्लिम्प्सेस ऑफ वर्ल्ड हिस्ट्री' किसने लिखी?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Sardar Patel"
+      ],
+      "optionsHi": [
+        "महात्मा गांधी",
+        "जवाहरलाल नेहरू",
+        "डॉ. राजेंद्र प्रसाद",
+        "सरदार पटेल"
+      ],
+      "correctIndex": 1,
+      "trick": "Jawaharlal Nehru ne Ahmednagar Fort Jail (1942–46) me 'Discovery of India' likhi."
+    },
+    {
+      "id": "sgk_bha_035",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Hind Swaraj' (1909) and 'My Experiments with Truth'?",
+      "questionHi": "'हिंद स्वराज' (1909) और 'माई एक्सपेरिमेंट्स विद ट्रुथ' किसने लिखी?",
+      "optionsEn": [
+        "Bal Gangadhar Tilak",
+        "Mahatma Gandhi",
+        "Gopal Krishna Gokhale",
+        "Vinoba Bhave"
+      ],
+      "optionsHi": [
+        "बाल गंगाधर तिलक",
+        "महात्मा गांधी",
+        "गोपाल कृष्ण गोखले",
+        "विनोबा भावे"
+      ],
+      "correctIndex": 1,
+      "trick": "Mahatma Gandhi (original Gujarati me)."
+    },
+    {
+      "id": "sgk_bha_036",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'India Wins Freedom'?",
+      "questionHi": "'इंडिया विन्स फ्रीडम' पुस्तक के लेखक कौन हैं?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Maulana Abul Kalam Azad",
+        "Subhas Chandra Bose",
+        "Dr. B.R. Ambedkar"
+      ],
+      "optionsHi": [
+        "जवाहरलाल नेहरू",
+        "मौलाना अबुल कलाम आज़ाद",
+        "सुभाष चंद्र बोस",
+        "डॉ. बी.आर. अंबेडकर"
+      ],
+      "correctIndex": 1,
+      "trick": "Maulana Abul Kalam Azad = India Wins Freedom; Subhas Chandra Bose = The Indian Struggle; Rajendra Prasad = India Divided."
+    },
+    {
+      "id": "sgk_bha_037",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Annihilation of Caste' and 'Waiting for a Visa'?",
+      "questionHi": "'एनिहिलेशन ऑफ कास्ट' और 'वेटिंग फॉर ए वीज़ा' किसने लिखी है?",
+      "optionsEn": [
+        "Jyotirao Phule",
+        "Dr. B.R. Ambedkar",
+        "Periyar",
+        "Kanshi Ram"
+      ],
+      "optionsHi": [
+        "ज्योतिराव फुले",
+        "डॉ. बी.आर. अंबेडकर",
+        "पेरियार",
+        "कांशीराम"
+      ],
+      "correctIndex": 1,
+      "trick": "Dr. B.R. Ambedkar ki autobiography = 'Waiting for a Visa'."
+    },
+    {
+      "id": "sgk_bha_038",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who is the author of 'Wings of Fire' and 'Ignited Minds'?",
+      "questionHi": "'विंग्स ऑफ फायर' और 'इग्नाइटेड माइंड्स' के लेखक कौन हैं?",
+      "optionsEn": [
+        "Vikram Sarabhai",
+        "Dr. A.P.J. Abdul Kalam",
+        "C.V. Raman",
+        "Homi Bhabha"
+      ],
+      "optionsHi": [
+        "विक्रम साराभाई",
+        "डॉ. ए.पी.जे. अब्दुल कलाम",
+        "सी.वी. रमन",
+        "होमी भाभा"
+      ],
+      "correctIndex": 1,
+      "trick": "Missile Man Dr. A.P.J. Abdul Kalam (co-authored with Arun Tiwari)."
+    },
+    {
+      "id": "sgk_bha_039",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The God of Small Things', which won the Booker Prize in 1997?",
+      "questionHi": "1997 में बुकर पुरस्कार जीतने वाला उपन्यास 'द गॉड ऑफ स्मॉल थिंग्स' किसने लिखा?",
+      "optionsEn": [
+        "Kiran Desai",
+        "Arundhati Roy",
+        "Jhumpa Lahiri",
+        "Anita Desai"
+      ],
+      "optionsHi": [
+        "किरण देसाई",
+        "अरुंधति रॉय",
+        "झुम्पा लाहिड़ी",
+        "अनीता देसाई"
+      ],
+      "correctIndex": 1,
+      "trick": "Arundhati Roy (1997, 1st Indian citizen Booker); Kiran Desai = Inheritance of Loss (2006); Aravind Adiga = The White Tiger (2008)."
+    },
+    {
+      "id": "sgk_bha_040",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Malgudi Days' and 'The Guide'?",
+      "questionHi": "'मालगुडी डेज़' और 'द गाइड' के लेखक कौन हैं?",
+      "optionsEn": [
+        "Mulk Raj Anand",
+        "R.K. Narayan",
+        "Ruskin Bond",
+        "Khushwant Singh"
+      ],
+      "optionsHi": [
+        "मुल्क राज आनंद",
+        "आर.के. नारायण",
+        "रस्किन बॉन्ड",
+        "खुशवंत सिंह"
+      ],
+      "correctIndex": 1,
+      "trick": "R.K. Narayan = Malgudi Days, Swami and Friends, The Guide; Khushwant Singh = Train to Pakistan."
+    },
+    {
+      "id": "sgk_bha_041",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Gitanjali', which won Asia's first Nobel Prize in Literature (1913)?",
+      "questionHi": "1913 में एशिया का पहला साहित्य नोबेल जीतने वाली 'गीतांजलि' किसने लिखी?",
+      "optionsEn": [
+        "Bankim Chandra",
+        "Rabindranath Tagore",
+        "Sarojini Naidu",
+        "Munshi Premchand"
+      ],
+      "optionsHi": [
+        "बंकिम चंद्र",
+        "रवींद्रनाथ टैगोर",
+        "सरोजिनी नायडू",
+        "मुंशी प्रेमचंद"
+      ],
+      "correctIndex": 1,
+      "trick": "Rabindranath Tagore (1913) — National Anthem of India & Bangladesh ('Amar Sonar Bangla') dono likhe!"
+    },
+    {
+      "id": "sgk_bha_042",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Playing It My Way' (Autobiography)?",
+      "questionHi": "'प्लेइंग इट माई वे' किस खिलाड़ी की आत्मकथा है?",
+      "optionsEn": [
+        "Virat Kohli",
+        "Sachin Tendulkar",
+        "Kapil Dev",
+        "Sunil Gavaskar"
+      ],
+      "optionsHi": [
+        "विराट कोहली",
+        "सचिन तेंदुलकर",
+        "कपिल देव",
+        "सुनील गावस्कर"
+      ],
+      "correctIndex": 1,
+      "trick": "Sachin = Playing It My Way; Kapil Dev = Straight from the Heart; Gavaskar = Sunny Days; Yuvraj = The Test of My Life; Milkha Singh = The Race of My Life."
+    },
+    {
+      "id": "sgk_bha_043",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Unbreakable' (Autobiography)?",
+      "questionHi": "'अनब्रेकेबल' (Unbreakable) किस भारतीय खिलाड़ी की आत्मकथा है?",
+      "optionsEn": [
+        "P.V. Sindhu",
+        "MC Mary Kom",
+        "Saina Nehwal",
+        "Sania Mirza"
+      ],
+      "optionsHi": [
+        "पी.वी. सिंधु",
+        "एमसी मैरी कॉम",
+        "साइना नेहवाल",
+        "सानिया मिर्ज़ा"
+      ],
+      "correctIndex": 1,
+      "trick": "Mary Kom = Unbreakable; Sania Mirza = Ace Against Odds; Abhinav Bindra = A Shot at History; Sourav Ganguly = A Century Is Not Enough."
+    },
+    {
+      "id": "sgk_bha_044",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Why I Am an Atheist'?",
+      "questionHi": "'व्हाई आई एम एन एथीस्ट' (मैं नास्तिक क्यों हूँ) किसने लिखा था?",
+      "optionsEn": [
+        "Chandrashekhar Azad",
+        "Shaheed Bhagat Singh",
+        "Subhas Chandra Bose",
+        "Lala Lajpat Rai"
+      ],
+      "optionsHi": [
+        "चंद्रशेखर आज़ाद",
+        "शहीद भगत सिंह",
+        "सुभाष चंद्र बोस",
+        "लाला लाजपत राय"
+      ],
+      "correctIndex": 1,
+      "trick": "Shaheed Bhagat Singh ne 1930 me Lahore Central Jail me likha tha."
+    },
+    {
+      "id": "sgk_bha_045",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Godaan' and 'Gaban'?",
+      "questionHi": "'गोदान' और 'गबन' किस प्रसिद्ध हिंदी लेखक की रचनाएं हैं?",
+      "optionsEn": [
+        "Jaishankar Prasad",
+        "Munshi Premchand",
+        "Mahadevi Verma",
+        "Harivansh Rai Bachchan"
+      ],
+      "optionsHi": [
+        "जयशंकर प्रसाद",
+        "मुंशी प्रेमचंद",
+        "महादेवी वर्मा",
+        "हरिवंश राय बच्चन"
+      ],
+      "correctIndex": 1,
+      "trick": "Munshi Premchand (Dhanpat Rai) = Godaan, Gaban, Nirmala, Karmabhoomi."
+    },
+    {
+      "id": "sgk_bha_046",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "In which year was the Bharat Ratna, India's highest civilian award, instituted?",
+      "questionHi": "भारत का सर्वोच्च नागरिक सम्मान 'भारत रत्न' किस वर्ष शुरू किया गया था?",
+      "optionsEn": [
+        "1950",
+        "1954",
+        "1956",
+        "1962"
+      ],
+      "optionsHi": [
+        "1950",
+        "1954",
+        "1956",
+        "1962"
+      ],
+      "correctIndex": 1,
+      "trick": "1954 — First 3 recipients: C. Rajagopalachari, Dr. S. Radhakrishnan, Dr. C.V. Raman."
+    },
+    {
+      "id": "sgk_bha_047",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Who was the FIRST woman to receive the Bharat Ratna (1971)?",
+      "questionHi": "भारत रत्न (1971) प्राप्त करने वाली पहली महिला कौन थीं?",
+      "optionsEn": [
+        "Mother Teresa",
+        "Indira Gandhi",
+        "Lata Mangeshkar",
+        "M.S. Subbulakshmi"
+      ],
+      "optionsHi": [
+        "मदर टेरेसा",
+        "इंदिरा गांधी",
+        "लता मंगेशकर",
+        "एम.एस. सुब्बुलक्ष्मी"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Woman = Indira Gandhi (1971); 1st Musician = M.S. Subbulakshmi (1998)."
+    },
+    {
+      "id": "sgk_bha_048",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Who was the FIRST person to receive the Bharat Ratna posthumously (1966)?",
+      "questionHi": "मरणोपरांत भारत रत्न (1966) प्राप्त करने वाले पहले व्यक्ति कौन थे?",
+      "optionsEn": [
+        "Sardar Patel",
+        "Lal Bahadur Shastri",
+        "Dr. B.R. Ambedkar",
+        "Rajiv Gandhi"
+      ],
+      "optionsHi": [
+        "सरदार पटेल",
+        "लाल बहादुर शास्त्री",
+        "डॉ. बी.आर. अंबेडकर",
+        "राजीव गांधी"
+      ],
+      "correctIndex": 1,
+      "trick": "Lal Bahadur Shastri (1966) — 'Jai Jawan Jai Kisan'."
+    },
+    {
+      "id": "sgk_bha_049",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Who was the FIRST sportsperson to receive the Bharat Ratna (2014)?",
+      "questionHi": "भारत रत्न (2014) प्राप्त करने वाले पहले खिलाड़ी कौन हैं?",
+      "optionsEn": [
+        "Major Dhyan Chand",
+        "Sachin Tendulkar",
+        "Kapil Dev",
+        "Viswanathan Anand"
+      ],
+      "optionsHi": [
+        "मेजर ध्यानचंद",
+        "सचिन तेंदुलकर",
+        "कपिल देव",
+        "विश्वनाथन आनंद"
+      ],
+      "correctIndex": 1,
+      "trick": "Sachin Tendulkar (2014, youngest recipient at age 40)."
+    },
+    {
+      "id": "sgk_bha_050",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which Indian scientist won the 1930 Nobel Prize in Physics for the 'Raman Effect'?",
+      "questionHi": "'रमन प्रभाव' के लिए 1930 में भौतिकी का नोबेल पुरस्कार किस भारतीय वैज्ञानिक ने जीता?",
+      "optionsEn": [
+        "Homi Bhabha",
+        "Sir C.V. Raman",
+        "S.N. Bose",
+        "S. Chandrasekhar"
+      ],
+      "optionsHi": [
+        "होमी भाभा",
+        "सर सी.वी. रमन",
+        "एस.एन. बोस",
+        "एस. चंद्रशेखर"
+      ],
+      "correctIndex": 1,
+      "trick": "28 Feb 1928 ko Raman Effect khoja -> har saal 28 Feb ko National Science Day manate hain."
+    },
+    {
+      "id": "sgk_bha_051",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Who was the first Indian to win the Nobel Prize in Economics (1998)?",
+      "questionHi": "अर्थशास्त्र का नोबेल पुरस्कार (1998) जीतने वाले पहले भारतीय कौन हैं?",
+      "optionsEn": [
+        "Abhijit Banerjee",
+        "Amartya Sen",
+        "Raghuram Rajan",
+        "Manmohan Singh"
+      ],
+      "optionsHi": [
+        "अभिजीत बनर्जी",
+        "अमर्त्य सेन",
+        "रघुराम राजन",
+        "मनमोहन सिंह"
+      ],
+      "correctIndex": 1,
+      "trick": "Amartya Sen (1998, Welfare Economics); Abhijit Banerjee (2019, Poverty alleviation)."
+    },
+    {
+      "id": "sgk_bha_052",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which is the highest literary award in India?",
+      "questionHi": "भारत का सर्वोच्च साहित्यिक पुरस्कार कौन-सा है?",
+      "optionsEn": [
+        "Sahitya Akademi Award",
+        "Jnanpith Award",
+        "Vyas Samman",
+        "Saraswati Samman"
+      ],
+      "optionsHi": [
+        "साहित्य अकादमी पुरस्कार",
+        "ज्ञानपीठ पुरस्कार (Jnanpith)",
+        "व्यास सम्मान",
+        "सरस्वती सम्मान"
+      ],
+      "correctIndex": 1,
+      "trick": "Jnanpith Award (1961, 1st winner 1965: G. Sankara Kurup in Malayalam; 1st woman: Ashapoorna Devi)."
+    },
+    {
+      "id": "sgk_bha_053",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which is India's highest award in the field of Cinema?",
+      "questionHi": "सिनेमा के क्षेत्र में भारत का सर्वोच्च पुरस्कार कौन-सा है?",
+      "optionsEn": [
+        "Filmfare Award",
+        "Dadasaheb Phalke Award",
+        "IIFA Award",
+        "National Film Award"
+      ],
+      "optionsHi": [
+        "फिल्मफेयर अवार्ड",
+        "दादासाहेब फाल्के पुरस्कार",
+        "आइफा अवार्ड",
+        "राष्ट्रीय फिल्म पुरस्कार"
+      ],
+      "correctIndex": 1,
+      "trick": "Dadasaheb Phalke Award (1969, 1st winner: Devika Rani)."
+    },
+    {
+      "id": "sgk_bha_054",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which is India's highest peacetime gallantry award?",
+      "questionHi": "भारत का सर्वोच्च शांतिकालीन वीरता पुरस्कार कौन-सा है?",
+      "optionsEn": [
+        "Param Vir Chakra",
+        "Ashoka Chakra",
+        "Kirti Chakra",
+        "Shaurya Chakra"
+      ],
+      "optionsHi": [
+        "परमवीर चक्र",
+        "अशोक चक्र",
+        "कीर्ति चक्र",
+        "शौर्य चक्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Wartime highest = Param Vir Chakra (1st: Major Somnath Sharma); Peacetime highest = Ashoka Chakra!"
+    },
+    {
+      "id": "sgk_bha_055",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which is India's highest sporting honour (earlier Rajiv Gandhi Khel Ratna)?",
+      "questionHi": "भारत का सर्वोच्च खेल सम्मान (पूर्व में राजीव गांधी खेल रत्न) कौन-सा है?",
+      "optionsEn": [
+        "Arjuna Award",
+        "Major Dhyan Chand Khel Ratna Award",
+        "Dronacharya Award",
+        "Padma Shri"
+      ],
+      "optionsHi": [
+        "अर्जुन पुरस्कार",
+        "मेजर ध्यानचंद खेल रत्न पुरस्कार",
+        "द्रोणाचार्य पुरस्कार",
+        "पद्म श्री"
+      ],
+      "correctIndex": 1,
+      "trick": "1st winner (1991–92): Viswanathan Anand (Chess). Dronacharya Award = Coaches ke liye."
+    },
+    {
+      "id": "sgk_bha_056",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "The Ramon Magsaysay Award is often called the 'Nobel Prize of Asia'. Who was the first Indian to win it (1958)?",
+      "questionHi": "'एशिया का नोबेल' कहे जाने वाले रेमन मैग्सेसे पुरस्कार (1958) को जीतने वाले पहले भारतीय कौन थे?",
+      "optionsEn": [
+        "Mother Teresa",
+        "Acharya Vinoba Bhave",
+        "Arvind Kejriwal",
+        "Kiran Bedi"
+      ],
+      "optionsHi": [
+        "मदर टेरेसा",
+        "आचार्य विनोबा भावे",
+        "अरविंद केजरीवाल",
+        "किरण बेदी"
+      ],
+      "correctIndex": 1,
+      "trick": "Acharya Vinoba Bhave (1958, Bhoodan Movement) — Philippines government deti hai."
+    },
+    {
+      "id": "sgk_bha_057",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "The Pulitzer Prize is awarded for excellence in which field?",
+      "questionHi": "पुलित्ज़र पुरस्कार (Pulitzer Prize) किस क्षेत्र में उत्कृष्टता के लिए दिया जाता है?",
+      "optionsEn": [
+        "Architecture",
+        "Journalism, Literature & Music",
+        "Mathematics",
+        "Cinema"
+      ],
+      "optionsHi": [
+        "वास्तुकला",
+        "पत्रकारिता, साहित्य और संगीत",
+        "गणित",
+        "सिनेमा"
+      ],
+      "correctIndex": 1,
+      "trick": "Pulitzer = Journalism; Pritzker = Architecture; Abel / Fields Medal = Mathematics; Grammy = Music."
+    },
+    {
+      "id": "sgk_bha_058",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which award is famously known as the 'Nobel Prize of Mathematics'?",
+      "questionHi": "किस पुरस्कार को 'गणित का नोबेल पुरस्कार' कहा जाता है?",
+      "optionsEn": [
+        "Pulitzer Prize",
+        "Abel Prize",
+        "Pritzker Prize",
+        "Turing Award"
+      ],
+      "optionsHi": [
+        "पुलित्ज़र पुरस्कार",
+        "एबेल पुरस्कार (Abel Prize)",
+        "प्रित्जकर पुरस्कार",
+        "ट्यूरिंग पुरस्कार"
+      ],
+      "correctIndex": 1,
+      "trick": "Abel Prize = Maths Nobel (Norway); Turing Award = Computer Science Nobel."
+    },
+    {
+      "id": "sgk_bha_059",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "The Shanti Swarup Bhatnagar Prize (now Rashtriya Vigyan Puraskar) is associated with which field?",
+      "questionHi": "शांति स्वरूप भटनागर पुरस्कार किस क्षेत्र से संबंधित है?",
+      "optionsEn": [
+        "Literature",
+        "Science and Technology (CSIR)",
+        "Sports",
+        "Classical Music"
+      ],
+      "optionsHi": [
+        "साहित्य",
+        "विज्ञान एवं प्रौद्योगिकी (CSIR)",
+        "खेल",
+        "शास्त्रीय संगीत"
+      ],
+      "correctIndex": 1,
+      "trick": "CSIR (est 1942) dwara Science & Technology me diya jata tha."
+    },
+    {
+      "id": "sgk_bha_060",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "The Kalinga Prize is awarded by UNESCO for:",
+      "questionHi": "यूनेस्को द्वारा कलिंग पुरस्कार किस क्षेत्र में दिया जाता है?",
+      "optionsEn": [
+        "Peace",
+        "Popularization of Science",
+        "Cinema",
+        "Environmental Conservation"
+      ],
+      "optionsHi": [
+        "शांति",
+        "विज्ञान का लोकप्रियन (Popularization of Science)",
+        "सिनेमा",
+        "पर्यावरण संरक्षण"
+      ],
+      "correctIndex": 1,
+      "trick": "Kalinga Prize (1952, Biju Patnaik foundation + UNESCO) = Popularization of Science."
+    },
+    {
+      "id": "sgk_bha_061",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which Indian music composer won TWO Oscars (Academy Awards) for 'Slumdog Millionaire' in 2009?",
+      "questionHi": "2009 में 'स्लमडॉग मिलियनेयर' के लिए दो ऑस्कर पुरस्कार किस भारतीय संगीतकार ने जीते?",
+      "optionsEn": [
+        "Ilaiyaraaja",
+        "A.R. Rahman",
+        "M.M. Keeravani",
+        "R.D. Burman"
+      ],
+      "optionsHi": [
+        "इलैयाराजा",
+        "ए.आर. रहमान",
+        "एम.एम. कीरावनी",
+        "आर.डी. बर्मन"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Indian Oscar winner = Bhanu Athaiya (1983 Costume Design, Gandhi); A.R. Rahman (2009); M.M. Keeravani (2023 Naatu Naatu)."
+    },
+    {
+      "id": "sgk_bha_062",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "In which year was the Nobel Prize in Economics (Sveriges Riksbank Prize) first awarded?",
+      "questionHi": "अर्थशास्त्र का नोबेल पुरस्कार पहली बार किस वर्ष दिया गया था?",
+      "optionsEn": [
+        "1901",
+        "1969",
+        "1954",
+        "1975"
+      ],
+      "optionsHi": [
+        "1901",
+        "1969",
+        "1954",
+        "1975"
+      ],
+      "correctIndex": 1,
+      "trick": "Original 5 Nobel Prizes = 1901 se; Economics Nobel = 1969 se shuru hua! Peace Prize Oslo (Norway) me aur baaki 5 Stockholm (Sweden) me."
+    },
+    {
+      "id": "sgk_bha_063",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Which Indian received BOTH the Bharat Ratna and Pakistan's highest civilian award 'Nishan-e-Pakistan'?",
+      "questionHi": "किस भारतीय को भारत रत्न और पाकिस्तान का सर्वोच्च नागरिक सम्मान 'निशान-ए-पाकिस्तान' दोनों मिले हैं?",
+      "optionsEn": [
+        "Atal Bihari Vajpayee",
+        "Morarji Desai",
+        "Jawaharlal Nehru",
+        "Dilip Kumar"
+      ],
+      "optionsHi": [
+        "अटल बिहारी वाजपेयी",
+        "मोरारजी देसाई",
+        "जवाहरलाल नेहरू",
+        "दिलीप कुमार"
+      ],
+      "correctIndex": 1,
+      "trick": "Former PM Morarji Desai — ekmatra Indian jinhe dono mile (Bharat Ratna 1991, Nishan-e-Pakistan 1990)."
+    },
+    {
+      "id": "sgk_bha_064",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "The Saraswati Samman and Vyas Samman are presented by which foundation?",
+      "questionHi": "सरस्वती सम्मान और व्यास सम्मान किस फाउंडेशन द्वारा दिए जाते हैं?",
+      "optionsEn": [
+        "Bharatiya Jnanpith",
+        "K.K. Birla Foundation",
+        "Sahitya Akademi",
+        "Tata Trust"
+      ],
+      "optionsHi": [
+        "भारतीय ज्ञानपीठ",
+        "के.के. बिड़ला फाउंडेशन",
+        "साहित्य अकादमी",
+        "टाटा ट्रस्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "K.K. Birla Foundation (1991) = Saraswati Samman (22 languages), Vyas Samman (Hindi), Bihari Puraskar (Rajasthan)."
+    },
+    {
+      "id": "sgk_bha_065",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Who was the first Indian to win the Miss World title (1966)?",
+      "questionHi": "मिस वर्ल्ड का खिताब (1966) जीतने वाली पहली भारतीय महिला कौन थीं?",
+      "optionsEn": [
+        "Aishwarya Rai",
+        "Reita Faria",
+        "Sushmita Sen",
+        "Priyanka Chopra"
+      ],
+      "optionsHi": [
+        "ऐश्वर्या राय",
+        "रीता फारिया",
+        "सुष्मिता सेन",
+        "प्रियंका चोपड़ा"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Miss World = Reita Faria (1966); 1st Miss Universe = Sushmita Sen (1994)."
+    },
+    {
+      "id": "sgk_bha_066",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "The Durand Cup, Asia's oldest football tournament, is associated with which sport?",
+      "questionHi": "एशिया का सबसे पुराना टूर्नामेंट 'डूरंड कप' किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Hockey",
+        "Football",
+        "Cricket",
+        "Polo"
+      ],
+      "optionsHi": [
+        "हॉकी",
+        "फुटबॉल",
+        "क्रिकेट",
+        "पोलो"
+      ],
+      "correctIndex": 1,
+      "trick": "Football = Durand Cup (1888), Santosh Trophy, Subroto Cup, Rovers Cup."
+    },
+    {
+      "id": "sgk_bha_067",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Thomas Cup and Uber Cup are prestigious international tournaments of which sport?",
+      "questionHi": "थॉमस कप और उबेर कप किस खेल के प्रसिद्ध अंतर्राष्ट्रीय टूर्नामेंट हैं?",
+      "optionsEn": [
+        "Lawn Tennis",
+        "Badminton",
+        "Table Tennis",
+        "Squash"
+      ],
+      "optionsHi": [
+        "लॉन टेनिस",
+        "बैडमिंटन",
+        "टेबल टेनिस",
+        "स्क्वैश"
+      ],
+      "correctIndex": 1,
+      "trick": "Thomas Cup = Men's Badminton (India ne 2022 me pehli baar jeeta!); Uber Cup = Women's Badminton."
+    },
+    {
+      "id": "sgk_bha_068",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Aga Khan Cup and Sultan Azlan Shah Cup are associated with which sport?",
+      "questionHi": "आगा खां कप और सुल्तान अज़लान शाह कप किस खेल से संबंधित हैं?",
+      "optionsEn": [
+        "Football",
+        "Hockey",
+        "Cricket",
+        "Polo"
+      ],
+      "optionsHi": [
+        "फुटबॉल",
+        "हॉकी",
+        "क्रिकेट",
+        "पोलो"
+      ],
+      "correctIndex": 1,
+      "trick": "Hockey = Aga Khan Cup, Azlan Shah Cup, Beighton Cup, Rangaswamy Cup, Dhyan Chand Trophy."
+    },
+    {
+      "id": "sgk_bha_069",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Davis Cup is associated with which sport?",
+      "questionHi": "डेविस कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Badminton",
+        "Lawn Tennis (Men)",
+        "Golf",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "बैडमिंटन",
+        "लॉन टेनिस (पुरुष)",
+        "गोल्फ",
+        "क्रिकेट"
+      ],
+      "correctIndex": 1,
+      "trick": "Davis Cup = Men's Tennis; Billie Jean King Cup (earlier Fed Cup) = Women's Tennis."
+    },
+    {
+      "id": "sgk_bha_070",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Ryder Cup and Walker Cup are associated with which sport?",
+      "questionHi": "राइडर कप और वॉकर कप किस खेल से संबंधित हैं?",
+      "optionsEn": [
+        "Polo",
+        "Golf",
+        "Snooker",
+        "Rowing"
+      ],
+      "optionsHi": [
+        "पोलो",
+        "गोल्फ",
+        "स्नूकर",
+        "रोइंग"
+      ],
+      "correctIndex": 1,
+      "trick": "Golf = Ryder Cup, Walker Cup, Augusta Masters. Polo = Ezra Cup."
+    },
+    {
+      "id": "sgk_bha_071",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on each team in Basketball and Volleyball respectively?",
+      "questionHi": "बास्केटबॉल और वॉलीबॉल की एक टीम में क्रमशः कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "5 and 6",
+        "6 and 7",
+        "5 and 7",
+        "7 and 9"
+      ],
+      "optionsHi": [
+        "5 और 6",
+        "6 और 7",
+        "5 और 7",
+        "7 और 9"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'P4 B5 V6 K7': Polo 4, Basketball 5, Volleyball 6, Kabaddi/Water Polo/Netball 7, Kho-Kho/Baseball 9, Cricket/Football/Hockey 11."
+    },
+    {
+      "id": "sgk_bha_072",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "The term 'Checkmate', 'Gambit', and 'Stalemate' belong to which game?",
+      "questionHi": "'चेकमेट', 'गैम्बिट' और 'स्टेलमेट' शब्दावली किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Billiards",
+        "Chess",
+        "Bridge",
+        "Golf"
+      ],
+      "optionsHi": [
+        "बिलियर्ड्स",
+        "शतरंज (Chess)",
+        "ब्रिज",
+        "गोल्फ"
+      ],
+      "correctIndex": 1,
+      "trick": "Chess = 64 squares; Gambit, Checkmate, Elo Rating. Grandmaster title FIDE deta hai."
+    },
+    {
+      "id": "sgk_bha_073",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who was the first Indian to win an individual Olympic Gold Medal (2008 Beijing)?",
+      "questionHi": "व्यक्तिगत ओलंपिक स्वर्ण पदक (2008 बीजिंग) जीतने वाले पहले भारतीय कौन हैं?",
+      "optionsEn": [
+        "Neeraj Chopra",
+        "Abhinav Bindra",
+        "K.D. Jadhav",
+        "Karnam Malleswari"
+      ],
+      "optionsHi": [
+        "नीरज चोपड़ा",
+        "अभिनव बिंद्रा",
+        "के.डी. जाधव",
+        "कर्णम मल्लेश्वरी"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Individual Medal = K.D. Jadhav (1952 Bronze); 1st Woman Medal = Karnam Malleswari (2000); 1st Individual Gold = Abhinav Bindra (2008 Shooting); 1st Athletics Gold = Neeraj Chopra (2020 Tokyo)."
+    },
+    {
+      "id": "sgk_bha_074",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "On whose birthday (29 August) is National Sports Day celebrated in India?",
+      "questionHi": "भारत में राष्ट्रीय खेल दिवस (29 अगस्त) किसके जन्मदिन पर मनाया जाता है?",
+      "optionsEn": [
+        "Milkha Singh",
+        "Major Dhyan Chand",
+        "Sachin Tendulkar",
+        "P.T. Usha"
+      ],
+      "optionsHi": [
+        "मिल्खा सिंह",
+        "मेजर ध्यानचंद (हॉकी के जादूगर)",
+        "सचिन तेंदुलकर",
+        "पी.टी. उषा"
+      ],
+      "correctIndex": 1,
+      "trick": "29 August = Major Dhyan Chand Jayanti (Wizard of Hockey, 3 Olympic Golds: 1928, 1932, 1936)."
+    },
+    {
+      "id": "sgk_bha_075",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the world's largest cricket stadium, Narendra Modi Stadium, located?",
+      "questionHi": "विश्व का सबसे बड़ा क्रिकेट स्टेडियम 'नरेंद्र मोदी स्टेडियम' कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai",
+        "Ahmedabad (Gujarat)",
+        "Kolkata",
+        "Melbourne"
+      ],
+      "optionsHi": [
+        "मुंबई",
+        "अहमदाबाद (गुजरात)",
+        "कोलकाता",
+        "मेलबर्न"
+      ],
+      "correctIndex": 1,
+      "trick": "Motera, Ahmedabad (~1,32,000 seating capacity)."
+    },
+    {
+      "id": "sgk_bha_076",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "National Youth Day is celebrated on 12 January to mark the birth anniversary of:",
+      "questionHi": "12 जनवरी को राष्ट्रीय युवा दिवस किसकी जयंती के उपलक्ष्य में मनाया जाता है?",
+      "optionsEn": [
+        "Subhas Chandra Bose",
+        "Swami Vivekananda",
+        "Bhagat Singh",
+        "Dr. A.P.J. Abdul Kalam"
+      ],
+      "optionsHi": [
+        "सुभाष चंद्र बोस",
+        "स्वामी विवेकानंद",
+        "भगत सिंह",
+        "डॉ. ए.पी.जे. अब्दुल कलाम"
+      ],
+      "correctIndex": 1,
+      "trick": "12 Jan = National Youth Day (Vivekananda); 23 Jan = Parakram Diwas (Subhas Chandra Bose)."
+    },
+    {
+      "id": "sgk_bha_077",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "National Voters' Day is celebrated every year in India on:",
+      "questionHi": "भारत में राष्ट्रीय मतदाता दिवस (National Voters' Day) हर वर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "24 January",
+        "25 January",
+        "26 January",
+        "15 August"
+      ],
+      "optionsHi": [
+        "24 जनवरी",
+        "25 जनवरी",
+        "26 जनवरी",
+        "15 अगस्त"
+      ],
+      "correctIndex": 1,
+      "trick": "25 Jan 1950 ko Election Commission of India bana -> 25 Jan = National Voters' Day & National Tourism Day."
+    },
+    {
+      "id": "sgk_bha_078",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "World Wetlands Day is celebrated every year on:",
+      "questionHi": "विश्व आर्द्रभूमि दिवस (World Wetlands Day) हर वर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "2 February",
+        "22 March",
+        "22 April",
+        "5 June"
+      ],
+      "optionsHi": [
+        "2 फरवरी",
+        "22 मार्च",
+        "22 अप्रैल",
+        "5 जून"
+      ],
+      "correctIndex": 0,
+      "trick": "2 Feb 1971 ko Ramsar Convention (Iran) sign hua -> 2 Feb = World Wetlands Day!"
+    },
+    {
+      "id": "sgk_bha_079",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "World Water Day, Earth Day, and International Biodiversity Day fall on which dates respectively?",
+      "questionHi": "विश्व जल दिवस, पृथ्वी दिवस और अंतर्राष्ट्रीय जैव विविधता दिवस क्रमशः किन तिथियों को आते हैं?",
+      "optionsEn": [
+        "22 March, 22 April, 22 May",
+        "21 March, 22 April, 5 June",
+        "22 Feb, 22 March, 22 April",
+        "8 March, 22 April, 22 May"
+      ],
+      "optionsHi": [
+        "22 मार्च, 22 अप्रैल, 22 मई",
+        "21 मार्च, 22 अप्रैल, 5 जून",
+        "22 फरवरी, 22 मार्च, 22 अप्रैल",
+        "8 मार्च, 22 अप्रैल, 22 मई"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden 22-Series Trick: 22 March (Water) -> 22 April (Earth) -> 22 May (Biodiversity)!"
+    },
+    {
+      "id": "sgk_bha_080",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "International Day of Yoga is observed globally on:",
+      "questionHi": "अंतर्राष्ट्रीय योग दिवस विश्व स्तर पर कब मनाया जाता है?",
+      "optionsEn": [
+        "5 June",
+        "21 June",
+        "29 August",
+        "11 July"
+      ],
+      "optionsHi": [
+        "5 जून",
+        "21 जून",
+        "29 अगस्त",
+        "11 जुलाई"
+      ],
+      "correctIndex": 1,
+      "trick": "21 June (2015 se start, Northern Hemisphere ka longest day — Summer Solstice)."
+    },
+    {
+      "id": "sgk_bha_081",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "World Ozone Day is celebrated every year on 16 September to commemorate which protocol?",
+      "questionHi": "16 सितंबर को विश्व ओज़ोन दिवस किस प्रोटोकॉल की याद में मनाया जाता है?",
+      "optionsEn": [
+        "Kyoto Protocol",
+        "Montreal Protocol (1987)",
+        "Paris Agreement",
+        "Stockholm Convention"
+      ],
+      "optionsHi": [
+        "क्योटो प्रोटोकॉल",
+        "मॉन्ट्रियल प्रोटोकॉल (1987)",
+        "पेरिस समझौता",
+        "स्टॉकहोम कन्वेंशन"
+      ],
+      "correctIndex": 1,
+      "trick": "16 Sept 1987 Montreal Protocol = Ozone layer protection (CFC ban)."
+    },
+    {
+      "id": "sgk_bha_082",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "National Space Day in India is celebrated on 23 August to mark which achievement?",
+      "questionHi": "भारत में 23 अगस्त को राष्ट्रीय अंतरिक्ष दिवस किस उपलब्धि के उपलक्ष्य में मनाया जाता है?",
+      "optionsEn": [
+        "Mangalyaan launch",
+        "Chandrayaan-3 soft landing on Moon's South Pole (2023)",
+        "Aditya-L1 launch",
+        "Aryabhata launch"
+      ],
+      "optionsHi": [
+        "मंगलयान प्रक्षेपण",
+        "चंद्रयान-3 की चंद्रमा के दक्षिणी ध्रुव पर सफल लैंडिंग (2023)",
+        "आदित्य-L1 प्रक्षेपण",
+        "आर्यभट्ट प्रक्षेपण"
+      ],
+      "correctIndex": 1,
+      "trick": "23 Aug 2023 = Chandrayaan-3 landing (Shiv Shakti Point) -> National Space Day."
+    },
+    {
+      "id": "sgk_bha_083",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "National Unity Day (Rashtriya Ekta Diwas) is celebrated on 31 October on the birth anniversary of:",
+      "questionHi": "31 अक्टूबर को राष्ट्रीय एकता दिवस किसकी जयंती पर मनाया जाता है?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Sardar Vallabhbhai Patel",
+        "Indira Gandhi",
+        "Dr. B.R. Ambedkar"
+      ],
+      "optionsHi": [
+        "महात्मा गांधी",
+        "सरदार वल्लभभाई पटेल",
+        "इंदिरा गांधी",
+        "डॉ. बी.आर. अंबेडकर"
+      ],
+      "correctIndex": 1,
+      "trick": "31 Oct = Sardar Patel Jayanti (Statue of Unity, Kevadia Gujarat = 182 m, world's tallest statue)."
+    },
+    {
+      "id": "sgk_bha_084",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "Human Rights Day is observed globally on:",
+      "questionHi": "अंतर्राष्ट्रीय मानवाधिकार दिवस विश्व स्तर पर कब मनाया जाता है?",
+      "optionsEn": [
+        "1 December",
+        "10 December",
+        "24 October",
+        "16 October"
+      ],
+      "optionsHi": [
+        "1 दिसंबर",
+        "10 दिसंबर",
+        "24 अक्टूबर",
+        "16 अक्टूबर"
+      ],
+      "correctIndex": 1,
+      "trick": "10 Dec 1948 = UDHR adopted by UNGA; isi din Nobel Prizes bhi diye jate hain!"
+    },
+    {
+      "id": "sgk_bha_085",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "Good Governance Day (Sushasan Diwas) is celebrated in India on 25 December in honour of:",
+      "questionHi": "भारत में 25 दिसंबर को सुशासन दिवस किसके सम्मान में मनाया जाता है?",
+      "optionsEn": [
+        "Sardar Patel",
+        "Atal Bihari Vajpayee",
+        "Chaudhary Charan Singh",
+        "Dr. Rajendra Prasad"
+      ],
+      "optionsHi": [
+        "सरदार पटेल",
+        "अटल बिहारी वाजपेयी",
+        "चौधरी चरण सिंह",
+        "डॉ. राजेंद्र प्रसाद"
+      ],
+      "correctIndex": 1,
+      "trick": "25 Dec = Atal Bihari Vajpayee; 23 Dec = Kisan Diwas (Chaudhary Charan Singh)."
+    },
+    {
+      "id": "sgk_bha_086",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian citizen to travel into Space (1984)?",
+      "questionHi": "अंतरिक्ष में जाने वाले पहले भारतीय नागरिक (1984) कौन थे?",
+      "optionsEn": [
+        "Kalpana Chawla",
+        "Squadron Leader Rakesh Sharma",
+        "Sunita Williams",
+        "Shubhanshu Shukla"
+      ],
+      "optionsHi": [
+        "कल्पना चावला",
+        "स्क्वाड्रन लीडर राकेश शर्मा",
+        "सुनीता विलियम्स",
+        "शुभांशु शुक्ला"
+      ],
+      "correctIndex": 1,
+      "trick": "Rakesh Sharma (Soyuz T-11, 1984) — Indira Gandhi ke sawal par bole: 'Sare Jahan Se Accha'."
+    },
+    {
+      "id": "sgk_bha_087",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian woman to climb Mount Everest (1984)?",
+      "questionHi": "माउंट एवरेस्ट फतह करने वाली पहली भारतीय महिला (1984) कौन थीं?",
+      "optionsEn": [
+        "Santosh Yadav",
+        "Bachendri Pal",
+        "Arunima Sinha",
+        "Premlata Agarwal"
+      ],
+      "optionsHi": [
+        "संतोष यादव",
+        "बछेंद्री पाल",
+        "अरुणिमा सिन्हा",
+        "प्रेमलता अग्रवाल"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Indian woman = Bachendri Pal (1984); Twice = Santosh Yadav; 1st female amputee = Arunima Sinha."
+    },
+    {
+      "id": "sgk_bha_088",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first woman IPS officer of India (1972)?",
+      "questionHi": "भारत की पहली महिला आईपीएस (IPS) अधिकारी (1972) कौन थीं?",
+      "optionsEn": [
+        "Anna Rajam Malhotra",
+        "Kiran Bedi",
+        "Kanchan Chaudhary",
+        "Meera Borwankar"
+      ],
+      "optionsHi": [
+        "अन्ना राजम मल्होत्रा",
+        "किरण बेदी",
+        "कंचन चौधरी",
+        "मीरा बोरवणकर"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Woman IPS = Kiran Bedi; 1st Woman IAS = Anna Rajam Malhotra."
+    },
+    {
+      "id": "sgk_bha_089",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian to swim across the English Channel (1958)?",
+      "questionHi": "इंग्लिश चैनल तैरकर पार करने वाले पहले भारतीय (1958) कौन थे?",
+      "optionsEn": [
+        "Mihir Sen",
+        "Arati Saha",
+        "Bula Choudhury",
+        "Sajan Prakash"
+      ],
+      "optionsHi": [
+        "मिहिर सेन",
+        "आरती साहा",
+        "बुला चौधरी",
+        "साजन प्रकाश"
+      ],
+      "correctIndex": 0,
+      "trick": "1st Indian Man = Mihir Sen (1958); 1st Indian/Asian Woman = Arati Saha (1959)."
+    },
+    {
+      "id": "sgk_bha_090",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Chief Election Commissioner (CEC) of India?",
+      "questionHi": "भारत के पहले मुख्य चुनाव आयुक्त (CEC) कौन थे?",
+      "optionsEn": [
+        "T.N. Seshan",
+        "Sukumar Sen",
+        "V.S. Ramadevi",
+        "K.V.K. Sundaram"
+      ],
+      "optionsHi": [
+        "टी.एन. शेषन",
+        "सुकुमार सेन",
+        "वी.एस. रमादेवी",
+        "के.वी.के. सुंदरम"
+      ],
+      "correctIndex": 1,
+      "trick": "1st CEC = Sukumar Sen; 1st Woman CEC = V.S. Ramadevi."
+    },
+    {
+      "id": "sgk_bha_091",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Chief Justice of India (CJI)?",
+      "questionHi": "भारत के पहले मुख्य न्यायाधीश (CJI) कौन थे?",
+      "optionsEn": [
+        "Justice M. Patanjali Sastri",
+        "Justice Harilal J. Kania",
+        "Justice P.N. Bhagwati",
+        "Justice Y.V. Chandrachud"
+      ],
+      "optionsHi": [
+        "न्यायमूर्ति एम. पतंजलि शास्त्री",
+        "न्यायमूर्ति हीरालाल जे. कानिया",
+        "न्यायमूर्ति पी.एन. भगवती",
+        "न्यायमूर्ति वाई.वी. चंद्रचूड़"
+      ],
+      "correctIndex": 1,
+      "trick": "H.J. Kania = 1st CJI (1950); P.N. Bhagwati = Father of PIL in India."
+    },
+    {
+      "id": "sgk_bha_092",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which was India's FIRST satellite launched in April 1975?",
+      "questionHi": "अप्रैल 1975 में प्रक्षेपित भारत का पहला उपग्रह कौन-सा था?",
+      "optionsEn": [
+        "Bhaskara-I",
+        "Aryabhata",
+        "Rohini",
+        "INSAT-1A"
+      ],
+      "optionsHi": [
+        "भास्कर-I",
+        "आर्यभट्ट (Aryabhata)",
+        "रोहिणी",
+        "इनसैट-1A"
+      ],
+      "correctIndex": 1,
+      "trick": "Aryabhata (19 April 1975, USSR ke Kapustin Yar se launch)."
+    },
+    {
+      "id": "sgk_bha_093",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "What was the codename of India's first nuclear test conducted at Pokhran in May 1974?",
+      "questionHi": "मई 1974 में पोखरण में किए गए भारत के पहले परमाणु परीक्षण का कोडनेम क्या था?",
+      "optionsEn": [
+        "Operation Shakti",
+        "Smiling Buddha",
+        "Operation Vijay",
+        "Operation Meghdoot"
+      ],
+      "optionsHi": [
+        "ऑपरेशन शक्ति",
+        "स्माइलिंग बुद्धा (Smiling Buddha)",
+        "ऑपरेशन विजय",
+        "ऑपरेशन मेघदूत"
+      ],
+      "correctIndex": 1,
+      "trick": "1974 Pokhran-I = Smiling Buddha; 11 May 1998 Pokhran-II = Operation Shakti (11 May = National Technology Day!)."
+    },
+    {
+      "id": "sgk_bha_094",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which was India's first silent feature film (1913) and first talkie/sound film (1931)?",
+      "questionHi": "भारत की पहली मूक फिल्म (1913) और पहली बोलती फिल्म (1931) कौन-सी थी?",
+      "optionsEn": [
+        "Raja Harishchandra and Alam Ara",
+        "Alam Ara and Mother India",
+        "Raja Harishchandra and Kisan Kanya",
+        "Pather Panchali and Alam Ara"
+      ],
+      "optionsHi": [
+        "राजा हरिश्चंद्र और आलम आरा",
+        "आलम आरा और मदर इंडिया",
+        "राजा हरिश्चंद्र और किसान कन्या",
+        "पाथेर पांचाली और आलम आरा"
+      ],
+      "correctIndex": 0,
+      "trick": "1st Silent = Raja Harishchandra (1913, Dadasaheb Phalke); 1st Talkie = Alam Ara (1931, Ardeshir Irani); 1st Colour = Kisan Kanya (1937)."
+    },
+    {
+      "id": "sgk_bha_095",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Field Marshal of the Indian Army?",
+      "questionHi": "भारतीय सेना के पहले फील्ड मार्शल कौन थे?",
+      "optionsEn": [
+        "General K.M. Cariappa",
+        "Field Marshal Sam Manekshaw",
+        "General Bipin Rawat",
+        "General Arjan Singh"
+      ],
+      "optionsHi": [
+        "जनरल के.एम. करियप्पा",
+        "फील्ड मार्शल सैम मानेकशॉ",
+        "जनरल बिपिन रावत",
+        "जनरल अर्जन सिंह"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Field Marshal = Sam Manekshaw (1973); 1st Indian Commander-in-Chief = K.M. Cariappa; 1st CDS = Gen Bipin Rawat."
+    },
+    {
+      "id": "sgk_bha_096",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which is India's first indigenous aircraft carrier commissioned in 2022?",
+      "questionHi": "2022 में नौसेना में शामिल भारत का पहला स्वदेशी विमानवाहक पोत कौन-सा है?",
+      "optionsEn": [
+        "INS Vikramaditya",
+        "INS Vikrant (IAC-1)",
+        "INS Arihant",
+        "INS Viraat"
+      ],
+      "optionsHi": [
+        "आईएनएस विक्रमादित्य",
+        "आईएनएस विक्रांत (IAC-1)",
+        "आईएनएस अरिहंत",
+        "आईएनएस विराट"
+      ],
+      "correctIndex": 1,
+      "trick": "INS Vikrant (Cochin Shipyard) = 1st indigenous Aircraft Carrier; INS Arihant = 1st indigenous Nuclear Submarine."
+    },
+    {
+      "id": "sgk_bha_097",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which is the longest railway platform in the world (Guinness World Record)?",
+      "questionHi": "विश्व का सबसे लंबा रेलवे प्लेटफॉर्म (गिनीज़ वर्ल्ड रिकॉर्ड) कहाँ स्थित है?",
+      "optionsEn": [
+        "Gorakhpur (UP)",
+        "Hubballi (Shree Siddharoodha Swamiji Junction, Karnataka)",
+        "Kollam (Kerala)",
+        "Kharagpur (WB)"
+      ],
+      "optionsHi": [
+        "गोरखपुर (यूपी)",
+        "हुबली (श्री सिद्धारूढ़ स्वामीजी जंक्शन, कर्नाटक)",
+        "कोल्लम (केरल)",
+        "खड़गपुर (पश्चिम बंगाल)"
+      ],
+      "correctIndex": 1,
+      "trick": "Hubballi, Karnataka (1,507 metres) — pehle Gorakhpur (1,366 m) tha."
+    },
+    {
+      "id": "sgk_bha_098",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which is India's highest waterfall (plunge/tiered) located in Karnataka?",
+      "questionHi": "कर्नाटक में स्थित भारत का सबसे ऊंचा जलप्रपात (Waterfall) कौन-सा है?",
+      "optionsEn": [
+        "Jog Falls",
+        "Kunchikal Falls (Varahi River)",
+        "Dudhsagar Falls",
+        "Shivasamudram Falls"
+      ],
+      "optionsHi": [
+        "जोग जलप्रपात",
+        "कुंचिकल जलप्रपात (वराही नदी)",
+        "दूधसागर जलप्रपात",
+        "शिवसमुद्रम जलप्रपात"
+      ],
+      "correctIndex": 1,
+      "trick": "Kunchikal Falls (455 m, Shimoga, Karnataka, Varahi river) = highest tiered waterfall in India."
+    },
+    {
+      "id": "sgk_bha_099",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which is the longest highway tunnel in the world above 10,000 feet, located in Himachal Pradesh?",
+      "questionHi": "हिमाचल प्रदेश में 10,000 फीट से अधिक ऊंचाई पर स्थित दुनिया की सबसे लंबी राजमार्ग सुरंग कौन-सी है?",
+      "optionsEn": [
+        "Chenani-Nashri Tunnel",
+        "Atal Tunnel (Rohtang)",
+        "Zoji La Tunnel",
+        "Sela Tunnel"
+      ],
+      "optionsHi": [
+        "चेनानी-नाशरी सुरंग",
+        "अटल सुरंग (रोहतांग)",
+        "जोजिला सुरंग",
+        "सेला सुरंग"
+      ],
+      "correctIndex": 1,
+      "trick": "Atal Tunnel (9.02 km, Leh-Manali highway, Pir Panjal range)."
+    },
+    {
+      "id": "sgk_bha_100",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which is India's longest sea bridge inaugurated in January 2024?",
+      "questionHi": "जनवरी 2024 में उद्घाटित भारत का सबसे लंबा समुद्री पुल (Sea Bridge) कौन-सा है?",
+      "optionsEn": [
+        "Bandra-Worli Sea Link",
+        "Atal Setu (Mumbai Trans Harbour Link — 21.8 km)",
+        "Bhupen Hazarika Setu",
+        "Bogibeel Bridge"
+      ],
+      "optionsHi": [
+        "बांद्रा-वर्ली सी लिंक",
+        "अटल सेतु (मुंबई ट्रांस हार्बर लिंक — 21.8 किमी)",
+        "भूपेन हजारिका सेतु",
+        "बोगीबील ब्रिज"
+      ],
+      "correctIndex": 1,
+      "trick": "Atal Setu (MTHL, 21.8 km) = Longest Sea Bridge; Bhupen Hazarika (Dhola-Sadiya, 9.15 km, Assam) = Longest River Bridge."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -33,13 +33,22 @@
           "questionCount": 100,
           "assetPath": "chapters/static_rivers_dams_temples.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_rivers_dams_temples.json"
+        },
+        {
+          "id": "static_books_hq_awards",
+          "subject": "Static GK",
+          "title": "Books & Authors, Intl HQs, Awards, Days & Sports (100 PYQs)",
+          "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
+          "questionCount": 100,
+          "assetPath": "chapters/static_books_hq_awards.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_books_hq_awards.json"
         }
       ]
     },
     {
       "id": "gs",
       "title": "General Studies (GS)",
-      "subtitle": "Polity, History, Science — Chapter-wise + Mixed",
+      "subtitle": "Polity, History, Science, Geography & Economics — Chapter-wise + Mixed",
       "chapters": [
         {
           "id": "gs_polity_articles",
@@ -67,6 +76,24 @@
           "questionCount": 100,
           "assetPath": "chapters/gs_science_core.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_science_core.json"
+        },
+        {
+          "id": "gs_indian_geography",
+          "subject": "Geography (GS)",
+          "title": "Indian & World Geography: Peaks, Passes, Rivers, Soils & Census (100 PYQs)",
+          "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_indian_geography.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_indian_geography.json"
+        },
+        {
+          "id": "gs_economics_rbi",
+          "subject": "Economics & RBI (GS)",
+          "title": "Indian Economy, RBI, Five-Year Plans & Banking Awareness (100 PYQs)",
+          "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_economics_rbi.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_economics_rbi.json"
         }
       ]
     },

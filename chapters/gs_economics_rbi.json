@@ -1,0 +1,2109 @@
+{
+  "id": "gs_economics_rbi",
+  "section": "gs",
+  "subject": "Economics & RBI (GS)",
+  "title": "Indian Economy, RBI, Five-Year Plans & Banking Awareness (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
+  "questions": [
+    {
+      "id": "gs_eco_001",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "On which date was the Reserve Bank of India (RBI) established under the RBI Act, 1934?",
+      "questionHi": "आरबीआई अधिनियम 1934 के तहत भारतीय रिज़र्व बैंक (RBI) की स्थापना किस तिथि को हुई थी?",
+      "optionsEn": [
+        "1 January 1935",
+        "1 April 1935",
+        "1 January 1949",
+        "1 July 1955"
+      ],
+      "optionsHi": [
+        "1 जनवरी 1935",
+        "1 अप्रैल 1935",
+        "1 जनवरी 1949",
+        "1 जुलाई 1955"
+      ],
+      "correctIndex": 1,
+      "trick": "RBI est: 1 April 1935 (Kolkata, 1937 me Mumbai shift); Nationalized: 1 Jan 1949; Recommendation: Hilton Young Commission."
+    },
+    {
+      "id": "gs_eco_002",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "On the recommendation of which Commission was the RBI established?",
+      "questionHi": "भारतीय रिज़र्व बैंक (RBI) की स्थापना किस आयोग की सिफारिश पर की गई थी?",
+      "optionsEn": [
+        "Narasimham Committee",
+        "Hilton Young Commission (1926)",
+        "Kelkar Committee",
+        "Urjit Patel Committee"
+      ],
+      "optionsHi": [
+        "नरसिम्हम समिति",
+        "हिल्टन यंग कमीशन (1926)",
+        "केलकर समिति",
+        "उर्जित पटेल समिति"
+      ],
+      "correctIndex": 1,
+      "trick": "Hilton Young Commission (Royal Commission on Indian Currency and Finance)."
+    },
+    {
+      "id": "gs_eco_003",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Who was the first Governor of RBI and the first INDIAN Governor of RBI respectively?",
+      "questionHi": "आरबीआई के पहले गवर्नर और पहले भारतीय गवर्नर क्रमशः कौन थे?",
+      "optionsEn": [
+        "Sir Osborne Smith and C.D. Deshmukh",
+        "C.D. Deshmukh and Benegal Rama Rau",
+        "Sir James Taylor and C.D. Deshmukh",
+        "Osborne Smith and Manmohan Singh"
+      ],
+      "optionsHi": [
+        "सर ऑसबॉर्न स्मिथ और सी.डी. देशमुख",
+        "सी.डी. देशमुख और बेनेगल रामा राव",
+        "सर जेम्स टेलर और सी.डी. देशमुख",
+        "ऑसबॉर्न स्मिथ और मनमोहन सिंह"
+      ],
+      "correctIndex": 0,
+      "trick": "1st Governor = Sir Osborne Smith (1935); 1st Indian Governor = C.D. Deshmukh (1943)."
+    },
+    {
+      "id": "gs_eco_004",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the 'Repo Rate'?",
+      "questionHi": "'रेपो रेट' (Repo Rate) क्या होता है?",
+      "optionsEn": [
+        "Rate at which banks lend to customers",
+        "Rate at which RBI lends short-term funds to commercial banks against govt securities",
+        "Rate at which RBI borrows from banks",
+        "Minimum cash banks keep with RBI"
+      ],
+      "optionsHi": [
+        "वह दर जिस पर बैंक ग्राहकों को लोन देते हैं",
+        "वह दर जिस पर RBI सरकारी प्रतिभूतियों के बदले बैंकों को अल्पकालिक लोन देता है",
+        "वह दर जिस पर RBI बैंकों से उधार लेता है",
+        "बैंकों द्वारा RBI के पास रखा गया न्यूनतम कैश"
+      ],
+      "correctIndex": 1,
+      "trick": "Repo (Repurchase Option) = RBI -> Banks short-term loan. Inflation badhne par RBI Repo Rate BADHATA hai."
+    },
+    {
+      "id": "gs_eco_005",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the Cash Reserve Ratio (CRR)?",
+      "questionHi": "नकद आरक्षित अनुपात (CRR) क्या है?",
+      "optionsEn": [
+        "Percentage of NDTL banks keep with themselves in gold",
+        "Percentage of NDTL commercial banks must keep as cash with RBI (earns 0% interest)",
+        "Rate for overnight emergency loans",
+        "Ratio of bad loans to total loans"
+      ],
+      "optionsHi": [
+        "NDTL का वह हिस्सा जो बैंक सोने में खुद के पास रखते हैं",
+        "NDTL का वह हिस्सा जो बैंकों को नकद के रूप में RBI के पास रखना होता है (0% ब्याज)",
+        "आपातकालीन ओवरनाइट लोन की दर",
+        "बुरे लोन का अनुपात"
+      ],
+      "correctIndex": 1,
+      "trick": "CRR = Cash with RBI (no interest); SLR = Cash/Gold/Govt Securities with bank itself!"
+    },
+    {
+      "id": "gs_eco_006",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "How many members are there in the Monetary Policy Committee (MPC) of India?",
+      "questionHi": "भारत की मौद्रिक नीति समिति (MPC) में कुल कितने सदस्य होते हैं?",
+      "optionsEn": [
+        "4 members",
+        "5 members",
+        "6 members (3 RBI + 3 Govt)",
+        "8 members"
+      ],
+      "optionsHi": [
+        "4 सदस्य",
+        "5 सदस्य",
+        "6 सदस्य (3 RBI + 3 सरकार)",
+        "8 सदस्य"
+      ],
+      "correctIndex": 2,
+      "trick": "MPC (Section 45ZB of RBI Act, 2016) = 6 members, Chairman = RBI Governor (casting vote), inflation target = 4% (±2%)."
+    },
+    {
+      "id": "gs_eco_007",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Who signs the ₹1 currency note in India?",
+      "questionHi": "भारत में ₹1 के नोट पर किसके हस्ताक्षर होते हैं?",
+      "optionsEn": [
+        "RBI Governor",
+        "Finance Secretary of India",
+        "Union Finance Minister",
+        "Prime Minister"
+      ],
+      "optionsHi": [
+        "आरबीआई गवर्नर",
+        "भारत के वित्त सचिव (Finance Secretary)",
+        "केंद्रीय वित्त मंत्री",
+        "प्रधानमंत्री"
+      ],
+      "correctIndex": 1,
+      "trick": "₹1 note & all coins = Ministry of Finance (Finance Secretary sign); ₹2 se ₹500 tak sabhi notes = RBI Governor!"
+    },
+    {
+      "id": "gs_eco_008",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "How many languages are printed on the language panel of an Indian currency note (excluding Hindi & English on front)?",
+      "questionHi": "भारतीय करेंसी नोट के लैंग्वेज पैनल पर कितनी भाषाएं लिखी होती हैं?",
+      "optionsEn": [
+        "14 languages",
+        "15 languages (Total 17 with Hindi & English)",
+        "18 languages",
+        "22 languages"
+      ],
+      "optionsHi": [
+        "14 भाषाएं",
+        "15 भाषाएं (हिंदी व अंग्रेज़ी सहित कुल 17)",
+        "18 भाषाएं",
+        "22 भाषाएं"
+      ],
+      "correctIndex": 1,
+      "trick": "Language panel = 15 languages; Front par Hindi + English milakar total 17 languages hoti hain!"
+    },
+    {
+      "id": "gs_eco_009",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the maximum deposit insurance cover per depositor per bank provided by DICGC (RBI subsidiary)?",
+      "questionHi": "आरबीआई की सहायक संस्था DICGC द्वारा प्रति जमाकर्ता प्रति बैंक अधिकतम कितना बीमा कवर दिया जाता है?",
+      "optionsEn": [
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh"
+      ],
+      "optionsHi": [
+        "₹1 लाख",
+        "₹2 लाख",
+        "₹5 लाख",
+        "₹10 लाख"
+      ],
+      "correctIndex": 2,
+      "trick": "DICGC (1978, HQ Mumbai) = ₹5 lakh per depositor per bank (Principal + Interest)."
+    },
+    {
+      "id": "gs_eco_010",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "In which year were 14 major commercial banks nationalized in India?",
+      "questionHi": "भारत में 14 प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण किस वर्ष किया गया था?",
+      "optionsEn": [
+        "1955",
+        "1969 (19 July)",
+        "1980",
+        "1991"
+      ],
+      "optionsHi": [
+        "1955",
+        "1969 (19 जुलाई)",
+        "1980",
+        "1991"
+      ],
+      "correctIndex": 1,
+      "trick": "19 July 1969 = 14 banks (Indira Gandhi); 15 April 1980 = 6 more banks; SBI nationalized = 1 July 1955 (from Imperial Bank of India)."
+    },
+    {
+      "id": "gs_eco_011",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Which institution is the apex development bank for Agriculture and Rural Development in India (est. 12 July 1982)?",
+      "questionHi": "भारत में कृषि और ग्रामीण विकास के लिए सर्वोच्च विकास बैंक (स्थापना 12 जुलाई 1982) कौन-सा है?",
+      "optionsEn": [
+        "SIDBI",
+        "NABARD",
+        "EXIM Bank",
+        "NHB"
+      ],
+      "optionsHi": [
+        "सिडबी",
+        "नाबार्ड (NABARD)",
+        "एक्ज़िम बैंक",
+        "एनएचबी"
+      ],
+      "correctIndex": 1,
+      "trick": "NABARD (12 July 1982, B. Sivaraman Committee, HQ Mumbai); SIDBI (1990, HQ Lucknow — MSMEs)."
+    },
+    {
+      "id": "gs_eco_012",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Where is the headquarters of SIDBI (Small Industries Development Bank of India) located?",
+      "questionHi": "भारतीय लघु उद्योग विकास बैंक (SIDBI) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai",
+        "Lucknow (Uttar Pradesh)",
+        "New Delhi",
+        "Bengaluru"
+      ],
+      "optionsHi": [
+        "मुंबई",
+        "लखनऊ (उत्तर प्रदेश)",
+        "नई दिल्ली",
+        "बेंगलुरु"
+      ],
+      "correctIndex": 1,
+      "trick": "RBI, SEBI, NABARD, EXIM = Mumbai; SIDBI = Lucknow; IRDAI = Hyderabad; PFRDA & NHB = New Delhi!"
+    },
+    {
+      "id": "gs_eco_013",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Where is the headquarters of IRDAI (Insurance Regulatory and Development Authority of India) located?",
+      "questionHi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai",
+        "Hyderabad (Telangana)",
+        "New Delhi",
+        "Chennai"
+      ],
+      "optionsHi": [
+        "मुंबई",
+        "हैदराबाद (तेलंगाना)",
+        "नई दिल्ली",
+        "चेन्नई"
+      ],
+      "correctIndex": 1,
+      "trick": "IRDAI (1999, Malhotra Committee) -> HQ: Hyderabad."
+    },
+    {
+      "id": "gs_eco_014",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "SEBI (Securities and Exchange Board of India) got statutory status in which year?",
+      "questionHi": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) को वैधानिक दर्जा (Statutory Status) किस वर्ष मिला?",
+      "optionsEn": [
+        "1988",
+        "1992 (SEBI Act 1992)",
+        "1995",
+        "2000"
+      ],
+      "optionsHi": [
+        "1988",
+        "1992 (सेबी अधिनियम 1992)",
+        "1995",
+        "2000"
+      ],
+      "correctIndex": 1,
+      "trick": "SEBI formed: 12 April 1988; Statutory status: 30 Jan 1992 (HQ Mumbai — Capital market regulator)."
+    },
+    {
+      "id": "gs_eco_015",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Which organization operates UPI, RuPay, IMPS, FASTag, and Bharat BillPay in India?",
+      "questionHi": "भारत में UPI, RuPay, IMPS, FASTag और Bharat BillPay का संचालन कौन-सी संस्था करती है?",
+      "optionsEn": [
+        "RBI directly",
+        "NPCI (National Payments Corporation of India)",
+        "SBI",
+        "SEBI"
+      ],
+      "optionsHi": [
+        "सीधे RBI",
+        "एनपीसीआई (NPCI)",
+        "एसबीआई",
+        "सेबी"
+      ],
+      "correctIndex": 1,
+      "trick": "NPCI (est 2008 by RBI + IBA, HQ Mumbai) operates UPI, RuPay, IMPS, AePS, NACH, FASTag."
+    },
+    {
+      "id": "gs_eco_016",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the minimum transfer amount for RTGS (Real Time Gross Settlement)?",
+      "questionHi": "आरटीजीएस (RTGS) के माध्यम से लेन-देन की न्यूनतम सीमा कितनी है?",
+      "optionsEn": [
+        "₹1",
+        "₹1 lakh",
+        "₹2 lakh (No upper limit)",
+        "₹5 lakh"
+      ],
+      "optionsHi": [
+        "₹1",
+        "₹1 लाख",
+        "₹2 लाख (कोई ऊपरी सीमा नहीं)",
+        "₹5 लाख"
+      ],
+      "correctIndex": 2,
+      "trick": "RTGS = Min ₹2 lakh, Max No limit (24×7); NEFT = No minimum, No maximum (24×7)."
+    },
+    {
+      "id": "gs_eco_017",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "How many alphanumeric characters are there in an IFSC code?",
+      "questionHi": "बैंक के IFSC कोड में कुल कितने अल्फ़ान्यूमेरिक अक्षर होते हैं?",
+      "optionsEn": [
+        "9",
+        "11 (4 Bank + 0 + 6 Branch)",
+        "12",
+        "16"
+      ],
+      "optionsHi": [
+        "9",
+        "11 (4 बैंक + 0 + 6 ब्रांच)",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "trick": "IFSC = 11 digits (5th character is always 0); MICR = 9 digits; Aadhaar = 12 digits; PAN = 10 characters; SWIFT = 8 or 11."
+    },
+    {
+      "id": "gs_eco_018",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is a Non-Performing Asset (NPA) in banking?",
+      "questionHi": "बैंकिंग में गैर-निष्पादित परिसंपत्ति (NPA) किसे कहते हैं?",
+      "optionsEn": [
+        "Loan overdue for 30 days",
+        "Loan whose interest or principal remains overdue for more than 90 days",
+        "Any agriculture loan",
+        "A bank's fixed deposit"
+      ],
+      "optionsHi": [
+        "30 दिन से बकाया लोन",
+        "ऐसा लोन जिसका ब्याज या मूलधन 90 दिनों से अधिक समय से बकाया हो",
+        "कोई भी कृषि लोन",
+        "बैंक की फिक्स्ड डिपॉज़िट"
+      ],
+      "correctIndex": 1,
+      "trick": "NPA = Overdue > 90 days (Sub-standard <=12 months, Doubtful >12 months, Loss asset)."
+    },
+    {
+      "id": "gs_eco_019",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Under Priority Sector Lending (PSL), domestic scheduled commercial banks must lend what % of ANBC to priority sectors?",
+      "questionHi": "प्राथमिकता क्षेत्र ऋण (PSL) के तहत घरेलू वाणिज्यिक बैंकों को ANBC का कितना प्रतिशत प्राथमिकता क्षेत्रों को देना होता है?",
+      "optionsEn": [
+        "25%",
+        "40% (18% Agriculture)",
+        "50%",
+        "75%"
+      ],
+      "optionsHi": [
+        "25%",
+        "40% (18% कृषि)",
+        "50%",
+        "75%"
+      ],
+      "correctIndex": 1,
+      "trick": "Commercial Banks = 40% PSL; Regional Rural Banks (RRBs) & Small Finance Banks (SFBs) = 75% PSL!"
+    },
+    {
+      "id": "gs_eco_020",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "In which year was the first Regional Rural Bank (Prathama Bank, Moradabad) established?",
+      "questionHi": "भारत का पहला क्षेत्रीय ग्रामीण बैंक (प्रथमा बैंक, मुरादाबाद) किस वर्ष स्थापित हुआ था?",
+      "optionsEn": [
+        "1969",
+        "2 October 1975",
+        "1982",
+        "1991"
+      ],
+      "optionsHi": [
+        "1969",
+        "2 अक्टूबर 1975",
+        "1982",
+        "1991"
+      ],
+      "correctIndex": 1,
+      "trick": "2 Oct 1975 (Narasimham Working Group); Ownership ratio: Centre 50% : Sponsor Bank 35% : State Govt 15%!"
+    },
+    {
+      "id": "gs_eco_021",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the 'Lender of Last Resort' in the Indian financial system?",
+      "questionHi": "भारतीय वित्तीय प्रणाली में 'अंतिम ऋणदाता' (Lender of Last Resort) किसे कहा जाता है?",
+      "optionsEn": [
+        "State Bank of India",
+        "Reserve Bank of India (RBI)",
+        "Ministry of Finance",
+        "World Bank"
+      ],
+      "optionsHi": [
+        "भारतीय स्टेट बैंक",
+        "भारतीय रिज़र्व बैंक (RBI)",
+        "वित्त मंत्रालय",
+        "विश्व बैंक"
+      ],
+      "correctIndex": 1,
+      "trick": "RBI = Bankers' Bank, Monetary Authority & Lender of Last Resort."
+    },
+    {
+      "id": "gs_eco_022",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Which rate is known as the 'Policy Rate' in India?",
+      "questionHi": "भारत में किस दर को 'पॉलिसी रेट' (Policy Rate) कहा जाता है?",
+      "optionsEn": [
+        "Bank Rate",
+        "Repo Rate",
+        "SLR",
+        "Base Rate"
+      ],
+      "optionsHi": [
+        "बैंक रेट",
+        "रेपो रेट (Repo Rate)",
+        "एसएलआर",
+        "बेस रेट"
+      ],
+      "correctIndex": 1,
+      "trick": "Repo Rate = Benchmark Policy Rate decided bi-monthly by MPC."
+    },
+    {
+      "id": "gs_eco_023",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Open Market Operations (OMO) by RBI refers to:",
+      "questionHi": "आरबीआई के 'ओपन मार्केट ऑपरेशंस' (OMO) का क्या अर्थ है?",
+      "optionsEn": [
+        "Opening new bank branches",
+        "Buying and selling of Government Securities (G-Secs) to manage liquidity",
+        "Trading in stock market shares",
+        "Printing new notes"
+      ],
+      "optionsHi": [
+        "नई बैंक शाखाएं खोलना",
+        "बाज़ार में तरलता नियंत्रित करने हेतु सरकारी प्रतिभूतियों (G-Secs) की खरीद-बिक्री",
+        "शेयर बाज़ार में ट्रेडिंग",
+        "नए नोट छापना"
+      ],
+      "correctIndex": 1,
+      "trick": "RBI G-Sec bechta hai -> market se cash khinchta hai (inflation control); G-Sec kharidta hai -> liquidity badhati hai."
+    },
+    {
+      "id": "gs_eco_024",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Which committee is associated with Banking Sector Reforms (1991 & 1998) in India?",
+      "questionHi": "भारत में बैंकिंग क्षेत्र के सुधारों (1991 और 1998) से कौन-सी समिति संबंधित है?",
+      "optionsEn": [
+        "Tendulkar Committee",
+        "Narasimham Committee",
+        "Rangarajan Committee",
+        "Sarkaria Committee"
+      ],
+      "optionsHi": [
+        "तेंदुलकर समिति",
+        "नरसिम्हम समिति (Narasimham)",
+        "रंगराजन समिति",
+        "सरकारिया समिति"
+      ],
+      "correctIndex": 1,
+      "trick": "Narasimham Committee = Banking Reforms; Nachiket Mor = Payments Banks; Bimal Jalan = RBI Economic Capital Framework."
+    },
+    {
+      "id": "gs_eco_025",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the minimum paid-up capital required to set up a Payments Bank in India?",
+      "questionHi": "भारत में पेमेंट्स बैंक (Payments Bank) स्थापित करने के लिए न्यूनतम चुकता पूंजी कितनी आवश्यक है?",
+      "optionsEn": [
+        "₹50 crore",
+        "₹100 crore",
+        "₹200 crore",
+        "₹500 crore"
+      ],
+      "optionsHi": [
+        "₹50 करोड़",
+        "₹100 करोड़",
+        "₹200 करोड़",
+        "₹500 करोड़"
+      ],
+      "correctIndex": 1,
+      "trick": "Payments Bank = ₹100 cr (loans/credit card nahi de sakta, max ₹2 lakh deposit); Small Finance Bank = ₹200 cr."
+    },
+    {
+      "id": "gs_eco_026",
+      "ruleId": 0,
+      "topic": "National Income",
+      "questionEn": "What is the formula connecting GNP (Gross National Product) and GDP (Gross Domestic Product)?",
+      "questionHi": "सकल राष्ट्रीय उत्पाद (GNP) और सकल घरेलू उत्पाद (GDP) के बीच सही सूत्र क्या है?",
+      "optionsEn": [
+        "GNP = GDP - Depreciation",
+        "GNP = GDP + Net Factor Income from Abroad (NFIA)",
+        "GNP = GDP - Indirect Taxes",
+        "GNP = GDP + Subsidies"
+      ],
+      "optionsHi": [
+        "GNP = GDP - मूल्यह्रास",
+        "GNP = GDP + विदेशों से शुद्ध कारक आय (NFIA)",
+        "GNP = GDP - अप्रत्यक्ष कर",
+        "GNP = GDP + सब्सिडी"
+      ],
+      "correctIndex": 1,
+      "trick": "GDP + NFIA = GNP; GNP - Depreciation = NNP; NNP at Factor Cost = National Income!"
+    },
+    {
+      "id": "gs_eco_027",
+      "ruleId": 0,
+      "topic": "National Income",
+      "questionEn": "Who made the FIRST attempt to calculate National Income in India (1867–68)?",
+      "questionHi": "भारत में राष्ट्रीय आय (National Income) की गणना का पहला प्रयास (1867–68) किसने किया था?",
+      "optionsEn": [
+        "V.K.R.V. Rao",
+        "Dadabhai Naoroji",
+        "P.C. Mahalanobis",
+        "Amartya Sen"
+      ],
+      "optionsHi": [
+        "वी.के.आर.वी. राव",
+        "दादाभाई नौरोजी (₹20 प्रति व्यक्ति)",
+        "पी.सी. महालनोबिस",
+        "अमर्त्य सेन"
+      ],
+      "correctIndex": 1,
+      "trick": "First attempt = Dadabhai Naoroji (₹20/capita); First scientific estimate = Dr. V.K.R.V. Rao (1931–32)."
+    },
+    {
+      "id": "gs_eco_028",
+      "ruleId": 0,
+      "topic": "National Income",
+      "questionEn": "Which organization currently calculates and publishes India's GDP and National Income data?",
+      "questionHi": "वर्तमान में भारत के जीडीपी और राष्ट्रीय आय के आंकड़े कौन-सी संस्था जारी करती है?",
+      "optionsEn": [
+        "RBI",
+        "NSO (National Statistical Office, under MoSPI)",
+        "NITI Aayog",
+        "Finance Ministry"
+      ],
+      "optionsHi": [
+        "आरबीआई",
+        "एनएसओ (राष्ट्रीय सांख्यिकी कार्यालय — MoSPI)",
+        "नीति आयोग",
+        "वित्त मंत्रालय"
+      ],
+      "correctIndex": 1,
+      "trick": "2019 me CSO + NSSO merge hokar NSO (National Statistical Office) bana under MoSPI."
+    },
+    {
+      "id": "gs_eco_029",
+      "ruleId": 0,
+      "topic": "National Income",
+      "questionEn": "Which sector contributes the HIGHEST share (~54%+) to India's GDP?",
+      "questionHi": "भारत की जीडीपी में सर्वाधिक योगदान (~54%+) किस क्षेत्र का है?",
+      "optionsEn": [
+        "Primary Sector (Agriculture)",
+        "Secondary Sector (Manufacturing)",
+        "Tertiary Sector (Services)",
+        "Mining Sector"
+      ],
+      "optionsHi": [
+        "प्राथमिक क्षेत्र (कृषि)",
+        "द्वितीयक क्षेत्र (विनिर्माण)",
+        "तृतीयक क्षेत्र (सेवा क्षेत्र / Services)",
+        "खनन क्षेत्र"
+      ],
+      "correctIndex": 2,
+      "trick": "GDP share: Tertiary (Services ~54%) > Secondary (~28%) > Primary (~18%). Employment share: Primary (Agriculture) sabse zyada!"
+    },
+    {
+      "id": "gs_eco_030",
+      "ruleId": 0,
+      "topic": "National Income",
+      "questionEn": "Net Domestic Product (NDP) is calculated by subtracting what from GDP?",
+      "questionHi": "शुद्ध घरेलू उत्पाद (NDP) प्राप्त करने के लिए जीडीपी (GDP) में से क्या घटाया जाता है?",
+      "optionsEn": [
+        "Exports",
+        "Depreciation (Consumption of Fixed Capital)",
+        "Direct Taxes",
+        "Inflation"
+      ],
+      "optionsHi": [
+        "निर्यात",
+        "मूल्यह्रास (Depreciation)",
+        "प्रत्यक्ष कर",
+        "मुद्रास्फीति"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Gross se Net banane ke liye hamesha DEPRECIATION ghatate hain!"
+    },
+    {
+      "id": "gs_eco_031",
+      "ruleId": 0,
+      "topic": "Inflation",
+      "questionEn": "What is 'Stagflation'?",
+      "questionHi": "'स्टैगफ्लेशन' (Stagflation) क्या होता है?",
+      "optionsEn": [
+        "High growth with low inflation",
+        "High inflation combined with stagnant economic growth and high unemployment",
+        "Continuous fall in prices",
+        "Hyper-speed GDP growth"
+      ],
+      "optionsHi": [
+        "कम महंगाई के साथ उच्च विकास",
+        "उच्च महंगाई + धीमी आर्थिक वृद्धि + उच्च बेरोज़गारी एक साथ",
+        "कीमतों में लगातार गिरावट",
+        "अत्यधिक तेज़ जीडीपी वृद्धि"
+      ],
+      "correctIndex": 1,
+      "trick": "Stagnation (mandi + berozgari) + Inflation (mehangai) = Stagflation."
+    },
+    {
+      "id": "gs_eco_032",
+      "ruleId": 0,
+      "topic": "Inflation",
+      "questionEn": "Which index is used by RBI as the primary measure of retail inflation in India?",
+      "questionHi": "भारत में खुदरा मुद्रास्फीति (Retail Inflation) मापने के लिए आरबीआई किस सूचकांक का उपयोग करता है?",
+      "optionsEn": [
+        "WPI (Wholesale Price Index)",
+        "CPI-Combined (Consumer Price Index)",
+        "IIP",
+        "Sensex"
+      ],
+      "optionsHi": [
+        "डब्ल्यूपीआई (WPI)",
+        "सीपीआई-कंबाइंड (उपभोक्ता मूल्य सूचकांक)",
+        "आईआईपी",
+        "सेंसेक्स"
+      ],
+      "correctIndex": 1,
+      "trick": "CPI-Combined (NSO) = Retail inflation (Goods + Services, RBI target); WPI (DPIIT) = Wholesale (sirf Goods, services nahi!)."
+    },
+    {
+      "id": "gs_eco_033",
+      "ruleId": 0,
+      "topic": "Inflation",
+      "questionEn": "During high inflation, who generally BENEFITS among debtors and creditors?",
+      "questionHi": "उच्च मुद्रास्फीति (Inflation) के दौरान कर्जदार (Debtor) और लेनदार (Creditor) में किसे लाभ होता है?",
+      "optionsEn": [
+        "Creditors (Lenders)",
+        "Debtors (Borrowers)",
+        "Fixed-salary pensioners",
+        "Bondholders"
+      ],
+      "optionsHi": [
+        "लेनदार (Creditors)",
+        "कर्जदार (Debtors / Borrowers)",
+        "निश्चित वेतन वाले पेंशनभोगी",
+        "बॉन्डधारक"
+      ],
+      "correctIndex": 1,
+      "trick": "Paise ki value gir jati hai, isliye Borrower (Debtor) ko fayda aur Lender (Creditor) ko nuksan hota hai."
+    },
+    {
+      "id": "gs_eco_034",
+      "ruleId": 0,
+      "topic": "Inflation",
+      "questionEn": "The Phillips Curve shows an inverse relationship between:",
+      "questionHi": "फिलिप्स वक्र (Phillips Curve) किन दो चीज़ों के बीच विपरीत संबंध दर्शाता है?",
+      "optionsEn": [
+        "Tax rate and tax revenue",
+        "Inflation and Unemployment",
+        "Income and Inequality",
+        "Demand and Supply"
+      ],
+      "optionsHi": [
+        "कर दर और कर राजस्व",
+        "मुद्रास्फीति (Inflation) और बेरोज़गारी (Unemployment)",
+        "आय और असमानता",
+        "मांग और आपूर्ति"
+      ],
+      "correctIndex": 1,
+      "trick": "Phillips = Inflation vs Unemployment; Laffer = Tax rate vs Revenue; Lorenz/Gini = Income Inequality; Engel = Income vs Food spend!"
+    },
+    {
+      "id": "gs_eco_035",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "The Gini Coefficient and Lorenz Curve are used to measure:",
+      "questionHi": "गिनी गुणांक (Gini Coefficient) और लॉरेंज वक्र का उपयोग किसे मापने के लिए किया जाता है?",
+      "optionsEn": [
+        "Inflation",
+        "Income Inequality",
+        "GDP growth",
+        "Fiscal Deficit"
+      ],
+      "optionsHi": [
+        "मुद्रास्फीति",
+        "आय असमानता (Income Inequality)",
+        "जीडीपी वृद्धि",
+        "राजकोषीय घाटा"
+      ],
+      "correctIndex": 1,
+      "trick": "Gini = 0 (Perfect equality) to 1 (Perfect inequality)."
+    },
+    {
+      "id": "gs_eco_036",
+      "ruleId": 0,
+      "topic": "Five-Year Plans",
+      "questionEn": "India's First Five-Year Plan (1951–1956) was based on which economic model?",
+      "questionHi": "भारत की पहली पंचवर्षीय योजना (1951–1956) किस आर्थिक मॉडल पर आधारित थी?",
+      "optionsEn": [
+        "P.C. Mahalanobis Model",
+        "Harrod-Domar Model",
+        "Gadgil Formula",
+        "Gandhian Model"
+      ],
+      "optionsHi": [
+        "पी.सी. महालनोबिस मॉडल",
+        "हैरड-डोमर मॉडल (कृषि पर फोकस)",
+        "गाडगिल फॉर्मूला",
+        "गांधीवादी मॉडल"
+      ],
+      "correctIndex": 1,
+      "trick": "1st FYP (1951–56) = Harrod-Domar (Agriculture); 2nd FYP (1956–61) = P.C. Mahalanobis (Heavy Industries)."
+    },
+    {
+      "id": "gs_eco_037",
+      "ruleId": 0,
+      "topic": "Five-Year Plans",
+      "questionEn": "During which Five-Year Plan were the Bhilai, Durgapur, and Rourkela Steel Plants established?",
+      "questionHi": "भिलाई, दुर्गापुर और राउरकेला इस्पात संयंत्र किस पंचवर्षीय योजना के दौरान स्थापित किए गए थे?",
+      "optionsEn": [
+        "First Plan",
+        "Second Five-Year Plan (1956–61)",
+        "Third Plan",
+        "Fourth Plan"
+      ],
+      "optionsHi": [
+        "प्रथम योजना",
+        "द्वितीय पंचवर्षीय योजना (1956–61)",
+        "तृतीय योजना",
+        "चतुर्थ योजना"
+      ],
+      "correctIndex": 1,
+      "trick": "2nd FYP: Bhilai (USSR, CG), Durgapur (UK, WB), Rourkela (Germany, Odisha). 3rd FYP: Bokaro (USSR, Jharkhand)."
+    },
+    {
+      "id": "gs_eco_038",
+      "ruleId": 0,
+      "topic": "Five-Year Plans",
+      "questionEn": "In which Five-Year Plan was the slogan 'Garibi Hatao' (Remove Poverty) given?",
+      "questionHi": "'गरीबी हटाओ' का नारा किस पंचवर्षीय योजना में दिया गया था?",
+      "optionsEn": [
+        "Third Plan",
+        "Fifth Five-Year Plan (1974–78)",
+        "Sixth Plan",
+        "Seventh Plan"
+      ],
+      "optionsHi": [
+        "तीसरी योजना",
+        "पांचवीं पंचवर्षीय योजना (1974–78)",
+        "छठी योजना",
+        "सातवीं योजना"
+      ],
+      "correctIndex": 1,
+      "trick": "5th FYP (1974–78, D.P. Dhar draft) = Garibi Hatao; Janata Govt ne 1 saal pehle 1978 me band karke 'Rolling Plan' laya."
+    },
+    {
+      "id": "gs_eco_039",
+      "ruleId": 0,
+      "topic": "Five-Year Plans",
+      "questionEn": "The period 1966–1969 in Indian planning history is known as:",
+      "questionHi": "भारतीय योजना इतिहास में 1966–1969 की अवधि को किस नाम से जाना जाता है?",
+      "optionsEn": [
+        "Rolling Plan",
+        "Plan Holiday (3 Annual Plans)",
+        "LPG Era",
+        "Golden Period"
+      ],
+      "optionsHi": [
+        "रोलिंग प्लान",
+        "योजना अवकाश (Plan Holiday — 3 वार्षिक योजनाएं)",
+        "एलपीजी युग",
+        "स्वर्ण काल"
+      ],
+      "correctIndex": 1,
+      "trick": "1962 China war + 1965 Pak war + drought ke baad 1966–69 = Plan Holiday (isi dauran Green Revolution aaya!)."
+    },
+    {
+      "id": "gs_eco_040",
+      "ruleId": 0,
+      "topic": "Five-Year Plans",
+      "questionEn": "What was the tenure of the LAST (12th) Five-Year Plan of India?",
+      "questionHi": "भारत की अंतिम (12वीं) पंचवर्षीय योजना का कार्यकाल क्या था?",
+      "optionsEn": [
+        "2007–2012",
+        "2012–2017",
+        "2014–2019",
+        "2015–2020"
+      ],
+      "optionsHi": [
+        "2007–2012",
+        "2012–2017 (Faster, More Inclusive & Sustainable Growth)",
+        "2014–2019",
+        "2015–2020"
+      ],
+      "correctIndex": 1,
+      "trick": "12th FYP (2012–2017) aakhiri tha; 1 Jan 2015 ko Planning Commission ki jagah NITI Aayog bana."
+    },
+    {
+      "id": "gs_eco_041",
+      "ruleId": 0,
+      "topic": "Reforms 1991",
+      "questionEn": "Who were the Prime Minister and Finance Minister during India's 1991 LPG Economic Reforms?",
+      "questionHi": "1991 के एलपीजी (LPG) आर्थिक सुधारों के समय भारत के प्रधानमंत्री और वित्त मंत्री कौन थे?",
+      "optionsEn": [
+        "Rajiv Gandhi and Pranab Mukherjee",
+        "P.V. Narasimha Rao and Dr. Manmohan Singh",
+        "Atal Bihari Vajpayee and Yashwant Sinha",
+        "V.P. Singh and Manmohan Singh"
+      ],
+      "optionsHi": [
+        "राजीव गांधी और प्रणब मुखर्जी",
+        "पी.वी. नरसिम्हा राव और डॉ. मनमोहन सिंह",
+        "अटल बिहारी वाजपेयी और यशवंत सिन्हा",
+        "वी.पी. सिंह और मनमोहन सिंह"
+      ],
+      "correctIndex": 1,
+      "trick": "1991 LPG = Liberalization, Privatization, Globalization (Rao-Manmohan Model)."
+    },
+    {
+      "id": "gs_eco_042",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "When was the Goods and Services Tax (GST) implemented in India?",
+      "questionHi": "भारत में वस्तु एवं सेवा कर (GST) कब लागू किया गया था?",
+      "optionsEn": [
+        "1 April 2017",
+        "1 July 2017",
+        "1 January 2018",
+        "8 November 2016"
+      ],
+      "optionsHi": [
+        "1 अप्रैल 2017",
+        "1 जुलाई 2017",
+        "1 जनवरी 2018",
+        "8 नवंबर 2016"
+      ],
+      "correctIndex": 1,
+      "trick": "1 July 2017 (101st Amendment, Vijay Kelkar Task Force, Destination-based Indirect Tax, Assam 1st state to ratify)."
+    },
+    {
+      "id": "gs_eco_043",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "Which of the following is a DIRECT Tax in India?",
+      "questionHi": "निम्नलिखित में से कौन-सा भारत में एक प्रत्यक्ष कर (Direct Tax) है?",
+      "optionsEn": [
+        "GST",
+        "Customs Duty",
+        "Income Tax & Corporate Tax",
+        "Excise Duty"
+      ],
+      "optionsHi": [
+        "जीएसटी",
+        "सीमा शुल्क (Customs)",
+        "आयकर और निगम कर (Income & Corporate Tax)",
+        "उत्पाद शुल्क"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Tax = Income Tax, Corporate Tax, Capital Gains, STT (CBDT handle karta hai). Indirect = GST, Customs (CBIC)."
+    },
+    {
+      "id": "gs_eco_044",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "What is 'Fiscal Deficit' in the Union Budget?",
+      "questionHi": "केंद्रीय बजट में 'राजकोषीय घाटा' (Fiscal Deficit) क्या होता है?",
+      "optionsEn": [
+        "Total Revenue minus Total Expenditure",
+        "Total Expenditure minus Total Receipts EXCLUDING Borrowings",
+        "Exports minus Imports",
+        "Interest payments only"
+      ],
+      "optionsHi": [
+        "कुल राजस्व घटा कुल व्यय",
+        "कुल व्यय घटा (उधार को छोड़कर) कुल प्राप्तियां",
+        "निर्यात घटा आयात",
+        "केवल ब्याज भुगतान"
+      ],
+      "correctIndex": 1,
+      "trick": "Fiscal Deficit = Government ki total borrowing requirement! Primary Deficit = Fiscal Deficit - Interest Payments."
+    },
+    {
+      "id": "gs_eco_045",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "In which year was the Railway Budget merged back into the Union General Budget?",
+      "questionHi": "रेल बजट को पुनः केंद्रीय आम बजट में किस वर्ष मिलाया गया था?",
+      "optionsEn": [
+        "2015",
+        "2017 (FY 2017–18)",
+        "2019",
+        "2020"
+      ],
+      "optionsHi": [
+        "2015",
+        "2017 (वित्त वर्ष 2017–18, विवेक देबरॉय समिति)",
+        "2019",
+        "2020"
+      ],
+      "correctIndex": 1,
+      "trick": "1924 Acworth Committee se alag hua tha; 2017 (Bibek Debroy Committee) me wapas merge hua!"
+    },
+    {
+      "id": "gs_eco_046",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "Who presented the first Union Budget of Independent India (26 November 1947)?",
+      "questionHi": "स्वतंत्र भारत का पहला केंद्रीय बजट (26 नवंबर 1947) किसने पेश किया था?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "R.K. Shanmukham Chetty",
+        "John Mathai",
+        "Morarji Desai"
+      ],
+      "optionsHi": [
+        "जवाहरलाल नेहरू",
+        "आर.के. षणमुखम चेट्टी",
+        "जॉन मथाई",
+        "मोरारजी देसाई"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Free India Budget = R.K. Shanmukham Chetty; 1st Republic India Budget (1950) = John Mathai; Most budgets = Morarji Desai (10 times)."
+    },
+    {
+      "id": "gs_eco_047",
+      "ruleId": 0,
+      "topic": "Unemployment",
+      "questionEn": "What is 'Disguised Unemployment' (commonly seen in Indian agriculture)?",
+      "questionHi": "भारतीय कृषि में आम तौर पर दिखने वाली 'प्रच्छन्न बेरोज़गारी' (Disguised Unemployment) क्या है?",
+      "optionsEn": [
+        "Unemployment during winter",
+        "More people employed than required, so marginal productivity of extra workers is ZERO",
+        "Unemployment due to new machines",
+        "Short-term gap between two jobs"
+      ],
+      "optionsHi": [
+        "सर्दियों में बेरोज़गारी",
+        "आवश्यकता से अधिक लोग काम पर लगे हों, जिससे अतिरिक्त श्रमिकों की सीमांत उत्पादकता शून्य हो",
+        "नई मशीनों से बेरोज़गारी",
+        "दो नौकरियों के बीच का अंतराल"
+      ],
+      "correctIndex": 1,
+      "trick": "Disguised = Marginal productivity = 0 (e.g., 5 logon ke khet me 8 log kaam kar rahe hain)."
+    },
+    {
+      "id": "gs_eco_048",
+      "ruleId": 0,
+      "topic": "Unemployment",
+      "questionEn": "Temporary unemployment when a worker leaves one job and searches for a better job is called:",
+      "questionHi": "एक नौकरी छोड़कर बेहतर नौकरी खोजने के बीच की अस्थायी बेरोज़गारी को क्या कहते हैं?",
+      "optionsEn": [
+        "Structural Unemployment",
+        "Frictional Unemployment",
+        "Cyclical Unemployment",
+        "Seasonal Unemployment"
+      ],
+      "optionsHi": [
+        "संरचनात्मक बेरोज़गारी",
+        "घर्षणात्मक बेरोज़गारी (Frictional)",
+        "चक्रीय बेरोज़गारी",
+        "मौसमी बेरोज़गारी"
+      ],
+      "correctIndex": 1,
+      "trick": "Job switch gap = Frictional; Skill mismatch = Structural; Recession = Cyclical."
+    },
+    {
+      "id": "gs_eco_049",
+      "ruleId": 0,
+      "topic": "Poverty",
+      "questionEn": "Suresh Tendulkar Committee and C. Rangarajan Committee in India are associated with:",
+      "questionHi": "भारत में सुरेश तेंदुलकर समिति और सी. रंगराजन समिति किससे संबंधित हैं?",
+      "optionsEn": [
+        "Banking mergers",
+        "Estimation of Poverty Line",
+        "GST rates",
+        "Railway safety"
+      ],
+      "optionsHi": [
+        "बैंक विलय",
+        "गरीबी रेखा का आकलन (Poverty Estimation)",
+        "जीएसटी दरें",
+        "रेलवे सुरक्षा"
+      ],
+      "correctIndex": 1,
+      "trick": "Poverty committees: Lakdawala, Tendulkar (2009), Rangarajan (2014)."
+    },
+    {
+      "id": "gs_eco_050",
+      "ruleId": 0,
+      "topic": "Microeconomics",
+      "questionEn": "What is a 'Giffen Good' in Economics?",
+      "questionHi": "अर्थशास्त्र में 'गिफेन वस्तु' (Giffen Good) किसे कहते हैं?",
+      "optionsEn": [
+        "Luxury diamond",
+        "An inferior good whose demand INCREASES when its price increases (exception to Law of Demand)",
+        "A free public good",
+        "An imported electronic item"
+      ],
+      "optionsHi": [
+        "लक्ज़री हीरा",
+        "एक निम्न कोटि की वस्तु जिसकी कीमत बढ़ने पर उसकी मांग बढ़ जाती है (मांग के नियम का अपवाद)",
+        "निःशुल्क सार्वजनिक वस्तु",
+        "आयातित इलेक्ट्रॉनिक वस्तु"
+      ],
+      "correctIndex": 1,
+      "trick": "Giffen Good (poor staple food) & Veblen Good (luxury status symbol) dono Law of Demand ke exceptions hain!"
+    },
+    {
+      "id": "gs_eco_051",
+      "ruleId": 0,
+      "topic": "Microeconomics",
+      "questionEn": "A market structure with a SINGLE seller and no close substitutes is called:",
+      "questionHi": "ऐसा बाज़ार जहाँ केवल एक ही विक्रेता हो और कोई करीबी विकल्प न हो, क्या कहलाता है?",
+      "optionsEn": [
+        "Oligopoly",
+        "Monopoly",
+        "Perfect Competition",
+        "Duopoly"
+      ],
+      "optionsHi": [
+        "अल्पाधिकार (Oligopoly)",
+        "एकाधिकार (Monopoly)",
+        "पूर्ण प्रतियोगिता",
+        "द्व्याधिकार"
+      ],
+      "correctIndex": 1,
+      "trick": "1 seller = Monopoly; Few large sellers (e.g., Telecom/Automobiles) = Oligopoly; 2 sellers = Duopoly."
+    },
+    {
+      "id": "gs_eco_052",
+      "ruleId": 0,
+      "topic": "Markets",
+      "questionEn": "What are 'Bull' and 'Bear' in the Stock Market?",
+      "questionHi": "शेयर बाज़ार में 'बुल' (तेजड़िया) और 'बियर' (मंदड़िया) का क्या अर्थ है?",
+      "optionsEn": [
+        "Bull expects prices to RISE; Bear expects prices to FALL",
+        "Bull expects prices to FALL; Bear expects prices to RISE",
+        "Both mean market crash",
+        "Government regulators"
+      ],
+      "optionsHi": [
+        "बुल को कीमतें बढ़ने की उम्मीद; बियर को कीमतें गिरने की उम्मीद",
+        "बुल को गिरने की उम्मीद; बियर को बढ़ने की उम्मीद",
+        "दोनों का अर्थ बाज़ार क्रैश",
+        "सरकारी नियामक"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick: Bull seeng upar maarta hai (Up/Optimistic); Bear panja neeche maarta hai (Down/Pessimistic)!"
+    },
+    {
+      "id": "gs_eco_053",
+      "ruleId": 0,
+      "topic": "Markets",
+      "questionEn": "Which is the OLDEST stock exchange in Asia (established in 1875)?",
+      "questionHi": "एशिया का सबसे पुराना स्टॉक एक्सचेंज (स्थापना 1875) कौन-सा है?",
+      "optionsEn": [
+        "NSE (National Stock Exchange)",
+        "BSE (Bombay Stock Exchange)",
+        "Tokyo Stock Exchange",
+        "Shanghai Stock Exchange"
+      ],
+      "optionsHi": [
+        "एनएसई",
+        "बीएसई (बॉम्बे स्टॉक एक्सचेंज — Dalal Street)",
+        "टोक्यो स्टॉक एक्सचेंज",
+        "शंघाई स्टॉक एक्सचेंज"
+      ],
+      "correctIndex": 1,
+      "trick": "BSE (1875) -> Index: SENSEX (30 companies); NSE (1992) -> Index: NIFTY 50 (50 companies)!"
+    },
+    {
+      "id": "gs_eco_054",
+      "ruleId": 0,
+      "topic": "Markets",
+      "questionEn": "What is an IPO in the financial market?",
+      "questionHi": "वित्तीय बाज़ार में 'IPO' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Indian Public Order",
+        "Initial Public Offering",
+        "Internal Profit Output",
+        "International Payment Option"
+      ],
+      "optionsHi": [
+        "इंडियन पब्लिक ऑर्डर",
+        "इनिशियल पब्लिक ऑफरिंग (Initial Public Offering)",
+        "इंटरनल प्रॉफिट आउटपुट",
+        "इंटरनेशनल पेमेंट ऑप्शन"
+      ],
+      "correctIndex": 1,
+      "trick": "Jab private company pehli baar public ko shares bechti hai -> IPO (Primary Market)."
+    },
+    {
+      "id": "gs_eco_055",
+      "ruleId": 0,
+      "topic": "External Sector",
+      "questionEn": "What is 'Devaluation of Currency'?",
+      "questionHi": "'मुद्रा का अवमूल्यन' (Devaluation of Currency) क्या होता है?",
+      "optionsEn": [
+        "Increase in gold price",
+        "Deliberate reduction in domestic currency's value by the government/central bank to boost exports",
+        "Printing counterfeit notes",
+        "Complete ban on imports"
+      ],
+      "optionsHi": [
+        "सोने की कीमत बढ़ना",
+        "निर्यात बढ़ाने के लिए सरकार/केंद्रीय बैंक द्वारा जानबूझकर घरेलू मुद्रा का मूल्य कम करना",
+        "नकली नोट छापना",
+        "आयात पर पूर्ण प्रतिबंध"
+      ],
+      "correctIndex": 1,
+      "trick": "Devaluation se India ke exports saste (competitive) ho jate hain aur imports mehenge! (1949, 1966, 1991 me hua)."
+    },
+    {
+      "id": "gs_eco_056",
+      "ruleId": 0,
+      "topic": "External Sector",
+      "questionEn": "Balance of Payments (BoP) of a country records:",
+      "questionHi": "किसी देश का भुगतान संतुलन (Balance of Payments) क्या दर्ज करता है?",
+      "optionsEn": [
+        "Only merchandise trade",
+        "All economic transactions (Current + Capital Account) between residents and the rest of the world in a year",
+        "Only foreign loans",
+        "Only government budget"
+      ],
+      "optionsHi": [
+        "केवल वस्तु व्यापार",
+        "एक वर्ष में देश के निवासियों और शेष विश्व के बीच सभी आर्थिक लेन-देन (चालू + पूंजी खाता)",
+        "केवल विदेशी ऋण",
+        "केवल सरकारी बजट"
+      ],
+      "correctIndex": 1,
+      "trick": "Balance of Trade = sirf visible goods (Exports - Imports); Balance of Payments = Goods + Services + Remittances + FDI/FPI!"
+    },
+    {
+      "id": "gs_eco_057",
+      "ruleId": 0,
+      "topic": "External Sector",
+      "questionEn": "What does 'SDR' (Special Drawing Rights, also called 'Paper Gold') belong to?",
+      "questionHi": "'एसडीआर' (Special Drawing Rights / पेपर गोल्ड) किस अंतर्राष्ट्रीय संस्था से संबंधित है?",
+      "optionsEn": [
+        "World Bank",
+        "IMF (International Monetary Fund)",
+        "WTO",
+        "ADB"
+      ],
+      "optionsHi": [
+        "विश्व बैंक",
+        "आईएमएफ (IMF)",
+        "डब्ल्यूटीओ",
+        "एडीबी"
+      ],
+      "correctIndex": 1,
+      "trick": "IMF SDR basket has 5 currencies: US Dollar, Euro, Chinese Yuan (Renminbi), Japanese Yen, British Pound."
+    },
+    {
+      "id": "gs_eco_058",
+      "ruleId": 0,
+      "topic": "Schemes & Economy",
+      "questionEn": "PM Jan Dhan Yojana (PMJDY), the world's largest financial inclusion scheme, was launched on:",
+      "questionHi": "विश्व की सबसे बड़ी वित्तीय समावेशन योजना 'पीएम जन धन योजना' (PMJDY) कब शुरू की गई थी?",
+      "optionsEn": [
+        "15 August 2014",
+        "28 August 2014",
+        "2 October 2014",
+        "1 January 2015"
+      ],
+      "optionsHi": [
+        "15 अगस्त 2014",
+        "28 अगस्त 2014",
+        "2 अक्टूबर 2014",
+        "1 जनवरी 2015"
+      ],
+      "correctIndex": 1,
+      "trick": "28 Aug 2014 — Zero-balance account + RuPay debit card + ₹2 lakh accident cover + ₹10,000 overdraft!"
+    },
+    {
+      "id": "gs_eco_059",
+      "ruleId": 0,
+      "topic": "Schemes & Economy",
+      "questionEn": "Under PM MUDRA Yojana (2015), what are the loan categories (Shishu, Kishore, Tarun, Tarun Plus)?",
+      "questionHi": "पीएम मुद्रा योजना (2015) के तहत शिशु, किशोर और तरुण लोन की सीमाएं क्या हैं?",
+      "optionsEn": [
+        "Up to ₹50k, ₹50k–₹5L, ₹5L–₹10L (Tarun Plus up to ₹20L)",
+        "Up to ₹1L, ₹1L–₹5L, ₹5L–₹25L",
+        "Up to ₹10k, ₹10k–₹1L, ₹1L–₹5L",
+        "Up to ₹2L, ₹2L–₹10L, ₹10L–₹50L"
+      ],
+      "optionsHi": [
+        "₹50 हजार तक, ₹50 हजार–₹5 लाख, ₹5 लाख–₹10 लाख (तरुण प्लस ₹20 लाख तक)",
+        "₹1 लाख, ₹5 लाख, ₹25 लाख",
+        "₹10 हजार, ₹1 लाख, ₹5 लाख",
+        "₹2 लाख, ₹10 लाख, ₹50 लाख"
+      ],
+      "correctIndex": 0,
+      "trick": "MUDRA = Micro Units Development & Refinance Agency (Budget 2024–25 me Tarun Plus ₹20 lakh add hua!)."
+    },
+    {
+      "id": "gs_eco_060",
+      "ruleId": 0,
+      "topic": "Schemes & Economy",
+      "questionEn": "MGNREGA (2005) legally guarantees how many days of unskilled wage employment per rural household per year?",
+      "questionHi": "मनरेगा (MGNREGA, 2005) प्रति वर्ष प्रत्येक ग्रामीण परिवार को कितने दिनों के रोजगार की कानूनी गारंटी देता है?",
+      "optionsEn": [
+        "50 days",
+        "100 days",
+        "150 days",
+        "200 days"
+      ],
+      "optionsHi": [
+        "50 दिन",
+        "100 दिन",
+        "150 दिन",
+        "200 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "100 days guaranteed wage employment (Act passed 2005, launched 2 Feb 2006 in Anantapur, AP)."
+    },
+    {
+      "id": "gs_eco_061",
+      "ruleId": 0,
+      "topic": "Schemes & Economy",
+      "questionEn": "MSP (Minimum Support Price) for 22+ mandated crops is recommended by which body?",
+      "questionHi": "22+ प्रमुख फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन-सी संस्था करती है?",
+      "optionsEn": [
+        "FCI",
+        "CACP (Commission for Agricultural Costs and Prices)",
+        "NABARD",
+        "NITI Aayog"
+      ],
+      "optionsHi": [
+        "एफसीआई",
+        "सीएसीपी (कृषि लागत और मूल्य आयोग)",
+        "नाबार्ड",
+        "नीति आयोग"
+      ],
+      "correctIndex": 1,
+      "trick": "Recommend = CACP; Final approve = CCEA (Cabinet Committee on Economic Affairs); Sugarcane ke liye FRP hota hai!"
+    },
+    {
+      "id": "gs_eco_062",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "Who is known as the 'Father of Modern Economics' and wrote 'The Wealth of Nations' (1776)?",
+      "questionHi": "'आधुनिक अर्थशास्त्र के जनक' किसे कहा जाता है जिन्होंने 'द वेल्थ ऑफ नेशंस' (1776) लिखी?",
+      "optionsEn": [
+        "Karl Marx",
+        "Adam Smith",
+        "John Maynard Keynes",
+        "David Ricardo"
+      ],
+      "optionsHi": [
+        "कार्ल मार्क्स",
+        "एडम स्मिथ (Adam Smith)",
+        "जॉन मेनार्ड कीन्स",
+        "डेविड रिकार्डो"
+      ],
+      "correctIndex": 1,
+      "trick": "Adam Smith = Father of Economics (Invisible Hand); J.M. Keynes = Father of Macroeconomics; Karl Marx = Das Kapital."
+    },
+    {
+      "id": "gs_eco_063",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "India follows which type of economic system?",
+      "questionHi": "भारत किस प्रकार की आर्थिक प्रणाली (Economic System) का पालन करता है?",
+      "optionsEn": [
+        "Pure Capitalist Economy",
+        "Mixed Economy (Public + Private Sector)",
+        "Pure Socialist Economy",
+        "Closed Economy"
+      ],
+      "optionsHi": [
+        "शुद्ध पूंजीवादी अर्थव्यवस्था",
+        "मिश्रित अर्थव्यवस्था (सार्वजनिक + निजी क्षेत्र)",
+        "शुद्ध समाजवादी अर्थव्यवस्था",
+        "बंद अर्थव्यवस्था"
+      ],
+      "correctIndex": 1,
+      "trick": "Mixed Economy = Co-existence of Public and Private sectors."
+    },
+    {
+      "id": "gs_eco_064",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "Which index is published annually by UNDP to rank countries on Health, Education, and Per Capita Income?",
+      "questionHi": "स्वास्थ्य, शिक्षा और प्रति व्यक्ति आय के आधार पर UNDP द्वारा प्रतिवर्ष कौन-सा सूचकांक जारी किया जाता है?",
+      "optionsEn": [
+        "Global Hunger Index",
+        "Human Development Index (HDI)",
+        "Ease of Doing Business",
+        "Global Innovation Index"
+      ],
+      "optionsHi": [
+        "ग्लोबल हंगर इंडेक्स",
+        "मानव विकास सूचकांक (HDI)",
+        "ईज़ ऑफ डूइंग बिज़नेस",
+        "ग्लोबल इनोवेशन इंडेक्स"
+      ],
+      "correctIndex": 1,
+      "trick": "HDI (1990) = Mahbub ul Haq (Pak) + Amartya Sen (India) ne develop kiya; 3 pillars: Life Expectancy, Education, GNI per capita."
+    },
+    {
+      "id": "gs_eco_065",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is 'Blue-Chip Company' in the stock market?",
+      "questionHi": "शेयर बाज़ार में 'ब्लू-चिप कंपनी' (Blue-Chip Company) किसे कहते हैं?",
+      "optionsEn": [
+        "A newly launched startup",
+        "A large, financially strong, well-established company with reliable earnings",
+        "A loss-making PSU",
+        "Only IT chip makers"
+      ],
+      "optionsHi": [
+        "एक नया स्टार्टअप",
+        "एक बड़ी, आर्थिक रूप से मज़बूत और भरोसेमंद स्थापित कंपनी",
+        "घाटे में चल रही सरकारी कंपनी",
+        "केवल चिप बनाने वाली कंपनी"
+      ],
+      "correctIndex": 1,
+      "trick": "Blue-chip = High market cap, strong reputation & steady dividends (e.g., TCS, HDFC, Reliance)."
+    },
+    {
+      "id": "gs_eco_066",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is a 'Unicorn' startup?",
+      "questionHi": "'यूनिकॉर्न' (Unicorn) स्टार्टअप किसे कहा जाता है?",
+      "optionsEn": [
+        "A startup older than 10 years",
+        "A privately held startup valued at over $1 Billion",
+        "A government-owned startup",
+        "A startup listed on BSE"
+      ],
+      "optionsHi": [
+        "10 साल से पुराना स्टार्टअप",
+        "$1 बिलियन से अधिक वैल्यूएशन वाला निजी स्टार्टअप",
+        "सरकारी स्टार्टअप",
+        "बीएसई पर सूचीबद्ध स्टार्टअप"
+      ],
+      "correctIndex": 1,
+      "trick": "Unicorn = >$1 Billion; Decacorn = >$10 Billion."
+    },
+    {
+      "id": "gs_eco_067",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "Which institution is known as the 'Soft Loan Window' of the World Bank Group?",
+      "questionHi": "विश्व बैंक समूह की किस संस्था को 'सॉफ्ट लोन विंडो' (रियायती ऋण खिड़की) कहा जाता है?",
+      "optionsEn": [
+        "IBRD",
+        "IDA (International Development Association)",
+        "IFC",
+        "MIGA"
+      ],
+      "optionsHi": [
+        "आईबीआरडी",
+        "आईडीए (अंतर्राष्ट्रीय विकास संघ)",
+        "आईएफसी",
+        "मीगा"
+      ],
+      "correctIndex": 1,
+      "trick": "IDA = Poor countries ko 0% ya bahut kam interest par long-term loan deta hai ('Soft Loan Window')."
+    },
+    {
+      "id": "gs_eco_068",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is 'FDI' (Foreign Direct Investment)?",
+      "questionHi": "'एफडीआई' (प्रत्यक्ष विदेशी निवेश) क्या होता है?",
+      "optionsEn": [
+        "Short-term stock trading by foreigners",
+        "Long-term investment by a foreign entity acquiring lasting ownership/control (>=10%) in an Indian business",
+        "Export of agricultural goods",
+        "Remittances sent by NRIs"
+      ],
+      "optionsHi": [
+        "विदेशियों द्वारा अल्पकालिक शेयर ट्रेडिंग",
+        "विदेशी कंपनी द्वारा भारतीय व्यवसाय में दीर्घकालिक स्वामित्व/नियंत्रण (>=10%) हेतु निवेश",
+        "कृषि निर्यात",
+        "प्रवासी भारतीयों द्वारा भेजा गया पैसा"
+      ],
+      "correctIndex": 1,
+      "trick": "FDI = Long-term ownership & tech transfer; FPI/FII = Short-term stock/bond investment ('Hot Money')."
+    },
+    {
+      "id": "gs_eco_069",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is 'Hot Money' in International Finance?",
+      "questionHi": "अंतर्राष्ट्रीय वित्त में 'हॉट मनी' (Hot Money) किसे कहते हैं?",
+      "optionsEn": [
+        "Black money",
+        "Short-term speculative capital (like FPI) that flows quickly across countries seeking higher returns",
+        "Gold reserves",
+        "Agricultural subsidies"
+      ],
+      "optionsHi": [
+        "काला धन",
+        "अल्पकालिक पूंजी (जैसे FPI) जो अधिक मुनाफे के लिए देशों के बीच तेज़ी से आती-जाती है",
+        "स्वर्ण भंडार",
+        "कृषि सब्सिडी"
+      ],
+      "correctIndex": 1,
+      "trick": "Hot Money = FPI/Speculative short-term funds; Hard Currency = USD/Euro/GBP/Yen (high global demand)."
+    },
+    {
+      "id": "gs_eco_070",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "Gresham's Law in Economics states that:",
+      "questionHi": "अर्थशास्त्र में 'ग्रेशम का नियम' (Gresham's Law) क्या कहता है?",
+      "optionsEn": [
+        "Supply creates its own demand",
+        "Bad money drives out good money from circulation",
+        "Demand falls when price rises",
+        "Taxes reduce savings"
+      ],
+      "optionsHi": [
+        "आपूर्ति अपनी मांग स्वयं बनाती है",
+        "बुरी मुद्रा अच्छी मुद्रा को चलन से बाहर कर देती है",
+        "कीमत बढ़ने पर मांग घटती है",
+        "कर बचत कम करते हैं"
+      ],
+      "correctIndex": 1,
+      "trick": "Gresham's Law = Bad money drives out good money; Say's Law = Supply creates its own demand!"
+    },
+    {
+      "id": "gs_eco_071",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is 'Deficit Financing'?",
+      "questionHi": "'घाटे की वित्त व्यवस्था' (Deficit Financing) क्या है?",
+      "optionsEn": [
+        "Saving budget surplus",
+        "Government funding excess expenditure over revenue through borrowing or printing currency",
+        "Cutting all taxes to zero",
+        "Stopping exports"
+      ],
+      "optionsHi": [
+        "बजट सरप्लस बचाना",
+        "राजस्व से अधिक व्यय की पूर्ति सरकार द्वारा उधार लेकर या नई मुद्रा छापकर करना",
+        "सभी कर शून्य करना",
+        "निर्यात बंद करना"
+      ],
+      "correctIndex": 1,
+      "trick": "Deficit financing zyada hone se market me money supply badhti hai -> Inflation badh sakta hai."
+    },
+    {
+      "id": "gs_eco_072",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the full form of 'KYC' in banking?",
+      "questionHi": "बैंकिंग में 'KYC' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Keep Your Cash",
+        "Know Your Customer",
+        "Key Yield Credit",
+        "Know Your Credit"
+      ],
+      "optionsHi": [
+        "कीप योर कैश",
+        "नो योर कस्टमर (Know Your Customer)",
+        "की यील्ड क्रेडिट",
+        "नो योर क्रेडिट"
+      ],
+      "correctIndex": 1,
+      "trick": "KYC = Know Your Customer (Money laundering & PMLA 2002 compliance ke liye)."
+    },
+    {
+      "id": "gs_eco_073",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the full form of 'CBS' in modern banking?",
+      "questionHi": "आधुनिक बैंकिंग में 'CBS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Central Banking System",
+        "Core Banking Solution",
+        "Credit Balance Sheet",
+        "Customer Banking Service"
+      ],
+      "optionsHi": [
+        "सेंट्रल बैंकिंग सिस्टम",
+        "कोर बैंकिंग सॉल्यूशन (Core Banking Solution)",
+        "क्रेडिट बैलेंस शीट",
+        "कस्टमर बैंकिंग सर्विस"
+      ],
+      "correctIndex": 1,
+      "trick": "CORE = Centralized Online Real-time Exchange (kisi bhi branch se account access karna)."
+    },
+    {
+      "id": "gs_eco_074",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is a 'White Label ATM' (WLA)?",
+      "questionHi": "'व्हाइट लेबल एटीएम' (WLA) क्या होता है?",
+      "optionsEn": [
+        "ATM owned by RBI",
+        "ATM owned and operated by a Non-Bank entity (e.g., Tata Indicash)",
+        "ATM only for VIPs",
+        "ATM that dispenses only ₹500 notes"
+      ],
+      "optionsHi": [
+        "RBI के स्वामित्व वाला ATM",
+        "गैर-बैंकिंग संस्था (NBFC) द्वारा संचालित ATM (जैसे Tata Indicash)",
+        "केवल VIP के लिए ATM",
+        "केवल ₹500 नोट वाला ATM"
+      ],
+      "correctIndex": 1,
+      "trick": "White Label = Non-bank entity; Brown Label = Hardware outsourced, cash/brand bank ka; Green Label = Agriculture; Yellow = E-commerce!"
+    },
+    {
+      "id": "gs_eco_075",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the validity period of a bank cheque in India (since April 2012)?",
+      "questionHi": "भारत में बैंक चेक (Cheque) की वैधता अवधि (अप्रैल 2012 से) कितनी है?",
+      "optionsEn": [
+        "1 month",
+        "3 months",
+        "6 months",
+        "1 year"
+      ],
+      "optionsHi": [
+        "1 महीना",
+        "3 महीने",
+        "6 महीने",
+        "1 वर्ष"
+      ],
+      "correctIndex": 1,
+      "trick": "Cheque & Demand Draft (DD) validity = 3 months from date of issue (uske baad Stale Cheque ban jata hai)."
+    },
+    {
+      "id": "gs_eco_076",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the minimum and maximum investment limit per financial year in a PPF (Public Provident Fund) account?",
+      "questionHi": "पीपीएफ (PPF) खाते में प्रति वित्त वर्ष न्यूनतम और अधिकतम निवेश सीमा कितनी है?",
+      "optionsEn": [
+        "₹100 and ₹1 lakh",
+        "₹500 and ₹1.5 lakh (15-year lock-in)",
+        "₹1,000 and ₹2 lakh",
+        "₹500 and ₹5 lakh"
+      ],
+      "optionsHi": [
+        "₹100 और ₹1 लाख",
+        "₹500 और ₹1.5 लाख (15 वर्ष लॉक-इन)",
+        "₹1,000 और ₹2 लाख",
+        "₹500 और ₹5 लाख"
+      ],
+      "correctIndex": 1,
+      "trick": "PPF = Min ₹500, Max ₹1.5 lakh/yr, 15 years maturity, EEE tax benefit!"
+    },
+    {
+      "id": "gs_eco_077",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Which is India's largest Public Sector Bank (headquartered in Mumbai)?",
+      "questionHi": "भारत का सबसे बड़ा सार्वजनिक क्षेत्र का बैंक (मुख्यालय मुंबई) कौन-सा है?",
+      "optionsEn": [
+        "Punjab National Bank",
+        "State Bank of India (SBI)",
+        "Bank of Baroda",
+        "Canara Bank"
+      ],
+      "optionsHi": [
+        "पंजाब नेशनल बैंक",
+        "भारतीय स्टेट बैंक (SBI)",
+        "बैंक ऑफ बड़ौदा",
+        "केनरा बैंक"
+      ],
+      "correctIndex": 1,
+      "trick": "SBI (1 July 1955, earlier Imperial Bank of India 1921); Currently India has 12 Public Sector Banks (PSBs)."
+    },
+    {
+      "id": "gs_eco_078",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is the base year currently used for calculating India's GDP and IIP?",
+      "questionHi": "वर्तमान में भारत की जीडीपी और आईआईपी (IIP) की गणना के लिए कौन-सा आधार वर्ष (Base Year) उपयोग होता है?",
+      "optionsEn": [
+        "2004–05",
+        "2011–12",
+        "2014–15",
+        "2019–20"
+      ],
+      "optionsHi": [
+        "2004–05",
+        "2011–12",
+        "2014–15",
+        "2019–20"
+      ],
+      "correctIndex": 1,
+      "trick": "GDP, IIP & WPI Base Year = 2011–12; CPI Base Year = 2012."
+    },
+    {
+      "id": "gs_eco_079",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "Which tax was abolished in India in 1991/2015, and what is 'Pigouvian Tax'?",
+      "questionHi": "प्रदूषण फैलाने वाली गतिविधियों पर लगाया जाने वाला कर (जैसे कार्बन टैक्स) क्या कहलाता है?",
+      "optionsEn": [
+        "Tobin Tax",
+        "Pigouvian Tax",
+        "Value Added Tax",
+        "Angel Tax"
+      ],
+      "optionsHi": [
+        "टोबिन टैक्स",
+        "पिगोवियन टैक्स (Pigouvian Tax)",
+        "वैट",
+        "एंजेल टैक्स"
+      ],
+      "correctIndex": 1,
+      "trick": "Pigouvian Tax = Negative externality (pollution/tobacco) rokne ke liye; Tobin Tax = Foreign currency speculation par!"
+    },
+    {
+      "id": "gs_eco_080",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is the 'FRBM Act, 2003' related to?",
+      "questionHi": "'एफआरबीएम अधिनियम, 2003' (FRBM Act) किससे संबंधित है?",
+      "optionsEn": [
+        "Forest conservation",
+        "Fiscal Responsibility and Budget Management (reducing fiscal deficit)",
+        "Foreign relations",
+        "Food rationing"
+      ],
+      "optionsHi": [
+        "वन संरक्षण",
+        "राजकोषीय उत्तरदायित्व और बजट प्रबंधन (राजकोषीय घाटा कम करना)",
+        "विदेश संबंध",
+        "खाद्य राशनिंग"
+      ],
+      "correctIndex": 1,
+      "trick": "FRBM Act (2003) = Fiscal discipline & reducing Fiscal Deficit (N.K. Singh Committee ne review kiya)."
+    },
+    {
+      "id": "gs_eco_081",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "Which organization publishes the 'World Economic Outlook' report?",
+      "questionHi": "'वर्ल्ड इकोनॉमिक आउटलुक' (World Economic Outlook) रिपोर्ट कौन-सी संस्था जारी करती है?",
+      "optionsEn": [
+        "World Bank",
+        "IMF (International Monetary Fund)",
+        "WTO",
+        "WEF"
+      ],
+      "optionsHi": [
+        "विश्व बैंक",
+        "आईएमएफ (IMF)",
+        "डब्ल्यूटीओ",
+        "डब्ल्यूईएफ"
+      ],
+      "correctIndex": 1,
+      "trick": "IMF = World Economic Outlook & Global Financial Stability Report; World Bank = World Development Report; WEF = Global Competitiveness & Gender Gap!"
+    },
+    {
+      "id": "gs_eco_082",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is 'Reverse Repo Rate'?",
+      "questionHi": "'रिवर्स रेपो रेट' (Reverse Repo Rate) क्या होता है?",
+      "optionsEn": [
+        "Rate at which RBI lends to banks",
+        "Rate at which commercial banks park surplus funds with RBI",
+        "Rate on home loans",
+        "Penalty rate on NPA"
+      ],
+      "optionsHi": [
+        "वह दर जिस पर RBI बैंकों को लोन देता है",
+        "वह दर जिस पर वाणिज्यिक बैंक अपना अतिरिक्त धन RBI के पास जमा करते हैं",
+        "होम लोन की ब्याज दर",
+        "एनपीए पर जुर्माना दर"
+      ],
+      "correctIndex": 1,
+      "trick": "Reverse Repo hamesha Repo Rate se kam hota hai; isse market ki extra liquidity absorb hoti hai."
+    },
+    {
+      "id": "gs_eco_083",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the Statutory Liquidity Ratio (SLR)?",
+      "questionHi": "वैधानिक तरलता अनुपात (SLR) क्या है?",
+      "optionsEn": [
+        "Cash kept with RBI",
+        "Minimum % of NDTL banks must maintain with themselves in cash, gold, or approved govt securities",
+        "Foreign currency reserve",
+        "Tax on bank profits"
+      ],
+      "optionsHi": [
+        "RBI के पास रखा नकद",
+        "NDTL का न्यूनतम % जो बैंकों को नकद, सोने या सरकारी प्रतिभूतियों के रूप में अपने पास रखना होता है",
+        "विदेशी मुद्रा भंडार",
+        "बैंक लाभ पर कर"
+      ],
+      "correctIndex": 1,
+      "trick": "SLR bank khud ke paas rakhta hai (interest milta hai); CRR RBI ke paas cash me (0% interest)."
+    },
+    {
+      "id": "gs_eco_084",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is 'Marginal Standing Facility' (MSF)?",
+      "questionHi": "'मार्जिनल स्टैंडिंग फैसिलिटी' (MSF) क्या है?",
+      "optionsEn": [
+        "Long-term housing loan",
+        "Overnight emergency borrowing window for banks from RBI at a penal rate above Repo Rate",
+        "Free grant to farmers",
+        "Fixed deposit scheme"
+      ],
+      "optionsHi": [
+        "दीर्घकालिक आवास ऋण",
+        "बैंकों को आपातकाल में एक रात के लिए RBI से रेपो रेट से अधिक दर पर मिलने वाला लोन",
+        "किसानों को मुफ्त अनुदान",
+        "फिक्स्ड डिपॉज़िट योजना"
+      ],
+      "correctIndex": 1,
+      "trick": "MSF (2011) = Overnight emergency loan, usually 25 bps above Repo Rate."
+    },
+    {
+      "id": "gs_eco_085",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the full form of 'NEFT' in Indian banking?",
+      "questionHi": "भारतीय बैंकिंग में 'NEFT' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "National Electronic Funds Transfer",
+        "New Economic Finance Tool",
+        "National Equity Fund Trust",
+        "Net Electronic Fast Transfer"
+      ],
+      "optionsHi": [
+        "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर (NEFT)",
+        "न्यू इकोनॉमिक फाइनेंस टूल",
+        "नेशनल इक्विटी फंड ट्रस्ट",
+        "नेट इलेक्ट्रॉनिक फास्ट ट्रांसफर"
+      ],
+      "correctIndex": 0,
+      "trick": "NEFT = 24x7, half-hourly batches, no min/max limit; RTGS = real-time, min ₹2 lakh."
+    },
+    {
+      "id": "gs_eco_086",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the full form of 'UPI' developed by NPCI?",
+      "questionHi": "एनपीसीआई द्वारा विकसित 'UPI' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Universal Payment Index",
+        "Unified Payments Interface",
+        "United Banking Interface",
+        "Unique Personal Identifier"
+      ],
+      "optionsHi": [
+        "यूनिवर्सल पेमेंट इंडेक्स",
+        "यूनिफाइड पेमेंट्स इंटरफ़ेस (Unified Payments Interface)",
+        "यूनाइटेड बैंकिंग इंटरफ़ेस",
+        "यूनिक पर्सनल आइडेंटिफायर"
+      ],
+      "correctIndex": 1,
+      "trick": "UPI launched in April 2016 by NPCI (instant real-time bank-to-bank payment)."
+    },
+    {
+      "id": "gs_eco_087",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the full form of 'MICR' printed at the bottom of a bank cheque?",
+      "questionHi": "बैंक चेक के नीचे छपे 'MICR' कोड का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Magnetic Ink Character Recognition",
+        "Micro Indian Cash Reader",
+        "Manual Internal Credit Record",
+        "Monthly Interest Credit Rate"
+      ],
+      "optionsHi": [
+        "मैग्नेटिक इंक कैरेक्टर रिकॉग्निशन (9 अंक)",
+        "माइक्रो इंडियन कैश रीडर",
+        "मैनुअल इंटरनल क्रेडिट रिकॉर्ड",
+        "मंथली इंटरेस्ट क्रेडिट रेट"
+      ],
+      "correctIndex": 0,
+      "trick": "MICR = 9 digits (3 City + 3 Bank + 3 Branch) — cheque fast clearing ke liye."
+    },
+    {
+      "id": "gs_eco_088",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Which regulatory body oversees Pension Funds (NPS & Atal Pension Yojana) in India?",
+      "questionHi": "भारत में पेंशन फंड (NPS और अटल पेंशन योजना) का नियमन कौन-सी संस्था करती है?",
+      "optionsEn": [
+        "SEBI",
+        "IRDAI",
+        "PFRDA (Pension Fund Regulatory and Development Authority)",
+        "NABARD"
+      ],
+      "optionsHi": [
+        "सेबी",
+        "इरडाई",
+        "पीएफआरडीए (PFRDA — HQ नई दिल्ली)",
+        "नाबार्ड"
+      ],
+      "correctIndex": 2,
+      "trick": "RBI = Banks, SEBI = Stock Market, IRDAI = Insurance, PFRDA = Pension, TRAI = Telecom!"
+    },
+    {
+      "id": "gs_eco_089",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Which bank was formed by the merger of Bank of Bengal, Bank of Bombay, and Bank of Madras in 1921?",
+      "questionHi": "1921 में बैंक ऑफ बंगाल, बैंक ऑफ बॉम्बे और बैंक ऑफ मद्रास के विलय से कौन-सा बैंक बना था?",
+      "optionsEn": [
+        "Reserve Bank of India",
+        "Imperial Bank of India (later SBI in 1955)",
+        "Punjab National Bank",
+        "Central Bank of India"
+      ],
+      "optionsHi": [
+        "भारतीय रिज़र्व बैंक",
+        "इंपीरियल बैंक ऑफ इंडिया (1955 में SBI बना)",
+        "पंजाब नेशनल बैंक",
+        "सेंट्रल बैंक ऑफ इंडिया"
+      ],
+      "correctIndex": 1,
+      "trick": "3 Presidency Banks -> Imperial Bank of India (1921) -> State Bank of India (1 July 1955, Gorwala Committee)."
+    },
+    {
+      "id": "gs_eco_090",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is 'Bancassurance'?",
+      "questionHi": "'बैंकाश्योरेंस' (Bancassurance) किसे कहते हैं?",
+      "optionsEn": [
+        "Insurance of bank buildings",
+        "Partnership where a bank sells insurance products of an insurance company to its customers",
+        "RBI deposit guarantee",
+        "Loan insurance only"
+      ],
+      "optionsHi": [
+        "बैंक इमारतों का बीमा",
+        "ऐसी साझेदारी जिसमें बैंक अपने ग्राहकों को किसी बीमा कंपनी के बीमा उत्पाद बेचता है",
+        "RBI जमा गारंटी",
+        "केवल लोन बीमा"
+      ],
+      "correctIndex": 1,
+      "trick": "Bank + Insurance = Bancassurance (extra fee income for banks)."
+    },
+    {
+      "id": "gs_eco_091",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is 'Basel III' related to in the banking sector?",
+      "questionHi": "बैंकिंग क्षेत्र में 'बासेल III' (Basel III) मानक किससे संबंधित हैं?",
+      "optionsEn": [
+        "Agriculture subsidies",
+        "International banking regulations on Capital Adequacy (CAR), Stress Testing & Liquidity",
+        "Digital UPI limits",
+        "Cheque clearing speed"
+      ],
+      "optionsHi": [
+        "कृषि सब्सिडी",
+        "पूंजी पर्याप्तता (CAR), स्ट्रेस टेस्टिंग व तरलता हेतु अंतर्राष्ट्रीय बैंकिंग मानक",
+        "डिजिटल यूपीआई सीमा",
+        "चेक क्लियरिंग गति"
+      ],
+      "correctIndex": 1,
+      "trick": "Basel Committee on Banking Supervision (BIS, Basel, Switzerland) — RBI minimum CRAR/CAR = 9% (plus CCB)."
+    },
+    {
+      "id": "gs_eco_092",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "What is 'Revenue Deficit'?",
+      "questionHi": "'राजस्व घाटा' (Revenue Deficit) क्या होता है?",
+      "optionsEn": [
+        "Capital Expenditure minus Capital Receipts",
+        "Revenue Expenditure minus Revenue Receipts",
+        "Fiscal Deficit minus Interest",
+        "Imports minus Exports"
+      ],
+      "optionsHi": [
+        "पूंजीगत व्यय घटा पूंजीगत प्राप्तियां",
+        "राजस्व व्यय घटा राजस्व प्राप्तियां",
+        "राजकोषीय घाटा घटा ब्याज",
+        "आयात घटा निर्यात"
+      ],
+      "correctIndex": 1,
+      "trick": "Revenue Deficit = Revenue Expenditure - Revenue Receipts (rozmarra ke kharch income se zyada)."
+    },
+    {
+      "id": "gs_eco_093",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "What is 'Primary Deficit'?",
+      "questionHi": "'प्राथमिक घाटा' (Primary Deficit) का सूत्र क्या है?",
+      "optionsEn": [
+        "Fiscal Deficit minus Interest Payments",
+        "Revenue Deficit minus Grants",
+        "Total Expenditure minus Tax Revenue",
+        "GDP minus GNP"
+      ],
+      "optionsHi": [
+        "राजकोषीय घाटा घटा ब्याज भुगतान (Fiscal Deficit - Interest)",
+        "राजस्व घाटा घटा अनुदान",
+        "कुल व्यय घटा कर राजस्व",
+        "जीडीपी घटा जीएनपी"
+      ],
+      "correctIndex": 0,
+      "trick": "Primary Deficit = Fiscal Deficit - Interest Payments (purane karz ka byaj hatakar asli current borrowing)."
+    },
+    {
+      "id": "gs_eco_094",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "In India, the Financial Year runs from:",
+      "questionHi": "भारत में वित्त वर्ष (Financial Year) कब से कब तक चलता है?",
+      "optionsEn": [
+        "1 January to 31 December",
+        "1 April to 31 March",
+        "1 July to 30 June",
+        "1 October to 30 September"
+      ],
+      "optionsHi": [
+        "1 जनवरी से 31 दिसंबर",
+        "1 अप्रैल से 31 मार्च",
+        "1 जुलाई से 30 जून",
+        "1 अक्टूबर से 30 सितंबर"
+      ],
+      "correctIndex": 1,
+      "trick": "India FY = 1 April to 31 March (RBI ka accounting year bhi 2021 se April–March ho gaya!)."
+    },
+    {
+      "id": "gs_eco_095",
+      "ruleId": 0,
+      "topic": "Budget & Taxes",
+      "questionEn": "What is a 'Progressive Tax' (like Indian Income Tax)?",
+      "questionHi": "'प्रगतिशील कर' (Progressive Tax — जैसे भारतीय आयकर) क्या होता है?",
+      "optionsEn": [
+        "Tax rate decreases as income increases",
+        "Tax rate INCREASES as taxable income increases",
+        "Same flat tax on everyone",
+        "Tax only on exports"
+      ],
+      "optionsHi": [
+        "आय बढ़ने पर कर दर घटती है",
+        "आय बढ़ने के साथ कर की दर बढ़ती जाती है",
+        "सभी पर समान कर",
+        "केवल निर्यात पर कर"
+      ],
+      "correctIndex": 1,
+      "trick": "Progressive = ameer par zyada % tax (Income Tax); Regressive = gareeb par zyada bhaar (Indirect/GST)."
+    },
+    {
+      "id": "gs_eco_096",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is 'Deflation'?",
+      "questionHi": "'अपस्फीति' (Deflation) क्या होती है?",
+      "optionsEn": [
+        "Slowing rate of inflation",
+        "General and sustained FALL in the price level of goods and services (negative inflation)",
+        "Rapid rise in prices",
+        "Devaluation of rupee"
+      ],
+      "optionsHi": [
+        "महंगाई की दर धीमी होना",
+        "वस्तुओं और सेवाओं की कीमतों में लगातार गिरावट (नकारात्मक मुद्रास्फीति)",
+        "कीमतों में तेज़ वृद्धि",
+        "रुपये का अवमूल्यन"
+      ],
+      "correctIndex": 1,
+      "trick": "Deflation = Negative inflation (prices girna); Disinflation = Inflation ki speed kam hona (e.g., 8% se 5% aana)."
+    },
+    {
+      "id": "gs_eco_097",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is 'Disinvestment' by the Government?",
+      "questionHi": "सरकार द्वारा 'विनिवेश' (Disinvestment) का क्या अर्थ है?",
+      "optionsEn": [
+        "Investing in foreign banks",
+        "Selling or liquidating government's equity/stake in Public Sector Undertakings (PSUs)",
+        "Printing new currency",
+        "Closing RBI branches"
+      ],
+      "optionsHi": [
+        "विदेशी बैंकों में निवेश",
+        "सार्वजनिक क्षेत्र के उपक्रमों (PSUs) में सरकार की हिस्सेदारी बेचना",
+        "नई मुद्रा छापना",
+        "RBI शाखाएं बंद करना"
+      ],
+      "correctIndex": 1,
+      "trick": "DIPAM (Department of Investment and Public Asset Management, Finance Ministry) Disinvestment handle karta hai."
+    },
+    {
+      "id": "gs_eco_098",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "Which sector is known as the 'Quaternary Sector' of the economy?",
+      "questionHi": "अर्थव्यवस्था के किस क्षेत्र को 'चतुर्थक क्षेत्र' (Quaternary Sector) कहा जाता है?",
+      "optionsEn": [
+        "Farming and Fishing",
+        "Knowledge-based activities like IT, R&D, Consultancy & Education",
+        "Mining and Quarrying",
+        "Factory Manufacturing"
+      ],
+      "optionsHi": [
+        "खेती और मत्स्य पालन",
+        "ज्ञान-आधारित सेवाएं जैसे IT, अनुसंधान एवं विकास (R&D), परामर्श",
+        "खनन",
+        "फैक्ट्री विनिर्माण"
+      ],
+      "correctIndex": 1,
+      "trick": "Primary = Farming/Mining; Secondary = Manufacturing; Tertiary = Transport/Banking; Quaternary = IT/R&D; Quinary = Top decision-makers (Gold-collar)."
+    },
+    {
+      "id": "gs_eco_099",
+      "ruleId": 0,
+      "topic": "Schemes & Economy",
+      "questionEn": "Under which scheme is ₹6,000 per year transferred directly to eligible farmer families in three ₹2,000 instalments?",
+      "questionHi": "किस योजना के तहत पात्र किसान परिवारों को तीन ₹2,000 की किस्तों में ₹6,000 प्रति वर्ष सीधे खाते में दिए जाते हैं?",
+      "optionsEn": [
+        "PM Fasal Bima Yojana",
+        "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+        "PM Krishi Sinchayee Yojana",
+        "Kisan Credit Card"
+      ],
+      "optionsHi": [
+        "पीएम फसल बीमा योजना",
+        "पीएम-किसान (प्रधानमंत्री किसान सम्मान निधि)",
+        "पीएम कृषि सिंचाई योजना",
+        "किसान क्रेडिट कार्ड"
+      ],
+      "correctIndex": 1,
+      "trick": "PM-KISAN launched 24 Feb 2019 (Gorakhpur, UP) — 100% Central Sector Scheme."
+    },
+    {
+      "id": "gs_eco_100",
+      "ruleId": 0,
+      "topic": "General Economy",
+      "questionEn": "What is 'Statutory Minimum Wage' vs 'NPA Provisioning' — specifically, what does 'CRAR' stand for in Banking?",
+      "questionHi": "बैंकिंग में 'CRAR' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Cash Reserve Asset Ratio",
+        "Capital to Risk-Weighted Assets Ratio",
+        "Credit Risk Assessment Rate",
+        "Central Reserve Audit Report"
+      ],
+      "optionsHi": [
+        "कैश रिज़र्व एसेट रेशियो",
+        "कैपिटल टू रिस्क-वेटेड एसेट्स रेशियो (CRAR / CAR)",
+        "क्रेडिट रिस्क असेसमेंट रेट",
+        "सेंट्रल रिज़र्व ऑडिट रिपोर्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "CRAR (Capital Adequacy Ratio) = Bank ki financial strength mapta hai (Basel III norm)."
+    }
+  ]
+}
