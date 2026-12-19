@@ -1,0 +1,2109 @@
+{
+  "id": "reasoning_complete_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Complete Reasoning PYQs: Series, Analogy, Coding, Blood, Syllogism, Clock & Dice (100 PYQs)",
+  "subtitle": "100-50 Rule, Triplets, Mirror & Dice Tricks • SSC, Banking & Railway • Bilingual",
+  "questions": [
+    {
+      "id": "q_reas_001",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, 30, ?",
+      "optionsEn": [
+        "40",
+        "44",
+        "42",
+        "38"
+      ],
+      "optionsHi": [
+        "40",
+        "44",
+        "42",
+        "38"
+      ],
+      "correctIndex": 2,
+      "trick": "Pattern: n² + n -> 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, 6×7 = 42!"
+    },
+    {
+      "id": "q_reas_002",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number: 3, 7, 15, 31, 63, ?",
+      "questionHi": "अगली संख्या ज्ञात कीजिए: 3, 7, 15, 31, 63, ?",
+      "optionsEn": [
+        "126",
+        "125",
+        "127",
+        "128"
+      ],
+      "optionsHi": [
+        "126",
+        "125",
+        "127",
+        "128"
+      ],
+      "correctIndex": 2,
+      "trick": "Pattern: ×2 + 1 -> 63 × 2 + 1 = 127 (also 2⁷ - 1 = 127)."
+    },
+    {
+      "id": "q_reas_003",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the missing term: 1, 4, 9, 16, 25, ?, 49",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: 1, 4, 9, 16, 25, ?, 49",
+      "optionsEn": [
+        "32",
+        "35",
+        "36",
+        "40"
+      ],
+      "optionsHi": [
+        "32",
+        "35",
+        "36",
+        "40"
+      ],
+      "correctIndex": 2,
+      "trick": "Consecutive Squares: 1², 2², 3², 4², 5², 6² = 36, 7²."
+    },
+    {
+      "id": "q_reas_004",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number: 2, 3, 5, 7, 11, 13, ?",
+      "questionHi": "अगली संख्या ज्ञात कीजिए: 2, 3, 5, 7, 11, 13, ?",
+      "optionsEn": [
+        "16",
+        "17",
+        "19",
+        "15"
+      ],
+      "optionsHi": [
+        "16",
+        "17",
+        "19",
+        "15"
+      ],
+      "correctIndex": 1,
+      "trick": "Prime Numbers series! Next prime after 13 is 17 (15 is divisible by 3 & 5)."
+    },
+    {
+      "id": "q_reas_005",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next term: 0, 7, 26, 63, 124, ?",
+      "questionHi": "अगला पद ज्ञात कीजिए: 0, 7, 26, 63, 124, ?",
+      "optionsEn": [
+        "215",
+        "217",
+        "195",
+        "216"
+      ],
+      "optionsHi": [
+        "215",
+        "217",
+        "195",
+        "216"
+      ],
+      "correctIndex": 0,
+      "trick": "Pattern: n³ - 1 -> 1³-1=0, 2³-1=7, ..., 6³-1 = 216 - 1 = 215!"
+    },
+    {
+      "id": "q_reas_006",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number: 5, 11, 24, 51, 106, ?",
+      "questionHi": "अगली संख्या ज्ञात कीजिए: 5, 11, 24, 51, 106, ?",
+      "optionsEn": [
+        "212",
+        "215",
+        "219",
+        "217"
+      ],
+      "optionsHi": [
+        "212",
+        "215",
+        "219",
+        "217"
+      ],
+      "correctIndex": 3,
+      "trick": "Pattern: ×2+1, ×2+2, ×2+3, ×2+4, ×2+5 -> 106 × 2 + 5 = 217!"
+    },
+    {
+      "id": "q_reas_007",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the missing number: 120, 99, 80, 63, 48, ?",
+      "questionHi": "लुप्त संख्या ज्ञात कीजिए: 120, 99, 80, 63, 48, ?",
+      "optionsEn": [
+        "38",
+        "36",
+        "33",
+        "35"
+      ],
+      "optionsHi": [
+        "38",
+        "36",
+        "33",
+        "35"
+      ],
+      "correctIndex": 3,
+      "trick": "Pattern: n² - 1 descending -> 11²-1=120, 10²-1=99, ..., 6²-1 = 35!"
+    },
+    {
+      "id": "q_reas_008",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number: 1, 1, 2, 3, 5, 8, 13, ?",
+      "questionHi": "अगली संख्या ज्ञात कीजिए: 1, 1, 2, 3, 5, 8, 13, ?",
+      "optionsEn": [
+        "20",
+        "19",
+        "21",
+        "22"
+      ],
+      "optionsHi": [
+        "20",
+        "19",
+        "21",
+        "22"
+      ],
+      "correctIndex": 2,
+      "trick": "Fibonacci Series: Sum of previous two terms -> 8 + 13 = 21!"
+    },
+    {
+      "id": "q_reas_009",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next term: 4, 18, 48, 100, 180, ?",
+      "questionHi": "अगला पद ज्ञात कीजिए: 4, 18, 48, 100, 180, ?",
+      "optionsEn": [
+        "290",
+        "288",
+        "300",
+        "294"
+      ],
+      "optionsHi": [
+        "290",
+        "288",
+        "300",
+        "294"
+      ],
+      "correctIndex": 3,
+      "trick": "Classic SSC Pattern: n³ - n² -> 2³-2²=4, 3³-3²=18, ..., 7³-7² = 343 - 49 = 294!"
+    },
+    {
+      "id": "q_reas_010",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the wrong number in the series: 7, 15, 31, 62, 127, 255",
+      "questionHi": "श्रृंखला में गलत संख्या ज्ञात कीजिए: 7, 15, 31, 62, 127, 255",
+      "optionsEn": [
+        "31",
+        "15",
+        "127",
+        "62"
+      ],
+      "optionsHi": [
+        "31",
+        "15",
+        "127",
+        "62"
+      ],
+      "correctIndex": 3,
+      "trick": "Pattern is ×2 + 1: 31 × 2 + 1 = 63 (not 62). And 63 × 2 + 1 = 127!"
+    },
+    {
+      "id": "q_reas_011",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number: 8, 12, 18, 27, ?",
+      "questionHi": "अगली संख्या ज्ञात कीजिए: 8, 12, 18, 27, ?",
+      "optionsEn": [
+        "38",
+        "40.5",
+        "42",
+        "36"
+      ],
+      "optionsHi": [
+        "38",
+        "40.5",
+        "42",
+        "36"
+      ],
+      "correctIndex": 1,
+      "trick": "Geometric Ratio ×1.5 -> 8×1.5=12, 12×1.5=18, 18×1.5=27, 27×1.5 = 40.5!"
+    },
+    {
+      "id": "q_reas_012",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the missing term: 10, 100, 200, 310, ?",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: 10, 100, 200, 310, ?",
+      "optionsEn": [
+        "430",
+        "410",
+        "420",
+        "440"
+      ],
+      "optionsHi": [
+        "430",
+        "410",
+        "420",
+        "440"
+      ],
+      "correctIndex": 0,
+      "trick": "Differences: +90, +100, +110, +120 -> 310 + 120 = 430!"
+    },
+    {
+      "id": "q_reas_013",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter: A, C, F, J, O, ?",
+      "questionHi": "अगला अक्षर ज्ञात कीजिए: A, C, F, J, O, ?",
+      "optionsEn": [
+        "S",
+        "U",
+        "V",
+        "T"
+      ],
+      "optionsHi": [
+        "S",
+        "U",
+        "V",
+        "T"
+      ],
+      "correctIndex": 1,
+      "trick": "Place values: 1, 3, 6, 10, 15 -> Gaps +2, +3, +4, +5, +6 -> 15+6 = 21 = U!"
+    },
+    {
+      "id": "q_reas_014",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next pair: AZ, BY, CX, DW, ?",
+      "questionHi": "अगला जोड़ा ज्ञात कीजिए: AZ, BY, CX, DW, ?",
+      "optionsEn": [
+        "EU",
+        "FV",
+        "EW",
+        "EV"
+      ],
+      "optionsHi": [
+        "EU",
+        "FV",
+        "EW",
+        "EV"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite Letter Pairs (Sum=27): A-Z, B-Y, C-X, D-W, next is E-V (EV)!"
+    },
+    {
+      "id": "q_reas_015",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next term: B2D, E5H, H8L, ?",
+      "questionHi": "अगला पद ज्ञात कीजिए: B2D, E5H, H8L, ?",
+      "optionsEn": [
+        "K11O",
+        "J11P",
+        "K11P",
+        "K10P"
+      ],
+      "optionsHi": [
+        "K11O",
+        "J11P",
+        "K11P",
+        "K10P"
+      ],
+      "correctIndex": 2,
+      "trick": "1st letter +3 (B,E,H,K), Number +3 (2,5,8,11), 3rd letter +4 (D,H,L,P) => K11P!"
+    },
+    {
+      "id": "q_reas_016",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the missing term: Z, X, U, Q, L, ?",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: Z, X, U, Q, L, ?",
+      "optionsEn": [
+        "H",
+        "E",
+        "F",
+        "G"
+      ],
+      "optionsHi": [
+        "H",
+        "E",
+        "F",
+        "G"
+      ],
+      "correctIndex": 2,
+      "trick": "Place values: 26, 24, 21, 17, 12 -> Gaps -2, -3, -4, -5, -6 -> 12-6 = 6 = F!"
+    },
+    {
+      "id": "q_reas_017",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Complete the repeating letter series: ab_a_c_bcab_",
+      "questionHi": "दोहराई जाने वाली अक्षर श्रृंखला पूरी करें: ab_a_c_bcab_",
+      "optionsEn": [
+        "bcac",
+        "cabc",
+        "cbac",
+        "cbca"
+      ],
+      "optionsHi": [
+        "bcac",
+        "cabc",
+        "cbac",
+        "cbca"
+      ],
+      "correctIndex": 2,
+      "trick": "Split 12 letters into 4 blocks of 3 -> 'abc | abc | abc | abc'. Filling blanks gives c, b, a, c => cbac!"
+    },
+    {
+      "id": "q_reas_018",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next cluster: ACE, BDF, CEG, DFH, ?",
+      "questionHi": "अगला अक्षर समूह ज्ञात कीजिए: ACE, BDF, CEG, DFH, ?",
+      "optionsEn": [
+        "EGI",
+        "EGH",
+        "FGI",
+        "EHJ"
+      ],
+      "optionsHi": [
+        "EGI",
+        "EGH",
+        "FGI",
+        "EHJ"
+      ],
+      "correctIndex": 0,
+      "trick": "Each letter shifts by +1: D->E, F->G, H->I => EGI!"
+    },
+    {
+      "id": "q_reas_019",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "In the English alphabet, which letter is 7th to the right of the 13th letter from the left?",
+      "questionHi": "अंग्रेजी वर्णमाला में, बाएं से 13वें अक्षर के दाएं 7वां अक्षर कौन सा है?",
+      "optionsEn": [
+        "S",
+        "U",
+        "T",
+        "R"
+      ],
+      "optionsHi": [
+        "S",
+        "U",
+        "T",
+        "R"
+      ],
+      "correctIndex": 2,
+      "trick": "Left + Right = 13 + 7 = 20th from left -> T (EJOTY: T=20)!"
+    },
+    {
+      "id": "q_reas_020",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Which letter is 5th to the left of the 18th letter from the left in the English alphabet?",
+      "questionHi": "अंग्रेजी वर्णमाला में, बाएं से 18वें अक्षर के बाएं 5वां अक्षर कौन सा है?",
+      "optionsEn": [
+        "L",
+        "N",
+        "M",
+        "O"
+      ],
+      "optionsHi": [
+        "L",
+        "N",
+        "M",
+        "O"
+      ],
+      "correctIndex": 2,
+      "trick": "Same side (Left - Left) = 18 - 5 = 13th from left -> M!"
+    },
+    {
+      "id": "q_reas_021",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Doctor : Stethoscope :: Sculptor : ?",
+      "questionHi": "डॉक्टर : स्टेथोस्कोप :: मूर्तिकार : ?",
+      "optionsEn": [
+        "Trowel",
+        "Chisel",
+        "Anvil",
+        "Spade"
+      ],
+      "optionsHi": [
+        "करनी",
+        "छेनी",
+        "निहाई",
+        "फावड़ा"
+      ],
+      "correctIndex": 1,
+      "trick": "Worker & Tool: Doctor uses Stethoscope; Sculptor uses Chisel (छेनी)."
+    },
+    {
+      "id": "q_reas_022",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Cardiology : Heart :: Nephrology : ?",
+      "questionHi": "कार्डियोलॉजी : हृदय :: नेफ्रोलॉजी : ?",
+      "optionsEn": [
+        "Lungs",
+        "Kidney",
+        "Liver",
+        "Brain"
+      ],
+      "optionsHi": [
+        "फेफड़े",
+        "गुर्दा (किडनी)",
+        "यकृत",
+        "मस्तिष्क"
+      ],
+      "correctIndex": 1,
+      "trick": "Study & Organ: Nephron is the unit of Kidney -> Nephrology studies Kidneys!"
+    },
+    {
+      "id": "q_reas_023",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Japan : Yen :: South Korea : ?",
+      "questionHi": "जापान : येन :: दक्षिण कोरिया : ?",
+      "optionsEn": [
+        "Baht",
+        "Won",
+        "Ringgit",
+        "Yuan"
+      ],
+      "optionsHi": [
+        "बहत",
+        "वोन",
+        "रिंगित",
+        "युआन"
+      ],
+      "correctIndex": 1,
+      "trick": "Country & Currency: Japan -> Yen, South Korea -> Won!"
+    },
+    {
+      "id": "q_reas_024",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "7 : 56 :: 9 : ?",
+      "questionHi": "7 : 56 :: 9 : ?",
+      "optionsEn": [
+        "99",
+        "72",
+        "81",
+        "90"
+      ],
+      "optionsHi": [
+        "99",
+        "72",
+        "81",
+        "90"
+      ],
+      "correctIndex": 3,
+      "trick": "Pattern: n : n(n+1) -> 7 × 8 = 56, so 9 × 10 = 90!"
+    },
+    {
+      "id": "q_reas_025",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "6 : 222 :: 7 : ?",
+      "questionHi": "6 : 222 :: 7 : ?",
+      "optionsEn": [
+        "357",
+        "350",
+        "343",
+        "336"
+      ],
+      "optionsHi": [
+        "357",
+        "350",
+        "343",
+        "336"
+      ],
+      "correctIndex": 1,
+      "trick": "Pattern: n : n³ + n -> 6³ + 6 = 216 + 6 = 222; 7³ + 7 = 343 + 7 = 350!"
+    },
+    {
+      "id": "q_reas_026",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "12 : 144 :: 15 : ?",
+      "questionHi": "12 : 144 :: 15 : ?",
+      "optionsEn": [
+        "215",
+        "235",
+        "250",
+        "225"
+      ],
+      "optionsHi": [
+        "215",
+        "235",
+        "250",
+        "225"
+      ],
+      "correctIndex": 3,
+      "trick": "Direct Square: 12² = 144, so 15² = 225!"
+    },
+    {
+      "id": "q_reas_027",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "CAT : FDW :: DOG : ?",
+      "questionHi": "CAT : FDW :: DOG : ?",
+      "optionsEn": [
+        "GQI",
+        "FRJ",
+        "GRJ",
+        "GQJ"
+      ],
+      "optionsHi": [
+        "GQI",
+        "FRJ",
+        "GRJ",
+        "GQJ"
+      ],
+      "correctIndex": 2,
+      "trick": "Each letter +3: D(4)+3=G(7), O(15)+3=R(18), G(7)+3=J(10) => GRJ!"
+    },
+    {
+      "id": "q_reas_028",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Book : Author :: Symphony : ?",
+      "questionHi": "पुस्तक : लेखक :: सिम्फनी : ?",
+      "optionsEn": [
+        "Conductor",
+        "Composer",
+        "Singer",
+        "Poet"
+      ],
+      "optionsHi": [
+        "कंडक्टर",
+        "संगीतकार (कंपोज़र)",
+        "गायक",
+        "कवि"
+      ],
+      "correctIndex": 1,
+      "trick": "Creator & Creation: Author writes a Book; Composer writes a Symphony."
+    },
+    {
+      "id": "q_reas_029",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Thermometer : Temperature :: Barometer : ?",
+      "questionHi": "थर्मामीटर : तापमान :: बैरोमीटर : ?",
+      "optionsEn": [
+        "Rainfall",
+        "Humidity",
+        "Atmospheric Pressure",
+        "Wind Speed"
+      ],
+      "optionsHi": [
+        "वर्षा",
+        "आर्द्रता",
+        "वायुमंडलीय दाब",
+        "पवन गति"
+      ],
+      "correctIndex": 2,
+      "trick": "Measuring Instrument: Barometer measures Atmospheric Pressure."
+    },
+    {
+      "id": "q_reas_030",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "16 : 64 :: 25 : ?",
+      "questionHi": "16 : 64 :: 25 : ?",
+      "optionsEn": [
+        "625",
+        "150",
+        "100",
+        "125"
+      ],
+      "optionsHi": [
+        "625",
+        "150",
+        "100",
+        "125"
+      ],
+      "correctIndex": 3,
+      "trick": "Pattern: n² : n³ -> 4²=16 : 4³=64, so 5²=25 : 5³ = 125!"
+    },
+    {
+      "id": "q_reas_031",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Ornithology : Birds :: Entomology : ?",
+      "questionHi": "ऑर्निथोलॉजी : पक्षी :: एंटोमोलॉजी : ?",
+      "optionsEn": [
+        "Insects",
+        "Fishes",
+        "Snakes",
+        "Fungi"
+      ],
+      "optionsHi": [
+        "कीट (कीड़े)",
+        "मछलियाँ",
+        "साँप",
+        "कवक"
+      ],
+      "correctIndex": 0,
+      "trick": "Study: Ornithology = Birds; Entomology = Insects (कीट विज्ञान)."
+    },
+    {
+      "id": "q_reas_032",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "B : 16 :: D : ?",
+      "questionHi": "B : 16 :: D : ?",
+      "optionsEn": [
+        "128",
+        "256",
+        "64",
+        "32"
+      ],
+      "optionsHi": [
+        "128",
+        "256",
+        "64",
+        "32"
+      ],
+      "correctIndex": 1,
+      "trick": "Pattern: (Position)⁴ -> B=2, 2⁴=16; D=4, 4⁴ = 256!"
+    },
+    {
+      "id": "q_reas_033",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd number out: 121, 144, 169, 196, 215",
+      "questionHi": "विषम संख्या ज्ञात कीजिए: 121, 144, 169, 196, 215",
+      "optionsEn": [
+        "196",
+        "169",
+        "121",
+        "215"
+      ],
+      "optionsHi": [
+        "196",
+        "169",
+        "121",
+        "215"
+      ],
+      "correctIndex": 3,
+      "trick": "121(11²), 144(12²), 169(13²), 196(14²) are perfect squares; 215 is NOT!"
+    },
+    {
+      "id": "q_reas_034",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd one out: Mercury, Venus, Moon, Mars",
+      "questionHi": "विषम को चुनिए: बुध, शुक्र, चंद्रमा, मंगल",
+      "optionsEn": [
+        "Mars",
+        "Mercury",
+        "Moon",
+        "Venus"
+      ],
+      "optionsHi": [
+        "मंगल",
+        "बुध",
+        "चंद्रमा",
+        "शुक्र"
+      ],
+      "correctIndex": 2,
+      "trick": "Mercury, Venus, and Mars are planets; Moon is a natural satellite!"
+    },
+    {
+      "id": "q_reas_035",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd letter cluster: BDF, HJL, NPR, TVY",
+      "questionHi": "विषम अक्षर समूह ज्ञात कीजिए: BDF, HJL, NPR, TVY",
+      "optionsEn": [
+        "HJL",
+        "TVY",
+        "BDF",
+        "NPR"
+      ],
+      "optionsHi": [
+        "HJL",
+        "TVY",
+        "BDF",
+        "NPR"
+      ],
+      "correctIndex": 1,
+      "trick": "BDF(+2,+2), HJL(+2,+2), NPR(+2,+2), but TVY is +2,+3 (should be TVX)!"
+    },
+    {
+      "id": "q_reas_036",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd one out: 27, 64, 125, 144",
+      "questionHi": "विषम संख्या चुनिए: 27, 64, 125, 144",
+      "optionsEn": [
+        "125",
+        "64",
+        "27",
+        "144"
+      ],
+      "optionsHi": [
+        "125",
+        "64",
+        "27",
+        "144"
+      ],
+      "correctIndex": 3,
+      "trick": "27(3³), 64(4³), 125(5³) are perfect cubes; 144(12²) is only a square!"
+    },
+    {
+      "id": "q_reas_037",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd one out: Square, Rectangle, Circle, Triangle",
+      "questionHi": "विषम को चुनिए: वर्ग, आयत, वृत्त, त्रिभुज",
+      "optionsEn": [
+        "Rectangle",
+        "Circle",
+        "Triangle",
+        "Square"
+      ],
+      "optionsHi": [
+        "आयत",
+        "वृत्त",
+        "त्रिभुज",
+        "वर्ग"
+      ],
+      "correctIndex": 1,
+      "trick": "Square, Rectangle, Triangle are polygons with straight lines; Circle has a curved boundary!"
+    },
+    {
+      "id": "q_reas_038",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd one out: 17, 23, 29, 39",
+      "questionHi": "विषम संख्या चुनिए: 17, 23, 29, 39",
+      "optionsEn": [
+        "39",
+        "23",
+        "17",
+        "29"
+      ],
+      "optionsHi": [
+        "39",
+        "23",
+        "17",
+        "29"
+      ],
+      "correctIndex": 0,
+      "trick": "17, 23, 29 are Prime numbers; 39 = 3 × 13 is composite!"
+    },
+    {
+      "id": "q_reas_039",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd one out: Violin, Guitar, Sitar, Flute",
+      "questionHi": "विषम को चुनिए: वायलिन, गिटार, सितार, बांसुरी",
+      "optionsEn": [
+        "Flute",
+        "Violin",
+        "Sitar",
+        "Guitar"
+      ],
+      "optionsHi": [
+        "बांसुरी",
+        "वायलिन",
+        "सितार",
+        "गिटार"
+      ],
+      "correctIndex": 0,
+      "trick": "Violin, Guitar, Sitar are string instruments; Flute is a wind instrument!"
+    },
+    {
+      "id": "q_reas_040",
+      "ruleId": 0,
+      "topic": "Odd One Out",
+      "questionEn": "Find the odd pair: (5, 25), (7, 49), (9, 81), (11, 111)",
+      "questionHi": "विषम जोड़ा चुनिए: (5, 25), (7, 49), (9, 81), (11, 111)",
+      "optionsEn": [
+        "(5, 25)",
+        "(9, 81)",
+        "(7, 49)",
+        "(11, 111)"
+      ],
+      "optionsHi": [
+        "(5, 25)",
+        "(9, 81)",
+        "(7, 49)",
+        "(11, 111)"
+      ],
+      "correctIndex": 3,
+      "trick": "All others are (n, n²), whereas 11² = 121 (not 111)!"
+    },
+    {
+      "id": "q_reas_041",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If CAT = 24 and DOG = 26, then what is the code for BAT?",
+      "questionHi": "यदि CAT = 24 और DOG = 26 है, तो BAT का कोड क्या होगा?",
+      "optionsEn": [
+        "24",
+        "21",
+        "22",
+        "23"
+      ],
+      "optionsHi": [
+        "24",
+        "21",
+        "22",
+        "23"
+      ],
+      "correctIndex": 3,
+      "trick": "Sum of letter positions: C(3)+A(1)+T(20)=24; B(2)+A(1)+T(20) = 23!"
+    },
+    {
+      "id": "q_reas_042",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, DELHI is written as CDKGH. How is PATNA written in that code?",
+      "questionHi": "एक निश्चित कोड में DELHI को CDKGH लिखा जाता है। उसी कोड में PATNA कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "QBUOB",
+        "OZSMZ",
+        "OZSLZ",
+        "OZTMZ"
+      ],
+      "optionsHi": [
+        "QBUOB",
+        "OZSMZ",
+        "OZSLZ",
+        "OZTMZ"
+      ],
+      "correctIndex": 1,
+      "trick": "Each letter -1: P->O, A->Z, T->S, N->M, A->Z => OZSMZ!"
+    },
+    {
+      "id": "q_reas_043",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If PEN = 35 and INK = 34, how is BOOK coded?",
+      "questionHi": "यदि PEN = 35 और INK = 34 है, तो BOOK को कैसे कोड किया जाएगा?",
+      "optionsEn": [
+        "41",
+        "44",
+        "43",
+        "42"
+      ],
+      "optionsHi": [
+        "41",
+        "44",
+        "43",
+        "42"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum of positions: P(16)+E(5)+N(14)=35; B(2)+O(15)+O(15)+K(11) = 43!"
+    },
+    {
+      "id": "q_reas_044",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code, KING is written as PRMT. How is QUEEN written in that code?",
+      "questionHi": "एक कोड में KING को PRMT लिखा जाता है। उसी कोड में QUEEN को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "JFVVN",
+        "JFVVM",
+        "KFVVM",
+        "JEVVM"
+      ],
+      "optionsHi": [
+        "JFVVN",
+        "JFVVM",
+        "KFVVM",
+        "JEVVM"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite Letters (Sum=27): Q->J, U->F, E->V, E->V, N->M => JFVVM!"
+    },
+    {
+      "id": "q_reas_045",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'White' is called 'Blue', 'Blue' is called 'Red', 'Red' is called 'Yellow', and 'Yellow' is called 'Green', what is the color of human blood?",
+      "questionHi": "यदि 'सफेद' को 'नीला', 'नीले' को 'लाल', 'लाल' को 'पीला' और 'पीले' को 'हरा' कहा जाए, तो मानव रक्त का रंग क्या होगा?",
+      "optionsEn": [
+        "Blue",
+        "Red",
+        "Yellow",
+        "Green"
+      ],
+      "optionsHi": [
+        "नीला",
+        "लाल",
+        "पीला",
+        "हरा"
+      ],
+      "correctIndex": 2,
+      "trick": "Real color of blood = Red -> 'Red' is called 'Yellow' => Yellow!"
+    },
+    {
+      "id": "q_reas_046",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If TEACHER is coded as VGCEJGT, how is STUDENT coded?",
+      "questionHi": "यदि TEACHER को VGCEJGT लिखा जाता है, तो STUDENT को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "UVWFGPV",
+        "TVWFGPV",
+        "UVWFGPW",
+        "UVWFFPV"
+      ],
+      "optionsHi": [
+        "UVWFGPV",
+        "TVWFGPV",
+        "UVWFGPW",
+        "UVWFFPV"
+      ],
+      "correctIndex": 0,
+      "trick": "Each letter +2: S->U, T->V, U->W, D->F, E->G, N->P, T->V => UVWFGPV!"
+    },
+    {
+      "id": "q_reas_047",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If Z = 52 and ACT = 48, then BAT is equal to:",
+      "questionHi": "यदि Z = 52 और ACT = 48 है, तो BAT किसके बराबर है?",
+      "optionsEn": [
+        "39",
+        "46",
+        "41",
+        "44"
+      ],
+      "optionsHi": [
+        "39",
+        "46",
+        "41",
+        "44"
+      ],
+      "correctIndex": 1,
+      "trick": "Double the sum of positions! Z=26×2=52; ACT=(1+3+20)×2=48; BAT=(2+1+20)×2 = 46!"
+    },
+    {
+      "id": "q_reas_048",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, '357' means 'get me toy', '843' means 'bring good toy', and '746' means 'bring me water'. What is the code for 'good'?",
+      "questionHi": "एक कूट भाषा में '357' = 'get me toy', '843' = 'bring good toy', '746' = 'bring me water'। 'good' का कोड क्या है?",
+      "optionsEn": [
+        "4",
+        "3",
+        "8",
+        "6"
+      ],
+      "optionsHi": [
+        "4",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctIndex": 2,
+      "trick": "Common in (1)&(2): 'toy'=3. Common in (2)&(3): 'bring'=4. Remaining in '843': 'good' = 8!"
+    },
+    {
+      "id": "q_reas_049",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If RAM is coded as MAR and SIT is coded as TIS, how is TABLE coded?",
+      "questionHi": "यदि RAM को MAR और SIT को TIS लिखा जाता है, तो TABLE को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "ELABT",
+        "ELBAT",
+        "LEBAT",
+        "EBLAT"
+      ],
+      "optionsHi": [
+        "ELABT",
+        "ELBAT",
+        "LEBAT",
+        "EBLAT"
+      ],
+      "correctIndex": 1,
+      "trick": "Reverse the word completely: TABLE -> ELBAT!"
+    },
+    {
+      "id": "q_reas_050",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A = 1, AND = 19, then ANT = ?",
+      "questionHi": "यदि A = 1, AND = 19, तो ANT = ?",
+      "optionsEn": [
+        "33",
+        "35",
+        "37",
+        "34"
+      ],
+      "optionsHi": [
+        "33",
+        "35",
+        "37",
+        "34"
+      ],
+      "correctIndex": 1,
+      "trick": "Sum of positions: A(1)+N(14)+D(4)=19; A(1)+N(14)+T(20) = 35!"
+    },
+    {
+      "id": "q_reas_051",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a photograph, a man says, 'She is the daughter of my grandfather's only son.' How is the woman in the photo related to the man?",
+      "questionHi": "एक तस्वीर की ओर इशारा करते हुए एक आदमी कहता है, 'वह मेरे दादाजी के इकलौते बेटे की बेटी है।' तस्वीर में दिख रही महिला का उस आदमी से क्या संबंध है?",
+      "optionsEn": [
+        "Mother",
+        "Sister",
+        "Aunt",
+        "Cousin"
+      ],
+      "optionsHi": [
+        "माता",
+        "बहन",
+        "चाची/बुआ",
+        "चचेरी बहन"
+      ],
+      "correctIndex": 1,
+      "trick": "Grandfather's only son = Father. Father's daughter = Sister!"
+    },
+    {
+      "id": "q_reas_052",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is the brother of B. B is the daughter of C. D is the father of C. How is A related to D?",
+      "questionHi": "A, B का भाई है। B, C की बेटी है। D, C का पिता है। A का D से क्या संबंध है?",
+      "optionsEn": [
+        "Grandson",
+        "Nephew",
+        "Brother",
+        "Son"
+      ],
+      "optionsHi": [
+        "पोता/नाती (Grandson)",
+        "भतीजा",
+        "भाई",
+        "बेटा"
+      ],
+      "correctIndex": 0,
+      "trick": "A is male, sibling of B -> both are children of C -> D is C's father -> A is D's Grandson!"
+    },
+    {
+      "id": "q_reas_053",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Introducing a boy, a girl said, 'He is the son of my mother's only sister.' How is the boy related to the girl?",
+      "questionHi": "एक लड़के का परिचय कराते हुए एक लड़की ने कहा, 'वह मेरी माँ की इकलौती बहन का बेटा है।' लड़के का लड़की से क्या संबंध है?",
+      "optionsEn": [
+        "Nephew",
+        "Uncle",
+        "Brother",
+        "Cousin"
+      ],
+      "optionsHi": [
+        "भतीजा",
+        "मामा",
+        "भाई",
+        "मौसेरा भाई (Cousin)"
+      ],
+      "correctIndex": 3,
+      "trick": "Mother's sister = Maternal Aunt (मौसी). Aunt's son = Cousin (मौसेरा भाई)!"
+    },
+    {
+      "id": "q_reas_054",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "P + Q means P is the father of Q; P - Q means P is the sister of Q; P × Q means P is the mother of Q. What does A + B × C mean?",
+      "questionHi": "P + Q का अर्थ है P, Q का पिता है; P - Q का अर्थ है P, Q की बहन है; P × Q का अर्थ है P, Q की माता है। A + B × C का क्या अर्थ है?",
+      "optionsEn": [
+        "A is the brother of C",
+        "A is the uncle of C",
+        "A is the maternal grandfather of C",
+        "A is the father of C"
+      ],
+      "optionsHi": [
+        "A, C का भाई है",
+        "A, C के चाचा हैं",
+        "A, C के नाना हैं",
+        "A, C का पिता है"
+      ],
+      "correctIndex": 2,
+      "trick": "A is father of B, and B is mother of C -> Mother's father = Maternal Grandfather (नाना)!"
+    },
+    {
+      "id": "q_reas_055",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a man, a woman said, 'His mother is the only daughter of my mother.' How is the woman related to the man?",
+      "questionHi": "एक आदमी की ओर इशारा करते हुए एक महिला ने कहा, 'उसकी माँ मेरी माँ की इकलौती बेटी है।' महिला का उस आदमी से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Aunt",
+        "Mother",
+        "Daughter"
+      ],
+      "optionsHi": [
+        "बहन",
+        "चाची",
+        "माता",
+        "बेटी"
+      ],
+      "correctIndex": 2,
+      "trick": "Only daughter of my mother = Herself! So she is the man's Mother!"
+    },
+    {
+      "id": "q_reas_056",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "X and Y are brothers. R is the father of Y. S is the brother of T and maternal uncle of X. What is T to R?",
+      "questionHi": "X और Y भाई हैं। R, Y का पिता है। S, T का भाई है और X का मामा है। T का R से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Wife",
+        "Brother",
+        "Mother"
+      ],
+      "optionsHi": [
+        "बहन",
+        "पत्नी",
+        "भाई",
+        "माता"
+      ],
+      "correctIndex": 1,
+      "trick": "R is father of X & Y. S is X's maternal uncle (mother's brother) and S is T's brother -> T is X's mother -> T is R's Wife!"
+    },
+    {
+      "id": "q_reas_057",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If A is the sister of B, C is the mother of B, and D is the father of C, then how is A related to D?",
+      "questionHi": "यदि A, B की बहन है, C, B की माँ है, और D, C का पिता है, तो A का D से क्या संबंध है?",
+      "optionsEn": [
+        "Grandmother",
+        "Niece",
+        "Granddaughter",
+        "Daughter"
+      ],
+      "optionsHi": [
+        "नानी",
+        "भतीजी",
+        "नातिन (Granddaughter)",
+        "बेटी"
+      ],
+      "correctIndex": 2,
+      "trick": "A is female, child of C, and D is C's father -> A is D's Granddaughter!"
+    },
+    {
+      "id": "q_reas_058",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a boy, Ramesh said, 'He is the only son of my father-in-law's only daughter.' How is the boy related to Ramesh?",
+      "questionHi": "एक लड़के की ओर इशारा करते हुए रमेश ने कहा, 'वह मेरे ससुर की इकलौती बेटी का इकलौता बेटा है।' लड़के का रमेश से क्या संबंध है?",
+      "optionsEn": [
+        "Brother",
+        "Cousin",
+        "Nephew",
+        "Son"
+      ],
+      "optionsHi": [
+        "भाई",
+        "चचेरा भाई",
+        "भतीजा",
+        "बेटा"
+      ],
+      "correctIndex": 3,
+      "trick": "Father-in-law's only daughter = Ramesh's Wife. Wife's only son = Ramesh's Son!"
+    },
+    {
+      "id": "q_reas_059",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man walks 3 km North, then turns right and walks 4 km. How far is he from his starting point?",
+      "questionHi": "एक आदमी 3 किमी उत्तर चलता है, फिर दाएं मुड़कर 4 किमी चलता है। वह अपने प्रारंभिक बिंदु से कितनी दूर है?",
+      "optionsEn": [
+        "7 km",
+        "5 km",
+        "4.5 km",
+        "6 km"
+      ],
+      "optionsHi": [
+        "7 किमी",
+        "5 किमी",
+        "4.5 किमी",
+        "6 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras Triplet (3-4-5): √(3² + 4²) = √25 = 5 km!"
+    },
+    {
+      "id": "q_reas_060",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Ravi walks 5 km East, then turns left and walks 12 km. What is the shortest distance from his starting point?",
+      "questionHi": "रवि 5 किमी पूर्व चलता है, फिर बाएं मुड़कर 12 किमी चलता है। उसके प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "14 km",
+        "13 km",
+        "15 km",
+        "17 km"
+      ],
+      "optionsHi": [
+        "14 किमी",
+        "13 किमी",
+        "15 किमी",
+        "17 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras Triplet (5-12-13): √(5² + 12²) = √169 = 13 km!"
+    },
+    {
+      "id": "q_reas_061",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "If South-East becomes North and North-East becomes West, what will West become?",
+      "questionHi": "यदि दक्षिण-पूर्व उत्तर बन जाता है और उत्तर-पूर्व पश्चिम बन जाता है, तो पश्चिम क्या बन जाएगा?",
+      "optionsEn": [
+        "South-East",
+        "North-West",
+        "South-West",
+        "North-East"
+      ],
+      "optionsHi": [
+        "दक्षिण-पूर्व",
+        "उत्तर-पश्चिम",
+        "दक्षिण-पश्चिम",
+        "उत्तर-पूर्व"
+      ],
+      "correctIndex": 0,
+      "trick": "Each direction rotates 135° anticlockwise (or compass shifts 135° clockwise). West -> 135° clockwise? Wait: SE(135°) -> N(0°) is -135° (anticlockwise); NE(45°) -> W(270°) is -135°. So what becomes West, or what will West become? W(270°) - 135° = 135° = South-East!"
+    },
+    {
+      "id": "q_reas_062",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing North. He turns 90° clockwise, then 180° anticlockwise, and finally 45° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति उत्तर की ओर मुख किए हुए है। वह 90° दक्षिणावर्त (clockwise), फिर 180° वामावर्त (anticlockwise), और अंत में 45° दक्षिणावर्त मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South-West",
+        "South-East",
+        "North-West",
+        "North-East"
+      ],
+      "optionsHi": [
+        "दक्षिण-पश्चिम",
+        "दक्षिण-पूर्व",
+        "उत्तर-पश्चिम",
+        "उत्तर-पूर्व"
+      ],
+      "correctIndex": 2,
+      "trick": "Net turn = (+90 + 45) - 180 = -45° (45° anticlockwise from North) = North-West!"
+    },
+    {
+      "id": "q_reas_063",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "One morning after sunrise, Vikram and Shailesh were standing facing each other. Vikram's shadow fell exactly to his left. Which direction was Vikram facing?",
+      "questionHi": "एक सुबह सूर्योदय के बाद विक्रम और शैलेश आमने-सामने खड़े थे। विक्रम की परछाई ठीक उसके बाईं ओर पड़ी। विक्रम का मुख किस दिशा में था?",
+      "optionsEn": [
+        "North",
+        "West",
+        "East",
+        "South"
+      ],
+      "optionsHi": [
+        "उत्तर",
+        "पश्चिम",
+        "पूर्व",
+        "दक्षिण"
+      ],
+      "correctIndex": 0,
+      "trick": "Morning = Sun in East -> Shadow in West. Shadow is to Vikram's LEFT -> Left is West => Vikram faces North!"
+    },
+    {
+      "id": "q_reas_064",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A girl walks 8 m South, turns left and walks 15 m. How far is she from the starting point?",
+      "questionHi": "एक लड़की 8 मी दक्षिण चलती है, बाएं मुड़ती है और 15 मी चलती है। वह प्रारंभिक बिंदु से कितनी दूर है?",
+      "optionsEn": [
+        "17 m",
+        "23 m",
+        "16 m",
+        "19 m"
+      ],
+      "optionsHi": [
+        "17 मी",
+        "23 मी",
+        "16 मी",
+        "19 मी"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagoras Triplet (8-15-17): √(8² + 15²) = √289 = 17 m!"
+    },
+    {
+      "id": "q_reas_065",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Amit starts from his house, walks 10 m North, turns right and walks 10 m, turns right and walks 10 m. Which direction is he from his house?",
+      "questionHi": "अमित अपने घर से 10 मी उत्तर चलता है, दाएं मुड़कर 10 मी चलता है, फिर दाएं मुड़कर 10 मी चलता है। वह अपने घर से किस दिशा में है?",
+      "optionsEn": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "optionsHi": [
+        "पश्चिम",
+        "दक्षिण",
+        "उत्तर",
+        "पूर्व"
+      ],
+      "correctIndex": 3,
+      "trick": "North 10 -> East 10 -> South 10 cancels the North 10 -> He is 10 m East of his house!"
+    },
+    {
+      "id": "q_reas_066",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "One evening before sunset, Rekha and Hema were talking face to face. Hema's shadow fell exactly to Hema's right. Which direction was Rekha facing?",
+      "questionHi": "एक शाम सूर्यास्त से पहले रेखा और हेमा आमने-सामने बात कर रही थीं। हेमा की परछाई ठीक हेमा के दाईं ओर पड़ी। रेखा का मुख किस दिशा में था?",
+      "optionsEn": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "optionsHi": [
+        "उत्तर",
+        "पश्चिम",
+        "दक्षिण",
+        "पूर्व"
+      ],
+      "correctIndex": 2,
+      "trick": "Evening = Sun in West -> Shadow in East. East is to Hema's RIGHT -> Hema faces North -> Opposite Rekha faces South!"
+    },
+    {
+      "id": "q_reas_067",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 12th from the left and 18th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएं से 12वें और दाएं से 18वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "31",
+        "30",
+        "28",
+        "29"
+      ],
+      "optionsHi": [
+        "31",
+        "30",
+        "28",
+        "29"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: Total = L + R - 1 = 12 + 18 - 1 = 29!"
+    },
+    {
+      "id": "q_reas_068",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 45 students, Neha's rank is 16th from the top. What is her rank from the bottom?",
+      "questionHi": "45 छात्रों की एक कक्षा में नेहा का स्थान ऊपर से 16वां है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "30th",
+        "31st",
+        "29th",
+        "28th"
+      ],
+      "optionsHi": [
+        "30वां",
+        "31वां",
+        "29वां",
+        "28वां"
+      ],
+      "correctIndex": 0,
+      "trick": "Bottom = Total - Top + 1 = 45 - 16 + 1 = 30th!"
+    },
+    {
+      "id": "q_reas_069",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of 40 boys, A is 14th from the left and B is 12th from the right. How many boys are between A and B?",
+      "questionHi": "40 लड़कों की एक पंक्ति में A बाएं से 14वें और B दाएं से 12वें स्थान पर है। A और B के बीच कितने लड़के हैं?",
+      "optionsEn": [
+        "16",
+        "12",
+        "15",
+        "14"
+      ],
+      "optionsHi": [
+        "16",
+        "12",
+        "15",
+        "14"
+      ],
+      "correctIndex": 3,
+      "trick": "Since L+R (26) < Total (40): Non-overlap! Between = 40 - (14 + 12) = 14!"
+    },
+    {
+      "id": "q_reas_070",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of 30 girls, Priya is 18th from the left and Sita is 20th from the right. How many girls sit between them?",
+      "questionHi": "30 लड़कियों की एक पंक्ति में प्रिया बाएं से 18वें और सीता दाएं से 20वें स्थान पर हैं। उनके बीच कितनी लड़कियां बैठी हैं?",
+      "optionsEn": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "optionsHi": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Since L+R (38) > Total (30): Overlap case! Between = (L + R) - Total - 2 = 38 - 30 - 2 = 6!"
+    },
+    {
+      "id": "q_reas_071",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row, Aman is 10th from the left and Bhanu is 9th from the right. When they interchange their positions, Aman becomes 15th from the left. Find the total number of people.",
+      "questionHi": "एक पंक्ति में अमन बाएं से 10वें और भानु दाएं से 9वें स्थान पर हैं। आपस में स्थान बदलने पर अमन बाएं से 15वें स्थान पर आ जाता है। कुल लोगों की संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "22",
+        "25",
+        "24",
+        "23"
+      ],
+      "optionsHi": [
+        "22",
+        "25",
+        "24",
+        "23"
+      ],
+      "correctIndex": 3,
+      "trick": "Interchange Trick: Total = New position of A + Old position of B - 1 = 15 + 9 - 1 = 23!"
+    },
+    {
+      "id": "q_reas_072",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "Five friends A, B, C, D, E have different heights. A is taller than B but shorter than C. D is taller than C. E is shorter than B. Who is the tallest?",
+      "questionHi": "पांच मित्रों A, B, C, D, E की ऊंचाई अलग-अलग है। A, B से लंबा है लेकिन C से छोटा है। D, C से लंबा है। E, B से छोटा है। सबसे लंबा कौन है?",
+      "optionsEn": [
+        "B",
+        "D",
+        "C",
+        "A"
+      ],
+      "optionsHi": [
+        "B",
+        "D",
+        "C",
+        "A"
+      ],
+      "correctIndex": 1,
+      "trick": "Order: D > C > A > B > E -> Tallest is D!"
+    },
+    {
+      "id": "q_reas_073",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "If a student is 21st from both ends of a queue, how many students are in the queue?",
+      "questionHi": "यदि एक छात्र कतार के दोनों छोर से 21वें स्थान पर है, तो कतार में कितने छात्र हैं?",
+      "optionsEn": [
+        "42",
+        "40",
+        "43",
+        "41"
+      ],
+      "optionsHi": [
+        "42",
+        "40",
+        "43",
+        "41"
+      ],
+      "correctIndex": 3,
+      "trick": "Total = 21 + 21 - 1 = 41!"
+    },
+    {
+      "id": "q_reas_074",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of people, X is 15th from the left, Y is 12th from the right, and 5 people sit between them. What is the MAXIMUM number of people in the row?",
+      "questionHi": "लोगों की एक पंक्ति में X बाएं से 15वें, Y दाएं से 12वें स्थान पर है और उनके बीच 5 लोग हैं। पंक्ति में लोगों की अधिकतम संख्या क्या है?",
+      "optionsEn": [
+        "27",
+        "32",
+        "20",
+        "30"
+      ],
+      "optionsHi": [
+        "27",
+        "32",
+        "20",
+        "30"
+      ],
+      "correctIndex": 1,
+      "trick": "Maximum = L + R + Middle = 15 + 12 + 5 = 32!"
+    },
+    {
+      "id": "q_reas_075",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All cats are dogs. All dogs are birds.\nConclusions: I. All cats are birds. II. Some birds are cats.",
+      "questionHi": "कथन: सभी बिल्लियाँ कुत्ते हैं। सभी कुत्ते पक्षी हैं।\nनिष्कर्ष: I. सभी बिल्लियाँ पक्षी हैं। II. कुछ पक्षी बिल्लियाँ हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Neither I nor II follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "केवल II अनुसरण करता है",
+        "केवल I अनुसरण करता है",
+        "न तो I न ही II",
+        "I और II दोनों अनुसरण करते हैं"
+      ],
+      "correctIndex": 3,
+      "trick": "100-50 Rule: Cats(100)->Dogs(50) & Dogs(100)->Birds(50) => All Cats(100) are Birds(50) [True] & Some Birds(50) are Cats(50) [True]!"
+    },
+    {
+      "id": "q_reas_076",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All pens are books. No book is a pencil.\nConclusions: I. No pen is a pencil. II. Some pencils are pens.",
+      "questionHi": "कथन: सभी पेन किताबें हैं। कोई किताब पेंसिल नहीं है।\nनिष्कर्ष: I. कोई पेन पेंसिल नहीं है। II. कुछ पेंसिल पेन हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Both follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल II अनुसरण करता है",
+        "दोनों अनुसरण करते हैं",
+        "केवल I अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "Positive + Negative = Negative conclusion only! All Pens inside Books, and Books ⊥ Pencils => No pen is a pencil (Only I)!"
+    },
+    {
+      "id": "q_reas_077",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some apples are mangoes. Some mangoes are grapes.\nConclusions: I. Some apples are grapes. II. No apple is a grape.",
+      "questionHi": "कथन: कुछ सेब आम हैं। कुछ आम अंगूर हैं।\nनिष्कर्ष: I. कुछ सेब अंगूर हैं। II. कोई सेब अंगूर नहीं है।",
+      "optionsEn": [
+        "Only I follows",
+        "Either I or II follows",
+        "Only II follows",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "केवल I अनुसरण करता है",
+        "या तो I या II अनुसरण करता है",
+        "केवल II अनुसरण करता है",
+        "कोई नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Common term 'mangoes' is 50-50 -> No definite relation! Complementary pair (Some + No) with same elements => Either I or II!"
+    },
+    {
+      "id": "q_reas_078",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All roses are flowers. Some flowers are red.\nConclusions: I. Some roses are red. II. Some flowers are roses.",
+      "questionHi": "कथन: सभी गुलाब फूल हैं। कुछ फूल लाल हैं।\nनिष्कर्ष: I. कुछ गुलाब लाल हैं। II. कुछ फूल गुलाब हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Neither follows",
+        "Both follow"
+      ],
+      "optionsHi": [
+        "केवल II अनुसरण करता है",
+        "केवल I अनुसरण करता है",
+        "कोई नहीं",
+        "दोनों अनुसरण करते हैं"
+      ],
+      "correctIndex": 0,
+      "trick": "Flower is 50-50 so Rose & Red don't connect (I False). From 'All roses are flowers' -> 'Some flowers are roses' is ALWAYS True (Only II)!"
+    },
+    {
+      "id": "q_reas_079",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No car is a bus. Some buses are trucks.\nConclusions: I. Some trucks are not cars. II. All trucks are cars.",
+      "questionHi": "कथन: कोई कार बस नहीं है। कुछ बसें ट्रक हैं।\nनिष्कर्ष: I. कुछ ट्रक कार नहीं हैं। II. सभी ट्रक कार हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Only I follows",
+        "Both follow"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल II अनुसरण करता है",
+        "केवल I अनुसरण करता है",
+        "दोनों अनुसरण करते हैं"
+      ],
+      "correctIndex": 2,
+      "trick": "The part of Trucks that is Bus can NEVER be Car => Some trucks are not cars (Only I)!"
+    },
+    {
+      "id": "q_reas_080",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All tables are chairs. All chairs are wood.\nConclusions: I. All wood are tables. II. Some chairs are tables.",
+      "questionHi": "कथन: सभी मेज कुर्सियाँ हैं। सभी कुर्सियाँ लकड़ी हैं।\nनिष्कर्ष: I. सभी लकड़ी मेज हैं। II. कुछ कुर्सियाँ मेज हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Neither follows",
+        "Only I follows",
+        "Both follow"
+      ],
+      "optionsHi": [
+        "केवल II अनुसरण करता है",
+        "कोई नहीं",
+        "केवल I अनुसरण करता है",
+        "दोनों अनुसरण करते हैं"
+      ],
+      "correctIndex": 0,
+      "trick": "Wood has value 50 in statement, cannot become 100 in 'All wood' (I False). From 'All tables are chairs' -> 'Some chairs are tables' (Only II)!"
+    },
+    {
+      "id": "q_reas_081",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Only a few cups are plates. All plates are spoons.\nConclusions: I. Some cups are spoons. II. All cups can be plates.",
+      "questionHi": "कथन: केवल कुछ कप प्लेट हैं। सभी प्लेट चम्मच हैं।\nनिष्कर्ष: I. कुछ कप चम्मच हैं। II. सभी कप प्लेट हो सकते हैं।",
+      "optionsEn": [
+        "Both follow",
+        "Only I follows",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "दोनों अनुसरण करते हैं",
+        "केवल I अनुसरण करता है",
+        "कोई नहीं",
+        "केवल II अनुसरण करता है"
+      ],
+      "correctIndex": 1,
+      "trick": "Banking Mains Rule: 'Only a few' = Some + Some Not! So Some cups are spoons (True), but All cups can NEVER be plates (II False)!"
+    },
+    {
+      "id": "q_reas_082",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No A is B. No B is C.\nConclusions: I. No A is C. II. Some A are C.",
+      "questionHi": "कथन: कोई A, B नहीं है। कोई B, C नहीं है।\nनिष्कर्ष: I. कोई A, C नहीं है। II. कुछ A, C हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Neither follows",
+        "Only I follows",
+        "Either I or II follows"
+      ],
+      "optionsHi": [
+        "केवल II अनुसरण करता है",
+        "कोई नहीं",
+        "केवल I अनुसरण करता है",
+        "या तो I या II अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "Two Negative statements give NO definite conclusion! Both I & II are individually false + Complementary pair (No + Some) => Either I or II!"
+    },
+    {
+      "id": "q_reas_083",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If 1st January 2024 was a Monday, what day of the week was 1st January 2025?",
+      "questionHi": "यदि 1 जनवरी 2024 को सोमवार था, तो 1 जनवरी 2025 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Thursday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "optionsHi": [
+        "गुरुवार",
+        "सोमवार",
+        "मंगलवार",
+        "बुधवार"
+      ],
+      "correctIndex": 3,
+      "trick": "2024 is a Leap Year (Feb 29 included) = +2 odd days -> Monday + 2 = Wednesday!"
+    },
+    {
+      "id": "q_reas_084",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "How many odd days are there in a normal (non-leap) year of 365 days?",
+      "questionHi": "365 दिनों के एक सामान्य (गैर-लीप) वर्ष में कितने विषम दिन (odd days) होते हैं?",
+      "optionsEn": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "optionsHi": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "365 ÷ 7 = 52 weeks + 1 remainder => 1 odd day (Leap year has 2 odd days)!"
+    },
+    {
+      "id": "q_reas_085",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "Which of the following is NOT a leap year?",
+      "questionHi": "निम्नलिखित में से कौन सा लीप वर्ष नहीं है?",
+      "optionsEn": [
+        "1600",
+        "1900",
+        "2000",
+        "2400"
+      ],
+      "optionsHi": [
+        "1600",
+        "1900",
+        "2000",
+        "2400"
+      ],
+      "correctIndex": 1,
+      "trick": "Century years MUST be divisible by 400! 1900 ÷ 400 is NOT exact -> 1900 is NOT a leap year!"
+    },
+    {
+      "id": "q_reas_086",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "Today is Tuesday. What day of the week will it be after 61 days?",
+      "questionHi": "आज मंगलवार है। 61 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Monday",
+        "Sunday",
+        "Friday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "सोमवार",
+        "रविवार",
+        "शुक्रवार",
+        "शनिवार"
+      ],
+      "correctIndex": 1,
+      "trick": "61 ÷ 7 = 8 weeks + 5 odd days -> Tuesday + 5 (or -2) = Sunday!"
+    },
+    {
+      "id": "q_reas_087",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the angle between the hour hand and the minute hand of a clock at 3:30?",
+      "questionHi": "3:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का कोण कितना होता है?",
+      "optionsEn": [
+        "85°",
+        "75°",
+        "60°",
+        "90°"
+      ],
+      "optionsHi": [
+        "85°",
+        "75°",
+        "60°",
+        "90°"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Formula: |30H - 5.5M| = |30(3) - 5.5(30)| = |90 - 165| = 75°!"
+    },
+    {
+      "id": "q_reas_088",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "How many times do the hands of a clock coincide (overlap at 0°) in a full 24-hour day?",
+      "questionHi": "पूरे 24 घंटे के दिन में घड़ी की सुइयाँ कितनी बार एक-दूसरे के ऊपर (0° पर) आती हैं?",
+      "optionsEn": [
+        "22",
+        "23",
+        "24",
+        "20"
+      ],
+      "optionsHi": [
+        "22",
+        "23",
+        "24",
+        "20"
+      ],
+      "correctIndex": 0,
+      "trick": "Coincide 11 times in 12 hours (skip between 11 & 1) -> 22 times in 24 hours!"
+    },
+    {
+      "id": "q_reas_089",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the mirror image time of a clock showing 4:20?",
+      "questionHi": "4:20 दिखाने वाली घड़ी का दर्पण प्रतिबिंब (mirror image) समय क्या होगा?",
+      "optionsEn": [
+        "6:40",
+        "8:40",
+        "7:20",
+        "7:40"
+      ],
+      "optionsHi": [
+        "6:40",
+        "8:40",
+        "7:20",
+        "7:40"
+      ],
+      "correctIndex": 3,
+      "trick": "Mirror Image Trick: Subtract from 11:60 -> 11:60 - 4:20 = 7:40!"
+    },
+    {
+      "id": "q_reas_090",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "How many times are the hands of a clock at a right angle (90°) in 24 hours?",
+      "questionHi": "24 घंटे में घड़ी की सुइयाँ कितनी बार समकोण (90°) बनाती हैं?",
+      "optionsEn": [
+        "22",
+        "44",
+        "48",
+        "24"
+      ],
+      "optionsHi": [
+        "22",
+        "44",
+        "48",
+        "24"
+      ],
+      "correctIndex": 1,
+      "trick": "90° happens 22 times in 12 hours -> 44 times in 24 hours!"
+    },
+    {
+      "id": "q_reas_091",
+      "ruleId": 0,
+      "topic": "Dice & Cube",
+      "questionEn": "In a standard dice, which number is always opposite to 2?",
+      "questionHi": "एक मानक पासे (Standard Dice) में, 2 के विपरीत हमेशा कौन सी संख्या होती है?",
+      "optionsEn": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "optionsHi": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "trick": "Standard Dice: Opposite faces ALWAYS sum to 7 -> 7 - 2 = 5!"
+    },
+    {
+      "id": "q_reas_092",
+      "ruleId": 0,
+      "topic": "Dice & Cube",
+      "questionEn": "Two positions of a dice show (1, 2, 3) and (1, 4, 5) with 1 on top in both and clockwise order 1-2-3 and 1-4-5. Which number is opposite to 2?",
+      "questionHi": "एक पासे की दो स्थितियाँ (1, 2, 3) और (1, 4, 5) दक्षिणावर्त क्रम में दिखाती हैं। 2 के विपरीत कौन सी संख्या है?",
+      "optionsEn": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "optionsHi": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctIndex": 1,
+      "trick": "1-Common Rule (Clockwise from 1): 1->2->3 and 1->4->5 => 2 is opposite 4, 3 is opposite 5, 1 is opposite 6!"
+    },
+    {
+      "id": "q_reas_093",
+      "ruleId": 0,
+      "topic": "Dice & Cube",
+      "questionEn": "A painted cube of side 4 cm is cut into smaller cubes of side 1 cm. How many small cubes have NO face painted?",
+      "questionHi": "4 सेमी भुजा वाले एक रंगे हुए घन को 1 सेमी भुजा वाले छोटे घनों में काटा जाता है। कितने छोटे घनों की कोई भी सतह रंगी नहीं है?",
+      "optionsEn": [
+        "8",
+        "24",
+        "16",
+        "12"
+      ],
+      "optionsHi": [
+        "8",
+        "24",
+        "16",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "n = 4/1 = 4. Unpainted (inner) cubes = (n - 2)³ = (4 - 2)³ = 2³ = 8!"
+    },
+    {
+      "id": "q_reas_094",
+      "ruleId": 0,
+      "topic": "Dice & Cube",
+      "questionEn": "A painted cube is cut into 64 equal smaller cubes. How many cubes have exactly 3 faces painted?",
+      "questionHi": "एक रंगे हुए घन को 64 बराबर छोटे घनों में काटा जाता है। कितने घनों की ठीक 3 सतहें रंगी होती हैं?",
+      "optionsEn": [
+        "6",
+        "4",
+        "12",
+        "8"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "12",
+        "8"
+      ],
+      "correctIndex": 3,
+      "trick": "3-face painted cubes are ALWAYS the 8 corners of ANY cube => Always 8!"
+    },
+    {
+      "id": "q_reas_095",
+      "ruleId": 0,
+      "topic": "Counting Figures",
+      "questionEn": "How many triangles are there in a square with both of its diagonals drawn?",
+      "questionHi": "एक वर्ग में जिसके दोनों विकर्ण खींचे गए हों, कुल कितने त्रिभुज होते हैं?",
+      "optionsEn": [
+        "4",
+        "6",
+        "10",
+        "8"
+      ],
+      "optionsHi": [
+        "4",
+        "6",
+        "10",
+        "8"
+      ],
+      "correctIndex": 3,
+      "trick": "Square with diagonals Trick: Number of small parts × 2 = 4 × 2 = 8 triangles!"
+    },
+    {
+      "id": "q_reas_096",
+      "ruleId": 0,
+      "topic": "Counting Figures",
+      "questionEn": "How many squares are there in a 3 × 3 grid?",
+      "questionHi": "3 × 3 की ग्रिड में कुल कितने वर्ग होते हैं?",
+      "optionsEn": [
+        "14",
+        "9",
+        "12",
+        "15"
+      ],
+      "optionsHi": [
+        "14",
+        "9",
+        "12",
+        "15"
+      ],
+      "correctIndex": 0,
+      "trick": "Square Grid Formula: 1² + 2² + 3² = 1 + 4 + 9 = 14 squares!"
+    },
+    {
+      "id": "q_reas_097",
+      "ruleId": 0,
+      "topic": "Missing Numbers",
+      "questionEn": "Find the missing number in the matrix: Row 1: (3, 4, 5), Row 2: (5, 12, 13), Row 3: (8, 15, ?)",
+      "questionHi": "आव्यूह में लुप्त संख्या ज्ञात कीजिए: पंक्ति 1: (3, 4, 5), पंक्ति 2: (5, 12, 13), पंक्ति 3: (8, 15, ?)",
+      "optionsEn": [
+        "18",
+        "17",
+        "16",
+        "19"
+      ],
+      "optionsHi": [
+        "18",
+        "17",
+        "16",
+        "19"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras Triplets: 3²+4²=5², 5²+12²=13², 8²+15²=17² => 17!"
+    },
+    {
+      "id": "q_reas_098",
+      "ruleId": 0,
+      "topic": "Missing Numbers",
+      "questionEn": "Find the missing number: Row 1: (4, 5, 21), Row 2: (6, 7, 43), Row 3: (8, 9, ?)",
+      "questionHi": "लुप्त संख्या ज्ञात कीजिए: पंक्ति 1: (4, 5, 21), पंक्ति 2: (6, 7, 43), पंक्ति 3: (8, 9, ?)",
+      "optionsEn": [
+        "73",
+        "74",
+        "71",
+        "72"
+      ],
+      "optionsHi": [
+        "73",
+        "74",
+        "71",
+        "72"
+      ],
+      "correctIndex": 0,
+      "trick": "Pattern: (A × B) + 1 -> 4×5+1=21, 6×7+1=43, 8×9+1 = 73!"
+    },
+    {
+      "id": "q_reas_099",
+      "ruleId": 0,
+      "topic": "Math Operations",
+      "questionEn": "If '+' means '×', '-' means '÷', '×' means '-', and '÷' means '+', then find the value of: 16 - 4 + 3 ÷ 5 × 2",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '÷', '×' का अर्थ '-' और '÷' का अर्थ '+' है, तो मान ज्ञात कीजिए: 16 - 4 + 3 ÷ 5 × 2",
+      "optionsEn": [
+        "15",
+        "19",
+        "13",
+        "17"
+      ],
+      "optionsHi": [
+        "15",
+        "19",
+        "13",
+        "17"
+      ],
+      "correctIndex": 0,
+      "trick": "Substitute + BODMAS: 16 ÷ 4 × 3 + 5 - 2 = 4 × 3 + 5 - 2 = 12 + 5 - 2 = 15!"
+    },
+    {
+      "id": "q_reas_100",
+      "ruleId": 0,
+      "topic": "Venn Diagram",
+      "questionEn": "Which Venn diagram relationship best represents: 'Dogs, Pets, Cats'?",
+      "questionHi": "कौन सा वेन आरेख संबंध 'कुत्ते, पालतू जानवर, बिल्लियाँ' को सर्वोत्तम रूप से दर्शाता है?",
+      "optionsEn": [
+        "Three separate circles",
+        "All three concentric circles",
+        "Dogs inside Cats inside Pets",
+        "Pets in the middle overlapping separately with Dogs and Cats"
+      ],
+      "optionsHi": [
+        "तीन अलग वृत्त",
+        "तीनों संकेंद्रित वृत्त",
+        "पालतू के अंदर बिल्लियों के अंदर कुत्ते",
+        "बीच में पालतू जानवर जो कुत्तों और बिल्लियों से अलग-अलग ओवरलैप करते हैं"
+      ],
+      "correctIndex": 3,
+      "trick": "Some Dogs are Pets, Some Cats are Pets, and Dogs & Cats are completely separate -> Middle circle (Pets) overlaps both ends!"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -175,6 +175,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack10.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Milestone Pack 10: 15 SSC & Banking words from Alleviate to Sagacious with instant Hinglish desi tricks."
+        },
+        {
+          "id": "vocab_pack_11",
+          "packNumber": 11,
+          "title": "Pack 11: 15 Mains-Level SSC/Bank Words + Desi Tricks (151–165)",
+          "durationSec": 171.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack11.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Abjure, Blandishment, Capricious, Deleterious, Encomium, Furtive, Garrulous, Harangue & 7 more."
         }
       ]
     },
@@ -373,6 +383,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack8.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 repeated SSC/Banking idioms including Face the Music, Cold Shoulder, Devil's Advocate & Silver Lining."
+        },
+        {
+          "id": "idioms_pack_9",
+          "packNumber": 9,
+          "title": "Pack 9: 15 Tier-2 & Mains Golden Idioms (121–135)",
+          "durationSec": 135.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack9.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Pyrrhic victory, Red herring, Cross the Rubicon, Gordian knot, Draconian law, Face the music & 9 more."
         }
       ]
     },
@@ -600,6 +620,55 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_maths_advance_formulas.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Algebra identities, Trigonometry values, Geometry theorems, and 2D/3D Mensuration formulas."
+        },
+        {
+          "id": "maths_pack_6",
+          "packNumber": 6,
+          "title": "Pack 6: Number System, Divisibility, Unit Digit & Remainder Tricks",
+          "durationSec": 114.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_maths_number_system_tricks.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Divisibility rules (7, 11, 72, 88), Unit Digit cyclicity, Trailing Zeros, and Remainder shortcuts."
+        },
+        {
+          "id": "maths_pack_7",
+          "packNumber": 7,
+          "title": "Pack 7: Geometry Theorems & 2D/3D Mensuration Memory Drill",
+          "durationSec": 110.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_maths_geometry_mensuration_tricks.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Triangle centers, Circle chord/tangent theorems, Cylinder, Cone, Sphere & Frustum formulas."
+        }
+      ]
+    },
+    {
+      "id": "series_reasoning_shortcuts",
+      "title": "Reasoning Shortcuts",
+      "subtitle": "EJOTY, Opposite Pairs, Clock, Calendar, Syllogism 100-50 & Dice Tricks",
+      "category": "Reasoning",
+      "accentHex": "#059669",
+      "episodes": [
+        {
+          "id": "reasoning_pack_1",
+          "packNumber": 1,
+          "title": "Pack 1: Alphabet EJOTY, Opposite Pairs, Clock & Calendar Shortcuts",
+          "durationSec": 121.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reasoning_shortcuts_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "EJOTY/CFILORUX, A-Z opposite mnemonics, |30H-5.5M| clock angle, mirror 11:60 & leap year rules."
+        },
+        {
+          "id": "reasoning_pack_2",
+          "packNumber": 2,
+          "title": "Pack 2: Syllogism 100-50, Blood Tree, Direction Triplets, Ranking & Dice",
+          "durationSec": 152.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reasoning_shortcuts_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "100-50 Syllogism rule, Generation Tree, Shadow & Triplets, Total=L+R-1 & Standard/General Dice."
         }
       ]
     }

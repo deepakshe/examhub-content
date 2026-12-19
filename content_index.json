@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -259,6 +259,47 @@
           "questionCount": 100,
           "assetPath": "chapters/eng_vocab_idioms_pyq_set2.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_idioms_pyq_set2.json"
+        }
+      ]
+    },
+    {
+      "id": "quant",
+      "title": "Quantitative Aptitude (Maths)",
+      "subtitle": "Arithmetic & Advance Maths Zero-x PYQs (SSC, Banking & Railway)",
+      "chapters": [
+        {
+          "id": "quant_arithmetic_100",
+          "subject": "Arithmetic (Maths)",
+          "title": "Complete Arithmetic PYQs: %, P&L, Ratio, SI/CI, Time & Work, TSD & Avg (100 PYQs)",
+          "subtitle": "Zero-x Mental Shortcuts • SSC CGL/CHSL/MTS, Banking & Railway • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/quant_arithmetic_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_arithmetic_100.json"
+        },
+        {
+          "id": "quant_advance_100",
+          "subject": "Advance Maths",
+          "title": "Complete Advance Maths PYQs: Number System, Algebra, Trig, Geometry & 3D (100 PYQs)",
+          "subtitle": "Direct Formula & Triplet Shortcuts • SSC CGL/CHSL/CPO & CDS • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/quant_advance_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_advance_100.json"
+        }
+      ]
+    },
+    {
+      "id": "reasoning",
+      "title": "Logical Reasoning",
+      "subtitle": "Series, Analogy, Coding, Blood Relations, Syllogism, Clock & Dice PYQs",
+      "chapters": [
+        {
+          "id": "reasoning_complete_100",
+          "subject": "Logical Reasoning",
+          "title": "Complete Reasoning PYQs: Series, Analogy, Coding, Blood, Syllogism, Clock & Dice (100 PYQs)",
+          "subtitle": "100-50 Rule, Triplets, Mirror & Dice Tricks • SSC, Banking & Railway • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/reasoning_complete_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_complete_100.json"
         }
       ]
     }

@@ -1,0 +1,2109 @@
+{
+  "id": "quant_arithmetic_100",
+  "section": "quant",
+  "subject": "Arithmetic (Maths)",
+  "title": "Complete Arithmetic PYQs: %, P&L, Ratio, SI/CI, Time & Work, TSD & Avg (100 PYQs)",
+  "subtitle": "Zero-x Mental Shortcuts • SSC CGL/CHSL/MTS, Banking & Railway • Bilingual",
+  "questions": [
+    {
+      "id": "q_arith_001",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 25%, by what percentage must a family reduce its consumption so that expenditure remains unchanged?",
+      "questionHi": "यदि चीनी की कीमत 25% बढ़ जाती है, तो किसी परिवार को खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि खर्च न बढ़े?",
+      "optionsEn": [
+        "25%",
+        "16.67%",
+        "20%",
+        "15%"
+      ],
+      "optionsHi": [
+        "25%",
+        "16.67%",
+        "20%",
+        "15%"
+      ],
+      "correctIndex": 2,
+      "trick": "Zero-x Trick: +25% = +1/4 -> Reduce by 1/(4+1) = 1/5 = 20%!"
+    },
+    {
+      "id": "q_arith_002",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 20% and then decreased by 20%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 20% बढ़ाया जाता है और फिर 20% घटाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "2% decrease",
+        "4% decrease",
+        "4% increase",
+        "No change"
+      ],
+      "optionsHi": [
+        "2% कमी",
+        "4% कमी",
+        "4% वृद्धि",
+        "कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Same +x% and -x% ALWAYS gives loss of (x²/100)% = 400/100 = 4% decrease!"
+    },
+    {
+      "id": "q_arith_003",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If A's income is 20% less than B's income, by what percentage is B's income more than A's?",
+      "questionHi": "यदि A की आय B की आय से 20% कम है, तो B की आय A से कितने प्रतिशत अधिक है?",
+      "optionsEn": [
+        "16.67%",
+        "30%",
+        "25%",
+        "20%"
+      ],
+      "optionsHi": [
+        "16.67%",
+        "30%",
+        "25%",
+        "20%"
+      ],
+      "correctIndex": 2,
+      "trick": "Zero-x Trick: -20% = -1/5 -> More by 1/(5-1) = 1/4 = 25%!"
+    },
+    {
+      "id": "q_arith_004",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "In an election between two candidates, the winner got 60% of valid votes and won by 1,600 votes. Find the total number of valid votes.",
+      "questionHi": "दो उम्मीदवारों के बीच एक चुनाव में, विजेता को 60% वैध मत मिले और वह 1,600 मतों से जीता। कुल वैध मत ज्ञात कीजिए।",
+      "optionsEn": [
+        "10,000",
+        "8,000",
+        "12,000",
+        "6,000"
+      ],
+      "optionsHi": [
+        "10,000",
+        "8,000",
+        "12,000",
+        "6,000"
+      ],
+      "correctIndex": 1,
+      "trick": "Winner=60%, Loser=40%, Diff=20% = 1,600 -> 100% = 1,600 × 5 = 8,000."
+    },
+    {
+      "id": "q_arith_005",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A student needs 40% marks to pass. He gets 178 marks and fails by 22 marks. What are the maximum marks?",
+      "questionHi": "एक छात्र को उत्तीर्ण होने के लिए 40% अंक चाहिए। उसे 178 अंक मिले और वह 22 अंकों से अनुत्तीर्ण हो गया। अधिकतम अंक क्या हैं?",
+      "optionsEn": [
+        "400",
+        "450",
+        "500",
+        "600"
+      ],
+      "optionsHi": [
+        "400",
+        "450",
+        "500",
+        "600"
+      ],
+      "correctIndex": 2,
+      "trick": "Pass marks = 178 + 22 = 200. Since 40% = 200 -> 100% = 500!"
+    },
+    {
+      "id": "q_arith_006",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "The population of a town is 10,000. It increases by 10% every year. What will be its population after 2 years?",
+      "questionHi": "एक शहर की जनसंख्या 10,000 है। यह प्रतिवर्ष 10% बढ़ती है। 2 वर्ष बाद इसकी जनसंख्या क्या होगी?",
+      "optionsEn": [
+        "11,200",
+        "12,000",
+        "12,100",
+        "12,500"
+      ],
+      "optionsHi": [
+        "11,200",
+        "12,000",
+        "12,100",
+        "12,500"
+      ],
+      "correctIndex": 2,
+      "trick": "Ratio: 10->11 twice => 100->121. So 10,000 -> 12,100."
+    },
+    {
+      "id": "q_arith_007",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 12.5% of 640?",
+      "questionHi": "640 का 12.5% कितना होता है?",
+      "optionsEn": [
+        "80",
+        "72",
+        "96",
+        "64"
+      ],
+      "optionsHi": [
+        "80",
+        "72",
+        "96",
+        "64"
+      ],
+      "correctIndex": 0,
+      "trick": "Fraction Trick: 12.5% = 1/8 -> 640 / 8 = 80!"
+    },
+    {
+      "id": "q_arith_008",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the radius of a circle is increased by 10%, by what percentage does its area increase?",
+      "questionHi": "यदि किसी वृत्त की त्रिज्या 10% बढ़ा दी जाए, तो उसका क्षेत्रफल कितने प्रतिशत बढ़ जाएगा?",
+      "optionsEn": [
+        "10%",
+        "20%",
+        "25%",
+        "21%"
+      ],
+      "optionsHi": [
+        "10%",
+        "20%",
+        "25%",
+        "21%"
+      ],
+      "correctIndex": 3,
+      "trick": "Successive Formula: x + y + xy/100 = 10 + 10 + 1 = 21%."
+    },
+    {
+      "id": "q_arith_009",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "30% of a number is 180. What is 45% of that same number?",
+      "questionHi": "किसी संख्या का 30%, 180 है। उसी संख्या का 45% क्या होगा?",
+      "optionsEn": [
+        "300",
+        "270",
+        "225",
+        "240"
+      ],
+      "optionsHi": [
+        "300",
+        "270",
+        "225",
+        "240"
+      ],
+      "correctIndex": 1,
+      "trick": "30% = 180 -> 1% = 6 -> 45% = 45 × 6 = 270."
+    },
+    {
+      "id": "q_arith_010",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "Fresh fruit contains 68% water and dry fruit contains 20% water. How much dry fruit can be obtained from 100 kg of fresh fruit?",
+      "questionHi": "ताज़े फल में 68% पानी और सूखे फल में 20% पानी होता है। 100 किग्रा ताज़े फल से कितना सूखा फल प्राप्त किया जा सकता है?",
+      "optionsEn": [
+        "32 kg",
+        "20 kg",
+        "52 kg",
+        "40 kg"
+      ],
+      "optionsHi": [
+        "32 किग्रा",
+        "20 किग्रा",
+        "52 किग्रा",
+        "40 किग्रा"
+      ],
+      "correctIndex": 3,
+      "trick": "Pulp stays constant! Fresh pulp = 32% of 100 = 32 kg. In dry fruit, pulp is 80% -> 80% = 32 kg -> 100% = 40 kg!"
+    },
+    {
+      "id": "q_arith_011",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price (CP) of 15 articles is equal to the Selling Price (SP) of 12 articles, find the profit percentage.",
+      "questionHi": "यदि 15 वस्तुओं का क्रय मूल्य (CP), 12 वस्तुओं के विक्रय मूल्य (SP) के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए।",
+      "optionsEn": [
+        "30%",
+        "25%",
+        "15%",
+        "20%"
+      ],
+      "optionsHi": [
+        "30%",
+        "25%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "trick": "Zero-x: CP/SP = 12/15 = 4/5 -> Profit = 1/4 = 25%!"
+    },
+    {
+      "id": "q_arith_012",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A shopkeeper sells an item for ₹720 at a profit of 20%. What was its Cost Price?",
+      "questionHi": "एक दुकानदार एक वस्तु को 20% लाभ पर ₹720 में बेचता है। उसका क्रय मूल्य क्या था?",
+      "optionsEn": [
+        "₹640",
+        "₹580",
+        "₹620",
+        "₹600"
+      ],
+      "optionsHi": [
+        "₹640",
+        "₹580",
+        "₹620",
+        "₹600"
+      ],
+      "correctIndex": 3,
+      "trick": "20% = 1/5 -> CP=5, SP=6. 6 units = 720 -> 1 unit = 120 -> CP = 5 × 120 = ₹600."
+    },
+    {
+      "id": "q_arith_013",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A dishonest dealer professes to sell his goods at Cost Price, but uses a weight of 800 g instead of 1 kg. Find his profit percentage.",
+      "questionHi": "एक बेईमान दुकानदार क्रय मूल्य पर सामान बेचने का दावा करता है, लेकिन 1 किग्रा के बजाय 800 ग्राम वजन का उपयोग करता है। उसका लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "25%",
+        "15%",
+        "20%",
+        "30%"
+      ],
+      "optionsHi": [
+        "25%",
+        "15%",
+        "20%",
+        "30%"
+      ],
+      "correctIndex": 0,
+      "trick": "Profit% = (Error / True weight given) × 100 = (200 / 800) × 100 = 25%!"
+    },
+    {
+      "id": "q_arith_014",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 20% and 10%?",
+      "questionHi": "20% और 10% की दो क्रमिक छूटों के समतुल्य एकल छूट क्या है?",
+      "optionsEn": [
+        "28%",
+        "27%",
+        "25%",
+        "30%"
+      ],
+      "optionsHi": [
+        "28%",
+        "27%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 0,
+      "trick": "Equivalent Discount = x + y - xy/100 = 20 + 10 - 2 = 28%."
+    },
+    {
+      "id": "q_arith_015",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A man sells two horses for ₹9,900 each, gaining 10% on one and losing 10% on the other. Find his overall gain or loss percentage.",
+      "questionHi": "एक व्यक्ति दो घोड़े ₹9,900 प्रत्येक की दर से बेचता है, एक पर 10% लाभ और दूसरे पर 10% हानि होती है। उसका कुल लाभ या हानि प्रतिशत क्या है?",
+      "optionsEn": [
+        "No profit, no loss",
+        "2% loss",
+        "1% profit",
+        "1% loss"
+      ],
+      "optionsHi": [
+        "न लाभ न हानि",
+        "2% हानि",
+        "1% लाभ",
+        "1% हानि"
+      ],
+      "correctIndex": 3,
+      "trick": "Same SP + Same x% profit & loss => ALWAYS Loss of (x²/100)% = 100/100 = 1% loss!"
+    },
+    {
+      "id": "q_arith_016",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A shopkeeper marks his goods 40% above Cost Price and allows a 20% discount. Find his profit percentage.",
+      "questionHi": "एक दुकानदार अपनी वस्तुओं का मूल्य क्रय मूल्य से 40% अधिक अंकित करता है और 20% छूट देता है। उसका लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "20%",
+        "12%",
+        "10%",
+        "15%"
+      ],
+      "optionsHi": [
+        "20%",
+        "12%",
+        "10%",
+        "15%"
+      ],
+      "correctIndex": 1,
+      "trick": "CP=100 -> MP=140 -> 20% discount (28) -> SP=112 -> Profit = 12%!"
+    },
+    {
+      "id": "q_arith_017",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "By selling an article for ₹450, a man loses 10%. At what price should he sell it to gain 20%?",
+      "questionHi": "एक वस्तु को ₹450 में बेचने पर 10% की हानि होती है। 20% लाभ कमाने के लिए उसे किस मूल्य पर बेचना चाहिए?",
+      "optionsEn": [
+        "₹550",
+        "₹600",
+        "₹580",
+        "₹620"
+      ],
+      "optionsHi": [
+        "₹550",
+        "₹600",
+        "₹580",
+        "₹620"
+      ],
+      "correctIndex": 1,
+      "trick": "90% = 450 -> 1% = 5 -> 120% = 120 × 5 = ₹600!"
+    },
+    {
+      "id": "q_arith_018",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If 'Buy 3 Get 1 Free' is offered in a store, what is the effective discount percentage?",
+      "questionHi": "यदि किसी दुकान में '3 खरीदें 1 मुफ्त पाएं' ऑफर है, तो प्रभावी छूट प्रतिशत क्या है?",
+      "optionsEn": [
+        "30%",
+        "25%",
+        "20%",
+        "33.33%"
+      ],
+      "optionsHi": [
+        "30%",
+        "25%",
+        "20%",
+        "33.33%"
+      ],
+      "correctIndex": 1,
+      "trick": "Discount% = Free / Total = 1 / (3+1) = 1/4 = 25%!"
+    },
+    {
+      "id": "q_arith_019",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A trader gives 10% discount on Marked Price and still earns 20% profit. What is the ratio of CP to MP?",
+      "questionHi": "एक व्यापारी अंकित मूल्य पर 10% छूट देता है और फिर भी 20% लाभ कमाता है। CP और MP का अनुपात क्या है?",
+      "optionsEn": [
+        "2 : 3",
+        "3 : 4",
+        "4 : 5",
+        "5 : 6"
+      ],
+      "optionsHi": [
+        "2 : 3",
+        "3 : 4",
+        "4 : 5",
+        "5 : 6"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Formula: CP / MP = (100 - D) / (100 + P) = 90 / 120 = 3 : 4!"
+    },
+    {
+      "id": "q_arith_020",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A man buys lemons at 6 for ₹10 and sells them at 4 for ₹10. Find his profit percentage.",
+      "questionHi": "एक व्यक्ति ₹10 में 6 नींबू खरीदता है और ₹10 में 4 बेचता है। उसका लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "60%",
+        "40%",
+        "50%",
+        "25%"
+      ],
+      "optionsHi": [
+        "60%",
+        "40%",
+        "50%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "trick": "Same money (₹10): Bought 6, Sold 4 -> Profit = (6-4)/4 = 2/4 = 50%!"
+    },
+    {
+      "id": "q_arith_021",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is sold at 15% profit instead of 15% loss, fetching ₹180 more. Find the Cost Price.",
+      "questionHi": "एक वस्तु को 15% हानि के बजाय 15% लाभ पर बेचने से ₹180 अधिक मिलते हैं। क्रय मूल्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "₹500",
+        "₹600",
+        "₹900",
+        "₹750"
+      ],
+      "optionsHi": [
+        "₹500",
+        "₹600",
+        "₹900",
+        "₹750"
+      ],
+      "correctIndex": 1,
+      "trick": "Gap from -15% to +15% = 30% = ₹180 -> 1% = 6 -> 100% = ₹600!"
+    },
+    {
+      "id": "q_arith_022",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A sells a watch to B at 20% profit and B sells it to C at 25% profit. If C pays ₹600, what did A pay for it?",
+      "questionHi": "A ने B को 20% लाभ पर और B ने C को 25% लाभ पर एक घड़ी बेची। यदि C ने ₹600 दिए, तो A ने कितने में खरीदी थी?",
+      "optionsEn": [
+        "₹450",
+        "₹420",
+        "₹360",
+        "₹400"
+      ],
+      "optionsHi": [
+        "₹450",
+        "₹420",
+        "₹360",
+        "₹400"
+      ],
+      "correctIndex": 3,
+      "trick": "Ratio: (5->6) × (4->5) = 20->30 = 2->3. 3 units = 600 -> 2 units = ₹400!"
+    },
+    {
+      "id": "q_arith_023",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.",
+      "questionHi": "यदि A : B = 2 : 3 और B : C = 4 : 5 है, तो A : B : C ज्ञात कीजिए।",
+      "optionsEn": [
+        "8 : 12 : 15",
+        "8 : 10 : 15",
+        "6 : 12 : 15",
+        "4 : 6 : 5"
+      ],
+      "optionsHi": [
+        "8 : 12 : 15",
+        "8 : 10 : 15",
+        "6 : 12 : 15",
+        "4 : 6 : 5"
+      ],
+      "correctIndex": 0,
+      "trick": "Reverse-N Trick: (2×4) : (3×4) : (3×5) = 8 : 12 : 15!"
+    },
+    {
+      "id": "q_arith_024",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Find the Mean Proportional between 9 and 16.",
+      "questionHi": "9 और 16 का मध्यानुपाती (Mean Proportional) ज्ञात कीजिए।",
+      "optionsEn": [
+        "12",
+        "14",
+        "15",
+        "10"
+      ],
+      "optionsHi": [
+        "12",
+        "14",
+        "15",
+        "10"
+      ],
+      "correctIndex": 0,
+      "trick": "Mean Proportional = √(a × b) = √(9 × 16) = 3 × 4 = 12."
+    },
+    {
+      "id": "q_arith_025",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Find the Third Proportional to 4 and 12.",
+      "questionHi": "4 और 12 का तृतीयानुपाती (Third Proportional) ज्ञात कीजिए।",
+      "optionsEn": [
+        "32",
+        "24",
+        "36",
+        "48"
+      ],
+      "optionsHi": [
+        "32",
+        "24",
+        "36",
+        "48"
+      ],
+      "correctIndex": 2,
+      "trick": "Third Proportional = b² / a = 144 / 4 = 36."
+    },
+    {
+      "id": "q_arith_026",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Find the Fourth Proportional to 3, 7, and 15.",
+      "questionHi": "3, 7 और 15 का चतुर्थानुपाती (Fourth Proportional) ज्ञात कीजिए।",
+      "optionsEn": [
+        "30",
+        "35",
+        "42",
+        "25"
+      ],
+      "optionsHi": [
+        "30",
+        "35",
+        "42",
+        "25"
+      ],
+      "correctIndex": 1,
+      "trick": "Fourth Proportional = (b × c) / a = (7 × 15) / 3 = 35."
+    },
+    {
+      "id": "q_arith_027",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "A sum of ₹1,400 is divided among A, B, and C in the ratio 2 : 3 : 5. What is C's share?",
+      "questionHi": "₹1,400 की राशि A, B और C में 2 : 3 : 5 के अनुपात में बांटी जाती है। C का हिस्सा क्या है?",
+      "optionsEn": [
+        "₹700",
+        "₹420",
+        "₹280",
+        "₹600"
+      ],
+      "optionsHi": [
+        "₹700",
+        "₹420",
+        "₹280",
+        "₹600"
+      ],
+      "correctIndex": 0,
+      "trick": "Total = 2+3+5 = 10 units = 1,400 -> 1 unit = 140 -> C = 5 × 140 = ₹700."
+    },
+    {
+      "id": "q_arith_028",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "The ratio of present ages of Ram and Shyam is 3 : 4. After 5 years, the ratio becomes 4 : 5. Find Ram's present age.",
+      "questionHi": "राम और श्याम की वर्तमान आयु का अनुपात 3 : 4 है। 5 वर्ष बाद अनुपात 4 : 5 हो जाता है। राम की वर्तमान आयु ज्ञात कीजिए।",
+      "optionsEn": [
+        "20 years",
+        "18 years",
+        "15 years",
+        "12 years"
+      ],
+      "optionsHi": [
+        "20 वर्ष",
+        "18 वर्ष",
+        "15 वर्ष",
+        "12 वर्ष"
+      ],
+      "correctIndex": 2,
+      "trick": "Diff 3->4 (+1 unit) = 5 years -> Ram = 3 × 5 = 15 years!"
+    },
+    {
+      "id": "q_arith_029",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "A bag contains ₹1, 50p, and 25p coins in the ratio 2 : 3 : 4. If the total value is ₹180, how many 50p coins are there?",
+      "questionHi": "एक बैग में ₹1, 50 पैसे और 25 पैसे के सिक्के 2 : 3 : 4 के अनुपात में हैं। यदि कुल मूल्य ₹180 है, तो 50 पैसे के कितने सिक्के हैं?",
+      "optionsEn": [
+        "120",
+        "150",
+        "80",
+        "100"
+      ],
+      "optionsHi": [
+        "120",
+        "150",
+        "80",
+        "100"
+      ],
+      "correctIndex": 0,
+      "trick": "Value ratio = 2×1 : 3×0.5 : 4×0.25 = 2 : 1.5 : 1 = 4.5 units = ₹180 -> 1 unit = 40 -> 50p coins = 3 × 40 = 120!"
+    },
+    {
+      "id": "q_arith_030",
+      "ruleId": 0,
+      "topic": "Partnership",
+      "questionEn": "A invests ₹40,000 for 12 months and B invests ₹60,000 for 8 months. What is the ratio of their profits?",
+      "questionHi": "A ने 12 महीने के लिए ₹40,000 और B ने 8 महीने के लिए ₹60,000 निवेश किए। उनके लाभ का अनुपात क्या है?",
+      "optionsEn": [
+        "1 : 1",
+        "2 : 3",
+        "4 : 3",
+        "3 : 2"
+      ],
+      "optionsHi": [
+        "1 : 1",
+        "2 : 3",
+        "4 : 3",
+        "3 : 2"
+      ],
+      "correctIndex": 0,
+      "trick": "Profit Ratio = Capital × Time = (4×12) : (6×8) = 48 : 48 = 1 : 1!"
+    },
+    {
+      "id": "q_arith_031",
+      "ruleId": 0,
+      "topic": "Partnership",
+      "questionEn": "A, B, and C invest in the ratio 3 : 4 : 5 for equal time. If total profit is ₹24,000, find B's share.",
+      "questionHi": "A, B और C समान समय के लिए 3 : 4 : 5 के अनुपात में निवेश करते हैं। यदि कुल लाभ ₹24,000 है, तो B का हिस्सा क्या है?",
+      "optionsEn": [
+        "₹10,000",
+        "₹8,000",
+        "₹6,000",
+        "₹9,000"
+      ],
+      "optionsHi": [
+        "₹10,000",
+        "₹8,000",
+        "₹6,000",
+        "₹9,000"
+      ],
+      "correctIndex": 1,
+      "trick": "Total = 12 units = 24,000 -> 1 unit = 2,000 -> B = 4 × 2,000 = ₹8,000."
+    },
+    {
+      "id": "q_arith_032",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Two numbers are in the ratio 5 : 7. If 9 is subtracted from each, the ratio becomes 2 : 3. Find the smaller number.",
+      "questionHi": "दो संख्याएँ 5 : 7 के अनुपात में हैं। यदि प्रत्येक में से 9 घटाया जाए, तो अनुपात 2 : 3 हो जाता है। छोटी संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "63",
+        "50",
+        "45",
+        "35"
+      ],
+      "optionsHi": [
+        "63",
+        "50",
+        "45",
+        "35"
+      ],
+      "correctIndex": 2,
+      "trick": "Make gap equal! (5:7 gap=2), (2:3 gap=1 -> multiply by 2 -> 4:6). Drop 5->4 = 1 unit = 9 -> Smaller = 5 × 9 = 45!"
+    },
+    {
+      "id": "q_arith_033",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "If 3A = 4B = 5C, find A : B : C.",
+      "questionHi": "यदि 3A = 4B = 5C है, तो A : B : C ज्ञात कीजिए।",
+      "optionsEn": [
+        "3 : 4 : 5",
+        "15 : 20 : 12",
+        "12 : 15 : 20",
+        "20 : 15 : 12"
+      ],
+      "optionsHi": [
+        "3 : 4 : 5",
+        "15 : 20 : 12",
+        "12 : 15 : 20",
+        "20 : 15 : 12"
+      ],
+      "correctIndex": 3,
+      "trick": "Hide-and-Multiply Trick: A=4×5=20, B=3×5=15, C=3×4=12 => 20 : 15 : 12!"
+    },
+    {
+      "id": "q_arith_034",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "The sum of two numbers is 40 and their difference is 8. What is the ratio of the larger to the smaller number?",
+      "questionHi": "दो संख्याओं का योग 40 और उनका अंतर 8 है। बड़ी और छोटी संख्या का अनुपात क्या है?",
+      "optionsEn": [
+        "3 : 2",
+        "4 : 3",
+        "2 : 1",
+        "5 : 3"
+      ],
+      "optionsHi": [
+        "3 : 2",
+        "4 : 3",
+        "2 : 1",
+        "5 : 3"
+      ],
+      "correctIndex": 0,
+      "trick": "Larger = (40+8)/2 = 24; Smaller = (40-8)/2 = 16 -> Ratio 24:16 = 3 : 2."
+    },
+    {
+      "id": "q_arith_035",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the Simple Interest on ₹5,000 at 8% per annum for 3 years.",
+      "questionHi": "₹5,000 पर 8% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "₹1,400",
+        "₹1,200",
+        "₹1,500",
+        "₹1,000"
+      ],
+      "optionsHi": [
+        "₹1,400",
+        "₹1,200",
+        "₹1,500",
+        "₹1,000"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = R×T% of P = 24% of 5,000 = ₹1,200."
+    },
+    {
+      "id": "q_arith_036",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "At what rate of Simple Interest will a sum of money double itself in 8 years?",
+      "questionHi": "साधारण ब्याज की किस दर पर कोई धनराशि 8 वर्षों में दोगुनी हो जाएगी?",
+      "optionsEn": [
+        "12.5%",
+        "12%",
+        "15%",
+        "10%"
+      ],
+      "optionsHi": [
+        "12.5%",
+        "12%",
+        "15%",
+        "10%"
+      ],
+      "correctIndex": 0,
+      "trick": "Double = 100% interest in 8 yrs -> Rate = 100 / 8 = 12.5%!"
+    },
+    {
+      "id": "q_arith_037",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "A sum becomes 3 times itself in 10 years at Simple Interest. In how many years will it become 5 times itself?",
+      "questionHi": "एक राशि साधारण ब्याज पर 10 वर्षों में 3 गुनी हो जाती है। यह कितने वर्षों में 5 गुनी हो जाएगी?",
+      "optionsEn": [
+        "30 years",
+        "20 years",
+        "15 years",
+        "25 years"
+      ],
+      "optionsHi": [
+        "30 वर्ष",
+        "20 वर्ष",
+        "15 वर्ष",
+        "25 वर्ष"
+      ],
+      "correctIndex": 1,
+      "trick": "SI Trick: (n1-1)/T1 = (n2-1)/T2 -> 2/10 = 4/T2 -> T2 = 20 years!"
+    },
+    {
+      "id": "q_arith_038",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "A sum doubles itself in 5 years at Compound Interest. In how many years will it become 8 times itself?",
+      "questionHi": "एक राशि चक्रवृद्धि ब्याज पर 5 वर्षों में दोगुनी हो जाती है। यह कितने वर्षों में 8 गुनी हो जाएगी?",
+      "optionsEn": [
+        "10 years",
+        "20 years",
+        "25 years",
+        "15 years"
+      ],
+      "optionsHi": [
+        "10 वर्ष",
+        "20 वर्ष",
+        "25 वर्ष",
+        "15 वर्ष"
+      ],
+      "correctIndex": 3,
+      "trick": "CI Power Trick: 8 = 2³ -> Time = 5 × 3 = 15 years!"
+    },
+    {
+      "id": "q_arith_039",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the Compound Interest on ₹10,000 at 10% per annum for 2 years compounded annually.",
+      "questionHi": "₹10,000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "₹2,200",
+        "₹2,100",
+        "₹2,000",
+        "₹2,050"
+      ],
+      "optionsHi": [
+        "₹2,200",
+        "₹2,100",
+        "₹2,000",
+        "₹2,050"
+      ],
+      "correctIndex": 1,
+      "trick": "2-year CI at 10% = 10 + 10 + 1 = 21% of 10,000 = ₹2,100!"
+    },
+    {
+      "id": "q_arith_040",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "What is the difference between CI and SI on ₹10,000 at 10% per annum for 2 years?",
+      "questionHi": "₹10,000 पर 10% वार्षिक दर से 2 वर्ष के लिए CI और SI का अंतर क्या है?",
+      "optionsEn": [
+        "₹50",
+        "₹100",
+        "₹150",
+        "₹200"
+      ],
+      "optionsHi": [
+        "₹50",
+        "₹100",
+        "₹150",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "trick": "2-Year Diff Formula: P × (R/100)² = 10,000 × (1/100) = ₹100!"
+    },
+    {
+      "id": "q_arith_041",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "If the difference between CI and SI for 2 years at 5% per annum is ₹25, find the Principal.",
+      "questionHi": "यदि 5% वार्षिक दर से 2 वर्ष के लिए CI और SI का अंतर ₹25 है, तो मूलधन ज्ञात कीजिए।",
+      "optionsEn": [
+        "₹5,000",
+        "₹10,000",
+        "₹12,000",
+        "₹8,000"
+      ],
+      "optionsHi": [
+        "₹5,000",
+        "₹10,000",
+        "₹12,000",
+        "₹8,000"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff = 0.25% of P = 25 -> 1% = 100 -> P = ₹10,000!"
+    },
+    {
+      "id": "q_arith_042",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the Compound Interest on ₹8,000 at 10% per annum for 1 year, compounded half-yearly.",
+      "questionHi": "₹8,000 पर 10% वार्षिक दर से 1 वर्ष का चक्रवृद्धि ब्याज ज्ञात कीजिए जब ब्याज अर्धवार्षिक संयोजित हो।",
+      "optionsEn": [
+        "₹850",
+        "₹820",
+        "₹840",
+        "₹800"
+      ],
+      "optionsHi": [
+        "₹850",
+        "₹820",
+        "₹840",
+        "₹800"
+      ],
+      "correctIndex": 1,
+      "trick": "Half-yearly: R = 5%, T = 2 cycles -> Effective CI = 5 + 5 + 0.25 = 10.25% of 8,000 = ₹820!"
+    },
+    {
+      "id": "q_arith_043",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the effective annual rate of Compound Interest for 20% per annum compounded half-yearly.",
+      "questionHi": "अर्धवार्षिक संयोजित 20% वार्षिक चक्रवृद्धि ब्याज की प्रभावी वार्षिक दर क्या है?",
+      "optionsEn": [
+        "20%",
+        "20.5%",
+        "21%",
+        "22%"
+      ],
+      "optionsHi": [
+        "20%",
+        "20.5%",
+        "21%",
+        "22%"
+      ],
+      "correctIndex": 2,
+      "trick": "Half-yearly R = 10% twice -> 10 + 10 + (10×10)/100 = 21%!"
+    },
+    {
+      "id": "q_arith_044",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "A sum of ₹1,000 amounts to ₹1,331 in 3 years at Compound Interest. Find the rate of interest per annum.",
+      "questionHi": "₹1,000 की राशि चक्रवृद्धि ब्याज पर 3 वर्षों में ₹1,331 हो जाती है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+      "optionsEn": [
+        "12%",
+        "11%",
+        "8%",
+        "10%"
+      ],
+      "optionsHi": [
+        "12%",
+        "11%",
+        "8%",
+        "10%"
+      ],
+      "correctIndex": 3,
+      "trick": "Cube root of 1000 : 1331 = 10 : 11 -> +1/10 = 10%!"
+    },
+    {
+      "id": "q_arith_045",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "The difference between CI and SI on ₹10,000 at 10% per annum for 3 years is?",
+      "questionHi": "₹10,000 पर 10% वार्षिक दर से 3 वर्ष के लिए CI और SI का अंतर क्या है?",
+      "optionsEn": [
+        "₹331",
+        "₹310",
+        "₹320",
+        "₹300"
+      ],
+      "optionsHi": [
+        "₹331",
+        "₹310",
+        "₹320",
+        "₹300"
+      ],
+      "correctIndex": 1,
+      "trick": "3-yr CI at 10% = 33.1%, SI = 30%, Diff = 3.1% of 10,000 = ₹310!"
+    },
+    {
+      "id": "q_arith_046",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "In how many years will ₹4,000 yield ₹1,200 as Simple Interest at 6% per annum?",
+      "questionHi": "₹4,000 पर 6% वार्षिक दर से कितने वर्षों में ₹1,200 साधारण ब्याज मिलेगा?",
+      "optionsEn": [
+        "7 years",
+        "4 years",
+        "5 years",
+        "6 years"
+      ],
+      "optionsHi": [
+        "7 वर्ष",
+        "4 वर्ष",
+        "5 वर्ष",
+        "6 वर्ष"
+      ],
+      "correctIndex": 2,
+      "trick": "1 yr SI = 6% of 4000 = ₹240 -> Time = 1200 / 240 = 5 years!"
+    },
+    {
+      "id": "q_arith_047",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "A sum amounts to ₹650 in 2 years and ₹725 in 3 years at Simple Interest. Find the Principal.",
+      "questionHi": "एक राशि साधारण ब्याज पर 2 वर्ष में ₹650 और 3 वर्ष में ₹725 हो जाती है। मूलधन ज्ञात कीजिए।",
+      "optionsEn": [
+        "₹500",
+        "₹525",
+        "₹450",
+        "₹550"
+      ],
+      "optionsHi": [
+        "₹500",
+        "₹525",
+        "₹450",
+        "₹550"
+      ],
+      "correctIndex": 0,
+      "trick": "1 yr SI = 725 - 650 = ₹75 -> 2 yr SI = ₹150 -> Principal = 650 - 150 = ₹500!"
+    },
+    {
+      "id": "q_arith_048",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "What is the Compound Interest on ₹2,500 at 20% per annum for 2 years?",
+      "questionHi": "₹2,500 पर 20% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज क्या है?",
+      "optionsEn": [
+        "₹1,050",
+        "₹1,000",
+        "₹1,200",
+        "₹1,100"
+      ],
+      "optionsHi": [
+        "₹1,050",
+        "₹1,000",
+        "₹1,200",
+        "₹1,100"
+      ],
+      "correctIndex": 3,
+      "trick": "20% for 2 yrs CI = 20 + 20 + 4 = 44% of 2,500 = ₹1,100!"
+    },
+    {
+      "id": "q_arith_049",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a work in 10 days and B in 15 days. In how many days will they complete it working together?",
+      "questionHi": "A किसी कार्य को 10 दिनों में और B 15 दिनों में पूरा कर सकता है। दोनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "12 days",
+        "6 days",
+        "5 days"
+      ],
+      "optionsHi": [
+        "8 दिन",
+        "12 दिन",
+        "6 दिन",
+        "5 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "LCM = 30 units (A=3, B=2, A+B=5) -> 30 / 5 = 6 days! (or ab/(a+b) = 150/25 = 6)."
+    },
+    {
+      "id": "q_arith_050",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A and B together can do a work in 12 days, while A alone takes 20 days. How many days will B alone take?",
+      "questionHi": "A और B मिलकर एक काम 12 दिनों में करते हैं, जबकि A अकेले 20 दिन लेता है। B अकेले कितने दिन लेगा?",
+      "optionsEn": [
+        "30 days",
+        "40 days",
+        "35 days",
+        "25 days"
+      ],
+      "optionsHi": [
+        "30 दिन",
+        "40 दिन",
+        "35 दिन",
+        "25 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "LCM = 60 (A+B=5, A=3 -> B=2) -> 60 / 2 = 30 days!"
+    },
+    {
+      "id": "q_arith_051",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "15 men can complete a job in 12 days. How many days will 20 men take to complete the same job?",
+      "questionHi": "15 पुरुष एक काम 12 दिनों में पूरा कर सकते हैं। 20 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "9 days",
+        "16 days",
+        "10 days"
+      ],
+      "optionsHi": [
+        "8 दिन",
+        "9 दिन",
+        "16 दिन",
+        "10 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "MDH Formula: M1×D1 = M2×D2 -> 15 × 12 = 20 × D2 -> D2 = 180/20 = 9 days!"
+    },
+    {
+      "id": "q_arith_052",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A is twice as efficient as B. Together they finish a work in 12 days. In how many days can A alone finish it?",
+      "questionHi": "A, B से दोगुना कुशल है। दोनों मिलकर एक काम 12 दिनों में पूरा करते हैं। A अकेले इसे कितने दिनों में पूरा करेगा?",
+      "optionsEn": [
+        "24 days",
+        "18 days",
+        "15 days",
+        "36 days"
+      ],
+      "optionsHi": [
+        "24 दिन",
+        "18 दिन",
+        "15 दिन",
+        "36 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Eff: A=2, B=1 -> Total work = (2+1)×12 = 36 units -> A alone = 36 / 2 = 18 days!"
+    },
+    {
+      "id": "q_arith_053",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A, B, and C can finish a work in 10, 12, and 15 days respectively. In how many days will all three finish it together?",
+      "questionHi": "A, B और C क्रमशः 10, 12 और 15 दिनों में एक काम पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "4 days",
+        "6 days",
+        "3 days",
+        "5 days"
+      ],
+      "optionsHi": [
+        "4 दिन",
+        "6 दिन",
+        "3 दिन",
+        "5 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "LCM = 60 (Eff: 6+5+4 = 15) -> 60 / 15 = 4 days!"
+    },
+    {
+      "id": "q_arith_054",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A and B can do a piece of work in 12 days, B and C in 15 days, and C and A in 20 days. In how many days will A, B, and C together finish it?",
+      "questionHi": "A और B एक काम 12 दिनों में, B और C 15 दिनों में, और C और A 20 दिनों में करते हैं। तीनों मिलकर कितने दिनों में करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "10 days",
+        "12 days",
+        "15 days"
+      ],
+      "optionsHi": [
+        "8 दिन",
+        "10 दिन",
+        "12 दिन",
+        "15 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "LCM=60 -> 2(A+B+C) = 5+4+3 = 12 -> A+B+C = 6 -> 60 / 6 = 10 days!"
+    },
+    {
+      "id": "q_arith_055",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can do a work in 20 days and B in 30 days. They work together for 6 days, then A leaves. In how many more days will B finish the remaining work?",
+      "questionHi": "A एक काम 20 दिनों में और B 30 दिनों में करता है। वे 6 दिन साथ काम करते हैं, फिर A छोड़ देता है। शेष काम B कितने दिनों में पूरा करेगा?",
+      "optionsEn": [
+        "15 days",
+        "18 days",
+        "12 days",
+        "10 days"
+      ],
+      "optionsHi": [
+        "15 दिन",
+        "18 दिन",
+        "12 दिन",
+        "10 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "LCM=60 (A=3, B=2). 6 days work = 6×5 = 30. Remaining = 30 -> B takes 30/2 = 15 days!"
+    },
+    {
+      "id": "q_arith_056",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A and B undertake a work for ₹3,000. A alone can do it in 6 days and B alone in 9 days. What is A's share of wages?",
+      "questionHi": "A और B ₹3,000 में एक काम लेते हैं। A अकेले 6 दिन में और B अकेले 9 दिन में कर सकता है। A का हिस्सा क्या है?",
+      "optionsEn": [
+        "₹1,800",
+        "₹2,000",
+        "₹1,500",
+        "₹1,200"
+      ],
+      "optionsHi": [
+        "₹1,800",
+        "₹2,000",
+        "₹1,500",
+        "₹1,200"
+      ],
+      "correctIndex": 0,
+      "trick": "Wages ratio = Efficiency ratio (inverse of time) = 9 : 6 = 3 : 2 -> A = 3/5 × 3000 = ₹1,800!"
+    },
+    {
+      "id": "q_arith_057",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 8 men working 9 hours a day complete a task in 20 days, how many days will 12 men working 6 hours a day take?",
+      "questionHi": "यदि 8 पुरुष प्रतिदिन 9 घंटे काम करके 20 दिनों में कार्य पूरा करते हैं, तो 12 पुरुष प्रतिदिन 6 घंटे काम करके कितने दिन लेंगे?",
+      "optionsEn": [
+        "15 days",
+        "20 days",
+        "24 days",
+        "18 days"
+      ],
+      "optionsHi": [
+        "15 दिन",
+        "20 दिन",
+        "24 दिन",
+        "18 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "M1D1H1 = M2D2H2 -> 8 × 20 × 9 = 12 × D2 × 6 -> 1440 = 72 × D2 -> D2 = 20 days!"
+    },
+    {
+      "id": "q_arith_058",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can do a work in 10 days and B in 15 days. If they work on alternate days starting with A, in how many days will the work finish?",
+      "questionHi": "A एक काम 10 दिनों में और B 15 दिनों में करता है। यदि वे A से शुरू करके बारी-बारी (alternate) दिन काम करें, तो काम कितने दिनों में पूरा होगा?",
+      "optionsEn": [
+        "14 days",
+        "11 days",
+        "10 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "14 दिन",
+        "11 दिन",
+        "10 दिन",
+        "12 दिन"
+      ],
+      "correctIndex": 3,
+      "trick": "LCM=30 (A=3, B=2). 2-day cycle = 5 units -> 6 cycles = 30 units -> 6 × 2 = 12 days!"
+    },
+    {
+      "id": "q_arith_059",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 12 hours and Pipe B can empty it in 20 hours. If both are opened together, in how many hours will the tank be full?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में भरता है और पाइप B उसे 20 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "40 hours",
+        "30 hours",
+        "35 hours",
+        "25 hours"
+      ],
+      "optionsHi": [
+        "40 घंटे",
+        "30 घंटे",
+        "35 घंटे",
+        "25 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "LCM=60 (A=+5, B=-3 -> Net=+2) -> 60 / 2 = 30 hours!"
+    },
+    {
+      "id": "q_arith_060",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Two pipes A and B can fill a tank in 20 min and 30 min respectively. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "दो पाइप A और B क्रमशः 20 मिनट और 30 मिनट में एक टंकी भर सकते हैं। दोनों एक साथ खोलने पर कितना समय लगेगा?",
+      "optionsEn": [
+        "12 min",
+        "15 min",
+        "10 min",
+        "18 min"
+      ],
+      "optionsHi": [
+        "12 मिनट",
+        "15 मिनट",
+        "10 मिनट",
+        "18 मिनट"
+      ],
+      "correctIndex": 0,
+      "trick": "ab / (a+b) = (20×30) / 50 = 12 minutes!"
+    },
+    {
+      "id": "q_arith_061",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "A pipe fills a tank in 8 hours, but due to a leak at the bottom it takes 10 hours. In how many hours will the leak empty a full tank?",
+      "questionHi": "एक पाइप 8 घंटे में टंकी भरता है, लेकिन रिसाव के कारण 10 घंटे लगते हैं। रिसाव भरी टंकी को कितने घंटे में खाली कर देगा?",
+      "optionsEn": [
+        "50 hours",
+        "45 hours",
+        "40 hours",
+        "30 hours"
+      ],
+      "optionsHi": [
+        "50 घंटे",
+        "45 घंटे",
+        "40 घंटे",
+        "30 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "LCM=40 (Fill=+5, Fill+Leak=+4 -> Leak=-1) -> 40 / 1 = 40 hours!"
+    },
+    {
+      "id": "q_arith_062",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Three pipes A, B, and C can fill a tank in 6, 8, and 12 hours. If A and B fill while C empties, in how many hours will the tank be full?",
+      "questionHi": "तीन पाइप A, B और C क्रमशः 6, 8 और 12 घंटे में टंकी भर/खाली कर सकते हैं। यदि A और B भरें तथा C खाली करे, तो टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "5 hours",
+        "4.8 hours",
+        "6 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "5 घंटे",
+        "4.8 घंटे",
+        "6 घंटे",
+        "4 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "LCM=24 (A=+4, B=+3, C=-2 -> Net=+5) -> 24 / 5 = 4.8 hours!"
+    },
+    {
+      "id": "q_arith_063",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "4 men or 6 women can finish a work in 12 days. In how many days will 2 men and 3 women finish the same work?",
+      "questionHi": "4 पुरुष या 6 महिलाएँ एक काम 12 दिनों में करते हैं। 2 पुरुष और 3 महिलाएँ मिलकर उसी काम को कितने दिनों में करेंगे?",
+      "optionsEn": [
+        "24 days",
+        "18 days",
+        "12 days",
+        "6 days"
+      ],
+      "optionsHi": [
+        "24 दिन",
+        "18 दिन",
+        "12 दिन",
+        "6 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "2M = 1/2 of 4M, and 3W = 1/2 of 6W -> Total strength = 1/2 + 1/2 = 1 full team -> Same 12 days!"
+    },
+    {
+      "id": "q_arith_064",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A garrison of 600 men has food for 30 days. After 10 days, 200 men leave. How many days will the remaining food last?",
+      "questionHi": "600 सैनिकों के लिए 30 दिनों का भोजन है। 10 दिन बाद 200 सैनिक चले जाते हैं। शेष भोजन कितने दिन चलेगा?",
+      "optionsEn": [
+        "40 days",
+        "30 days",
+        "25 days",
+        "35 days"
+      ],
+      "optionsHi": [
+        "40 दिन",
+        "30 दिन",
+        "25 दिन",
+        "35 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Remaining food = 600 × (30-10) = 600 × 20. Remaining men = 400 -> 12,000 / 400 = 30 days!"
+    },
+    {
+      "id": "q_arith_065",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 72 km/h into m/s.",
+      "questionHi": "72 किमी/घंटा की गति को मीटर/सेकंड में बदलें।",
+      "optionsEn": [
+        "20 m/s",
+        "15 m/s",
+        "25 m/s",
+        "18 m/s"
+      ],
+      "optionsHi": [
+        "20 मी/से",
+        "15 मी/से",
+        "25 मी/से",
+        "18 मी/से"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h to m/s: multiply by 5/18 -> 72 × (5/18) = 20 m/s! (m/s to km/h: multiply by 18/5)."
+    },
+    {
+      "id": "q_arith_066",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels from A to B at 40 km/h and returns from B to A at 60 km/h. What is its average speed for the whole journey?",
+      "questionHi": "एक कार A से B तक 40 किमी/घंटा की गति से जाती है और 60 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति क्या है?",
+      "optionsEn": [
+        "48 km/h",
+        "52 km/h",
+        "45 km/h",
+        "50 km/h"
+      ],
+      "optionsHi": [
+        "48 किमी/घंटा",
+        "52 किमी/घंटा",
+        "45 किमी/घंटा",
+        "50 किमी/घंटा"
+      ],
+      "correctIndex": 0,
+      "trick": "Same Distance Avg Speed = 2xy / (x+y) = (2×40×60) / 100 = 48 km/h! (NEVER 50!)."
+    },
+    {
+      "id": "q_arith_067",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Walking at 3/4 of his usual speed, a man is late by 20 minutes. What is his usual time to cover the distance?",
+      "questionHi": "अपनी सामान्य गति की 3/4 गति से चलने पर एक व्यक्ति 20 मिनट देरी से पहुँचता है। दूरी तय करने का उसका सामान्य समय क्या है?",
+      "optionsEn": [
+        "60 min",
+        "80 min",
+        "40 min",
+        "50 min"
+      ],
+      "optionsHi": [
+        "60 मिनट",
+        "80 मिनट",
+        "40 मिनट",
+        "50 मिनट"
+      ],
+      "correctIndex": 0,
+      "trick": "Speed 4->3 => Time 3->4. Diff 1 unit = 20 min -> Usual time = 3 × 20 = 60 min!"
+    },
+    {
+      "id": "q_arith_068",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A 150 m long train running at 54 km/h crosses an electric pole in how many seconds?",
+      "questionHi": "54 किमी/घंटा की गति से चल रही 150 मीटर लंबी ट्रेन एक बिजली के खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "8 sec",
+        "10 sec",
+        "12 sec",
+        "15 sec"
+      ],
+      "optionsHi": [
+        "8 सेकंड",
+        "10 सेकंड",
+        "12 सेकंड",
+        "15 सेकंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Speed = 54 × 5/18 = 15 m/s -> Time = 150 / 15 = 10 seconds!"
+    },
+    {
+      "id": "q_arith_069",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A 200 m long train running at 72 km/h crosses a 300 m long platform in how many seconds?",
+      "questionHi": "72 किमी/घंटा से चल रही 200 मीटर लंबी ट्रेन 300 मीटर लंबे प्लेटफॉर्म को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "30 sec",
+        "25 sec",
+        "15 sec",
+        "20 sec"
+      ],
+      "optionsHi": [
+        "30 सेकंड",
+        "25 सेकंड",
+        "15 सेकंड",
+        "20 सेकंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Total distance = 200+300 = 500 m; Speed = 72×5/18 = 20 m/s -> Time = 500/20 = 25 sec!"
+    },
+    {
+      "id": "q_arith_070",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two trains of lengths 120 m and 180 m run in OPPOSITE directions at 50 km/h and 58 km/h. In how many seconds will they cross each other?",
+      "questionHi": "120 मी और 180 मी लंबी दो ट्रेनें विपरीत दिशाओं में 50 किमी/घंटा और 58 किमी/घंटा से चलती हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "12 sec",
+        "10 sec",
+        "8 sec",
+        "15 sec"
+      ],
+      "optionsHi": [
+        "12 सेकंड",
+        "10 सेकंड",
+        "8 सेकंड",
+        "15 सेकंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite = Add speeds: 50+58 = 108 km/h = 30 m/s; Distance = 300 m -> 300/30 = 10 sec!"
+    },
+    {
+      "id": "q_arith_071",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A thief is spotted by a policeman from 200 m away. Thief runs at 10 km/h and police at 12 km/h. In how many minutes will the policeman catch the thief?",
+      "questionHi": "एक पुलिसकर्मी 200 मी दूर एक चोर को देखता है। चोर 10 किमी/घंटा और पुलिस 12 किमी/घंटा से भागते हैं। पुलिस चोर को कितने मिनट में पकड़ेगी?",
+      "optionsEn": [
+        "5 min",
+        "6 min",
+        "4 min",
+        "8 min"
+      ],
+      "optionsHi": [
+        "5 मिनट",
+        "6 मिनट",
+        "4 मिनट",
+        "8 मिनट"
+      ],
+      "correctIndex": 1,
+      "trick": "Relative speed = 12-10 = 2 km/h = 2000 m / 60 min -> 200 m takes 6 minutes!"
+    },
+    {
+      "id": "q_arith_072",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Excluding stoppages, the speed of a bus is 54 km/h, and including stoppages it is 45 km/h. For how many minutes does the bus stop per hour?",
+      "questionHi": "स्टॉपेज छोड़कर बस की गति 54 किमी/घंटा और स्टॉपेज सहित 45 किमी/घंटा है। बस प्रति घंटे कितने मिनट रुकती है?",
+      "optionsEn": [
+        "8 min",
+        "10 min",
+        "12 min",
+        "15 min"
+      ],
+      "optionsHi": [
+        "8 मिनट",
+        "10 मिनट",
+        "12 मिनट",
+        "15 मिनट"
+      ],
+      "correctIndex": 1,
+      "trick": "Stoppage Trick: [(Fast - Slow) / Fast] × 60 = [(54-45)/54] × 60 = (9/54)×60 = 10 minutes!"
+    },
+    {
+      "id": "q_arith_073",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 12 km/h and the stream speed is 3 km/h. How long will it take to go 45 km downstream?",
+      "questionHi": "शांत जल में नाव की गति 12 किमी/घंटा और धारा की गति 3 किमी/घंटा है। धारा के अनुकूल 45 किमी जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "2 hours",
+        "5 hours",
+        "3 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "2 घंटे",
+        "5 घंटे",
+        "3 घंटे",
+        "4 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Downstream speed = 12 + 3 = 15 km/h -> Time = 45 / 15 = 3 hours!"
+    },
+    {
+      "id": "q_arith_074",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat goes 24 km upstream in 4 hours and 36 km downstream in 3 hours. Find the speed of the boat in still water.",
+      "questionHi": "एक नाव धारा के प्रतिकूल 24 किमी 4 घंटे में और अनुकूल 36 किमी 3 घंटे में जाती है। शांत जल में नाव की गति क्या है?",
+      "optionsEn": [
+        "9 km/h",
+        "10 km/h",
+        "11 km/h",
+        "8 km/h"
+      ],
+      "optionsHi": [
+        "9 किमी/घंटा",
+        "10 किमी/घंटा",
+        "11 किमी/घंटा",
+        "8 किमी/घंटा"
+      ],
+      "correctIndex": 0,
+      "trick": "Upstream U = 24/4 = 6; Downstream D = 36/3 = 12 -> Boat = (D+U)/2 = 9 km/h; Stream = (D-U)/2 = 3 km/h!"
+    },
+    {
+      "id": "q_arith_075",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A man can row 18 km/h downstream and 10 km/h upstream. What is the speed of the current (stream)?",
+      "questionHi": "एक व्यक्ति धारा के अनुकूल 18 किमी/घंटा और प्रतिकूल 10 किमी/घंटा की गति से नाव चला सकता है। धारा की गति क्या है?",
+      "optionsEn": [
+        "4 km/h",
+        "3 km/h",
+        "5 km/h",
+        "6 km/h"
+      ],
+      "optionsHi": [
+        "4 किमी/घंटा",
+        "3 किमी/घंटा",
+        "5 किमी/घंटा",
+        "6 किमी/घंटा"
+      ],
+      "correctIndex": 0,
+      "trick": "Stream speed = (D - U) / 2 = (18 - 10) / 2 = 4 km/h!"
+    },
+    {
+      "id": "q_arith_076",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A cyclist covers 750 m in 2 minutes 30 seconds. What is his speed in km/h?",
+      "questionHi": "एक साइकिल चालक 2 मिनट 30 सेकंड में 750 मीटर तय करता है। किमी/घंटा में उसकी गति क्या है?",
+      "optionsEn": [
+        "15 km/h",
+        "18 km/h",
+        "20 km/h",
+        "24 km/h"
+      ],
+      "optionsHi": [
+        "15 किमी/घंटा",
+        "18 किमी/घंटा",
+        "20 किमी/घंटा",
+        "24 किमी/घंटा"
+      ],
+      "correctIndex": 1,
+      "trick": "Time = 150 s -> Speed = 750/150 = 5 m/s = 5 × 18/5 = 18 km/h!"
+    },
+    {
+      "id": "q_arith_077",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "In a 100 m race, A beats B by 10 m and B beats C by 10 m. By how many metres does A beat C?",
+      "questionHi": "100 मीटर की दौड़ में A, B को 10 मीटर से और B, C को 10 मीटर से हराता है। A, C को कितने मीटर से हराता है?",
+      "optionsEn": [
+        "18 m",
+        "20 m",
+        "19 m",
+        "21 m"
+      ],
+      "optionsHi": [
+        "18 मी",
+        "20 मी",
+        "19 मी",
+        "21 मी"
+      ],
+      "correctIndex": 2,
+      "trick": "A:B = 100:90, B:C = 100:90 -> A:C = 100 : 81 -> A beats C by 19 m! (Classic SSC Trap — NOT 20 m!)"
+    },
+    {
+      "id": "q_arith_078",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A train covers a distance in 50 minutes at 48 km/h. What speed is needed to cover the same distance in 40 minutes?",
+      "questionHi": "एक ट्रेन 48 किमी/घंटा से 50 मिनट में एक दूरी तय करती है। उसी दूरी को 40 मिनट में तय करने के लिए कितनी गति चाहिए?",
+      "optionsEn": [
+        "55 km/h",
+        "60 km/h",
+        "72 km/h",
+        "64 km/h"
+      ],
+      "optionsHi": [
+        "55 किमी/घंटा",
+        "60 किमी/घंटा",
+        "72 किमी/घंटा",
+        "64 किमी/घंटा"
+      ],
+      "correctIndex": 1,
+      "trick": "Time ratio 50:40 = 5:4 => Speed ratio 4:5 -> 4 units=48 -> 5 units = 60 km/h!"
+    },
+    {
+      "id": "q_arith_079",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A student walking at 4 km/h reaches school 5 min late, and at 5 km/h reaches 10 min early. Find the distance to school.",
+      "questionHi": "एक छात्र 4 किमी/घंटा से चलकर स्कूल 5 मिनट देरी से और 5 किमी/घंटा से 10 मिनट जल्दी पहुँचता है। स्कूल की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "5 km",
+        "4 km",
+        "8 km",
+        "6 km"
+      ],
+      "optionsHi": [
+        "5 किमी",
+        "4 किमी",
+        "8 किमी",
+        "6 किमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Distance = [S1×S2 / (S2-S1)] × ΔT = [(4×5)/1] × (15/60) = 20 × 1/4 = 5 km!"
+    },
+    {
+      "id": "q_arith_080",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two trains of equal length cross a pole in 10 sec and 15 sec. In how many seconds will they cross each other moving in opposite directions?",
+      "questionHi": "समान लंबाई की दो ट्रेनें एक खंभे को 10 सेकंड और 15 सेकंड में पार करती हैं। विपरीत दिशा में चलते हुए वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "12.5 sec",
+        "12 sec",
+        "10 sec",
+        "13 sec"
+      ],
+      "optionsHi": [
+        "12.5 सेकंड",
+        "12 सेकंड",
+        "10 सेकंड",
+        "13 सेकंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct Shortcut: 2×t1×t2 / (t1+t2) = (2×10×15) / 25 = 12 seconds!"
+    },
+    {
+      "id": "q_arith_081",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat takes twice as long to row upstream as to row downstream. What is the ratio of the boat's speed to the stream's speed?",
+      "questionHi": "एक नाव को धारा के प्रतिकूल जाने में अनुकूल की तुलना में दोगुना समय लगता है। नाव और धारा की गति का अनुपात क्या है?",
+      "optionsEn": [
+        "2 : 1",
+        "3 : 2",
+        "4 : 1",
+        "3 : 1"
+      ],
+      "optionsHi": [
+        "2 : 1",
+        "3 : 2",
+        "4 : 1",
+        "3 : 1"
+      ],
+      "correctIndex": 3,
+      "trick": "Time ratio U:D = 2:1 => Speed ratio D:U = 2:1 -> Boat : Stream = (2+1) : (2-1) = 3 : 1!"
+    },
+    {
+      "id": "q_arith_082",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A train 180 m long is running at 90 km/h. How long will it take to pass a man running at 18 km/h in the SAME direction?",
+      "questionHi": "180 मी लंबी ट्रेन 90 किमी/घंटा से चल रही है। समान दिशा में 18 किमी/घंटा से दौड़ रहे व्यक्ति को पार करने में कितना समय लगेगा?",
+      "optionsEn": [
+        "9 sec",
+        "6 sec",
+        "10 sec",
+        "8 sec"
+      ],
+      "optionsHi": [
+        "9 सेकंड",
+        "6 सेकंड",
+        "10 सेकंड",
+        "8 सेकंड"
+      ],
+      "correctIndex": 0,
+      "trick": "Same direction = Subtract: 90-18 = 72 km/h = 20 m/s -> 180 / 20 = 9 seconds!"
+    },
+    {
+      "id": "q_arith_083",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "What is the average of the first 50 natural numbers (1 to 50)?",
+      "questionHi": "प्रथम 50 प्राकृत संख्याओं (1 से 50) का औसत क्या है?",
+      "optionsEn": [
+        "25.5",
+        "24.5",
+        "26",
+        "25"
+      ],
+      "optionsHi": [
+        "25.5",
+        "24.5",
+        "26",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "AP Average = (First + Last) / 2 = (1 + 50) / 2 = 25.5!"
+    },
+    {
+      "id": "q_arith_084",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "What is the average of the first 20 consecutive odd numbers?",
+      "questionHi": "प्रथम 20 क्रमागत विषम संख्याओं का औसत क्या है?",
+      "optionsEn": [
+        "20",
+        "40",
+        "21",
+        "19"
+      ],
+      "optionsHi": [
+        "20",
+        "40",
+        "21",
+        "19"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: Avg of first n odd numbers = n (= 20); first n even numbers = n + 1!"
+    },
+    {
+      "id": "q_arith_085",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average of 5 consecutive even numbers is 42. What is the largest of these numbers?",
+      "questionHi": "5 क्रमागत सम संख्याओं का औसत 42 है। इनमें सबसे बड़ी संख्या कौन-सी है?",
+      "optionsEn": [
+        "50",
+        "44",
+        "48",
+        "46"
+      ],
+      "optionsHi": [
+        "50",
+        "44",
+        "48",
+        "46"
+      ],
+      "correctIndex": 3,
+      "trick": "Middle number = Average = 42 -> Series: 38, 40, 42, 44, 46 -> Largest = 46!"
+    },
+    {
+      "id": "q_arith_086",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 10 students increases by 2 kg when a student of 40 kg is replaced by a new student. Find the weight of the new student.",
+      "questionHi": "10 छात्रों का औसत वजन 2 किग्रा बढ़ जाता है जब 40 किग्रा के छात्र की जगह नया छात्र आता है। नए छात्र का वजन क्या है?",
+      "optionsEn": [
+        "62 kg",
+        "60 kg",
+        "50 kg",
+        "55 kg"
+      ],
+      "optionsHi": [
+        "62 किग्रा",
+        "60 किग्रा",
+        "50 किग्रा",
+        "55 किग्रा"
+      ],
+      "correctIndex": 1,
+      "trick": "New = Old + (N × increase) = 40 + (10 × 2) = 60 kg!"
+    },
+    {
+      "id": "q_arith_087",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average age of 11 players is 20 years. When the coach's age is included, the average increases by 1 year. Find the coach's age.",
+      "questionHi": "11 खिलाड़ियों की औसत आयु 20 वर्ष है। कोच की आयु शामिल करने पर औसत 1 वर्ष बढ़ जाता है। कोच की आयु ज्ञात कीजिए।",
+      "optionsEn": [
+        "30 years",
+        "33 years",
+        "31 years",
+        "32 years"
+      ],
+      "optionsHi": [
+        "30 वर्ष",
+        "33 वर्ष",
+        "31 वर्ष",
+        "32 वर्ष"
+      ],
+      "correctIndex": 3,
+      "trick": "Coach = New Avg + (Old N × increase) = 21 + (11 × 1) = 32 years!"
+    },
+    {
+      "id": "q_arith_088",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "A batsman has a certain average in 11 innings. In the 12th inning he scores 90 runs, increasing his average by 5. Find his new average.",
+      "questionHi": "एक बल्लेबाज का 11 पारियों में कुछ औसत है। 12वीं पारी में वह 90 रन बनाता है जिससे औसत 5 बढ़ जाता है। उसका नया औसत क्या है?",
+      "optionsEn": [
+        "40",
+        "30",
+        "45",
+        "35"
+      ],
+      "optionsHi": [
+        "40",
+        "30",
+        "45",
+        "35"
+      ],
+      "correctIndex": 3,
+      "trick": "He gave 5 extra to each of 11 previous innings (=55) -> New Avg = 90 - 55 = 35!"
+    },
+    {
+      "id": "q_arith_089",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average of 9 numbers is 30. The average of the first 5 is 25 and the last 3 is 35. Find the 6th number.",
+      "questionHi": "9 संख्याओं का औसत 30 है। पहली 5 का औसत 25 और अंतिम 3 का 35 है। छठी संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "35",
+        "45",
+        "50",
+        "40"
+      ],
+      "optionsHi": [
+        "35",
+        "45",
+        "50",
+        "40"
+      ],
+      "correctIndex": 3,
+      "trick": "Deviation Trick: First 5 = 5×(-5) = -25; Last 3 = 3×(+5) = +15; Net = -10 -> 6th = 30 + 10 = 40!"
+    },
+    {
+      "id": "q_arith_090",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average of 7 numbers is 18. If each number is multiplied by 3, what will be the new average?",
+      "questionHi": "7 संख्याओं का औसत 18 है। यदि प्रत्येक संख्या को 3 से गुणा किया जाए, तो नया औसत क्या होगा?",
+      "optionsEn": [
+        "54",
+        "60",
+        "36",
+        "21"
+      ],
+      "optionsHi": [
+        "54",
+        "60",
+        "36",
+        "21"
+      ],
+      "correctIndex": 0,
+      "trick": "Same operation on every number applies directly to the average: 18 × 3 = 54!"
+    },
+    {
+      "id": "q_arith_091",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "What is the average of squares of the first 5 natural numbers (1², 2², 3², 4², 5²)?",
+      "questionHi": "प्रथम 5 प्राकृत संख्याओं के वर्गों (1², 2², 3², 4², 5²) का औसत क्या है?",
+      "optionsEn": [
+        "11",
+        "15",
+        "9",
+        "12"
+      ],
+      "optionsHi": [
+        "11",
+        "15",
+        "9",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: (n+1)(2n+1)/6 = (6×11)/6 = 11!"
+    },
+    {
+      "id": "q_arith_092",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation",
+      "questionEn": "In what ratio must rice at ₹40/kg be mixed with rice at ₹60/kg so that the mixture is worth ₹48/kg?",
+      "questionHi": "₹40/किग्रा के चावल को ₹60/किग्रा के चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹48/किग्रा हो जाए?",
+      "optionsEn": [
+        "2 : 3",
+        "3 : 2",
+        "1 : 2",
+        "4 : 3"
+      ],
+      "optionsHi": [
+        "2 : 3",
+        "3 : 2",
+        "1 : 2",
+        "4 : 3"
+      ],
+      "correctIndex": 1,
+      "trick": "Alligation Cross: (60-48) : (48-40) = 12 : 8 = 3 : 2!"
+    },
+    {
+      "id": "q_arith_093",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation",
+      "questionEn": "A 60-litre mixture of milk and water has them in the ratio 2 : 1. How much water must be added to make the ratio 1 : 2?",
+      "questionHi": "दूध और पानी के 60 लीटर मिश्रण में उनका अनुपात 2 : 1 है। अनुपात को 1 : 2 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "50 litres",
+        "60 litres",
+        "30 litres",
+        "40 litres"
+      ],
+      "optionsHi": [
+        "50 लीटर",
+        "60 लीटर",
+        "30 लीटर",
+        "40 लीटर"
+      ],
+      "correctIndex": 1,
+      "trick": "Milk=40L, Water=20L. Keep Milk constant (1:2 -> 40:80) -> Add 80-20 = 60 litres of water!"
+    },
+    {
+      "id": "q_arith_094",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation",
+      "questionEn": "In what ratio must water (₹0) be mixed with milk costing ₹50/litre to gain 25% by selling the mixture at Cost Price?",
+      "questionHi": "लागत मूल्य पर बेचकर 25% लाभ कमाने के लिए ₹50/लीटर के दूध में पानी किस अनुपात में मिलाया जाना चाहिए?",
+      "optionsEn": [
+        "1 : 5",
+        "1 : 4",
+        "1 : 3",
+        "2 : 5"
+      ],
+      "optionsHi": [
+        "1 : 5",
+        "1 : 4",
+        "1 : 3",
+        "2 : 5"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct Trick: Water : Milk = Profit% : 100 = 25 : 100 = 1 : 4!"
+    },
+    {
+      "id": "q_arith_095",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation",
+      "questionEn": "A vessel contains 40 litres of pure milk. 4 litres are drawn out and replaced by water. This process is repeated once more. How much milk is left?",
+      "questionHi": "एक बर्तन में 40 लीटर शुद्ध दूध है। 4 लीटर निकालकर पानी मिलाया गया। यह प्रक्रिया एक बार और दोहराई गई। अब कितना दूध बचा है?",
+      "optionsEn": [
+        "31.2 litres",
+        "32 litres",
+        "33.6 litres",
+        "32.4 litres"
+      ],
+      "optionsHi": [
+        "31.2 लीटर",
+        "32 लीटर",
+        "33.6 लीटर",
+        "32.4 लीटर"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: Initial × (1 - x/Initial)^n = 40 × (9/10)² = 40 × 0.81 = 32.4 litres!"
+    },
+    {
+      "id": "q_arith_096",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation",
+      "questionEn": "Two vessels contain milk and water in ratios 3:1 and 5:3. If equal quantities from both are mixed, find the new ratio of milk to water.",
+      "questionHi": "दो बर्तनों में दूध और पानी का अनुपात 3:1 और 5:3 है। दोनों की समान मात्रा मिलाने पर नया अनुपात क्या होगा?",
+      "optionsEn": [
+        "11 : 5",
+        "7 : 3",
+        "8 : 4",
+        "9 : 5"
+      ],
+      "optionsHi": [
+        "11 : 5",
+        "7 : 3",
+        "8 : 4",
+        "9 : 5"
+      ],
+      "correctIndex": 0,
+      "trick": "Make totals equal! 3:1 (sum 4 -> ×2 -> 6:2) + 5:3 (sum 8) = 11 : 5!"
+    },
+    {
+      "id": "q_arith_097",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation",
+      "questionEn": "The average salary of all 100 employees in a firm is ₹12,000. Officers average ₹15,000 and workers ₹10,000. How many officers are there?",
+      "questionHi": "एक फर्म के सभी 100 कर्मचारियों का औसत वेतन ₹12,000 है। अधिकारियों का औसत ₹15,000 और श्रमिकों का ₹10,000 है। अधिकारियों की संख्या क्या है?",
+      "optionsEn": [
+        "50",
+        "30",
+        "40",
+        "60"
+      ],
+      "optionsHi": [
+        "50",
+        "30",
+        "40",
+        "60"
+      ],
+      "correctIndex": 2,
+      "trick": "Alligation: (12k-10k) : (15k-12k) = 2 : 3 -> Officers = 2/5 × 100 = 40!"
+    },
+    {
+      "id": "q_arith_098",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average marks of 30 boys is 60 and 20 girls is 70. What is the combined average of the whole class?",
+      "questionHi": "30 लड़कों के औसत अंक 60 और 20 लड़कियों के 70 हैं। पूरी कक्षा का संयुक्त औसत क्या है?",
+      "optionsEn": [
+        "66",
+        "64",
+        "65",
+        "63"
+      ],
+      "optionsHi": [
+        "66",
+        "64",
+        "65",
+        "63"
+      ],
+      "correctIndex": 1,
+      "trick": "Ratio 3:2 -> (3×60 + 2×70) / 5 = (180+140)/5 = 320/5 = 64!"
+    },
+    {
+      "id": "q_arith_099",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average of 10 numbers was found to be 40. Later it was discovered that 54 was misread as 24. Find the correct average.",
+      "questionHi": "10 संख्याओं का औसत 40 पाया गया। बाद में पता चला कि 54 को गलती से 24 पढ़ा गया था। सही औसत ज्ञात कीजिए।",
+      "optionsEn": [
+        "44",
+        "37",
+        "42",
+        "43"
+      ],
+      "optionsHi": [
+        "44",
+        "37",
+        "42",
+        "43"
+      ],
+      "correctIndex": 3,
+      "trick": "Shortfall = 54 - 24 = +30 -> Divide among 10 numbers = +3 -> Correct Avg = 40 + 3 = 43!"
+    },
+    {
+      "id": "q_arith_100",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation",
+      "questionEn": "In a zoo there are rabbits and pigeons. Total heads = 90 and total legs = 224. How many pigeons are there?",
+      "questionHi": "एक चिड़ियाघर में खरगोश और कबूतर हैं। कुल सिर = 90 और कुल पैर = 224 हैं। कबूतरों की संख्या कितनी है?",
+      "optionsEn": [
+        "56",
+        "64",
+        "68",
+        "22"
+      ],
+      "optionsHi": [
+        "56",
+        "64",
+        "68",
+        "22"
+      ],
+      "correctIndex": 2,
+      "trick": "4-legged (Rabbits) = (Legs/2) - Heads = 112 - 90 = 22 -> Pigeons = 90 - 22 = 68!"
+    }
+  ]
+}

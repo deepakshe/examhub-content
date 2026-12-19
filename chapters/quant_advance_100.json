@@ -1,0 +1,2109 @@
+{
+  "id": "quant_advance_100",
+  "section": "quant",
+  "subject": "Advance Maths",
+  "title": "Complete Advance Maths PYQs: Number System, Algebra, Trig, Geometry & 3D (100 PYQs)",
+  "subtitle": "SSC CGL, CHSL, CPO & Railway Guaranteed Shortcuts • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_adv_001",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 7^95?",
+      "questionHi": "7^95 का इकाई अंक (Unit Digit) क्या है?",
+      "optionsEn": [
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
+      "optionsHi": [
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
+      "correctIndex": 1,
+      "trick": "Cyclicity of 7 is 4 (7,9,3,1). 95 ÷ 4 leaves remainder 3 -> 7³ = 343 -> Unit digit = 3!"
+    },
+    {
+      "id": "q_adv_002",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many trailing zeros are at the end of 100! (1 × 2 × 3 × ... × 100)?",
+      "questionHi": "100! के अंत में कितने शून्य (Trailing Zeros) होते हैं?",
+      "optionsEn": [
+        "22",
+        "20",
+        "24",
+        "25"
+      ],
+      "optionsHi": [
+        "22",
+        "20",
+        "24",
+        "25"
+      ],
+      "correctIndex": 2,
+      "trick": "Count 5s: ⌊100/5⌋ + ⌊100/25⌋ = 20 + 4 = 24 trailing zeros!"
+    },
+    {
+      "id": "q_adv_003",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Which is the ONLY even prime number?",
+      "questionHi": "एकमात्र सम अभाज्य संख्या (Even Prime Number) कौन-सी है?",
+      "optionsEn": [
+        "2",
+        "1",
+        "4",
+        "0"
+      ],
+      "optionsHi": [
+        "2",
+        "1",
+        "4",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "2 is the smallest and only even prime number (1 is neither prime nor composite)."
+    },
+    {
+      "id": "q_adv_004",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many prime numbers exist between 1 and 100?",
+      "questionHi": "1 से 100 के बीच कितनी अभाज्य संख्याएँ (Prime Numbers) हैं?",
+      "optionsEn": [
+        "25",
+        "26",
+        "24",
+        "21"
+      ],
+      "optionsHi": [
+        "25",
+        "26",
+        "24",
+        "21"
+      ],
+      "correctIndex": 0,
+      "trick": "1–50 = 15 primes; 51–100 = 10 primes; Total 1–100 = 25 primes!"
+    },
+    {
+      "id": "q_adv_005",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "If the 6-digit number 458x72 is divisible by 9, what is the value of digit x?",
+      "questionHi": "यदि 6-अंकीय संख्या 458x72, 9 से विभाज्य है, तो अंक x का मान क्या है?",
+      "optionsEn": [
+        "5",
+        "3",
+        "1",
+        "0"
+      ],
+      "optionsHi": [
+        "5",
+        "3",
+        "1",
+        "0"
+      ],
+      "correctIndex": 2,
+      "trick": "Divisibility by 9: Sum of digits = 4+5+8+x+7+2 = 26+x -> Next multiple of 9 is 27 -> x = 1!"
+    },
+    {
+      "id": "q_adv_006",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "If a 5-digit number 73x45 is divisible by 11, find the value of x.",
+      "questionHi": "यदि 5-अंकीय संख्या 73x45, 11 से विभाज्य है, तो x का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "4",
+        "8",
+        "6",
+        "2"
+      ],
+      "optionsHi": [
+        "4",
+        "8",
+        "6",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Divisibility by 11: |(7+x+5) - (3+4)| = |5+x| = 11 -> x = 6 (73645 ÷ 11 = 6695)!"
+    },
+    {
+      "id": "q_adv_007",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the remainder when 67^67 + 67 is divided by 68?",
+      "questionHi": "67^67 + 67 को 68 से विभाजित करने पर शेषफल क्या होगा?",
+      "optionsEn": [
+        "0",
+        "1",
+        "67",
+        "66"
+      ],
+      "optionsHi": [
+        "0",
+        "1",
+        "67",
+        "66"
+      ],
+      "correctIndex": 3,
+      "trick": "67 ≡ -1 (mod 68) -> (-1)^67 + (-1) = -1 - 1 = -2 ≡ 68 - 2 = 66!"
+    },
+    {
+      "id": "q_adv_008",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the total number of factors (divisors) of 72.",
+      "questionHi": "72 के कुल गुणनखंडों (Factors) की संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "8",
+        "12",
+        "10",
+        "14"
+      ],
+      "optionsHi": [
+        "8",
+        "12",
+        "10",
+        "14"
+      ],
+      "correctIndex": 1,
+      "trick": "72 = 2³ × 3² -> Total factors = (3+1)(2+1) = 4 × 3 = 12!"
+    },
+    {
+      "id": "q_adv_009",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the sum of the first 20 natural numbers?",
+      "questionHi": "प्रथम 20 प्राकृत संख्याओं का योग क्या है?",
+      "optionsEn": [
+        "190",
+        "200",
+        "210",
+        "220"
+      ],
+      "optionsHi": [
+        "190",
+        "200",
+        "210",
+        "220"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum = n(n+1)/2 = (20×21)/2 = 210!"
+    },
+    {
+      "id": "q_adv_010",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the value of 0.363636... expressed as a fraction?",
+      "questionHi": "0.363636... को भिन्न (Fraction) के रूप में क्या लिखा जाएगा?",
+      "optionsEn": [
+        "4/11",
+        "12/33",
+        "36/100",
+        "9/25"
+      ],
+      "optionsHi": [
+        "4/11",
+        "12/33",
+        "36/100",
+        "9/25"
+      ],
+      "correctIndex": 0,
+      "trick": "Recurring Decimal Trick: 0.36̅ = 36/99 = 4/11!"
+    },
+    {
+      "id": "q_adv_011",
+      "ruleId": 0,
+      "topic": "HCF & LCM",
+      "questionEn": "The HCF and LCM of two numbers are 12 and 144 respectively. If one number is 36, find the other number.",
+      "questionHi": "दो संख्याओं का HCF और LCM क्रमशः 12 और 144 है। यदि एक संख्या 36 है, तो दूसरी संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "36",
+        "72",
+        "60",
+        "48"
+      ],
+      "optionsHi": [
+        "36",
+        "72",
+        "60",
+        "48"
+      ],
+      "correctIndex": 3,
+      "trick": "HCF × LCM = N1 × N2 -> (12 × 144) / 36 = 48!"
+    },
+    {
+      "id": "q_adv_012",
+      "ruleId": 0,
+      "topic": "HCF & LCM",
+      "questionEn": "Find the LCM of fractions 2/3, 4/9, and 8/15.",
+      "questionHi": "भिन्नों 2/3, 4/9 और 8/15 का LCM ज्ञात कीजिए।",
+      "optionsEn": [
+        "4/3",
+        "8/3",
+        "8/45",
+        "2/45"
+      ],
+      "optionsHi": [
+        "4/3",
+        "8/3",
+        "8/45",
+        "2/45"
+      ],
+      "correctIndex": 1,
+      "trick": "LCM of Fractions = LCM(Numerators) / HCF(Denominators) = LCM(2,4,8)/HCF(3,9,15) = 8/3!"
+    },
+    {
+      "id": "q_adv_013",
+      "ruleId": 0,
+      "topic": "HCF & LCM",
+      "questionEn": "Find the HCF of fractions 2/3, 4/9, and 8/15.",
+      "questionHi": "भिन्नों 2/3, 4/9 और 8/15 का HCF ज्ञात कीजिए।",
+      "optionsEn": [
+        "8/3",
+        "2/45",
+        "2/15",
+        "4/45"
+      ],
+      "optionsHi": [
+        "8/3",
+        "2/45",
+        "2/15",
+        "4/45"
+      ],
+      "correctIndex": 1,
+      "trick": "HCF of Fractions = HCF(Numerators) / LCM(Denominators) = HCF(2,4,8)/LCM(3,9,15) = 2/45!"
+    },
+    {
+      "id": "q_adv_014",
+      "ruleId": 0,
+      "topic": "HCF & LCM",
+      "questionEn": "Three bells ring at intervals of 6, 8, and 12 seconds. If they ring together at 10:00 AM, when will they ring together next?",
+      "questionHi": "तीन घंटियाँ 6, 8 और 12 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 10:00 बजे एक साथ बजती हैं, तो अगली बार कब बजेंगी?",
+      "optionsEn": [
+        "10:00:24 AM",
+        "10:00:36 AM",
+        "10:00:48 AM",
+        "10:01:00 AM"
+      ],
+      "optionsHi": [
+        "10:00:24 AM",
+        "10:00:36 AM",
+        "10:00:48 AM",
+        "10:01:00 AM"
+      ],
+      "correctIndex": 0,
+      "trick": "LCM(6, 8, 12) = 24 seconds -> 10:00:24 AM!"
+    },
+    {
+      "id": "q_adv_015",
+      "ruleId": 0,
+      "topic": "HCF & LCM",
+      "questionEn": "Two numbers are in the ratio 3 : 4 and their HCF is 7. Find their LCM.",
+      "questionHi": "दो संख्याएँ 3 : 4 के अनुपात में हैं और उनका HCF 7 है। उनका LCM ज्ञात कीजिए।",
+      "optionsEn": [
+        "84",
+        "96",
+        "56",
+        "42"
+      ],
+      "optionsHi": [
+        "84",
+        "96",
+        "56",
+        "42"
+      ],
+      "correctIndex": 0,
+      "trick": "LCM = HCF × a × b = 7 × 3 × 4 = 84!"
+    },
+    {
+      "id": "q_adv_016",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the smallest number which when divided by 12, 15, and 20 leaves a remainder of 5 in each case.",
+      "questionHi": "वह सबसे छोटी संख्या ज्ञात कीजिए जिसे 12, 15 और 20 से भाग देने पर प्रत्येक स्थिति में 5 शेष बचे।",
+      "optionsEn": [
+        "55",
+        "125",
+        "65",
+        "60"
+      ],
+      "optionsHi": [
+        "55",
+        "125",
+        "65",
+        "60"
+      ],
+      "correctIndex": 2,
+      "trick": "LCM(12, 15, 20) + 5 = 60 + 5 = 65!"
+    },
+    {
+      "id": "q_adv_017",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the value of √(6 + √(6 + √(6 + ... ∞))).",
+      "questionHi": "√(6 + √(6 + √(6 + ... ∞))) का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "2",
+        "6",
+        "4",
+        "3"
+      ],
+      "optionsHi": [
+        "2",
+        "6",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "trick": "Break 6 into consecutive factors 2×3: '+' sign => Larger factor = 3; '-' sign => Smaller = 2!"
+    },
+    {
+      "id": "q_adv_018",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the value of √(12 - √(12 - √(12 - ... ∞))).",
+      "questionHi": "√(12 - √(12 - √(12 - ... ∞))) का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "optionsHi": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "correctIndex": 0,
+      "trick": "12 = 3 × 4: '-' sign => Smaller factor = 3!"
+    },
+    {
+      "id": "q_adv_019",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of (234)^100 + (234)^101?",
+      "questionHi": "(234)^100 + (234)^101 का इकाई अंक क्या है?",
+      "optionsEn": [
+        "6",
+        "2",
+        "4",
+        "0"
+      ],
+      "optionsHi": [
+        "6",
+        "2",
+        "4",
+        "0"
+      ],
+      "correctIndex": 3,
+      "trick": "4^even ends in 6; 4^odd ends in 4 -> 6 + 4 = 10 -> Unit digit = 0!"
+    },
+    {
+      "id": "q_adv_020",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "A number when divided by 119 leaves remainder 19. What remainder will it leave when divided by 17?",
+      "questionHi": "किसी संख्या को 119 से भाग देने पर 19 शेष बचता है। उसी संख्या को 17 से भाग देने पर कितना शेष बचेगा?",
+      "optionsEn": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "optionsHi": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correctIndex": 0,
+      "trick": "Since 17 divides 119, directly divide remainder 19 by 17 -> Remainder = 2!"
+    },
+    {
+      "id": "q_adv_021",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the greatest 4-digit number completely divisible by 15, 20, and 25?",
+      "questionHi": "15, 20 और 25 से पूर्णतः विभाज्य 4 अंकों की सबसे बड़ी संख्या कौन-सी है?",
+      "optionsEn": [
+        "9750",
+        "9600",
+        "9900",
+        "9800"
+      ],
+      "optionsHi": [
+        "9750",
+        "9600",
+        "9900",
+        "9800"
+      ],
+      "correctIndex": 2,
+      "trick": "LCM(15,20,25) = 300. 9999 ÷ 300 leaves rem 99 -> 9999 - 99 = 9900!"
+    },
+    {
+      "id": "q_adv_022",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Simplify: (1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/50).",
+      "questionHi": "सरल करें: (1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/50).",
+      "optionsEn": [
+        "1/25",
+        "1/50",
+        "49/50",
+        "1/49"
+      ],
+      "optionsHi": [
+        "1/25",
+        "1/50",
+        "49/50",
+        "1/49"
+      ],
+      "correctIndex": 1,
+      "trick": "Telescoping: (1/2)×(2/3)×(3/4)...×(49/50) = 1/50!"
+    },
+    {
+      "id": "q_adv_023",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 5, find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 5 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "27",
+        "23",
+        "21",
+        "25"
+      ],
+      "optionsHi": [
+        "27",
+        "23",
+        "21",
+        "25"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: k² - 2 = 25 - 2 = 23!"
+    },
+    {
+      "id": "q_adv_024",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 4, find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 4 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "18",
+        "16",
+        "14",
+        "20"
+      ],
+      "optionsHi": [
+        "18",
+        "16",
+        "14",
+        "20"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: k² + 2 = 16 + 2 = 18!"
+    },
+    {
+      "id": "q_adv_025",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 4 है, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "76",
+        "52",
+        "64",
+        "48"
+      ],
+      "optionsHi": [
+        "76",
+        "52",
+        "64",
+        "48"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: k³ - 3k = 64 - 12 = 52!"
+    },
+    {
+      "id": "q_adv_026",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 3, find the value of x³ - 1/x³.",
+      "questionHi": "यदि x - 1/x = 3 है, तो x³ - 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "42",
+        "18",
+        "27",
+        "36"
+      ],
+      "optionsHi": [
+        "42",
+        "18",
+        "27",
+        "36"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: k³ + 3k = 27 + 9 = 36!"
+    },
+    {
+      "id": "q_adv_027",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 2, find the value of x^99 + 1/x^99.",
+      "questionHi": "यदि x + 1/x = 2 है, तो x^99 + 1/x^99 का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "2",
+        "0",
+        "99"
+      ],
+      "optionsHi": [
+        "1",
+        "2",
+        "0",
+        "99"
+      ],
+      "correctIndex": 1,
+      "trick": "Value Putting: x + 1/x = 2 ALWAYS means x = 1 -> 1 + 1 = 2!"
+    },
+    {
+      "id": "q_adv_028",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = -2, find the value of x^100 + 1/x^101.",
+      "questionHi": "यदि x + 1/x = -2 है, तो x^100 + 1/x^101 का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "optionsHi": [
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctIndex": 1,
+      "trick": "x = -1 -> (-1)^100 + (-1)^101 = +1 + (-1) = 0!"
+    },
+    {
+      "id": "q_adv_029",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b + c = 0, what is the value of a³ + b³ + c³?",
+      "questionHi": "यदि a + b + c = 0 है, तो a³ + b³ + c³ का मान क्या होगा?",
+      "optionsEn": [
+        "abc",
+        "-3abc",
+        "0",
+        "3abc"
+      ],
+      "optionsHi": [
+        "abc",
+        "-3abc",
+        "0",
+        "3abc"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Identity: If a+b+c=0, then a³+b³+c³ = 3abc!"
+    },
+    {
+      "id": "q_adv_030",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a = 999, b = 1000, c = 1001, find the value of a² + b² + c² - ab - bc - ca.",
+      "questionHi": "यदि a = 999, b = 1000, c = 1001 है, तो a² + b² + c² - ab - bc - ca का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "6",
+        "1",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "6",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Identity = ½[(a-b)²+(b-c)²+(c-a)²] = ½[1+1+4] = 3! (For AP with diff d, always = 3d²!)"
+    },
+    {
+      "id": "q_adv_031",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 10 and ab = 21, find the value of a³ + b³.",
+      "questionHi": "यदि a + b = 10 और ab = 21 है, तो a³ + b³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "400",
+        "340",
+        "370",
+        "430"
+      ],
+      "optionsHi": [
+        "400",
+        "340",
+        "370",
+        "430"
+      ],
+      "correctIndex": 2,
+      "trick": "Value Put: a=7, b=3 -> 7³ + 3³ = 343 + 27 = 370!"
+    },
+    {
+      "id": "q_adv_032",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If (x - 3)² + (y - 4)² + (z - 5)² = 0, find x + y + z.",
+      "questionHi": "यदि (x - 3)² + (y - 4)² + (z - 5)² = 0 है, तो x + y + z ज्ञात कीजिए।",
+      "optionsEn": [
+        "12",
+        "15",
+        "10",
+        "0"
+      ],
+      "optionsHi": [
+        "12",
+        "15",
+        "10",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "Sum of squares = 0 => Each bracket is 0 -> x=3, y=4, z=5 -> Sum = 12!"
+    },
+    {
+      "id": "q_adv_033",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "For what value of k will the quadratic equation x² - 6x + k = 0 have equal roots?",
+      "questionHi": "k के किस मान के लिए द्विघात समीकरण x² - 6x + k = 0 के मूल बराबर होंगे?",
+      "optionsEn": [
+        "6",
+        "12",
+        "9",
+        "3"
+      ],
+      "optionsHi": [
+        "6",
+        "12",
+        "9",
+        "3"
+      ],
+      "correctIndex": 2,
+      "trick": "Equal roots => Discriminant b² - 4ac = 0 -> 36 - 4k = 0 -> k = 9!"
+    },
+    {
+      "id": "q_adv_034",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If α and β are the roots of x² - 7x + 12 = 0, find the value of α² + β².",
+      "questionHi": "यदि α और β समीकरण x² - 7x + 12 = 0 के मूल हैं, तो α² + β² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "19",
+        "49",
+        "25",
+        "37"
+      ],
+      "optionsHi": [
+        "19",
+        "49",
+        "25",
+        "37"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum = 7, Product = 12 (roots 3 & 4) -> 3² + 4² = 25!"
+    },
+    {
+      "id": "q_adv_035",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = √3, find the value of x^6 + 1.",
+      "questionHi": "यदि x + 1/x = √3 है, तो x^6 + 1 का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "correctIndex": 3,
+      "trick": "SSC Classic: If x + 1/x = √3 => x^6 = -1 => x^6 + 1 = 0!"
+    },
+    {
+      "id": "q_adv_036",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "Simplify: [(a + b)² - (a - b)²] / (ab).",
+      "questionHi": "सरल करें: [(a + b)² - (a - b)²] / (ab).",
+      "optionsEn": [
+        "2ab",
+        "2",
+        "4ab",
+        "4"
+      ],
+      "optionsHi": [
+        "2ab",
+        "2",
+        "4ab",
+        "4"
+      ],
+      "correctIndex": 3,
+      "trick": "(a+b)² - (a-b)² = 4ab -> 4ab / ab = 4!"
+    },
+    {
+      "id": "q_adv_037",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x = 3 + 2√2, find the value of x + 1/x.",
+      "questionHi": "यदि x = 3 + 2√2 है, तो x + 1/x का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "2√2",
+        "6",
+        "3",
+        "4√2"
+      ],
+      "optionsHi": [
+        "2√2",
+        "6",
+        "3",
+        "4√2"
+      ],
+      "correctIndex": 1,
+      "trick": "3² - (2√2)² = 9 - 8 = 1 -> So 1/x = 3 - 2√2 -> x + 1/x = 6!"
+    },
+    {
+      "id": "q_adv_038",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If 2^x = 32, find the value of 3^(x - 2).",
+      "questionHi": "यदि 2^x = 32 है, तो 3^(x - 2) का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "3",
+        "27",
+        "9",
+        "81"
+      ],
+      "optionsHi": [
+        "3",
+        "27",
+        "9",
+        "81"
+      ],
+      "correctIndex": 1,
+      "trick": "2^5 = 32 -> x = 5 -> 3^(5-2) = 3³ = 27!"
+    },
+    {
+      "id": "q_adv_039",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "Find the minimum value of x² - 8x + 20.",
+      "questionHi": "x² - 8x + 20 का न्यूनतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "8",
+        "12",
+        "4",
+        "2"
+      ],
+      "optionsHi": [
+        "8",
+        "12",
+        "4",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Complete square: (x - 4)² + 4 -> Minimum value = 4 (at x = 4)!"
+    },
+    {
+      "id": "q_adv_040",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a/3 = b/4 = c/7, find (a + b + c) / c.",
+      "questionHi": "यदि a/3 = b/4 = c/7 है, तो (a + b + c) / c का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1",
+        "7/2",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "1",
+        "7/2",
+        "3",
+        "2"
+      ],
+      "correctIndex": 3,
+      "trick": "Put a=3, b=4, c=7 -> (3+4+7)/7 = 14/7 = 2!"
+    },
+    {
+      "id": "q_adv_041",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b + c = 9 and ab + bc + ca = 26, find a² + b² + c².",
+      "questionHi": "यदि a + b + c = 9 और ab + bc + ca = 26 है, तो a² + b² + c² ज्ञात कीजिए।",
+      "optionsEn": [
+        "29",
+        "35",
+        "31",
+        "33"
+      ],
+      "optionsHi": [
+        "29",
+        "35",
+        "31",
+        "33"
+      ],
+      "correctIndex": 0,
+      "trick": "a²+b²+c² = (a+b+c)² - 2(ab+bc+ca) = 81 - 52 = 29!"
+    },
+    {
+      "id": "q_adv_042",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + y = 12 and xy = 35, find |x - y|.",
+      "questionHi": "यदि x + y = 12 और xy = 35 है, तो |x - y| ज्ञात कीजिए।",
+      "optionsEn": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "optionsHi": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "trick": "x=7, y=5 -> |7 - 5| = 2!"
+    },
+    {
+      "id": "q_adv_043",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin²30° + cos²30°?",
+      "questionHi": "sin²30° + cos²30° का मान क्या होता है?",
+      "optionsEn": [
+        "2",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "optionsHi": [
+        "2",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "Fundamental Identity: sin²θ + cos²θ = 1 for ANY angle θ!"
+    },
+    {
+      "id": "q_adv_044",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sin θ = 3/5 (θ is acute), find the value of tan θ.",
+      "questionHi": "यदि sin θ = 3/5 (θ न्यूनकोण है), तो tan θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "4/5",
+        "4/3",
+        "3/4",
+        "5/3"
+      ],
+      "optionsHi": [
+        "4/5",
+        "4/3",
+        "3/4",
+        "5/3"
+      ],
+      "correctIndex": 2,
+      "trick": "3-4-5 Triplet: P=3, H=5 -> B=4 -> tan θ = P/B = 3/4!"
+    },
+    {
+      "id": "q_adv_045",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan 1° · tan 2° · tan 3° ... tan 89°?",
+      "questionHi": "tan 1° · tan 2° · tan 3° ... tan 89° का मान क्या है?",
+      "optionsEn": [
+        "1/2",
+        "∞",
+        "0",
+        "1"
+      ],
+      "optionsHi": [
+        "1/2",
+        "∞",
+        "0",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "Complementary Rule: If A+B=90°, tanA·tanB = 1! All pairs cancel to 1, and tan45° = 1!"
+    },
+    {
+      "id": "q_adv_046",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sin(2θ) = cos(θ - 30°), where 2θ is acute, find θ.",
+      "questionHi": "यदि sin(2θ) = cos(θ - 30°) है, तो θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "30°",
+        "60°",
+        "45°",
+        "40°"
+      ],
+      "optionsHi": [
+        "30°",
+        "60°",
+        "45°",
+        "40°"
+      ],
+      "correctIndex": 3,
+      "trick": "sinA = cosB => A + B = 90° -> 2θ + θ - 30° = 90° -> 3θ = 120° -> θ = 40°!"
+    },
+    {
+      "id": "q_adv_047",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sec θ + tan θ = 4, find the value of sec θ - tan θ.",
+      "questionHi": "यदि sec θ + tan θ = 4 है, तो sec θ - tan θ का मान क्या होगा?",
+      "optionsEn": [
+        "4",
+        "3/4",
+        "1/2",
+        "1/4"
+      ],
+      "optionsHi": [
+        "4",
+        "3/4",
+        "1/2",
+        "1/4"
+      ],
+      "correctIndex": 3,
+      "trick": "Since sec²θ - tan²θ = 1 => (secθ - tanθ) = 1 / (secθ + tanθ) = 1/4!"
+    },
+    {
+      "id": "q_adv_048",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the maximum value of 3 sin θ + 4 cos θ?",
+      "questionHi": "3 sin θ + 4 cos θ का अधिकतम मान क्या है?",
+      "optionsEn": [
+        "7",
+        "12",
+        "4",
+        "5"
+      ],
+      "optionsHi": [
+        "7",
+        "12",
+        "4",
+        "5"
+      ],
+      "correctIndex": 3,
+      "trick": "Max of a·sinθ + b·cosθ = +√(a²+b²) = √(9+16) = 5; Min = -5!"
+    },
+    {
+      "id": "q_adv_049",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the minimum value of 4 tan²θ + 9 cot²θ?",
+      "questionHi": "4 tan²θ + 9 cot²θ का न्यूनतम मान क्या है?",
+      "optionsEn": [
+        "36",
+        "13",
+        "6",
+        "12"
+      ],
+      "optionsHi": [
+        "36",
+        "13",
+        "6",
+        "12"
+      ],
+      "correctIndex": 3,
+      "trick": "AM-GM Shortcut: Min of a·tan²θ + b·cot²θ = 2√(ab) = 2√36 = 12!"
+    },
+    {
+      "id": "q_adv_050",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 60°·cos 30° + cos 60°·sin 30°?",
+      "questionHi": "sin 60°·cos 30° + cos 60°·sin 30° का मान क्या है?",
+      "optionsEn": [
+        "1",
+        "√3/2",
+        "1/2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "√3/2",
+        "1/2",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "sin(A+B) = sin(60°+30°) = sin 90° = 1!"
+    },
+    {
+      "id": "q_adv_051",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If tan θ + cot θ = 2, find tan^50 θ + cot^50 θ.",
+      "questionHi": "यदि tan θ + cot θ = 2 है, तो tan^50 θ + cot^50 θ का मान क्या है?",
+      "optionsEn": [
+        "0",
+        "50",
+        "2",
+        "1"
+      ],
+      "optionsHi": [
+        "0",
+        "50",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "trick": "tanθ = 1 (θ=45°) -> 1 + 1 = 2!"
+    },
+    {
+      "id": "q_adv_052",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cos 1° · cos 2° · cos 3° ... cos 179°?",
+      "questionHi": "cos 1° · cos 2° · cos 3° ... cos 179° का मान क्या है?",
+      "optionsEn": [
+        "-1",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "optionsHi": [
+        "-1",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "correctIndex": 2,
+      "trick": "cos 90° = 0 lies in the middle -> Entire product becomes 0!"
+    },
+    {
+      "id": "q_adv_053",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If 5 cos θ = 3, find the value of (cosec θ - cot θ).",
+      "questionHi": "यदि 5 cos θ = 3 है, तो (cosec θ - cot θ) का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1/2",
+        "1/3",
+        "2",
+        "3/4"
+      ],
+      "optionsHi": [
+        "1/2",
+        "1/3",
+        "2",
+        "3/4"
+      ],
+      "correctIndex": 0,
+      "trick": "3-4-5 Triplet: B=3, H=5, P=4 -> cosec=5/4, cot=3/4 -> (5-3)/4 = 2/4 = 1/2!"
+    },
+    {
+      "id": "q_adv_054",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of (1 - tan²45°) / (1 + tan²45°)?",
+      "questionHi": "(1 - tan²45°) / (1 + tan²45°) का मान क्या है?",
+      "optionsEn": [
+        "1",
+        "1/2",
+        "-1",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "1/2",
+        "-1",
+        "0"
+      ],
+      "correctIndex": 3,
+      "trick": "tan 45° = 1 -> (1 - 1) / (1 + 1) = 0!"
+    },
+    {
+      "id": "q_adv_055",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sec²60° - tan²60°?",
+      "questionHi": "sec²60° - tan²60° का मान क्या है?",
+      "optionsEn": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "optionsHi": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "Identity: sec²θ - tan²θ = 1 for all θ!"
+    },
+    {
+      "id": "q_adv_056",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sin θ + cos θ = √2 cos θ, find the value of tan θ.",
+      "questionHi": "यदि sin θ + cos θ = √2 cos θ है, तो tan θ का मान क्या होगा?",
+      "optionsEn": [
+        "√2 + 1",
+        "√2 - 1",
+        "1",
+        "√2"
+      ],
+      "optionsHi": [
+        "√2 + 1",
+        "√2 - 1",
+        "1",
+        "√2"
+      ],
+      "correctIndex": 1,
+      "trick": "Divide by cos θ: tan θ + 1 = √2 -> tan θ = √2 - 1!"
+    },
+    {
+      "id": "q_adv_057",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "The shadow of a tower is √3 times its height. What is the angle of elevation of the Sun?",
+      "questionHi": "एक मीनार की छाया उसकी ऊंचाई की √3 गुनी है। सूर्य का उन्नयन कोण क्या है?",
+      "optionsEn": [
+        "90°",
+        "45°",
+        "60°",
+        "30°"
+      ],
+      "optionsHi": [
+        "90°",
+        "45°",
+        "60°",
+        "30°"
+      ],
+      "correctIndex": 3,
+      "trick": "tan θ = Height / Shadow = 1 / √3 -> θ = 30°!"
+    },
+    {
+      "id": "q_adv_058",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "The angle of elevation of the top of a 30 m high tower from a point on the ground is 45°. Find the distance of the point from the tower.",
+      "questionHi": "जमीन के एक बिंदु से 30 मीटर ऊंची मीनार के शीर्ष का उन्नयन कोण 45° है। मीनार से बिंदु की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "30√3 m",
+        "60 m",
+        "15 m",
+        "30 m"
+      ],
+      "optionsHi": [
+        "30√3 मी",
+        "60 मी",
+        "15 मी",
+        "30 मी"
+      ],
+      "correctIndex": 3,
+      "trick": "At 45°, Height = Base = 30 m!"
+    },
+    {
+      "id": "q_adv_059",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "A 20 m ladder leans against a wall making an angle of 60° with the ground. How far is the foot of the ladder from the wall?",
+      "questionHi": "20 मीटर लंबी सीढ़ी दीवार के सहारे जमीन से 60° का कोण बनाती है। सीढ़ी का निचला सिरा दीवार से कितनी दूर है?",
+      "optionsEn": [
+        "10√3 m",
+        "10 m",
+        "20 m",
+        "15 m"
+      ],
+      "optionsHi": [
+        "10√3 मी",
+        "10 मी",
+        "20 मी",
+        "15 मी"
+      ],
+      "correctIndex": 1,
+      "trick": "cos 60° = Base / 20 -> 1/2 = Base / 20 -> Base = 10 m!"
+    },
+    {
+      "id": "q_adv_060",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Convert 180° into radians.",
+      "questionHi": "180° को रेडियन में बदलें।",
+      "optionsEn": [
+        "π/2",
+        "π/4",
+        "2π",
+        "π"
+      ],
+      "optionsHi": [
+        "π/2",
+        "π/4",
+        "2π",
+        "π"
+      ],
+      "correctIndex": 3,
+      "trick": "180° = π radians; 90° = π/2; 60° = π/3; 45° = π/4; 30° = π/6."
+    },
+    {
+      "id": "q_adv_061",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 150°?",
+      "questionHi": "sin 150° का मान क्या है?",
+      "optionsEn": [
+        "-1/2",
+        "-√3/2",
+        "1/2",
+        "√3/2"
+      ],
+      "optionsHi": [
+        "-1/2",
+        "-√3/2",
+        "1/2",
+        "√3/2"
+      ],
+      "correctIndex": 2,
+      "trick": "sin(180° - 30°) = +sin 30° = 1/2 (sin is positive in 2nd quadrant)."
+    },
+    {
+      "id": "q_adv_062",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If cosec θ + cot θ = 5, find cosec θ.",
+      "questionHi": "यदि cosec θ + cot θ = 5 है, तो cosec θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "13/5",
+        "12/5",
+        "5/13",
+        "26/5"
+      ],
+      "optionsHi": [
+        "13/5",
+        "12/5",
+        "5/13",
+        "26/5"
+      ],
+      "correctIndex": 0,
+      "trick": "cosec+cot=5, cosec-cot=1/5 -> Add & divide by 2: (5 + 1/5)/2 = 26/10 = 13/5!"
+    },
+    {
+      "id": "q_adv_063",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a regular hexagon (6 sides)?",
+      "questionHi": "एक सम षट्भुज (6 भुजाएँ) के सभी आंतरिक कोणों का योग क्या होता है?",
+      "optionsEn": [
+        "360°",
+        "900°",
+        "540°",
+        "720°"
+      ],
+      "optionsHi": [
+        "360°",
+        "900°",
+        "540°",
+        "720°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: (n - 2) × 180° = (6 - 2) × 180° = 720° (each angle = 120°)!"
+    },
+    {
+      "id": "q_adv_064",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all exterior angles of ANY convex polygon?",
+      "questionHi": "किसी भी उत्तल बहुभुज (Convex Polygon) के सभी बाहरी कोणों का योग कितना होता है?",
+      "optionsEn": [
+        "180°",
+        "540°",
+        "Depends on sides",
+        "360°"
+      ],
+      "optionsHi": [
+        "180°",
+        "540°",
+        "भुजाओं पर निर्भर",
+        "360°"
+      ],
+      "correctIndex": 3,
+      "trick": "Sum of exterior angles of ANY polygon is ALWAYS 360°!"
+    },
+    {
+      "id": "q_adv_065",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a regular octagon (8 sides) have?",
+      "questionHi": "एक अष्टभुज (8 भुजाएँ) में कितने विकर्ण (Diagonals) होते हैं?",
+      "optionsEn": [
+        "28",
+        "14",
+        "20",
+        "24"
+      ],
+      "optionsHi": [
+        "28",
+        "14",
+        "20",
+        "24"
+      ],
+      "correctIndex": 2,
+      "trick": "Diagonals = n(n - 3) / 2 = (8 × 5) / 2 = 20!"
+    },
+    {
+      "id": "q_adv_066",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "In ΔABC, if ∠A = 70°, what is the angle ∠BIC formed by the internal angle bisectors of ∠B and ∠C?",
+      "questionHi": "ΔABC में यदि ∠A = 70° है, तो ∠B और ∠C के आंतरिक कोण समद्विभाजकों द्वारा बना कोण ∠BIC कितना होगा?",
+      "optionsEn": [
+        "125°",
+        "55°",
+        "140°",
+        "110°"
+      ],
+      "optionsHi": [
+        "125°",
+        "55°",
+        "140°",
+        "110°"
+      ],
+      "correctIndex": 0,
+      "trick": "Incentre Formula: ∠BIC = 90° + ∠A/2 = 90° + 35° = 125°! (External bisectors = 90° - ∠A/2)."
+    },
+    {
+      "id": "q_adv_067",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the angle subtended by a diameter at any point on the circumference of a circle (angle in a semicircle)?",
+      "questionHi": "किसी वृत्त के व्यास द्वारा परिधि पर किसी भी बिंदु पर बनाया गया कोण (अर्धवृत्त का कोण) कितना होता है?",
+      "optionsEn": [
+        "90°",
+        "45°",
+        "180°",
+        "60°"
+      ],
+      "optionsHi": [
+        "90°",
+        "45°",
+        "180°",
+        "60°"
+      ],
+      "correctIndex": 0,
+      "trick": "Angle in a semicircle is ALWAYS 90° (Thales' Theorem)!"
+    },
+    {
+      "id": "q_adv_068",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "In a circle, the angle subtended by an arc at the centre is 110°. What angle does it subtend at the remaining circumference?",
+      "questionHi": "एक वृत्त में किसी चाप द्वारा केंद्र पर बना कोण 110° है। शेष परिधि पर वह कितना कोण बनाएगा?",
+      "optionsEn": [
+        "110°",
+        "220°",
+        "70°",
+        "55°"
+      ],
+      "optionsHi": [
+        "110°",
+        "220°",
+        "70°",
+        "55°"
+      ],
+      "correctIndex": 3,
+      "trick": "Centre angle = 2 × Circumference angle -> 110° / 2 = 55°!"
+    },
+    {
+      "id": "q_adv_069",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "In a cyclic quadrilateral ABCD, if ∠A = 82°, what is the measure of the opposite angle ∠C?",
+      "questionHi": "एक चक्रीय चतुर्भुज ABCD में यदि ∠A = 82° है, तो विपरीत कोण ∠C का मान क्या होगा?",
+      "optionsEn": [
+        "98°",
+        "108°",
+        "118°",
+        "82°"
+      ],
+      "optionsHi": [
+        "98°",
+        "108°",
+        "118°",
+        "82°"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite angles of a cyclic quadrilateral sum to 180° -> 180° - 82° = 98°!"
+    },
+    {
+      "id": "q_adv_070",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Two chords AB and CD of a circle intersect internally at P. If AP = 6 cm, PB = 4 cm, and CP = 3 cm, find PD.",
+      "questionHi": "एक वृत्त की दो जीवाएँ AB और CD अंदर P पर काटती हैं। यदि AP = 6 सेमी, PB = 4 सेमी, CP = 3 सेमी है, तो PD ज्ञात कीजिए।",
+      "optionsEn": [
+        "9 cm",
+        "8 cm",
+        "12 cm",
+        "6 cm"
+      ],
+      "optionsHi": [
+        "9 सेमी",
+        "8 सेमी",
+        "12 सेमी",
+        "6 सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Intersecting Chords Theorem: AP × PB = CP × PD -> 6 × 4 = 3 × PD -> PD = 8 cm!"
+    },
+    {
+      "id": "q_adv_071",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "From an external point P, a tangent PT is drawn to a circle of radius 5 cm. If the distance of P from the centre O is 13 cm, find PT.",
+      "questionHi": "बाहरी बिंदु P से 5 सेमी त्रिज्या के वृत्त पर स्पर्शरेखा PT खींची गई है। यदि केंद्र O से P की दूरी 13 सेमी है, तो PT ज्ञात कीजिए।",
+      "optionsEn": [
+        "8 cm",
+        "14 cm",
+        "12 cm",
+        "10 cm"
+      ],
+      "optionsHi": [
+        "8 सेमी",
+        "14 सेमी",
+        "12 सेमी",
+        "10 सेमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Radius ⊥ Tangent (90°): 5-12-13 Pythagorean Triplet -> PT = 12 cm!"
+    },
+    {
+      "id": "q_adv_072",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "In what ratio does the Centroid divide each median of a triangle from the vertex?",
+      "questionHi": "केंद्रक (Centroid) त्रिभुज की प्रत्येक माध्यिका को शीर्ष से किस अनुपात में विभाजित करता है?",
+      "optionsEn": [
+        "1 : 1",
+        "2 : 1",
+        "3 : 1",
+        "3 : 2"
+      ],
+      "optionsHi": [
+        "1 : 1",
+        "2 : 1",
+        "3 : 1",
+        "3 : 2"
+      ],
+      "correctIndex": 1,
+      "trick": "Centroid divides every median in 2 : 1 ratio from the vertex!"
+    },
+    {
+      "id": "q_adv_073",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Two similar triangles have sides in the ratio 3 : 5. What is the ratio of their areas?",
+      "questionHi": "दो समरूप त्रिभुजों की भुजाओं का अनुपात 3 : 5 है। उनके क्षेत्रफलों का अनुपात क्या है?",
+      "optionsEn": [
+        "6 : 10",
+        "3 : 5",
+        "9 : 25",
+        "27 : 125"
+      ],
+      "optionsHi": [
+        "6 : 10",
+        "3 : 5",
+        "9 : 25",
+        "27 : 125"
+      ],
+      "correctIndex": 2,
+      "trick": "Ratio of Areas = (Ratio of Sides)² = 3² : 5² = 9 : 25!"
+    },
+    {
+      "id": "q_adv_074",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the length of a chord at a distance of 8 cm from the centre of a circle of radius 10 cm.",
+      "questionHi": "10 सेमी त्रिज्या वाले वृत्त के केंद्र से 8 सेमी की दूरी पर स्थित जीवा की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "6 cm",
+        "12 cm",
+        "16 cm",
+        "18 cm"
+      ],
+      "optionsHi": [
+        "6 सेमी",
+        "12 सेमी",
+        "16 सेमी",
+        "18 सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "6-8-10 Triplet -> Half-chord = 6 cm -> Full chord = 2 × 6 = 12 cm!"
+    },
+    {
+      "id": "q_adv_075",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the supplement of an angle of 65°?",
+      "questionHi": "65° के कोण का संपूरक कोण (Supplementary Angle) क्या है?",
+      "optionsEn": [
+        "125°",
+        "95°",
+        "25°",
+        "115°"
+      ],
+      "optionsHi": [
+        "125°",
+        "95°",
+        "25°",
+        "115°"
+      ],
+      "correctIndex": 3,
+      "trick": "Complementary sum = 90°; Supplementary sum = 180° -> 180° - 65° = 115°!"
+    },
+    {
+      "id": "q_adv_076",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "In a right-angled triangle with legs 6 cm and 8 cm, what is the radius of its Circumcircle (Circumradius R)?",
+      "questionHi": "6 सेमी और 8 सेमी भुजाओं वाले समकोण त्रिभुज की परिवृत्त त्रिज्या (Circumradius R) क्या है?",
+      "optionsEn": [
+        "5 cm",
+        "10 cm",
+        "6 cm",
+        "4 cm"
+      ],
+      "optionsHi": [
+        "5 सेमी",
+        "10 सेमी",
+        "6 सेमी",
+        "4 सेमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Hypotenuse = 10 cm. In a right triangle, Circumradius R = H / 2 = 5 cm; Inradius r = (P+B-H)/2 = 2 cm!"
+    },
+    {
+      "id": "q_adv_077",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Which triangle centre is the intersection point of the three altitudes (perpendiculars from vertices to opposite sides)?",
+      "questionHi": "त्रिभुज के तीनों शीर्षलंबों (Altitudes) का प्रतिच्छेदन बिंदु क्या कहलाता है?",
+      "optionsEn": [
+        "Centroid",
+        "Incentre",
+        "Circumcentre",
+        "Orthocentre"
+      ],
+      "optionsHi": [
+        "केंद्रक (Centroid)",
+        "अंतःकेंद्र (Incentre)",
+        "परिकेंद्र (Circumcentre)",
+        "लंबकेंद्र (Orthocentre)"
+      ],
+      "correctIndex": 3,
+      "trick": "Medians=Centroid, Angle bisectors=Incentre, Perpendicular bisectors=Circumcentre, Altitudes=Orthocentre!"
+    },
+    {
+      "id": "q_adv_078",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Two circles of radii 8 cm and 3 cm have their centres 13 cm apart. Find the length of their Direct Common Tangent (DCT).",
+      "questionHi": "8 सेमी और 3 सेमी त्रिज्या के दो वृत्तों के केंद्रों के बीच की दूरी 13 सेमी है। उनकी उभयनिष्ठ अनुस्पर्श रेखा (DCT) की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "11 cm",
+        "12 cm",
+        "10 cm",
+        "14 cm"
+      ],
+      "optionsHi": [
+        "11 सेमी",
+        "12 सेमी",
+        "10 सेमी",
+        "14 सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "DCT = √[d² - (R - r)²] = √[13² - 5²] = √(169 - 25) = 12 cm!"
+    },
+    {
+      "id": "q_adv_079",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the length of the Transverse Common Tangent (TCT) for two circles of radii 4 cm and 2 cm whose centres are 10 cm apart?",
+      "questionHi": "4 सेमी और 2 सेमी त्रिज्या के दो वृत्तों के केंद्र 10 सेमी दूर हैं। उनकी तिर्यक उभयनिष्ठ स्पर्शरेखा (TCT) की लंबाई क्या है?",
+      "optionsEn": [
+        "6 cm",
+        "8 cm",
+        "12 cm",
+        "9 cm"
+      ],
+      "optionsHi": [
+        "6 सेमी",
+        "8 सेमी",
+        "12 सेमी",
+        "9 सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "TCT = √[d² - (R + r)²] = √[10² - 6²] = √64 = 8 cm!"
+    },
+    {
+      "id": "q_adv_080",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "In ΔABC, DE is parallel to BC with D on AB and E on AC. If AD = 3, DB = 6, and AE = 4, find EC.",
+      "questionHi": "ΔABC में DE || BC है। यदि AD = 3, DB = 6 और AE = 4 है, तो EC ज्ञात कीजिए।",
+      "optionsEn": [
+        "10",
+        "6",
+        "12",
+        "8"
+      ],
+      "optionsHi": [
+        "10",
+        "6",
+        "12",
+        "8"
+      ],
+      "correctIndex": 3,
+      "trick": "Thales / BPT Theorem: AD/DB = AE/EC -> 3/6 = 4/EC -> EC = 8!"
+    },
+    {
+      "id": "q_adv_081",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Each interior angle of a regular polygon is 150°. How many sides does the polygon have?",
+      "questionHi": "एक सम बहुभुज का प्रत्येक आंतरिक कोण 150° है। बहुभुज में कितनी भुजाएँ हैं?",
+      "optionsEn": [
+        "12",
+        "10",
+        "15",
+        "18"
+      ],
+      "optionsHi": [
+        "12",
+        "10",
+        "15",
+        "18"
+      ],
+      "correctIndex": 0,
+      "trick": "Exterior angle = 180° - 150° = 30° -> Sides n = 360° / 30° = 12!"
+    },
+    {
+      "id": "q_adv_082",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "In an equilateral triangle of side 6 cm, what is its height?",
+      "questionHi": "6 सेमी भुजा वाले समबाहु त्रिभुज की ऊंचाई क्या होगी?",
+      "optionsEn": [
+        "3 cm",
+        "6√3 cm",
+        "9 cm",
+        "3√3 cm"
+      ],
+      "optionsHi": [
+        "3 सेमी",
+        "6√3 सेमी",
+        "9 सेमी",
+        "3√3 सेमी"
+      ],
+      "correctIndex": 3,
+      "trick": "Equilateral Height = (√3/2)a = 3√3 cm; Area = (√3/4)a² = 9√3 cm²!"
+    },
+    {
+      "id": "q_adv_083",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle whose radius is 7 cm (use π = 22/7).",
+      "questionHi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए (π = 22/7)।",
+      "optionsEn": [
+        "77 cm²",
+        "154 cm²",
+        "308 cm²",
+        "44 cm²"
+      ],
+      "optionsHi": [
+        "77 वर्ग सेमी",
+        "154 वर्ग सेमी",
+        "308 वर्ग सेमी",
+        "44 वर्ग सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Standard Table Lock: r=7 -> C=44, Area=154; r=14 -> C=88, Area=616!"
+    },
+    {
+      "id": "q_adv_084",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a rhombus whose diagonals are 12 cm and 16 cm.",
+      "questionHi": "उस समचतुर्भुज (Rhombus) का क्षेत्रफल ज्ञात कीजिए जिसके विकर्ण 12 सेमी और 16 सेमी हैं।",
+      "optionsEn": [
+        "96 cm²",
+        "192 cm²",
+        "80 cm²",
+        "48 cm²"
+      ],
+      "optionsHi": [
+        "96 वर्ग सेमी",
+        "192 वर्ग सेमी",
+        "80 वर्ग सेमी",
+        "48 वर्ग सेमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Rhombus Area = ½ × d1 × d2 = ½ × 12 × 16 = 96 cm²! (Side = √(6²+8²) = 10 cm)."
+    },
+    {
+      "id": "q_adv_085",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "The diagonal of a square is 10√2 cm. Find its area.",
+      "questionHi": "एक वर्ग का विकर्ण 10√2 सेमी है। इसका क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "200 cm²",
+        "100 cm²",
+        "50 cm²",
+        "141 cm²"
+      ],
+      "optionsHi": [
+        "200 वर्ग सेमी",
+        "100 वर्ग सेमी",
+        "50 वर्ग सेमी",
+        "141 वर्ग सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Diagonal = a√2 = 10√2 -> Side a = 10 -> Area = 10² = 100 cm² (or d²/2 = 200/2 = 100)!"
+    },
+    {
+      "id": "q_adv_086",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a trapezium whose parallel sides are 10 cm and 14 cm, and height is 8 cm.",
+      "questionHi": "एक समलंब चतुर्भुज (Trapezium) की समानांतर भुजाएँ 10 सेमी और 14 सेमी तथा ऊंचाई 8 सेमी है। इसका क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "80 cm²",
+        "112 cm²",
+        "192 cm²",
+        "96 cm²"
+      ],
+      "optionsHi": [
+        "80 वर्ग सेमी",
+        "112 वर्ग सेमी",
+        "192 वर्ग सेमी",
+        "96 वर्ग सेमी"
+      ],
+      "correctIndex": 3,
+      "trick": "Trapezium Area = ½ × (a + b) × h = ½ × 24 × 8 = 96 cm²!"
+    },
+    {
+      "id": "q_adv_087",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A wire in the form of a circle of radius 14 cm is bent into a square. Find the side of the square.",
+      "questionHi": "14 सेमी त्रिज्या के वृत्त के आकार के तार को मोड़कर एक वर्ग बनाया गया। वर्ग की भुजा ज्ञात कीजिए।",
+      "optionsEn": [
+        "11 cm",
+        "28 cm",
+        "22 cm",
+        "44 cm"
+      ],
+      "optionsHi": [
+        "11 सेमी",
+        "28 सेमी",
+        "22 सेमी",
+        "44 सेमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Perimeter stays same! 2πr = 2×(22/7)×14 = 88 cm -> Square side = 88 / 4 = 22 cm!"
+    },
+    {
+      "id": "q_adv_088",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a triangle with sides 13 cm, 14 cm, and 15 cm.",
+      "questionHi": "13 सेमी, 14 सेमी और 15 सेमी भुजाओं वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "72 cm²",
+        "108 cm²",
+        "84 cm²",
+        "96 cm²"
+      ],
+      "optionsHi": [
+        "72 वर्ग सेमी",
+        "108 वर्ग सेमी",
+        "84 वर्ग सेमी",
+        "96 वर्ग सेमी"
+      ],
+      "correctIndex": 2,
+      "trick": "SSC Standard Triangle (13, 14, 15): s = 21 -> √(21×8×7×6) = 84 cm² (memorize directly!)"
+    },
+    {
+      "id": "q_adv_089",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Total Surface Area (TSA) and Volume of a cube of side 5 cm.",
+      "questionHi": "5 सेमी भुजा वाले घन (Cube) का कुल पृष्ठीय क्षेत्रफल (TSA) और आयतन क्रमशः क्या हैं?",
+      "optionsEn": [
+        "100 cm² & 125 cm³",
+        "125 cm² & 150 cm³",
+        "150 cm² & 125 cm³",
+        "150 cm² & 250 cm³"
+      ],
+      "optionsHi": [
+        "100 वर्ग सेमी और 125 घन सेमी",
+        "125 वर्ग सेमी और 150 घन सेमी",
+        "150 वर्ग सेमी और 125 घन सेमी",
+        "150 वर्ग सेमी और 250 घन सेमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Cube: TSA = 6a² = 150; Volume = a³ = 125; Longest Diagonal = a√3 = 5√3!"
+    },
+    {
+      "id": "q_adv_090",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "What is the length of the longest rod that can be placed in a room of dimensions 12 m × 9 m × 8 m?",
+      "questionHi": "12 मी × 9 मी × 8 मी के कमरे में रखी जा सकने वाली सबसे लंबी छड़ की लंबाई क्या है?",
+      "optionsEn": [
+        "15 m",
+        "19 m",
+        "21 m",
+        "17 m"
+      ],
+      "optionsHi": [
+        "15 मी",
+        "19 मी",
+        "21 मी",
+        "17 मी"
+      ],
+      "correctIndex": 3,
+      "trick": "Cuboid Diagonal = √(l²+b²+h²) = √(144+81+64) = √289 = 17 m!"
+    },
+    {
+      "id": "q_adv_091",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Volume of a right circular cylinder with radius 7 cm and height 10 cm.",
+      "questionHi": "7 सेमी त्रिज्या और 10 सेमी ऊंचाई वाले बेलन (Cylinder) का आयतन ज्ञात कीजिए।",
+      "optionsEn": [
+        "440 cm³",
+        "1,540 cm³",
+        "770 cm³",
+        "3,080 cm³"
+      ],
+      "optionsHi": [
+        "440 घन सेमी",
+        "1,540 घन सेमी",
+        "770 घन सेमी",
+        "3,080 घन सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Volume = πr²h = 154 × 10 = 1,540 cm³; CSA = 2πrh = 440 cm²!"
+    },
+    {
+      "id": "q_adv_092",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Curved Surface Area (CSA) of a cone of radius 7 cm and height 24 cm.",
+      "questionHi": "7 सेमी त्रिज्या और 24 सेमी ऊंचाई वाले शंकु (Cone) का वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए।",
+      "optionsEn": [
+        "550 cm²",
+        "704 cm²",
+        "528 cm²",
+        "1,232 cm²"
+      ],
+      "optionsHi": [
+        "550 वर्ग सेमी",
+        "704 वर्ग सेमी",
+        "528 वर्ग सेमी",
+        "1,232 वर्ग सेमी"
+      ],
+      "correctIndex": 0,
+      "trick": "7-24-25 Triplet => Slant height l = 25 cm -> CSA = πrl = (22/7)×7×25 = 550 cm²!"
+    },
+    {
+      "id": "q_adv_093",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "If a cylinder and a cone have the same base radius and same height, what is the ratio of their volumes?",
+      "questionHi": "यदि एक बेलन और एक शंकु की आधार त्रिज्या और ऊंचाई समान है, तो उनके आयतनों का अनुपात क्या होगा?",
+      "optionsEn": [
+        "2 : 1",
+        "3 : 2",
+        "3 : 1",
+        "4 : 1"
+      ],
+      "optionsHi": [
+        "2 : 1",
+        "3 : 2",
+        "3 : 1",
+        "4 : 1"
+      ],
+      "correctIndex": 2,
+      "trick": "Cylinder = πr²h, Cone = (1/3)πr²h -> Ratio = 3 : 1!"
+    },
+    {
+      "id": "q_adv_094",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Surface Area of a sphere of radius 7 cm.",
+      "questionHi": "7 सेमी त्रिज्या वाले गोले (Sphere) का पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "1,232 cm²",
+        "308 cm²",
+        "154 cm²",
+        "616 cm²"
+      ],
+      "optionsHi": [
+        "1,232 वर्ग सेमी",
+        "308 वर्ग सेमी",
+        "154 वर्ग सेमी",
+        "616 वर्ग सेमी"
+      ],
+      "correctIndex": 3,
+      "trick": "Sphere Surface Area = 4πr² = 4 × 154 = 616 cm²!"
+    },
+    {
+      "id": "q_adv_095",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "What is the Total Surface Area (TSA) of a solid hemisphere of radius r?",
+      "questionHi": "r त्रिज्या वाले ठोस अर्धगोले (Solid Hemisphere) का कुल पृष्ठीय क्षेत्रफल क्या होता है?",
+      "optionsEn": [
+        "4πr²",
+        "2πr²",
+        "πr²",
+        "3πr²"
+      ],
+      "optionsHi": [
+        "4πr²",
+        "2πr²",
+        "πr²",
+        "3πr²"
+      ],
+      "correctIndex": 3,
+      "trick": "Hemisphere: CSA = 2πr², TSA = 3πr² (adds flat circular top πr²), Volume = (2/3)πr³!"
+    },
+    {
+      "id": "q_adv_096",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "If the radius of a sphere is doubled, its volume becomes how many times?",
+      "questionHi": "यदि किसी गोले की त्रिज्या दोगुनी कर दी जाए, तो उसका आयतन कितने गुना हो जाएगा?",
+      "optionsEn": [
+        "6 times",
+        "8 times",
+        "2 times",
+        "4 times"
+      ],
+      "optionsHi": [
+        "6 गुना",
+        "8 गुना",
+        "2 गुना",
+        "4 गुना"
+      ],
+      "correctIndex": 1,
+      "trick": "Volume ∝ r³ -> 2³ = 8 times! Surface Area ∝ r² -> 2² = 4 times!"
+    },
+    {
+      "id": "q_adv_097",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "How many small cubes of side 2 cm can be cut from a large cube of side 8 cm?",
+      "questionHi": "8 सेमी भुजा वाले बड़े घन से 2 सेमी भुजा वाले कितने छोटे घन काटे जा सकते हैं?",
+      "optionsEn": [
+        "64",
+        "16",
+        "32",
+        "128"
+      ],
+      "optionsHi": [
+        "64",
+        "16",
+        "32",
+        "128"
+      ],
+      "correctIndex": 0,
+      "trick": "Number of cubes = (8 / 2)³ = 4³ = 64!"
+    },
+    {
+      "id": "q_adv_098",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "A metallic sphere of radius 6 cm is melted and recast into small spheres of radius 2 cm. How many small spheres are formed?",
+      "questionHi": "6 सेमी त्रिज्या के धातु के गोले को पिघलाकर 2 सेमी त्रिज्या के छोटे गोले बनाए जाते हैं। कितने छोटे गोले बनेंगे?",
+      "optionsEn": [
+        "27",
+        "18",
+        "36",
+        "9"
+      ],
+      "optionsHi": [
+        "27",
+        "18",
+        "36",
+        "9"
+      ],
+      "correctIndex": 0,
+      "trick": "Melting preserves Volume -> N = (R / r)³ = (6 / 2)³ = 3³ = 27!"
+    },
+    {
+      "id": "q_adv_099",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "What is the Volume of a right prism with base area 40 cm² and height 12 cm?",
+      "questionHi": "40 वर्ग सेमी आधार क्षेत्रफल और 12 सेमी ऊंचाई वाले प्रिज्म का आयतन क्या है?",
+      "optionsEn": [
+        "480 cm³",
+        "240 cm³",
+        "160 cm³",
+        "360 cm³"
+      ],
+      "optionsHi": [
+        "480 घन सेमी",
+        "240 घन सेमी",
+        "160 घन सेमी",
+        "360 घन सेमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Prism Volume = Base Area × Height = 40 × 12 = 480 cm³! (Pyramid = 1/3 × Base Area × Height)."
+    },
+    {
+      "id": "q_adv_100",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a sector of a circle of radius 14 cm with a central angle of 90°.",
+      "questionHi": "14 सेमी त्रिज्या और 90° केंद्रीय कोण वाले वृत्त के त्रिज्यखंड (Sector) का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "77 cm²",
+        "154 cm²",
+        "308 cm²",
+        "616 cm²"
+      ],
+      "optionsHi": [
+        "77 वर्ग सेमी",
+        "154 वर्ग सेमी",
+        "308 वर्ग सेमी",
+        "616 वर्ग सेमी"
+      ],
+      "correctIndex": 1,
+      "trick": "90° = 1/4 of circle -> Area = (1/4) × 616 = 154 cm²!"
+    }
+  ]
+}
