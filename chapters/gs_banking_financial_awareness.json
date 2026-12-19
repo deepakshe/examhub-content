@@ -1,0 +1,2109 @@
+{
+  "id": "gs_banking_financial_awareness",
+  "section": "gs",
+  "subject": "Banking & Finance (GS)",
+  "title": "Complete Banking & Financial Awareness: RBI, Digital Pay, Schemes & Markets (100 PYQs)",
+  "subtitle": "IBPS Clerk/PO Mains, RRB Mains, SBI & RBI Guaranteed Bank • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "gs_bank_001",
+      "ruleId": 0,
+      "topic": "Banking History",
+      "questionEn": "Which was the first bank established in India in 1770?",
+      "questionHi": "1770 में भारत में स्थापित पहला बैंक कौन-सा था?",
+      "optionsEn": [
+        "Bank of Hindustan",
+        "Allahabad Bank",
+        "State Bank of India",
+        "Punjab National Bank"
+      ],
+      "optionsHi": [
+        "बैंक ऑफ हिंदुस्तान",
+        "इलाहाबाद बैंक",
+        "भारतीय स्टेट बैंक",
+        "पंजाब नेशनल बैंक"
+      ],
+      "correctIndex": 0,
+      "trick": "Bank of Hindustan (1770, Calcutta) = 1st bank in India; 1st Indian-managed = Oudh Commercial Bank (1881); 1st purely Indian capital = PNB (1894)."
+    },
+    {
+      "id": "gs_bank_002",
+      "ruleId": 0,
+      "topic": "Banking History",
+      "questionEn": "Imperial Bank of India (formed in 1921) was nationalized on 1 July 1955 and renamed as?",
+      "questionHi": "इंपीरियल बैंक ऑफ इंडिया (1921) का 1 जुलाई 1955 को राष्ट्रीयकरण कर क्या नाम रखा गया?",
+      "optionsEn": [
+        "Bank of Baroda",
+        "Central Bank of India",
+        "State Bank of India (SBI)",
+        "Reserve Bank of India"
+      ],
+      "optionsHi": [
+        "बैंक ऑफ बड़ौदा",
+        "सेंट्रल बैंक ऑफ इंडिया",
+        "भारतीय स्टेट बैंक (SBI)",
+        "भारतीय रिज़र्व बैंक"
+      ],
+      "correctIndex": 2,
+      "trick": "3 Presidency Banks (Bengal+Bombay+Madras) -> Imperial Bank (1921) -> SBI (1 July 1955, A.D. Gorwala Committee)."
+    },
+    {
+      "id": "gs_bank_003",
+      "ruleId": 0,
+      "topic": "Banking History",
+      "questionEn": "How many major private banks were nationalized in the first phase on 19 July 1969?",
+      "questionHi": "19 जुलाई 1969 को पहले चरण में कितने प्रमुख निजी बैंकों का राष्ट्रीयकरण किया गया था?",
+      "optionsEn": [
+        "10",
+        "14",
+        "20",
+        "6"
+      ],
+      "optionsHi": [
+        "10",
+        "14",
+        "20",
+        "6"
+      ],
+      "correctIndex": 1,
+      "trick": "19 July 1969 = 14 banks (deposits >= ₹50 Cr); 15 April 1980 = 6 banks (deposits >= ₹200 Cr). Currently 12 Public Sector Banks."
+    },
+    {
+      "id": "gs_bank_004",
+      "ruleId": 0,
+      "topic": "Banking History",
+      "questionEn": "Which was the first Regional Rural Bank (RRB) established in India on 2 October 1975?",
+      "questionHi": "2 अक्टूबर 1975 को भारत में स्थापित पहला क्षेत्रीय ग्रामीण बैंक (RRB) कौन-सा था?",
+      "optionsEn": [
+        "Aryavart Bank",
+        "Baroda UP Bank",
+        "Prathama Bank",
+        "Sarva Haryana Gramin Bank"
+      ],
+      "optionsHi": [
+        "आर्यावर्त बैंक",
+        "बड़ौदा यूपी बैंक",
+        "प्रथमा बैंक",
+        "सर्व हरियाणा ग्रामीण बैंक"
+      ],
+      "correctIndex": 2,
+      "trick": "Prathama Bank (Moradabad, UP; sponsored by Syndicate Bank); Narasimham Working Group; Shareholding: Centre 50% : State 15% : Sponsor Bank 35%!"
+    },
+    {
+      "id": "gs_bank_005",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "NABARD was established on 12 July 1982 on the recommendation of which committee?",
+      "questionHi": "नाबार्ड (NABARD) की स्थापना 12 जुलाई 1982 को किस समिति की सिफारिश पर हुई थी?",
+      "optionsEn": [
+        "Narasimham Committee",
+        "B. Sivaraman Committee (CRAFICARD)",
+        "Hilton Young Committee",
+        "Nachiket Mor Committee"
+      ],
+      "optionsHi": [
+        "नरसिम्हम समिति",
+        "बी. शिवरामन समिति (CRAFICARD)",
+        "हिल्टन यंग समिति",
+        "नचिकेत मोर समिति"
+      ],
+      "correctIndex": 1,
+      "trick": "NABARD = National Bank for Agriculture and Rural Development (HQ: Mumbai; 100% Govt of India owned)."
+    },
+    {
+      "id": "gs_bank_006",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Where is the headquarters of SIDBI (Small Industries Development Bank of India, est. 1990)?",
+      "questionHi": "भारतीय लघु उद्योग विकास बैंक (SIDBI, स्थापना 1990) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Lucknow",
+        "Mumbai",
+        "Bengaluru",
+        "New Delhi"
+      ],
+      "optionsHi": [
+        "लखनऊ",
+        "मुंबई",
+        "बेंगलुरु",
+        "नई दिल्ली"
+      ],
+      "correctIndex": 0,
+      "trick": "SIDBI = Lucknow (Classic IBPS Trap — almost all other banks are in Mumbai, SIDBI is in Lucknow!)."
+    },
+    {
+      "id": "gs_bank_007",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "SEBI (Securities and Exchange Board of India) got statutory status in 1992 under which Act?",
+      "questionHi": "SEBI को 1992 में किस अधिनियम के तहत वैधानिक दर्जा प्राप्त हुआ?",
+      "optionsEn": [
+        "RBI Act, 1934",
+        "Companies Act, 1956",
+        "SEBI Act, 1992",
+        "Banking Regulation Act, 1949"
+      ],
+      "optionsHi": [
+        "RBI अधिनियम, 1934",
+        "कंपनी अधिनियम, 1956",
+        "SEBI अधिनियम, 1992",
+        "बैंकिंग विनियमन अधिनियम, 1949"
+      ],
+      "correctIndex": 2,
+      "trick": "SEBI founded 1988, statutory status 1992 (HQ: Mumbai); regulates India's Capital/Stock Market."
+    },
+    {
+      "id": "gs_bank_008",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Where is the headquarters of IRDAI (Insurance Regulatory and Development Authority of India)?",
+      "questionHi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New Delhi",
+        "Hyderabad",
+        "Chennai",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "नई दिल्ली",
+        "हैदराबाद",
+        "चेन्नई",
+        "मुंबई"
+      ],
+      "correctIndex": 1,
+      "trick": "IRDAI (Est. 1999, Malhotra Committee) HQ = Hyderabad; PFRDA (Pension regulator) HQ = New Delhi."
+    },
+    {
+      "id": "gs_bank_009",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "What is the maximum deposit insurance cover per depositor per bank provided by DICGC?",
+      "questionHi": "DICGC द्वारा प्रति जमाकर्ता प्रति बैंक प्रदान किया जाने वाला अधिकतम जमा बीमा कवर कितना है?",
+      "optionsEn": [
+        "₹5 Lakh",
+        "₹2 Lakh",
+        "₹10 Lakh",
+        "₹1 Lakh"
+      ],
+      "optionsHi": [
+        "₹5 लाख",
+        "₹2 लाख",
+        "₹10 लाख",
+        "₹1 लाख"
+      ],
+      "correctIndex": 0,
+      "trick": "DICGC (wholly owned subsidiary of RBI, HQ: Mumbai) insures principal + interest up to ₹5 Lakh."
+    },
+    {
+      "id": "gs_bank_010",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Which committee recommended the creation of Payments Banks and Small Finance Banks in India?",
+      "questionHi": "भारत में पेमेंट्स बैंक और स्मॉल फाइनेंस बैंक बनाने की सिफारिश किस समिति ने की थी?",
+      "optionsEn": [
+        "Usha Thorat Committee",
+        "Nachiket Mor Committee",
+        "Raghuram Rajan Committee",
+        "Urjit Patel Committee"
+      ],
+      "optionsHi": [
+        "उषा थोराट समिति",
+        "नचिकेत मोर समिति",
+        "रघुराम राजन समिति",
+        "उर्जित पटेल समिति"
+      ],
+      "correctIndex": 1,
+      "trick": "Nachiket Mor Committee (2014) -> Payments Banks (Airtel PB was 1st; max deposit ₹2 Lakh; CANNOT issue loans/credit cards!)."
+    },
+    {
+      "id": "gs_bank_011",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "What is the maximum end-of-day balance allowed per customer in a Payments Bank account?",
+      "questionHi": "पेमेंट्स बैंक खाते में प्रति ग्राहक अधिकतम डे-एंड बैलेंस कितना अनुमत है?",
+      "optionsEn": [
+        "₹2 Lakh",
+        "₹5 Lakh",
+        "₹50,000",
+        "₹1 Lakh"
+      ],
+      "optionsHi": [
+        "₹2 लाख",
+        "₹5 लाख",
+        "₹50,000",
+        "₹1 लाख"
+      ],
+      "correctIndex": 0,
+      "trick": "RBI hiked Payments Bank deposit limit from ₹1 Lakh to ₹2 Lakh (cannot lend or issue credit cards)."
+    },
+    {
+      "id": "gs_bank_012",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Under which Schedule of the RBI Act, 1934 are Scheduled Commercial Banks listed?",
+      "questionHi": "अनुसूचित वाणिज्यिक बैंक (Scheduled Commercial Banks) RBI अधिनियम 1934 की किस अनुसूची में सूचीबद्ध हैं?",
+      "optionsEn": [
+        "Second Schedule",
+        "Third Schedule",
+        "First Schedule",
+        "Fourth Schedule"
+      ],
+      "optionsHi": [
+        "द्वितीय अनुसूची",
+        "तृतीय अनुसूची",
+        "प्रथम अनुसूची",
+        "चतुर्थ अनुसूची"
+      ],
+      "correctIndex": 0,
+      "trick": "2nd Schedule of RBI Act, 1934."
+    },
+    {
+      "id": "gs_bank_013",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Which Act empowers the RBI to regulate and license commercial banks in India?",
+      "questionHi": "कौन-सा अधिनियम RBI को भारत में वाणिज्यिक बैंकों को विनियमित और लाइसेंस देने का अधिकार देता है?",
+      "optionsEn": [
+        "NI Act, 1881",
+        "FEMA, 1999",
+        "Banking Regulation Act, 1949",
+        "SARFAESI Act, 2002"
+      ],
+      "optionsHi": [
+        "परक्राम्य लिखत अधिनियम, 1881",
+        "फेमा, 1999",
+        "बैंकिंग विनियमन अधिनियम, 1949",
+        "सरफेसी अधिनियम, 2002"
+      ],
+      "correctIndex": 2,
+      "trick": "Banking Regulation Act, 1949 (Section 22 = Bank Licensing)."
+    },
+    {
+      "id": "gs_bank_014",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Where is the headquarters of EXIM Bank (Export-Import Bank of India, est. 1982)?",
+      "questionHi": "एक्सिम बैंक (भारतीय निर्यात-आयात बैंक, स्थापना 1982) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai",
+        "Chennai",
+        "New Delhi",
+        "Kolkata"
+      ],
+      "optionsHi": [
+        "मुंबई",
+        "चेन्नई",
+        "नई दिल्ली",
+        "कोलकाता"
+      ],
+      "correctIndex": 0,
+      "trick": "EXIM Bank (1982) = Mumbai; NHB (National Housing Bank, 1988) = New Delhi."
+    },
+    {
+      "id": "gs_bank_015",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "How many members are there in the Monetary Policy Committee (MPC) of RBI?",
+      "questionHi": "RBI की मौद्रिक नीति समिति (MPC) में कितने सदस्य होते हैं?",
+      "optionsEn": [
+        "8",
+        "10",
+        "4",
+        "6"
+      ],
+      "optionsHi": [
+        "8",
+        "10",
+        "4",
+        "6"
+      ],
+      "correctIndex": 3,
+      "trick": "6 members (3 from RBI + 3 Govt-appointed); Chaired by RBI Governor (has casting vote); meets bi-monthly."
+    },
+    {
+      "id": "gs_bank_016",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "What is India's official CPI inflation target band set under the Monetary Policy Framework?",
+      "questionHi": "मौद्रिक नीति ढांचे के तहत भारत का आधिकारिक CPI मुद्रास्फीति लक्ष्य बैंड क्या है?",
+      "optionsEn": [
+        "5% ± 2%",
+        "2% ± 1%",
+        "4% ± 2% (2% to 6%)",
+        "6% ± 2%"
+      ],
+      "optionsHi": [
+        "5% ± 2%",
+        "2% ± 1%",
+        "4% ± 2% (2% से 6%)",
+        "6% ± 2%"
+      ],
+      "correctIndex": 2,
+      "trick": "Target = 4% with tolerance band of ±2% (i.e. 2% to 6%)."
+    },
+    {
+      "id": "gs_bank_017",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Who issues the ₹1 currency note in India and whose signature does it carry?",
+      "questionHi": "भारत में ₹1 का करेंसी नोट कौन जारी करता है और इस पर किसके हस्ताक्षर होते हैं?",
+      "optionsEn": [
+        "RBI; RBI Governor",
+        "RBI; Finance Minister",
+        "SBI; Chairman",
+        "Ministry of Finance; Finance Secretary"
+      ],
+      "optionsHi": [
+        "RBI; आरबीआई गवर्नर",
+        "RBI; वित्त मंत्री",
+        "SBI; अध्यक्ष",
+        "वित्त मंत्रालय; वित्त सचिव"
+      ],
+      "correctIndex": 3,
+      "trick": "₹1 note & all coins = Ministry of Finance (signed by Finance Secretary); ₹2 to ₹2000 notes = RBI (signed by RBI Governor)."
+    },
+    {
+      "id": "gs_bank_018",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "How many languages appear on the language panel on the reverse of an Indian currency note?",
+      "questionHi": "भारतीय करेंसी नोट के पिछले हिस्से पर भाषा पैनल में कितनी भाषाएँ छपी होती हैं?",
+      "optionsEn": [
+        "14",
+        "15",
+        "22",
+        "17"
+      ],
+      "optionsHi": [
+        "14",
+        "15",
+        "22",
+        "17"
+      ],
+      "correctIndex": 1,
+      "trick": "15 languages in the panel + Hindi & English on front = 17 total languages!"
+    },
+    {
+      "id": "gs_bank_019",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Which four places in India have Currency Note Printing Presses?",
+      "questionHi": "भारत में किन चार स्थानों पर करेंसी नोट प्रिंटिंग प्रेस स्थित हैं?",
+      "optionsEn": [
+        "Nashik, Noida, Hyderabad, Salboni",
+        "Delhi, Mumbai, Pune, Chennai",
+        "Mumbai, Kolkata, Hyderabad, Noida",
+        "Nashik, Dewas, Mysuru, Salboni"
+      ],
+      "optionsHi": [
+        "नासिक, नोएडा, हैदराबाद, सालबोनी",
+        "दिल्ली, मुंबई, पुणे, चेन्नई",
+        "मुंबई, कोलकाता, हैदराबाद, नोएडा",
+        "नासिक, देवास, मैसूरु, सालबोनी"
+      ],
+      "correctIndex": 3,
+      "trick": "Notes (4): Nashik (MH), Dewas (MP) [SPMCIL] & Mysuru (KA), Salboni (WB) [BRBNMPL]. Coins/Mints (4): Mumbai, Kolkata, Hyderabad, Noida."
+    },
+    {
+      "id": "gs_bank_020",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Which entity operates India's retail digital payment systems like UPI, RuPay, IMPS, and FASTag?",
+      "questionHi": "भारत की खुदरा डिजिटल भुगतान प्रणालियों जैसे UPI, RuPay, IMPS और FASTag का संचालन कौन-सी संस्था करती है?",
+      "optionsEn": [
+        "NPCI",
+        "RBI",
+        "NITI Aayog",
+        "SEBI"
+      ],
+      "optionsHi": [
+        "NPCI",
+        "RBI",
+        "नीति आयोग",
+        "SEBI"
+      ],
+      "correctIndex": 0,
+      "trick": "NPCI = National Payments Corporation of India (Est. 2008, HQ: Mumbai; Section 8 not-for-profit company)."
+    },
+    {
+      "id": "gs_bank_021",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "What is the minimum paid-up equity capital required to set up a Universal Bank in India?",
+      "questionHi": "भारत में एक यूनिवर्सल बैंक स्थापित करने के लिए न्यूनतम प्रदत्त इक्विटी पूंजी कितनी आवश्यक है?",
+      "optionsEn": [
+        "₹1,000 Crore",
+        "₹100 Crore",
+        "₹200 Crore",
+        "₹500 Crore"
+      ],
+      "optionsHi": [
+        "₹1,000 करोड़",
+        "₹100 करोड़",
+        "₹200 करोड़",
+        "₹500 करोड़"
+      ],
+      "correctIndex": 3,
+      "trick": "Universal Bank = ₹500 Cr (raised to ₹1,000 Cr under newer guidelines for some conversions, standard on-tap licensing = ₹500 Cr); SFB = ₹200 Cr; Payments Bank = ₹100 Cr."
+    },
+    {
+      "id": "gs_bank_022",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Which RBI portal helps citizens search and claim unclaimed bank deposits across multiple banks?",
+      "questionHi": "कौन-सा RBI पोर्टल नागरिकों को कई बैंकों में लावारिस (unclaimed) जमा राशि खोजने और दावा करने में मदद करता है?",
+      "optionsEn": [
+        "UTKARSH",
+        "DAKSH",
+        "PRAVAAH",
+        "UDGAM"
+      ],
+      "optionsHi": [
+        "उत्कर्ष (UTKARSH)",
+        "दक्ष (DAKSH)",
+        "प्रवाह (PRAVAAH)",
+        "उद्गम (UDGAM)"
+      ],
+      "correctIndex": 3,
+      "trick": "UDGAM = Unclaimed Deposits – Gateway to Access inforMation; PRAVAAH = regulatory approvals; DAKSH = supervisory monitoring."
+    },
+    {
+      "id": "gs_bank_023",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "After how many years of inactivity is a bank account balance transferred to RBI's DEA Fund?",
+      "questionHi": "कितने वर्षों की निष्क्रियता के बाद बैंक खाते की शेष राशि RBI के DEA फंड में स्थानांतरित की जाती है?",
+      "optionsEn": [
+        "15 years",
+        "2 years",
+        "10 years",
+        "5 years"
+      ],
+      "optionsHi": [
+        "15 वर्ष",
+        "2 वर्ष",
+        "10 वर्ष",
+        "5 वर्ष"
+      ],
+      "correctIndex": 2,
+      "trick": "2 years no customer transaction = Inoperative/Dormant account; 10 years = Transferred to DEA (Depositor Education and Awareness) Fund."
+    },
+    {
+      "id": "gs_bank_024",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Under the Integrated Ombudsman Scheme (RB-IOS 2021), what is the maximum compensation for mental agony/harassment?",
+      "questionHi": "एकीकृत लोकपाल योजना (RB-IOS 2021) के तहत मानसिक पीड़ा/उत्पीड़न के लिए अधिकतम मुआवजा कितना है?",
+      "optionsEn": [
+        "₹1 Lakh",
+        "₹50,000",
+        "₹20 Lakh",
+        "₹5 Lakh"
+      ],
+      "optionsHi": [
+        "₹1 लाख",
+        "₹50,000",
+        "₹20 लाख",
+        "₹5 लाख"
+      ],
+      "correctIndex": 0,
+      "trick": "Max award for financial loss = ₹20 Lakh + up to ₹1 Lakh for mental agony/harassment/time loss."
+    },
+    {
+      "id": "gs_bank_025",
+      "ruleId": 0,
+      "topic": "Regulators",
+      "questionEn": "Which public sector bank is designated as a Domestic Systemically Important Bank (D-SIB) alongside HDFC Bank and ICICI Bank?",
+      "questionHi": "HDFC बैंक और ICICI बैंक के साथ किस सार्वजनिक क्षेत्र के बैंक को डोमेस्टिक सिस्टमिकली इम्पोर्टेन्ट बैंक (D-SIB) नामित किया गया है?",
+      "optionsEn": [
+        "Canara Bank",
+        "State Bank of India (SBI)",
+        "Bank of Baroda",
+        "Punjab National Bank"
+      ],
+      "optionsHi": [
+        "केनरा बैंक",
+        "भारतीय स्टेट बैंक (SBI)",
+        "बैंक ऑफ बड़ौदा",
+        "पंजाब नेशनल बैंक"
+      ],
+      "correctIndex": 1,
+      "trick": "Only 3 D-SIBs ('Too Big to Fail') in India: SBI, HDFC Bank, ICICI Bank."
+    },
+    {
+      "id": "gs_bank_026",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the minimum and maximum transaction limit for RTGS (Real Time Gross Settlement)?",
+      "questionHi": "RTGS (रियल टाइम ग्रॉस सेटलमेंट) के लिए न्यूनतम और अधिकतम लेनदेन सीमा क्या है?",
+      "optionsEn": [
+        "₹1 Lakh; ₹10 Lakh",
+        "₹1; ₹5 Lakh",
+        "₹2 Lakh; No upper limit",
+        "₹5 Lakh; ₹50 Lakh"
+      ],
+      "optionsHi": [
+        "₹1 लाख; ₹10 लाख",
+        "₹1; ₹5 लाख",
+        "₹2 लाख; कोई ऊपरी सीमा नहीं",
+        "₹5 लाख; ₹50 लाख"
+      ],
+      "correctIndex": 2,
+      "trick": "RTGS = Min ₹2 Lakh, No Max limit (24x7x365); NEFT = No Min, No Max (24x7x365, half-hourly batches)."
+    },
+    {
+      "id": "gs_bank_027",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the maximum per-transaction limit for IMPS (Immediate Payment Service)?",
+      "questionHi": "IMPS (तत्काल भुगतान सेवा) के लिए प्रति लेनदेन अधिकतम सीमा क्या है?",
+      "optionsEn": [
+        "₹10 Lakh",
+        "₹5 Lakh",
+        "₹1 Lakh",
+        "₹2 Lakh"
+      ],
+      "optionsHi": [
+        "₹10 लाख",
+        "₹5 लाख",
+        "₹1 लाख",
+        "₹2 लाख"
+      ],
+      "correctIndex": 1,
+      "trick": "IMPS (managed by NPCI) max limit = ₹5 Lakh (24x7 instant)."
+    },
+    {
+      "id": "gs_bank_028",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "How many alphanumeric characters are there in an IFSC (Indian Financial System Code)?",
+      "questionHi": "IFSC (इंडियन फाइनेंशियल सिस्टम कोड) में कितने अल्फान्यूमेरिक अक्षर होते हैं?",
+      "optionsEn": [
+        "11",
+        "9",
+        "12",
+        "16"
+      ],
+      "optionsHi": [
+        "11",
+        "9",
+        "12",
+        "16"
+      ],
+      "correctIndex": 0,
+      "trick": "IFSC = 11 chars (First 4=Bank, 5th=always '0', Last 6=Branch); MICR = 9 digits; SWIFT = 8 or 11 chars; PAN = 10; Aadhaar = 12."
+    },
+    {
+      "id": "gs_bank_029",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "In an 11-character IFSC code, the 5th character is always reserved as?",
+      "questionHi": "11-अक्षरों के IFSC कोड में 5वां अक्षर हमेशा किसके रूप में आरक्षित होता है?",
+      "optionsEn": [
+        "A",
+        "0 (Zero)",
+        "X",
+        "1"
+      ],
+      "optionsHi": [
+        "A",
+        "0 (शून्य)",
+        "X",
+        "1"
+      ],
+      "correctIndex": 1,
+      "trick": "5th character of every IFSC code is ALWAYS '0' (Zero) for future use!"
+    },
+    {
+      "id": "gs_bank_030",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "How many digits are there in a MICR code printed at the bottom of a bank cheque?",
+      "questionHi": "बैंक चेक के नीचे छपे MICR कोड में कितने अंक होते हैं?",
+      "optionsEn": [
+        "12",
+        "9",
+        "6",
+        "11"
+      ],
+      "optionsHi": [
+        "12",
+        "9",
+        "6",
+        "11"
+      ],
+      "correctIndex": 1,
+      "trick": "MICR = 9 digits (First 3=City, Middle 3=Bank, Last 3=Branch)."
+    },
+    {
+      "id": "gs_bank_031",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "How many digits are there in an MMID (Mobile Money Identifier) used in IMPS?",
+      "questionHi": "IMPS में उपयोग किए जाने वाले MMID (मोबाइल मनी आइडेंटिफ़ायर) में कितने अंक होते हैं?",
+      "optionsEn": [
+        "11",
+        "6",
+        "7",
+        "9"
+      ],
+      "optionsHi": [
+        "11",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 2,
+      "trick": "MMID = 7-digit number issued by banks for IMPS mobile transfers."
+    },
+    {
+      "id": "gs_bank_032",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the USSD shortcode used for feature-phone UPI payments (*99# service) without internet?",
+      "questionHi": "इंटरनेट के बिना फीचर फोन से UPI भुगतान के लिए किस USSD शॉर्टकोड का उपयोग किया जाता है?",
+      "optionsEn": [
+        "*199#",
+        "*123#",
+        "*121#",
+        "*99#"
+      ],
+      "optionsHi": [
+        "*199#",
+        "*123#",
+        "*121#",
+        "*99#"
+      ],
+      "correctIndex": 3,
+      "trick": "*99# (NUUP = National Unified USSD Platform by NPCI) works on basic phones without internet."
+    },
+    {
+      "id": "gs_bank_033",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the full form of AePS in Indian rural banking?",
+      "questionHi": "भारतीय ग्रामीण बैंकिंग में AePS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Automatic Electronic Payment Service",
+        "Aadhaar Enabled Payment System",
+        "Account Equity Processing System",
+        "All-India Easy Payment System"
+      ],
+      "optionsHi": [
+        "ऑटोमैटिक इलेक्ट्रॉनिक पेमेंट सर्विस",
+        "आधार सक्षम भुगतान प्रणाली",
+        "अकाउंट इक्विटी प्रोसेसिंग सिस्टम",
+        "ऑल-इंडिया ईज़ी पेमेंट सिस्टम"
+      ],
+      "correctIndex": 1,
+      "trick": "AePS allows cash withdrawal/balance enquiry using Aadhaar number + fingerprint/iris at micro-ATMs."
+    },
+    {
+      "id": "gs_bank_034",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the enhanced UPI transaction limit for tax payments, hospitals, and educational institutions (as hiked by RBI)?",
+      "questionHi": "कर भुगतान, अस्पतालों और शैक्षणिक संस्थानों के लिए RBI द्वारा बढ़ाई गई UPI लेनदेन सीमा कितनी है?",
+      "optionsEn": [
+        "₹1 Lakh",
+        "₹2 Lakh",
+        "₹10 Lakh",
+        "₹5 Lakh"
+      ],
+      "optionsHi": [
+        "₹1 लाख",
+        "₹2 लाख",
+        "₹10 लाख",
+        "₹5 लाख"
+      ],
+      "correctIndex": 3,
+      "trick": "Normal UPI P2P = ₹1 Lakh/day; Tax/Hospitals/Education/IPO = ₹5 Lakh; UPI Lite wallet = ₹5,000 (₹1,000/txn)."
+    },
+    {
+      "id": "gs_bank_035",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What does BBPS stand for in utility bill payments?",
+      "questionHi": "यूटिलिटी बिल भुगतान में BBPS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Bharat Broadband Payment System",
+        "Banking Bill Processing Service",
+        "Basic Bill Payment Service",
+        "Bharat Bill Payment System"
+      ],
+      "optionsHi": [
+        "भारत ब्रॉडबैंड पेमेंट सिस्टम",
+        "बैंकिंग बिल प्रोसेसिंग सर्विस",
+        "बेसिक बिल पेमेंट सर्विस",
+        "भारत बिल भुगतान प्रणाली"
+      ],
+      "correctIndex": 3,
+      "trick": "BBPS (now Bharat Connect) is operated by NPCI Bharat BillPay Ltd (NBBL)."
+    },
+    {
+      "id": "gs_bank_036",
+      "ruleId": 0,
+      "topic": "Cheques & NI Act",
+      "questionEn": "Under which Act are Cheques, Promissory Notes, and Bills of Exchange defined in India?",
+      "questionHi": "भारत में चेक, वचन पत्र (Promissory Notes) और विनिमय बिल किस अधिनियम के तहत परिभाषित हैं?",
+      "optionsEn": [
+        "Indian Contract Act, 1872",
+        "Companies Act, 2013",
+        "RBI Act, 1934",
+        "Negotiable Instruments Act, 1881"
+      ],
+      "optionsHi": [
+        "भारतीय संविदा अधिनियम, 1872",
+        "कंपनी अधिनियम, 2013",
+        "RBI अधिनियम, 1934",
+        "परक्राम्य लिखत अधिनियम, 1881"
+      ],
+      "correctIndex": 3,
+      "trick": "NI Act 1881: Sec 4=Promissory Note, Sec 5=Bill of Exchange, Sec 6=Cheque, Sec 138=Cheque Bounce (dishonour)."
+    },
+    {
+      "id": "gs_bank_037",
+      "ruleId": 0,
+      "topic": "Cheques & NI Act",
+      "questionEn": "What is the validity period of a bank cheque or Demand Draft (DD) in India from its date of issue?",
+      "questionHi": "भारत में जारी होने की तिथि से बैंक चेक या डिमांड ड्राफ्ट (DD) की वैधता अवधि कितनी होती है?",
+      "optionsEn": [
+        "3 months",
+        "6 months",
+        "1 year",
+        "1 month"
+      ],
+      "optionsHi": [
+        "3 महीने",
+        "6 महीने",
+        "1 वर्ष",
+        "1 महीना"
+      ],
+      "correctIndex": 0,
+      "trick": "Validity = 3 months (reduced from 6 months by RBI w.e.f. 1 April 2012). After 3 months it becomes a Stale Cheque."
+    },
+    {
+      "id": "gs_bank_038",
+      "ruleId": 0,
+      "topic": "Cheques & NI Act",
+      "questionEn": "A cheque presented for payment AFTER its 3-month validity period expires is called?",
+      "questionHi": "3 महीने की वैधता अवधि समाप्त होने के बाद भुगतान के लिए प्रस्तुत किए गए चेक को क्या कहा जाता है?",
+      "optionsEn": [
+        "Mutilated Cheque",
+        "Ante-dated Cheque",
+        "Post-dated Cheque",
+        "Stale Cheque"
+      ],
+      "optionsHi": [
+        "म्यूटिलेटेड चेक",
+        "एंटी-डेटेड चेक",
+        "पोस्ट-डेटेड चेक",
+        "स्टेल चेक (Stale Cheque)"
+      ],
+      "correctIndex": 3,
+      "trick": "Stale Cheque = Expired (>3 months old); Post-dated = Future date; Mutilated = Torn in pieces."
+    },
+    {
+      "id": "gs_bank_039",
+      "ruleId": 0,
+      "topic": "Cheques & NI Act",
+      "questionEn": "Drawing two parallel transverse lines across the top-left corner of a cheque is called?",
+      "questionHi": "चेक के ऊपरी-बाएँ कोने पर दो समानांतर तिरछी रेखाएँ खींचने को क्या कहा जाता है?",
+      "optionsEn": [
+        "Truncation",
+        "Crossing of a Cheque",
+        "Endorsement",
+        "Dishonour"
+      ],
+      "optionsHi": [
+        "ट्रंकेशन",
+        "चेक की क्रॉसिंग (Crossing)",
+        "एंडोर्समेंट",
+        "डिसऑनर"
+      ],
+      "correctIndex": 1,
+      "trick": "Crossing ensures payment is credited ONLY to a bank account (never cash over counter)."
+    },
+    {
+      "id": "gs_bank_040",
+      "ruleId": 0,
+      "topic": "Cheques & NI Act",
+      "questionEn": "What does CTS stand for in modern cheque clearing?",
+      "questionHi": "आधुनिक चेक क्लियरिंग में CTS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Clearing Transaction Standard",
+        "Cheque Truncation System",
+        "Central Transfer Service",
+        "Cheque Tracking System"
+      ],
+      "optionsHi": [
+        "क्लियरिंग ट्रांज़ैक्शन स्टैंडर्ड",
+        "चेक ट्रंकेशन सिस्टम",
+        "सेंट्रल ट्रांसफर सर्विस",
+        "चेक ट्रैकिंग सिस्टम"
+      ],
+      "correctIndex": 1,
+      "trick": "CTS stops physical movement of paper cheques and clears them using electronic images."
+    },
+    {
+      "id": "gs_bank_041",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What is the Positive Pay System (PPS) introduced by RBI for high-value cheques?",
+      "questionHi": "उच्च-मूल्य के चेकों के लिए RBI द्वारा शुरू किया गया पॉजिटिव पे सिस्टम (PPS) क्या है?",
+      "optionsEn": [
+        "Cashback on cheque deposits",
+        "Re-confirming key cheque details for cheques of ₹50,000 and above",
+        "Zero penalty on cheque bounce",
+        "Instant loan on cheque"
+      ],
+      "optionsHi": [
+        "चेक जमा पर कैशबैक",
+        "₹50,000 और उससे अधिक के चेकों के प्रमुख विवरणों की पुनः पुष्टि करना",
+        "चेक बाउंस पर शून्य जुर्माना",
+        "चेक पर तत्काल ऋण"
+      ],
+      "correctIndex": 1,
+      "trick": "PPS prevents cheque fraud by re-verifying details for cheques >= ₹50,000 (mandatory >= ₹5 Lakh for CTS)."
+    },
+    {
+      "id": "gs_bank_042",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What does CASA stand for in banking terminology?",
+      "questionHi": "बैंकिंग शब्दावली में CASA का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Central Audit System Account",
+        "Cash And Securities Account",
+        "Credit And Savings Assets",
+        "Current Account Savings Account"
+      ],
+      "optionsHi": [
+        "सेंट्रल ऑडिट सिस्टम अकाउंट",
+        "कैश एंड सिक्योरिटीज अकाउंट",
+        "क्रेडिट एंड सेविंग्स एसेट्स",
+        "करंट अकाउंट सेविंग्स अकाउंट"
+      ],
+      "correctIndex": 3,
+      "trick": "Higher CASA ratio = Lower cost of funds for a bank (since Current pays 0% and Savings pays low interest)."
+    },
+    {
+      "id": "gs_bank_043",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "A loan asset becomes a Non-Performing Asset (NPA) when principal or interest remains overdue for more than?",
+      "questionHi": "कोई ऋण संपत्ति नॉन-परफॉर्मिंग एसेट (NPA) कब बन जाती है जब मूलधन या ब्याज कितने दिनों से अधिक बकाया रहे?",
+      "optionsEn": [
+        "30 days",
+        "180 days",
+        "60 days",
+        "90 days"
+      ],
+      "optionsHi": [
+        "30 दिन",
+        "180 दिन",
+        "60 दिन",
+        "90 दिन"
+      ],
+      "correctIndex": 3,
+      "trick": "Overdue > 90 days = NPA! Categories: Sub-standard (<=12 months), Doubtful (>12 months), Loss Asset."
+    },
+    {
+      "id": "gs_bank_044",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "Which Act enables banks to auction residential or commercial properties of loan defaulters without court intervention?",
+      "questionHi": "कौन-सा अधिनियम बैंकों को अदालत के हस्तक्षेप के बिना ऋण चूककर्ताओं की संपत्ति नीलाम करने का अधिकार देता है?",
+      "optionsEn": [
+        "FEMA, 1999",
+        "PMLA, 2002",
+        "SARFAESI Act, 2002",
+        "IBC, 2016"
+      ],
+      "optionsHi": [
+        "फेमा, 1999",
+        "PMLA, 2002",
+        "सरफेसी अधिनियम, 2002",
+        "IBC, 2016"
+      ],
+      "correctIndex": 2,
+      "trick": "SARFAESI = Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (not applicable to agricultural land!)."
+    },
+    {
+      "id": "gs_bank_045",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What is the Priority Sector Lending (PSL) target for Domestic Scheduled Commercial Banks (as % of ANBC)?",
+      "questionHi": "घरेलू अनुसूचित वाणिज्यिक बैंकों के लिए प्राथमिकता क्षेत्र ऋण (PSL) लक्ष्य (ANBC का %) कितना है?",
+      "optionsEn": [
+        "60%",
+        "75%",
+        "25%",
+        "40%"
+      ],
+      "optionsHi": [
+        "60%",
+        "75%",
+        "25%",
+        "40%"
+      ],
+      "correctIndex": 3,
+      "trick": "Domestic Commercial Banks = 40% (18% Agriculture, 12% Weaker Sections); RRBs & Small Finance Banks = 75%!"
+    },
+    {
+      "id": "gs_bank_046",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What is the Basel III international banking norm primarily concerned with?",
+      "questionHi": "बेसल III (Basel III) अंतर्राष्ट्रीय बैंकिंग मानदंड मुख्य रूप से किससे संबंधित है?",
+      "optionsEn": [
+        "Capital Adequacy, Stress Testing & Liquidity Risk",
+        "Foreign tourism",
+        "Agricultural subsidies",
+        "ATM charges"
+      ],
+      "optionsHi": [
+        "पूंजी पर्याप्तता (Capital Adequacy), स्ट्रेस टेस्टिंग और तरलता जोखिम",
+        "विदेशी पर्यटन",
+        "कृषि सब्सिडी",
+        "ATM शुल्क"
+      ],
+      "correctIndex": 0,
+      "trick": "Basel HQ: Basel, Switzerland (BIS = Bank for International Settlements); India's CRAR min under Basel III = 9% (+2.5% CCB = 11.5%)."
+    },
+    {
+      "id": "gs_bank_047",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What is the full form of KYC in banking?",
+      "questionHi": "बैंकिंग में KYC का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Keep Your Cash",
+        "Know Your Credit",
+        "Know Your Customer",
+        "Key Yield Calculation"
+      ],
+      "optionsHi": [
+        "कीप योर कैश",
+        "नो योर क्रेडिट",
+        "नो योर कस्टमर (अपने ग्राहक को जानें)",
+        "की यील्ड कैलकुलेशन"
+      ],
+      "correctIndex": 2,
+      "trick": "KYC norms help prevent Money Laundering (PMLA, 2002)."
+    },
+    {
+      "id": "gs_bank_048",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "In banking, what is an 'Nostro' account?",
+      "questionHi": "बैंकिंग में 'नोस्ट्रो' (Nostro) खाता क्या होता है?",
+      "optionsEn": [
+        "A joint family account",
+        "A foreign bank's account held in an Indian bank in Rupees",
+        "An Indian bank's account held in a foreign bank in foreign currency",
+        "A zero-balance savings account"
+      ],
+      "optionsHi": [
+        "संयुक्त पारिवारिक खाता",
+        "रुपये में भारतीय बैंक में विदेशी बैंक का खाता",
+        "विदेशी मुद्रा में किसी विदेशी बैंक में भारतीय बैंक का खाता",
+        "जीरो-बैलेंस बचत खाता"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: Nostro = 'Ours with you'; Vostro = 'Yours with us'; Loro = 'Theirs with you'."
+    },
+    {
+      "id": "gs_bank_049",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What is the minimum tenure and maximum tenure of a Fixed Deposit (FD) in Indian banks generally?",
+      "questionHi": "भारतीय बैंकों में फिक्स्ड डिपॉजिट (FD) की सामान्यतः न्यूनतम और अधिकतम अवधि कितनी होती है?",
+      "optionsEn": [
+        "1 year to 15 years",
+        "30 days to 20 years",
+        "7 days to 10 years",
+        "1 month to 5 years"
+      ],
+      "optionsHi": [
+        "1 वर्ष से 15 वर्ष",
+        "30 दिन से 20 वर्ष",
+        "7 दिन से 10 वर्ष",
+        "1 महीना से 5 वर्ष"
+      ],
+      "correctIndex": 2,
+      "trick": "FD tenure = 7 days to 10 years; Recurring Deposit (RD) = 6 months to 10 years."
+    },
+    {
+      "id": "gs_bank_050",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "Which type of bank account is known as a 'Zero-Balance Account' with basic banking facilities?",
+      "questionHi": "बुनियादी बैंकिंग सुविधाओं वाले 'जीरो-बैलेंस अकाउंट' को किस नाम से जाना जाता है?",
+      "optionsEn": [
+        "Current Account",
+        "Demat Account",
+        "NRE Account",
+        "BSBDA"
+      ],
+      "optionsHi": [
+        "करंट अकाउंट",
+        "डीमैट खाता",
+        "NRE खाता",
+        "BSBDA (बेसिक सेविंग्स बैंक डिपॉजिट अकाउंट)"
+      ],
+      "correctIndex": 3,
+      "trick": "BSBDA = Basic Savings Bank Deposit Account (no minimum balance required; max 4 free withdrawals/month)."
+    },
+    {
+      "id": "gs_bank_051",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What does CIBIL stand for in credit scoring?",
+      "questionHi": "क्रेडिट स्कोरिंग में CIBIL का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Credit Information Bureau (India) Limited",
+        "Credit Index Board of India Ltd",
+        "Central Indian Banking Information Ltd",
+        "Commercial Investment Bureau of India Ltd"
+      ],
+      "optionsHi": [
+        "क्रेडिट इन्फॉर्मेशन ब्यूरो (इंडिया) लिमिटेड",
+        "क्रेडिट इंडेक्स बोर्ड ऑफ इंडिया लि.",
+        "सेंट्रल इंडियन बैंकिंग इन्फॉर्मेशन लि.",
+        "कमर्शियल इन्वेस्टमेंट ब्यूरो ऑफ इंडिया लि."
+      ],
+      "correctIndex": 0,
+      "trick": "CIBIL score ranges from 300 to 900 (750+ is considered strong)."
+    },
+    {
+      "id": "gs_bank_052",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "Which collateral is used when a borrower pledges movable goods (like gold or shares) by handing over physical possession to the bank?",
+      "questionHi": "जब उधारकर्ता चल संपत्ति (जैसे सोना या शेयर) का भौतिक कब्ज़ा बैंक को सौंपता है, तो उसे क्या कहते हैं?",
+      "optionsEn": [
+        "Lien",
+        "Pledge",
+        "Mortgage",
+        "Hypothecation"
+      ],
+      "optionsHi": [
+        "लियन (Lien)",
+        "प्लेज (Pledge / गिरवी)",
+        "मॉर्टगेज (Mortgage)",
+        "हाइपोथिकेशन (Hypothecation)"
+      ],
+      "correctIndex": 1,
+      "trick": "Pledge = Movable + possession with bank (Gold loan); Hypothecation = Movable + possession with borrower (Car loan); Mortgage = Immovable (Home loan)."
+    },
+    {
+      "id": "gs_bank_053",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "In a car loan where the vehicle remains with the borrower, which type of charge is created by the bank?",
+      "questionHi": "कार लोन में जहाँ वाहन उधारकर्ता के पास रहता है, बैंक द्वारा किस प्रकार का चार्ज बनाया जाता है?",
+      "optionsEn": [
+        "Hypothecation",
+        "Mortgage",
+        "Assignment",
+        "Pledge"
+      ],
+      "optionsHi": [
+        "हाइपोथिकेशन (Hypothecation)",
+        "मॉर्टगेज",
+        "असाइनमेंट",
+        "प्लेज"
+      ],
+      "correctIndex": 0,
+      "trick": "Car/Vehicle loan = Hypothecation; Home/Land loan = Mortgage."
+    },
+    {
+      "id": "gs_bank_054",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What is a 'White Label ATM' (WLA)?",
+      "questionHi": "'व्हाइट लेबल एटीएम' (WLA) क्या होता है?",
+      "optionsEn": [
+        "ATM owned and operated by a non-bank entity (e.g., Tata Indicash)",
+        "ATM inside a bank branch",
+        "ATM for agricultural loans",
+        "ATM exclusively for women"
+      ],
+      "optionsHi": [
+        "गैर-बैंक संस्था (जैसे टाटा इंडिकैश) द्वारा संचालित ATM",
+        "बैंक शाखा के अंदर ATM",
+        "कृषि ऋण के लिए ATM",
+        "केवल महिलाओं के लिए ATM"
+      ],
+      "correctIndex": 0,
+      "trick": "White Label=Non-bank entity; Brown Label=Hardware by third party, cash/branding by bank; Green Label=Agriculture; Pink Label=Women."
+    },
+    {
+      "id": "gs_bank_055",
+      "ruleId": 0,
+      "topic": "Banking Operations",
+      "questionEn": "What does SWIFT stand for in international money transfers?",
+      "questionHi": "अंतर्राष्ट्रीय मनी ट्रांसफर में SWIFT का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Standard Wire Interbank Fund Transfer",
+        "System for World International Fund Transfer",
+        "Secure Worldwide Instant Financial Transaction",
+        "Society for Worldwide Interbank Financial Telecommunication"
+      ],
+      "optionsHi": [
+        "स्टैंडर्ड वायर इंटरबैंक फंड ट्रांसफर",
+        "सिस्टम फॉर वर्ल्ड इंटरनेशनल फंड ट्रांसफर",
+        "सिक्योर वर्ल्डवाइड इंस्टेंट फाइनेंशियल ट्रांज़ैक्शन",
+        "सोसाइटी फॉर वर्ल्डवाइड इंटरबैंक फाइनेंशियल टेलीकम्युनिकेशन"
+      ],
+      "correctIndex": 3,
+      "trick": "SWIFT HQ = La Hulpe, Belgium; SWIFT code has 8 or 11 characters."
+    },
+    {
+      "id": "gs_bank_056",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched on which date?",
+      "questionHi": "प्रधानमंत्री जन धन योजना (PMJDY) किस तिथि को शुरू की गई थी?",
+      "optionsEn": [
+        "2 October 2014",
+        "1 January 2015",
+        "15 August 2014",
+        "28 August 2014"
+      ],
+      "optionsHi": [
+        "2 अक्टूबर 2014",
+        "1 जनवरी 2015",
+        "15 अगस्त 2014",
+        "28 अगस्त 2014"
+      ],
+      "correctIndex": 3,
+      "trick": "PMJDY (28 Aug 2014): Zero-balance account, ₹10,000 overdraft, RuPay card with ₹2 Lakh accidental insurance."
+    },
+    {
+      "id": "gs_bank_057",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "Under PM MUDRA Yojana (PMMY), what are the loan categories and maximum loan limit (after Union Budget 2024–25 hike)?",
+      "questionHi": "पीएम मुद्रा योजना (PMMY) के तहत ऋण श्रेणियां और अधिकतम ऋण सीमा (बजट 2024-25 के बाद) क्या है?",
+      "optionsEn": [
+        "₹1 Lakh to ₹50 Lakh",
+        "Only up to ₹5 Lakh",
+        "Shishu (50K), Kishore (5L), Tarun (10L), Tarun Plus (20L)",
+        "Only up to ₹10 Lakh"
+      ],
+      "optionsHi": [
+        "₹1 लाख से ₹50 लाख",
+        "केवल ₹5 लाख तक",
+        "शिशु (50 हजार), किशोर (5 लाख), तरुण (10 लाख), तरुण प्लस (20 लाख)",
+        "केवल ₹10 लाख तक"
+      ],
+      "correctIndex": 2,
+      "trick": "MUDRA (Micro Units Development & Refinance Agency, 2015): Tarun Plus extended to ₹20 Lakh for repeat borrowers!"
+    },
+    {
+      "id": "gs_bank_058",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "What is the annual premium for PM Suraksha Bima Yojana (PMSBY) offering ₹2 Lakh accidental cover?",
+      "questionHi": "₹2 लाख का दुर्घटना बीमा कवर देने वाली पीएम सुरक्षा बीमा योजना (PMSBY) का वार्षिक प्रीमियम कितना है?",
+      "optionsEn": [
+        "₹330",
+        "₹436",
+        "₹12",
+        "₹20"
+      ],
+      "optionsHi": [
+        "₹330",
+        "₹436",
+        "₹12",
+        "₹20"
+      ],
+      "correctIndex": 3,
+      "trick": "PMSBY (Age 18–70) = ₹20/year (revised from ₹12); PMJJBY (Life cover ₹2L, Age 18–50) = ₹436/year (revised from ₹330)."
+    },
+    {
+      "id": "gs_bank_059",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "Under Atal Pension Yojana (APY), subscribers aged 18–40 get guaranteed monthly pension after age 60 ranging from?",
+      "questionHi": "अटल पेंशन योजना (APY) के तहत 18–40 आयु वर्ग के ग्राहकों को 60 वर्ष के बाद कितनी गारंटीड मासिक पेंशन मिलती है?",
+      "optionsEn": [
+        "₹2,000 to ₹10,000",
+        "₹1,000 to ₹5,000",
+        "₹500 to ₹2,000",
+        "₹3,000 fixed"
+      ],
+      "optionsHi": [
+        "₹2,000 से ₹10,000",
+        "₹1,000 से ₹5,000",
+        "₹500 से ₹2,000",
+        "₹3,000 निश्चित"
+      ],
+      "correctIndex": 1,
+      "trick": "APY (2015, administered by PFRDA): ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000/month; Income taxpayers excluded from Oct 2022."
+    },
+    {
+      "id": "gs_bank_060",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "Sukanya Samriddhi Yojana (SSY) can be opened for a girl child below what age?",
+      "questionHi": "सुकन्या समृद्धि योजना (SSY) खाता किस आयु से कम की बालिका के लिए खोला जा सकता है?",
+      "optionsEn": [
+        "5 years",
+        "10 years",
+        "18 years",
+        "14 years"
+      ],
+      "optionsHi": [
+        "5 वर्ष",
+        "10 वर्ष",
+        "18 वर्ष",
+        "14 वर्ष"
+      ],
+      "correctIndex": 1,
+      "trick": "SSY (under Beti Bachao Beti Padhao, 2015): Below 10 years; Min deposit ₹250/yr, Max ₹1.5 Lakh/yr; Matures in 21 years."
+    },
+    {
+      "id": "gs_bank_061",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "What is the lock-in period of a Public Provident Fund (PPF) account?",
+      "questionHi": "पब्लिक प्रोविडेंट फंड (PPF) खाते की लॉक-इन अवधि कितनी होती है?",
+      "optionsEn": [
+        "10 years",
+        "15 years",
+        "20 years",
+        "5 years"
+      ],
+      "optionsHi": [
+        "10 वर्ष",
+        "15 वर्ष",
+        "20 वर्ष",
+        "5 वर्ष"
+      ],
+      "correctIndex": 1,
+      "trick": "PPF = 15 years (extendable in 5-yr blocks); Min ₹500, Max ₹1.5 Lakh/year; EEE tax-exempt."
+    },
+    {
+      "id": "gs_bank_062",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "Under PM-KISAN scheme, how much annual income support is transferred to eligible farmer families?",
+      "questionHi": "पीएम-किसान योजना के तहत पात्र किसान परिवारों को कितनी वार्षिक आय सहायता दी जाती है?",
+      "optionsEn": [
+        "₹6,000 (3 installments of ₹2,000)",
+        "₹4,000",
+        "₹10,000",
+        "₹12,000"
+      ],
+      "optionsHi": [
+        "₹6,000 (₹2,000 की 3 किस्तें)",
+        "₹4,000",
+        "₹10,000",
+        "₹12,000"
+      ],
+      "correctIndex": 0,
+      "trick": "PM-KISAN (launched Feb 2019 from Gorakhpur, UP) = ₹6,000/year via DBT."
+    },
+    {
+      "id": "gs_bank_063",
+      "ruleId": 0,
+      "topic": "Financial Inclusion",
+      "questionEn": "Kisan Credit Card (KCC) scheme was introduced in 1998 on the recommendation of which committee?",
+      "questionHi": "किसान क्रेडिट कार्ड (KCC) योजना 1998 में किस समिति की सिफारिश पर शुरू की गई थी?",
+      "optionsEn": [
+        "R.V. Gupta Committee",
+        "Kelkar Committee",
+        "Narasimham Committee",
+        "Malhotra Committee"
+      ],
+      "optionsHi": [
+        "आर.वी. गुप्ता समिति",
+        "केलकर समिति",
+        "नरसिम्हम समिति",
+        "मल्होत्रा समिति"
+      ],
+      "correctIndex": 0,
+      "trick": "KCC (1998, NABARD) = R.V. Gupta Committee."
+    },
+    {
+      "id": "gs_bank_064",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "Money Market deals with short-term funds having a maturity period of up to?",
+      "questionHi": "मुद्रा बाजार (Money Market) अधिकतम कितनी परिपक्वता अवधि वाले अल्पकालिक फंडों से संबंधित है?",
+      "optionsEn": [
+        "5 years",
+        "1 year (364 days)",
+        "180 days",
+        "90 days"
+      ],
+      "optionsHi": [
+        "5 वर्ष",
+        "1 वर्ष (364 दिन)",
+        "180 दिन",
+        "90 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Money Market = Up to 1 year (Regulated by RBI: T-Bills, Call Money, CD, CP); Capital Market = >1 year (Regulated by SEBI: Shares, Bonds)."
+    },
+    {
+      "id": "gs_bank_065",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "Treasury Bills (T-Bills) issued by the Government of India are available in which three tenures?",
+      "questionHi": "भारत सरकार द्वारा जारी ट्रेजरी बिल (T-Bills) किन तीन अवधियों में उपलब्ध होते हैं?",
+      "optionsEn": [
+        "30 days, 60 days, 90 days",
+        "1 year, 3 years, 5 years",
+        "91 days, 182 days, 364 days",
+        "7 days, 14 days, 28 days"
+      ],
+      "optionsHi": [
+        "30 दिन, 60 दिन, 90 दिन",
+        "1 वर्ष, 3 वर्ष, 5 वर्ष",
+        "91 दिन, 182 दिन, 364 दिन",
+        "7 दिन, 14 दिन, 28 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "T-Bills (Zero-coupon, issued at discount) = 91, 182 & 364 days; Min amount ₹25,000. State govts CANNOT issue T-Bills!"
+    },
+    {
+      "id": "gs_bank_066",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What is the minimum investment amount for Commercial Paper (CP) and Certificate of Deposit (CD) in India?",
+      "questionHi": "भारत में कमर्शियल पेपर (CP) और सर्टिफिकेट ऑफ डिपॉजिट (CD) के लिए न्यूनतम निवेश राशि क्या है?",
+      "optionsEn": [
+        "₹25,000",
+        "₹10 Lakh",
+        "₹1 Lakh",
+        "₹5 Lakh"
+      ],
+      "optionsHi": [
+        "₹25,000",
+        "₹10 लाख",
+        "₹1 लाख",
+        "₹5 लाख"
+      ],
+      "correctIndex": 3,
+      "trick": "Both CP (issued by corporates, 7 days–1 yr) and CD (issued by banks, 7 days–1 yr) = Min ₹5 Lakh & multiples of ₹5 Lakh."
+    },
+    {
+      "id": "gs_bank_067",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What is 'Call Money' in the inter-bank money market?",
+      "questionHi": "इंटर-बैंक मनी मार्केट में 'कॉल मनी' (Call Money) क्या है?",
+      "optionsEn": [
+        "Loan for more than 14 days",
+        "Overnight borrowing/lending for 1 day",
+        "Loan for 2 to 14 days",
+        "Personal loan on phone"
+      ],
+      "optionsHi": [
+        "14 दिनों से अधिक का ऋण",
+        "1 दिन (ओवरनाइट) के लिए उधार लेना/देना",
+        "2 से 14 दिनों के लिए ऋण",
+        "फोन पर पर्सनल लोन"
+      ],
+      "correctIndex": 1,
+      "trick": "Call Money = 1 day; Notice Money = 2–14 days; Term Money = >14 days."
+    },
+    {
+      "id": "gs_bank_068",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "Which is Asia's oldest stock exchange, established in 1875 on Dalal Street, Mumbai?",
+      "questionHi": "1875 में दलाल स्ट्रीट, मुंबई में स्थापित एशिया का सबसे पुराना स्टॉक एक्सचेंज कौन-सा है?",
+      "optionsEn": [
+        "MCX",
+        "BSE (Bombay Stock Exchange)",
+        "Calcutta Stock Exchange",
+        "NSE"
+      ],
+      "optionsHi": [
+        "MCX",
+        "BSE (बॉम्बे स्टॉक एक्सचेंज)",
+        "कलकत्ता स्टॉक एक्सचेंज",
+        "NSE"
+      ],
+      "correctIndex": 1,
+      "trick": "BSE (1875) benchmark index = SENSEX (30 companies); NSE (1992) benchmark index = NIFTY 50 (50 companies)."
+    },
+    {
+      "id": "gs_bank_069",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "In stock market terminology, what do 'Bull' and 'Bear' represent?",
+      "questionHi": "शेयर बाजार की शब्दावली में 'बुल' (तेजड़िया) और 'बियर' (मंदड़िया) क्या दर्शाते हैं?",
+      "optionsEn": [
+        "Rising market & Falling market",
+        "Foreign & Domestic investors",
+        "Government & Private stocks",
+        "Falling market & Rising market"
+      ],
+      "optionsHi": [
+        "बढ़ता बाजार और गिरता बाजार",
+        "विदेशी और घरेलू निवेशक",
+        "सरकारी और निजी शेयर",
+        "गिरता बाजार और बढ़ता बाजार"
+      ],
+      "correctIndex": 0,
+      "trick": "Bull = Optimistic (prices rising, horns push UP); Bear = Pessimistic (prices falling, paws swipe DOWN)."
+    },
+    {
+      "id": "gs_bank_070",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What does IPO stand for when a private company sells shares to the public for the first time?",
+      "questionHi": "जब कोई निजी कंपनी पहली बार जनता को शेयर बेचती है, तो IPO का पूर्ण रूप क्या होता है?",
+      "optionsEn": [
+        "Initial Public Offering",
+        "International Public Offer",
+        "Indian Portfolio Option",
+        "Internal Private Order"
+      ],
+      "optionsHi": [
+        "इनिशियल पब्लिक ऑफरिंग",
+        "इंटरनेशनल पब्लिक ऑफर",
+        "इंडियन पोर्टफोलियो ऑप्शन",
+        "इंटरनल प्राइवेट ऑर्डर"
+      ],
+      "correctIndex": 0,
+      "trick": "IPO happens in the Primary Market; daily trading happens in the Secondary Market."
+    },
+    {
+      "id": "gs_bank_071",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What are 'Blue Chip' companies in the share market?",
+      "questionHi": "शेयर बाजार में 'ब्लू चिप' कंपनियाँ क्या होती हैं?",
+      "optionsEn": [
+        "Bankrupt companies",
+        "Newly launched startups",
+        "Well-established, financially sound companies with consistent returns",
+        "Only IT companies"
+      ],
+      "optionsHi": [
+        "दिवालिया कंपनियाँ",
+        "नए स्टार्टअप्स",
+        "अच्छी तरह से स्थापित, आर्थिक रूप से मजबूत कंपनियाँ जो लगातार रिटर्न देती हैं",
+        "केवल आईटी कंपनियाँ"
+      ],
+      "correctIndex": 2,
+      "trick": "Blue Chip = Large, reliable, low-risk market leaders (e.g., TCS, HDFC Bank, Reliance)."
+    },
+    {
+      "id": "gs_bank_072",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What is a 'Demat Account' used for?",
+      "questionHi": "'डीमैट अकाउंट' (Demat Account) का उपयोग किस लिए किया जाता है?",
+      "optionsEn": [
+        "Holding shares and securities in electronic (dematerialized) form",
+        "Paying electricity bills",
+        "Depositing cash",
+        "Applying for passports"
+      ],
+      "optionsHi": [
+        "शेयरों और प्रतिभूतियों को इलेक्ट्रॉनिक रूप में रखने के लिए",
+        "बिजली बिल भुगतान के लिए",
+        "नकद जमा करने के लिए",
+        "पासपोर्ट आवेदन के लिए"
+      ],
+      "correctIndex": 0,
+      "trick": "Two depositories in India: NSDL (1996) & CDSL (1999)."
+    },
+    {
+      "id": "gs_bank_073",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What is 'Insider Trading'?",
+      "questionHi": "'इनसाइडर ट्रेडिंग' (Insider Trading) क्या है?",
+      "optionsEn": [
+        "Illegal trading of shares using unpublished price-sensitive information",
+        "Trading inside the stock exchange building",
+        "Buying government bonds",
+        "Long-term SIP investing"
+      ],
+      "optionsHi": [
+        "अप्रकाशित मूल्य-संवेदनशील जानकारी का उपयोग करके शेयरों का अवैध व्यापार",
+        "स्टॉक एक्सचेंज भवन के अंदर व्यापार",
+        "सरकारी बॉन्ड खरीदना",
+        "लंबी अवधि का SIP निवेश"
+      ],
+      "correctIndex": 0,
+      "trick": "SEBI strictly bans and penalizes Insider Trading."
+    },
+    {
+      "id": "gs_bank_074",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What are 'Masala Bonds'?",
+      "questionHi": "'मसाला बॉन्ड' (Masala Bonds) क्या होते हैं?",
+      "optionsEn": [
+        "Dollar bonds issued in India",
+        "Bonds issued by spice companies",
+        "Gold-backed bonds",
+        "Rupee-denominated bonds issued outside India by Indian entities"
+      ],
+      "optionsHi": [
+        "भारत में जारी डॉलर बॉन्ड",
+        "मसाला कंपनियों द्वारा जारी बॉन्ड",
+        "स्वर्ण-समर्थित बॉन्ड",
+        "भारतीय संस्थाओं द्वारा भारत के बाहर जारी किए गए रुपये-मूल्यवर्ग के बॉन्ड"
+      ],
+      "correctIndex": 3,
+      "trick": "Masala Bonds shift currency exchange risk to the foreign investor (1st issued by IFC in 2014)."
+    },
+    {
+      "id": "gs_bank_075",
+      "ruleId": 0,
+      "topic": "Financial Markets",
+      "questionEn": "What is 'Sovereign Gold Bond' (SGB) tenure and who issues it on behalf of the Government of India?",
+      "questionHi": "सॉवरेन गोल्ड बॉन्ड (SGB) की अवधि कितनी है और भारत सरकार की ओर से इसे कौन जारी करता है?",
+      "optionsEn": [
+        "3 years; issued by SEBI",
+        "8 years (exit after 5th yr); issued by RBI",
+        "10 years; issued by SBI",
+        "5 years; issued by NABARD"
+      ],
+      "optionsHi": [
+        "3 वर्ष; SEBI द्वारा जारी",
+        "8 वर्ष (5वें वर्ष बाद निकास); RBI द्वारा जारी",
+        "10 वर्ष; SBI द्वारा जारी",
+        "5 वर्ष; NABARD द्वारा जारी"
+      ],
+      "correctIndex": 1,
+      "trick": "SGB = 8 years tenure, 2.5% annual interest + gold price appreciation, capital gains tax-free on maturity!"
+    },
+    {
+      "id": "gs_bank_076",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "What is 'Stagflation' in economics?",
+      "questionHi": "अर्थशास्त्र में 'स्टैगफ्लेशन' (Stagflation) क्या है?",
+      "optionsEn": [
+        "Zero inflation",
+        "Hyper-growth in stock markets",
+        "High inflation combined with stagnant/slow economic growth and high unemployment",
+        "Falling prices with rapid growth"
+      ],
+      "optionsHi": [
+        "शून्य मुद्रास्फीति",
+        "शेयर बाजार में अत्यधिक वृद्धि",
+        "धीमी आर्थिक वृद्धि और उच्च बेरोजगारी के साथ उच्च मुद्रास्फीति",
+        "तेज वृद्धि के साथ गिरती कीमतें"
+      ],
+      "correctIndex": 2,
+      "trick": "Stagflation = Stagnation + Inflation (worst combo for policymakers)."
+    },
+    {
+      "id": "gs_bank_077",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "What is 'Fiscal Deficit' in the Union Budget?",
+      "questionHi": "केंद्रीय बजट में 'राजकोषीय घाटा' (Fiscal Deficit) क्या है?",
+      "optionsEn": [
+        "RBI's annual loss",
+        "Total Expenditure minus Total Receipts (excluding borrowings)",
+        "Total Exports minus Imports",
+        "Revenue Expenditure minus Capital Expenditure"
+      ],
+      "optionsHi": [
+        "RBI का वार्षिक घाटा",
+        "कुल व्यय घटाव कुल प्राप्तियां (उधार को छोड़कर)",
+        "कुल निर्यात घटाव आयात",
+        "राजस्व व्यय घटाव पूंजीगत व्यय"
+      ],
+      "correctIndex": 1,
+      "trick": "Fiscal Deficit = Government's total borrowing requirement for the financial year."
+    },
+    {
+      "id": "gs_bank_078",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "Under GST in India, what are the four main tax slabs (excluding 0% and special gold/rough diamond rates)?",
+      "questionHi": "भारत में GST के तहत चार मुख्य कर स्लैब (0% और सोने को छोड़कर) कौन-से हैं?",
+      "optionsEn": [
+        "2%, 8%, 16%, 24%",
+        "5%, 10%, 20%, 30%",
+        "5%, 12%, 18%, 28%",
+        "4%, 10%, 15%, 25%"
+      ],
+      "optionsHi": [
+        "2%, 8%, 16%, 24%",
+        "5%, 10%, 20%, 30%",
+        "5%, 12%, 18%, 28%",
+        "4%, 10%, 15%, 25%"
+      ],
+      "correctIndex": 2,
+      "trick": "GST launched 1 July 2017 (101st Amendment Act); GST Council = Article 279A (chaired by Union Finance Minister)."
+    },
+    {
+      "id": "gs_bank_079",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "What does 'FDI' stand for and how is it different from 'FPI'?",
+      "questionHi": "FDI का पूर्ण रूप क्या है और यह FPI से कैसे भिन्न है?",
+      "optionsEn": [
+        "Foreign Direct Investment (long-term ownership >=10%) vs FPI (short-term portfolio <10%)",
+        "None of these",
+        "Foreign Debt Index vs Foreign Price Index",
+        "Federal Deposit Insurance vs Federal Policy Index"
+      ],
+      "optionsHi": [
+        "प्रत्यक्ष विदेशी निवेश (दीर्घकालिक स्वामित्व >=10%) बनाम FPI (अल्पकालिक पोर्टफोलियो <10%)",
+        "इनमें से कोई नहीं",
+        "फॉरेन डेब्ट इंडेक्स बनाम फॉरेन प्राइस इंडेक्स",
+        "फेडरल डिपॉजिट इंश्योरेंस बनाम फेडरल पॉलिसी इंडेक्स"
+      ],
+      "correctIndex": 0,
+      "trick": "FDI = >=10% stake (stable, brings factories/tech); FPI = <10% stake in stock/bond markets ('hot money')."
+    },
+    {
+      "id": "gs_bank_080",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "What is 'Balance of Payments' (BoP)?",
+      "questionHi": "'भुगतान संतुलन' (Balance of Payments) क्या है?",
+      "optionsEn": [
+        "Systematic record of all economic transactions between residents of a country and the rest of the world",
+        "Government tax collection minus subsidies",
+        "Total gold held by RBI",
+        "Difference between bank deposits and loans"
+      ],
+      "optionsHi": [
+        "किसी देश के निवासियों और शेष विश्व के बीच सभी आर्थिक लेनदेन का व्यवस्थित रिकॉर्ड",
+        "सरकारी कर संग्रह घटाव सब्सिडी",
+        "RBI के पास कुल सोना",
+        "बैंक जमा और ऋण के बीच का अंतर"
+      ],
+      "correctIndex": 0,
+      "trick": "BoP has two main accounts: Current Account (Trade + Services + Remittances) & Capital Account (FDI/FPI/Loans)."
+    },
+    {
+      "id": "gs_bank_081",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "Which institution publishes the 'World Economic Outlook' report?",
+      "questionHi": "'वर्ल्ड इकोनॉमिक आउटलुक' रिपोर्ट कौन-सी संस्था प्रकाशित करती है?",
+      "optionsEn": [
+        "WTO",
+        "WEF",
+        "World Bank",
+        "International Monetary Fund (IMF)"
+      ],
+      "optionsHi": [
+        "WTO",
+        "WEF",
+        "विश्व बैंक",
+        "अंतर्राष्ट्रीय मुद्रा कोष (IMF)"
+      ],
+      "correctIndex": 3,
+      "trick": "IMF = World Economic Outlook & Global Financial Stability Report; World Bank = Global Economic Prospects & World Development Report."
+    },
+    {
+      "id": "gs_bank_082",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "What are 'SDRs' (Special Drawing Rights) issued by the IMF also known as?",
+      "questionHi": "IMF द्वारा जारी 'विशेष आहरण अधिकार' (SDR) को और किस नाम से जाना जाता है?",
+      "optionsEn": [
+        "Paper Gold",
+        "Digital Rupee",
+        "Hard Cash",
+        "Euro Bonds"
+      ],
+      "optionsHi": [
+        "पेपर गोल्ड (Paper Gold)",
+        "डिजिटल रुपया",
+        "हार्ड कैश",
+        "यूरो बॉन्ड"
+      ],
+      "correctIndex": 0,
+      "trick": "SDR basket has 5 currencies: US Dollar, Euro, Chinese Yuan (Renminbi), Japanese Yen, British Pound."
+    },
+    {
+      "id": "gs_bank_083",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "Where is the headquarters of the New Development Bank (NDB / BRICS Bank)?",
+      "questionHi": "न्यू डेवलपमेंट बैंक (NDB / ब्रिक्स बैंक) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Washington D.C.",
+        "Beijing, China",
+        "Manila, Philippines",
+        "Shanghai, China"
+      ],
+      "optionsHi": [
+        "वाशिंगटन डी.सी.",
+        "बीजिंग, चीन",
+        "मनीला, फिलीपींस",
+        "शंघाई, चीन"
+      ],
+      "correctIndex": 3,
+      "trick": "NDB = Shanghai; AIIB = Beijing; ADB = Manila; IMF & World Bank = Washington D.C."
+    },
+    {
+      "id": "gs_bank_084",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "What is 'Devaluation' of a currency?",
+      "questionHi": "मुद्रा का 'अवमूल्यन' (Devaluation) क्या है?",
+      "optionsEn": [
+        "Banning old currency notes",
+        "Deliberate reduction in a country's currency value by the government/central bank to boost exports",
+        "Printing new notes",
+        "Increasing interest rates"
+      ],
+      "optionsHi": [
+        "पुराने नोट बंद करना",
+        "निर्यात को बढ़ावा देने के लिए सरकार/केंद्रीय बैंक द्वारा जानबूझकर मुद्रा का मूल्य घटाना",
+        "नए नोट छापना",
+        "ब्याज दरें बढ़ाना"
+      ],
+      "correctIndex": 1,
+      "trick": "India devalued the Rupee in 1949, 1966, and 1991 (makes exports cheaper, imports costlier)."
+    },
+    {
+      "id": "gs_bank_085",
+      "ruleId": 0,
+      "topic": "Economy & Tax",
+      "questionEn": "What is the 'Laffer Curve' in economics?",
+      "questionHi": "अर्थशास्त्र में 'लाफ़र वक्र' (Laffer Curve) क्या दर्शाता है?",
+      "optionsEn": [
+        "Demand and supply",
+        "Relationship between tax rates and tax revenue collected",
+        "Relationship between inflation and unemployment",
+        "Income inequality"
+      ],
+      "optionsHi": [
+        "मांग और आपूर्ति",
+        "कर की दरों और एकत्रित कर राजस्व के बीच संबंध",
+        "मुद्रास्फीति और बेरोजगारी के बीच संबंध",
+        "आय असमानता"
+      ],
+      "correctIndex": 1,
+      "trick": "Laffer = Tax rate vs Revenue; Phillips Curve = Inflation vs Unemployment; Lorenz Curve/Gini = Income Inequality."
+    },
+    {
+      "id": "gs_bank_086",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does MCLR stand for in bank loan interest pricing?",
+      "questionHi": "बैंक ऋण ब्याज निर्धारण में MCLR का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Monetary Control Lending Rate",
+        "Maximum Cash Liquidity Rate",
+        "Marginal Cost of Funds based Lending Rate",
+        "Minimum Credit Lending Ratio"
+      ],
+      "optionsHi": [
+        "मॉनेटरी कंट्रोल लेंडिंग रेट",
+        "मैक्सिमम कैश लिक्विडिटी रेट",
+        "मार्जिनल कॉस्ट ऑफ फंड्स बेस्ड लेंडिंग रेट",
+        "मिनिमम क्रेडिट लेंडिंग रेशियो"
+      ],
+      "correctIndex": 2,
+      "trick": "MCLR replaced Base Rate in April 2016; now retail loans use EBLR (External Benchmark Lending Rate linked to Repo)."
+    },
+    {
+      "id": "gs_bank_087",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does PCA stand for when RBI restricts weak banks with high NPAs?",
+      "questionHi": "उच्च NPA वाले कमजोर बैंकों पर RBI द्वारा प्रतिबंध लगाने पर PCA का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Prompt Corrective Action",
+        "Primary Credit Assessment",
+        "Public Capital Audit",
+        "Priority Cash Allocation"
+      ],
+      "optionsHi": [
+        "प्रॉम्प्ट करेक्टिव एक्शन (त्वरित सुधारात्मक कार्रवाई)",
+        "प्राइमरी क्रेडिट असेसमेंट",
+        "पब्लिक कैपिटल ऑडिट",
+        "प्रायोरिटी कैश एलोकेशन"
+      ],
+      "correctIndex": 0,
+      "trick": "PCA triggers when a bank breaches CRAR, Net NPA, or Leverage thresholds."
+    },
+    {
+      "id": "gs_bank_088",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'Open Market Operations' (OMO) conducted by RBI?",
+      "questionHi": "RBI द्वारा संचालित 'ओपन मार्केट ऑपरेशंस' (OMO) क्या है?",
+      "optionsEn": [
+        "Stock market trading by banks",
+        "Gold auction",
+        "Buying and selling of Government Securities (G-Secs) to control liquidity",
+        "Opening new bank branches"
+      ],
+      "optionsHi": [
+        "बैंकों द्वारा शेयर बाजार व्यापार",
+        "सोने की नीलामी",
+        "तरलता नियंत्रित करने के लिए सरकारी प्रतिभूतियों (G-Secs) की खरीद और बिक्री",
+        "नई बैंक शाखाएँ खोलना"
+      ],
+      "correctIndex": 2,
+      "trick": "RBI buys G-Secs -> injects money into economy; RBI sells G-Secs -> absorbs excess money (fights inflation)."
+    },
+    {
+      "id": "gs_bank_089",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'Bank Rate' mean?",
+      "questionHi": "'बैंक दर' (Bank Rate) का क्या अर्थ है?",
+      "optionsEn": [
+        "Interest on home loans",
+        "ATM interchange fee",
+        "Long-term rate at which RBI lends to commercial banks without collateral (also penal rate)",
+        "Rate paid on savings accounts"
+      ],
+      "optionsHi": [
+        "होम लोन पर ब्याज",
+        "ATM इंटरचेंज शुल्क",
+        "दीर्घकालिक दर जिस पर RBI बिना कोलेटरल वाणिज्यिक बैंकों को उधार देता है",
+        "बचत खातों पर दी जाने वाली दर"
+      ],
+      "correctIndex": 2,
+      "trick": "Repo = Short-term WITH collateral; Bank Rate = Long-term WITHOUT collateral (aligned with MSF rate)."
+    },
+    {
+      "id": "gs_bank_090",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'SDF' (Standing Deposit Facility) introduced by RBI in 2022?",
+      "questionHi": "2022 में RBI द्वारा शुरू की गई 'स्टैंडिंग डिपॉजिट फैसिलिटी' (SDF) क्या है?",
+      "optionsEn": [
+        "A fixed deposit for senior citizens",
+        "A loan for startups",
+        "Tool for RBI to absorb excess liquidity from banks WITHOUT giving collateral",
+        "A new savings account"
+      ],
+      "optionsHi": [
+        "वरिष्ठ नागरिकों के लिए FD",
+        "स्टार्टअप्स के लिए ऋण",
+        "कोलेटरल दिए बिना बैंकों से अतिरिक्त तरलता सोखने का RBI का उपकरण",
+        "एक नया बचत खाता"
+      ],
+      "correctIndex": 2,
+      "trick": "SDF is the floor of RBI's LAF corridor (25 bps below Repo Rate); MSF is the ceiling (25 bps above Repo)."
+    },
+    {
+      "id": "gs_bank_091",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'CBDC' (e₹ / Digital Rupee) launched by RBI stand for?",
+      "questionHi": "RBI द्वारा लॉन्च किए गए 'CBDC' (ई-रुपया) का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Central Bank Digital Currency",
+        "Core Banking Data Center",
+        "Commercial Bank Direct Credit",
+        "Central Board of Direct Currency"
+      ],
+      "optionsHi": [
+        "सेंट्रल बैंक डिजिटल करेंसी",
+        "कोर बैंकिंग डेटा सेंटर",
+        "कमर्शियल बैंक डायरेक्ट क्रेडिट",
+        "सेंट्रल बोर्ड ऑफ डायरेक्ट करेंसी"
+      ],
+      "correctIndex": 0,
+      "trick": "CBDC (e₹) is legal tender issued in digital form by RBI (Retail & Wholesale pilots launched in 2022)."
+    },
+    {
+      "id": "gs_bank_092",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'CBS' stand for in banking IT infrastructure?",
+      "questionHi": "बैंकिंग IT इन्फ्रास्ट्रक्चर में 'CBS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Credit Balance Sheet",
+        "Central Branch System",
+        "Cash Backup Service",
+        "Core Banking Solution"
+      ],
+      "optionsHi": [
+        "क्रेडिट बैलेंस शीट",
+        "सेंट्रल ब्रांच सिस्टम",
+        "कैश बैकअप सर्विस",
+        "कोर बैंकिंग सॉल्यूशन"
+      ],
+      "correctIndex": 3,
+      "trick": "CORE = Centralized Online Real-time Exchange — allows you to operate your account from ANY branch."
+    },
+    {
+      "id": "gs_bank_093",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'Bancassurance'?",
+      "questionHi": "'बैंकएश्योरेंस' (Bancassurance) क्या है?",
+      "optionsEn": [
+        "Selling insurance products through a bank's branch network",
+        "Free life insurance for bank staff",
+        "Bank's own building insurance",
+        "Deposit insurance by DICGC"
+      ],
+      "optionsHi": [
+        "बैंक के शाखा नेटवर्क के माध्यम से बीमा उत्पादों की बिक्री",
+        "बैंक कर्मचारियों के लिए मुफ्त जीवन बीमा",
+        "बैंक के भवन का बीमा",
+        "DICGC द्वारा जमा बीमा"
+      ],
+      "correctIndex": 0,
+      "trick": "Bancassurance = Bank + Insurance partnership."
+    },
+    {
+      "id": "gs_bank_094",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is a 'Teaser Loan'?",
+      "questionHi": "'टीज़र लोन' (Teaser Loan) क्या होता है?",
+      "optionsEn": [
+        "A short-term education loan",
+        "A loan with zero repayment",
+        "A gold loan",
+        "A loan with a low introductory interest rate for initial years that rises later"
+      ],
+      "optionsHi": [
+        "अल्पकालिक शिक्षा ऋण",
+        "बिना पुनर्भुगतान वाला ऋण",
+        "गोल्ड लोन",
+        "शुरुआती वर्षों में कम ब्याज दर वाला ऋण जो बाद में बढ़ जाता है"
+      ],
+      "correctIndex": 3,
+      "trick": "Teaser loans attract borrowers with low initial EMIs before switching to floating rates."
+    },
+    {
+      "id": "gs_bank_095",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'AML' stand for in banking compliance?",
+      "questionHi": "बैंकिंग अनुपालन में 'AML' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Asset Management Liability",
+        "Anti-Money Laundering",
+        "Annual Monetary Limit",
+        "Automated Money Ledger"
+      ],
+      "optionsHi": [
+        "एसेट मैनेजमेंट लायबिलिटी",
+        "एंटी-मनी लॉन्ड्रिंग (धन शोधन निवारण)",
+        "एनुअल मॉनेटरी लिमिट",
+        "ऑटोमेटेड मनी लेजर"
+      ],
+      "correctIndex": 1,
+      "trick": "Money Laundering has 3 stages: Placement -> Layering -> Integration."
+    },
+    {
+      "id": "gs_bank_096",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'NARCL' (National Asset Reconstruction Company Limited) popularly called?",
+      "questionHi": "नेशनल एसेट रिकंस्ट्रक्शन कंपनी लिमिटेड (NARCL) को लोकप्रिय रूप से क्या कहा जाता है?",
+      "optionsEn": [
+        "India's Digital Bank",
+        "India's Green Bank",
+        "India's Bad Bank",
+        "India's Rural Bank"
+      ],
+      "optionsHi": [
+        "भारत का डिजिटल बैंक",
+        "भारत का ग्रीन बैंक",
+        "भारत का बैड बैंक (Bad Bank)",
+        "भारत का ग्रामीण बैंक"
+      ],
+      "correctIndex": 2,
+      "trick": "NARCL ('Bad Bank', est. 2021) acquires large stressed NPAs (>= ₹500 Cr) from banks to clean their balance sheets."
+    },
+    {
+      "id": "gs_bank_097",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the full form of 'LEI', a 20-character code mandatory for high-value financial transactions?",
+      "questionHi": "उच्च-मूल्य के वित्तीय लेनदेन के लिए अनिवार्य 20-अक्षरों के कोड 'LEI' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Local Exchange Identifier",
+        "Legal Entity Identifier",
+        "Liquidity Enhancement Indicator",
+        "Loan Equity Index"
+      ],
+      "optionsHi": [
+        "लोकल एक्सचेंज आइडेंटिफ़ायर",
+        "लीगल एंटिटी आइडेंटिफ़ायर",
+        "लिक्विडिटी एन्हांसमेंट इंडिकेटर",
+        "लोन इक्विटी इंडेक्स"
+      ],
+      "correctIndex": 1,
+      "trick": "LEI = 20-character alphanumeric code mandatory for RTGS/NEFT transactions >= ₹50 Crore."
+    },
+    {
+      "id": "gs_bank_098",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'SHG' stand for in rural microfinance promoted by NABARD?",
+      "questionHi": "नाबार्ड द्वारा प्रचारित ग्रामीण माइक्रोफाइनेंस में 'SHG' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Rural Savings Group",
+        "Small Housing Grant",
+        "Self-Help Group",
+        "State Health Guarantee"
+      ],
+      "optionsHi": [
+        "रूरल सेविंग्स ग्रुप",
+        "स्मॉल हाउसिंग ग्रांट",
+        "स्वयं सहायता समूह (Self-Help Group)",
+        "स्टेट हेल्थ गारंटी"
+      ],
+      "correctIndex": 2,
+      "trick": "SHG-Bank Linkage Programme launched by NABARD in 1992."
+    },
+    {
+      "id": "gs_bank_099",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'Inflation' vs 'Deflation'?",
+      "questionHi": "'मुद्रास्फीति' (Inflation) बनाम 'अपस्फीति' (Deflation) क्या है?",
+      "optionsEn": [
+        "General rise in prices vs General fall in prices",
+        "High tax vs Low tax",
+        "Rise in GDP vs Fall in GDP",
+        "High exports vs High imports"
+      ],
+      "optionsHi": [
+        "कीमतों में सामान्य वृद्धि बनाम कीमतों में सामान्य गिरावट",
+        "उच्च कर बनाम निम्न कर",
+        "GDP में वृद्धि बनाम गिरावट",
+        "उच्च निर्यात बनाम उच्च आयात"
+      ],
+      "correctIndex": 0,
+      "trick": "Inflation reduces purchasing power of money; Disinflation = slowing rate of inflation; Deflation = negative inflation."
+    },
+    {
+      "id": "gs_bank_100",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Which financial year period is followed by both the Government of India and the RBI (since 2021)?",
+      "questionHi": "भारत सरकार और RBI दोनों (2021 से) किस वित्तीय वर्ष अवधि का पालन करते हैं?",
+      "optionsEn": [
+        "1 April to 31 March",
+        "1 July to 30 June",
+        "1 January to 31 December",
+        "1 October to 30 September"
+      ],
+      "optionsHi": [
+        "1 अप्रैल से 31 मार्च",
+        "1 जुलाई से 30 जून",
+        "1 जनवरी से 31 दिसंबर",
+        "1 अक्टूबर से 30 सितंबर"
+      ],
+      "correctIndex": 0,
+      "trick": "RBI aligned its accounting year (earlier July–June) with Govt of India's 1 April – 31 March from FY 2021–22!"
+    }
+  ]
+}

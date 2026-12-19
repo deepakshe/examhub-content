@@ -1,0 +1,2109 @@
+{
+  "id": "static_space_defence_science_gk",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "ISRO Space, DRDO Defence, Nuclear Plants, First in India & Superlatives (100 PYQs)",
+  "subtitle": "SSC, Railway, CDS & Banking High-Yield Static GK • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "stat_spdef_001",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "On which date was the Indian Space Research Organisation (ISRO) founded?",
+      "questionHi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) की स्थापना किस तिथि को हुई थी?",
+      "optionsEn": [
+        "26 January 1958",
+        "15 August 1969",
+        "1 April 1975",
+        "15 August 1962"
+      ],
+      "optionsHi": [
+        "26 जनवरी 1958",
+        "15 अगस्त 1969",
+        "1 अप्रैल 1975",
+        "15 अगस्त 1962"
+      ],
+      "correctIndex": 1,
+      "trick": "ISRO founded: 15 Aug 1969 (HQ: Bengaluru); Founder: Dr. Vikram Sarabhai (Father of Indian Space Programme)."
+    },
+    {
+      "id": "stat_spdef_002",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What was India's first artificial satellite, launched on 19 April 1975?",
+      "questionHi": "19 अप्रैल 1975 को लॉन्च किया गया भारत का पहला कृत्रिम उपग्रह कौन-सा था?",
+      "optionsEn": [
+        "Rohini",
+        "Bhaskara-I",
+        "APPLE",
+        "Aryabhata"
+      ],
+      "optionsHi": [
+        "रोहिणी",
+        "भास्कर-I",
+        "एप्पल",
+        "आर्यभट्ट"
+      ],
+      "correctIndex": 3,
+      "trick": "Aryabhata (19 April 1975) launched from Kapustin Yar (USSR) using Kosmos-3M rocket."
+    },
+    {
+      "id": "stat_spdef_003",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Where is the Satish Dhawan Space Centre (SDSC), India's primary rocket launchpad, located?",
+      "questionHi": "भारत का प्रमुख रॉकेट प्रक्षेपण केंद्र सतीश धवन अंतरिक्ष केंद्र (SDSC) कहाँ स्थित है?",
+      "optionsEn": [
+        "Thumba, Kerala",
+        "Sriharikota, Andhra Pradesh",
+        "Chandipur, Odisha",
+        "Mahendragiri, Tamil Nadu"
+      ],
+      "optionsHi": [
+        "थुंबा, केरल",
+        "श्रीहरिकोटा, आंध्र प्रदेश",
+        "चांदीपुर, ओडिशा",
+        "महेंद्रगिरि, तमिलनाडु"
+      ],
+      "correctIndex": 1,
+      "trick": "SDSC = Sriharikota (Pulicat Lake, Andhra Pradesh); VSSC = Thiruvananthapuram (Kerala)."
+    },
+    {
+      "id": "stat_spdef_004",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "On which date did Chandrayaan-3 successfully land near the Moon's South Pole, now celebrated as National Space Day?",
+      "questionHi": "चंद्रयान-3 ने चंद्रमा के दक्षिणी ध्रुव के पास किस तिथि को सफल लैंडिंग की, जिसे अब राष्ट्रीय अंतरिक्ष दिवस मनाया जाता है?",
+      "optionsEn": [
+        "23 August 2023",
+        "2 September 2023",
+        "22 July 2019",
+        "14 July 2023"
+      ],
+      "optionsHi": [
+        "23 अगस्त 2023",
+        "2 सितंबर 2023",
+        "22 जुलाई 2019",
+        "14 जुलाई 2023"
+      ],
+      "correctIndex": 0,
+      "trick": "23 August = National Space Day! Lander: Vikram, Rover: Pragyan, Landing Point: Shiv Shakti Point; Launch vehicle: LVM3-M4."
+    },
+    {
+      "id": "stat_spdef_005",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What is the name of India's first dedicated solar observatory mission positioned at the Sun-Earth L1 point?",
+      "questionHi": "सूर्य-पृथ्वी L1 बिंदु पर स्थित भारत के पहले समर्पित सौर वेधशाला मिशन का नाम क्या है?",
+      "optionsEn": [
+        "Helios-India",
+        "Surya-1",
+        "Aditya-L1",
+        "Bhaskara-L1"
+      ],
+      "optionsHi": [
+        "हेलिओस-इंडिया",
+        "सूर्य-1",
+        "आदित्य-L1",
+        "भास्कर-L1"
+      ],
+      "correctIndex": 2,
+      "trick": "Aditya-L1 launched on 2 Sep 2023 via PSLV-C57; L1 is ~1.5 million km from Earth."
+    },
+    {
+      "id": "stat_spdef_006",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Which launch vehicle is popularly called the 'Workhorse of ISRO'?",
+      "questionHi": "किस प्रक्षेपण यान को लोकप्रिय रूप से 'ISRO का वर्कहॉर्स' कहा जाता है?",
+      "optionsEn": [
+        "SLV-3",
+        "PSLV",
+        "SSLV",
+        "GSLV"
+      ],
+      "optionsHi": [
+        "SLV-3",
+        "PSLV",
+        "SSLV",
+        "GSLV"
+      ],
+      "correctIndex": 1,
+      "trick": "PSLV = Polar Satellite Launch Vehicle (4-stage: Solid-Liquid-Solid-Liquid); LVM3 is called 'Bahubali'."
+    },
+    {
+      "id": "stat_spdef_007",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "India became the first nation to reach Mars orbit on its maiden attempt via Mangalyaan (MOM) in which year?",
+      "questionHi": "मंगलयान (MOM) के माध्यम से भारत अपने पहले ही प्रयास में मंगल की कक्षा में पहुँचने वाला पहला देश किस वर्ष बना?",
+      "optionsEn": [
+        "2016",
+        "2014",
+        "2018",
+        "2012"
+      ],
+      "optionsHi": [
+        "2016",
+        "2014",
+        "2018",
+        "2012"
+      ],
+      "correctIndex": 1,
+      "trick": "MOM launched 5 Nov 2013 (PSLV-C25), entered Mars orbit on 24 Sep 2014."
+    },
+    {
+      "id": "stat_spdef_008",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Who was the first Indian citizen to travel to space in 1984 aboard Soyuz T-11?",
+      "questionHi": "1984 में सोयुज T-11 के माध्यम से अंतरिक्ष में जाने वाले पहले भारतीय नागरिक कौन थे?",
+      "optionsEn": [
+        "Rakesh Sharma",
+        "Sunita Williams",
+        "Kalpana Chawla",
+        "Shubhanshu Shukla"
+      ],
+      "optionsHi": [
+        "राकेश शर्मा",
+        "सुनीता विलियम्स",
+        "कल्पना चावला",
+        "शुभांशु शुक्ला"
+      ],
+      "correctIndex": 0,
+      "trick": "Wing Commander Rakesh Sharma (April 1984) told PM Indira Gandhi India looked 'Saare Jahaan Se Achha'."
+    },
+    {
+      "id": "stat_spdef_009",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What is the name of India's first human spaceflight mission?",
+      "questionHi": "भारत के पहले मानव अंतरिक्ष उड़ान मिशन का नाम क्या है?",
+      "optionsEn": [
+        "Shukrayaan",
+        "Gaganyaan",
+        "Samudrayaan",
+        "Vyomyaan"
+      ],
+      "optionsHi": [
+        "शुक्रयान",
+        "गगनयान",
+        "समुद्रयान",
+        "व्योमयान"
+      ],
+      "correctIndex": 1,
+      "trick": "Gaganyaan (humanoid robot: Vyommitra); Samudrayaan is India's deep-ocean mission (Matsya 6000)."
+    },
+    {
+      "id": "stat_spdef_010",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Which was the first Indian satellite launched completely by an Indian-made launch vehicle (SLV-3) in 1980?",
+      "questionHi": "1980 में पूरी तरह भारतीय प्रक्षेपण यान (SLV-3) से लॉन्च किया गया पहला भारतीय उपग्रह कौन-सा था?",
+      "optionsEn": [
+        "Aryabhata",
+        "Rohini (RS-1)",
+        "GSAT-1",
+        "INSAT-1A"
+      ],
+      "optionsHi": [
+        "आर्यभट्ट",
+        "रोहिणी (RS-1)",
+        "GSAT-1",
+        "INSAT-1A"
+      ],
+      "correctIndex": 1,
+      "trick": "Rohini RS-1 (18 July 1980) launched by SLV-3 (Project Director: Dr. A.P.J. Abdul Kalam)."
+    },
+    {
+      "id": "stat_spdef_011",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What is the name of India's own regional satellite navigation system developed by ISRO?",
+      "questionHi": "ISRO द्वारा विकसित भारत की स्वदेशी क्षेत्रीय उपग्रह नेविगेशन प्रणाली का नाम क्या है?",
+      "optionsEn": [
+        "GLONASS",
+        "Galileo",
+        "NavIC (IRNSS)",
+        "BeiDou"
+      ],
+      "optionsHi": [
+        "ग्लोनास",
+        "गैलीलियो",
+        "नाविक (NavIC / IRNSS)",
+        "बीडू"
+      ],
+      "correctIndex": 2,
+      "trick": "NavIC (Navigation with Indian Constellation) = India; GPS=USA, GLONASS=Russia, Galileo=EU, BeiDou=China."
+    },
+    {
+      "id": "stat_spdef_012",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "NISAR is a joint Earth-observation radar satellite mission between ISRO and which space agency?",
+      "questionHi": "NISAR, ISRO और किस अंतरिक्ष एजेंसी के बीच एक संयुक्त पृथ्वी-अवलोकन रडार उपग्रह मिशन है?",
+      "optionsEn": [
+        "JAXA",
+        "Roscosmos",
+        "ESA",
+        "NASA"
+      ],
+      "optionsHi": [
+        "JAXA",
+        "रोस्कोस्मोस",
+        "ESA",
+        "NASA"
+      ],
+      "correctIndex": 3,
+      "trick": "NISAR = NASA-ISRO Synthetic Aperture Radar (dual-frequency L-band & S-band)."
+    },
+    {
+      "id": "stat_spdef_013",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Which fuel is used in the cryogenic upper stage of ISRO's GSLV/LVM3 rockets?",
+      "questionHi": "ISRO के GSLV/LVM3 रॉकेटों के क्रायोजेनिक ऊपरी चरण में किस ईंधन का उपयोग होता है?",
+      "optionsEn": [
+        "Solid HTPB",
+        "Petrol & Oxygen",
+        "Liquid Hydrogen & Liquid Oxygen",
+        "Liquid Nitrogen"
+      ],
+      "optionsHi": [
+        "ठोस HTPB",
+        "पेट्रोल और ऑक्सीजन",
+        "तरल हाइड्रोजन और तरल ऑक्सीजन",
+        "तरल नाइट्रोजन"
+      ],
+      "correctIndex": 2,
+      "trick": "Cryogenic engine uses LH2 (at -253°C) as fuel and LOX (at -183°C) as oxidizer."
+    },
+    {
+      "id": "stat_spdef_014",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Where is the Vikram Sarabhai Space Centre (VSSC) located?",
+      "questionHi": "विक्रम साराभाई अंतरिक्ष केंद्र (VSSC) कहाँ स्थित है?",
+      "optionsEn": [
+        "Hyderabad",
+        "Thiruvananthapuram",
+        "Ahmedabad",
+        "Bengaluru"
+      ],
+      "optionsHi": [
+        "हैदराबाद",
+        "तिरुवनंतपुरम",
+        "अहमदाबाद",
+        "बेंगलुरु"
+      ],
+      "correctIndex": 1,
+      "trick": "VSSC = Thiruvananthapuram (Kerala); SAC (Space Applications Centre) = Ahmedabad; NRSC = Hyderabad."
+    },
+    {
+      "id": "stat_spdef_015",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Chandrayaan-1 (2008) made which historic discovery on the Moon?",
+      "questionHi": "चंद्रयान-1 (2008) ने चंद्रमा पर कौन-सी ऐतिहासिक खोज की थी?",
+      "optionsEn": [
+        "Oxygen atmosphere",
+        "Presence of water molecules",
+        "Gold deposits",
+        "Active volcanoes"
+      ],
+      "optionsHi": [
+        "ऑक्सीजन वायुमंडल",
+        "जल के अणुओं की उपस्थिति",
+        "सोने के भंडार",
+        "सक्रिय ज्वालामुखी"
+      ],
+      "correctIndex": 1,
+      "trick": "Chandrayaan-1 (PSLV-C11, Oct 2008) confirmed water molecules on Moon; impact point named Jawahar Point."
+    },
+    {
+      "id": "stat_spdef_016",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What was the world's first artificial satellite, launched by the USSR in 1957?",
+      "questionHi": "1957 में सोवियत संघ (USSR) द्वारा लॉन्च किया गया दुनिया का पहला कृत्रिम उपग्रह कौन-सा था?",
+      "optionsEn": [
+        "Vostok-1",
+        "Apollo-11",
+        "Explorer-1",
+        "Sputnik-1"
+      ],
+      "optionsHi": [
+        "वोस्तोक-1",
+        "अपोलो-11",
+        "एक्सप्लोरर-1",
+        "स्पुतनिक-1"
+      ],
+      "correctIndex": 3,
+      "trick": "Sputnik-1 (4 Oct 1957); First human in space = Yuri Gagarin (Vostok-1, 1961); First on Moon = Neil Armstrong (Apollo 11, 1969)."
+    },
+    {
+      "id": "stat_spdef_017",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What is the name of India's first private rocket launched by Skyroot Aerospace in 2022?",
+      "questionHi": "2022 में स्काईरूट एयरोस्पेस द्वारा लॉन्च किए गए भारत के पहले निजी रॉकेट का नाम क्या है?",
+      "optionsEn": [
+        "Vikram-S",
+        "Prarambh-1",
+        "Agnibaan",
+        "Dhruv-1"
+      ],
+      "optionsHi": [
+        "विक्रम-S",
+        "प्रारंभ-1",
+        "अग्निबाण",
+        "ध्रुव-1"
+      ],
+      "correctIndex": 0,
+      "trick": "Vikram-S (Mission Prarambh, Nov 2022) by Skyroot Aerospace (Hyderabad)."
+    },
+    {
+      "id": "stat_spdef_018",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What is the altitude of a Geostationary Orbit above Earth's equator?",
+      "questionHi": "पृथ्वी की भूमध्य रेखा के ऊपर भू-स्थिर कक्षा (Geostationary Orbit) की ऊंचाई कितनी होती है?",
+      "optionsEn": [
+        "2,000 km",
+        "100,000 km",
+        "400 km",
+        "35,786 km (~36,000 km)"
+      ],
+      "optionsHi": [
+        "2,000 किमी",
+        "100,000 किमी",
+        "400 किमी",
+        "35,786 किमी (~36,000 किमी)"
+      ],
+      "correctIndex": 3,
+      "trick": "Geostationary Orbit = ~35,786 km, orbital period = 24 hours (matches Earth's rotation)."
+    },
+    {
+      "id": "stat_spdef_019",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Which ISRO mission is designed to study X-ray polarization of bright celestial sources like black holes?",
+      "questionHi": "ब्लैक होल जैसे चमकीले खगोलीय स्रोतों के एक्स-रे ध्रुवीकरण का अध्ययन करने के लिए ISRO का कौन-सा मिशन है?",
+      "optionsEn": [
+        "XPoSat",
+        "SPADEX",
+        "AstroSat",
+        "EOS-08"
+      ],
+      "optionsHi": [
+        "एक्सपोसैट (XPoSat)",
+        "स्पैडेक्स",
+        "एस्ट्रोसैट",
+        "EOS-08"
+      ],
+      "correctIndex": 0,
+      "trick": "XPoSat (X-ray Polarimeter Satellite, 1 Jan 2024) made India only the 2nd country after USA (IXPE) to launch one."
+    },
+    {
+      "id": "stat_spdef_020",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "What is the name of ISRO's space docking demonstration mission?",
+      "questionHi": "ISRO के स्पेस डॉकिंग प्रदर्शन मिशन का नाम क्या है?",
+      "optionsEn": [
+        "SPADEX",
+        "Mangalyaan-2",
+        "Gaganyaan",
+        "Shukrayaan"
+      ],
+      "optionsHi": [
+        "स्पैडेक्स (SPADEX)",
+        "मंगलयान-2",
+        "गगनयान",
+        "शुक्रयान"
+      ],
+      "correctIndex": 0,
+      "trick": "SPADEX (Space Docking Experiment) made India the 4th country (after USA, Russia, China) to master space docking."
+    },
+    {
+      "id": "stat_spdef_021",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Which planet is known as the 'Morning Star', 'Evening Star', and 'Earth's Twin'?",
+      "questionHi": "किस ग्रह को 'भोर का तारा', 'सांझ का तारा' और 'पृथ्वी की जुड़वां बहन' कहा जाता है?",
+      "optionsEn": [
+        "Venus",
+        "Mercury",
+        "Jupiter",
+        "Mars"
+      ],
+      "optionsHi": [
+        "शुक्र",
+        "बुध",
+        "बृहस्पति",
+        "मंगल"
+      ],
+      "correctIndex": 0,
+      "trick": "Venus = Hottest planet (CO2 greenhouse), rotates East-to-West (clockwise) along with Uranus."
+    },
+    {
+      "id": "stat_spdef_022",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Which planet in our Solar System has the largest moon, Ganymede?",
+      "questionHi": "हमारे सौरमंडल के किस ग्रह का सबसे बड़ा चंद्रमा 'गैनीमेड' (Ganymede) है?",
+      "optionsEn": [
+        "Neptune",
+        "Uranus",
+        "Jupiter",
+        "Saturn"
+      ],
+      "optionsHi": [
+        "वरुण",
+        "अरुण",
+        "बृहस्पति",
+        "शनि"
+      ],
+      "correctIndex": 2,
+      "trick": "Ganymede = Jupiter (largest moon in Solar System); Titan = Saturn; Phobos & Deimos = Mars."
+    },
+    {
+      "id": "stat_spdef_023",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "Which space agency operates the James Webb Space Telescope (JWST) along with ESA and CSA?",
+      "questionHi": "ESA और CSA के साथ जेम्स वेब स्पेस टेलीस्कोप (JWST) का संचालन कौन-सी अंतरिक्ष एजेंसी करती है?",
+      "optionsEn": [
+        "NASA",
+        "CNSA",
+        "JAXA",
+        "ISRO"
+      ],
+      "optionsHi": [
+        "NASA",
+        "CNSA",
+        "JAXA",
+        "ISRO"
+      ],
+      "correctIndex": 0,
+      "trick": "JWST (launched Dec 2021) orbits Sun-Earth L2 point and observes in Infrared."
+    },
+    {
+      "id": "stat_spdef_024",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "NewSpace India Limited (NSIL) is the commercial arm of which organization?",
+      "questionHi": "न्यूस्पेस इंडिया लिमिटेड (NSIL) किस संगठन की वाणिज्यिक शाखा है?",
+      "optionsEn": [
+        "HAL",
+        "DRDO",
+        "BARC",
+        "ISRO"
+      ],
+      "optionsHi": [
+        "HAL",
+        "DRDO",
+        "BARC",
+        "ISRO"
+      ],
+      "correctIndex": 3,
+      "trick": "NSIL (Est. 2019, HQ: Bengaluru) is ISRO's commercial PSU under Dept of Space."
+    },
+    {
+      "id": "stat_spdef_025",
+      "ruleId": 0,
+      "topic": "ISRO & Space",
+      "questionEn": "ISRO's second dedicated satellite launchport (for SSLV) is being developed at which coastal town in Tamil Nadu?",
+      "questionHi": "ISRO का दूसरा समर्पित उपग्रह प्रक्षेपण केंद्र (SSLV हेतु) तमिलनाडु के किस तटीय शहर में विकसित किया जा रहा है?",
+      "optionsEn": [
+        "Nagapattinam",
+        "Rameswaram",
+        "Tuticorin",
+        "Kulasekarapattinam"
+      ],
+      "optionsHi": [
+        "नागपट्टिनम",
+        "रामेश्वरम",
+        "तूतीकोरिन",
+        "कुलशेखरपट्टिनम"
+      ],
+      "correctIndex": 3,
+      "trick": "Kulasekarapattinam (Thoothukudi district, Tamil Nadu) allows direct southward launches without flying over Sri Lanka."
+    },
+    {
+      "id": "stat_spdef_026",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "On which date was DRDO (Defence Research and Development Organisation) established?",
+      "questionHi": "रक्षा अनुसंधान एवं विकास संगठन (DRDO) की स्थापना किस वर्ष हुई थी?",
+      "optionsEn": [
+        "1958",
+        "1969",
+        "1974",
+        "1947"
+      ],
+      "optionsHi": [
+        "1958",
+        "1969",
+        "1974",
+        "1947"
+      ],
+      "correctIndex": 0,
+      "trick": "DRDO established: 1 Jan 1958 (HQ: DRDO Bhawan, New Delhi); Motto: 'Balasya Mulam Vigyanam' (Strength's Origin is in Science)."
+    },
+    {
+      "id": "stat_spdef_027",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Who is celebrated as the 'Missile Man of India' for leading the Integrated Guided Missile Development Programme (IGMDP)?",
+      "questionHi": "एकीकृत निर्देशित मिसाइल विकास कार्यक्रम (IGMDP) का नेतृत्व करने के लिए 'भारत के मिसाइल मैन' किसे कहा जाता है?",
+      "optionsEn": [
+        "Dr. Satish Dhawan",
+        "Dr. Homi J. Bhabha",
+        "Dr. Vikram Sarabhai",
+        "Dr. A.P.J. Abdul Kalam"
+      ],
+      "optionsHi": [
+        "डॉ. सतीश धवन",
+        "डॉ. होमी जे. भाभा",
+        "डॉ. विक्रम साराभाई",
+        "डॉ. ए.पी.जे. अब्दुल कलाम"
+      ],
+      "correctIndex": 3,
+      "trick": "IGMDP 5 Missiles Trick: 'PATNA' = Prithvi, Agni, Trishul, Nag, Akash! Missile Woman = Dr. Tessy Thomas."
+    },
+    {
+      "id": "stat_spdef_028",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "BrahMos, the world's fastest supersonic cruise missile, is a joint venture between India and which country?",
+      "questionHi": "दुनिया की सबसे तेज़ सुपरसोनिक क्रूज मिसाइल 'ब्रह्मोस' भारत और किस देश का संयुक्त उद्यम है?",
+      "optionsEn": [
+        "Russia",
+        "Israel",
+        "USA",
+        "France"
+      ],
+      "optionsHi": [
+        "रूस",
+        "इज़राइल",
+        "अमेरिका",
+        "फ्रांस"
+      ],
+      "correctIndex": 0,
+      "trick": "BrahMos = Brahmaputra (India) + Moskva (Russia) rivers! Speed ~Mach 2.8–3.0."
+    },
+    {
+      "id": "stat_spdef_029",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Which Indian missile under IGMDP is a 'Fire and Forget' Anti-Tank Guided Missile (ATGM)?",
+      "questionHi": "IGMDP के अंतर्गत कौन-सी भारतीय मिसाइल 'दागो और भूल जाओ' एंटी-टैंक गाइडेड मिसाइल (ATGM) है?",
+      "optionsEn": [
+        "Prithvi",
+        "Agni",
+        "Akash",
+        "Nag"
+      ],
+      "optionsHi": [
+        "पृथ्वी",
+        "अग्नि",
+        "आकाश",
+        "नाग"
+      ],
+      "correctIndex": 3,
+      "trick": "Nag (helicopter version: Helina/Dhruvastra) = Anti-tank; Akash = Surface-to-Air; Agni & Prithvi = Surface-to-Surface."
+    },
+    {
+      "id": "stat_spdef_030",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "India's first indigenous aircraft carrier commissioned in September 2022 is?",
+      "questionHi": "सितंबर 2022 में नौसेना में शामिल भारत का पहला स्वदेशी विमानवाहक पोत कौन-सा है?",
+      "optionsEn": [
+        "INS Viraat",
+        "INS Vikramaditya",
+        "INS Vikrant (IAC-1)",
+        "INS Arihant"
+      ],
+      "optionsHi": [
+        "INS विराट",
+        "INS विक्रमादित्य",
+        "INS विक्रांत (IAC-1)",
+        "INS अरिहंत"
+      ],
+      "correctIndex": 2,
+      "trick": "INS Vikrant built by Cochin Shipyard Limited (CSL); INS Arihant is India's first indigenous nuclear ballistic submarine."
+    },
+    {
+      "id": "stat_spdef_031",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "From which country did India procure the S-400 Triumf (Sudarshan Chakra) air defence missile system?",
+      "questionHi": "भारत ने S-400 ट्रायम्फ (सुदर्शन चक्र) वायु रक्षा मिसाइल प्रणाली किस देश से खरीदी है?",
+      "optionsEn": [
+        "France",
+        "Russia",
+        "USA",
+        "Israel"
+      ],
+      "optionsHi": [
+        "फ्रांस",
+        "रूस",
+        "अमेरिका",
+        "इज़राइल"
+      ],
+      "correctIndex": 1,
+      "trick": "S-400 = Russia; Rafale fighter jets = France (Dassault Aviation); Apache & Chinook helicopters = USA."
+    },
+    {
+      "id": "stat_spdef_032",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "What is the name of India's indigenously developed Light Combat Aircraft (LCA) manufactured by HAL?",
+      "questionHi": "HAL द्वारा निर्मित भारत के स्वदेशी हल्के लड़ाकू विमान (LCA) का नाम क्या है?",
+      "optionsEn": [
+        "Surya",
+        "Tejas",
+        "Prachand",
+        "Dhruv"
+      ],
+      "optionsHi": [
+        "सूर्य",
+        "तेजस",
+        "प्रचंड",
+        "ध्रुव"
+      ],
+      "correctIndex": 1,
+      "trick": "Tejas = LCA fighter; Prachand = LCH (Light Combat Helicopter); Dhruv = ALH (Advanced Light Helicopter)."
+    },
+    {
+      "id": "stat_spdef_033",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Where is the Integrated Test Range (ITR) for testing Indian missiles located?",
+      "questionHi": "भारतीय मिसाइलों के परीक्षण के लिए एकीकृत परीक्षण रेंज (ITR) कहाँ स्थित है?",
+      "optionsEn": [
+        "APJ Abdul Kalam Island (Wheeler Island), Odisha",
+        "Karwar, Karnataka",
+        "Sriharikota, AP",
+        "Pokhran, Rajasthan"
+      ],
+      "optionsHi": [
+        "एपीजे अब्दुल कलाम द्वीप (व्हीलर द्वीप), ओडिशा",
+        "कारवार, कर्नाटक",
+        "श्रीहरिकोटा, आंध्र प्रदेश",
+        "पोखरण, राजस्थान"
+      ],
+      "correctIndex": 0,
+      "trick": "ITR = Chandipur / Dr. APJ Abdul Kalam Island (Odisha)."
+    },
+    {
+      "id": "stat_spdef_034",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "What was the codename of India's first nuclear test conducted at Pokhran on 18 May 1974?",
+      "questionHi": "18 मई 1974 को पोखरण में किए गए भारत के पहले परमाणु परीक्षण का कोडनेम क्या था?",
+      "optionsEn": [
+        "Operation Shakti",
+        "Operation Meghdoot",
+        "Smiling Buddha",
+        "Operation Vijay"
+      ],
+      "optionsHi": [
+        "ऑपरेशन शक्ति",
+        "ऑपरेशन मेघदूत",
+        "स्माइलिंग बुद्धा",
+        "ऑपरेशन विजय"
+      ],
+      "correctIndex": 2,
+      "trick": "1974 Pokhran-I = Smiling Buddha; 11 May 1998 Pokhran-II = Operation Shakti (11 May = National Technology Day!)."
+    },
+    {
+      "id": "stat_spdef_035",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "On which dates are Indian Army Day, Air Force Day, and Navy Day celebrated respectively?",
+      "questionHi": "भारतीय थल सेना दिवस, वायु सेना दिवस और नौसेना दिवस क्रमशः किन तिथियों को मनाए जाते हैं?",
+      "optionsEn": [
+        "26 Jan, 15 Aug, 4 Dec",
+        "15 Jan, 8 Oct, 4 Dec",
+        "15 Jan, 4 Dec, 8 Oct",
+        "1 Dec, 8 Oct, 15 Jan"
+      ],
+      "optionsHi": [
+        "26 जनवरी, 15 अगस्त, 4 दिसंबर",
+        "15 जनवरी, 8 अक्टूबर, 4 दिसंबर",
+        "15 जनवरी, 4 दिसंबर, 8 अक्टूबर",
+        "1 दिसंबर, 8 अक्टूबर, 15 जनवरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Army Day = 15 Jan; Air Force Day = 8 Oct; Navy Day = 4 Dec (Operation Trident 1971); Kargil Vijay Diwas = 26 July."
+    },
+    {
+      "id": "stat_spdef_036",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Joint military exercise 'Yudh Abhyas' and 'Vajra Prahar' are conducted between India and which country?",
+      "questionHi": "संयुक्त सैन्य अभ्यास 'युद्ध अभ्यास' और 'वज्र प्रहार' भारत और किस देश के बीच आयोजित किए जाते हैं?",
+      "optionsEn": [
+        "UK",
+        "USA",
+        "Japan",
+        "Russia"
+      ],
+      "optionsHi": [
+        "यूके",
+        "अमेरिका (USA)",
+        "जापान",
+        "रूस"
+      ],
+      "correctIndex": 1,
+      "trick": "India-USA: Yudh Abhyas, Vajra Prahar, Cope India, Tiger Triumph, Malabar (Quad)."
+    },
+    {
+      "id": "stat_spdef_037",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Joint military exercise 'Surya Kiran' is held between India and which neighbouring country?",
+      "questionHi": "संयुक्त सैन्य अभ्यास 'सूर्य किरण' भारत और किस पड़ोसी देश के बीच आयोजित होता है?",
+      "optionsEn": [
+        "Nepal",
+        "Bangladesh",
+        "Sri Lanka",
+        "Bhutan"
+      ],
+      "optionsHi": [
+        "नेपाल",
+        "बांग्लादेश",
+        "श्रीलंका",
+        "भूटान"
+      ],
+      "correctIndex": 0,
+      "trick": "India-Nepal = Surya Kiran; India-Bangladesh = Sampriti & Bongosagar; India-Sri Lanka = Mitra Shakti & SLINEX."
+    },
+    {
+      "id": "stat_spdef_038",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Exercises 'Shakti' (Army), 'Varuna' (Navy), and 'Garuda' (Air Force) are conducted between India and which country?",
+      "questionHi": "'शक्ति' (सेना), 'वरुण' (नौसेना) और 'गरुड़' (वायु सेना) अभ्यास भारत और किस देश के बीच होते हैं?",
+      "optionsEn": [
+        "UK",
+        "France",
+        "Indonesia",
+        "Australia"
+      ],
+      "optionsHi": [
+        "यूके",
+        "फ्रांस",
+        "इंडोनेशिया",
+        "ऑस्ट्रेलिया"
+      ],
+      "correctIndex": 1,
+      "trick": "France = Shakti, Varuna, Garuda (Trick: 'Garuda Shakti' & 'Samudra Shakti' are with Indonesia!)."
+    },
+    {
+      "id": "stat_spdef_039",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Exercises 'Dharma Guardian', 'Veer Guardian', and 'JIMEX' are conducted between India and which country?",
+      "questionHi": "'धर्म गार्जियन', 'वीर गार्जियन' और 'JIMEX' अभ्यास भारत और किस देश के बीच आयोजित होते हैं?",
+      "optionsEn": [
+        "South Korea",
+        "Japan",
+        "Singapore",
+        "Thailand"
+      ],
+      "optionsHi": [
+        "दक्षिण कोरिया",
+        "जापान",
+        "सिंगापुर",
+        "थाईलैंड"
+      ],
+      "correctIndex": 1,
+      "trick": "India-Japan = Dharma Guardian, Veer Guardian, Shinyuu Maitri, JIMEX."
+    },
+    {
+      "id": "stat_spdef_040",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Naval exercise 'SIMBEX' and army exercise 'Agni Warrior' are held between India and which country?",
+      "questionHi": "नौसैनिक अभ्यास 'SIMBEX' और सैन्य अभ्यास 'अग्नि वारियर' भारत और किस देश के बीच आयोजित होते हैं?",
+      "optionsEn": [
+        "Singapore",
+        "Vietnam",
+        "Sri Lanka",
+        "Malaysia"
+      ],
+      "optionsHi": [
+        "सिंगापुर",
+        "वियतनाम",
+        "श्रीलंका",
+        "मलेशिया"
+      ],
+      "correctIndex": 0,
+      "trick": "SIMBEX = Singapore-India Maritime Bilateral Exercise; Bold Kurukshetra is also India-Singapore."
+    },
+    {
+      "id": "stat_spdef_041",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Exercise 'Ajeya Warrior' and 'Konkan' are bilateral exercises between India and which country?",
+      "questionHi": "'अजेय वारियर' और 'कोंकण' अभ्यास भारत और किस देश के बीच द्विपक्षीय अभ्यास हैं?",
+      "optionsEn": [
+        "Germany",
+        "USA",
+        "France",
+        "United Kingdom"
+      ],
+      "optionsHi": [
+        "जर्मनी",
+        "अमेरिका",
+        "फ्रांस",
+        "यूनाइटेड किंगडम (UK)"
+      ],
+      "correctIndex": 3,
+      "trick": "India-UK = Ajeya Warrior (Army), Konkan (Navy), Indradhanush (Air Force)."
+    },
+    {
+      "id": "stat_spdef_042",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Exercise 'INDRA' is a tri-service military exercise between India and which country?",
+      "questionHi": "अभ्यास 'इंद्र' (INDRA) भारत और किस देश के बीच एक त्रि-सेवा सैन्य अभ्यास है?",
+      "optionsEn": [
+        "Iran",
+        "Indonesia",
+        "Israel",
+        "Russia"
+      ],
+      "optionsHi": [
+        "ईरान",
+        "इंडोनेशिया",
+        "इज़राइल",
+        "रूस"
+      ],
+      "correctIndex": 3,
+      "trick": "IND-RA = INDia + RussiA!"
+    },
+    {
+      "id": "stat_spdef_043",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "Exercise 'Kazind' is conducted between India and which Central Asian nation?",
+      "questionHi": "अभ्यास 'काज़िंद' (Kazind) भारत और किस मध्य एशियाई देश के बीच आयोजित किया जाता है?",
+      "optionsEn": [
+        "Tajikistan",
+        "Kazakhstan",
+        "Uzbekistan",
+        "Kyrgyzstan"
+      ],
+      "optionsHi": [
+        "ताजिकिस्तान",
+        "कज़ाकिस्तान",
+        "उज़्बेकिस्तान",
+        "किर्गिस्तान"
+      ],
+      "correctIndex": 1,
+      "trick": "Kazakhstan=Kazind, Kyrgyzstan=Khanjar, Uzbekistan=Dustlik."
+    },
+    {
+      "id": "stat_spdef_044",
+      "ruleId": 0,
+      "topic": "Defence Exercises",
+      "questionEn": "The 'Malabar' multilateral naval exercise involves which four Quad nations?",
+      "questionHi": "'मालाबार' बहुपक्षीय नौसैनिक अभ्यास में कौन-से चार क्वाड (Quad) देश शामिल हैं?",
+      "optionsEn": [
+        "India, USA, Japan, Australia",
+        "India, USA, UK, France",
+        "India, Russia, China, Brazil",
+        "India, Japan, South Korea, USA"
+      ],
+      "optionsHi": [
+        "भारत, अमेरिका, जापान, ऑस्ट्रेलिया",
+        "भारत, अमेरिका, यूके, फ्रांस",
+        "भारत, रूस, चीन, ब्राज़ील",
+        "भारत, जापान, दक्षिण कोरिया, अमेरिका"
+      ],
+      "correctIndex": 0,
+      "trick": "Quad = India, USA, Japan, Australia."
+    },
+    {
+      "id": "stat_spdef_045",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Where is the National Defence Academy (NDA) located?",
+      "questionHi": "राष्ट्रीय रक्षा अकादमी (NDA) कहाँ स्थित है?",
+      "optionsEn": [
+        "Ezhimala",
+        "Wellington",
+        "Khadakwasla (Pune)",
+        "Dehradun"
+      ],
+      "optionsHi": [
+        "एझिमाला",
+        "वेलिंगटन",
+        "खड़कवासला (पुणे)",
+        "देहरादून"
+      ],
+      "correctIndex": 2,
+      "trick": "NDA=Khadakwasla (Pune), IMA=Dehradun, OTA=Chennai/Gaya, INA=Ezhimala (Kerala), AFA=Dundigal (Hyderabad)."
+    },
+    {
+      "id": "stat_spdef_046",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Which operation was launched by India in 1984 to secure the Siachen Glacier?",
+      "questionHi": "1984 में सियाचिन ग्लेशियर को सुरक्षित करने के लिए भारत द्वारा कौन-सा ऑपरेशन शुरू किया गया था?",
+      "optionsEn": [
+        "Operation Vijay",
+        "Operation Meghdoot",
+        "Operation Cactus",
+        "Operation Blue Star"
+      ],
+      "optionsHi": [
+        "ऑपरेशन विजय",
+        "ऑपरेशन मेघदूत",
+        "ऑपरेशन कैक्टस",
+        "ऑपरेशन ब्लू स्टार"
+      ],
+      "correctIndex": 1,
+      "trick": "Operation Meghdoot (13 April 1984) = Siachen; Operation Vijay (1999) = Kargil; Operation Polo (1948) = Hyderabad."
+    },
+    {
+      "id": "stat_spdef_047",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "What is the name of India's indigenously built Anti-Submarine Warfare Corvette / Stealth Frigate project?",
+      "questionHi": "भारत के स्वदेशी स्टेल्थ फ्रिगेट युद्धपोत प्रोजेक्ट का नाम क्या है (जिसमें नीलगिरि, हिमगिरि, उदयगिरि शामिल हैं)?",
+      "optionsEn": [
+        "Project 17A",
+        "Project 15B",
+        "Project 75",
+        "Project 28"
+      ],
+      "optionsHi": [
+        "प्रोजेक्ट 17A",
+        "प्रोजेक्ट 15B",
+        "प्रोजेक्ट 75",
+        "प्रोजेक्ट 28"
+      ],
+      "correctIndex": 0,
+      "trick": "Project 17A = Nilgiri-class frigates; Project 75 = 6 Scorpene submarines (Kalvari, Khanderi, Karanj, Vela, Vagir, Vagsheer)."
+    },
+    {
+      "id": "stat_spdef_048",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Who is the Supreme Commander of the Indian Armed Forces?",
+      "questionHi": "भारतीय सशस्त्र बलों के सर्वोच्च कमांडर कौन होते हैं?",
+      "optionsEn": [
+        "President of India",
+        "Defence Minister",
+        "Chief of Defence Staff",
+        "Prime Minister"
+      ],
+      "optionsHi": [
+        "भारत के राष्ट्रपति",
+        "रक्षा मंत्री",
+        "चीफ ऑफ डिफेंस स्टाफ",
+        "प्रधानमंत्री"
+      ],
+      "correctIndex": 0,
+      "trick": "Article 53(2): President of India is the Supreme Commander of the Defence Forces."
+    },
+    {
+      "id": "stat_spdef_049",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "What is the highest wartime gallantry award in India?",
+      "questionHi": "भारत में युद्धकाल का सर्वोच्च वीरता पुरस्कार कौन-सा है?",
+      "optionsEn": [
+        "Vir Chakra",
+        "Ashoka Chakra",
+        "Maha Vir Chakra",
+        "Param Vir Chakra"
+      ],
+      "optionsHi": [
+        "वीर चक्र",
+        "अशोक चक्र",
+        "महा वीर चक्र",
+        "परम वीर चक्र"
+      ],
+      "correctIndex": 3,
+      "trick": "Wartime = Param Vir Chakra (1st recipient: Major Somnath Sharma); Peacetime = Ashoka Chakra."
+    },
+    {
+      "id": "stat_spdef_050",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Which ballistic missile of India has an intercontinental range of over 5,000 km with MIRV technology?",
+      "questionHi": "भारत की किस बैलिस्टिक मिसाइल की मारक क्षमता 5,000 किमी से अधिक है और इसमें MIRV तकनीक है?",
+      "optionsEn": [
+        "Agni-I",
+        "Agni-V",
+        "Agni-III",
+        "Prithvi-II"
+      ],
+      "optionsHi": [
+        "अग्नि-I",
+        "अग्नि-V",
+        "अग्नि-III",
+        "पृथ्वी-II"
+      ],
+      "correctIndex": 1,
+      "trick": "Agni-V (Mission Divyastra, March 2024) = 5,000+ km ICBM with MIRV (Multiple Independently Targetable Re-entry Vehicles)."
+    },
+    {
+      "id": "stat_spdef_051",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Pinaka, developed by DRDO, is what type of weapon system?",
+      "questionHi": "DRDO द्वारा विकसित 'पिनाका' किस प्रकार की हथियार प्रणाली है?",
+      "optionsEn": [
+        "Radar",
+        "Fighter Jet",
+        "Multi-Barrel Rocket Launcher (MBRL)",
+        "Submarine"
+      ],
+      "optionsHi": [
+        "रडार",
+        "लड़ाकू विमान",
+        "मल्टी-बैरल रॉकेट लॉन्चर (MBRL)",
+        "पनडुब्बी"
+      ],
+      "correctIndex": 2,
+      "trick": "Pinaka (named after Lord Shiva's bow) = Multi-Barrel Rocket Launcher (also exported to Armenia)."
+    },
+    {
+      "id": "stat_spdef_052",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Which country jointly developed the Barak-8 surface-to-air missile system with India?",
+      "questionHi": "भारत के साथ बराक-8 सतह से हवा में मार करने वाली मिसाइल प्रणाली किस देश ने संयुक्त रूप से विकसित की?",
+      "optionsEn": [
+        "USA",
+        "Russia",
+        "France",
+        "Israel"
+      ],
+      "optionsHi": [
+        "अमेरिका",
+        "रूस",
+        "फ्रांस",
+        "इज़राइल"
+      ],
+      "correctIndex": 3,
+      "trick": "Barak-8 = DRDO + IAI (Israel Aerospace Industries)."
+    },
+    {
+      "id": "stat_spdef_053",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Operation Ganga (2022) and Operation Kaveri (2023) were launched by India to evacuate citizens from which countries?",
+      "questionHi": "ऑपरेशन गंगा (2022) और ऑपरेशन कावेरी (2023) भारत द्वारा किन देशों से नागरिकों को निकालने के लिए चलाए गए थे?",
+      "optionsEn": [
+        "Iraq and Libya",
+        "Ukraine and Sudan",
+        "Afghanistan and Israel",
+        "Yemen and Nepal"
+      ],
+      "optionsHi": [
+        "इराक और लीबिया",
+        "यूक्रेन और सूडान",
+        "अफगानिस्तान और इज़राइल",
+        "यमन और नेपाल"
+      ],
+      "correctIndex": 1,
+      "trick": "Ganga=Ukraine, Kaveri=Sudan, Ajay=Israel, Devi Shakti=Afghanistan, Dost=Turkiye/Syria earthquake."
+    },
+    {
+      "id": "stat_spdef_054",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Which border guarding force protects the India–Pakistan and India–Bangladesh borders?",
+      "questionHi": "भारत-पाकिस्तान और भारत-बांग्लादेश सीमाओं की रक्षा कौन-सा सीमा सुरक्षा बल करता है?",
+      "optionsEn": [
+        "BSF",
+        "Assam Rifles",
+        "ITBP",
+        "SSB"
+      ],
+      "optionsHi": [
+        "BSF",
+        "असम राइफल्स",
+        "ITBP",
+        "SSB"
+      ],
+      "correctIndex": 0,
+      "trick": "BSF=Pak/Bangladesh, ITBP=China, SSB=Nepal/Bhutan, Assam Rifles=Myanmar."
+    },
+    {
+      "id": "stat_spdef_055",
+      "ruleId": 0,
+      "topic": "Defence & DRDO",
+      "questionEn": "Which is the oldest paramilitary force in India, raised in 1835?",
+      "questionHi": "1835 में स्थापित भारत का सबसे पुराना अर्धसैनिक बल कौन-सा है?",
+      "optionsEn": [
+        "CRPF",
+        "Assam Rifles",
+        "CISF",
+        "BSF"
+      ],
+      "optionsHi": [
+        "CRPF",
+        "असम राइफल्स",
+        "CISF",
+        "BSF"
+      ],
+      "correctIndex": 1,
+      "trick": "Assam Rifles (1835, HQ: Shillong) = 'Friends of the Hill People'."
+    },
+    {
+      "id": "stat_spdef_056",
+      "ruleId": 0,
+      "topic": "Nuclear Plants",
+      "questionEn": "Which was India's first nuclear power station, commissioned in 1969 in Maharashtra?",
+      "questionHi": "1969 में महाराष्ट्र में स्थापित भारत का पहला परमाणु ऊर्जा स्टेशन कौन-सा था?",
+      "optionsEn": [
+        "Kalpakkam",
+        "Tarapur",
+        "Rawatbhata",
+        "Kudankulam"
+      ],
+      "optionsHi": [
+        "कलपक्कम",
+        "तारापुर",
+        "रावतभाटा",
+        "कुडनकुलम"
+      ],
+      "correctIndex": 1,
+      "trick": "Tarapur (Maharashtra, 1969) = India's 1st nuclear power plant (built with US help)."
+    },
+    {
+      "id": "stat_spdef_057",
+      "ruleId": 0,
+      "topic": "Nuclear Plants",
+      "questionEn": "Kudankulam Nuclear Power Plant, India's largest nuclear power station, is located in which state?",
+      "questionHi": "भारत का सबसे बड़ा परमाणु ऊर्जा स्टेशन कुडनकुलम परमाणु ऊर्जा संयंत्र किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Kerala",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "आंध्र प्रदेश",
+        "केरल",
+        "कर्नाटक"
+      ],
+      "correctIndex": 0,
+      "trick": "Tamil Nadu has TWO nuclear plants: Kudankulam (Russia-assisted) & Kalpakkam (Madras)."
+    },
+    {
+      "id": "stat_spdef_058",
+      "ruleId": 0,
+      "topic": "Nuclear Plants",
+      "questionEn": "Kaiga Nuclear Power Plant is located in which Indian state?",
+      "questionHi": "कैगा परमाणु ऊर्जा संयंत्र भारत के किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Rajasthan",
+        "Gujarat",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "उत्तर प्रदेश",
+        "राजस्थान",
+        "गुजरात",
+        "कर्नाटक"
+      ],
+      "correctIndex": 3,
+      "trick": "7 Major Plants: Tarapur (MH), Rawatbhata (RJ), Narora (UP), Kakrapar (GJ), Kaiga (KA), Kalpakkam & Kudankulam (TN)."
+    },
+    {
+      "id": "stat_spdef_059",
+      "ruleId": 0,
+      "topic": "Nuclear Plants",
+      "questionEn": "Kakrapar Atomic Power Station is situated in which state?",
+      "questionHi": "काकरापार परमाणु ऊर्जा स्टेशन किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Gujarat",
+        "Madhya Pradesh",
+        "Haryana",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "मध्य प्रदेश",
+        "हरियाणा",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 0,
+      "trick": "Kakrapar (Tapi river, Gujarat) hosts India's first indigenous 700 MWe PHWR units."
+    },
+    {
+      "id": "stat_spdef_060",
+      "ruleId": 0,
+      "topic": "Nuclear Plants",
+      "questionEn": "Narora Atomic Power Station is located in which state?",
+      "questionHi": "नरोरा परमाणु ऊर्जा स्टेशन किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "Bihar"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "उत्तर प्रदेश",
+        "उत्तराखंड",
+        "बिहार"
+      ],
+      "correctIndex": 1,
+      "trick": "Narora = Bulandshahr, Uttar Pradesh (on Ganga river); Gorakhpur Nuclear Plant = Fatehabad, Haryana."
+    },
+    {
+      "id": "stat_spdef_061",
+      "ruleId": 0,
+      "topic": "Nuclear Plants",
+      "questionEn": "Who is known as the 'Father of the Indian Nuclear Programme'?",
+      "questionHi": "'भारतीय परमाणु कार्यक्रम का जनक' किसे कहा जाता है?",
+      "optionsEn": [
+        "Dr. Vikram Sarabhai",
+        "Dr. Homi J. Bhabha",
+        "Satyendra Nath Bose",
+        "C.V. Raman"
+      ],
+      "optionsHi": [
+        "डॉ. विक्रम साराभाई",
+        "डॉ. होमी जे. भाभा",
+        "सत्येंद्र नाथ बोस",
+        "सी.वी. रमन"
+      ],
+      "correctIndex": 1,
+      "trick": "BARC (Bhabha Atomic Research Centre) HQ: Trombay, Mumbai; India's 1st nuclear reactor: Apsara (1956)."
+    },
+    {
+      "id": "stat_spdef_062",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the Forest Research Institute (FRI) of India located?",
+      "questionHi": "भारत का वन अनुसंधान संस्थान (FRI) कहाँ स्थित है?",
+      "optionsEn": [
+        "Shimla",
+        "Jabalpur",
+        "Dehradun",
+        "Bhopal"
+      ],
+      "optionsHi": [
+        "शिमला",
+        "जबलपुर",
+        "देहरादून",
+        "भोपाल"
+      ],
+      "correctIndex": 2,
+      "trick": "FRI = Dehradun (Uttarakhand); Wildlife Institute of India (WII) = Dehradun."
+    },
+    {
+      "id": "stat_spdef_063",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the National Dairy Research Institute (NDRI) located?",
+      "questionHi": "राष्ट्रीय डेयरी अनुसंधान संस्थान (NDRI) कहाँ स्थित है?",
+      "optionsEn": [
+        "Ludhiana",
+        "Hisar",
+        "Anand",
+        "Karnal"
+      ],
+      "optionsHi": [
+        "लुधियाना",
+        "हिसार",
+        "आनंद",
+        "करनाल"
+      ],
+      "correctIndex": 3,
+      "trick": "NDRI = Karnal (Haryana); NDDB (National Dairy Development Board) = Anand (Gujarat). Don't confuse!"
+    },
+    {
+      "id": "stat_spdef_064",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the Central Rice Research Institute (CRRI / NRRI) located?",
+      "questionHi": "केंद्रीय चावल अनुसंधान संस्थान (CRRI) कहाँ स्थित है?",
+      "optionsEn": [
+        "Shimla, HP",
+        "Cuttack, Odisha",
+        "Coimbatore, TN",
+        "Kasaragod, Kerala"
+      ],
+      "optionsHi": [
+        "शिमला, हिमाचल प्रदेश",
+        "कटक, ओडिशा",
+        "कोयंबटूर, तमिलनाडु",
+        "कासरगोड, केरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Rice = Cuttack (Odisha); Potato = Shimla (HP); Sugarcane = Lucknow/Coimbatore; Tobacco = Rajahmundry (AP)."
+    },
+    {
+      "id": "stat_spdef_065",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the National Institute of Oceanography (NIO) headquartered?",
+      "questionHi": "राष्ट्रीय समुद्र विज्ञान संस्थान (NIO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Visakhapatnam",
+        "Mumbai",
+        "Kochi",
+        "Dona Paula, Goa"
+      ],
+      "optionsHi": [
+        "विशाखापत्तनम",
+        "मुंबई",
+        "कोच्चि",
+        "डोना पाउला, गोवा"
+      ],
+      "correctIndex": 3,
+      "trick": "NIO = Goa; National Centre for Polar and Ocean Research (NCPOR) = Vasco da Gama, Goa."
+    },
+    {
+      "id": "stat_spdef_066",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the Indian Meteorological Department (IMD) headquartered?",
+      "questionHi": "भारतीय मौसम विज्ञान विभाग (IMD) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Kolkata",
+        "Pune",
+        "Mumbai",
+        "New Delhi"
+      ],
+      "optionsHi": [
+        "कोलकाता",
+        "पुणे",
+        "मुंबई",
+        "नई दिल्ली"
+      ],
+      "correctIndex": 3,
+      "trick": "IMD HQ = Mausam Bhawan, New Delhi (Est. 1875); IITM (Tropical Meteorology) = Pune."
+    },
+    {
+      "id": "stat_spdef_067",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the Archaeological Survey of India (ASI) headquartered?",
+      "questionHi": "भारतीय पुरातत्व सर्वेक्षण (ASI) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Kolkata",
+        "New Delhi",
+        "Agra",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "कोलकाता",
+        "नई दिल्ली",
+        "आगरा",
+        "मुंबई"
+      ],
+      "correctIndex": 1,
+      "trick": "ASI founded 1861 by Alexander Cunningham ('Father of Indian Archaeology'); HQ: New Delhi."
+    },
+    {
+      "id": "stat_spdef_068",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the National Botanical Research Institute (NBRI) and Central Drug Research Institute (CDRI) located?",
+      "questionHi": "राष्ट्रीय वनस्पति अनुसंधान संस्थान (NBRI) और केंद्रीय औषधि अनुसंधान संस्थान (CDRI) कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Kanpur",
+        "New Delhi",
+        "Hyderabad",
+        "Lucknow"
+      ],
+      "optionsHi": [
+        "कानपुर",
+        "नई दिल्ली",
+        "हैदराबाद",
+        "लखनऊ"
+      ],
+      "correctIndex": 3,
+      "trick": "Trick: 'Lucknow me Dawai (CDRI), Poison (IITR) aur Vanaspati (NBRI) sab milta hai!'."
+    },
+    {
+      "id": "stat_spdef_069",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "Where is the Bhabha Atomic Research Centre (BARC) located?",
+      "questionHi": "भाभा परमाणु अनुसंधान केंद्र (BARC) कहाँ स्थित है?",
+      "optionsEn": [
+        "Trombay, Mumbai",
+        "Hyderabad",
+        "Bengaluru",
+        "Kalpakkam, TN"
+      ],
+      "optionsHi": [
+        "ट्रॉम्बे, मुंबई",
+        "हैदराबाद",
+        "बेंगलुरु",
+        "कलपक्कम, तमिलनाडु"
+      ],
+      "correctIndex": 0,
+      "trick": "BARC = Trombay, Mumbai (Est. 1954)."
+    },
+    {
+      "id": "stat_spdef_070",
+      "ruleId": 0,
+      "topic": "Research Institutes",
+      "questionEn": "India's research stations in Antarctica — Dakshin Gangotri, Maitri, and Bharati — are managed by which institute?",
+      "questionHi": "अंटार्कटिका में भारत के अनुसंधान स्टेशन — दक्षिण गंगोत्री, मैत्री और भारती — किस संस्थान द्वारा प्रबंधित हैं?",
+      "optionsEn": [
+        "CSIR",
+        "NCPOR (Goa)",
+        "ISRO",
+        "DRDO"
+      ],
+      "optionsHi": [
+        "CSIR",
+        "NCPOR (गोवा)",
+        "ISRO",
+        "DRDO"
+      ],
+      "correctIndex": 1,
+      "trick": "Antarctica: Dakshin Gangotri (1st, retired), Maitri, Bharati; Arctic station: Himadri (Svalbard, Norway)."
+    },
+    {
+      "id": "stat_spdef_071",
+      "ruleId": 0,
+      "topic": "Science GK",
+      "questionEn": "Which was the first country in the world to launch a national family planning programme in 1952?",
+      "questionHi": "1952 में राष्ट्रीय परिवार नियोजन कार्यक्रम शुरू करने वाला दुनिया का पहला देश कौन-सा था?",
+      "optionsEn": [
+        "India",
+        "China",
+        "USA",
+        "Japan"
+      ],
+      "optionsHi": [
+        "भारत",
+        "चीन",
+        "अमेरिका",
+        "जापान"
+      ],
+      "correctIndex": 0,
+      "trick": "India launched the world's first official National Family Planning Programme in 1952."
+    },
+    {
+      "id": "stat_spdef_072",
+      "ruleId": 0,
+      "topic": "Science GK",
+      "questionEn": "Who is known as the 'Father of the Green Revolution in India'?",
+      "questionHi": "'भारत में हरित क्रांति का जनक' किसे कहा जाता है?",
+      "optionsEn": [
+        "Sam Pitroda",
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Norman Borlaug"
+      ],
+      "optionsHi": [
+        "सैम पित्रोदा",
+        "डॉ. एम.एस. स्वामीनाथन",
+        "डॉ. वर्गीज कुरियन",
+        "नॉर्मन बोरलॉग"
+      ],
+      "correctIndex": 1,
+      "trick": "India Green Rev = M.S. Swaminathan (Bharat Ratna 2024); World = Norman Borlaug; White Rev = Verghese Kurien."
+    },
+    {
+      "id": "stat_spdef_073",
+      "ruleId": 0,
+      "topic": "Science GK",
+      "questionEn": "Which colour revolution is associated with Fish / Aquaculture production in India?",
+      "questionHi": "भारत में कौन-सी क्रांति मत्स्य / जलीय कृषि उत्पादन से संबंधित है?",
+      "optionsEn": [
+        "Pink Revolution",
+        "Blue Revolution",
+        "Silver Revolution",
+        "Yellow Revolution"
+      ],
+      "optionsHi": [
+        "गुलाबी क्रांति",
+        "नीली क्रांति",
+        "रजत क्रांति",
+        "पीली क्रांति"
+      ],
+      "correctIndex": 1,
+      "trick": "Blue=Fish, Yellow=Oilseeds, Silver=Eggs, Golden=Honey/Horticulture, Pink=Onion/Prawns, Red=Meat/Tomato."
+    },
+    {
+      "id": "stat_spdef_074",
+      "ruleId": 0,
+      "topic": "Science GK",
+      "questionEn": "Where is the Indian Institute of Petroleum (IIP) located?",
+      "questionHi": "भारतीय पेट्रोलियम संस्थान (IIP) कहाँ स्थित है?",
+      "optionsEn": [
+        "Vadodara",
+        "Digboi",
+        "Mumbai",
+        "Dehradun"
+      ],
+      "optionsHi": [
+        "वडोदरा",
+        "डिगबोई",
+        "मुंबई",
+        "देहरादून"
+      ],
+      "correctIndex": 3,
+      "trick": "IIP = Dehradun; India's oldest oil refinery = Digboi (Assam, 1901)."
+    },
+    {
+      "id": "stat_spdef_075",
+      "ruleId": 0,
+      "topic": "Science GK",
+      "questionEn": "Where is the Central Leather Research Institute (CLRI) located?",
+      "questionHi": "केंद्रीय चमड़ा अनुसंधान संस्थान (CLRI) कहाँ स्थित है?",
+      "optionsEn": [
+        "Kolkata",
+        "Agra",
+        "Kanpur",
+        "Chennai"
+      ],
+      "optionsHi": [
+        "कोलकाता",
+        "आगरा",
+        "कानपुर",
+        "चेन्नई"
+      ],
+      "correctIndex": 3,
+      "trick": "CLRI = Chennai (classic SSC trap — many guess Kanpur!)."
+    },
+    {
+      "id": "stat_spdef_076",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian woman to climb Mount Everest in 1984?",
+      "questionHi": "1984 में माउंट एवरेस्ट फतह करने वाली पहली भारतीय महिला कौन थीं?",
+      "optionsEn": [
+        "Arunima Sinha",
+        "Bachendri Pal",
+        "Premlata Agarwal",
+        "Santosh Yadav"
+      ],
+      "optionsHi": [
+        "अरुणिमा सिन्हा",
+        "बछेंद्री पाल",
+        "प्रेमलता अग्रवाल",
+        "संतोष यादव"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Indian woman = Bachendri Pal (1984); Twice = Santosh Yadav; 1st female amputee = Arunima Sinha."
+    },
+    {
+      "id": "stat_spdef_077",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first woman Chief Minister of an Indian state?",
+      "questionHi": "किसी भारतीय राज्य की पहली महिला मुख्यमंत्री कौन थीं?",
+      "optionsEn": [
+        "Indira Gandhi",
+        "Sarojini Naidu",
+        "Vijayalakshmi Pandit",
+        "Sucheta Kripalani"
+      ],
+      "optionsHi": [
+        "इंदिरा गांधी",
+        "सरोजिनी नायडू",
+        "विजयलक्ष्मी पंडित",
+        "सुचेता कृपलानी"
+      ],
+      "correctIndex": 3,
+      "trick": "1st Woman CM = Sucheta Kripalani (UP, 1963); 1st Woman Governor = Sarojini Naidu (UP, 1947)."
+    },
+    {
+      "id": "stat_spdef_078",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first woman Judge of the Supreme Court of India?",
+      "questionHi": "भारत के सर्वोच्च न्यायालय की पहली महिला न्यायाधीश कौन थीं?",
+      "optionsEn": [
+        "Leila Seth",
+        "Indu Malhotra",
+        "Justice M. Fathima Beevi",
+        "Anna Chandy"
+      ],
+      "optionsHi": [
+        "लीला सेठ",
+        "इंदु मल्होत्रा",
+        "न्यायमूर्ति एम. फातिमा बीबी",
+        "अन्ना चांडी"
+      ],
+      "correctIndex": 2,
+      "trick": "SC 1st Woman Judge = Fathima Beevi (1989); 1st Woman HC Chief Justice = Leila Seth (Himachal HC)."
+    },
+    {
+      "id": "stat_spdef_079",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian to win an individual Olympic Gold Medal?",
+      "questionHi": "व्यक्तिगत ओलंपिक स्वर्ण पदक जीतने वाले पहले भारतीय कौन थे?",
+      "optionsEn": [
+        "Leander Paes",
+        "Neeraj Chopra",
+        "Abhinav Bindra",
+        "K.D. Jadhav"
+      ],
+      "optionsHi": [
+        "लिएंडर पेस",
+        "नीरज चोपड़ा",
+        "अभिनव बिंद्रा",
+        "के.डी. जाधव"
+      ],
+      "correctIndex": 2,
+      "trick": "Abhinav Bindra (2008 Beijing, 10m Air Rifle); 1st individual Olympic medal = K.D. Jadhav (1952 Bronze); 1st woman = Karnam Malleswari (2000)."
+    },
+    {
+      "id": "stat_spdef_080",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian woman to swim across the English Channel in 1959?",
+      "questionHi": "1959 में इंग्लिश चैनल तैरकर पार करने वाली पहली भारतीय महिला कौन थीं?",
+      "optionsEn": [
+        "Arati Saha",
+        "Shikha Tandon",
+        "Nisha Millet",
+        "Bula Choudhury"
+      ],
+      "optionsHi": [
+        "आरती साहा",
+        "शिखा टंडन",
+        "निशा मिलेट",
+        "बुला चौधरी"
+      ],
+      "correctIndex": 0,
+      "trick": "1st Woman = Arati Saha (1959); 1st Man = Mihir Sen (1958)."
+    },
+    {
+      "id": "stat_spdef_081",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian to win the Miss World title in 1966?",
+      "questionHi": "1966 में मिस वर्ल्ड का खिताब जीतने वाली पहली भारतीय कौन थीं?",
+      "optionsEn": [
+        "Reita Faria",
+        "Priyanka Chopra",
+        "Aishwarya Rai",
+        "Sushmita Sen"
+      ],
+      "optionsHi": [
+        "रीता फारिया",
+        "प्रियंका चोपड़ा",
+        "ऐश्वर्या राय",
+        "सुष्मिता सेन"
+      ],
+      "correctIndex": 0,
+      "trick": "1st Miss World = Reita Faria (1966); 1st Miss Universe = Sushmita Sen (1994)."
+    },
+    {
+      "id": "stat_spdef_082",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian Governor-General of independent India?",
+      "questionHi": "स्वतंत्र भारत के पहले भारतीय गवर्नर-जनरल कौन थे?",
+      "optionsEn": [
+        "Dr. Rajendra Prasad",
+        "Lord Mountbatten",
+        "Sardar Patel",
+        "C. Rajagopalachari"
+      ],
+      "optionsHi": [
+        "डॉ. राजेंद्र प्रसाद",
+        "लॉर्ड माउंटबेटन",
+        "सरदार पटेल",
+        "सी. राजगोपालाचारी"
+      ],
+      "correctIndex": 3,
+      "trick": "1st Governor-General of Free India = Lord Mountbatten; 1st & Last INDIAN Governor-General = C. Rajagopalachari."
+    },
+    {
+      "id": "stat_spdef_083",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian to clear the Indian Civil Services (ICS) exam in 1863?",
+      "questionHi": "1863 में भारतीय सिविल सेवा (ICS) परीक्षा उत्तीर्ण करने वाले पहले भारतीय कौन थे?",
+      "optionsEn": [
+        "Subhas Chandra Bose",
+        "Satyendranath Tagore",
+        "Surendranath Banerjee",
+        "Dadabhai Naoroji"
+      ],
+      "optionsHi": [
+        "सुभाष चंद्र बोस",
+        "सत्येंद्रनाथ टैगोर",
+        "सुरेंद्रनाथ बनर्जी",
+        "दादाभाई नौरोजी"
+      ],
+      "correctIndex": 1,
+      "trick": "Satyendranath Tagore (1863, elder brother of Rabindranath Tagore); 1st Woman IAS = Anna Rajam Malhotra."
+    },
+    {
+      "id": "stat_spdef_084",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Speaker of the Lok Sabha?",
+      "questionHi": "लोकसभा के पहले अध्यक्ष (स्पीकर) कौन थे?",
+      "optionsEn": [
+        "Meira Kumar",
+        "Sardar Hukam Singh",
+        "G.V. Mavalankar",
+        "M.A. Ayyangar"
+      ],
+      "optionsHi": [
+        "मीरा कुमार",
+        "सरदार हुकम सिंह",
+        "जी.वी. मावलंकर",
+        "एम.ए. अयंगर"
+      ],
+      "correctIndex": 2,
+      "trick": "1st Speaker = G.V. Mavalankar ('Father of Lok Sabha'); 1st Woman Speaker = Meira Kumar (2009)."
+    },
+    {
+      "id": "stat_spdef_085",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Chief Election Commissioner of India?",
+      "questionHi": "भारत के पहले मुख्य चुनाव आयुक्त कौन थे?",
+      "optionsEn": [
+        "Sukumar Sen",
+        "T.N. Seshan",
+        "V.S. Ramadevi",
+        "K.V.K. Sundaram"
+      ],
+      "optionsHi": [
+        "सुकुमार सेन",
+        "टी.एन. शेषन",
+        "वी.एस. रमादेवी",
+        "के.वी.के. सुंदरम"
+      ],
+      "correctIndex": 0,
+      "trick": "1st CEC = Sukumar Sen (1950); 1st Woman CEC = V.S. Ramadevi."
+    },
+    {
+      "id": "stat_spdef_086",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first woman President of the United Nations General Assembly (1953)?",
+      "questionHi": "संयुक्त राष्ट्र महासभा की पहली महिला अध्यक्ष (1953) कौन थीं?",
+      "optionsEn": [
+        "Sucheta Kripalani",
+        "Vijaya Lakshmi Pandit",
+        "Sarojini Naidu",
+        "Indira Gandhi"
+      ],
+      "optionsHi": [
+        "सुचेता कृपलानी",
+        "विजयलक्ष्मी पंडित",
+        "सरोजिनी नायडू",
+        "इंदिरा गांधी"
+      ],
+      "correctIndex": 1,
+      "trick": "Vijaya Lakshmi Pandit (1953, 8th session of UNGA)."
+    },
+    {
+      "id": "stat_spdef_087",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian woman to receive the Bharat Ratna?",
+      "questionHi": "भारत रत्न प्राप्त करने वाली पहली भारतीय महिला कौन थीं?",
+      "optionsEn": [
+        "Mother Teresa",
+        "Indira Gandhi",
+        "M.S. Subbulakshmi",
+        "Lata Mangeshkar"
+      ],
+      "optionsHi": [
+        "मदर टेरेसा",
+        "इंदिरा गांधी",
+        "एम.एस. सुब्बुलक्ष्मी",
+        "लता मंगेशकर"
+      ],
+      "correctIndex": 1,
+      "trick": "Indira Gandhi (1971) = 1st Woman Bharat Ratna; M.S. Subbulakshmi (1998) = 1st Musician."
+    },
+    {
+      "id": "stat_spdef_088",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Field Marshal of the Indian Army?",
+      "questionHi": "भारतीय सेना के पहले फील्ड मार्शल कौन थे?",
+      "optionsEn": [
+        "Arjan Singh",
+        "K.M. Cariappa",
+        "Bipin Rawat",
+        "Sam Manekshaw"
+      ],
+      "optionsHi": [
+        "अर्जन सिंह",
+        "के.एम. करियप्पा",
+        "बिपिन रावत",
+        "सैम मानेकशॉ"
+      ],
+      "correctIndex": 3,
+      "trick": "1st Field Marshal = Sam Manekshaw (1973), 2nd = K.M. Cariappa (1986); 1st & only Marshal of IAF = Arjan Singh."
+    },
+    {
+      "id": "stat_spdef_089",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Which was India's first full-length silent feature film (1913) and first talkie film (1931)?",
+      "questionHi": "भारत की पहली मूक फीचर फिल्म (1913) और पहली बोलती फिल्म (1931) क्रमशः कौन-सी थीं?",
+      "optionsEn": [
+        "Mother India & Raja Harishchandra",
+        "Pather Panchali & Alam Ara",
+        "Raja Harishchandra & Alam Ara",
+        "Alam Ara & Kisan Kanya"
+      ],
+      "optionsHi": [
+        "मदर इंडिया और राजा हरिश्चंद्र",
+        "पाथेर पांचाली और आलम आरा",
+        "राजा हरिश्चंद्र और आलम आरा",
+        "आलम आरा और किसान कन्या"
+      ],
+      "correctIndex": 2,
+      "trick": "1st Silent = Raja Harishchandra (1913, Dadasaheb Phalke); 1st Talkie = Alam Ara (1931, Ardeshir Irani); 1st Colour = Kisan Kanya (1937)."
+    },
+    {
+      "id": "stat_spdef_090",
+      "ruleId": 0,
+      "topic": "First in India",
+      "questionEn": "Who was the first Indian to win the Oscar (Academy Award) in 1983?",
+      "questionHi": "1983 में ऑस्कर (अकादमी पुरस्कार) जीतने वाली पहली भारतीय कौन थीं?",
+      "optionsEn": [
+        "Satyajit Ray",
+        "Bhanu Athaiya",
+        "Resul Pookutty",
+        "A.R. Rahman"
+      ],
+      "optionsHi": [
+        "सत्यजीत रे",
+        "भानु अथैया",
+        "रेसुल पुकुट्टी",
+        "ए.आर. रहमान"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhanu Athaiya (1983, Best Costume Design for 'Gandhi')."
+    },
+    {
+      "id": "stat_spdef_091",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the longest railway platform in the world (1,507 metres), located in Karnataka?",
+      "questionHi": "कर्नाटक में स्थित दुनिया का सबसे लंबा रेलवे प्लेटफॉर्म (1,507 मीटर) कौन-सा है?",
+      "optionsEn": [
+        "Kollam Junction",
+        "Kharagpur Junction",
+        "Hubballi (Shree Siddharoodha Swamiji) Junction",
+        "Gorakhpur Junction"
+      ],
+      "optionsHi": [
+        "कोल्लम जंक्शन",
+        "खड़गपुर जंक्शन",
+        "हुबली (श्री सिद्धारूढ़ स्वामीजी) जंक्शन",
+        "गोरखपुर जंक्शन"
+      ],
+      "correctIndex": 2,
+      "trick": "Hubballi Junction (Karnataka, 1,507 m) surpassed Gorakhpur (1,366 m) in 2023."
+    },
+    {
+      "id": "stat_spdef_092",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is India's longest sea bridge (21.8 km), inaugurated in Mumbai in January 2024?",
+      "questionHi": "जनवरी 2024 में मुंबई में उद्घाटित भारत का सबसे लंबा समुद्री पुल (21.8 किमी) कौन-सा है?",
+      "optionsEn": [
+        "Bandra-Worli Sea Link",
+        "Atal Setu (MTHL)",
+        "Bhupen Hazarika Setu",
+        "Bogibeel Bridge"
+      ],
+      "optionsHi": [
+        "बांद्रा-वर्ली सी लिंक",
+        "अटल सेतु (MTHL)",
+        "भूपेन हजारिका सेतु",
+        "बोगीबील ब्रिज"
+      ],
+      "correctIndex": 1,
+      "trick": "Atal Setu (Mumbai Trans Harbour Link, 21.8 km); Longest river bridge = Bhupen Hazarika Setu (Dhola-Sadiya, 9.15 km, Assam)."
+    },
+    {
+      "id": "stat_spdef_093",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the highest rail bridge in the world (359 metres above river bed), located in Jammu & Kashmir?",
+      "questionHi": "जम्मू-कश्मीर में स्थित दुनिया का सबसे ऊंचा रेल पुल (नदी तल से 359 मीटर) कौन-सा है?",
+      "optionsEn": [
+        "Bogibeel Bridge",
+        "Chenab Rail Bridge",
+        "Anji Khad Bridge",
+        "Pamban Bridge"
+      ],
+      "optionsHi": [
+        "बोगीबील ब्रिज",
+        "चिनाब रेल ब्रिज",
+        "अंजी खड्ड पुल",
+        "पंबन ब्रिज"
+      ],
+      "correctIndex": 1,
+      "trick": "Chenab Rail Bridge (Reasi, J&K) = 359 m high (35 m taller than Eiffel Tower!)."
+    },
+    {
+      "id": "stat_spdef_094",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the longest highway tunnel in the world above 10,000 feet, connecting Manali to Lahaul-Spiti?",
+      "questionHi": "मनाली को लाहौल-स्पीति से जोड़ने वाली 10,000 फीट से ऊपर दुनिया की सबसे लंबी हाईवे सुरंग कौन-सी है?",
+      "optionsEn": [
+        "Atal Tunnel (Rohtang)",
+        "Sela Tunnel",
+        "Zoji La Tunnel",
+        "Jawahar Tunnel"
+      ],
+      "optionsHi": [
+        "अटल सुरंग (रोहतांग)",
+        "सेला सुरंग",
+        "जोजिला सुरंग",
+        "जवाहर सुरंग"
+      ],
+      "correctIndex": 0,
+      "trick": "Atal Tunnel = 9.02 km (Himachal Pradesh); Longest road tunnel overall in India = Dr. Syama Prasad Mookerjee (Chenani-Nashri, 9.28 km)."
+    },
+    {
+      "id": "stat_spdef_095",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the world's largest river island, located on the Brahmaputra river in Assam?",
+      "questionHi": "असम में ब्रह्मपुत्र नदी पर स्थित दुनिया का सबसे बड़ा नदी द्वीप कौन-सा है?",
+      "optionsEn": [
+        "Divar Island",
+        "Majuli",
+        "Sagar Island",
+        "Umananda"
+      ],
+      "optionsHi": [
+        "दीवर द्वीप",
+        "माजुली",
+        "सागर द्वीप",
+        "उमानंद"
+      ],
+      "correctIndex": 1,
+      "trick": "Majuli = World's largest river island (also India's first island district); Umananda = Smallest inhabited river island (Assam)."
+    },
+    {
+      "id": "stat_spdef_096",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the largest desert in the world (non-polar) and largest desert in India respectively?",
+      "questionHi": "विश्व का सबसे बड़ा मरुस्थल (गैर-ध्रुवीय) और भारत का सबसे बड़ा मरुस्थल क्रमशः कौन-से हैं?",
+      "optionsEn": [
+        "Sahara & Thar",
+        "Kalahari & Ladakh",
+        "Gobi & Kutch",
+        "Arabian & Thar"
+      ],
+      "optionsHi": [
+        "सहारा और थार",
+        "कालाहारी और लद्दाख",
+        "गोबी और कच्छ",
+        "अरेबियन और थार"
+      ],
+      "correctIndex": 0,
+      "trick": "Largest hot desert = Sahara (Africa); Largest cold desert overall = Antarctica; India = Thar (Rajasthan)."
+    },
+    {
+      "id": "stat_spdef_097",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the highest waterfall in India (455 metres), located on the Varahi river in Karnataka?",
+      "questionHi": "कर्नाटक में वाराही नदी पर स्थित भारत का सबसे ऊंचा जलप्रपात (455 मीटर) कौन-सा है?",
+      "optionsEn": [
+        "Jog Falls",
+        "Kunchikal Falls",
+        "Nohkalikai Falls",
+        "Dudhsagar Falls"
+      ],
+      "optionsHi": [
+        "जोग जलप्रपात",
+        "कुंचिकल जलप्रपात",
+        "नोहकलिकाई जलप्रपात",
+        "दूधसागर जलप्रपात"
+      ],
+      "correctIndex": 1,
+      "trick": "Kunchikal Falls (455 m, Karnataka) = Highest tiered; Nohkalikai (340 m, Meghalaya) = Highest plunge; World highest = Angel Falls (Venezuela)."
+    },
+    {
+      "id": "stat_spdef_098",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the largest freshwater lake in India and largest brackish water lagoon respectively?",
+      "questionHi": "भारत की सबसे बड़ी मीठे पानी की झील और सबसे बड़ी खारे पानी की लैगून झील क्रमशः कौन-सी हैं?",
+      "optionsEn": [
+        "Dal Lake & Pulicat Lake",
+        "Loktak Lake & Sambhar Lake",
+        "Vembanad & Chilika",
+        "Wular Lake & Chilika Lake"
+      ],
+      "optionsHi": [
+        "डल झील और पुलिकट झील",
+        "लोकटक झील और सांभर झील",
+        "वेम्बनाड और चिल्का",
+        "वुलर झील और चिल्का झील"
+      ],
+      "correctIndex": 3,
+      "trick": "Freshwater = Wular (J&K); Brackish Lagoon = Chilika (Odisha); Inland Salt Lake = Sambhar (Rajasthan); Longest = Vembanad (Kerala)."
+    },
+    {
+      "id": "stat_spdef_099",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which state has the longest coastline in India (~1,600 km)?",
+      "questionHi": "भारत में किस राज्य की तटरेखा सबसे लंबी (~1,600 किमी) है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Andhra Pradesh",
+        "Gujarat",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "आंध्र प्रदेश",
+        "गुजरात",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 2,
+      "trick": "Longest coastline: #1 Gujarat, #2 Andhra Pradesh, #3 Tamil Nadu; Shortest = Goa."
+    },
+    {
+      "id": "stat_spdef_100",
+      "ruleId": 0,
+      "topic": "Superlatives",
+      "questionEn": "Which is the highest statue in the world (182 metres), dedicated to Sardar Vallabhbhai Patel in Kevadia, Gujarat?",
+      "questionHi": "केवड़िया, गुजरात में सरदार वल्लभभाई पटेल को समर्पित दुनिया की सबसे ऊंची प्रतिमा (182 मीटर) कौन-सी है?",
+      "optionsEn": [
+        "Statue of Unity",
+        "Statue of Belief",
+        "Statue of Equality",
+        "Statue of Peace"
+      ],
+      "optionsHi": [
+        "स्टैच्यू ऑफ यूनिटी",
+        "स्टैच्यू ऑफ बिलीफ",
+        "स्टैच्यू ऑफ इक्वैलिटी",
+        "स्टैच्यू ऑफ पीस"
+      ],
+      "correctIndex": 0,
+      "trick": "Statue of Unity (182 m, Sadhu Bet island on Narmada river, Sculptor: Ram V. Sutar)."
+    }
+  ]
+}

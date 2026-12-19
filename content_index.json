@@ -1,11 +1,11 @@
 {
-  "version": 7,
+  "version": 8,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
       "id": "static_gk",
       "title": "Static GK",
-      "subtitle": "Topic-wise Bilingual PYQs + Mixed Marathon",
+      "subtitle": "Parks, Dances, Rivers/Temples, Books/HQs & Space/Defence/First in India",
       "chapters": [
         {
           "id": "static_national_parks",
@@ -42,13 +42,22 @@
           "questionCount": 100,
           "assetPath": "chapters/static_books_hq_awards.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_books_hq_awards.json"
+        },
+        {
+          "id": "static_space_defence_science_gk",
+          "subject": "Static GK",
+          "title": "ISRO Space, DRDO Defence, Nuclear Plants, First in India & Superlatives (100 PYQs)",
+          "subtitle": "SSC, Railway, CDS & Banking High-Yield Static GK • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/static_space_defence_science_gk.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_space_defence_science_gk.json"
         }
       ]
     },
     {
       "id": "gs",
       "title": "General Studies (GS)",
-      "subtitle": "Polity, Modern/Ancient/Medieval History, Science, Geography, Economics & Computer",
+      "subtitle": "Polity, History, Science, Geography, Economics, Banking & Computer",
       "chapters": [
         {
           "id": "gs_polity_articles",
@@ -112,6 +121,15 @@
           "questionCount": 100,
           "assetPath": "chapters/gs_computer_awareness.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_computer_awareness.json"
+        },
+        {
+          "id": "gs_banking_financial_awareness",
+          "subject": "Banking & Finance (GS)",
+          "title": "Complete Banking & Financial Awareness: RBI, Digital Pay, Schemes & Markets (100 PYQs)",
+          "subtitle": "IBPS Clerk/PO Mains, RRB Mains, SBI & RBI Guaranteed Bank • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_banking_financial_awareness.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_banking_financial_awareness.json"
         }
       ]
     },
@@ -232,6 +250,15 @@
           "questionCount": 100,
           "assetPath": "chapters/eng_vocab_idioms_pyq.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_idioms_pyq.json"
+        },
+        {
+          "id": "eng_vocab_idioms_pyq_set2",
+          "subject": "English Vocab & Idioms",
+          "title": "High-Freq Vocab, Idioms & One-Word Substitutions — Set 2 (100 PYQs)",
+          "subtitle": "40 New Synonyms/Antonyms + 30 New Idioms + 30 New OWS • Zero Repeat",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_idioms_pyq_set2.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_idioms_pyq_set2.json"
         }
       ]
     }
