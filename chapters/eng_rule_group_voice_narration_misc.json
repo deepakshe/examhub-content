@@ -1,0 +1,2109 @@
+{
+  "id": "eng_rule_group_voice_narration_misc",
+  "section": "english",
+  "subject": "English Grammar",
+  "title": "Voice, Narration, Articles, Pronouns, Tags & Inversion (Rules 39–70, 103–120 • 100 PYQs)",
+  "subtitle": "Completes ALL 120 Golden Rules Practice • SSC & Banking Guaranteed Errors",
+  "questions": [
+    {
+      "id": "eng_misc_001",
+      "ruleId": 39,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'The chef prepares delicious meals.'",
+      "questionHi": "सही Passive Voice चुनें: 'The chef prepares delicious meals.'",
+      "optionsEn": [
+        "Delicious meals are prepared by the chef.",
+        "Delicious meals have been prepared by the chef.",
+        "Delicious meals are being prepared by the chef.",
+        "Delicious meals were prepared by the chef."
+      ],
+      "optionsHi": [
+        "Delicious meals are prepared by the chef.",
+        "Delicious meals have been prepared by the chef.",
+        "Delicious meals are being prepared by the chef.",
+        "Delicious meals were prepared by the chef."
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 39: Simple Present (V1/V1+s) -> Passive: is/am/are + V3."
+    },
+    {
+      "id": "eng_misc_002",
+      "ruleId": 39,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'She is writing a novel.'",
+      "questionHi": "सही Passive Voice चुनें: 'She is writing a novel.'",
+      "optionsEn": [
+        "A novel has been written by her.",
+        "A novel is written by her.",
+        "A novel is being written by her.",
+        "A novel was being written by her."
+      ],
+      "optionsHi": [
+        "A novel has been written by her.",
+        "A novel is written by her.",
+        "A novel is being written by her.",
+        "A novel was being written by her."
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 40: Present Continuous (is/am/are + V-ing) -> is/am/are + being + V3."
+    },
+    {
+      "id": "eng_misc_003",
+      "ruleId": 40,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'They have completed the project.'",
+      "questionHi": "सही Passive Voice चुनें: 'They have completed the project.'",
+      "optionsEn": [
+        "The project has been completed by them.",
+        "The project had been completed by them.",
+        "The project has completed by them.",
+        "The project was completed by them."
+      ],
+      "optionsHi": [
+        "The project has been completed by them.",
+        "The project had been completed by them.",
+        "The project has completed by them.",
+        "The project was completed by them."
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 41: Present Perfect (has/have + V3) -> has/have + been + V3."
+    },
+    {
+      "id": "eng_misc_004",
+      "ruleId": 41,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'The police arrested the thief yesterday.'",
+      "questionHi": "सही Passive Voice चुनें: 'The police arrested the thief yesterday.'",
+      "optionsEn": [
+        "The thief was being arrested by the police yesterday.",
+        "The thief was arrested by the police yesterday.",
+        "The thief had been arrested by the police yesterday.",
+        "The thief is arrested by the police yesterday."
+      ],
+      "optionsHi": [
+        "The thief was being arrested by the police yesterday.",
+        "The thief was arrested by the police yesterday.",
+        "The thief had been arrested by the police yesterday.",
+        "The thief is arrested by the police yesterday."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 42: Simple Past (V2) -> was/were + V3."
+    },
+    {
+      "id": "eng_misc_005",
+      "ruleId": 42,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'He was repairing the car.'",
+      "questionHi": "सही Passive Voice चुनें: 'He was repairing the car.'",
+      "optionsEn": [
+        "The car had been repaired by him.",
+        "The car was being repaired by him.",
+        "The car is being repaired by him.",
+        "The car was repaired by him."
+      ],
+      "optionsHi": [
+        "The car had been repaired by him.",
+        "The car was being repaired by him.",
+        "The car is being repaired by him.",
+        "The car was repaired by him."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 42: Past Continuous (was/were + V-ing) -> was/were + being + V3."
+    },
+    {
+      "id": "eng_misc_006",
+      "ruleId": 43,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Who wrote the Ramayana?'",
+      "questionHi": "सही Passive Voice चुनें: 'Who wrote the Ramayana?'",
+      "optionsEn": [
+        "By whom was the Ramayana written?",
+        "Who was the Ramayana written by?",
+        "By whom is the Ramayana written?",
+        "By whom the Ramayana was written?"
+      ],
+      "optionsHi": [
+        "By whom was the Ramayana written?",
+        "Who was the Ramayana written by?",
+        "By whom is the Ramayana written?",
+        "By whom the Ramayana was written?"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 43: 'Who' changes to 'By whom + helping verb + subject + V3?'."
+    },
+    {
+      "id": "eng_misc_007",
+      "ruleId": 43,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Open the door.'",
+      "questionHi": "सही Passive Voice चुनें: 'Open the door.'",
+      "optionsEn": [
+        "The door should opened.",
+        "Let the door opened.",
+        "You are ordered to opened the door.",
+        "Let the door be opened."
+      ],
+      "optionsHi": [
+        "The door should opened.",
+        "Let the door opened.",
+        "You are ordered to opened the door.",
+        "Let the door be opened."
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 44: Imperative (V1 + Obj) -> 'Let + Obj + be + V3'."
+    },
+    {
+      "id": "eng_misc_008",
+      "ruleId": 44,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'I know him well.'",
+      "questionHi": "सही Passive Voice चुनें: 'I know him well.'",
+      "optionsEn": [
+        "He is known to me well.",
+        "He was known to me well.",
+        "He is known by me well.",
+        "He is known with me well."
+      ],
+      "optionsHi": [
+        "He is known to me well.",
+        "He was known to me well.",
+        "He is known by me well.",
+        "He is known with me well."
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 45 (SSC Trap): 'Known' takes fixed preposition 'TO', never 'by'!"
+    },
+    {
+      "id": "eng_misc_009",
+      "ruleId": 45,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Her behaviour surprised everyone.'",
+      "questionHi": "सही Passive Voice चुनें: 'Her behaviour surprised everyone.'",
+      "optionsEn": [
+        "Everyone was surprised by her behaviour.",
+        "Everyone was surprised at her behaviour.",
+        "Everyone is surprised at her behaviour.",
+        "Everyone was surprised with her behaviour."
+      ],
+      "optionsHi": [
+        "Everyone was surprised by her behaviour.",
+        "Everyone was surprised at her behaviour.",
+        "Everyone is surprised at her behaviour.",
+        "Everyone was surprised with her behaviour."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 45: Surprised / Astonished / Amazed take 'AT' (not 'by') in Passive."
+    },
+    {
+      "id": "eng_misc_010",
+      "ruleId": 45,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Smoke filled the room.'",
+      "questionHi": "सही Passive Voice चुनें: 'Smoke filled the room.'",
+      "optionsEn": [
+        "The room is filled with smoke.",
+        "The room was filled with smoke.",
+        "The room had filled with smoke.",
+        "The room was filled by smoke."
+      ],
+      "optionsHi": [
+        "The room is filled with smoke.",
+        "The room was filled with smoke.",
+        "The room had filled with smoke.",
+        "The room was filled by smoke."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 45: Filled / Covered / Crowded take 'WITH' in Passive Voice."
+    },
+    {
+      "id": "eng_misc_011",
+      "ruleId": 46,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'One must keep one's promises.'",
+      "questionHi": "सही Passive Voice चुनें: 'One must keep one's promises.'",
+      "optionsEn": [
+        "One's promises must be kept by one.",
+        "Promises should kept.",
+        "Promises must have been kept.",
+        "Promises must be kept."
+      ],
+      "optionsHi": [
+        "One's promises must be kept by one.",
+        "Promises should kept.",
+        "Promises must have been kept.",
+        "Promises must be kept."
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 46: Modal + V1 -> Modal + be + V3; vague agent 'by one' is omitted."
+    },
+    {
+      "id": "eng_misc_012",
+      "ruleId": 46,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'It is time to close the shop.'",
+      "questionHi": "सही Passive Voice चुनें: 'It is time to close the shop.'",
+      "optionsEn": [
+        "It is time to be closed the shop.",
+        "The shop is time to be closed.",
+        "It is time the shop was closed.",
+        "It is time for the shop to be closed."
+      ],
+      "optionsHi": [
+        "It is time to be closed the shop.",
+        "The shop is time to be closed.",
+        "It is time the shop was closed.",
+        "It is time for the shop to be closed."
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 47: 'It is time + to + V1 + Obj' -> 'It is time + for + Obj + to be + V3'."
+    },
+    {
+      "id": "eng_misc_013",
+      "ruleId": 47,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Honey tastes sweet.'",
+      "questionHi": "सही Passive Voice चुनें: 'Honey tastes sweet.'",
+      "optionsEn": [
+        "Honey was sweet when tasted.",
+        "Honey is tasted sweet.",
+        "Honey is sweet when it is tasted.",
+        "Sweet is tasted by honey."
+      ],
+      "optionsHi": [
+        "Honey was sweet when tasted.",
+        "Honey is tasted sweet.",
+        "Honey is sweet when it is tasted.",
+        "Sweet is tasted by honey."
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 48 (Quasi-Passive): Subject + is/are + Adj + when it is + V3."
+    },
+    {
+      "id": "eng_misc_014",
+      "ruleId": 47,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Did he break the glass?'",
+      "questionHi": "सही Passive Voice चुनें: 'Did he break the glass?'",
+      "optionsEn": [
+        "Was the glass broken by him?",
+        "Were the glass broken by him?",
+        "Had the glass broken by him?",
+        "Is the glass broken by him?"
+      ],
+      "optionsHi": [
+        "Was the glass broken by him?",
+        "Were the glass broken by him?",
+        "Had the glass broken by him?",
+        "Is the glass broken by him?"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 42: Interrogative Simple Past ('Did + Sub + V1') -> 'Was/Were + Obj + V3?'."
+    },
+    {
+      "id": "eng_misc_015",
+      "ruleId": 48,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Please help the poor.'",
+      "questionHi": "सही Passive Voice चुनें: 'Please help the poor.'",
+      "optionsEn": [
+        "The poor should be helped by you.",
+        "You are requested to help the poor.",
+        "You are ordered to help the poor.",
+        "Let the poor be helped please."
+      ],
+      "optionsHi": [
+        "The poor should be helped by you.",
+        "You are requested to help the poor.",
+        "You are ordered to help the poor.",
+        "Let the poor be helped please."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 44: Sentences with 'Please/Kindly' -> 'You are requested to + V1'."
+    },
+    {
+      "id": "eng_misc_016",
+      "ruleId": 48,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Active Voice: 'The match will have been won by India.'",
+      "questionHi": "सही Active Voice चुनें: 'The match will have been won by India.'",
+      "optionsEn": [
+        "India has won the match.",
+        "India will have won the match.",
+        "India will win the match.",
+        "India would have won the match."
+      ],
+      "optionsHi": [
+        "India has won the match.",
+        "India will have won the match.",
+        "India will win the match.",
+        "India would have won the match."
+      ],
+      "correctIndex": 1,
+      "trick": "Future Perfect Passive ('will have been + V3') -> Active ('will have + V3')."
+    },
+    {
+      "id": "eng_misc_017",
+      "ruleId": 48,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Someone has stolen my purse.'",
+      "questionHi": "सही Passive Voice चुनें: 'Someone has stolen my purse.'",
+      "optionsEn": [
+        "My purse has been stolen.",
+        "My purse had been stolen.",
+        "My purse was stolen by someone.",
+        "My purse is stolen."
+      ],
+      "optionsHi": [
+        "My purse has been stolen.",
+        "My purse had been stolen.",
+        "My purse was stolen by someone.",
+        "My purse is stolen."
+      ],
+      "correctIndex": 0,
+      "trick": "Vague subjects like 'Someone/Somebody/People' are dropped in Passive."
+    },
+    {
+      "id": "eng_misc_018",
+      "ruleId": 48,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'They made him captain.'",
+      "questionHi": "सही Passive Voice चुनें: 'They made him captain.'",
+      "optionsEn": [
+        "He is made captain.",
+        "He had been made captain.",
+        "Captain was made him by them.",
+        "He was made captain by them."
+      ],
+      "optionsHi": [
+        "He is made captain.",
+        "He had been made captain.",
+        "Captain was made him by them.",
+        "He was made captain by them."
+      ],
+      "correctIndex": 3,
+      "trick": "Object 'him' becomes subject 'He'; complement 'captain' stays after V3."
+    },
+    {
+      "id": "eng_misc_019",
+      "ruleId": 48,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Do not insult the weak.'",
+      "questionHi": "सही Passive Voice चुनें: 'Do not insult the weak.'",
+      "optionsEn": [
+        "Let the weak not be insulted.",
+        "The weak are not insulted.",
+        "Let not the weak insulted.",
+        "You are advised not insult the weak."
+      ],
+      "optionsHi": [
+        "Let the weak not be insulted.",
+        "The weak are not insulted.",
+        "Let not the weak insulted.",
+        "You are advised not insult the weak."
+      ],
+      "correctIndex": 0,
+      "trick": "Negative Imperative -> 'Let + Obj + not + be + V3'."
+    },
+    {
+      "id": "eng_misc_020",
+      "ruleId": 48,
+      "topic": "Active-Passive",
+      "questionEn": "Choose the correct Passive Voice: 'Can you solve this puzzle?'",
+      "questionHi": "सही Passive Voice चुनें: 'Can you solve this puzzle?'",
+      "optionsEn": [
+        "Is this puzzle solved by you?",
+        "Could this puzzle be solved by you?",
+        "Can this puzzle solved by you?",
+        "Can this puzzle be solved by you?"
+      ],
+      "optionsHi": [
+        "Is this puzzle solved by you?",
+        "Could this puzzle be solved by you?",
+        "Can this puzzle solved by you?",
+        "Can this puzzle be solved by you?"
+      ],
+      "correctIndex": 3,
+      "trick": "Modal Interrogative: 'Can + Sub + V1' -> 'Can + Obj + be + V3?' (never change Can to Could in Voice!)."
+    },
+    {
+      "id": "eng_misc_021",
+      "ruleId": 49,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: He said, \"I am busy now.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"I am busy now.\"",
+      "optionsEn": [
+        "He told that he was busy then.",
+        "He said that I was busy then.",
+        "He said that he is busy now.",
+        "He said that he was busy then."
+      ],
+      "optionsHi": [
+        "He told that he was busy then.",
+        "He said that I was busy then.",
+        "He said that he is busy now.",
+        "He said that he was busy then."
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 49: 'am' -> 'was', 'now' -> 'then', 'I' -> 'he'; never use 'told' without an object!"
+    },
+    {
+      "id": "eng_misc_022",
+      "ruleId": 49,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: The teacher said, \"Honesty is the best policy.\"",
+      "questionHi": "Indirect Speech में बदलें: The teacher said, \"Honesty is the best policy.\"",
+      "optionsEn": [
+        "The teacher said that honesty is the best policy.",
+        "The teacher said honesty had been the best policy.",
+        "The teacher said that honesty was the best policy.",
+        "The teacher told that honesty is the best policy."
+      ],
+      "optionsHi": [
+        "The teacher said that honesty is the best policy.",
+        "The teacher said honesty had been the best policy.",
+        "The teacher said that honesty was the best policy.",
+        "The teacher told that honesty is the best policy."
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 50: Universal truths & proverbs NEVER change tense in Indirect Speech!"
+    },
+    {
+      "id": "eng_misc_023",
+      "ruleId": 50,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: She said to me, \"Do you like coffee?\"",
+      "questionHi": "Indirect Speech में बदलें: She said to me, \"Do you like coffee?\"",
+      "optionsEn": [
+        "She asked me whether did I like coffee.",
+        "She asked me that if I liked coffee.",
+        "She asked me if I like coffee.",
+        "She asked me if I liked coffee."
+      ],
+      "optionsHi": [
+        "She asked me whether did I like coffee.",
+        "She asked me that if I liked coffee.",
+        "She asked me if I like coffee.",
+        "She asked me if I liked coffee."
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 51: Yes/No questions use 'if/whether' (NEVER 'that if'), and statement order (Sub + Verb)."
+    },
+    {
+      "id": "eng_misc_024",
+      "ruleId": 51,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: He said to her, \"Where do you live?\"",
+      "questionHi": "Indirect Speech में बदलें: He said to her, \"Where do you live?\"",
+      "optionsEn": [
+        "He asked her where she lived.",
+        "He asked her where she lives.",
+        "He asked her that where she lived.",
+        "He asked her where did she live."
+      ],
+      "optionsHi": [
+        "He asked her where she lived.",
+        "He asked her where she lives.",
+        "He asked her that where she lived.",
+        "He asked her where did she live."
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 51: WH-questions drop 'do/does/did' and use assertive order: 'where + subject + V2'."
+    },
+    {
+      "id": "eng_misc_025",
+      "ruleId": 52,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: Ravi said, \"I bought a car yesterday.\"",
+      "questionHi": "Indirect Speech में बदलें: Ravi said, \"I bought a car yesterday.\"",
+      "optionsEn": [
+        "Ravi said that he had bought a car the previous day.",
+        "Ravi said that he has bought a car yesterday.",
+        "Ravi said that he bought a car the previous day.",
+        "Ravi said that he had bought a car yesterday."
+      ],
+      "optionsHi": [
+        "Ravi said that he had bought a car the previous day.",
+        "Ravi said that he has bought a car yesterday.",
+        "Ravi said that he bought a car the previous day.",
+        "Ravi said that he had bought a car yesterday."
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 52: Simple Past (V2) -> Past Perfect (had + V3), and 'yesterday' -> 'the previous day'."
+    },
+    {
+      "id": "eng_misc_026",
+      "ruleId": 52,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: She said, \"I will call you tomorrow.\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"I will call you tomorrow.\"",
+      "optionsEn": [
+        "She said that she would call me the next day.",
+        "She said that she will call me the next day.",
+        "She said that she should call me the next day.",
+        "She said that she would call you tomorrow."
+      ],
+      "optionsHi": [
+        "She said that she would call me the next day.",
+        "She said that she will call me the next day.",
+        "She said that she should call me the next day.",
+        "She said that she would call you tomorrow."
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 52: 'will' -> 'would', 'tomorrow' -> 'the next day / the following day'."
+    },
+    {
+      "id": "eng_misc_027",
+      "ruleId": 53,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: The doctor said to the patient, \"Take medicines regularly.\"",
+      "questionHi": "Indirect Speech में बदलें: The doctor said to the patient, \"Take medicines regularly.\"",
+      "optionsEn": [
+        "The doctor said the patient to take medicines regularly.",
+        "The doctor advised the patient that take medicines regularly.",
+        "The doctor ordered the patient taking medicines regularly.",
+        "The doctor advised the patient to take medicines regularly."
+      ],
+      "optionsHi": [
+        "The doctor said the patient to take medicines regularly.",
+        "The doctor advised the patient that take medicines regularly.",
+        "The doctor ordered the patient taking medicines regularly.",
+        "The doctor advised the patient to take medicines regularly."
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 53: Imperative sentences use 'advised/ordered/requested + Obj + to + V1'."
+    },
+    {
+      "id": "eng_misc_028",
+      "ruleId": 53,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: My father said to me, \"Do not waste your time.\"",
+      "questionHi": "Indirect Speech में बदलें: My father said to me, \"Do not waste your time.\"",
+      "optionsEn": [
+        "My father told me do not waste my time.",
+        "My father advised me to not waste your time.",
+        "My father advised me not to waste my time.",
+        "My father forbade me not to waste my time."
+      ],
+      "optionsHi": [
+        "My father told me do not waste my time.",
+        "My father advised me to not waste your time.",
+        "My father advised me not to waste my time.",
+        "My father forbade me not to waste my time."
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 53 Trap: 'forbade' is already negative (never write 'forbade... not to')! Use 'advised me not to' or 'forbade me to'."
+    },
+    {
+      "id": "eng_misc_029",
+      "ruleId": 54,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: He said, \"Alas! I am ruined.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"Alas! I am ruined.\"",
+      "optionsEn": [
+        "He said with sorrow that I was ruined.",
+        "He exclaimed with joy that he was ruined.",
+        "He exclaimed with sorrow that he was ruined.",
+        "He exclaimed with sorrow that he is ruined."
+      ],
+      "optionsHi": [
+        "He said with sorrow that I was ruined.",
+        "He exclaimed with joy that he was ruined.",
+        "He exclaimed with sorrow that he was ruined.",
+        "He exclaimed with sorrow that he is ruined."
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 54: Exclamatory 'Alas!' -> 'exclaimed with sorrow that'; 'Hurrah!' -> 'exclaimed with joy that'."
+    },
+    {
+      "id": "eng_misc_030",
+      "ruleId": 54,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: She said to me, \"May God bless you!\"",
+      "questionHi": "Indirect Speech में बदलें: She said to me, \"May God bless you!\"",
+      "optionsEn": [
+        "She wished me that God bless me.",
+        "She prayed that God might bless me.",
+        "She prayed that God may bless me.",
+        "She said that God might bless you."
+      ],
+      "optionsHi": [
+        "She wished me that God bless me.",
+        "She prayed that God might bless me.",
+        "She prayed that God may bless me.",
+        "She said that God might bless you."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 54 (Optative): 'May' -> 'might', verb 'prayed/wished'."
+    },
+    {
+      "id": "eng_misc_031",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: He says, \"I am going to Delhi.\"",
+      "questionHi": "Indirect Speech में बदलें: He says, \"I am going to Delhi.\"",
+      "optionsEn": [
+        "He says that he was going to Delhi.",
+        "He says that he is going to Delhi.",
+        "He says that I am going to Delhi.",
+        "He said that he is going to Delhi."
+      ],
+      "optionsHi": [
+        "He says that he was going to Delhi.",
+        "He says that he is going to Delhi.",
+        "He says that I am going to Delhi.",
+        "He said that he is going to Delhi."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 55: When reporting verb is in Present ('says') or Future ('will say'), reported tense does NOT change!"
+    },
+    {
+      "id": "eng_misc_032",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: He said, \"Let us go for a walk.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"Let us go for a walk.\"",
+      "optionsEn": [
+        "He suggested that they went for a walk.",
+        "He suggested that they should go for a walk.",
+        "He said that let us go for a walk.",
+        "He ordered to go for a walk."
+      ],
+      "optionsHi": [
+        "He suggested that they went for a walk.",
+        "He suggested that they should go for a walk.",
+        "He said that let us go for a walk.",
+        "He ordered to go for a walk."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 55: 'Let us' -> 'suggested/proposed that they/we should + V1'."
+    },
+    {
+      "id": "eng_misc_033",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: The captain said, \"Bravo! You have played well.\"",
+      "questionHi": "Indirect Speech में बदलें: The captain said, \"Bravo! You have played well.\"",
+      "optionsEn": [
+        "The captain exclaimed with sorrow that they had played well.",
+        "The captain applauded them, saying that they had played well.",
+        "The captain said bravo that they played well.",
+        "The captain applauded them that they have played well."
+      ],
+      "optionsHi": [
+        "The captain exclaimed with sorrow that they had played well.",
+        "The captain applauded them, saying that they had played well.",
+        "The captain said bravo that they played well.",
+        "The captain applauded them that they have played well."
+      ],
+      "correctIndex": 1,
+      "trick": "'Bravo!' -> 'applauded + Obj + saying that'; 'have played' -> 'had played'."
+    },
+    {
+      "id": "eng_misc_034",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: She said, \"I have been waiting for two hours.\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"I have been waiting for two hours.\"",
+      "optionsEn": [
+        "She said that she had been waiting for two hours.",
+        "She said that she was waiting for two hours.",
+        "She said that she would be waiting for two hours.",
+        "She said that she has been waiting for two hours."
+      ],
+      "optionsHi": [
+        "She said that she had been waiting for two hours.",
+        "She said that she was waiting for two hours.",
+        "She said that she would be waiting for two hours.",
+        "She said that she has been waiting for two hours."
+      ],
+      "correctIndex": 0,
+      "trick": "Present Perfect Continuous ('have been + V-ing') -> Past Perfect Continuous ('had been + V-ing')."
+    },
+    {
+      "id": "eng_misc_035",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: He said to me, \"Can you swim?\"",
+      "questionHi": "Indirect Speech में बदलें: He said to me, \"Can you swim?\"",
+      "optionsEn": [
+        "He asked me that could I swim.",
+        "He asked me whether you could swim.",
+        "He asked me if I can swim.",
+        "He asked me if I could swim."
+      ],
+      "optionsHi": [
+        "He asked me that could I swim.",
+        "He asked me whether you could swim.",
+        "He asked me if I can swim.",
+        "He asked me if I could swim."
+      ],
+      "correctIndex": 3,
+      "trick": "'Can' -> 'could' in Indirect Speech when reporting verb is Past ('said')."
+    },
+    {
+      "id": "eng_misc_036",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: He said, \"What a beautiful painting!\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"What a beautiful painting!\"",
+      "optionsEn": [
+        "He exclaimed that it was a very beautiful painting.",
+        "He asked what a beautiful painting it was.",
+        "He said that what a beautiful painting.",
+        "He exclaimed that it is a very beautiful painting."
+      ],
+      "optionsHi": [
+        "He exclaimed that it was a very beautiful painting.",
+        "He asked what a beautiful painting it was.",
+        "He said that what a beautiful painting.",
+        "He exclaimed that it is a very beautiful painting."
+      ],
+      "correctIndex": 0,
+      "trick": "Exclamatory 'What a + Adj' -> 'exclaimed that it was a very + Adj'."
+    },
+    {
+      "id": "eng_misc_037",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: Rahul said, \"I must finish this work today.\"",
+      "questionHi": "Indirect Speech में बदलें: Rahul said, \"I must finish this work today.\"",
+      "optionsEn": [
+        "Rahul said that he had to finish this work today.",
+        "Rahul said that he has to finish that work that day.",
+        "Rahul said that he must finished that work today.",
+        "Rahul said that he had to finish that work that day."
+      ],
+      "optionsHi": [
+        "Rahul said that he had to finish this work today.",
+        "Rahul said that he has to finish that work that day.",
+        "Rahul said that he must finished that work today.",
+        "Rahul said that he had to finish that work that day."
+      ],
+      "correctIndex": 3,
+      "trick": "'must' (obligation) -> 'had to'; 'this' -> 'that'; 'today' -> 'that day'."
+    },
+    {
+      "id": "eng_misc_038",
+      "ruleId": 55,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech: She said, \"Two and two make four.\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"Two and two make four.\"",
+      "optionsEn": [
+        "She said that two and two make four.",
+        "She said that two and two made four.",
+        "She said that two and two had made four.",
+        "She told that two and two make four."
+      ],
+      "optionsHi": [
+        "She said that two and two make four.",
+        "She said that two and two made four.",
+        "She said that two and two had made four.",
+        "She told that two and two make four."
+      ],
+      "correctIndex": 0,
+      "trick": "Mathematical fact = Universal truth -> Tense remains unchanged!"
+    },
+    {
+      "id": "eng_misc_039",
+      "ruleId": 56,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'He is ___ honest officer and ___ university professor.'",
+      "questionHi": "रिक्त स्थान भरें: 'He is ___ honest officer and ___ university professor.'",
+      "optionsEn": [
+        "a, an",
+        "the, a",
+        "an, an",
+        "an, a"
+      ],
+      "optionsHi": [
+        "a, an",
+        "the, a",
+        "an, an",
+        "an, a"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 56 (Sound Rule): 'honest' starts with vowel sound 'o' -> AN; 'university' starts with consonant sound 'yu' -> A!"
+    },
+    {
+      "id": "eng_misc_040",
+      "ruleId": 56,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'She wants to become ___ MLA and ___ European citizen.'",
+      "questionHi": "रिक्त स्थान भरें: 'She wants to become ___ MLA and ___ European citizen.'",
+      "optionsEn": [
+        "an, an",
+        "a, a",
+        "an, a",
+        "a, an"
+      ],
+      "optionsHi": [
+        "an, an",
+        "a, a",
+        "an, a",
+        "a, an"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 56: 'MLA' starts with vowel sound 'em' -> AN; 'European' starts with 'yu' -> A."
+    },
+    {
+      "id": "eng_misc_041",
+      "ruleId": 57,
+      "topic": "Articles",
+      "questionEn": "Spot the error: 'The gold is a precious metal.'",
+      "questionHi": "त्रुटि पहचानें: 'The gold is a precious metal.'",
+      "optionsEn": [
+        "Change 'a' to 'the'",
+        "Remove 'The' before gold",
+        "Change 'is' to 'are'",
+        "No error"
+      ],
+      "optionsHi": [
+        "'a' को 'the' करें",
+        "gold से पहले 'The' हटाएँ",
+        "'is' को 'are' करें",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 57: No article before Material/Abstract nouns in general sense (Gold is precious; BUT 'The gold of Kolar is pure')."
+    },
+    {
+      "id": "eng_misc_042",
+      "ruleId": 58,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: '___ higher you climb, ___ colder it gets.'",
+      "questionHi": "रिक्त स्थान भरें: '___ higher you climb, ___ colder it gets.'",
+      "optionsEn": [
+        "No article, no article",
+        "The, the",
+        "The, a",
+        "A, a"
+      ],
+      "optionsHi": [
+        "No article, no article",
+        "The, the",
+        "The, a",
+        "A, a"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 58 (Parallel Comparison): 'The + Comparative ..., the + Comparative ...'."
+    },
+    {
+      "id": "eng_misc_043",
+      "ruleId": 58,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'Kalidasa is called ___ Shakespeare of India.'",
+      "questionHi": "रिक्त स्थान भरें: 'Kalidasa is called ___ Shakespeare of India.'",
+      "optionsEn": [
+        "No article",
+        "the",
+        "an",
+        "a"
+      ],
+      "optionsHi": [
+        "No article",
+        "the",
+        "an",
+        "a"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 59: Use 'THE' before a Proper Noun used as a Common Noun for comparison."
+    },
+    {
+      "id": "eng_misc_044",
+      "ruleId": 59,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'He plays ___ violin very well, and his brother plays ___ cricket.'",
+      "questionHi": "रिक्त स्थान भरें: 'He plays ___ violin very well, and his brother plays ___ cricket.'",
+      "optionsEn": [
+        "the, no article",
+        "no article, no article",
+        "the, the",
+        "a, the"
+      ],
+      "optionsHi": [
+        "the, no article",
+        "no article, no article",
+        "the, the",
+        "a, the"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 60: 'THE' before musical instruments (the violin), ZERO article before sports/games (cricket)!"
+    },
+    {
+      "id": "eng_misc_045",
+      "ruleId": 59,
+      "topic": "Articles",
+      "questionEn": "Spot the error: 'He went to the bed early last night.'",
+      "questionHi": "त्रुटि पहचानें: 'He went to the bed early last night.'",
+      "optionsEn": [
+        "No error",
+        "Add 'an' before early",
+        "Change 'went' to 'gone'",
+        "Remove 'the' before bed"
+      ],
+      "optionsHi": [
+        "कोई त्रुटि नहीं",
+        "early से पहले 'an' जोड़ें",
+        "'went' को 'gone' करें",
+        "bed से पहले 'the' हटाएँ"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 61: No 'the' before school, hospital, prison, bed, church when visited for their PRIMARY purpose!"
+    },
+    {
+      "id": "eng_misc_046",
+      "ruleId": 60,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: '___ Ganga is considered a sacred river in India.'",
+      "questionHi": "रिक्त स्थान भरें: '___ Ganga is considered a sacred river in India.'",
+      "optionsEn": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "optionsHi": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "correctIndex": 2,
+      "trick": "Use 'THE' before rivers, oceans, mountain ranges (The Himalayas), newspapers & holy books — NOT single peaks (Mount Everest)!"
+    },
+    {
+      "id": "eng_misc_047",
+      "ruleId": 60,
+      "topic": "Articles",
+      "questionEn": "Spot the error: 'The Mount Everest is the highest peak in the world.'",
+      "questionHi": "त्रुटि पहचानें: 'The Mount Everest is the highest peak in the world.'",
+      "optionsEn": [
+        "Remove 'the' before highest",
+        "No error",
+        "Remove 'The' before Mount Everest",
+        "Remove 'the' before world"
+      ],
+      "optionsHi": [
+        "highest से पहले 'the' हटाएँ",
+        "कोई त्रुटि नहीं",
+        "Mount Everest से पहले 'The' हटाएँ",
+        "world से पहले 'the' हटाएँ"
+      ],
+      "correctIndex": 2,
+      "trick": "Mountain RANGES take 'The' (The Himalayas), but INDIVIDUAL peaks take NO article (Mount Everest, K2)."
+    },
+    {
+      "id": "eng_misc_048",
+      "ruleId": 60,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'I saw ___ one-eyed man carrying ___ umbrella.'",
+      "questionHi": "रिक्त स्थान भरें: 'I saw ___ one-eyed man carrying ___ umbrella.'",
+      "optionsEn": [
+        "a, a",
+        "an, a",
+        "an, an",
+        "a, an"
+      ],
+      "optionsHi": [
+        "a, a",
+        "an, a",
+        "an, an",
+        "a, an"
+      ],
+      "correctIndex": 3,
+      "trick": "'one' starts with 'wa' sound -> A; 'umbrella' starts with 'a' sound -> AN."
+    },
+    {
+      "id": "eng_misc_049",
+      "ruleId": 60,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'He is ___ better of the two candidates.'",
+      "questionHi": "रिक्त स्थान भरें: 'He is ___ better of the two candidates.'",
+      "optionsEn": [
+        "an",
+        "No article",
+        "a",
+        "the"
+      ],
+      "optionsHi": [
+        "an",
+        "No article",
+        "a",
+        "the"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 58: Use 'THE' before Comparative degree when 'of the two' is present!"
+    },
+    {
+      "id": "eng_misc_050",
+      "ruleId": 60,
+      "topic": "Articles",
+      "questionEn": "Spot the error: 'The rich should help poor.'",
+      "questionHi": "त्रुटि पहचानें: 'The rich should help poor.'",
+      "optionsEn": [
+        "No error",
+        "Use 'the poor' instead of 'poor'",
+        "Change 'should' to 'must'",
+        "Remove 'The' before rich"
+      ],
+      "optionsHi": [
+        "कोई त्रुटि नहीं",
+        "'poor' की जगह 'the poor' करें",
+        "'should' को 'must' करें",
+        "rich से पहले 'The' हटाएँ"
+      ],
+      "correctIndex": 1,
+      "trick": "'The + Adjective' represents the entire class (The rich, the poor, the blind) and takes a plural verb."
+    },
+    {
+      "id": "eng_misc_051",
+      "ruleId": 60,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'We had ___ dinner at 9 PM yesterday.'",
+      "questionHi": "रिक्त स्थान भरें: 'We had ___ dinner at 9 PM yesterday.'",
+      "optionsEn": [
+        "a",
+        "the",
+        "No article",
+        "an"
+      ],
+      "optionsHi": [
+        "a",
+        "the",
+        "No article",
+        "an"
+      ],
+      "correctIndex": 2,
+      "trick": "Zero article before regular meals (breakfast, lunch, dinner) unless qualified by an adjective ('a delicious dinner')."
+    },
+    {
+      "id": "eng_misc_052",
+      "ruleId": 60,
+      "topic": "Articles",
+      "questionEn": "Fill in the blank: 'English is ___ language of ___ English.'",
+      "questionHi": "रिक्त स्थान भरें: 'English is ___ language of ___ English.'",
+      "optionsEn": [
+        "the, the",
+        "no article, the",
+        "the, a",
+        "a, no article"
+      ],
+      "optionsHi": [
+        "the, the",
+        "no article, the",
+        "the, a",
+        "a, no article"
+      ],
+      "correctIndex": 0,
+      "trick": "No article before language name ('English'), but 'The English' means the people of England!"
+    },
+    {
+      "id": "eng_misc_053",
+      "ruleId": 61,
+      "topic": "Pronouns",
+      "questionEn": "Choose the correct sentence (Pronoun Order for positive sense):",
+      "questionHi": "सही वाक्य चुनें (सकारात्मक भाव में Pronoun का क्रम):",
+      "optionsEn": [
+        "You, I and he will go to the party.",
+        "You, he and I will go to the party.",
+        "I, you and he will go to the party.",
+        "He, you and I will go to the party."
+      ],
+      "optionsHi": [
+        "You, I and he will go to the party.",
+        "You, he and I will go to the party.",
+        "I, you and he will go to the party.",
+        "He, you and I will go to the party."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 61 (231 Rule): Positive sense = 2nd, 3rd, 1st (You, he and I); Confession/Mistake/Plural = 123 (I, you and he are guilty)."
+    },
+    {
+      "id": "eng_misc_054",
+      "ruleId": 61,
+      "topic": "Pronouns",
+      "questionEn": "Choose the correct sentence (Confessing a mistake):",
+      "questionHi": "सही वाक्य चुनें (गलती स्वीकार करते समय):",
+      "optionsEn": [
+        "You, he and I are to blame for this loss.",
+        "I, you and he are to blame for this loss.",
+        "You, I and he are to blame for this loss.",
+        "He, I and you are to blame for this loss."
+      ],
+      "optionsHi": [
+        "You, he and I are to blame for this loss.",
+        "I, you and he are to blame for this loss.",
+        "You, I and he are to blame for this loss.",
+        "He, I and you are to blame for this loss."
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 61 (123 Rule): Negative/guilt/mistake takes 1-2-3 order: 'I, you and he'."
+    },
+    {
+      "id": "eng_misc_055",
+      "ruleId": 62,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'Between you and ___, he is not trustworthy.'",
+      "questionHi": "रिक्त स्थान भरें: 'Between you and ___, he is not trustworthy.'",
+      "optionsEn": [
+        "mine",
+        "myself",
+        "me",
+        "I"
+      ],
+      "optionsHi": [
+        "mine",
+        "myself",
+        "me",
+        "I"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 62: Prepositions (between, let, like, but, except) ALWAYS take Objective case (me, him, her, us, them)!"
+    },
+    {
+      "id": "eng_misc_056",
+      "ruleId": 62,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'Let ___ and ___ complete this assignment.'",
+      "questionHi": "रिक्त स्थान भरें: 'Let ___ and ___ complete this assignment.'",
+      "optionsEn": [
+        "him, I",
+        "he, I",
+        "him, me",
+        "he, me"
+      ],
+      "optionsHi": [
+        "him, I",
+        "he, I",
+        "him, me",
+        "he, me"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 62: 'Let' is always followed by Objective case: 'Let him and me'."
+    },
+    {
+      "id": "eng_misc_057",
+      "ruleId": 63,
+      "topic": "Pronouns",
+      "questionEn": "Spot the error: 'It is me who am responsible for this.'",
+      "questionHi": "त्रुटि पहचानें: 'It is me who am responsible for this.'",
+      "optionsEn": [
+        "No error",
+        "Change 'who' to 'which'",
+        "Change 'me' to 'I'",
+        "Change 'am' to 'is'"
+      ],
+      "optionsHi": [
+        "कोई त्रुटि नहीं",
+        "'who' को 'which' करें",
+        "'me' को 'I' करें",
+        "'am' को 'is' करें"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 63: After 'It is / It was', use Subjective (Nominative) case: 'It is I who am...'."
+    },
+    {
+      "id": "eng_misc_058",
+      "ruleId": 64,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'One should always do ___ duty sincerely.'",
+      "questionHi": "रिक्त स्थान भरें: 'One should always do ___ duty sincerely.'",
+      "optionsEn": [
+        "her",
+        "one's",
+        "their",
+        "his"
+      ],
+      "optionsHi": [
+        "her",
+        "one's",
+        "their",
+        "his"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 64 (Guaranteed SSC Trap): Subject 'One' MUST be followed by 'one's' and 'oneself', never 'his/her'!"
+    },
+    {
+      "id": "eng_misc_059",
+      "ruleId": 65,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'He availed ___ of the golden opportunity.'",
+      "questionHi": "रिक्त स्थान भरें: 'He availed ___ of the golden opportunity.'",
+      "optionsEn": [
+        "No pronoun needed",
+        "him",
+        "himself",
+        "his"
+      ],
+      "optionsHi": [
+        "No pronoun needed",
+        "him",
+        "himself",
+        "his"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 65: Verbs like avail, enjoy, absent, resign, pride, exert take a Reflexive Pronoun (himself) when no object follows."
+    },
+    {
+      "id": "eng_misc_060",
+      "ruleId": 65,
+      "topic": "Pronouns",
+      "questionEn": "Spot the error: 'Myself Rahul Sharma from Delhi.'",
+      "questionHi": "त्रुटि पहचानें: 'Myself Rahul Sharma from Delhi.'",
+      "optionsEn": [
+        "Use 'Me Rahul Sharma'",
+        "Use 'I am Rahul Sharma'",
+        "Add 'is' after Myself",
+        "No error"
+      ],
+      "optionsHi": [
+        "'Me Rahul Sharma' का प्रयोग करें",
+        "'I am Rahul Sharma' का प्रयोग करें",
+        "Myself के बाद 'is' जोड़ें",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 65: A Reflexive Pronoun (Myself/Himself) can NEVER be the subject of a sentence!"
+    },
+    {
+      "id": "eng_misc_061",
+      "ruleId": 66,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'The two sisters love ___ very much.'",
+      "questionHi": "रिक्त स्थान भरें: 'The two sisters love ___ very much.'",
+      "optionsEn": [
+        "themselves",
+        "another",
+        "one another",
+        "each other"
+      ],
+      "optionsHi": [
+        "themselves",
+        "another",
+        "one another",
+        "each other"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 66: 'Each other' = for TWO; 'One another' = for MORE THAN TWO."
+    },
+    {
+      "id": "eng_misc_062",
+      "ruleId": 66,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'All five teammates congratulated ___ after the win.'",
+      "questionHi": "रिक्त स्थान भरें: 'All five teammates congratulated ___ after the win.'",
+      "optionsEn": [
+        "either",
+        "one another",
+        "each other",
+        "itself"
+      ],
+      "optionsHi": [
+        "either",
+        "one another",
+        "each other",
+        "itself"
+      ],
+      "correctIndex": 1,
+      "trick": "More than two (five teammates) -> 'one another'."
+    },
+    {
+      "id": "eng_misc_063",
+      "ruleId": 67,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: '___ of the five boys was present in the class.'",
+      "questionHi": "रिक्त स्थान भरें: '___ of the five boys was present in the class.'",
+      "optionsEn": [
+        "Either",
+        "Neither",
+        "Both",
+        "None"
+      ],
+      "optionsHi": [
+        "Either",
+        "Neither",
+        "Both",
+        "None"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 67: Either/Neither = for TWO only; Any/None = for MORE THAN TWO!"
+    },
+    {
+      "id": "eng_misc_064",
+      "ruleId": 68,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'All ___ glitters is not gold.'",
+      "questionHi": "रिक्त स्थान भरें: 'All ___ glitters is not gold.'",
+      "optionsEn": [
+        "that",
+        "whom",
+        "which",
+        "who"
+      ],
+      "optionsHi": [
+        "that",
+        "whom",
+        "which",
+        "who"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 68: After All, Same, Only, None, Nothing, or Superlative degrees -> ALWAYS use 'THAT' (never 'which/who')!"
+    },
+    {
+      "id": "eng_misc_065",
+      "ruleId": 68,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'This is the best book ___ I have ever read.'",
+      "questionHi": "रिक्त स्थान भरें: 'This is the best book ___ I have ever read.'",
+      "optionsEn": [
+        "which",
+        "that",
+        "whom",
+        "who"
+      ],
+      "optionsHi": [
+        "which",
+        "that",
+        "whom",
+        "who"
+      ],
+      "correctIndex": 1,
+      "trick": "Superlative degree ('the best') takes relative pronoun 'THAT'."
+    },
+    {
+      "id": "eng_misc_066",
+      "ruleId": 68,
+      "topic": "Pronouns",
+      "questionEn": "Fill in the blank: 'The man ___ you met yesterday is my uncle.'",
+      "questionHi": "रिक्त स्थान भरें: 'The man ___ you met yesterday is my uncle.'",
+      "optionsEn": [
+        "whose",
+        "whom",
+        "which",
+        "who"
+      ],
+      "optionsHi": [
+        "whose",
+        "whom",
+        "which",
+        "who"
+      ],
+      "correctIndex": 1,
+      "trick": "Count subjects & verbs: 'you met' already has subject 'you' -> need object 'WHOM'."
+    },
+    {
+      "id": "eng_misc_067",
+      "ruleId": 68,
+      "topic": "Pronouns",
+      "questionEn": "Spot the error: 'He is taller than me.' (Formal SSC Grammar Rule)",
+      "questionHi": "त्रुटि पहचानें: 'He is taller than me.' (औपचारिक SSC ग्रामर नियम)",
+      "optionsEn": [
+        "No error",
+        "Change 'me' to 'I'",
+        "Change 'than' to 'to'",
+        "Change 'taller' to 'more tall'"
+      ],
+      "optionsHi": [
+        "कोई त्रुटि नहीं",
+        "'me' को 'I' करें",
+        "'than' को 'to' करें",
+        "'taller' को 'more tall' करें"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 69: Compare Subject with Subject after 'than/as': 'He is taller than I (am)'."
+    },
+    {
+      "id": "eng_misc_068",
+      "ruleId": 68,
+      "topic": "Pronouns",
+      "questionEn": "Spot the error: 'He kept himself away from bad company.'",
+      "questionHi": "त्रुटि पहचानें: 'He kept himself away from bad company.'",
+      "optionsEn": [
+        "No error",
+        "Change 'kept' to 'keeps'",
+        "Remove 'himself'",
+        "Change 'from' to 'with'"
+      ],
+      "optionsHi": [
+        "कोई त्रुटि नहीं",
+        "'kept' को 'keeps' करें",
+        "'himself' हटाएँ",
+        "'from' को 'with' करें"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 65 Exception: Verbs like keep, stop, bathe, hide, qualify, rest do NOT take reflexive pronouns!"
+    },
+    {
+      "id": "eng_misc_069",
+      "ruleId": 69,
+      "topic": "Adjectives",
+      "questionEn": "Fill in the blank: 'The climate of Shimla is cooler than ___ of Delhi.'",
+      "questionHi": "रिक्त स्थान भरें: 'The climate of Shimla is cooler than ___ of Delhi.'",
+      "optionsEn": [
+        "it",
+        "those",
+        "this",
+        "that"
+      ],
+      "optionsHi": [
+        "it",
+        "those",
+        "this",
+        "that"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 69 (SSC Classic): Singular comparison uses 'that of'; Plural ('streets of Delhi') uses 'those of'!"
+    },
+    {
+      "id": "eng_misc_070",
+      "ruleId": 69,
+      "topic": "Adjectives",
+      "questionEn": "Fill in the blank: 'The roads of Chandigarh are wider than ___ of Ambala.'",
+      "questionHi": "रिक्त स्थान भरें: 'The roads of Chandigarh are wider than ___ of Ambala.'",
+      "optionsEn": [
+        "those",
+        "these",
+        "that",
+        "this"
+      ],
+      "optionsHi": [
+        "those",
+        "these",
+        "that",
+        "this"
+      ],
+      "correctIndex": 0,
+      "trick": "Plural noun 'roads' -> use 'those of'."
+    },
+    {
+      "id": "eng_misc_071",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Spot the error: 'She is more smarter than her sister.'",
+      "questionHi": "त्रुटि पहचानें: 'She is more smarter than her sister.'",
+      "optionsEn": [
+        "Change 'than' to 'to'",
+        "No error",
+        "Change 'smarter' to 'smartest'",
+        "Remove 'more'"
+      ],
+      "optionsHi": [
+        "'than' को 'to' करें",
+        "कोई त्रुटि नहीं",
+        "'smarter' को 'smartest' करें",
+        "'more' हटाएँ"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 70: Never use Double Comparatives ('more smarter') or Double Superlatives ('most tallest')!"
+    },
+    {
+      "id": "eng_misc_072",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Spot the error: 'This is the most unique painting in the museum.'",
+      "questionHi": "त्रुटि पहचानें: 'This is the most unique painting in the museum.'",
+      "optionsEn": [
+        "Change 'in' to 'at'",
+        "Remove 'most' (use 'a unique')",
+        "Change 'painting' to 'paintings'",
+        "No error"
+      ],
+      "optionsHi": [
+        "'in' को 'at' करें",
+        "'most' हटाएँ ('a unique' करें)",
+        "'painting' को 'paintings' करें",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 70: Absolute adjectives (unique, ideal, perfect, supreme, chief, universal, round) take NO 'more/most'!"
+    },
+    {
+      "id": "eng_misc_073",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Fill in the blank: 'I prefer tea ___ coffee.'",
+      "questionHi": "रिक्त स्थान भरें: 'I prefer tea ___ coffee.'",
+      "optionsEn": [
+        "than",
+        "over",
+        "from",
+        "to"
+      ],
+      "optionsHi": [
+        "than",
+        "over",
+        "from",
+        "to"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 70: Prefer, Senior, Junior, Superior, Inferior, Prior, Elder take 'TO' (never 'than')!"
+    },
+    {
+      "id": "eng_misc_074",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Fill in the blank: 'He is my ___ brother, and he is ___ than all other members.'",
+      "questionHi": "रिक्त स्थान भरें: 'He is my ___ brother, and he is ___ than all other members.'",
+      "optionsEn": [
+        "older, elder",
+        "elder, older",
+        "elder, elder",
+        "older, older"
+      ],
+      "optionsHi": [
+        "older, elder",
+        "elder, older",
+        "elder, elder",
+        "older, older"
+      ],
+      "correctIndex": 1,
+      "trick": "Elder = blood relations (takes 'to', never 'than'); Older = age/things/non-family (takes 'than')."
+    },
+    {
+      "id": "eng_misc_075",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Fill in the blank: 'There is ___ hope of his recovery, so don't lose heart.'",
+      "questionHi": "रिक्त स्थान भरें: 'There is ___ hope of his recovery, so don't lose heart.'",
+      "optionsEn": [
+        "little",
+        "few",
+        "a few",
+        "a little"
+      ],
+      "optionsHi": [
+        "little",
+        "few",
+        "a few",
+        "a little"
+      ],
+      "correctIndex": 3,
+      "trick": "Uncountable 'hope': 'little' = almost none (negative); 'a little' = some (positive); 'the little' = whatever small amount exists."
+    },
+    {
+      "id": "eng_misc_076",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Fill in the blank: '___ knowledge is a dangerous thing.'",
+      "questionHi": "रिक्त स्थान भरें: '___ knowledge is a dangerous thing.'",
+      "optionsEn": [
+        "Few",
+        "Little",
+        "A few",
+        "A little"
+      ],
+      "optionsHi": [
+        "Few",
+        "Little",
+        "A few",
+        "A little"
+      ],
+      "correctIndex": 3,
+      "trick": "Famous proverb: 'A little knowledge is a dangerous thing' (some incomplete knowledge)."
+    },
+    {
+      "id": "eng_misc_077",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Fill in the blank: 'He has ___ friends in this new city, so he feels lonely.'",
+      "questionHi": "रिक्त स्थान भरें: 'He has ___ friends in this new city, so he feels lonely.'",
+      "optionsEn": [
+        "little",
+        "few",
+        "a few",
+        "a little"
+      ],
+      "optionsHi": [
+        "little",
+        "few",
+        "a few",
+        "a little"
+      ],
+      "correctIndex": 1,
+      "trick": "Countable 'friends' + negative tone ('feels lonely') -> 'few' (hardly any)."
+    },
+    {
+      "id": "eng_misc_078",
+      "ruleId": 70,
+      "topic": "Adjectives",
+      "questionEn": "Spot the error: 'Gold is more precious than any metal.'",
+      "questionHi": "त्रुटि पहचानें: 'Gold is more precious than any metal.'",
+      "optionsEn": [
+        "Change 'more' to 'most'",
+        "No error",
+        "Use 'any other metal'",
+        "Change 'than' to 'to'"
+      ],
+      "optionsHi": [
+        "'more' को 'most' करें",
+        "कोई त्रुटि नहीं",
+        "'any other metal' का प्रयोग करें",
+        "'than' को 'to' करें"
+      ],
+      "correctIndex": 2,
+      "trick": "Gold is itself a metal -> must exclude it using 'any OTHER metal'!"
+    },
+    {
+      "id": "eng_misc_079",
+      "ruleId": 103,
+      "topic": "Adverbs",
+      "questionEn": "Spot the error: 'He is enough smart to solve this problem.'",
+      "questionHi": "त्रुटि पहचानें: 'He is enough smart to solve this problem.'",
+      "optionsEn": [
+        "Use 'too smart'",
+        "Use 'smart enough'",
+        "Change 'to' to 'for'",
+        "No error"
+      ],
+      "optionsHi": [
+        "'too smart' का प्रयोग करें",
+        "'smart enough' का प्रयोग करें",
+        "'to' को 'for' करें",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 103: 'Enough' comes AFTER an Adjective/Adverb (smart enough, fast enough), and BEFORE a Noun (enough money)!"
+    },
+    {
+      "id": "eng_misc_080",
+      "ruleId": 104,
+      "topic": "Adverbs",
+      "questionEn": "Fill in the blank: 'The soup tastes ___.'",
+      "questionHi": "रिक्त स्थान भरें: 'The soup tastes ___.'",
+      "optionsEn": [
+        "deliciously",
+        "delicious",
+        "sweetly",
+        "badly"
+      ],
+      "optionsHi": [
+        "deliciously",
+        "delicious",
+        "sweetly",
+        "badly"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 104: Verbs of sensation (taste, smell, feel, look, seem, sound, appear) take an ADJECTIVE, not an '-ly' adverb!"
+    },
+    {
+      "id": "eng_misc_081",
+      "ruleId": 105,
+      "topic": "Adverbs",
+      "questionEn": "Fill in the blank: 'He worked ___ to pass the exam, and he ___ ever missed a class.'",
+      "questionHi": "रिक्त स्थान भरें: 'He worked ___ to pass the exam, and he ___ ever missed a class.'",
+      "optionsEn": [
+        "hardly, hard",
+        "hard, hardly",
+        "hardly, hardly",
+        "hard, hard"
+      ],
+      "optionsHi": [
+        "hardly, hard",
+        "hard, hardly",
+        "hardly, hardly",
+        "hard, hard"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 105: 'Hard' = with great effort; 'Hardly' = scarcely / almost not!"
+    },
+    {
+      "id": "eng_misc_082",
+      "ruleId": 106,
+      "topic": "Adverbs",
+      "questionEn": "Spot the error: 'He is too glad to meet you.'",
+      "questionHi": "त्रुटि पहचानें: 'He is too glad to meet you.'",
+      "optionsEn": [
+        "Use 'too gladly'",
+        "No error",
+        "Remove 'to'",
+        "Use 'very glad' instead of 'too glad'"
+      ],
+      "optionsHi": [
+        "'too gladly' करें",
+        "कोई त्रुटि नहीं",
+        "'to' हटाएँ",
+        "'too glad' की जगह 'very glad' करें"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 106: 'Too' implies negative excess (too weak to walk); use 'very' with positive adjectives like glad, happy, healthy!"
+    },
+    {
+      "id": "eng_misc_083",
+      "ruleId": 107,
+      "topic": "Adverbs",
+      "questionEn": "Fill in the blank: 'The movie was ___ interesting, and I was ___ excited.'",
+      "questionHi": "रिक्त स्थान भरें: 'The movie was ___ interesting, and I was ___ excited.'",
+      "optionsEn": [
+        "too, much",
+        "very, much",
+        "very, very",
+        "much, very"
+      ],
+      "optionsHi": [
+        "too, much",
+        "very, much",
+        "very, very",
+        "much, very"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 107: 'Very' + Present Participle (V-ing: very interesting); 'Much' + Past Participle (V3: much surprised/excited)."
+    },
+    {
+      "id": "eng_misc_084",
+      "ruleId": 108,
+      "topic": "Adverbs",
+      "questionEn": "Spot the error: 'She is very senior to me.'",
+      "questionHi": "त्रुटि पहचानें: 'She is very senior to me.'",
+      "optionsEn": [
+        "Use 'much senior' instead of 'very senior'",
+        "Change 'to' to 'than'",
+        "No error",
+        "Remove 'very'"
+      ],
+      "optionsHi": [
+        "'very senior' की जगह 'much senior' करें",
+        "'to' को 'than' करें",
+        "कोई त्रुटि नहीं",
+        "'very' हटाएँ"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 108: 'Very' modifies Positive degree; 'Much' modifies Comparative degree (much better, much senior)."
+    },
+    {
+      "id": "eng_misc_085",
+      "ruleId": 109,
+      "topic": "Question Tags",
+      "questionEn": "Add the correct Question Tag: 'I am right, ___?'",
+      "questionHi": "सही Question Tag जोड़ें: 'I am right, ___?'",
+      "optionsEn": [
+        "aren't I",
+        "amn't I",
+        "am I",
+        "isn't I"
+      ],
+      "optionsHi": [
+        "aren't I",
+        "amn't I",
+        "am I",
+        "isn't I"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 109 (Guaranteed Trap): Positive 'I am' ALWAYS takes negative tag 'aren't I?' (Negative 'I am not' takes 'am I?')."
+    },
+    {
+      "id": "eng_misc_086",
+      "ruleId": 109,
+      "topic": "Question Tags",
+      "questionEn": "Add the correct Question Tag: 'He seldom visits his village, ___?'",
+      "questionHi": "सही Question Tag जोड़ें: 'He seldom visits his village, ___?'",
+      "optionsEn": [
+        "didn't he",
+        "doesn't he",
+        "is he",
+        "does he"
+      ],
+      "optionsHi": [
+        "didn't he",
+        "doesn't he",
+        "is he",
+        "does he"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 110: Seldom, Hardly, Scarcely, Rarely, Little, Few are NEGATIVE -> take POSITIVE tag ('does he?')."
+    },
+    {
+      "id": "eng_misc_087",
+      "ruleId": 110,
+      "topic": "Question Tags",
+      "questionEn": "Add the correct Question Tag: 'Everyone has submitted the form, ___?'",
+      "questionHi": "सही Question Tag जोड़ें: 'Everyone has submitted the form, ___?'",
+      "optionsEn": [
+        "hasn't he",
+        "hasn't they",
+        "don't they",
+        "haven't they"
+      ],
+      "optionsHi": [
+        "hasn't he",
+        "hasn't they",
+        "don't they",
+        "haven't they"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 111: Everyone/Everybody/Someone take singular verb in main clause, but PLURAL pronoun 'they' in tag ('haven't they?')."
+    },
+    {
+      "id": "eng_misc_088",
+      "ruleId": 111,
+      "topic": "Question Tags",
+      "questionEn": "Add the correct Question Tag: 'Let us start the revision, ___?'",
+      "questionHi": "सही Question Tag जोड़ें: 'Let us start the revision, ___?'",
+      "optionsEn": [
+        "will we",
+        "shall we",
+        "don't we",
+        "won't we"
+      ],
+      "optionsHi": [
+        "will we",
+        "shall we",
+        "don't we",
+        "won't we"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 112: 'Let us / Let's' ALWAYS takes 'shall we?'; 'Let him/me' takes 'will you?'."
+    },
+    {
+      "id": "eng_misc_089",
+      "ruleId": 112,
+      "topic": "Question Tags",
+      "questionEn": "Add the correct Question Tag: 'Open the window, ___?'",
+      "questionHi": "सही Question Tag जोड़ें: 'Open the window, ___?'",
+      "optionsEn": [
+        "aren't you",
+        "do you",
+        "shall you",
+        "will you"
+      ],
+      "optionsHi": [
+        "aren't you",
+        "do you",
+        "shall you",
+        "will you"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 112: Positive imperative sentences take 'will you?' or 'won't you?'."
+    },
+    {
+      "id": "eng_misc_090",
+      "ruleId": 113,
+      "topic": "Inversion",
+      "questionEn": "Fill in the blank: 'Seldom ___ such a brilliant performance.'",
+      "questionHi": "रिक्त स्थान भरें: 'Seldom ___ such a brilliant performance.'",
+      "optionsEn": [
+        "I saw",
+        "did I saw",
+        "I have seen",
+        "have I seen"
+      ],
+      "optionsHi": [
+        "I saw",
+        "did I saw",
+        "I have seen",
+        "have I seen"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 113 (Inversion): Sentence starting with Negative Adverb (Seldom, Never, Hardly, No sooner, Not only) -> Helping Verb BEFORE Subject!"
+    },
+    {
+      "id": "eng_misc_091",
+      "ruleId": 113,
+      "topic": "Inversion",
+      "questionEn": "Fill in the blank: 'Not only ___ the exam, but he also topped the state.'",
+      "questionHi": "रिक्त स्थान भरें: 'Not only ___ the exam, but he also topped the state.'",
+      "optionsEn": [
+        "did he passed",
+        "did he pass",
+        "had he pass",
+        "he passed"
+      ],
+      "optionsHi": [
+        "did he passed",
+        "did he pass",
+        "had he pass",
+        "he passed"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 113: 'Not only' at start -> Inversion: 'did he pass' (always V1 after 'did'!)."
+    },
+    {
+      "id": "eng_misc_092",
+      "ruleId": 114,
+      "topic": "Modals",
+      "questionEn": "Fill in the blank: 'He ___ play cricket for hours when he was young.'",
+      "questionHi": "रिक्त स्थान भरें: 'He ___ play cricket for hours when he was young.'",
+      "optionsEn": [
+        "used to",
+        "is used to",
+        "use to",
+        "uses to"
+      ],
+      "optionsHi": [
+        "used to",
+        "is used to",
+        "use to",
+        "uses to"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 114: Past habit = 'used to + V1'; Present habit = 'is/am/are + used to + V-ing'."
+    },
+    {
+      "id": "eng_misc_093",
+      "ruleId": 114,
+      "topic": "Modals",
+      "questionEn": "Fill in the blank: 'She is used to ___ late at night.'",
+      "questionHi": "रिक्त स्थान भरें: 'She is used to ___ late at night.'",
+      "optionsEn": [
+        "study",
+        "studies",
+        "studied",
+        "studying"
+      ],
+      "optionsHi": [
+        "study",
+        "studies",
+        "studied",
+        "studying"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 114 (SSC Favorite): 'be/get + used to', 'look forward to', 'with a view to', 'accustomed to' ALWAYS take V-ing (Gerund)!"
+    },
+    {
+      "id": "eng_misc_094",
+      "ruleId": 115,
+      "topic": "Modals",
+      "questionEn": "Spot the error: 'You need not to worry about the result.'",
+      "questionHi": "त्रुटि पहचानें: 'You need not to worry about the result.'",
+      "optionsEn": [
+        "No error",
+        "Change 'about' to 'for'",
+        "Remove 'to' (use 'need not worry')",
+        "Change 'need' to 'needs'"
+      ],
+      "optionsHi": [
+        "कोई त्रुटि नहीं",
+        "'about' को 'for' करें",
+        "'to' हटाएँ ('need not worry')",
+        "'need' को 'needs' करें"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 115: 'Need not' and 'Dare not' are semi-modals -> followed directly by bare infinitive V1 (NO 'to')!"
+    },
+    {
+      "id": "eng_misc_095",
+      "ruleId": 116,
+      "topic": "Gerund & Infinitive",
+      "questionEn": "Fill in the blank: 'I am looking forward to ___ you soon.'",
+      "questionHi": "रिक्त स्थान भरें: 'I am looking forward to ___ you soon.'",
+      "optionsEn": [
+        "met",
+        "meeting",
+        "meet",
+        "have met"
+      ],
+      "optionsHi": [
+        "met",
+        "meeting",
+        "meet",
+        "have met"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 116: 'Look forward to + V-ing' (Gerund)."
+    },
+    {
+      "id": "eng_misc_096",
+      "ruleId": 117,
+      "topic": "Gerund & Infinitive",
+      "questionEn": "Spot the error: 'He made me to cry.'",
+      "questionHi": "त्रुटि पहचानें: 'He made me to cry.'",
+      "optionsEn": [
+        "Remove 'to' (use 'made me cry')",
+        "Change 'me' to 'I'",
+        "No error",
+        "Change 'cry' to 'crying'"
+      ],
+      "optionsHi": [
+        "'to' हटाएँ ('made me cry')",
+        "'me' को 'I' करें",
+        "कोई त्रुटि नहीं",
+        "'cry' को 'crying' करें"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 117: Causative verbs 'make, let, bid, see, hear' take Bare Infinitive (V1 without 'to') in Active Voice!"
+    },
+    {
+      "id": "eng_misc_097",
+      "ruleId": 118,
+      "topic": "Superfluous",
+      "questionEn": "Spot the error: 'Kindly return back my book tomorrow.'",
+      "questionHi": "त्रुटि पहचानें: 'Kindly return back my book tomorrow.'",
+      "optionsEn": [
+        "Remove 'Kindly'",
+        "No error",
+        "Remove 'back'",
+        "Change 'my' to 'mine'"
+      ],
+      "optionsHi": [
+        "'Kindly' हटाएँ",
+        "कोई त्रुटि नहीं",
+        "'back' हटाएँ",
+        "'my' को 'mine' करें"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 118 (Superfluous Expressions): Never use 'return back', 'repeat again', 'cousin brother/sister', 'enter into (a room)', 'discuss about'!"
+    },
+    {
+      "id": "eng_misc_098",
+      "ruleId": 119,
+      "topic": "Superfluous",
+      "questionEn": "Spot the error: 'Suppose if it rains, what shall we do?'",
+      "questionHi": "त्रुटि पहचानें: 'Suppose if it rains, what shall we do?'",
+      "optionsEn": [
+        "Change 'rains' to 'rained'",
+        "No error",
+        "Remove either 'Suppose' or 'if'",
+        "Change 'shall' to 'will'"
+      ],
+      "optionsHi": [
+        "'rains' को 'rained' करें",
+        "कोई त्रुटि नहीं",
+        "'Suppose' या 'if' में से एक हटाएँ",
+        "'shall' को 'will' करें"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 119: Never use 'Suppose if' together — use either 'Suppose' OR 'If'."
+    },
+    {
+      "id": "eng_misc_099",
+      "ruleId": 119,
+      "topic": "Nouns",
+      "questionEn": "Spot the error: 'The sceneries of Kashmir are very charming.'",
+      "questionHi": "त्रुटि पहचानें: 'The sceneries of Kashmir are very charming.'",
+      "optionsEn": [
+        "Change 'very' to 'much'",
+        "Change 'of' to 'in'",
+        "No error",
+        "Use 'The scenery ... is'"
+      ],
+      "optionsHi": [
+        "'very' को 'much' करें",
+        "'of' को 'in' करें",
+        "कोई त्रुटि नहीं",
+        "'The scenery ... is' करें"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule 120: Uncountable nouns (Scenery, Furniture, Luggage, Baggage, Information, Advice, Poetry, Equipment) have NO plural and take SINGULAR verb!"
+    },
+    {
+      "id": "eng_misc_100",
+      "ruleId": 120,
+      "topic": "Nouns",
+      "questionEn": "Fill in the blank: 'The police ___ caught the criminals, and my spectacles ___ broken.'",
+      "questionHi": "रिक्त स्थान भरें: 'The police ___ caught the criminals, and my spectacles ___ broken.'",
+      "optionsEn": [
+        "has, is",
+        "has, are",
+        "have, are",
+        "have, is"
+      ],
+      "optionsHi": [
+        "has, is",
+        "has, are",
+        "have, are",
+        "have, is"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 120: Police, Cattle, People, Scissors, Spectacles, Trousers are ALWAYS PLURAL -> take plural verbs (have, are)!"
+    }
+  ]
+}

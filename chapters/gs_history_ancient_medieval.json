@@ -1,0 +1,2109 @@
+{
+  "id": "gs_history_ancient_medieval",
+  "section": "gs",
+  "subject": "History (GS)",
+  "title": "Ancient & Medieval Indian History: IVC to Mughals & Marathas (100 PYQs)",
+  "subtitle": "IVC, Vedic, Buddhism/Jainism, Mauryas, Guptas, Sultanate & Mughals • Bilingual",
+  "questions": [
+    {
+      "id": "gs_ancmed_001",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Who discovered the Harappa site of the Indus Valley Civilization in 1921?",
+      "questionHi": "1921 में सिंधु घाटी सभ्यता के हड़प्पा स्थल की खोज किसने की थी?",
+      "optionsEn": [
+        "Mortimer Wheeler",
+        "Rakhal Das Banerji",
+        "Daya Ram Sahni",
+        "John Marshall"
+      ],
+      "optionsHi": [
+        "मॉर्टिमर व्हीलर",
+        "राखलदास बनर्जी",
+        "दयाराम साहनी",
+        "जॉन मार्शल"
+      ],
+      "correctIndex": 2,
+      "trick": "Harappa = Daya Ram Sahni (1921, Ravi river); Mohenjodaro = R.D. Banerji (1922, Indus river)."
+    },
+    {
+      "id": "gs_ancmed_002",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "On the bank of which river was the ancient city of Harappa situated?",
+      "questionHi": "प्राचीन नगर हड़प्पा किस नदी के तट पर स्थित था?",
+      "optionsEn": [
+        "Sutlej",
+        "Indus",
+        "Ghaggar",
+        "Ravi"
+      ],
+      "optionsHi": [
+        "सतलुज",
+        "सिंधु",
+        "घग्गर",
+        "रावी"
+      ],
+      "correctIndex": 3,
+      "trick": "Trick: 'Ha-Ra' = Harappa on Ravi; 'Mo-Si' = Mohenjodaro on Sindhu (Indus)."
+    },
+    {
+      "id": "gs_ancmed_003",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Which Indus Valley site is famous for its ancient dockyard (port town)?",
+      "questionHi": "कौन-सा सिंधु घाटी स्थल अपने प्राचीन गोदीवाड़ा (बंदरगाह नगर) के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Banawali",
+        "Rakhigarhi",
+        "Kalibangan",
+        "Lothal"
+      ],
+      "optionsHi": [
+        "बनावली",
+        "राखीगढ़ी",
+        "कालीबंगन",
+        "लोथल"
+      ],
+      "correctIndex": 3,
+      "trick": "Lothal (Gujarat, Bhogava river) = World's earliest known dockyard + bead-making factory."
+    },
+    {
+      "id": "gs_ancmed_004",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Where was the 'Great Bath' of the Indus Valley Civilization discovered?",
+      "questionHi": "सिंधु घाटी सभ्यता का 'विशाल स्नानागार' कहाँ खोजा गया था?",
+      "optionsEn": [
+        "Dholavira",
+        "Harappa",
+        "Chanhudaro",
+        "Mohenjodaro"
+      ],
+      "optionsHi": [
+        "धोलावीरा",
+        "हड़प्पा",
+        "चन्हूदड़ो",
+        "मोहनजोदड़ो"
+      ],
+      "correctIndex": 3,
+      "trick": "Mohenjodaro (Mound of the Dead) = Great Bath, Great Granary, Bronze Dancing Girl & Pashupati Seal."
+    },
+    {
+      "id": "gs_ancmed_005",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Which is the largest Indus Valley Civilization site located in India?",
+      "questionHi": "भारत में स्थित सिंधु घाटी सभ्यता का सबसे बड़ा स्थल कौन-सा है?",
+      "optionsEn": [
+        "Rakhigarhi",
+        "Kalibangan",
+        "Dholavira",
+        "Lothal"
+      ],
+      "optionsHi": [
+        "राखीगढ़ी",
+        "कालीबंगन",
+        "धोलावीरा",
+        "लोथल"
+      ],
+      "correctIndex": 0,
+      "trick": "Rakhigarhi (Hisar, Haryana) is the largest IVC site in India."
+    },
+    {
+      "id": "gs_ancmed_006",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Which Indus Valley site was divided into three parts (Citadel, Middle Town, Lower Town) and is a UNESCO World Heritage Site?",
+      "questionHi": "कौन-सा सिंधु घाटी स्थल तीन भागों (दुर्ग, मध्य नगर, निचला नगर) में विभाजित था और UNESCO विश्व धरोहर स्थल है?",
+      "optionsEn": [
+        "Dholavira",
+        "Lothal",
+        "Alamgirpur",
+        "Surkotada"
+      ],
+      "optionsHi": [
+        "धोलावीरा",
+        "लोथल",
+        "आलमगीरपुर",
+        "सुरकोटदा"
+      ],
+      "correctIndex": 0,
+      "trick": "Dholavira (Kutch, Gujarat) = 40th Indian UNESCO site (2021), famous for advanced water reservoirs."
+    },
+    {
+      "id": "gs_ancmed_007",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Evidence of a ploughed agricultural field was found at which Harappan site?",
+      "questionHi": "जुते हुए खेत के प्रमाण किस हड़प्पा स्थल से मिले हैं?",
+      "optionsEn": [
+        "Kalibangan",
+        "Ropar",
+        "Rangpur",
+        "Banawali"
+      ],
+      "optionsHi": [
+        "कालीबंगन",
+        "रोपड़",
+        "रंगपुर",
+        "बनावली"
+      ],
+      "correctIndex": 0,
+      "trick": "Kalibangan (Rajasthan, Ghaggar river) = Black bangles + ploughed field + fire altars."
+    },
+    {
+      "id": "gs_ancmed_008",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Which Harappan site had NO citadel (fortified upper town)?",
+      "questionHi": "किस हड़प्पा स्थल में कोई दुर्ग (किलाबंद ऊपरी नगर) नहीं था?",
+      "optionsEn": [
+        "Chanhudaro",
+        "Kalibangan",
+        "Dholavira",
+        "Harappa"
+      ],
+      "optionsHi": [
+        "चन्हूदड़ो",
+        "कालीबंगन",
+        "धोलावीरा",
+        "हड़प्पा"
+      ],
+      "correctIndex": 0,
+      "trick": "Chanhudaro (Sindh, Pakistan) = Only IVC city without a citadel; famous for lipstick & bead factory."
+    },
+    {
+      "id": "gs_ancmed_009",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Which metal was NOT known to the people of the Indus Valley Civilization?",
+      "questionHi": "सिंधु घाटी सभ्यता के लोगों को किस धातु का ज्ञान नहीं था?",
+      "optionsEn": [
+        "Iron",
+        "Copper",
+        "Gold",
+        "Bronze"
+      ],
+      "optionsHi": [
+        "लोहा",
+        "तांबा",
+        "सोना",
+        "कांसा"
+      ],
+      "correctIndex": 0,
+      "trick": "IVC was a Bronze Age civilization; Iron came later during the Later Vedic Age (~1000 BCE)."
+    },
+    {
+      "id": "gs_ancmed_010",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "The famous bronze statue of the 'Dancing Girl' was excavated from which site?",
+      "questionHi": "'नर्तकी' की प्रसिद्ध कांस्य मूर्ति किस स्थल से उत्खनित की गई थी?",
+      "optionsEn": [
+        "Mohenjodaro",
+        "Harappa",
+        "Dholavira",
+        "Lothal"
+      ],
+      "optionsHi": [
+        "मोहनजोदड़ो",
+        "हड़प्पा",
+        "धोलावीरा",
+        "लोथल"
+      ],
+      "correctIndex": 0,
+      "trick": "Mohenjodaro = Bronze Dancing Girl (lost-wax technique) + Steatite Bearded Priest."
+    },
+    {
+      "id": "gs_ancmed_011",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Horse bone remains were discovered at which Indus Valley site in Gujarat?",
+      "questionHi": "गुजरात के किस सिंधु घाटी स्थल से घोड़े की हड्डियों के अवशेष मिले थे?",
+      "optionsEn": [
+        "Surkotada",
+        "Dholavira",
+        "Desalpur",
+        "Lothal"
+      ],
+      "optionsHi": [
+        "सुरकोटदा",
+        "धोलावीरा",
+        "देसलपुर",
+        "लोथल"
+      ],
+      "correctIndex": 0,
+      "trick": "Surkotada (Gujarat) = Only IVC site with confirmed horse bone remains."
+    },
+    {
+      "id": "gs_ancmed_012",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Which is the northernmost site of the Indus Valley Civilization?",
+      "questionHi": "सिंधु घाटी सभ्यता का सबसे उत्तरी स्थल कौन-सा है?",
+      "optionsEn": [
+        "Alamgirpur",
+        "Daimabad",
+        "Sutkagendor",
+        "Manda"
+      ],
+      "optionsHi": [
+        "आलमगीरपुर",
+        "दायमाबाद",
+        "सुत्कागेंडोर",
+        "मांडा"
+      ],
+      "correctIndex": 3,
+      "trick": "4 Boundaries: North=Manda (J&K), South=Daimabad (MH), East=Alamgirpur (UP), West=Sutkagendor (Balochistan)."
+    },
+    {
+      "id": "gs_ancmed_013",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "The Indus Valley script was written in which style?",
+      "questionHi": "सिंधु घाटी की लिपि किस शैली में लिखी जाती थी?",
+      "optionsEn": [
+        "Brahmi",
+        "Kharosthi",
+        "Boustrophedon",
+        "Devanagari"
+      ],
+      "optionsHi": [
+        "ब्राह्मी",
+        "खरोष्ठी",
+        "बूस्ट्रोफेडन (गोमूत्रिका)",
+        "देवनागरी"
+      ],
+      "correctIndex": 2,
+      "trick": "Boustrophedon = Right-to-left on first line, left-to-right on second; pictographic and still undeciphered."
+    },
+    {
+      "id": "gs_ancmed_014",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Which tree was worshipped most prominently by the Indus Valley people?",
+      "questionHi": "सिंधु घाटी के लोगों द्वारा किस वृक्ष की सर्वाधिक पूजा की जाती थी?",
+      "optionsEn": [
+        "Mango",
+        "Peepal",
+        "Neem",
+        "Banyan"
+      ],
+      "optionsHi": [
+        "आम",
+        "पीपल",
+        "नीम",
+        "बरगद"
+      ],
+      "correctIndex": 1,
+      "trick": "Peepal tree, Humped Bull, Mother Goddess, and Pashupati Mahadeva were worshipped."
+    },
+    {
+      "id": "gs_ancmed_015",
+      "ruleId": 0,
+      "topic": "Indus Valley",
+      "questionEn": "Rice husks were first discovered at which two Harappan sites?",
+      "questionHi": "धान की भूसी के प्रमाण सबसे पहले किन दो हड़प्पा स्थलों से मिले थे?",
+      "optionsEn": [
+        "Ropar and Manda",
+        "Dholavira and Banawali",
+        "Harappa and Kalibangan",
+        "Lothal and Rangpur"
+      ],
+      "optionsHi": [
+        "रोपड़ और मांडा",
+        "धोलावीरा और बनावली",
+        "हड़प्पा और कालीबंगन",
+        "लोथल और रंगपुर"
+      ],
+      "correctIndex": 3,
+      "trick": "Lothal & Rangpur (both in Gujarat) yielded rice husk evidence."
+    },
+    {
+      "id": "gs_ancmed_016",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "Which is the oldest of the four Vedas, containing 10 Mandalas and 1,028 hymns?",
+      "questionHi": "चारों वेदों में सबसे प्राचीन वेद कौन-सा है, जिसमें 10 मंडल और 1,028 सूक्त हैं?",
+      "optionsEn": [
+        "Atharvaveda",
+        "Rigveda",
+        "Yajurveda",
+        "Samaveda"
+      ],
+      "optionsHi": [
+        "अथर्ववेद",
+        "ऋग्वेद",
+        "यजुर्वेद",
+        "सामवेद"
+      ],
+      "correctIndex": 1,
+      "trick": "Rigveda = 10 Mandalas, 1028 hymns; Gayatri Mantra is in the 3rd Mandala (composed by Vishwamitra)."
+    },
+    {
+      "id": "gs_ancmed_017",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "The famous Gayatri Mantra is dedicated to which Vedic deity?",
+      "questionHi": "प्रसिद्ध गायत्री मंत्र किस वैदिक देवता को समर्पित है?",
+      "optionsEn": [
+        "Indra",
+        "Agni",
+        "Savitri (Sun)",
+        "Varuna"
+      ],
+      "optionsHi": [
+        "इंद्र",
+        "अग्नि",
+        "सावित्री (सूर्य)",
+        "वरुण"
+      ],
+      "correctIndex": 2,
+      "trick": "Gayatri Mantra = Rigveda Mandala 3, addressed to Goddess Savitri (Solar deity)."
+    },
+    {
+      "id": "gs_ancmed_018",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "Which Veda is known as the 'Book of Chants' and is the origin of Indian music?",
+      "questionHi": "किस वेद को 'संगीत का जनक' माना जाता है?",
+      "optionsEn": [
+        "Rigveda",
+        "Samaveda",
+        "Atharvaveda",
+        "Yajurveda"
+      ],
+      "optionsHi": [
+        "ऋग्वेद",
+        "सामवेद",
+        "अथर्ववेद",
+        "यजुर्वेद"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 'Sa-Ma' = Sangeet (Samaveda); Yajurveda = Yajna rituals; Atharvaveda = Spells & Ayurveda."
+    },
+    {
+      "id": "gs_ancmed_019",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "The national motto 'Satyameva Jayate' is taken from which Upanishad?",
+      "questionHi": "राष्ट्रीय आदर्श वाक्य 'सत्यमेव जयते' किस उपनिषद से लिया गया है?",
+      "optionsEn": [
+        "Brihadaranyaka Upanishad",
+        "Katha Upanishad",
+        "Mundaka Upanishad",
+        "Chandogya Upanishad"
+      ],
+      "optionsHi": [
+        "बृहदारण्यक उपनिषद",
+        "कठोपनिषद",
+        "मुंडकोपनिषद",
+        "छांदोग्य उपनिषद"
+      ],
+      "correctIndex": 2,
+      "trick": "Mundaka Upanishad = 'Satyameva Jayate' (Truth Alone Triumphs)."
+    },
+    {
+      "id": "gs_ancmed_020",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "In which Mandala of the Rigveda is the Purusha Sukta (mentioning the four Varnas) found?",
+      "questionHi": "ऋग्वेद के किस मंडल में पुरुष सूक्त (चार वर्णों का उल्लेख) मिलता है?",
+      "optionsEn": [
+        "9th Mandala",
+        "7th Mandala",
+        "3rd Mandala",
+        "10th Mandala"
+      ],
+      "optionsHi": [
+        "9वां मंडल",
+        "7वां मंडल",
+        "3रा मंडल",
+        "10वां मंडल"
+      ],
+      "correctIndex": 3,
+      "trick": "10th Mandala = Purusha Sukta; 9th Mandala = Soma; 7th Mandala = Battle of Ten Kings (Dasarajna)."
+    },
+    {
+      "id": "gs_ancmed_021",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "What was the Rigvedic name of the river Jhelum?",
+      "questionHi": "झेलम नदी का ऋग्वैदिक नाम क्या था?",
+      "optionsEn": [
+        "Askini",
+        "Vipasa",
+        "Vitasta",
+        "Parushni"
+      ],
+      "optionsHi": [
+        "अस्किनी",
+        "विपाशा",
+        "वितस्ता",
+        "परुष्णी"
+      ],
+      "correctIndex": 2,
+      "trick": "Vedic rivers: Jhelum=Vitasta, Chenab=Askini, Ravi=Parushni, Beas=Vipasa, Sutlej=Shutudri."
+    },
+    {
+      "id": "gs_ancmed_022",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "The famous Battle of Ten Kings (Dasarajna) was fought on the banks of which river?",
+      "questionHi": "प्रसिद्ध दशराज्ञ युद्ध (दस राजाओं का युद्ध) किस नदी के तट पर लड़ा गया था?",
+      "optionsEn": [
+        "Parushni (Ravi)",
+        "Sutlej",
+        "Saraswati",
+        "Indus"
+      ],
+      "optionsHi": [
+        "परुष्णी (रावी)",
+        "सतलुज",
+        "सरस्वती",
+        "सिंधु"
+      ],
+      "correctIndex": 0,
+      "trick": "King Sudas of the Bharata tribe defeated 10 kings on the banks of river Parushni (Ravi)."
+    },
+    {
+      "id": "gs_ancmed_023",
+      "ruleId": 0,
+      "topic": "Vedic Age",
+      "questionEn": "Which dialogue between Yama and Nachiketa appears in the Katha Upanishad?",
+      "questionHi": "यम और नचिकेता के बीच प्रसिद्ध संवाद किस उपनिषद में मिलता है?",
+      "optionsEn": [
+        "Taittiriya Upanishad",
+        "Prashna Upanishad",
+        "Mandukya Upanishad",
+        "Katha Upanishad"
+      ],
+      "optionsHi": [
+        "तैत्तिरीय उपनिषद",
+        "प्रश्नोपनिषद",
+        "मांडूक्य उपनिषद",
+        "कठोपनिषद"
+      ],
+      "correctIndex": 3,
+      "trick": "Katha Upanishad = Yama (God of Death) teaching Nachiketa about Atman & immortality."
+    },
+    {
+      "id": "gs_ancmed_024",
+      "ruleId": 0,
+      "topic": "Buddhism",
+      "questionEn": "Where was Gautama Buddha born in 563 BCE?",
+      "questionHi": "563 ईसा पूर्व में गौतम बुद्ध का जन्म कहाँ हुआ था?",
+      "optionsEn": [
+        "Kushinagar",
+        "Sarnath",
+        "Bodh Gaya",
+        "Lumbini"
+      ],
+      "optionsHi": [
+        "कुशीनगर",
+        "सारनाथ",
+        "बोधगया",
+        "लुंबिनी"
+      ],
+      "correctIndex": 3,
+      "trick": "4 Key Places: Birth=Lumbini (Nepal), Enlightenment=Bodh Gaya, First Sermon=Sarnath, Death=Kushinagar."
+    },
+    {
+      "id": "gs_ancmed_025",
+      "ruleId": 0,
+      "topic": "Buddhism",
+      "questionEn": "Gautama Buddha delivered his first sermon (Dharmachakrapravartana) at which place?",
+      "questionHi": "गौतम बुद्ध ने अपना प्रथम उपदेश (धर्मचक्रप्रवर्तन) किस स्थान पर दिया था?",
+      "optionsEn": [
+        "Sravasti",
+        "Sarnath",
+        "Rajgriha",
+        "Vaishali"
+      ],
+      "optionsHi": [
+        "श्रावस्ती",
+        "सारनाथ",
+        "राजगृह",
+        "वैशाली"
+      ],
+      "correctIndex": 1,
+      "trick": "Sarnath (Deer Park, near Varanasi) = First Sermon to 5 disciples; maximum sermons at Sravasti."
+    },
+    {
+      "id": "gs_ancmed_026",
+      "ruleId": 0,
+      "topic": "Buddhism",
+      "questionEn": "Under which king's patronage was the First Buddhist Council held at Rajgriha in 483 BCE?",
+      "questionHi": "483 ईसा पूर्व में राजगृह में प्रथम बौद्ध संगीति किस राजा के संरक्षण में आयोजित हुई थी?",
+      "optionsEn": [
+        "Kalashoka",
+        "Kanishka",
+        "Ashoka",
+        "Ajatashatru"
+      ],
+      "optionsHi": [
+        "कालाशोक",
+        "कनिष्क",
+        "अशोक",
+        "अजातशत्रु"
+      ],
+      "correctIndex": 3,
+      "trick": "4 Councils Trick: 'R-V-P-K' (Rajgriha-Vaishali-Pataliputra-Kashmir) & Kings 'A-K-A-K' (Ajatashatru-Kalashoka-Ashoka-Kanishka)."
+    },
+    {
+      "id": "gs_ancmed_027",
+      "ruleId": 0,
+      "topic": "Buddhism",
+      "questionEn": "During which Buddhist Council did Buddhism split into Hinayana and Mahayana sects?",
+      "questionHi": "किस बौद्ध संगीति के दौरान बौद्ध धर्म हीनयान और महायान संप्रदायों में विभाजित हो गया?",
+      "optionsEn": [
+        "Fourth Council",
+        "First Council",
+        "Third Council",
+        "Second Council"
+      ],
+      "optionsHi": [
+        "चतुर्थ संगीति",
+        "प्रथम संगीति",
+        "तृतीय संगीति",
+        "द्वितीय संगीति"
+      ],
+      "correctIndex": 0,
+      "trick": "4th Council = Kundalvana (Kashmir), King Kanishka, President Vasumitra, Vice-Pres Ashvaghosha."
+    },
+    {
+      "id": "gs_ancmed_028",
+      "ruleId": 0,
+      "topic": "Buddhism",
+      "questionEn": "Which Buddhist text contains the stories of the previous births of Gautama Buddha?",
+      "questionHi": "किस बौद्ध ग्रंथ में गौतम बुद्ध के पूर्व जन्मों की कथाएँ संकलित हैं?",
+      "optionsEn": [
+        "Vinaya Pitaka",
+        "Abhidhamma Pitaka",
+        "Milinda Panha",
+        "Jataka Tales"
+      ],
+      "optionsHi": [
+        "विनय पिटक",
+        "अभिधम्म पिटक",
+        "मिलिंद पन्हो",
+        "जातक कथाएँ"
+      ],
+      "correctIndex": 3,
+      "trick": "Tripitakas: Vinaya (Monastic rules), Sutta (Sermons/Jatakas), Abhidhamma (Philosophy) — written in Pali."
+    },
+    {
+      "id": "gs_ancmed_029",
+      "ruleId": 0,
+      "topic": "Buddhism",
+      "questionEn": "Who was the first woman to be ordained into the Buddhist Sangha?",
+      "questionHi": "बौद्ध संघ में प्रवेश पाने वाली प्रथम महिला कौन थीं?",
+      "optionsEn": [
+        "Amrapali",
+        "Yashodhara",
+        "Sujata",
+        "Mahaprajapati Gautami"
+      ],
+      "optionsHi": [
+        "आम्रपाली",
+        "यशोधरा",
+        "सुजाता",
+        "महाप्रजापति गौतमी"
+      ],
+      "correctIndex": 3,
+      "trick": "Mahaprajapati Gautami (Buddha's foster mother) was the first Bhikshuni."
+    },
+    {
+      "id": "gs_ancmed_030",
+      "ruleId": 0,
+      "topic": "Buddhism",
+      "questionEn": "Where did Gautama Buddha attain Mahaparinirvana (death) at age 80?",
+      "questionHi": "गौतम बुद्ध ने 80 वर्ष की आयु में महापरिनिर्वाण (मृत्यु) कहाँ प्राप्त किया था?",
+      "optionsEn": [
+        "Kapilavastu",
+        "Kushinagar",
+        "Pavapuri",
+        "Sarnath"
+      ],
+      "optionsHi": [
+        "कपिलवस्तु",
+        "कुशीनगर",
+        "पावापुरी",
+        "सारनाथ"
+      ],
+      "correctIndex": 1,
+      "trick": "Buddha died at Kushinagar (UP); Mahavira died at Pavapuri (Bihar). Don't confuse!"
+    },
+    {
+      "id": "gs_ancmed_031",
+      "ruleId": 0,
+      "topic": "Jainism",
+      "questionEn": "Who was the 24th and last Tirthankara of Jainism?",
+      "questionHi": "जैन धर्म के 24वें और अंतिम तीर्थंकर कौन थे?",
+      "optionsEn": [
+        "Neminatha",
+        "Vardhamana Mahavira",
+        "Parshvanatha",
+        "Rishabhanatha"
+      ],
+      "optionsHi": [
+        "नेमिनाथ",
+        "वर्धमान महावीर",
+        "पार्श्वनाथ",
+        "ऋषभनाथ"
+      ],
+      "correctIndex": 1,
+      "trick": "1st=Rishabhanatha (Bull), 23rd=Parshvanatha (Snake), 24th=Mahavira (Lion)."
+    },
+    {
+      "id": "gs_ancmed_032",
+      "ruleId": 0,
+      "topic": "Jainism",
+      "questionEn": "Where was Vardhamana Mahavira born in 540 BCE?",
+      "questionHi": "540 ईसा पूर्व में वर्धमान महावीर का जन्म कहाँ हुआ था?",
+      "optionsEn": [
+        "Rajgriha",
+        "Pavapuri",
+        "Kundagrama (Vaishali)",
+        "Lumbini"
+      ],
+      "optionsHi": [
+        "राजगृह",
+        "पावापुरी",
+        "कुंडग्राम (वैशाली)",
+        "लुंबिनी"
+      ],
+      "correctIndex": 2,
+      "trick": "Born at Kundagrama (Vaishali, Bihar); attained Kaivalya under Sal tree at Jrimbhikagrama; died at Pavapuri."
+    },
+    {
+      "id": "gs_ancmed_033",
+      "ruleId": 0,
+      "topic": "Jainism",
+      "questionEn": "In which language were the early Jain scriptures (Agamas) written?",
+      "questionHi": "प्रारंभिक जैन धर्मग्रंथ (आगम) किस भाषा में लिखे गए थे?",
+      "optionsEn": [
+        "Pali",
+        "Sanskrit",
+        "Prakrit (Ardhamagadhi)",
+        "Tamil"
+      ],
+      "optionsHi": [
+        "पाली",
+        "संस्कृत",
+        "प्राकृत (अर्धमागधी)",
+        "तमिल"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: Buddhism = Pali; Jainism = Prakrit (Ardhamagadhi)."
+    },
+    {
+      "id": "gs_ancmed_034",
+      "ruleId": 0,
+      "topic": "Jainism",
+      "questionEn": "Which two sects emerged in Jainism after the First Jain Council at Pataliputra?",
+      "questionHi": "पाटलिपुत्र में प्रथम जैन संगीति के बाद जैन धर्म में कौन-से दो संप्रदाय उभरे?",
+      "optionsEn": [
+        "Shaiva & Vaishnava",
+        "Theravada & Vajrayana",
+        "Hinayana & Mahayana",
+        "Svetambara & Digambara"
+      ],
+      "optionsHi": [
+        "शैव और वैष्णव",
+        "थेरवाद और वज्रयान",
+        "हीनयान और महायान",
+        "श्वेतांबर और दिगंबर"
+      ],
+      "correctIndex": 3,
+      "trick": "Svetambara (white-clad, led by Sthulabhadra) & Digambara (sky-clad, led by Bhadrabahu)."
+    },
+    {
+      "id": "gs_ancmed_035",
+      "ruleId": 0,
+      "topic": "Jainism",
+      "questionEn": "Which of the following is NOT one of the Three Jewels (Triratna) of Jainism?",
+      "questionHi": "निम्नलिखित में से कौन जैन धर्म के त्रिरत्न (तीन रत्न) में शामिल नहीं है?",
+      "optionsEn": [
+        "Right Faith",
+        "Right Knowledge",
+        "Right Livelihood",
+        "Right Conduct"
+      ],
+      "optionsHi": [
+        "सम्यक दर्शन",
+        "सम्यक ज्ञान",
+        "सम्यक आजीविका",
+        "सम्यक आचरण"
+      ],
+      "correctIndex": 2,
+      "trick": "Jain Triratna = Right Faith, Right Knowledge, Right Conduct (K-F-C). Right Livelihood is Buddhist 8-fold path."
+    },
+    {
+      "id": "gs_ancmed_036",
+      "ruleId": 0,
+      "topic": "Mahajanapadas",
+      "questionEn": "How many Mahajanapadas existed in ancient India during the 6th century BCE?",
+      "questionHi": "छठी शताब्दी ईसा पूर्व में प्राचीन भारत में कितने महाजनपद थे?",
+      "optionsEn": [
+        "18",
+        "16",
+        "12",
+        "14"
+      ],
+      "optionsHi": [
+        "18",
+        "16",
+        "12",
+        "14"
+      ],
+      "correctIndex": 1,
+      "trick": "16 Mahajanapadas (listed in Buddhist text Anguttara Nikaya & Jain text Bhagavati Sutra)."
+    },
+    {
+      "id": "gs_ancmed_037",
+      "ruleId": 0,
+      "topic": "Mahajanapadas",
+      "questionEn": "Who founded the Haryanka Dynasty and was a contemporary of Gautama Buddha?",
+      "questionHi": "हर्यक वंश की स्थापना किसने की थी जो गौतम बुद्ध के समकालीन थे?",
+      "optionsEn": [
+        "Bimbisara",
+        "Udayin",
+        "Ajatashatru",
+        "Shishunaga"
+      ],
+      "optionsHi": [
+        "बिंबिसार",
+        "उदायिन",
+        "अजातशत्रु",
+        "शिशुनाग"
+      ],
+      "correctIndex": 0,
+      "trick": "Bimbisara founded Haryanka Dynasty (capital Rajgriha); Udayin founded Pataliputra."
+    },
+    {
+      "id": "gs_ancmed_038",
+      "ruleId": 0,
+      "topic": "Mahajanapadas",
+      "questionEn": "Alexander the Great defeated King Porus in 326 BCE at which famous battle?",
+      "questionHi": "सिकंदर महान ने 326 ईसा पूर्व में किस प्रसिद्ध युद्ध में राजा पोरस को हराया था?",
+      "optionsEn": [
+        "Battle of Tarain",
+        "Battle of Plassey",
+        "Battle of Kalinga",
+        "Battle of Hydaspes"
+      ],
+      "optionsHi": [
+        "तराइन का युद्ध",
+        "प्लासी का युद्ध",
+        "कलिंग का युद्ध",
+        "हाइडैस्पेस (झेलम) का युद्ध"
+      ],
+      "correctIndex": 3,
+      "trick": "Battle of Hydaspes (Jhelum/Vitasta river, 326 BCE) between Alexander and Porus."
+    },
+    {
+      "id": "gs_ancmed_039",
+      "ruleId": 0,
+      "topic": "Mauryan Empire",
+      "questionEn": "Who founded the Mauryan Empire in 322 BCE by overthrowing Dhana Nanda?",
+      "questionHi": "322 ईसा पूर्व में धनानंद को हराकर मौर्य साम्राज्य की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Brihadratha",
+        "Bindusara"
+      ],
+      "optionsHi": [
+        "अशोक",
+        "चंद्रगुप्त मौर्य",
+        "बृहद्रथ",
+        "बिंदुसार"
+      ],
+      "correctIndex": 1,
+      "trick": "Chandragupta Maurya (guided by Chanakya/Kautilya) overthrew the last Nanda king Dhana Nanda."
+    },
+    {
+      "id": "gs_ancmed_040",
+      "ruleId": 0,
+      "topic": "Mauryan Empire",
+      "questionEn": "Who wrote the famous book 'Indica' describing Mauryan administration?",
+      "questionHi": "मौर्य प्रशासन का वर्णन करने वाली प्रसिद्ध पुस्तक 'इंडिका' किसने लिखी थी?",
+      "optionsEn": [
+        "Kautilya",
+        "Hiuen Tsang",
+        "Megasthenes",
+        "Fa-Hien"
+      ],
+      "optionsHi": [
+        "कौटिल्य",
+        "ह्वेनसांग",
+        "मेगस्थनीज",
+        "फाह्यान"
+      ],
+      "correctIndex": 2,
+      "trick": "Megasthenes = Greek ambassador of Seleucus Nicator in Chandragupta Maurya's court."
+    },
+    {
+      "id": "gs_ancmed_041",
+      "ruleId": 0,
+      "topic": "Mauryan Empire",
+      "questionEn": "Which Major Rock Edict of Ashoka describes the horrors of the Kalinga War (261 BCE)?",
+      "questionHi": "अशोक का कौन-सा प्रमुख शिलालेख कलिंग युद्ध (261 ईसा पूर्व) की भयावहता का वर्णन करता है?",
+      "optionsEn": [
+        "Rock Edict XIV",
+        "Rock Edict VII",
+        "Rock Edict XIII",
+        "Rock Edict I"
+      ],
+      "optionsHi": [
+        "शिलालेख XIV",
+        "शिलालेख VII",
+        "शिलालेख XIII",
+        "शिलालेख I"
+      ],
+      "correctIndex": 2,
+      "trick": "13th Major Rock Edict = Kalinga War (261 BCE) & Ashoka's shift to Dhamma."
+    },
+    {
+      "id": "gs_ancmed_042",
+      "ruleId": 0,
+      "topic": "Mauryan Empire",
+      "questionEn": "Who first deciphered the Brahmi script of Ashoka's inscriptions in 1837?",
+      "questionHi": "1837 में अशोक के शिलालेखों की ब्राह्मी लिपि को सबसे पहले किसने पढ़ा था?",
+      "optionsEn": [
+        "William Jones",
+        "Alexander Cunningham",
+        "James Prinsep",
+        "Max Muller"
+      ],
+      "optionsHi": [
+        "विलियम जोन्स",
+        "अलेक्जेंडर कनिंघम",
+        "जेम्स प्रिंसेप",
+        "मैक्स मूलर"
+      ],
+      "correctIndex": 2,
+      "trick": "James Prinsep (1837) deciphered Ashokan Brahmi; Ashoka called himself 'Devanampiya Piyadassi'."
+    },
+    {
+      "id": "gs_ancmed_043",
+      "ruleId": 0,
+      "topic": "Mauryan Empire",
+      "questionEn": "The Sanchi Stupa in Madhya Pradesh was originally commissioned by which emperor?",
+      "questionHi": "मध्य प्रदेश में सांची स्तूप का निर्माण मूल रूप से किस सम्राट ने करवाया था?",
+      "optionsEn": [
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Kanishka",
+        "Harshavardhana"
+      ],
+      "optionsHi": [
+        "अशोक",
+        "चंद्रगुप्त मौर्य",
+        "कनिष्क",
+        "हर्षवर्धन"
+      ],
+      "correctIndex": 0,
+      "trick": "Ashoka built Sanchi Stupa (UNESCO site); Pushyamitra Shunga later enlarged it with stone."
+    },
+    {
+      "id": "gs_ancmed_044",
+      "ruleId": 0,
+      "topic": "Mauryan Empire",
+      "questionEn": "Who was the last ruler of the Mauryan Empire, assassinated by Pushyamitra Shunga in 185 BCE?",
+      "questionHi": "मौर्य साम्राज्य का अंतिम शासक कौन था, जिसकी 185 ईसा पूर्व में पुष्यमित्र शुंग ने हत्या कर दी थी?",
+      "optionsEn": [
+        "Dasharatha",
+        "Shalishuka",
+        "Samprati",
+        "Brihadratha"
+      ],
+      "optionsHi": [
+        "दशरथ",
+        "शालिशुक",
+        "संप्रति",
+        "बृहद्रथ"
+      ],
+      "correctIndex": 3,
+      "trick": "Brihadratha (185 BCE) was killed by his commander Pushyamitra Shunga, founding the Shunga Dynasty."
+    },
+    {
+      "id": "gs_ancmed_045",
+      "ruleId": 0,
+      "topic": "Post-Mauryan",
+      "questionEn": "Which Kushana emperor started the Saka Era in 78 CE, adopted as India's National Calendar?",
+      "questionHi": "किस कुषाण सम्राट ने 78 ईस्वी में शक संवत की शुरुआत की, जिसे भारत का राष्ट्रीय कैलेंडर अपनाया गया?",
+      "optionsEn": [
+        "Vima Kadphises",
+        "Vasudeva",
+        "Kanishka",
+        "Kujula Kadphises"
+      ],
+      "optionsHi": [
+        "विम कडफिसेस",
+        "वासुदेव",
+        "कनिष्क",
+        "कुजुल कडफिसेस"
+      ],
+      "correctIndex": 2,
+      "trick": "Kanishka (78 CE) = Saka Era; Capitals: Purushapura (Peshawar) & Mathura; Court physician: Charaka."
+    },
+    {
+      "id": "gs_ancmed_046",
+      "ruleId": 0,
+      "topic": "Post-Mauryan",
+      "questionEn": "Who wrote 'Buddhacharita', the biography of Gautama Buddha, in Sanskrit?",
+      "questionHi": "संस्कृत में गौतम बुद्ध की जीवनी 'बुद्धचरित' किसने लिखी थी?",
+      "optionsEn": [
+        "Nagarjuna",
+        "Vasumitra",
+        "Ashvaghosha",
+        "Banabhatta"
+      ],
+      "optionsHi": [
+        "नागार्जुन",
+        "वसुमित्र",
+        "अश्वघोष",
+        "बाणभट्ट"
+      ],
+      "correctIndex": 2,
+      "trick": "Ashvaghosha (in Kanishka's court) wrote Buddhacharita; Nagarjuna founded Madhyamika philosophy."
+    },
+    {
+      "id": "gs_ancmed_047",
+      "ruleId": 0,
+      "topic": "Post-Mauryan",
+      "questionEn": "Which Satavahana ruler is praised in the Nashik Prashasti inscription by his mother Gautami Balashri?",
+      "questionHi": "किस सातवाहन शासक की प्रशंसा उनकी माता गौतमी बलश्री के नासिक प्रशस्ति शिलालेख में की गई है?",
+      "optionsEn": [
+        "Simuka",
+        "Gautamiputra Satakarni",
+        "Vashishthiputra Pulumayi",
+        "Satakarni I"
+      ],
+      "optionsHi": [
+        "सिमुक",
+        "गौतमीपुत्र सातकर्णी",
+        "वाशिष्ठीपुत्र पुलुमावी",
+        "सातकर्णी प्रथम"
+      ],
+      "correctIndex": 1,
+      "trick": "Gautamiputra Satakarni = Greatest Satavahana ruler; Satavahanas issued lead coins."
+    },
+    {
+      "id": "gs_ancmed_048",
+      "ruleId": 0,
+      "topic": "Gupta Empire",
+      "questionEn": "Who founded the Gupta Dynasty in the late 3rd century CE?",
+      "questionHi": "तीसरी शताब्दी ईस्वी के अंत में गुप्त वंश की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Samudragupta",
+        "Chandragupta I",
+        "Sri Gupta",
+        "Chandragupta II"
+      ],
+      "optionsHi": [
+        "समुद्रगुप्त",
+        "चंद्रगुप्त प्रथम",
+        "श्रीगुप्त",
+        "चंद्रगुप्त द्वितीय"
+      ],
+      "correctIndex": 2,
+      "trick": "Founder = Sri Gupta; Real founder = Chandragupta I (started Gupta Era in 319-320 CE)."
+    },
+    {
+      "id": "gs_ancmed_049",
+      "ruleId": 0,
+      "topic": "Gupta Empire",
+      "questionEn": "Which Gupta ruler was called the 'Napoleon of India' by historian V.A. Smith?",
+      "questionHi": "इतिहासकार वी.ए. स्मिथ ने किस गुप्त शासक को 'भारत का नेपोलियन' कहा था?",
+      "optionsEn": [
+        "Chandragupta I",
+        "Skandagupta",
+        "Samudragupta",
+        "Chandragupta II"
+      ],
+      "optionsHi": [
+        "चंद्रगुप्त प्रथम",
+        "स्कंदगुप्त",
+        "समुद्रगुप्त",
+        "चंद्रगुप्त द्वितीय"
+      ],
+      "correctIndex": 2,
+      "trick": "Samudragupta = 'Napoleon of India', depicted playing Veena on coins; Prayag Prashasti by Harisena."
+    },
+    {
+      "id": "gs_ancmed_050",
+      "ruleId": 0,
+      "topic": "Gupta Empire",
+      "questionEn": "The Chinese Buddhist pilgrim Fa-Hien (Faxian) visited India during the reign of which ruler?",
+      "questionHi": "चीनी बौद्ध यात्री फाह्यान किस शासक के शासनकाल में भारत आया था?",
+      "optionsEn": [
+        "Samudragupta",
+        "Chandragupta II (Vikramaditya)",
+        "Harshavardhana",
+        "Kumaragupta I"
+      ],
+      "optionsHi": [
+        "समुद्रगुप्त",
+        "चंद्रगुप्त द्वितीय (विक्रमादित्य)",
+        "हर्षवर्धन",
+        "कुमारगुप्त प्रथम"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Fa-Hien = Chandragupta II (Navaratnas: Kalidasa, Varahamihira); Hiuen Tsang = Harshavardhana."
+    },
+    {
+      "id": "gs_ancmed_051",
+      "ruleId": 0,
+      "topic": "Gupta Empire",
+      "questionEn": "Who founded the famous Nalanda University in Bihar during the 5th century CE?",
+      "questionHi": "5वीं शताब्दी ईस्वी में बिहार में प्रसिद्ध नालंदा विश्वविद्यालय की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Dharmapala",
+        "Skandagupta",
+        "Kumaragupta I",
+        "Chandragupta II"
+      ],
+      "optionsHi": [
+        "धर्मपाल",
+        "स्कंदगुप्त",
+        "कुमारगुप्त प्रथम",
+        "चंद्रगुप्त द्वितीय"
+      ],
+      "correctIndex": 2,
+      "trick": "Nalanda = Kumaragupta I (Gupta); Vikramshila = Dharmapala (Pala). Destroyed by Bakhtiyar Khilji."
+    },
+    {
+      "id": "gs_ancmed_052",
+      "ruleId": 0,
+      "topic": "Gupta Empire",
+      "questionEn": "Which Gupta emperor successfully repelled the fierce Huna invasions?",
+      "questionHi": "किस गुप्त सम्राट ने भयंकर हूण आक्रमणों को सफलतापूर्वक विफल किया था?",
+      "optionsEn": [
+        "Skandagupta",
+        "Vishnugupta",
+        "Kumaragupta I",
+        "Bhanugupta"
+      ],
+      "optionsHi": [
+        "स्कंदगुप्त",
+        "विष्णुगुप्त",
+        "कुमारगुप्त प्रथम",
+        "भानुगुप्त"
+      ],
+      "correctIndex": 0,
+      "trick": "Skandagupta defeated the Hunas (recorded in Bhitari Pillar Inscription); repaired Sudarshana Lake."
+    },
+    {
+      "id": "gs_ancmed_053",
+      "ruleId": 0,
+      "topic": "Gupta Empire",
+      "questionEn": "Who wrote 'Aryabhatiya' and calculated the value of Pi and explained solar eclipses?",
+      "questionHi": "'आर्यभट्टीयम' किसने लिखा और पाई (Pi) का मान तथा सूर्य ग्रहण की व्याख्या की?",
+      "optionsEn": [
+        "Aryabhata",
+        "Bhaskara II",
+        "Brahmagupta",
+        "Varahamihira"
+      ],
+      "optionsHi": [
+        "आर्यभट्ट",
+        "भास्कर द्वितीय",
+        "ब्रह्मगुप्त",
+        "वराहमिहिर"
+      ],
+      "correctIndex": 0,
+      "trick": "Aryabhata (Gupta era, born in Kusumapura/Patna) = Zero, Pi (3.1416), Earth's rotation on axis."
+    },
+    {
+      "id": "gs_ancmed_054",
+      "ruleId": 0,
+      "topic": "Gupta Empire",
+      "questionEn": "Who authored the famous Sanskrit plays 'Abhijnanashakuntalam' and 'Meghaduta'?",
+      "questionHi": "प्रसिद्ध संस्कृत नाटक 'अभिज्ञानशाकुंतलम' और 'मेघदूत' के लेखक कौन थे?",
+      "optionsEn": [
+        "Vishakhadatta",
+        "Shudraka",
+        "Kalidasa",
+        "Bhasa"
+      ],
+      "optionsHi": [
+        "विशाखदत्त",
+        "शूद्रक",
+        "कालिदास",
+        "भास"
+      ],
+      "correctIndex": 2,
+      "trick": "Kalidasa ('Shakespeare of India') = Navaratna in Chandragupta II's court; Vishakhadatta wrote Mudrarakshasa."
+    },
+    {
+      "id": "gs_ancmed_055",
+      "ruleId": 0,
+      "topic": "Post-Gupta",
+      "questionEn": "Who was the court poet of King Harshavardhana who wrote 'Harshacharita' and 'Kadambari'?",
+      "questionHi": "राजा हर्षवर्धन के दरबारी कवि कौन थे जिन्होंने 'हर्षचरित' और 'कादंबरी' लिखी थी?",
+      "optionsEn": [
+        "Ravikirti",
+        "Banabhatta",
+        "Kalidasa",
+        "Dandin"
+      ],
+      "optionsHi": [
+        "रविकीर्ति",
+        "बाणभट्ट",
+        "कालिदास",
+        "दंडी"
+      ],
+      "correctIndex": 1,
+      "trick": "Banabhatta wrote Harshacharita; Harsha himself wrote 3 plays: Nagananda, Ratnavali & Priyadarshika."
+    },
+    {
+      "id": "gs_ancmed_056",
+      "ruleId": 0,
+      "topic": "Post-Gupta",
+      "questionEn": "Which Chalukya king defeated Harshavardhana on the banks of the Narmada river?",
+      "questionHi": "किस चालुक्य राजा ने नर्मदा नदी के तट पर हर्षवर्धन को हराया था?",
+      "optionsEn": [
+        "Pulakeshin I",
+        "Kirtivarman",
+        "Pulakeshin II",
+        "Vikramaditya I"
+      ],
+      "optionsHi": [
+        "पुलकेशिन प्रथम",
+        "कीर्तिवर्मन",
+        "पुलकेशिन द्वितीय",
+        "विक्रमादित्य प्रथम"
+      ],
+      "correctIndex": 2,
+      "trick": "Pulakeshin II defeated Harsha (recorded in Aihole Inscription composed by Ravikirti)."
+    },
+    {
+      "id": "gs_ancmed_057",
+      "ruleId": 0,
+      "topic": "South India",
+      "questionEn": "Who built the magnificent Brihadeeswarar Temple (Rajarajeshwaram) at Thanjavur?",
+      "questionHi": "तंजौर में भव्य बृहदीश्वर मंदिर (राजराजेश्वरम) का निर्माण किसने करवाया था?",
+      "optionsEn": [
+        "Rajaraja Chola I",
+        "Narasimhavarman I",
+        "Vijayalaya Chola",
+        "Rajendra Chola I"
+      ],
+      "optionsHi": [
+        "राजराज चोल प्रथम",
+        "नरसिंहवर्मन प्रथम",
+        "विजयालय चोल",
+        "राजेंद्र चोल प्रथम"
+      ],
+      "correctIndex": 0,
+      "trick": "Rajaraja Chola I (1010 CE) built Brihadeeswarar Temple; Rajendra Chola I built Gangaikonda Cholapuram."
+    },
+    {
+      "id": "gs_ancmed_058",
+      "ruleId": 0,
+      "topic": "South India",
+      "questionEn": "The rock-cut Shore Temple and Pancha Rathas at Mahabalipuram were built by which dynasty?",
+      "questionHi": "महाबलीपुरम में शैलकृत तटीय मंदिर और पंच रथ किस राजवंश द्वारा बनवाए गए थे?",
+      "optionsEn": [
+        "Cheras",
+        "Cholas",
+        "Pandyas",
+        "Pallavas"
+      ],
+      "optionsHi": [
+        "चेर",
+        "चोल",
+        "पांड्य",
+        "पल्लव"
+      ],
+      "correctIndex": 3,
+      "trick": "Pallava King Narasimhavarman I (Mamalla) built Pancha Rathas; Narasimhavarman II built Shore Temple."
+    },
+    {
+      "id": "gs_ancmed_059",
+      "ruleId": 0,
+      "topic": "South India",
+      "questionEn": "Who built the monolithic rock-cut Kailasa Temple (Cave 16) at Ellora?",
+      "questionHi": "एलोरा में एकाश्म शैलकृत कैलाश मंदिर (गुफा 16) का निर्माण किसने करवाया था?",
+      "optionsEn": [
+        "Krishna I (Rashtrakuta)",
+        "Dantidurga",
+        "Pulakeshin II",
+        "Amoghavarsha I"
+      ],
+      "optionsHi": [
+        "कृष्ण प्रथम (राष्ट्रकूट)",
+        "दंतिदुर्ग",
+        "पुलकेशिन द्वितीय",
+        "अमोघवर्ष प्रथम"
+      ],
+      "correctIndex": 0,
+      "trick": "Rashtrakuta King Krishna I carved Kailasa Temple top-down from a single basalt rock."
+    },
+    {
+      "id": "gs_ancmed_060",
+      "ruleId": 0,
+      "topic": "Medieval",
+      "questionEn": "Who built the Khajuraho group of temples in Madhya Pradesh?",
+      "questionHi": "मध्य प्रदेश में खजुराहो मंदिर समूह का निर्माण किसने करवाया था?",
+      "optionsEn": [
+        "Pratihara Dynasty",
+        "Chandela Dynasty",
+        "Parmara Dynasty",
+        "Solanki Dynasty"
+      ],
+      "optionsHi": [
+        "प्रतिहार वंश",
+        "चंदेल वंश",
+        "परमार वंश",
+        "सोलंकी वंश"
+      ],
+      "correctIndex": 1,
+      "trick": "Chandela kings (950–1050 CE) built Khajuraho (Nagara style, UNESCO site)."
+    },
+    {
+      "id": "gs_ancmed_061",
+      "ruleId": 0,
+      "topic": "Medieval",
+      "questionEn": "The famous Sun Temple at Konark (Black Pagoda) in Odisha was built by which ruler?",
+      "questionHi": "ओडिशा में प्रसिद्ध कोणार्क सूर्य मंदिर (ब्लैक पैगोडा) किस शासक द्वारा बनवाया गया था?",
+      "optionsEn": [
+        "Narasimhadeva I",
+        "Anantavarman Chodaganga",
+        "Kapilendradeva",
+        "Kharavela"
+      ],
+      "optionsHi": [
+        "नरसिंहदेव प्रथम",
+        "अनंतवर्मन चोडगंग",
+        "कपिलेंद्रदेव",
+        "खारवेल"
+      ],
+      "correctIndex": 0,
+      "trick": "Eastern Ganga King Narasimhadeva I (13th century); Jagannath Puri by Anantavarman Chodaganga."
+    },
+    {
+      "id": "gs_ancmed_062",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "In which year was the First Battle of Tarain fought, where Prithviraj Chauhan defeated Muhammad Ghori?",
+      "questionHi": "तराइन का प्रथम युद्ध किस वर्ष लड़ा गया था, जिसमें पृथ्वीराज चौहान ने मुहम्मद गोरी को हराया था?",
+      "optionsEn": [
+        "1192 CE",
+        "1194 CE",
+        "1191 CE",
+        "1025 CE"
+      ],
+      "optionsHi": [
+        "1192 ईस्वी",
+        "1194 ईस्वी",
+        "1191 ईस्वी",
+        "1025 ईस्वी"
+      ],
+      "correctIndex": 2,
+      "trick": "1191 = 1st Tarain (Prithviraj won); 1192 = 2nd Tarain (Ghori won); 1194 = Chandawar (Ghori defeated Jaichand)."
+    },
+    {
+      "id": "gs_ancmed_063",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Who founded the Slave (Mamluk) Dynasty in 1206 CE and was known as 'Lakh Baksh'?",
+      "questionHi": "1206 ईस्वी में गुलाम (मामलूक) वंश की स्थापना किसने की थी और उन्हें 'लाख बख्श' कहा जाता था?",
+      "optionsEn": [
+        "Ghiyas-ud-din Balban",
+        "Razia Sultan",
+        "Qutb-ud-din Aibak",
+        "Iltutmish"
+      ],
+      "optionsHi": [
+        "गयासुद्दीन बलबन",
+        "रजिया सुल्तान",
+        "कुतुबुद्दीन ऐबक",
+        "इल्तुतमिश"
+      ],
+      "correctIndex": 2,
+      "trick": "Aibak = Founded Slave Dynasty (capital Lahore), started Qutub Minar, died playing Chaugan (polo) in 1210."
+    },
+    {
+      "id": "gs_ancmed_064",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Who introduced the silver 'Tanka' and copper 'Jital' coins and the Iqta system in India?",
+      "questionHi": "भारत में चांदी का 'टंका', तांबे का 'जीतल' सिक्का और इक्ता प्रणाली किसने शुरू की थी?",
+      "optionsEn": [
+        "Iltutmish",
+        "Alauddin Khilji",
+        "Qutb-ud-din Aibak",
+        "Muhammad bin Tughlaq"
+      ],
+      "optionsHi": [
+        "इल्तुतमिश",
+        "अलाउद्दीन खिलजी",
+        "कुतुबुद्दीन ऐबक",
+        "मुहम्मद बिन तुगलक"
+      ],
+      "correctIndex": 0,
+      "trick": "Iltutmish = Real founder of Delhi Sultanate, completed Qutub Minar, created Turkan-i-Chahalgani (40 nobles)."
+    },
+    {
+      "id": "gs_ancmed_065",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Who was the first and only woman ruler of the Delhi Sultanate (1236–1240 CE)?",
+      "questionHi": "दिल्ली सल्तनत की प्रथम और एकमात्र महिला शासिका (1236–1240 ईस्वी) कौन थीं?",
+      "optionsEn": [
+        "Chand Bibi",
+        "Nur Jahan",
+        "Razia Sultan",
+        "Rudrama Devi"
+      ],
+      "optionsHi": [
+        "चांद बीबी",
+        "नूरजहां",
+        "रजिया सुल्तान",
+        "रुद्रमा देवी"
+      ],
+      "correctIndex": 2,
+      "trick": "Razia Sultan = Daughter of Iltutmish; tomb is in Kaithal (Haryana)."
+    },
+    {
+      "id": "gs_ancmed_066",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Which Sultan of Delhi adopted the 'Blood and Iron' policy and introduced Sijda and Paibos?",
+      "questionHi": "दिल्ली के किस सुल्तान ने 'रक्त और लौह' की नीति अपनाई और सिजदा तथा पैबोस प्रथा शुरू की?",
+      "optionsEn": [
+        "Ghiyas-ud-din Balban",
+        "Iltutmish",
+        "Alauddin Khilji",
+        "Sikandar Lodi"
+      ],
+      "optionsHi": [
+        "गयासुद्दीन बलबन",
+        "इल्तुतमिश",
+        "अलाउद्दीन खिलजी",
+        "सिकंदर लोदी"
+      ],
+      "correctIndex": 0,
+      "trick": "Balban = Destroyed Chahalgani, introduced Persian festival Navroz, Sijda & Paibos."
+    },
+    {
+      "id": "gs_ancmed_067",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Which Delhi Sultan introduced strict Market Control policies, Dagh (horse branding), and Chehra?",
+      "questionHi": "दिल्ली के किस सुल्तान ने कठोर बाजार नियंत्रण नीति, दाग (घोड़े दागना) और चेहरा प्रथा शुरू की?",
+      "optionsEn": [
+        "Ibrahim Lodi",
+        "Jalaluddin Khilji",
+        "Alauddin Khilji",
+        "Firoz Shah Tughlaq"
+      ],
+      "optionsHi": [
+        "इब्राहिम लोदी",
+        "जलालुद्दीन खिलजी",
+        "अलाउद्दीन खिलजी",
+        "फिरोज शाह तुगलक"
+      ],
+      "correctIndex": 2,
+      "trick": "Alauddin Khilji = Alai Darwaza, Siri Fort, paid soldiers in cash, Malik Kafur led his Deccan campaigns."
+    },
+    {
+      "id": "gs_ancmed_068",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Amir Khusrau, known as the 'Parrot of India' (Tuti-e-Hind), was the court poet of which Sultan?",
+      "questionHi": "'भारत का तोता' (तूती-ए-हिंद) के नाम से प्रसिद्ध अमीर खुसरो किस सुल्तान के दरबारी कवि थे?",
+      "optionsEn": [
+        "Bahlol Lodi",
+        "Firoz Shah Tughlaq",
+        "Alauddin Khilji",
+        "Balban"
+      ],
+      "optionsHi": [
+        "बहलोल लोदी",
+        "फिरोज शाह तुगलक",
+        "अलाउद्दीन खिलजी",
+        "बलबन"
+      ],
+      "correctIndex": 2,
+      "trick": "Amir Khusrau witnessed 7 Sultans, most famously Alauddin Khilji; credited with Sitar, Tabla & Qawwali."
+    },
+    {
+      "id": "gs_ancmed_069",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Which Tughlaq Sultan shifted his capital from Delhi to Daulatabad (Devagiri) and introduced token currency?",
+      "questionHi": "किस तुगलक सुल्तान ने अपनी राजधानी दिल्ली से दौलताबाद (देवगिरि) स्थानांतरित की और सांकेतिक मुद्रा चलाई?",
+      "optionsEn": [
+        "Nasiruddin Mahmud",
+        "Ghiyasuddin Tughlaq",
+        "Firoz Shah Tughlaq",
+        "Muhammad bin Tughlaq"
+      ],
+      "optionsHi": [
+        "नसीरुद्दीन महमूद",
+        "गयासुद्दीन तुगलक",
+        "फिरोज शाह तुगलक",
+        "मुहम्मद बिन तुगलक"
+      ],
+      "correctIndex": 3,
+      "trick": "Muhammad bin Tughlaq (Wisest Fool) = Capital shift, Token Currency, Diwan-i-Kohi (agriculture dept)."
+    },
+    {
+      "id": "gs_ancmed_070",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "The Moroccan traveller Ibn Battuta visited India during the reign of which Sultan and wrote 'Rihla'?",
+      "questionHi": "मोरक्को का यात्री इब्न बतूता किस सुल्तान के शासनकाल में भारत आया था और 'रिहला' लिखी थी?",
+      "optionsEn": [
+        "Alauddin Khilji",
+        "Sikandar Lodi",
+        "Firoz Shah Tughlaq",
+        "Muhammad bin Tughlaq"
+      ],
+      "optionsHi": [
+        "अलाउद्दीन खिलजी",
+        "सिकंदर लोदी",
+        "फिरोज शाह तुगलक",
+        "मुहम्मद बिन तुगलक"
+      ],
+      "correctIndex": 3,
+      "trick": "Ibn Battuta (1333 CE) was appointed Qazi of Delhi by Muhammad bin Tughlaq."
+    },
+    {
+      "id": "gs_ancmed_071",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Which Delhi Sultan established the cities of Hisar, Firozabad, Fatehabad, and Jaunpur?",
+      "questionHi": "दिल्ली के किस सुल्तान ने हिसार, फिरोजाबाद, फतेहाबाद और जौनपुर शहरों की स्थापना की थी?",
+      "optionsEn": [
+        "Muhammad bin Tughlaq",
+        "Firoz Shah Tughlaq",
+        "Sikandar Lodi",
+        "Balban"
+      ],
+      "optionsHi": [
+        "मुहम्मद बिन तुगलक",
+        "फिरोज शाह तुगलक",
+        "सिकंदर लोदी",
+        "बलबन"
+      ],
+      "correctIndex": 1,
+      "trick": "Firoz Shah Tughlaq = Built canals, Diwan-i-Khairat (charity), Diwan-i-Bandagan (slaves), imposed Jizya on Brahmins."
+    },
+    {
+      "id": "gs_ancmed_072",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "Who founded the city of Agra in 1504 CE and introduced the 'Gaj-i-Sikandari' measurement?",
+      "questionHi": "1504 ईस्वी में आगरा शहर की स्थापना किसने की और 'गज-ए-सिकंदरी' माप प्रणाली शुरू की?",
+      "optionsEn": [
+        "Akbar",
+        "Sikandar Lodi",
+        "Bahlol Lodi",
+        "Ibrahim Lodi"
+      ],
+      "optionsHi": [
+        "अकबर",
+        "सिकंदर लोदी",
+        "बहलोल लोदी",
+        "इब्राहिम लोदी"
+      ],
+      "correctIndex": 1,
+      "trick": "Sikandar Lodi founded Agra (1504) and made it capital in 1506; wrote Persian poetry as 'Gulrukhi'."
+    },
+    {
+      "id": "gs_ancmed_073",
+      "ruleId": 0,
+      "topic": "Delhi Sultanate",
+      "questionEn": "What is the correct chronological order of the five dynasties of the Delhi Sultanate?",
+      "questionHi": "दिल्ली सल्तनत के पांच राजवंशों का सही कालानुक्रमिक क्रम क्या है?",
+      "optionsEn": [
+        "Slave-Tughlaq-Khilji-Lodi-Sayyid",
+        "Khilji-Slave-Tughlaq-Sayyid-Lodi",
+        "Slave-Khilji-Tughlaq-Sayyid-Lodi",
+        "Slave-Khilji-Sayyid-Tughlaq-Lodi"
+      ],
+      "optionsHi": [
+        "गुलाम-तुगलक-खिलजी-लोदी-सैयद",
+        "खिलजी-गुलाम-तुगलक-सैयद-लोदी",
+        "गुलाम-खिलजी-तुगलक-सैयद-लोदी",
+        "गुलाम-खिलजी-सैयद-तुगलक-लोदी"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: 'Gul Khile To Saans Lo' = Gulam, Khilji, Tughlaq, Sayyid, Lodi (1206–1526)."
+    },
+    {
+      "id": "gs_ancmed_074",
+      "ruleId": 0,
+      "topic": "Vijayanagara",
+      "questionEn": "Who founded the Vijayanagara Empire in 1336 CE on the banks of the Tungabhadra river?",
+      "questionHi": "1336 ईस्वी में तुंगभद्रा नदी के तट पर विजयनगर साम्राज्य की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Krishnadevaraya",
+        "Rama Raya",
+        "Harihara and Bukka",
+        "Deva Raya II"
+      ],
+      "optionsHi": [
+        "कृष्णदेवराय",
+        "राम राय",
+        "हरिहर और बुक्का",
+        "देवराय द्वितीय"
+      ],
+      "correctIndex": 2,
+      "trick": "Harihara I & Bukka Raya I (Sangama Dynasty); Capital: Hampi (UNESCO site)."
+    },
+    {
+      "id": "gs_ancmed_075",
+      "ruleId": 0,
+      "topic": "Vijayanagara",
+      "questionEn": "Krishnadevaraya, the greatest ruler of Vijayanagara, belonged to which dynasty?",
+      "questionHi": "विजयनगर के महानतम शासक कृष्णदेवराय किस राजवंश से संबंधित थे?",
+      "optionsEn": [
+        "Aravidu",
+        "Tuluva",
+        "Sangama",
+        "Saluva"
+      ],
+      "optionsHi": [
+        "अरविडु",
+        "तुलुव",
+        "संगम",
+        "सालुव"
+      ],
+      "correctIndex": 1,
+      "trick": "Krishnadevaraya (Tuluva) = Ashtadiggajas (8 Telugu poets including Tenali Rama); wrote Amuktamalyada."
+    },
+    {
+      "id": "gs_ancmed_076",
+      "ruleId": 0,
+      "topic": "Vijayanagara",
+      "questionEn": "In which year was the Battle of Talikota fought, leading to the decline of the Vijayanagara Empire?",
+      "questionHi": "तालीकोटा का युद्ध किस वर्ष लड़ा गया था, जिसके कारण विजयनगर साम्राज्य का पतन हुआ?",
+      "optionsEn": [
+        "1526",
+        "1576",
+        "1565",
+        "1556"
+      ],
+      "optionsHi": [
+        "1526",
+        "1576",
+        "1565",
+        "1556"
+      ],
+      "correctIndex": 2,
+      "trick": "Battle of Talikota / Rakshasa-Tangadi (1565) = Deccan Sultanates defeated Vijayanagara."
+    },
+    {
+      "id": "gs_ancmed_077",
+      "ruleId": 0,
+      "topic": "Bhakti & Sufi",
+      "questionEn": "Who founded the Chishti Sufi order in India with its main centre at Ajmer?",
+      "questionHi": "अजमेर को मुख्य केंद्र बनाकर भारत में चिश्ती सूफी सिलसिले की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Baba Farid",
+        "Nizamuddin Auliya",
+        "Salim Chishti",
+        "Khwaja Moinuddin Chishti"
+      ],
+      "optionsHi": [
+        "बाबा फरीद",
+        "निजामुद्दीन औलिया",
+        "सलीम चिश्ती",
+        "ख्वाजा मोइनुद्दीन चिश्ती"
+      ],
+      "correctIndex": 3,
+      "trick": "Moinuddin Chishti ('Gharib Nawaz') settled in Ajmer in 1192 CE; Nizamuddin Auliya is in Delhi."
+    },
+    {
+      "id": "gs_ancmed_078",
+      "ruleId": 0,
+      "topic": "Bhakti & Sufi",
+      "questionEn": "Who propounded the philosophy of Advaita Vedanta (Non-Dualism) and established four Mathas?",
+      "questionHi": "अद्वैत वेदांत दर्शन का प्रतिपादन किसने किया और चार मठों की स्थापना की?",
+      "optionsEn": [
+        "Madhvacharya",
+        "Ramanujacharya",
+        "Vallabhacharya",
+        "Adi Shankaracharya"
+      ],
+      "optionsHi": [
+        "माधवाचार्य",
+        "रामानुजाचार्य",
+        "वल्लभाचार्य",
+        "आदि शंकराचार्य"
+      ],
+      "correctIndex": 3,
+      "trick": "Adi Shankaracharya (Advaita) = 4 Mathas: Badrinath, Dwarka, Puri, Sringeri; Ramanuja = Vishishtadvaita."
+    },
+    {
+      "id": "gs_ancmed_079",
+      "ruleId": 0,
+      "topic": "Bhakti & Sufi",
+      "questionEn": "Guru Nanak Dev Ji, the founder of Sikhism, was born in 1469 CE at which place?",
+      "questionHi": "सिख धर्म के संस्थापक गुरु नानक देव जी का जन्म 1469 ईस्वी में किस स्थान पर हुआ था?",
+      "optionsEn": [
+        "Patna Sahib",
+        "Talwandi (Nankana Sahib)",
+        "Amritsar",
+        "Anandpur Sahib"
+      ],
+      "optionsHi": [
+        "पटना साहिब",
+        "तलवंडी (ननकाना साहिब)",
+        "अमृतसर",
+        "आनंदपुर साहिब"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Guru = Guru Nanak (Talwandi); 5th = Guru Arjan Dev (compiled Adi Granth); 10th = Guru Gobind Singh (Khalsa 1699)."
+    },
+    {
+      "id": "gs_ancmed_080",
+      "ruleId": 0,
+      "topic": "Medieval",
+      "questionEn": "Who built the Grand Trunk Road (Sadak-e-Azam) and introduced the silver 'Rupiya'?",
+      "questionHi": "ग्रैंड ट्रंक रोड (सड़क-ए-आजम) का निर्माण किसने करवाया और चांदी का 'रुपया' चलाया?",
+      "optionsEn": [
+        "Akbar",
+        "Sher Shah Suri",
+        "Shah Jahan",
+        "Babur"
+      ],
+      "optionsHi": [
+        "अकबर",
+        "शेरशाह सूरी",
+        "शाहजहां",
+        "बाबर"
+      ],
+      "correctIndex": 1,
+      "trick": "Sher Shah Suri (1540–1545) defeated Humayun at Chausa (1539) & Kannauj (1540); tomb at Sasaram (Bihar)."
+    },
+    {
+      "id": "gs_ancmed_081",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "In which battle did Babur defeat Ibrahim Lodi in 1526 CE to establish the Mughal Empire?",
+      "questionHi": "1526 ईस्वी में किस युद्ध में बाबर ने इब्राहिम लोदी को हराकर मुगल साम्राज्य की स्थापना की थी?",
+      "optionsEn": [
+        "Battle of Khanwa",
+        "Battle of Chanderi",
+        "First Battle of Panipat",
+        "Battle of Ghaghra"
+      ],
+      "optionsHi": [
+        "खानवा का युद्ध",
+        "चंदेरी का युद्ध",
+        "पानीपत का प्रथम युद्ध",
+        "घाघरा का युद्ध"
+      ],
+      "correctIndex": 2,
+      "trick": "Babur 4 Battles Trick: 'Paani Piya, Khaana Khaya, Chand Dekha, Ghar Gaya' = Panipat(1526), Khanwa(1527), Chanderi(1528), Ghaghra(1529)."
+    },
+    {
+      "id": "gs_ancmed_082",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "In which language did Babur write his autobiography 'Tuzuk-i-Baburi' (Baburnama)?",
+      "questionHi": "बाबर ने अपनी आत्मकथा 'तुजुक-ए-बाबरी' (बाबरनामा) किस भाषा में लिखी थी?",
+      "optionsEn": [
+        "Urdu",
+        "Persian",
+        "Arabic",
+        "Chagatai Turkish"
+      ],
+      "optionsHi": [
+        "उर्दू",
+        "फारसी",
+        "अरबी",
+        "चगताई तुर्की"
+      ],
+      "correctIndex": 3,
+      "trick": "Baburnama = Turkish (later translated into Persian by Abdur Rahim Khan-i-Khana); Jahangirnama = Persian."
+    },
+    {
+      "id": "gs_ancmed_083",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Who wrote 'Humayun-nama', the biography of Mughal Emperor Humayun?",
+      "questionHi": "मुगल सम्राट हुमायूँ की जीवनी 'हुमायूँनामा' किसने लिखी थी?",
+      "optionsEn": [
+        "Badauni",
+        "Gulbadan Begum",
+        "Abul Fazl",
+        "Faizi"
+      ],
+      "optionsHi": [
+        "बदायूंनी",
+        "गुलबदन बेगम",
+        "अबुल फजल",
+        "फैजी"
+      ],
+      "correctIndex": 1,
+      "trick": "Gulbadan Begum (Humayun's sister) wrote Humayun-nama; Humayun's Tomb (Delhi) was built by Haji Begum."
+    },
+    {
+      "id": "gs_ancmed_084",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "In the Second Battle of Panipat (1556), Akbar's forces led by Bairam Khan defeated whom?",
+      "questionHi": "पानीपत के द्वितीय युद्ध (1556) में बैरम खान के नेतृत्व में अकबर की सेना ने किसे हराया था?",
+      "optionsEn": [
+        "Hemu (Hemchandra Vikramaditya)",
+        "Maharana Pratap",
+        "Sher Shah Suri",
+        "Rana Sanga"
+      ],
+      "optionsHi": [
+        "हेमू (हेमचंद्र विक्रमादित्य)",
+        "महाराणा प्रताप",
+        "शेरशाह सूरी",
+        "राणा सांगा"
+      ],
+      "correctIndex": 0,
+      "trick": "5 Nov 1556 = 2nd Panipat: Akbar/Bairam Khan defeated Hemu."
+    },
+    {
+      "id": "gs_ancmed_085",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "In which year was the famous Battle of Haldighati fought between Maharana Pratap and Akbar's army?",
+      "questionHi": "महाराणा प्रताप और अकबर की सेना के बीच प्रसिद्ध हल्दीघाटी का युद्ध किस वर्ष लड़ा गया था?",
+      "optionsEn": [
+        "1556",
+        "1565",
+        "1576",
+        "1582"
+      ],
+      "optionsHi": [
+        "1556",
+        "1565",
+        "1576",
+        "1582"
+      ],
+      "correctIndex": 2,
+      "trick": "18 June 1576 = Battle of Haldighati (Akbar's army led by Raja Man Singh I)."
+    },
+    {
+      "id": "gs_ancmed_086",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Who was Akbar's Finance Minister who introduced the Dahsala (Zabt) land revenue system?",
+      "questionHi": "अकबर के वित्त मंत्री कौन थे जिन्होंने दहसाला (जब्त) भू-राजस्व प्रणाली शुरू की थी?",
+      "optionsEn": [
+        "Tansen",
+        "Abul Fazl",
+        "Raja Todar Mal",
+        "Birbal"
+      ],
+      "optionsHi": [
+        "तानसेन",
+        "अबुल फजल",
+        "राजा टोडरमल",
+        "बीरबल"
+      ],
+      "correctIndex": 2,
+      "trick": "Raja Todar Mal (Navaratna) = Bandobast / Dahsala system (10-year average crop yield)."
+    },
+    {
+      "id": "gs_ancmed_087",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Who authored 'Akbarnama' and 'Ain-i-Akbari' in Persian?",
+      "questionHi": "फारसी में 'अकबरनामा' और 'आइन-ए-अकबरी' की रचना किसने की थी?",
+      "optionsEn": [
+        "Mulla Do-Piyaza",
+        "Faizi",
+        "Abul Fazl",
+        "Badauni"
+      ],
+      "optionsHi": [
+        "मुल्ला दो-प्याजा",
+        "फैजी",
+        "अबुल फजल",
+        "बदायूंनी"
+      ],
+      "correctIndex": 2,
+      "trick": "Abul Fazl wrote Akbarnama (3rd volume is Ain-i-Akbari)."
+    },
+    {
+      "id": "gs_ancmed_088",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Akbar built the Buland Darwaza at Fatehpur Sikri to commemorate his victory over which region?",
+      "questionHi": "अकबर ने किस क्षेत्र पर अपनी विजय के उपलक्ष्य में फतेहपुर सीकरी में बुलंद दरवाजा बनवाया था?",
+      "optionsEn": [
+        "Bengal",
+        "Malwa",
+        "Kashmir",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "बंगाल",
+        "मालवा",
+        "कश्मीर",
+        "गुजरात"
+      ],
+      "correctIndex": 3,
+      "trick": "Buland Darwaza (1572/1601) = Victory over Gujarat; Akbar also founded Din-i-Ilahi in 1582 (first Hindu follower: Birbal)."
+    },
+    {
+      "id": "gs_ancmed_089",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Which Mughal emperor introduced the Mansabdari system?",
+      "questionHi": "किस मुगल सम्राट ने मनसबदारी प्रणाली शुरू की थी?",
+      "optionsEn": [
+        "Aurangzeb",
+        "Babur",
+        "Jahangir",
+        "Akbar"
+      ],
+      "optionsHi": [
+        "औरंगजेब",
+        "बाबर",
+        "जहांगीर",
+        "अकबर"
+      ],
+      "correctIndex": 3,
+      "trick": "Akbar introduced Mansabdari (Zat = personal rank/salary, Sawar = cavalrymen maintained)."
+    },
+    {
+      "id": "gs_ancmed_090",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "During whose reign did British envoys Captain William Hawkins and Sir Thomas Roe visit the Mughal court?",
+      "questionHi": "किसके शासनकाल में ब्रिटिश दूत कैप्टन विलियम हॉकिन्स और सर थॉमस रो मुगल दरबार में आए थे?",
+      "optionsEn": [
+        "Akbar",
+        "Aurangzeb",
+        "Shah Jahan",
+        "Jahangir"
+      ],
+      "optionsHi": [
+        "अकबर",
+        "औरंगजेब",
+        "शाहजहां",
+        "जहांगीर"
+      ],
+      "correctIndex": 3,
+      "trick": "Jahangir (1605–1627) = Golden Age of Mughal Painting; Chain of Justice (Zanjir-i-Adl); Hawkins (1608), Roe (1615)."
+    },
+    {
+      "id": "gs_ancmed_091",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Which Mughal emperor's reign is known as the 'Golden Age of Mughal Architecture'?",
+      "questionHi": "किस मुगल सम्राट के शासनकाल को 'मुगल वास्तुकला का स्वर्ण युग' कहा जाता है?",
+      "optionsEn": [
+        "Shah Jahan",
+        "Aurangzeb",
+        "Akbar",
+        "Jahangir"
+      ],
+      "optionsHi": [
+        "शाहजहां",
+        "औरंगजेब",
+        "अकबर",
+        "जहांगीर"
+      ],
+      "correctIndex": 0,
+      "trick": "Shah Jahan = Taj Mahal (architect Ustad Ahmad Lahori), Red Fort Delhi, Jama Masjid, Peacock Throne."
+    },
+    {
+      "id": "gs_ancmed_092",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Who translated 52 Upanishads into Persian under the title 'Sirr-i-Akbar'?",
+      "questionHi": "52 उपनिषदों का फारसी में 'सिर्र-ए-अकबर' शीर्षक से अनुवाद किसने किया था?",
+      "optionsEn": [
+        "Aurangzeb",
+        "Faizi",
+        "Abul Fazl",
+        "Dara Shikoh"
+      ],
+      "optionsHi": [
+        "औरंगजेब",
+        "फैजी",
+        "अबुल फजल",
+        "दारा शिकोह"
+      ],
+      "correctIndex": 3,
+      "trick": "Dara Shikoh (eldest son of Shah Jahan) also wrote Majma-ul-Bahrain."
+    },
+    {
+      "id": "gs_ancmed_093",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "Which Mughal emperor re-imposed the Jizya tax in 1679 and was known as 'Zinda Pir'?",
+      "questionHi": "किस मुगल सम्राट ने 1679 में जजिया कर पुनः लगाया और जिसे 'जिंदा पीर' कहा जाता था?",
+      "optionsEn": [
+        "Bahadur Shah I",
+        "Shah Jahan",
+        "Aurangzeb",
+        "Farrukhsiyar"
+      ],
+      "optionsHi": [
+        "बहादुर शाह प्रथम",
+        "शाहजहां",
+        "औरंगजेब",
+        "फर्रुखसियर"
+      ],
+      "correctIndex": 2,
+      "trick": "Aurangzeb (Alamgir) = Built Bibi ka Maqbara (Aurangabad) & Moti Masjid (Delhi Red Fort); abolished music at court."
+    },
+    {
+      "id": "gs_ancmed_094",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "In which year did Persian ruler Nadir Shah invade Delhi and take away the Peacock Throne and Koh-i-Noor?",
+      "questionHi": "ईरानी शासक नादिर शाह ने किस वर्ष दिल्ली पर आक्रमण किया और मयूर सिंहासन व कोहिनूर ले गया?",
+      "optionsEn": [
+        "1739",
+        "1707",
+        "1761",
+        "1757"
+      ],
+      "optionsHi": [
+        "1739",
+        "1707",
+        "1761",
+        "1757"
+      ],
+      "correctIndex": 0,
+      "trick": "1739 = Battle of Karnal (Nadir Shah defeated Mughal Emperor Muhammad Shah 'Rangeela')."
+    },
+    {
+      "id": "gs_ancmed_095",
+      "ruleId": 0,
+      "topic": "Maratha Empire",
+      "questionEn": "Where was Chhatrapati Shivaji Maharaj crowned in 1674 CE?",
+      "questionHi": "1674 ईस्वी में छत्रपति शिवाजी महाराज का राज्याभिषेक कहाँ हुआ था?",
+      "optionsEn": [
+        "Raigad Fort",
+        "Shivneri Fort",
+        "Sinhagad Fort",
+        "Pratapgad Fort"
+      ],
+      "optionsHi": [
+        "रायगढ़ किला",
+        "शिवनेरी किला",
+        "सिंहगढ़ किला",
+        "प्रतापगढ़ किला"
+      ],
+      "correctIndex": 0,
+      "trick": "Born at Shivneri (1630), crowned at Raigad (1674); Council of 8 ministers = Ashtapradhan."
+    },
+    {
+      "id": "gs_ancmed_096",
+      "ruleId": 0,
+      "topic": "Maratha Empire",
+      "questionEn": "The Treaty of Purandar (1665) was signed between Chhatrapati Shivaji Maharaj and which Mughal commander?",
+      "questionHi": "पुरंदर की संधि (1665) छत्रपति शिवाजी महाराज और किस मुगल सेनापति के बीच हुई थी?",
+      "optionsEn": [
+        "Mirza Raja Jai Singh I",
+        "Shaista Khan",
+        "Diler Khan",
+        "Afzal Khan"
+      ],
+      "optionsHi": [
+        "मिर्जा राजा जयसिंह प्रथम",
+        "शाइस्ता खान",
+        "दिलेर खान",
+        "अफजल खान"
+      ],
+      "correctIndex": 0,
+      "trick": "Treaty of Purandar (1665) = Shivaji & Jai Singh I; Taxes collected by Marathas: Chauth (1/4) & Sardeshmukhi (1/10)."
+    },
+    {
+      "id": "gs_ancmed_097",
+      "ruleId": 0,
+      "topic": "Maratha Empire",
+      "questionEn": "In the Third Battle of Panipat (1761), Ahmad Shah Abdali defeated which Indian power?",
+      "questionHi": "पानीपत के तृतीय युद्ध (1761) में अहमद शाह अब्दाली ने किस भारतीय शक्ति को हराया था?",
+      "optionsEn": [
+        "Mughals",
+        "Rajputs",
+        "Marathas",
+        "Sikhs"
+      ],
+      "optionsHi": [
+        "मुगल",
+        "राजपूत",
+        "मराठा",
+        "सिख"
+      ],
+      "correctIndex": 2,
+      "trick": "14 Jan 1761 = 3rd Panipat: Ahmad Shah Abdali defeated Marathas (led by Sadashivrao Bhau)."
+    },
+    {
+      "id": "gs_ancmed_098",
+      "ruleId": 0,
+      "topic": "Medieval",
+      "questionEn": "Who was the Sikh Guru who founded the Khalsa Panth on Baisakhi in 1699 at Anandpur Sahib?",
+      "questionHi": "1699 में बैसाखी के दिन आनंदपुर साहिब में खालसा पंथ की स्थापना किस सिख गुरु ने की थी?",
+      "optionsEn": [
+        "Guru Hargobind",
+        "Guru Tegh Bahadur",
+        "Guru Gobind Singh",
+        "Guru Arjan Dev"
+      ],
+      "optionsHi": [
+        "गुरु हरगोबिंद",
+        "गुरु तेग बहादुर",
+        "गुरु गोबिंद सिंह",
+        "गुरु अर्जन देव"
+      ],
+      "correctIndex": 2,
+      "trick": "Guru Gobind Singh (10th Guru) founded Khalsa (1699) and gave the 5 Ks (Kesh, Kangha, Kara, Kachera, Kirpan)."
+    },
+    {
+      "id": "gs_ancmed_099",
+      "ruleId": 0,
+      "topic": "Mauryan Empire",
+      "questionEn": "India's National Emblem (Four Lions standing back-to-back) is adapted from which Ashokan pillar?",
+      "questionHi": "भारत का राष्ट्रीय प्रतीक (पीठ से पीठ सटाए चार सिंह) किस अशोक स्तंभ से लिया गया है?",
+      "optionsEn": [
+        "Allahabad Pillar",
+        "Sarnath Pillar",
+        "Rampurva Pillar",
+        "Lauriya Nandangarh Pillar"
+      ],
+      "optionsHi": [
+        "इलाहाबाद स्तंभ",
+        "सारनाथ स्तंभ",
+        "रामपुरवा स्तंभ",
+        "लौरिया नंदनगढ़ स्तंभ"
+      ],
+      "correctIndex": 1,
+      "trick": "Sarnath Lion Capital (UP) = National Emblem (adopted 26 Jan 1950); 4 animals on abacus: Horse, Bull, Elephant, Lion."
+    },
+    {
+      "id": "gs_ancmed_100",
+      "ruleId": 0,
+      "topic": "Mughal Empire",
+      "questionEn": "In the Battle of Khanwa (1527), Babur defeated which famous Rajput ruler?",
+      "questionHi": "खानवा के युद्ध (1527) में बाबर ने किस प्रसिद्ध राजपूत शासक को हराया था?",
+      "optionsEn": [
+        "Prithviraj Chauhan",
+        "Medini Rai",
+        "Maharana Pratap",
+        "Rana Sanga"
+      ],
+      "optionsHi": [
+        "पृथ्वीराज चौहान",
+        "मेदिनी राय",
+        "महाराणा प्रताप",
+        "राणा सांगा"
+      ],
+      "correctIndex": 3,
+      "trick": "1527 Khanwa = Babur defeated Rana Sanga (Mewar) and assumed the title 'Ghazi'."
+    }
+  ]
+}

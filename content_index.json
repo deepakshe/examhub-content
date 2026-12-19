@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -48,7 +48,7 @@
     {
       "id": "gs",
       "title": "General Studies (GS)",
-      "subtitle": "Polity, History, Science, Geography & Economics — Chapter-wise + Mixed",
+      "subtitle": "Polity, Modern/Ancient/Medieval History, Science, Geography, Economics & Computer",
       "chapters": [
         {
           "id": "gs_polity_articles",
@@ -94,6 +94,24 @@
           "questionCount": 100,
           "assetPath": "chapters/gs_economics_rbi.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_economics_rbi.json"
+        },
+        {
+          "id": "gs_history_ancient_medieval",
+          "subject": "History (GS)",
+          "title": "Ancient & Medieval Indian History: IVC to Mughals & Marathas (100 PYQs)",
+          "subtitle": "IVC, Vedic, Buddhism/Jainism, Mauryas, Guptas, Sultanate & Mughals • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_history_ancient_medieval.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_history_ancient_medieval.json"
+        },
+        {
+          "id": "gs_computer_awareness",
+          "subject": "Computer (GS)",
+          "title": "Complete Computer Awareness: Hardware, MS Office, OSI & Cyber (100 PYQs)",
+          "subtitle": "SSC CGL Tier-2, IBPS Clerk/PO Mains & RRB Mains • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_computer_awareness.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_computer_awareness.json"
         }
       ]
     },
@@ -152,7 +170,7 @@
     {
       "id": "english",
       "title": "English Mastery",
-      "subtitle": "Rule-wise Grammar PYQs + Vocab & Idioms",
+      "subtitle": "All 120 Golden Rules PYQs + Voice, Narration, Vocab, Idioms & OWS",
       "chapters": [
         {
           "id": "eng_rule_group_sva",
@@ -191,6 +209,19 @@
           "ruleRange": [
             71,
             102
+          ]
+        },
+        {
+          "id": "eng_rule_group_voice_narration_misc",
+          "subject": "English Grammar",
+          "title": "Voice, Narration, Articles, Pronouns, Tags & Inversion (Rules 39–70, 103–120 • 100 PYQs)",
+          "subtitle": "Completes ALL 120 Golden Rules Practice • SSC & Banking Guaranteed Errors",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_rule_group_voice_narration_misc.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_rule_group_voice_narration_misc.json",
+          "ruleRange": [
+            39,
+            120
           ]
         },
         {

@@ -1,0 +1,2109 @@
+{
+  "id": "gs_computer_awareness",
+  "section": "gs",
+  "subject": "Computer (GS)",
+  "title": "Complete Computer Awareness: Hardware, MS Office, OSI & Cyber (100 PYQs)",
+  "subtitle": "SSC CGL Tier-2, IBPS Clerk/PO Mains & RRB Mains • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "gs_comp_001",
+      "ruleId": 0,
+      "topic": "Computer Basics",
+      "questionEn": "Who is widely known as the 'Father of the Computer' for designing the Analytical Engine?",
+      "questionHi": "एनालिटिकल इंजन के डिज़ाइन के लिए 'कंप्यूटर का जनक' किसे कहा जाता है?",
+      "optionsEn": [
+        "Charles Babbage",
+        "Alan Turing",
+        "Tim Berners-Lee",
+        "John von Neumann"
+      ],
+      "optionsHi": [
+        "चार्ल्स बैबेज",
+        "एलन ट्यूरिंग",
+        "टिम बर्नर्स-ली",
+        "जॉन वॉन न्यूमैन"
+      ],
+      "correctIndex": 0,
+      "trick": "Charles Babbage = Father of Computer; Alan Turing = Father of Modern Computer Science; Ada Lovelace = 1st Programmer."
+    },
+    {
+      "id": "gs_comp_002",
+      "ruleId": 0,
+      "topic": "Computer Basics",
+      "questionEn": "Which technology was used in First Generation computers (1940–1956)?",
+      "questionHi": "प्रथम पीढ़ी के कंप्यूटरों (1940–1956) में किस तकनीक का उपयोग किया गया था?",
+      "optionsEn": [
+        "Integrated Circuits",
+        "Vacuum Tubes",
+        "Transistors",
+        "Microprocessors"
+      ],
+      "optionsHi": [
+        "इंटीग्रेटेड सर्किट",
+        "वैक्यूम ट्यूब",
+        "ट्रांजिस्टर",
+        "माइक्रोप्रोसेसर"
+      ],
+      "correctIndex": 1,
+      "trick": "5 Generations: 1st=Vacuum Tubes, 2nd=Transistors, 3rd=ICs, 4th=VLSI Microprocessors, 5th=ULSI/AI."
+    },
+    {
+      "id": "gs_comp_003",
+      "ruleId": 0,
+      "topic": "Computer Basics",
+      "questionEn": "Which component was used in Third Generation computers?",
+      "questionHi": "तृतीय पीढ़ी के कंप्यूटरों में किस घटक का उपयोग किया गया था?",
+      "optionsEn": [
+        "Transistors",
+        "Integrated Circuits (IC)",
+        "Vacuum Tubes",
+        "Artificial Intelligence"
+      ],
+      "optionsHi": [
+        "ट्रांजिस्टर",
+        "इंटीग्रेटेड सर्किट (IC)",
+        "वैक्यूम ट्यूब",
+        "कृत्रिम बुद्धिमत्ता"
+      ],
+      "correctIndex": 1,
+      "trick": "IC (Integrated Circuit) invented by Jack Kilby & Robert Noyce (made of Silicon)."
+    },
+    {
+      "id": "gs_comp_004",
+      "ruleId": 0,
+      "topic": "Computer Basics",
+      "questionEn": "Which is the world's first general-purpose electronic digital computer?",
+      "questionHi": "दुनिया का पहला सामान्य-उद्देश्य वाला इलेक्ट्रॉनिक डिजिटल कंप्यूटर कौन-सा है?",
+      "optionsEn": [
+        "UNIVAC",
+        "PARAM 8000",
+        "ENIAC",
+        "EDVAC"
+      ],
+      "optionsHi": [
+        "UNIVAC",
+        "PARAM 8000",
+        "ENIAC",
+        "EDVAC"
+      ],
+      "correctIndex": 2,
+      "trick": "ENIAC (Electronic Numerical Integrator and Computer, 1945) by Eckert & Mauchly."
+    },
+    {
+      "id": "gs_comp_005",
+      "ruleId": 0,
+      "topic": "Computer Basics",
+      "questionEn": "Which was India's first indigenous supercomputer developed by C-DAC in 1991?",
+      "questionHi": "1991 में C-DAC द्वारा विकसित भारत का पहला स्वदेशी सुपरकंप्यूटर कौन-सा था?",
+      "optionsEn": [
+        "Mihir",
+        "Pratyush",
+        "AIRAWAT",
+        "PARAM 8000"
+      ],
+      "optionsHi": [
+        "मिहिर",
+        "प्रत्यूष",
+        "ऐरावत",
+        "परम 8000"
+      ],
+      "correctIndex": 3,
+      "trick": "PARAM 8000 (1991, C-DAC Pune, led by Dr. Vijay Bhatkar — Father of Indian Supercomputing)."
+    },
+    {
+      "id": "gs_comp_006",
+      "ruleId": 0,
+      "topic": "Hardware & CPU",
+      "questionEn": "Which part of the CPU performs all arithmetic calculations and logical comparisons?",
+      "questionHi": "CPU का कौन-सा भाग सभी अंकगणितीय गणनाएँ और तार्किक तुलनाएँ करता है?",
+      "optionsEn": [
+        "Cache",
+        "Control Unit (CU)",
+        "Arithmetic Logic Unit (ALU)",
+        "Register"
+      ],
+      "optionsHi": [
+        "कैश",
+        "कंट्रोल यूनिट (CU)",
+        "अरिथमेटिक लॉजिक यूनिट (ALU)",
+        "रजिस्टर"
+      ],
+      "correctIndex": 2,
+      "trick": "CPU = ALU (math/logic) + CU (directs operations) + Registers (fastest tiny storage)."
+    },
+    {
+      "id": "gs_comp_007",
+      "ruleId": 0,
+      "topic": "Hardware & CPU",
+      "questionEn": "Which is the fastest memory in a computer system?",
+      "questionHi": "कंप्यूटर सिस्टम में सबसे तेज़ मेमोरी कौन-सी होती है?",
+      "optionsEn": [
+        "SSD",
+        "RAM",
+        "CPU Registers",
+        "Cache Memory"
+      ],
+      "optionsHi": [
+        "SSD",
+        "RAM",
+        "CPU रजिस्टर",
+        "कैश मेमोरी"
+      ],
+      "correctIndex": 2,
+      "trick": "Speed Order (Fastest to Slowest): Registers > Cache (L1/L2/L3) > RAM > SSD > HDD."
+    },
+    {
+      "id": "gs_comp_008",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "Cache memory is placed between which two components to speed up processing?",
+      "questionHi": "प्रोसेसिंग को तेज़ करने के लिए कैश मेमोरी किन दो घटकों के बीच रखी जाती है?",
+      "optionsEn": [
+        "Keyboard and CPU",
+        "CPU and RAM",
+        "ROM and Motherboard",
+        "RAM and Hard Disk"
+      ],
+      "optionsHi": [
+        "कीबोर्ड और CPU",
+        "CPU और RAM",
+        "ROM और मदरबोर्ड",
+        "RAM और हार्ड डिस्क"
+      ],
+      "correctIndex": 1,
+      "trick": "Cache (SRAM) sits between CPU and Main Memory (DRAM) to store frequently used instructions."
+    },
+    {
+      "id": "gs_comp_009",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "Which type of memory is volatile (loses data when power is turned off)?",
+      "questionHi": "किस प्रकार की मेमोरी वोलेटाइल होती है (बिजली बंद होने पर डेटा मिट जाता है)?",
+      "optionsEn": [
+        "ROM",
+        "RAM",
+        "Flash Drive",
+        "Hard Disk"
+      ],
+      "optionsHi": [
+        "ROM",
+        "RAM",
+        "फ्लैश ड्राइव",
+        "हार्ड डिस्क"
+      ],
+      "correctIndex": 1,
+      "trick": "RAM (Random Access Memory) = Volatile; ROM, SSD, HDD = Non-Volatile."
+    },
+    {
+      "id": "gs_comp_010",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "Which type of RAM requires constant electrical refreshing to retain data?",
+      "questionHi": "किस प्रकार की RAM को डेटा बनाए रखने के लिए लगातार रिफ्रेश करने की आवश्यकता होती है?",
+      "optionsEn": [
+        "EEPROM",
+        "DRAM",
+        "SRAM",
+        "PROM"
+      ],
+      "optionsHi": [
+        "EEPROM",
+        "DRAM",
+        "SRAM",
+        "PROM"
+      ],
+      "correctIndex": 1,
+      "trick": "DRAM (Dynamic RAM) = Needs refreshing (used as Main RAM); SRAM (Static RAM) = Faster, no refresh (used in Cache)."
+    },
+    {
+      "id": "gs_comp_011",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "What does BIOS stand for, stored on the motherboard's ROM chip?",
+      "questionHi": "मदरबोर्ड की ROM चिप में संग्रहीत BIOS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Binary Input Output Software",
+        "Booting Input Output Service",
+        "Basic Input Output System",
+        "Basic Internal Operating System"
+      ],
+      "optionsHi": [
+        "बाइनरी इनपुट आउटपुट सॉफ्टवेयर",
+        "बूटिंग इनपुट आउटपुट सर्विस",
+        "बेसिक इनपुट आउटपुट सिस्टम",
+        "बेसिक इंटरनल ऑपरेटिंग सिस्टम"
+      ],
+      "correctIndex": 2,
+      "trick": "BIOS runs POST (Power-On Self-Test) when booting a computer."
+    },
+    {
+      "id": "gs_comp_012",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "How many bits make 1 Nibble and 1 Byte respectively?",
+      "questionHi": "क्रमशः 1 निबल और 1 बाइट में कितने बिट्स होते हैं?",
+      "optionsEn": [
+        "8 and 16",
+        "2 and 4",
+        "4 and 16",
+        "4 and 8"
+      ],
+      "optionsHi": [
+        "8 और 16",
+        "2 और 4",
+        "4 और 16",
+        "4 और 8"
+      ],
+      "correctIndex": 3,
+      "trick": "1 Nibble = 4 bits; 1 Byte = 8 bits; 1 KB = 1024 Bytes."
+    },
+    {
+      "id": "gs_comp_013",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "1 Terabyte (TB) is equal to how many Gigabytes (GB) in binary storage?",
+      "questionHi": "बाइनरी स्टोरेज में 1 टेराबाइट (TB) कितने गीगाबाइट (GB) के बराबर होता है?",
+      "optionsEn": [
+        "1000 GB",
+        "1024 GB",
+        "2048 GB",
+        "512 GB"
+      ],
+      "optionsHi": [
+        "1000 GB",
+        "1024 GB",
+        "2048 GB",
+        "512 GB"
+      ],
+      "correctIndex": 1,
+      "trick": "Order: Bit < Nibble < Byte < KB < MB < GB < TB < PB < EB < ZB < YB (each x1024)."
+    },
+    {
+      "id": "gs_comp_014",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "Which memory unit comes immediately after Terabyte (TB)?",
+      "questionHi": "टेराबाइट (TB) के ठीक बाद कौन-सी मेमोरी इकाई आती है?",
+      "optionsEn": [
+        "Zettabyte (ZB)",
+        "Exabyte (EB)",
+        "Petabyte (PB)",
+        "Yottabyte (YB)"
+      ],
+      "optionsHi": [
+        "जेटाबाइट (ZB)",
+        "एक्साबाइट (EB)",
+        "पेटाबाइट (PB)",
+        "योटाबाइट (YB)"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: 'K-M-G-T-P-E-Z-Y' (Kilo, Mega, Giga, Tera, Peta, Exa, Zetta, Yotta)."
+    },
+    {
+      "id": "gs_comp_015",
+      "ruleId": 0,
+      "topic": "Memory",
+      "questionEn": "Which type of ROM can be erased using ultraviolet (UV) light?",
+      "questionHi": "किस प्रकार की ROM को पराबैंगनी (UV) प्रकाश से मिटाया जा सकता है?",
+      "optionsEn": [
+        "PROM",
+        "MROM",
+        "EPROM",
+        "EEPROM"
+      ],
+      "optionsHi": [
+        "PROM",
+        "MROM",
+        "EPROM",
+        "EEPROM"
+      ],
+      "correctIndex": 2,
+      "trick": "EPROM = Ultraviolet light; EEPROM (Flash/Pen drive) = Electrically erasable."
+    },
+    {
+      "id": "gs_comp_016",
+      "ruleId": 0,
+      "topic": "Input/Output",
+      "questionEn": "Which of the following is an Input Device used in banks to read cheques?",
+      "questionHi": "बैंकों में चेक पढ़ने के लिए प्रयुक्त निम्नलिखित में से कौन-सा एक इनपुट डिवाइस है?",
+      "optionsEn": [
+        "OMR",
+        "MICR",
+        "Plotter",
+        "OCR"
+      ],
+      "optionsHi": [
+        "OMR",
+        "MICR",
+        "प्लॉटर",
+        "OCR"
+      ],
+      "correctIndex": 1,
+      "trick": "MICR = Magnetic Ink Character Recognition (9-digit code on bank cheques)."
+    },
+    {
+      "id": "gs_comp_017",
+      "ruleId": 0,
+      "topic": "Input/Output",
+      "questionEn": "Which device is used to evaluate multiple-choice exam answer sheets?",
+      "questionHi": "बहुविकल्पीय परीक्षा उत्तर पुस्तिकाओं के मूल्यांकन के लिए किस डिवाइस का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Barcode Reader",
+        "MICR",
+        "OMR",
+        "Joystick"
+      ],
+      "optionsHi": [
+        "बारकोड रीडर",
+        "MICR",
+        "OMR",
+        "जॉयस्टिक"
+      ],
+      "correctIndex": 2,
+      "trick": "OMR = Optical Mark Recognition; OCR = Optical Character Recognition."
+    },
+    {
+      "id": "gs_comp_018",
+      "ruleId": 0,
+      "topic": "Input/Output",
+      "questionEn": "Which type of printer is a 'Non-Impact' printer that uses toner powder and laser beams?",
+      "questionHi": "कौन-सा 'नॉन-इम्पैक्ट' प्रिंटर टोनर पाउडर और लेजर बीम का उपयोग करता है?",
+      "optionsEn": [
+        "Daisy Wheel Printer",
+        "Dot Matrix Printer",
+        "Laser Printer",
+        "Line Printer"
+      ],
+      "optionsHi": [
+        "डेज़ी व्हील प्रिंटर",
+        "डॉट मैट्रिक्स प्रिंटर",
+        "लेजर प्रिंटर",
+        "लाइन प्रिंटर"
+      ],
+      "correctIndex": 2,
+      "trick": "Impact = Dot Matrix, Daisy Wheel; Non-Impact = Laser, Inkjet, Thermal."
+    },
+    {
+      "id": "gs_comp_019",
+      "ruleId": 0,
+      "topic": "Input/Output",
+      "questionEn": "Resolution of a printer is measured in which unit?",
+      "questionHi": "प्रिंटर का रेज़ोल्यूशन किस इकाई में मापा जाता है?",
+      "optionsEn": [
+        "DPI",
+        "Mbps",
+        "GHz",
+        "PPM"
+      ],
+      "optionsHi": [
+        "DPI",
+        "Mbps",
+        "GHz",
+        "PPM"
+      ],
+      "correctIndex": 0,
+      "trick": "Resolution = DPI (Dots Per Inch); Print Speed = PPM (Pages Per Minute)."
+    },
+    {
+      "id": "gs_comp_020",
+      "ruleId": 0,
+      "topic": "Input/Output",
+      "questionEn": "Which output device is specifically used to print large engineering blueprints and maps?",
+      "questionHi": "बड़े इंजीनियरिंग ब्लूप्रिंट और मानचित्र प्रिंट करने के लिए विशेष रूप से किस आउटपुट डिवाइस का उपयोग होता है?",
+      "optionsEn": [
+        "Trackball",
+        "Plotter",
+        "Thermal Printer",
+        "Scanner"
+      ],
+      "optionsHi": [
+        "ट्रैकबॉल",
+        "प्लॉटर",
+        "थर्मल प्रिंटर",
+        "स्कैनर"
+      ],
+      "correctIndex": 1,
+      "trick": "Plotter prints high-precision vector graphics like CAD blueprints and banners."
+    },
+    {
+      "id": "gs_comp_021",
+      "ruleId": 0,
+      "topic": "Hardware & CPU",
+      "questionEn": "What is the full form of USB?",
+      "questionHi": "USB का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Universal Serial Bus",
+        "Ultra Speed Bus",
+        "Universal System Backup",
+        "Unified System Bus"
+      ],
+      "optionsHi": [
+        "यूनिवर्सल सीरियल बस",
+        "अल्ट्रा स्पीड बस",
+        "यूनिवर्सल सिस्टम बैकअप",
+        "यूनिफाइड सिस्टम बस"
+      ],
+      "correctIndex": 0,
+      "trick": "USB = Universal Serial Bus (plug-and-play interface)."
+    },
+    {
+      "id": "gs_comp_022",
+      "ruleId": 0,
+      "topic": "Hardware & CPU",
+      "questionEn": "Which port is used to transmit both high-definition video and audio through a single cable?",
+      "questionHi": "एक ही केबल के माध्यम से हाई-डेफिनिशन वीडियो और ऑडियो दोनों भेजने के लिए किस पोर्ट का उपयोग होता है?",
+      "optionsEn": [
+        "Serial Port",
+        "PS/2",
+        "HDMI",
+        "VGA"
+      ],
+      "optionsHi": [
+        "सीरियल पोर्ट",
+        "PS/2",
+        "HDMI",
+        "VGA"
+      ],
+      "correctIndex": 2,
+      "trick": "HDMI = High-Definition Multimedia Interface (Audio + Video); VGA carries Video only."
+    },
+    {
+      "id": "gs_comp_023",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the binary equivalent of the decimal number 25?",
+      "questionHi": "दशमलव संख्या 25 का बाइनरी (द्विआधारी) समतुल्य क्या है?",
+      "optionsEn": [
+        "10101",
+        "10011",
+        "11001",
+        "11011"
+      ],
+      "optionsHi": [
+        "10101",
+        "10011",
+        "11001",
+        "11011"
+      ],
+      "correctIndex": 2,
+      "trick": "25 = 16 + 8 + 1 = 1*16 + 1*8 + 0*4 + 0*2 + 1*1 = 11001."
+    },
+    {
+      "id": "gs_comp_024",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many symbols/digits are used in the Hexadecimal number system?",
+      "questionHi": "हेक्साडेसिमल संख्या प्रणाली में कितने प्रतीकों/अंकों का उपयोग किया जाता है?",
+      "optionsEn": [
+        "10",
+        "16",
+        "8",
+        "2"
+      ],
+      "optionsHi": [
+        "10",
+        "16",
+        "8",
+        "2"
+      ],
+      "correctIndex": 1,
+      "trick": "Binary=2 (0-1), Octal=8 (0-7), Decimal=10 (0-9), Hexadecimal=16 (0-9 & A-F)."
+    },
+    {
+      "id": "gs_comp_025",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What does ASCII stand for in computer character encoding?",
+      "questionHi": "कंप्यूटर कैरेक्टर एन्कोडिंग में ASCII का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Advanced Standard Code for Internal Integration",
+        "American Standard Code for Information Interchange",
+        "All Standard Code for Internet Interaction",
+        "Automatic System Code for Information Input"
+      ],
+      "optionsHi": [
+        "एडवांस्ड स्टैंडर्ड कोड फॉर इंटरनल इंटीग्रेशन",
+        "अमेरिकन स्टैंडर्ड कोड फॉर इन्फॉर्मेशन इंटरचेंज",
+        "ऑल स्टैंडर्ड कोड फॉर इंटरनेट इंटरैक्शन",
+        "ऑटोमैटिक सिस्टम कोड फॉर इन्फॉर्मेशन इनपुट"
+      ],
+      "correctIndex": 1,
+      "trick": "Standard ASCII uses 7 bits (128 characters); Extended ASCII uses 8 bits (256 characters)."
+    },
+    {
+      "id": "gs_comp_026",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "Which software acts as an interface between the user and computer hardware?",
+      "questionHi": "कौन-सा सॉफ्टवेयर उपयोगकर्ता और कंप्यूटर हार्डवेयर के बीच इंटरफ़ेस के रूप में कार्य करता है?",
+      "optionsEn": [
+        "Compiler",
+        "Antivirus",
+        "Database",
+        "Operating System"
+      ],
+      "optionsHi": [
+        "कंपाइलर",
+        "एंटीवायरस",
+        "डेटाबेस",
+        "ऑपरेटिंग सिस्टम"
+      ],
+      "correctIndex": 3,
+      "trick": "OS (Windows, Linux, macOS, Android) manages hardware, memory, files & processes."
+    },
+    {
+      "id": "gs_comp_027",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "What is the process of restarting an already running computer called?",
+      "questionHi": "पहले से चल रहे कंप्यूटर को पुनः आरंभ करने की प्रक्रिया को क्या कहा जाता है?",
+      "optionsEn": [
+        "Defragmentation",
+        "Hibernate",
+        "Warm Booting",
+        "Cold Booting"
+      ],
+      "optionsHi": [
+        "डीफ्रैग्मेंटेशन",
+        "हाइबरनेट",
+        "वॉर्म बूटिंग",
+        "कोल्ड बूटिंग"
+      ],
+      "correctIndex": 2,
+      "trick": "Cold Boot = Starting from power-off state; Warm Boot = Restarting via Ctrl+Alt+Del or Restart."
+    },
+    {
+      "id": "gs_comp_028",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "Which open-source operating system kernel was created by Linus Torvalds in 1991?",
+      "questionHi": "1991 में लिनस टोरवाल्ड्स द्वारा कौन-सा ओपन-सोर्स ऑपरेटिंग सिस्टम कर्नेल बनाया गया था?",
+      "optionsEn": [
+        "MS-DOS",
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "optionsHi": [
+        "MS-DOS",
+        "लिनक्स",
+        "विंडोज़",
+        "macOS"
+      ],
+      "correctIndex": 1,
+      "trick": "Linux = Free & open-source OS kernel (Ubuntu, Fedora, Android use Linux kernel)."
+    },
+    {
+      "id": "gs_comp_029",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "Which program translates the entire high-level source code into machine code at once?",
+      "questionHi": "कौन-सा प्रोग्राम पूरे हाई-लेवल सोर्स कोड को एक साथ मशीन कोड में अनुवादित करता है?",
+      "optionsEn": [
+        "Compiler",
+        "Assembler",
+        "Linker",
+        "Interpreter"
+      ],
+      "optionsHi": [
+        "कंपाइलर",
+        "असेंबलर",
+        "लिंकर",
+        "इंटरप्रेटर"
+      ],
+      "correctIndex": 0,
+      "trick": "Compiler = Whole program at once (C/C++); Interpreter = Line-by-line (Python); Assembler = Assembly to Machine."
+    },
+    {
+      "id": "gs_comp_030",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "In Windows, which keyboard shortcut directly opens the Task Manager?",
+      "questionHi": "विंडोज़ में कौन-सा कीबोर्ड शॉर्टकट सीधे टास्क मैनेजर खोलता है?",
+      "optionsEn": [
+        "Ctrl + Alt + Tab",
+        "Win + D",
+        "Ctrl + Shift + Esc",
+        "Alt + F4"
+      ],
+      "optionsHi": [
+        "Ctrl + Alt + Tab",
+        "Win + D",
+        "Ctrl + Shift + Esc",
+        "Alt + F4"
+      ],
+      "correctIndex": 2,
+      "trick": "Ctrl+Shift+Esc = Task Manager; Win+L = Lock PC; Win+D = Show Desktop; Win+E = File Explorer."
+    },
+    {
+      "id": "gs_comp_031",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "What is the shortcut key to permanently delete a file in Windows without sending it to Recycle Bin?",
+      "questionHi": "विंडोज़ में किसी फाइल को रीसायकल बिन में भेजे बिना स्थायी रूप से हटाने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Delete",
+        "Alt + Delete",
+        "Shift + Delete",
+        "Ctrl + Delete"
+      ],
+      "optionsHi": [
+        "Delete",
+        "Alt + Delete",
+        "Shift + Delete",
+        "Ctrl + Delete"
+      ],
+      "correctIndex": 2,
+      "trick": "Shift + Delete bypasses Recycle Bin permanently!"
+    },
+    {
+      "id": "gs_comp_032",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "Which function key is used to rename a selected file or folder in Windows?",
+      "questionHi": "विंडोज़ में चयनित फाइल या फ़ोल्डर का नाम बदलने (Rename) के लिए किस फंक्शन कुंजी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "F1",
+        "F2",
+        "F12",
+        "F5"
+      ],
+      "optionsHi": [
+        "F1",
+        "F2",
+        "F12",
+        "F5"
+      ],
+      "correctIndex": 1,
+      "trick": "F1=Help, F2=Rename (and Edit cell in Excel), F5=Refresh (and Slideshow in PPT), F12=Save As."
+    },
+    {
+      "id": "gs_comp_033",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "Which shortcut key closes the currently active window or program in Windows?",
+      "questionHi": "विंडोज़ में वर्तमान सक्रिय विंडो या प्रोग्राम को बंद करने के लिए कौन-सी शॉर्टकट कुंजी है?",
+      "optionsEn": [
+        "Ctrl + F4",
+        "Shift + F4",
+        "Win + F4",
+        "Alt + F4"
+      ],
+      "optionsHi": [
+        "Ctrl + F4",
+        "Shift + F4",
+        "Win + F4",
+        "Alt + F4"
+      ],
+      "correctIndex": 3,
+      "trick": "Alt + F4 closes active app/window; Ctrl + W closes active browser tab."
+    },
+    {
+      "id": "gs_comp_034",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "What is 'Virtual Memory' in an operating system?",
+      "questionHi": "ऑपरेटिंग सिस्टम में 'वर्चुअल मेमोरी' क्या है?",
+      "optionsEn": [
+        "Cache Memory",
+        "ROM Chip",
+        "Cloud Storage",
+        "Portion of Hard Disk used as RAM"
+      ],
+      "optionsHi": [
+        "कैश मेमोरी",
+        "ROM चिप",
+        "क्लाउड स्टोरेज",
+        "RAM के रूप में प्रयुक्त हार्ड डिस्क का भाग"
+      ],
+      "correctIndex": 3,
+      "trick": "Virtual Memory uses disk space (paging/swapping) when physical RAM is full."
+    },
+    {
+      "id": "gs_comp_035",
+      "ruleId": 0,
+      "topic": "Operating System",
+      "questionEn": "A situation where two or more processes wait indefinitely for each other's resources is called?",
+      "questionHi": "ऐसी स्थिति जहाँ दो या अधिक प्रोसेस एक-दूसरे के संसाधनों की अनिश्चितकाल तक प्रतीक्षा करते हैं, क्या कहलाती है?",
+      "optionsEn": [
+        "Spooling",
+        "Pipelining",
+        "Deadlock",
+        "Thrashing"
+      ],
+      "optionsHi": [
+        "स्पूलिंग",
+        "पाइपलाइनिंग",
+        "डेडलॉक",
+        "थ्रैशिंग"
+      ],
+      "correctIndex": 2,
+      "trick": "Deadlock = Mutual exclusion + Hold & wait + No preemption + Circular wait."
+    },
+    {
+      "id": "gs_comp_036",
+      "ruleId": 0,
+      "topic": "Software",
+      "questionEn": "What is a 'Bug' in computer programming?",
+      "questionHi": "कंप्यूटर प्रोग्रामिंग में 'बग' (Bug) क्या होता है?",
+      "optionsEn": [
+        "A virus",
+        "A hardware cable",
+        "A memory chip",
+        "An error or flaw in a program"
+      ],
+      "optionsHi": [
+        "एक वायरस",
+        "एक हार्डवेयर केबल",
+        "एक मेमोरी चिप",
+        "प्रोग्राम में त्रुटि या दोष"
+      ],
+      "correctIndex": 3,
+      "trick": "Finding and fixing bugs is called Debugging."
+    },
+    {
+      "id": "gs_comp_037",
+      "ruleId": 0,
+      "topic": "Software",
+      "questionEn": "Which of the following is an example of System Software?",
+      "questionHi": "निम्नलिखित में से कौन सिस्टम सॉफ्टवेयर का उदाहरण है?",
+      "optionsEn": [
+        "Device Driver",
+        "MS Word",
+        "Adobe Photoshop",
+        "VLC Media Player"
+      ],
+      "optionsHi": [
+        "डिवाइस ड्राइवर",
+        "MS Word",
+        "एडोब फोटोशॉप",
+        "VLC मीडिया प्लेयर"
+      ],
+      "correctIndex": 0,
+      "trick": "System Software = OS, Device Drivers, Compilers, Utility tools; Application Software = Word, Excel, Chrome."
+    },
+    {
+      "id": "gs_comp_038",
+      "ruleId": 0,
+      "topic": "Software",
+      "questionEn": "What is the default file extension of a Windows Notepad text file?",
+      "questionHi": "विंडोज़ नोटपैड टेक्स्ट फाइल का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "optionsEn": [
+        ".doc",
+        ".txt",
+        ".rtf",
+        ".pdf"
+      ],
+      "optionsHi": [
+        ".doc",
+        ".txt",
+        ".rtf",
+        ".pdf"
+      ],
+      "correctIndex": 1,
+      "trick": "Notepad = .txt; WordPad = .rtf; MS Word = .docx; MS Excel = .xlsx; MS PowerPoint = .pptx."
+    },
+    {
+      "id": "gs_comp_039",
+      "ruleId": 0,
+      "topic": "Software",
+      "questionEn": "Which utility rearranges fragmented data on a hard disk to improve access speed?",
+      "questionHi": "कौन-सी यूटिलिटी एक्सेस स्पीड बढ़ाने के लिए हार्ड डिस्क पर खंडित डेटा को पुनर्व्यवस्थित करती है?",
+      "optionsEn": [
+        "Disk Defragmenter",
+        "Backup Tool",
+        "Task Scheduler",
+        "Disk Cleanup"
+      ],
+      "optionsHi": [
+        "डिस्क डीफ्रैग्मेंटर",
+        "बैकअप टूल",
+        "टास्क शेड्यूलर",
+        "डिस्क क्लीनअप"
+      ],
+      "correctIndex": 0,
+      "trick": "Disk Defragmenter consolidates scattered file fragments into contiguous sectors."
+    },
+    {
+      "id": "gs_comp_040",
+      "ruleId": 0,
+      "topic": "Software",
+      "questionEn": "What is 'Firmware'?",
+      "questionHi": "'फर्मवेयर' (Firmware) क्या होता है?",
+      "optionsEn": [
+        "Software permanently embedded in hardware ROM",
+        "Free internet software",
+        "Temporary RAM data",
+        "Antivirus database"
+      ],
+      "optionsHi": [
+        "हार्डवेयर ROM में स्थायी रूप से एम्बेडेड सॉफ्टवेयर",
+        "मुफ्त इंटरनेट सॉफ्टवेयर",
+        "अस्थायी RAM डेटा",
+        "एंटीवायरस डेटाबेस"
+      ],
+      "correctIndex": 0,
+      "trick": "Firmware = Permanent low-level software inside ROM (e.g., BIOS, router firmware, washing machine chip)."
+    },
+    {
+      "id": "gs_comp_041",
+      "ruleId": 0,
+      "topic": "Software",
+      "questionEn": "Which key combination switches between open applications in Windows?",
+      "questionHi": "विंडोज़ में खुले हुए एप्लिकेशनों के बीच स्विच करने के लिए किस कुंजी संयोजन का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Alt + Tab",
+        "Shift + Tab",
+        "Ctrl + Tab",
+        "Win + R"
+      ],
+      "optionsHi": [
+        "Alt + Tab",
+        "Shift + Tab",
+        "Ctrl + Tab",
+        "Win + R"
+      ],
+      "correctIndex": 0,
+      "trick": "Alt+Tab switches open apps; Ctrl+Tab switches browser tabs; Win+R opens Run dialog."
+    },
+    {
+      "id": "gs_comp_042",
+      "ruleId": 0,
+      "topic": "Software",
+      "questionEn": "What does GUI stand for?",
+      "questionHi": "GUI का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Graphics Unified Input",
+        "Global User Integration",
+        "Graphical User Interface",
+        "General Utility Interface"
+      ],
+      "optionsHi": [
+        "ग्राफिक्स यूनिफाइड इनपुट",
+        "ग्लोबल यूजर इंटीग्रेशन",
+        "ग्राफिकल यूजर इंटरफेस",
+        "जनरल यूटिलिटी इंटरफेस"
+      ],
+      "correctIndex": 2,
+      "trick": "GUI (Windows/macOS) uses icons & mouse; CLI (MS-DOS/Terminal) uses typed commands."
+    },
+    {
+      "id": "gs_comp_043",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "What is the default file extension of an MS Word document (2007 and later)?",
+      "questionHi": "MS Word डॉक्यूमेंट (2007 और उसके बाद) का डिफ़ॉल्ट फाइल एक्सटेंशन क्या है?",
+      "optionsEn": [
+        ".doc",
+        ".docx",
+        ".wrd",
+        ".txt"
+      ],
+      "optionsHi": [
+        ".doc",
+        ".docx",
+        ".wrd",
+        ".txt"
+      ],
+      "correctIndex": 1,
+      "trick": "MS Word 2003 = .doc; MS Word 2007+ = .docx (x stands for XML)."
+    },
+    {
+      "id": "gs_comp_044",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "Which shortcut key is used to Center-align text in MS Word?",
+      "questionHi": "MS Word में टेक्स्ट को सेंटर-अलाइन करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Ctrl + L",
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + C"
+      ],
+      "optionsHi": [
+        "Ctrl + L",
+        "Ctrl + J",
+        "Ctrl + E",
+        "Ctrl + C"
+      ],
+      "correctIndex": 2,
+      "trick": "Alignments: Ctrl+L (Left), Ctrl+E (Center — NOT Ctrl+C!), Ctrl+R (Right), Ctrl+J (Justify)."
+    },
+    {
+      "id": "gs_comp_045",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "Which shortcut key opens the 'Find and Replace' dialog box in MS Word?",
+      "questionHi": "MS Word में 'फाइंड एंड रिप्लेस' डायलॉग बॉक्स किस शॉर्टकट कुंजी से खुलता है?",
+      "optionsEn": [
+        "Ctrl + G",
+        "Ctrl + F",
+        "Ctrl + H",
+        "Ctrl + R"
+      ],
+      "optionsHi": [
+        "Ctrl + G",
+        "Ctrl + F",
+        "Ctrl + H",
+        "Ctrl + R"
+      ],
+      "correctIndex": 2,
+      "trick": "Ctrl+F = Find, Ctrl+H = Replace, Ctrl+G = Go To."
+    },
+    {
+      "id": "gs_comp_046",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "Which shortcut key is used to insert a Hyperlink in MS Word or MS Excel?",
+      "questionHi": "MS Word या MS Excel में हाइपरलिंक जोड़ने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Ctrl + M",
+        "Ctrl + L",
+        "Ctrl + K",
+        "Ctrl + H"
+      ],
+      "optionsHi": [
+        "Ctrl + M",
+        "Ctrl + L",
+        "Ctrl + K",
+        "Ctrl + H"
+      ],
+      "correctIndex": 2,
+      "trick": "Ctrl + K = Hyperlink (SSC/Banking favorite trap!)."
+    },
+    {
+      "id": "gs_comp_047",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "What is the shortcut key to check Spelling and Grammar in MS Word?",
+      "questionHi": "MS Word में स्पेलिंग और ग्रामर जांचने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "F11",
+        "F9",
+        "F7",
+        "F5"
+      ],
+      "optionsHi": [
+        "F11",
+        "F9",
+        "F7",
+        "F5"
+      ],
+      "correctIndex": 2,
+      "trick": "F7 = Spell Check; Shift + F7 = Thesaurus (Synonyms)."
+    },
+    {
+      "id": "gs_comp_048",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "In MS Word, what is 'Gutter Margin'?",
+      "questionHi": "MS Word में 'गटर मार्जिन' (Gutter Margin) क्या होता है?",
+      "optionsEn": [
+        "Extra margin added for book binding",
+        "Header spacing",
+        "Space between two paragraphs",
+        "Footer spacing"
+      ],
+      "optionsHi": [
+        "बुक बाइंडिंग के लिए जोड़ा गया अतिरिक्त मार्जिन",
+        "हेडर स्पेसिंग",
+        "दो पैराग्राफ के बीच की जगह",
+        "फुटर स्पेसिंग"
+      ],
+      "correctIndex": 0,
+      "trick": "Gutter margin reserves extra space on the binding side (left or top) for printing."
+    },
+    {
+      "id": "gs_comp_049",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "Which feature in MS Word is used to send the same letter to multiple recipients with personalized names?",
+      "questionHi": "MS Word में एक ही पत्र को व्यक्तिगत नामों के साथ कई प्राप्तकर्ताओं को भेजने के लिए किस फीचर का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Macros",
+        "Mail Merge",
+        "Track Changes",
+        "SmartArt"
+      ],
+      "optionsHi": [
+        "मैक्रोज़",
+        "मेल मर्ज",
+        "ट्रैक चेंजेस",
+        "स्मार्टआर्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "Mail Merge combines a main document with a data source (Excel/CSV list)."
+    },
+    {
+      "id": "gs_comp_050",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "Which shortcut key creates a Page Break in MS Word?",
+      "questionHi": "MS Word में पेज ब्रेक बनाने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + Enter",
+        "Shift + Enter",
+        "Alt + Enter",
+        "Ctrl + Space"
+      ],
+      "optionsHi": [
+        "Ctrl + Enter",
+        "Shift + Enter",
+        "Alt + Enter",
+        "Ctrl + Space"
+      ],
+      "correctIndex": 0,
+      "trick": "Ctrl + Enter = Page Break; Shift + Enter = Line Break."
+    },
+    {
+      "id": "gs_comp_051",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "What is the shortcut key for 'Subscript' (e.g., H₂O) in MS Word?",
+      "questionHi": "MS Word में 'सबस्क्रिप्ट' (जैसे H₂O) की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + Shift + +",
+        "Ctrl + =",
+        "Ctrl + U",
+        "Ctrl + B"
+      ],
+      "optionsHi": [
+        "Ctrl + Shift + +",
+        "Ctrl + =",
+        "Ctrl + U",
+        "Ctrl + B"
+      ],
+      "correctIndex": 1,
+      "trick": "Subscript = Ctrl + = ; Superscript (x²) = Ctrl + Shift + +."
+    },
+    {
+      "id": "gs_comp_052",
+      "ruleId": 0,
+      "topic": "MS Word",
+      "questionEn": "In MS Word, which shortcut key cycles through UPPERCASE, lowercase, and Capitalize Each Word?",
+      "questionHi": "MS Word में कौन-सी शॉर्टकट कुंजी UPPERCASE, lowercase और Capitalize Each Word के बीच बदलती है?",
+      "optionsEn": [
+        "F3",
+        "Alt + F3",
+        "Shift + F3",
+        "Ctrl + F3"
+      ],
+      "optionsHi": [
+        "F3",
+        "Alt + F3",
+        "Shift + F3",
+        "Ctrl + F3"
+      ],
+      "correctIndex": 2,
+      "trick": "Shift + F3 = Change Case shortcut in MS Word."
+    },
+    {
+      "id": "gs_comp_053",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "Every formula in MS Excel MUST begin with which symbol?",
+      "questionHi": "MS Excel में प्रत्येक फ़ॉर्मूला किस प्रतीक से शुरू होना चाहिए?",
+      "optionsEn": [
+        "#",
+        "$",
+        "@",
+        "="
+      ],
+      "optionsHi": [
+        "#",
+        "$",
+        "@",
+        "="
+      ],
+      "correctIndex": 3,
+      "trick": "Every Excel formula starts with '=' (e.g., =SUM(A1:A10))."
+    },
+    {
+      "id": "gs_comp_054",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "What is the intersection of a Row and a Column in MS Excel called?",
+      "questionHi": "MS Excel में एक पंक्ति (Row) और एक स्तंभ (Column) के प्रतिच्छेदन को क्या कहा जाता है?",
+      "optionsEn": [
+        "Formula Bar",
+        "Sheet",
+        "Range",
+        "Cell"
+      ],
+      "optionsHi": [
+        "फ़ॉर्मूला बार",
+        "शीट",
+        "रेंज",
+        "सेल (Cell)"
+      ],
+      "correctIndex": 3,
+      "trick": "Intersection = Cell; Active cell address appears in the Name Box (e.g., B5)."
+    },
+    {
+      "id": "gs_comp_055",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "Which symbol is used in MS Excel to make a cell reference Absolute (fixed)?",
+      "questionHi": "MS Excel में सेल रेफरेंस को एब्सोल्यूट (स्थिर) बनाने के लिए किस प्रतीक का उपयोग किया जाता है?",
+      "optionsEn": [
+        "!",
+        "&",
+        "%",
+        "$"
+      ],
+      "optionsHi": [
+        "!",
+        "&",
+        "%",
+        "$"
+      ],
+      "correctIndex": 3,
+      "trick": "Example: $A$1 is an Absolute Reference (press F4 to toggle $ signs)."
+    },
+    {
+      "id": "gs_comp_056",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "What is the maximum number of rows in a modern MS Excel worksheet (2007–365)?",
+      "questionHi": "आधुनिक MS Excel वर्कशीट (2007–365) में पंक्तियों (Rows) की अधिकतम संख्या कितनी है?",
+      "optionsEn": [
+        "65,536",
+        "1,048,576",
+        "500,000",
+        "16,384"
+      ],
+      "optionsHi": [
+        "65,536",
+        "1,048,576",
+        "500,000",
+        "16,384"
+      ],
+      "correctIndex": 1,
+      "trick": "Excel 2007+: 1,048,576 rows and 16,384 columns (A to XFD)."
+    },
+    {
+      "id": "gs_comp_057",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "Which Excel function returns the current system date and time?",
+      "questionHi": "कौन-सा Excel फ़ंक्शन वर्तमान सिस्टम तिथि और समय दोनों लौटाता है?",
+      "optionsEn": [
+        "=TIME()",
+        "=DATE()",
+        "=TODAY()",
+        "=NOW()"
+      ],
+      "optionsHi": [
+        "=TIME()",
+        "=DATE()",
+        "=TODAY()",
+        "=NOW()"
+      ],
+      "correctIndex": 3,
+      "trick": "=TODAY() returns Date only; =NOW() returns both Date & Time."
+    },
+    {
+      "id": "gs_comp_058",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "What will the Excel formula =FLOOR(14, 4) return?",
+      "questionHi": "Excel फ़ॉर्मूला =FLOOR(14, 4) क्या मान लौटाएगा?",
+      "optionsEn": [
+        "16",
+        "10",
+        "14",
+        "12"
+      ],
+      "optionsHi": [
+        "16",
+        "10",
+        "14",
+        "12"
+      ],
+      "correctIndex": 3,
+      "trick": "FLOOR rounds DOWN to nearest multiple of 4 (=12); CEILING(14,4) rounds UP (=16)."
+    },
+    {
+      "id": "gs_comp_059",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "Which shortcut key inserts the current Date in an MS Excel cell?",
+      "questionHi": "MS Excel सेल में वर्तमान तिथि (Date) डालने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + ;",
+        "Ctrl + Shift + ;",
+        "Alt + D",
+        "Ctrl + D"
+      ],
+      "optionsHi": [
+        "Ctrl + ;",
+        "Ctrl + Shift + ;",
+        "Alt + D",
+        "Ctrl + D"
+      ],
+      "correctIndex": 0,
+      "trick": "Ctrl + ; = Current Date; Ctrl + Shift + ; = Current Time."
+    },
+    {
+      "id": "gs_comp_060",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "Which Excel function counts only numeric cells in a range?",
+      "questionHi": "कौन-सा Excel फ़ंक्शन किसी रेंज में केवल संख्यात्मक (numeric) सेल की गिनती करता है?",
+      "optionsEn": [
+        "=COUNTA()",
+        "=COUNTBLANK()",
+        "=COUNT()",
+        "=SUM()"
+      ],
+      "optionsHi": [
+        "=COUNTA()",
+        "=COUNTBLANK()",
+        "=COUNT()",
+        "=SUM()"
+      ],
+      "correctIndex": 2,
+      "trick": "COUNT = Numbers only; COUNTA = All non-empty cells; COUNTBLANK = Empty cells."
+    },
+    {
+      "id": "gs_comp_061",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "Which shortcut key is used to edit the active cell directly in MS Excel?",
+      "questionHi": "MS Excel में सक्रिय सेल को सीधे संपादित (Edit) करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "F4",
+        "F2",
+        "F11",
+        "F7"
+      ],
+      "optionsHi": [
+        "F4",
+        "F2",
+        "F11",
+        "F7"
+      ],
+      "correctIndex": 1,
+      "trick": "F2 = Edit cell; F11 = Create instant Chart on new sheet; Alt+= = AutoSum."
+    },
+    {
+      "id": "gs_comp_062",
+      "ruleId": 0,
+      "topic": "MS Excel",
+      "questionEn": "What does the '###' error in an MS Excel cell indicate?",
+      "questionHi": "MS Excel सेल में '###' त्रुटि क्या दर्शाती है?",
+      "optionsEn": [
+        "Missing cell reference",
+        "Invalid formula name",
+        "Division by zero",
+        "Column is too narrow to display the value"
+      ],
+      "optionsHi": [
+        "सेल रेफरेंस गायब है",
+        "अमान्य फ़ॉर्मूला नाम",
+        "शून्य से विभाजन",
+        "मान दिखाने के लिए कॉलम बहुत संकीर्ण है"
+      ],
+      "correctIndex": 3,
+      "trick": "### = Column width too narrow; #DIV/0! = Divide by zero; #NAME? = Typo in function name."
+    },
+    {
+      "id": "gs_comp_063",
+      "ruleId": 0,
+      "topic": "MS PowerPoint",
+      "questionEn": "Which shortcut key starts a Slide Show from the FIRST slide in MS PowerPoint?",
+      "questionHi": "MS PowerPoint में पहली स्लाइड से स्लाइड शो शुरू करने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + M",
+        "F5",
+        "Esc",
+        "Shift + F5"
+      ],
+      "optionsHi": [
+        "Ctrl + M",
+        "F5",
+        "Esc",
+        "Shift + F5"
+      ],
+      "correctIndex": 1,
+      "trick": "F5 = Start from Slide 1; Shift + F5 = Start from Current Slide; Esc = End Slide Show."
+    },
+    {
+      "id": "gs_comp_064",
+      "ruleId": 0,
+      "topic": "MS PowerPoint",
+      "questionEn": "Which shortcut key inserts a NEW slide in MS PowerPoint?",
+      "questionHi": "MS PowerPoint में नई स्लाइड जोड़ने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + M",
+        "Ctrl + D",
+        "Ctrl + N",
+        "Ctrl + S"
+      ],
+      "optionsHi": [
+        "Ctrl + M",
+        "Ctrl + D",
+        "Ctrl + N",
+        "Ctrl + S"
+      ],
+      "correctIndex": 0,
+      "trick": "Ctrl + M = New Slide; Ctrl + N = New Presentation; Ctrl + D = Duplicate Slide."
+    },
+    {
+      "id": "gs_comp_065",
+      "ruleId": 0,
+      "topic": "MS PowerPoint",
+      "questionEn": "Which view in MS PowerPoint displays all slides as small thumbnails for easy reordering?",
+      "questionHi": "MS PowerPoint में कौन-सा व्यू आसान पुनर्व्यवस्था के लिए सभी स्लाइडों को छोटे थंबनेल के रूप में दिखाता है?",
+      "optionsEn": [
+        "Reading View",
+        "Normal View",
+        "Slide Sorter View",
+        "Notes Page View"
+      ],
+      "optionsHi": [
+        "रीडिंग व्यू",
+        "नॉर्मल व्यू",
+        "स्लाइड सॉर्टर व्यू",
+        "नोट्स पेज व्यू"
+      ],
+      "correctIndex": 2,
+      "trick": "Slide Sorter View shows all thumbnails in a grid for quick drag-and-drop reordering."
+    },
+    {
+      "id": "gs_comp_066",
+      "ruleId": 0,
+      "topic": "MS PowerPoint",
+      "questionEn": "What is the visual effect applied when moving from one slide to the next called?",
+      "questionHi": "एक स्लाइड से दूसरी स्लाइड पर जाने पर लागू होने वाले विज़ुअल प्रभाव को क्या कहते हैं?",
+      "optionsEn": [
+        "SmartArt",
+        "Animation",
+        "Hyperlink",
+        "Slide Transition"
+      ],
+      "optionsHi": [
+        "स्मार्टआर्ट",
+        "एनीमेशन",
+        "हाइपरलिंक",
+        "स्लाइड ट्रांज़िशन"
+      ],
+      "correctIndex": 3,
+      "trick": "Transition = Between slides; Animation = On objects/text inside a single slide."
+    },
+    {
+      "id": "gs_comp_067",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "How many layers are there in the OSI (Open Systems Interconnection) reference model?",
+      "questionHi": "OSI (ओपन सिस्टम्स इंटरकनेक्शन) रेफरेंस मॉडल में कितनी परतें (Layers) होती हैं?",
+      "optionsEn": [
+        "7",
+        "5",
+        "4",
+        "8"
+      ],
+      "optionsHi": [
+        "7",
+        "5",
+        "4",
+        "8"
+      ],
+      "correctIndex": 0,
+      "trick": "7 Layers (Bottom to Top): 'Please Do Not Throw Sausage Pizza Away' = Physical, Data Link, Network, Transport, Session, Presentation, Application."
+    },
+    {
+      "id": "gs_comp_068",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "At which layer of the OSI model does a Router operate?",
+      "questionHi": "OSI मॉडल की किस परत पर राउटर (Router) काम करता है?",
+      "optionsEn": [
+        "Transport Layer",
+        "Data Link Layer",
+        "Network Layer",
+        "Physical Layer"
+      ],
+      "optionsHi": [
+        "ट्रांसपोर्ट लेयर",
+        "डेटा लिंक लेयर",
+        "नेटवर्क लेयर",
+        "फिजिकल लेयर"
+      ],
+      "correctIndex": 2,
+      "trick": "Devices: Hub/Repeater=Physical(L1), Switch/Bridge=Data Link(L2), Router=Network(L3)."
+    },
+    {
+      "id": "gs_comp_069",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which protocol is used for sending emails from a client to a mail server?",
+      "questionHi": "क्लाइंट से मेल सर्वर पर ईमेल भेजने के लिए किस प्रोटोकॉल का उपयोग किया जाता है?",
+      "optionsEn": [
+        "SMTP",
+        "IMAP",
+        "FTP",
+        "POP3"
+      ],
+      "optionsHi": [
+        "SMTP",
+        "IMAP",
+        "FTP",
+        "POP3"
+      ],
+      "correctIndex": 0,
+      "trick": "SMTP (Simple Mail Transfer Protocol) = Send email; POP3 & IMAP = Receive email."
+    },
+    {
+      "id": "gs_comp_070",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the length of an IPv4 address and an IPv6 address respectively?",
+      "questionHi": "क्रमशः IPv4 और IPv6 एड्रेस की लंबाई कितनी होती है?",
+      "optionsEn": [
+        "64 bits & 128 bits",
+        "32 bits & 64 bits",
+        "32 bits & 128 bits",
+        "16 bits & 64 bits"
+      ],
+      "optionsHi": [
+        "64 बिट्स और 128 बिट्स",
+        "32 बिट्स और 64 बिट्स",
+        "32 बिट्स और 128 बिट्स",
+        "16 बिट्स और 64 बिट्स"
+      ],
+      "correctIndex": 2,
+      "trick": "IPv4 = 32 bits (4 bytes); IPv6 = 128 bits (16 bytes); MAC Address = 48 bits."
+    },
+    {
+      "id": "gs_comp_071",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the full form of DNS in internet networking?",
+      "questionHi": "इंटरनेट नेटवर्किंग में DNS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Digital Node System",
+        "Domain Number Server",
+        "Domain Name System",
+        "Data Network Service"
+      ],
+      "optionsHi": [
+        "डिजिटल नोड सिस्टम",
+        "डोमेन नंबर सर्वर",
+        "डोमेन नेम सिस्टम",
+        "डेटा नेटवर्क सर्विस"
+      ],
+      "correctIndex": 2,
+      "trick": "DNS translates human-readable domain names (google.com) into IP addresses."
+    },
+    {
+      "id": "gs_comp_072",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which protocol provides a secure, encrypted connection for websites (shown as a padlock icon)?",
+      "questionHi": "कौन-सा प्रोटोकॉल वेबसाइटों के लिए सुरक्षित, एन्क्रिप्टेड कनेक्शन प्रदान करता है?",
+      "optionsEn": [
+        "Telnet",
+        "FTP",
+        "HTTPS",
+        "HTTP"
+      ],
+      "optionsHi": [
+        "टेलनेट",
+        "FTP",
+        "HTTPS",
+        "HTTP"
+      ],
+      "correctIndex": 2,
+      "trick": "HTTPS = HyperText Transfer Protocol Secure (uses SSL/TLS encryption, Port 443; HTTP is Port 80)."
+    },
+    {
+      "id": "gs_comp_073",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Who invented the World Wide Web (WWW) in 1989 at CERN?",
+      "questionHi": "1989 में CERN में वर्ल्ड वाइड वेब (WWW) का आविष्कार किसने किया था?",
+      "optionsEn": [
+        "Vint Cerf",
+        "Mark Zuckerberg",
+        "Ray Tomlinson",
+        "Tim Berners-Lee"
+      ],
+      "optionsHi": [
+        "विंट सर्फ",
+        "मार्क जुकरबर्ग",
+        "रे टॉमलिंसन",
+        "टिम बर्नर्स-ली"
+      ],
+      "correctIndex": 3,
+      "trick": "Tim Berners-Lee = WWW & HTML; Vint Cerf = Father of Internet (TCP/IP); Ray Tomlinson = Email (@)."
+    },
+    {
+      "id": "gs_comp_074",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which network topology connects every computer to a single central hub or switch?",
+      "questionHi": "कौन-सी नेटवर्क टोपोलॉजी प्रत्येक कंप्यूटर को एक केंद्रीय हब या स्विच से जोड़ती है?",
+      "optionsEn": [
+        "Mesh Topology",
+        "Bus Topology",
+        "Ring Topology",
+        "Star Topology"
+      ],
+      "optionsHi": [
+        "मेश टोपोलॉजी",
+        "बस टोपोलॉजी",
+        "रिंग टोपोलॉजी",
+        "स्टार टोपोलॉजी"
+      ],
+      "correctIndex": 3,
+      "trick": "Star Topology = Central hub/switch; Mesh = Every node connected to every other node."
+    },
+    {
+      "id": "gs_comp_075",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What does URL stand for?",
+      "questionHi": "URL का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Universal Reference Link",
+        "Uniform Retrieval Locator",
+        "Uniform Resource Locator",
+        "Unified Resource Link"
+      ],
+      "optionsHi": [
+        "यूनिवर्सल रेफरेंस लिंक",
+        "यूनिफॉर्म रिट्रीवल लोकेटर",
+        "यूनिफॉर्म रिसोर्स लोकेटर",
+        "यूनिफाइड रिसोर्स लिंक"
+      ],
+      "correctIndex": 2,
+      "trick": "URL = Web address of a resource on the internet."
+    },
+    {
+      "id": "gs_comp_076",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the unique 48-bit physical address burned into a Network Interface Card (NIC)?",
+      "questionHi": "नेटवर्क इंटरफ़ेस कार्ड (NIC) में स्थायी रूप से अंकित 48-बिट भौतिक पता क्या कहलाता है?",
+      "optionsEn": [
+        "IP Address",
+        "Subnet Mask",
+        "Port Number",
+        "MAC Address"
+      ],
+      "optionsHi": [
+        "IP एड्रेस",
+        "सबनेट मास्क",
+        "पोर्ट नंबर",
+        "MAC एड्रेस"
+      ],
+      "correctIndex": 3,
+      "trick": "MAC = Media Access Control address (48 bits / 6 bytes, Data Link Layer)."
+    },
+    {
+      "id": "gs_comp_077",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which device modulates digital signals to analog for telephone lines and demodulates them back?",
+      "questionHi": "कौन-सा डिवाइस टेलीफोन लाइनों के लिए डिजिटल सिग्नल को एनालॉग में और वापस डिजिटल में बदलता है?",
+      "optionsEn": [
+        "Router",
+        "Switch",
+        "Modem",
+        "Gateway"
+      ],
+      "optionsHi": [
+        "राउटर",
+        "स्विच",
+        "मॉडेम",
+        "गेटवे"
+      ],
+      "correctIndex": 2,
+      "trick": "Modem = MOdulator-DEModulator."
+    },
+    {
+      "id": "gs_comp_078",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "In an email, what does BCC stand for?",
+      "questionHi": "ईमेल में BCC का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Binary Carbon Copy",
+        "Backup Copy Center",
+        "Basic Carbon Copy",
+        "Blind Carbon Copy"
+      ],
+      "optionsHi": [
+        "बाइनरी कार्बन कॉपी",
+        "बैकअप कॉपी सेंटर",
+        "बेसिक कार्बन कॉपी",
+        "ब्लाइंड कार्बन कॉपी"
+      ],
+      "correctIndex": 3,
+      "trick": "CC recipients are visible to all; BCC recipients are hidden from other recipients."
+    },
+    {
+      "id": "gs_comp_079",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which protocol is used for transferring files between a client and a server over a network?",
+      "questionHi": "नेटवर्क पर क्लाइंट और सर्वर के बीच फाइलें स्थानांतरित करने के लिए किस प्रोटोकॉल का उपयोग किया जाता है?",
+      "optionsEn": [
+        "SMTP",
+        "FTP",
+        "DHCP",
+        "ARP"
+      ],
+      "optionsHi": [
+        "SMTP",
+        "FTP",
+        "DHCP",
+        "ARP"
+      ],
+      "correctIndex": 1,
+      "trick": "FTP = File Transfer Protocol (Port 20/21)."
+    },
+    {
+      "id": "gs_comp_080",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the full form of VPN?",
+      "questionHi": "VPN का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Visual Private Network",
+        "Virtual Protocol Node",
+        "Verified Public Network",
+        "Virtual Private Network"
+      ],
+      "optionsHi": [
+        "विजुअल प्राइवेट नेटवर्क",
+        "वर्चुअल प्रोटोकॉल नोड",
+        "वेरिफाइड पब्लिक नेटवर्क",
+        "वर्चुअल प्राइवेट नेटवर्क"
+      ],
+      "correctIndex": 3,
+      "trick": "VPN creates an encrypted tunnel over a public network for privacy."
+    },
+    {
+      "id": "gs_comp_081",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which network covers a small geographic area such as a single office, school, or building?",
+      "questionHi": "कौन-सा नेटवर्क एक छोटे भौगोलिक क्षेत्र जैसे कार्यालय, स्कूल या भवन को कवर करता है?",
+      "optionsEn": [
+        "MAN",
+        "LAN",
+        "WAN",
+        "PAN"
+      ],
+      "optionsHi": [
+        "MAN",
+        "LAN",
+        "WAN",
+        "PAN"
+      ],
+      "correctIndex": 1,
+      "trick": "PAN=Personal (Bluetooth), LAN=Local (Building), MAN=Metropolitan (City), WAN=Wide (Internet)."
+    },
+    {
+      "id": "gs_comp_082",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which TCP/IP layer handles reliable end-to-end delivery with error checking (TCP) or fast delivery (UDP)?",
+      "questionHi": "कौन-सी लेयर विश्वसनीय एंड-टू-एंड डिलीवरी (TCP) या तेज़ डिलीवरी (UDP) संभालती है?",
+      "optionsEn": [
+        "Network Layer",
+        "Transport Layer",
+        "Session Layer",
+        "Physical Layer"
+      ],
+      "optionsHi": [
+        "नेटवर्क लेयर",
+        "ट्रांसपोर्ट लेयर",
+        "सेशन लेयर",
+        "फिजिकल लेयर"
+      ],
+      "correctIndex": 1,
+      "trick": "Transport Layer (Layer 4): TCP = Connection-oriented & reliable; UDP = Connectionless & fast."
+    },
+    {
+      "id": "gs_comp_083",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is a 'Cookie' in a web browser?",
+      "questionHi": "वेब ब्राउज़र में 'कुकी' (Cookie) क्या होती है?",
+      "optionsEn": [
+        "A type of computer virus",
+        "A hardware accelerator",
+        "A browser bookmark",
+        "A small text file stored on the user's device by a website"
+      ],
+      "optionsHi": [
+        "एक प्रकार का कंप्यूटर वायरस",
+        "हार्डवेयर एक्सेलेरेटर",
+        "ब्राउज़र बुकमार्क",
+        "वेबसाइट द्वारा यूजर के डिवाइस पर सेव की गई छोटी टेक्स्ट फाइल"
+      ],
+      "correctIndex": 3,
+      "trick": "Cookies remember login sessions, shopping carts, and site preferences."
+    },
+    {
+      "id": "gs_comp_084",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which shortcut key refreshes or reloads the current web page in a browser?",
+      "questionHi": "ब्राउज़र में वर्तमान वेब पेज को रिफ्रेश या रीलोड करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Ctrl + H",
+        "F5 or Ctrl + R",
+        "Ctrl + T",
+        "Ctrl + W"
+      ],
+      "optionsHi": [
+        "Ctrl + H",
+        "F5 या Ctrl + R",
+        "Ctrl + T",
+        "Ctrl + W"
+      ],
+      "correctIndex": 1,
+      "trick": "F5/Ctrl+R = Reload; Ctrl+T = New Tab; Ctrl+H = History; Ctrl+J = Downloads."
+    },
+    {
+      "id": "gs_comp_085",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which protocol automatically assigns IP addresses to devices joining a network?",
+      "questionHi": "कौन-सा प्रोटोकॉल नेटवर्क से जुड़ने वाले डिवाइसों को स्वचालित रूप से IP एड्रेस असाइन करता है?",
+      "optionsEn": [
+        "SNMP",
+        "DNS",
+        "DHCP",
+        "ICMP"
+      ],
+      "optionsHi": [
+        "SNMP",
+        "DNS",
+        "DHCP",
+        "ICMP"
+      ],
+      "correctIndex": 2,
+      "trick": "DHCP = Dynamic Host Configuration Protocol."
+    },
+    {
+      "id": "gs_comp_086",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What does HTML stand for?",
+      "questionHi": "HTML का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "HyperText Markup Language",
+        "Home Tool Markup Language",
+        "Hyperlink Text Management Language",
+        "High Tech Machine Language"
+      ],
+      "optionsHi": [
+        "हाइपरटेक्स्ट मार्कअप लैंग्वेज",
+        "होम टूल मार्कअप लैंग्वेज",
+        "हाइपरलिंक टेक्स्ट मैनेजमेंट लैंग्वेज",
+        "हाई टेक मशीन लैंग्वेज"
+      ],
+      "correctIndex": 0,
+      "trick": "HTML structures web pages; CSS styles them; JavaScript adds interactivity."
+    },
+    {
+      "id": "gs_comp_087",
+      "ruleId": 0,
+      "topic": "Cybersecurity",
+      "questionEn": "What is a 'Firewall' in computer security?",
+      "questionHi": "कंप्यूटर सुरक्षा में 'फ़ायरवॉल' (Firewall) क्या है?",
+      "optionsEn": [
+        "A virus scanner",
+        "A password manager",
+        "A cooling fan",
+        "A security barrier filtering incoming and outgoing network traffic"
+      ],
+      "optionsHi": [
+        "वायरस स्कैनर",
+        "पासवर्ड मैनेजर",
+        "कूलिंग फैन",
+        "आने-जाने वाले नेटवर्क ट्रैफिक को फ़िल्टर करने वाली सुरक्षा दीवार"
+      ],
+      "correctIndex": 3,
+      "trick": "Firewall blocks unauthorized network access based on security rules."
+    },
+    {
+      "id": "gs_comp_088",
+      "ruleId": 0,
+      "topic": "Cybersecurity",
+      "questionEn": "A fraudulent attempt to steal passwords or bank details by disguising as a trustworthy email/website is called?",
+      "questionHi": "विश्वसनीय ईमेल या वेबसाइट का रूप धारण करके पासवर्ड या बैंक विवरण चुराने के धोखाधड़ी प्रयास को क्या कहते हैं?",
+      "optionsEn": [
+        "Indexing",
+        "Firewall",
+        "Phishing",
+        "Caching"
+      ],
+      "optionsHi": [
+        "इंडेक्सिंग",
+        "फ़ायरवॉल",
+        "फ़िशिंग (Phishing)",
+        "कैशिंग"
+      ],
+      "correctIndex": 2,
+      "trick": "Phishing = Email/web trap; Vishing = Voice call trap; Smishing = SMS trap."
+    },
+    {
+      "id": "gs_comp_089",
+      "ruleId": 0,
+      "topic": "Cybersecurity",
+      "questionEn": "Which type of malware encrypts a victim's files and demands payment (ransom) to unlock them?",
+      "questionHi": "किस प्रकार का मैलवेयर पीड़ित की फाइलों को एन्क्रिप्ट कर देता है और उन्हें खोलने के लिए फिरौती मांगता है?",
+      "optionsEn": [
+        "Spyware",
+        "Adware",
+        "Rootkit",
+        "Ransomware"
+      ],
+      "optionsHi": [
+        "स्पाइवेयर",
+        "एडवेयर",
+        "रूटकिट",
+        "रैनसमवेयर"
+      ],
+      "correctIndex": 3,
+      "trick": "Ransomware (e.g., WannaCry) locks files and demands ransom."
+    },
+    {
+      "id": "gs_comp_090",
+      "ruleId": 0,
+      "topic": "Cybersecurity",
+      "questionEn": "Which malware disguises itself as legitimate software to trick users into installing it?",
+      "questionHi": "कौन-सा मैलवेयर उपयोगकर्ताओं को इंस्टॉल करने के लिए धोखा देने हेतु वैध सॉफ्टवेयर का रूप धारण करता है?",
+      "optionsEn": [
+        "Worm",
+        "Trojan Horse",
+        "Spam",
+        "Cookie"
+      ],
+      "optionsHi": [
+        "वॉर्म",
+        "ट्रोजन हॉर्स",
+        "स्पैम",
+        "कुकी"
+      ],
+      "correctIndex": 1,
+      "trick": "Trojan Horse = Disguised as useful app (does NOT self-replicate); Worm = Self-replicates across networks."
+    },
+    {
+      "id": "gs_comp_091",
+      "ruleId": 0,
+      "topic": "Cybersecurity",
+      "questionEn": "What is 'Keylogger' spyware designed to do?",
+      "questionHi": "'कीलॉगर' (Keylogger) स्पाइवेयर किस उद्देश्य के लिए बनाया जाता है?",
+      "optionsEn": [
+        "Secretly record every keystroke typed by the user",
+        "Block pop-up ads",
+        "Speed up the keyboard",
+        "Delete temporary files"
+      ],
+      "optionsHi": [
+        "उपयोगकर्ता द्वारा टाइप किए गए प्रत्येक कीस्ट्रोक को गुप्त रूप से रिकॉर्ड करना",
+        "पॉप-अप विज्ञापन ब्लॉक करना",
+        "कीबोर्ड की गति बढ़ाना",
+        "अस्थायी फाइलें हटाना"
+      ],
+      "correctIndex": 0,
+      "trick": "Keyloggers capture passwords and credit card numbers from keyboard inputs."
+    },
+    {
+      "id": "gs_comp_092",
+      "ruleId": 0,
+      "topic": "Cybersecurity",
+      "questionEn": "What does CAPTCHA stand for?",
+      "questionHi": "CAPTCHA का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Completely Automated Public Turing test to tell Computers and Humans Apart",
+        "None of these",
+        "Computer Assisted Public Test for Cyber Hacking Alerts",
+        "Central Automated Protocol for Tracking Human Access"
+      ],
+      "optionsHi": [
+        "कम्पलीटली ऑटोमेटेड पब्लिक ट्यूरिंग टेस्ट टू टेल कंप्यूटर्स एंड ह्यूमन्स अपार्ट",
+        "इनमें से कोई नहीं",
+        "कंप्यूटर असिस्टेड पब्लिक टेस्ट फॉर साइबर हैकिंग अलर्ट्स",
+        "सेंट्रल ऑटोमेटेड प्रोटोकॉल फॉर ट्रैकिंग ह्यूमन एक्सेस"
+      ],
+      "correctIndex": 0,
+      "trick": "CAPTCHA stops automated bots from spamming websites."
+    },
+    {
+      "id": "gs_comp_093",
+      "ruleId": 0,
+      "topic": "Cybersecurity",
+      "questionEn": "What is an attack that floods a server with massive traffic to make a website unavailable called?",
+      "questionHi": "किसी वेबसाइट को अनुपलब्ध बनाने के लिए सर्वर पर भारी ट्रैफिक भेजने वाले हमले को क्या कहते हैं?",
+      "optionsEn": [
+        "DDoS Attack",
+        "SQL Injection",
+        "Sniffing",
+        "Phishing"
+      ],
+      "optionsHi": [
+        "DDoS अटैक",
+        "SQL इंजेक्शन",
+        "स्निफिंग",
+        "फ़िशिंग"
+      ],
+      "correctIndex": 0,
+      "trick": "DDoS = Distributed Denial of Service attack."
+    },
+    {
+      "id": "gs_comp_094",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What does SQL stand for in Database Management Systems?",
+      "questionHi": "डेटाबेस मैनेजमेंट सिस्टम में SQL का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Simple Queue Language",
+        "Standard Question Language",
+        "Structured Query Language",
+        "System Query Logic"
+      ],
+      "optionsHi": [
+        "सिंपल क्यू लैंग्वेज",
+        "स्टैंडर्ड क्वेश्चन लैंग्वेज",
+        "स्ट्रक्चर्ड क्वेरी लैंग्वेज",
+        "सिस्टम क्वेरी लॉजिक"
+      ],
+      "correctIndex": 2,
+      "trick": "SQL is used to create, query, and manage relational databases (RDBMS)."
+    },
+    {
+      "id": "gs_comp_095",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "In a relational database table, which key uniquely identifies each record and cannot be NULL?",
+      "questionHi": "रिलेशनल डेटाबेस टेबल में कौन-सी कुंजी प्रत्येक रिकॉर्ड की विशिष्ट पहचान करती है और NULL नहीं हो सकती?",
+      "optionsEn": [
+        "Foreign Key",
+        "Candidate Key",
+        "Primary Key",
+        "Alternate Key"
+      ],
+      "optionsHi": [
+        "फॉरेन की",
+        "कैंडिडेट की",
+        "प्राइमरी की (Primary Key)",
+        "अल्टरनेट की"
+      ],
+      "correctIndex": 2,
+      "trick": "Primary Key = Unique + NOT NULL; Foreign Key links two tables together."
+    },
+    {
+      "id": "gs_comp_096",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "In an RDBMS table, what is a single Row and a single Column technically called?",
+      "questionHi": "RDBMS टेबल में एक पंक्ति (Row) और एक स्तंभ (Column) को तकनीकी रूप से क्या कहा जाता है?",
+      "optionsEn": [
+        "Schema and Key",
+        "Index and View",
+        "Tuple and Attribute",
+        "Attribute and Tuple"
+      ],
+      "optionsHi": [
+        "स्कीमा और की",
+        "इंडेक्स और व्यू",
+        "टपल और एट्रिब्यूट",
+        "एट्रिब्यूट और टपल"
+      ],
+      "correctIndex": 2,
+      "trick": "Row = Tuple / Record; Column = Attribute / Field."
+    },
+    {
+      "id": "gs_comp_097",
+      "ruleId": 0,
+      "topic": "Full Forms",
+      "questionEn": "What does PDF stand for?",
+      "questionHi": "PDF का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Portable Document Format",
+        "Printable Data File",
+        "Personal Digital Format",
+        "Public Document File"
+      ],
+      "optionsHi": [
+        "पोर्टेबल डॉक्यूमेंट फॉर्मेट",
+        "प्रिंटेबल डेटा फाइल",
+        "पर्सनल डिजिटल फॉर्मेट",
+        "पब्लिक डॉक्यूमेंट फाइल"
+      ],
+      "correctIndex": 0,
+      "trick": "PDF was developed by Adobe in 1993."
+    },
+    {
+      "id": "gs_comp_098",
+      "ruleId": 0,
+      "topic": "Full Forms",
+      "questionEn": "What does JPEG stand for in image files?",
+      "questionHi": "इमेज फाइलों में JPEG का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Java Picture Editing Group",
+        "Junior Photo Engine Group",
+        "Joint Pixel Encoding Graphics",
+        "Joint Photographic Experts Group"
+      ],
+      "optionsHi": [
+        "जावा पिक्चर एडिटिंग ग्रुप",
+        "जूनियर फोटो इंजन ग्रुप",
+        "जॉइंट पिक्सेल एन्कोडिंग ग्राफिक्स",
+        "जॉइंट फोटोग्राफिक एक्सपर्ट्स ग्रुप"
+      ],
+      "correctIndex": 3,
+      "trick": "JPEG = Lossy compression; PNG = Portable Network Graphics (Lossless, supports transparency)."
+    },
+    {
+      "id": "gs_comp_099",
+      "ruleId": 0,
+      "topic": "Full Forms",
+      "questionEn": "What does QR stand for in 'QR Code'?",
+      "questionHi": "'QR कोड' में QR का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Quick Redirect",
+        "Quick Response",
+        "Quantum Record",
+        "Quality Read"
+      ],
+      "optionsHi": [
+        "क्विक रीडायरेक्ट",
+        "क्विक रिस्पॉन्स",
+        "क्वांटम रिकॉर्ड",
+        "क्वालिटी रीड"
+      ],
+      "correctIndex": 1,
+      "trick": "QR Code (Quick Response) was invented by Masahiro Hara (Denso Wave, Japan) in 1994."
+    },
+    {
+      "id": "gs_comp_100",
+      "ruleId": 0,
+      "topic": "Full Forms",
+      "questionEn": "What does UPI stand for in India's digital payment system?",
+      "questionHi": "भारत की डिजिटल भुगतान प्रणाली में UPI का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Unified Payments Interface",
+        "Unique Payment Identifier",
+        "Universal Payment Index",
+        "United Banking Interface"
+      ],
+      "optionsHi": [
+        "यूनिफाइड पेमेंट्स इंटरफ़ेस",
+        "यूनिक पेमेंट आइडेंटिफ़ायर",
+        "यूनिवर्सल पेमेंट इंडेक्स",
+        "यूनाइटेड बैंकिंग इंटरफ़ेस"
+      ],
+      "correctIndex": 0,
+      "trick": "UPI launched by NPCI in April 2016."
+    }
+  ]
+}

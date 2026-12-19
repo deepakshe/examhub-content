@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -155,6 +155,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack8.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 exam-repeated SSC & Banking words from Ameliorate to Pernickety with instant Hinglish desi tricks."
+        },
+        {
+          "id": "vocab_pack_9",
+          "packNumber": 9,
+          "title": "Pack 9: Acrimonious to Placate (15 New Words + Desi Tricks)",
+          "durationSec": 182.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack9.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 SSC & Banking vocab words from Acrimonious to Placate with instant Hinglish desi tricks."
         }
       ]
     },
@@ -234,6 +244,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_computer_awareness_pack1.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "OSI 7 Layers trick, Memory Units (Bits to YB), Register/Cache/RAM/ROM, HTTP/DNS/SQL/SMTP & Ctrl/F2/F5 shortcuts."
+        },
+        {
+          "id": "gs_biology_human_body_pack_1",
+          "packNumber": 8,
+          "title": "Pack 8: Human Body Systems (Blood, Heart, Brain, Glands & Bones)",
+          "durationSec": 122.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_biology_human_body_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Blood pH 7.4, O-/AB+, RBC 120d/Spleen, 4 Heart Chambers, Cerebrum/Cerebellum/Medulla, Liver/Pituitary/Pancreas & Femur/Stapes."
         }
       ]
     },
@@ -303,6 +323,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack6.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 repeated SSC/Banking idioms including Break the Ice, Bury the Hatchet, Jump the Gun & Spill the Beans."
+        },
+        {
+          "id": "idioms_pack_7",
+          "packNumber": 7,
+          "title": "Pack 7: Apple of Discord to Wild Goose Chase (15 Idioms)",
+          "durationSec": 120.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack7.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 repeated SSC/Banking idioms including At Sixes & Sevens, Bolt from the Blue, Nip in the Bud & Read Between the Lines."
         }
       ]
     },
@@ -352,6 +382,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_pack2.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Acro/Claustro/Hydro/Xenophobia, Patri/Matri/Fratri/Regi/Uxoricide, Pluto/Theo/Bureaucracy & Anarchy."
+        },
+        {
+          "id": "eng_grammar_pack_3",
+          "packNumber": 5,
+          "title": "Pack 5: Active-Passive Voice, Narration & Question Tags Shortcuts",
+          "durationSec": 129.1,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_grammar_rules_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "4 Voice rules, 3 Narration tense/time rules, Universal Truth trap, 'aren't I?' & Seldom/Hardly tags."
+        },
+        {
+          "id": "eng_ows_pack_3",
+          "packNumber": 6,
+          "title": "Pack 6: Top 15 One-Word Substitutions (Manias, Logies & Governance)",
+          "durationSec": 105.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Klepto/Pyro/Biblio/Megalo/Dipsomania, Ornithology, Entomology, Philately, Numismatics, Plutocracy & Stoic."
         }
       ]
     },
@@ -421,6 +471,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack6.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Cricket/Football/Hockey/Badminton/Tennis/Golf cups, Bharat Ratna milestones & all Indian Nobel Prize winners."
+        },
+        {
+          "id": "gk_pack_7",
+          "packNumber": 7,
+          "title": "Pack 7: Complete Census 2011 & Constitutional Commissions",
+          "durationSec": 121.1,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack7.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "1872 Mayo/1881 Ripon, Census 2011 top/bottom Population, Density, Literacy & Sex Ratio + Art 324/280/315/148/76 & NITI Aayog."
         }
       ]
     },
