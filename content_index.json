@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -10,27 +10,27 @@
         {
           "id": "static_national_parks",
           "subject": "Static GK",
-          "title": "National Parks & Wildlife",
+          "title": "National Parks, Tiger & Biosphere Reserves (100 PYQs)",
           "subtitle": "India's Top Exam-Repeated National Parks & Sanctuaries",
-          "questionCount": 10,
+          "questionCount": 100,
           "assetPath": "chapters/static_national_parks.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_national_parks.json"
         },
         {
           "id": "static_dances_festivals",
           "subject": "Static GK",
-          "title": "Classical & Folk Dances + Festivals",
+          "title": "Dances, Festivals, Fairs & Music (100 PYQs)",
           "subtitle": "8 Classical Dances, State Folk Dances & Harvest Festivals",
-          "questionCount": 10,
+          "questionCount": 100,
           "assetPath": "chapters/static_dances_festivals.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_dances_festivals.json"
         },
         {
           "id": "static_rivers_dams_temples",
           "subject": "Static GK",
-          "title": "Rivers, Dams, Lakes & Temples",
+          "title": "Rivers, Dams, Lakes & Temples (100 PYQs)",
           "subtitle": "Major Indian Dams, Lakes, Ramsar Sites & UNESCO Temples",
-          "questionCount": 10,
+          "questionCount": 100,
           "assetPath": "chapters/static_rivers_dams_temples.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_rivers_dams_temples.json"
         }
@@ -44,27 +44,27 @@
         {
           "id": "gs_polity_articles",
           "subject": "Polity (GS)",
-          "title": "Constitutional Articles & Amendments",
+          "title": "Indian Polity: Constitution, Articles & Amendments (100 PYQs)",
           "subtitle": "Fundamental Rights, DPSP, President, Parliament & Commissions",
-          "questionCount": 10,
+          "questionCount": 100,
           "assetPath": "chapters/gs_polity_articles.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_polity_articles.json"
         },
         {
           "id": "gs_history_modern",
           "subject": "History (GS)",
-          "title": "Modern Indian History PYQs",
+          "title": "Modern Indian History: 1757 to 1947 (100 PYQs)",
           "subtitle": "1757 to 1947 — Freedom Struggle, Movements & Sessions",
-          "questionCount": 10,
+          "questionCount": 100,
           "assetPath": "chapters/gs_history_modern.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_history_modern.json"
         },
         {
           "id": "gs_science_core",
           "subject": "Science (GS)",
-          "title": "General Science Core PYQs",
+          "title": "General Science: Physics, Chemistry & Biology (100 PYQs)",
           "subtitle": "Physics Units, Chemistry Formulas & Biology Vitamins/Organs",
-          "questionCount": 10,
+          "questionCount": 100,
           "assetPath": "chapters/gs_science_core.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_science_core.json"
         }
@@ -75,6 +75,15 @@
       "title": "Current Affairs",
       "subtitle": "Schemes, RBI, Space, Defence & Awards",
       "chapters": [
+        {
+          "id": "ca_dec_2026_daily_50",
+          "subject": "Current Affairs (Dec 2026)",
+          "title": "17 Dec 2026 Daily CA (50 Verified MCQs)",
+          "subtitle": "From Exam Master VIP Hub Official Dec 2026 PDF",
+          "questionCount": 50,
+          "assetPath": "chapters/ca_dec_2026_daily_50.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_dec_2026_daily_50.json"
+        },
         {
           "id": "ca_2026_schemes_rbi",
           "subject": "Current Affairs",

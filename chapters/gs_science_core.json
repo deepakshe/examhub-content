@@ -2,36 +2,15 @@
   "id": "gs_science_core",
   "section": "gs",
   "subject": "Science (GS)",
-  "title": "General Science Core PYQs",
-  "subtitle": "Physics Units, Chemistry Formulas & Biology Vitamins/Organs",
+  "title": "General Science: Physics, Chemistry & Biology (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
   "questions": [
     {
       "id": "gs_sci_001",
       "ruleId": 0,
-      "topic": "Biology",
-      "questionEn": "Which vitamin is essential for blood clotting?",
-      "questionHi": "रक्त का थक्का जमने (Blood Clotting) के लिए कौन-सा विटामिन आवश्यक है?",
-      "optionsEn": [
-        "Vitamin A",
-        "Vitamin C",
-        "Vitamin D",
-        "Vitamin K"
-      ],
-      "optionsHi": [
-        "विटामिन A",
-        "विटामिन C",
-        "विटामिन D",
-        "विटामिन K"
-      ],
-      "correctIndex": 3,
-      "trick": "Vitamin K (Phylloquinone) — Fat-soluble vitamins: A, D, E, K."
-    },
-    {
-      "id": "gs_sci_002",
-      "ruleId": 0,
       "topic": "Physics",
-      "questionEn": "What is the SI unit of Electric Resistance?",
-      "questionHi": "विद्युत प्रतिरोध (Electric Resistance) का SI मात्रक क्या है?",
+      "questionEn": "What is the SI unit of Electric Current?",
+      "questionHi": "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
       "optionsEn": [
         "Volt",
         "Ampere",
@@ -42,37 +21,1381 @@
         "वोल्ट",
         "एम्पीयर",
         "ओम",
-        "वाट"
+        "वॉट"
+      ],
+      "correctIndex": 1,
+      "trick": "Current = Ampere (Ammeter se mapte hain); Voltage = Volt; Resistance = Ohm; Power = Watt."
+    },
+    {
+      "id": "gs_sci_002",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of Pressure?",
+      "questionHi": "दाब (Pressure) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Newton",
+        "Joule",
+        "Pascal",
+        "Hertz"
+      ],
+      "optionsHi": [
+        "न्यूटन",
+        "जूल",
+        "पास्कल",
+        "हर्ट्ज़"
       ],
       "correctIndex": 2,
-      "trick": "Resistance = Ohm (Ω); Current = Ampere; Potential = Volt; Power = Watt."
+      "trick": "Pressure = Force / Area = N/m² = Pascal (Pa). Atmospheric pressure = Barometer se mapte hain."
     },
     {
       "id": "gs_sci_003",
       "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of Power of a Lens?",
+      "questionHi": "लेंस की क्षमता (Power of a Lens) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Metre",
+        "Dioptre",
+        "Candela",
+        "Lumen"
+      ],
+      "optionsHi": [
+        "मीटर",
+        "डायोप्टर",
+        "कैंडेला",
+        "ल्यूमेन"
+      ],
+      "correctIndex": 1,
+      "trick": "P = 1/f (in metres) -> Unit = Dioptre (D). Convex lens (+), Concave lens (-)."
+    },
+    {
+      "id": "gs_sci_004",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which type of lens is used to correct Myopia (Near-sightedness)?",
+      "questionHi": "निकट दृष्टि दोष (Myopia) को ठीक करने के लिए किस लेंस का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Convex lens",
+        "Concave lens",
+        "Bifocal lens",
+        "Cylindrical lens"
+      ],
+      "optionsHi": [
+        "उत्तल लेंस",
+        "अवतल लेंस (Concave)",
+        "द्विफोकसी लेंस",
+        "बेलनाकार लेंस"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Myopia (chhota word) = Concave (Avtal); Hypermetropia (bada word) = Convex (Uttal); Astigmatism = Cylindrical."
+    },
+    {
+      "id": "gs_sci_005",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which mirror is used as a rear-view mirror in vehicles?",
+      "questionHi": "वाहनों में पीछे का दृश्य देखने के लिए (Rear-view mirror) किस दर्पण का उपयोग होता है?",
+      "optionsEn": [
+        "Concave mirror",
+        "Convex mirror",
+        "Plane mirror",
+        "Parabolic mirror"
+      ],
+      "optionsHi": [
+        "अवतल दर्पण",
+        "उत्तल दर्पण (Convex)",
+        "समतल दर्पण",
+        "परवलयिक दर्पण"
+      ],
+      "correctIndex": 1,
+      "trick": "Convex mirror = Rear-view (wide field of view, virtual & erect); Concave mirror = Headlights, Shaving, Dentist."
+    },
+    {
+      "id": "gs_sci_006",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "The twinkling of stars is caused by which optical phenomenon?",
+      "questionHi": "तारों का टिमटिमाना किस प्रकाशीय घटना के कारण होता है?",
+      "optionsEn": [
+        "Dispersion",
+        "Atmospheric Refraction",
+        "Total Internal Reflection",
+        "Scattering"
+      ],
+      "optionsHi": [
+        "वर्ण विक्षेपण",
+        "वायुमंडलीय अपवर्तन (Atmospheric Refraction)",
+        "पूर्ण आंतरिक परावर्तन",
+        "प्रकीर्णन"
+      ],
+      "correctIndex": 1,
+      "trick": "Twinkling of stars & early sunrise = Atmospheric Refraction; Blue sky = Rayleigh Scattering; Mirage & Optical Fibre = TIR."
+    },
+    {
+      "id": "gs_sci_007",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Optical fibres and diamonds sparkling work on the principle of:",
+      "questionHi": "ऑप्टिकल फाइबर और हीरे का चमकना किस सिद्धांत पर कार्य करता है?",
+      "optionsEn": [
+        "Diffraction",
+        "Total Internal Reflection (TIR)",
+        "Interference",
+        "Polarization"
+      ],
+      "optionsHi": [
+        "विवर्तन",
+        "पूर्ण आंतरिक परावर्तन (TIR)",
+        "व्यतिकरण",
+        "ध्रुवण"
+      ],
+      "correctIndex": 1,
+      "trick": "TIR = Optical fibre, Mirage (Mrigmarichika), Sparkling of Diamond, Endoscopy."
+    },
+    {
+      "id": "gs_sci_008",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Why does the sky appear blue during the day?",
+      "questionHi": "दिन के समय आकाश नीला क्यों दिखाई देता है?",
+      "optionsEn": [
+        "Refraction of light",
+        "Scattering of shorter wavelengths (Rayleigh Scattering)",
+        "Reflection from oceans",
+        "Diffraction"
+      ],
+      "optionsHi": [
+        "प्रकाश का अपवर्तन",
+        "कम तरंगदैर्ध्य का प्रकीर्णन (रेले प्रकीर्णन)",
+        "समुद्र से परावर्तन",
+        "विवर्तन"
+      ],
+      "correctIndex": 1,
+      "trick": "Blue/Violet ki wavelength kam hoti hai, isliye sabse zyada scatter hoti hai; Red sabse kam scatter hota hai (danger signals)."
+    },
+    {
+      "id": "gs_sci_009",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the speed of light in vacuum?",
+      "questionHi": "निर्वात (Vacuum) में प्रकाश की चाल कितनी होती है?",
+      "optionsEn": [
+        "3 × 10⁶ m/s",
+        "3 × 10⁸ m/s",
+        "3 × 10¹⁰ m/s",
+        "332 m/s"
+      ],
+      "optionsHi": [
+        "3 × 10⁶ m/s",
+        "3 × 10⁸ m/s",
+        "3 × 10¹⁰ m/s",
+        "332 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "Light in vacuum = 3 × 10⁸ m/s (3 lakh km/s); Sound in air at 0°C ≈ 332 m/s (vacuum me sound travel NAHI kar sakta)."
+    },
+    {
+      "id": "gs_sci_010",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Sound waves travel FASTEST in which medium?",
+      "questionHi": "ध्वनि तरंगें किस माध्यम में सबसे तेज़ चलती हैं?",
+      "optionsEn": [
+        "Vacuum",
+        "Gases",
+        "Liquids",
+        "Solids (e.g., Steel)"
+      ],
+      "optionsHi": [
+        "निर्वात",
+        "गैस",
+        "द्रव",
+        "ठोस (जैसे स्टील)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sound speed: Solid > Liquid > Gas (Vacuum = 0). Light speed ulta: Vacuum > Gas > Liquid > Solid."
+    },
+    {
+      "id": "gs_sci_011",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the audible frequency range for a normal human ear?",
+      "questionHi": "सामान्य मानव कान के लिए श्रव्य आवृत्ति (Audible frequency) की सीमा क्या है?",
+      "optionsEn": [
+        "0 Hz to 20 Hz",
+        "20 Hz to 20,000 Hz",
+        "20,000 Hz to 50,000 Hz",
+        "100 Hz to 10,000 Hz"
+      ],
+      "optionsHi": [
+        "0 Hz से 20 Hz",
+        "20 Hz से 20,000 Hz",
+        "20,000 Hz से 50,000 Hz",
+        "100 Hz से 10,000 Hz"
+      ],
+      "correctIndex": 1,
+      "trick": "<20 Hz = Infrasonic; 20–20,000 Hz = Audible; >20,000 Hz = Ultrasonic (Bats, SONAR, Ultrasound)."
+    },
+    {
+      "id": "gs_sci_012",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument is used to measure the purity (density) of milk?",
+      "questionHi": "दूध की शुद्धता (घनत्व) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Hygrometer",
+        "Lactometer",
+        "Barometer",
+        "Anemometer"
+      ],
+      "optionsHi": [
+        "हाइग्रोमीटर",
+        "लैक्टोमीटर",
+        "बैरोमीटर",
+        "एनीमोमीटर"
+      ],
+      "correctIndex": 1,
+      "trick": "Lactometer = Milk; Hygrometer = Humidity; Barometer = Pressure; Anemometer = Wind speed; Sphygmomanometer = BP."
+    },
+    {
+      "id": "gs_sci_013",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "A Light Year is a unit used to measure:",
+      "questionHi": "'प्रकाश वर्ष' (Light Year) किसकी माप का मात्रक है?",
+      "optionsEn": [
+        "Time",
+        "Astronomical Distance",
+        "Speed of Light",
+        "Brightness of Stars"
+      ],
+      "optionsHi": [
+        "समय",
+        "खगोलीय दूरी (Distance)",
+        "प्रकाश की चाल",
+        "तारों की चमक"
+      ],
+      "correctIndex": 1,
+      "trick": "Trap alert: Light Year & Parsec dono DISTANCE ke unit hain, time ke nahi! 1 Parsec = 3.26 Light Years."
+    },
+    {
+      "id": "gs_sci_014",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "At what temperature do the Celsius and Fahrenheit scales show the exact same reading?",
+      "questionHi": "किस तापमान पर सेल्सियस और फारेनहाइट पैमाने एक समान रीडिंग दिखाते हैं?",
+      "optionsEn": [
+        "0°",
+        "-40°",
+        "-32°",
+        "-273°"
+      ],
+      "optionsHi": [
+        "0°",
+        "-40°",
+        "-32°",
+        "-273°"
+      ],
+      "correctIndex": 1,
+      "trick": "-40°C = -40°F. Human body normal temp = 37°C = 98.6°F = 310 K."
+    },
+    {
+      "id": "gs_sci_015",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "At what temperature is the density of water MAXIMUM?",
+      "questionHi": "किस तापमान पर जल का घनत्व (Density) अधिकतम होता है?",
+      "optionsEn": [
+        "0°C",
+        "4°C",
+        "10°C",
+        "100°C"
+      ],
+      "optionsHi": [
+        "0°C",
+        "4°C",
+        "10°C",
+        "100°C"
+      ],
+      "correctIndex": 1,
+      "trick": "4°C par water ki density maximum aur volume minimum hota hai (Anomalous expansion of water)."
+    },
+    {
+      "id": "gs_sci_016",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which metal is used as the filament inside an incandescent electric bulb?",
+      "questionHi": "विद्युत बल्ब के फिलामेंट के रूप में किस धातु का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Nichrome",
+        "Tungsten",
+        "Copper",
+        "Aluminium"
+      ],
+      "optionsHi": [
+        "नाइक्रोम",
+        "टंगस्टन (W)",
+        "तांबा",
+        "एल्युमीनियम"
+      ],
+      "correctIndex": 1,
+      "trick": "Bulb filament = Tungsten (W, melting point ~3422°C); Heater coil = Nichrome; Fuse wire = Tin + Lead alloy (low melting point)."
+    },
+    {
+      "id": "gs_sci_017",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the commercial unit of electrical energy (1 Unit on an electricity bill)?",
+      "questionHi": "विद्युत ऊर्जा की व्यावसायिक इकाई (बिजली बिल की 1 यूनिट) क्या है?",
+      "optionsEn": [
+        "1 Watt-hour",
+        "1 Kilowatt-hour (kWh)",
+        "1 Joule",
+        "1 Horsepower"
+      ],
+      "optionsHi": [
+        "1 वॉट-घंटा",
+        "1 किलोवॉट-घंटा (kWh)",
+        "1 जूल",
+        "1 हॉर्सपावर"
+      ],
+      "correctIndex": 1,
+      "trick": "1 kWh = 3.6 × 10⁶ Joules; 1 Horsepower (HP) = 746 Watts."
+    },
+    {
+      "id": "gs_sci_018",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which device converts Alternating Current (AC) into Direct Current (DC)?",
+      "questionHi": "प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में कौन-सा उपकरण बदलता है?",
+      "optionsEn": [
+        "Inverter",
+        "Rectifier",
+        "Transformer",
+        "Dynamo"
+      ],
+      "optionsHi": [
+        "इन्वर्टर",
+        "रेक्टिफायर (Rectifier)",
+        "ट्रांसफार्मर",
+        "डायनेमो"
+      ],
+      "correctIndex": 1,
+      "trick": "AC -> DC = Rectifier; DC -> AC = Inverter; Mechanical -> Electrical = Dynamo/Generator; Transformer sirf AC par chalta hai."
+    },
+    {
+      "id": "gs_sci_019",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Newton's First Law of Motion is also known as the:",
+      "questionHi": "न्यूटन के गति के प्रथम नियम को और क्या कहा जाता है?",
+      "optionsEn": [
+        "Law of Momentum",
+        "Law of Inertia",
+        "Law of Action-Reaction",
+        "Law of Gravitation"
+      ],
+      "optionsHi": [
+        "संवेग का नियम",
+        "जड़त्व का नियम (Law of Inertia)",
+        "क्रिया-प्रतिक्रिया का नियम",
+        "गुरुत्वाकर्षण का नियम"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Law = Inertia; 2nd Law = F = ma; 3rd Law = Rocket propulsion & gun recoil."
+    },
+    {
+      "id": "gs_sci_020",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the value of Escape Velocity on the surface of the Earth?",
+      "questionHi": "पृथ्वी की सतह पर पलायन वेग (Escape Velocity) का मान कितना होता है?",
+      "optionsEn": [
+        "9.8 km/s",
+        "11.2 km/s",
+        "7.9 km/s",
+        "2.4 km/s"
+      ],
+      "optionsHi": [
+        "9.8 km/s",
+        "11.2 km/s",
+        "7.9 km/s",
+        "2.4 km/s"
+      ],
+      "correctIndex": 1,
+      "trick": "Earth escape velocity = 11.2 km/s; Moon = 2.38 km/s (isi liye Moon par atmosphere nahi hai)."
+    },
+    {
+      "id": "gs_sci_021",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "A washing machine (spin dryer) and cream separator work on which principle?",
+      "questionHi": "वॉशिंग मशीन और दूध से मक्खन निकालने वाली मशीन किस सिद्धांत पर काम करती है?",
+      "optionsEn": [
+        "Centripetal force",
+        "Centrifugation (Centrifugal force)",
+        "Capillary action",
+        "Bernoulli's principle"
+      ],
+      "optionsHi": [
+        "अभिकेंद्रीय बल",
+        "अपकेंद्रण (Centrifugation)",
+        "केशिकत्व",
+        "बर्नौली का सिद्धांत"
+      ],
+      "correctIndex": 1,
+      "trick": "Centrifugation = Bahar ki taraf dhakelne wala force (Washing machine & Cream separator)."
+    },
+    {
+      "id": "gs_sci_022",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Why are raindrops spherical in shape?",
+      "questionHi": "वर्षा की बूंदें गोलाकार क्यों होती हैं?",
+      "optionsEn": [
+        "Gravity",
+        "Surface Tension",
+        "Viscosity",
+        "Atmospheric Pressure"
+      ],
+      "optionsHi": [
+        "गुरुत्वाकर्षण",
+        "पृष्ठ तनाव (Surface Tension)",
+        "श्यानता",
+        "वायुमंडलीय दाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Surface Tension liquid ka surface area minimum karne ki koshish karta hai -> Sphere!"
+    },
+    {
+      "id": "gs_sci_023",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which law states that 'the buoyant force equals the weight of the fluid displaced by an object'?",
+      "questionHi": "कौन-सा नियम कहता है कि 'उत्प्लावन बल वस्तु द्वारा हटाए गए द्रव के भार के बराबर होता है'?",
+      "optionsEn": [
+        "Pascal's Law",
+        "Archimedes' Principle",
+        "Hooke's Law",
+        "Boyle's Law"
+      ],
+      "optionsHi": [
+        "पास्कल का नियम",
+        "आर्किमिडीज़ का सिद्धांत",
+        "हुक का नियम",
+        "बॉयल का नियम"
+      ],
+      "correctIndex": 1,
+      "trick": "Archimedes' Principle = Ships & Submarines; Pascal's Law = Hydraulic Brakes & Hydraulic Lift."
+    },
+    {
+      "id": "gs_sci_024",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of Frequency?",
+      "questionHi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Decibel",
+        "Hertz",
+        "Tesla",
+        "Weber"
+      ],
+      "optionsHi": [
+        "डेसीबल",
+        "हर्ट्ज़ (Hz)",
+        "टेस्ला",
+        "वेबर"
+      ],
+      "correctIndex": 1,
+      "trick": "Frequency = Hertz; Sound intensity/loudness = Decibel (dB); Magnetic field = Tesla."
+    },
+    {
+      "id": "gs_sci_025",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which gas is filled inside electric bulbs to prevent oxidation of the tungsten filament?",
+      "questionHi": "टंगस्टन फिलामेंट के ऑक्सीकरण को रोकने के लिए विद्युत बल्बों में कौन-सी गैस भरी जाती है?",
+      "optionsEn": [
+        "Oxygen",
+        "Argon (or Nitrogen)",
+        "Hydrogen",
+        "Carbon dioxide"
+      ],
+      "optionsHi": [
+        "ऑक्सीजन",
+        "आर्गन (या नाइट्रोजन)",
+        "हाइड्रोजन",
+        "कार्बन डाइऑक्साइड"
+      ],
+      "correctIndex": 1,
+      "trick": "Inert gas Argon (ya Nitrogen) bhari jati hai taki filament jale nahi."
+    },
+    {
+      "id": "gs_sci_026",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Nuclear reactors generate electricity through which process?",
+      "questionHi": "परमाणु रिएक्टर किस प्रक्रिया द्वारा बिजली उत्पन्न करते हैं?",
+      "optionsEn": [
+        "Nuclear Fusion",
+        "Controlled Nuclear Fission",
+        "Radioactive Decay",
+        "Chemical Combustion"
+      ],
+      "optionsHi": [
+        "नाभिकीय संलयन",
+        "नियंत्रित नाभिकीय विखंडन (Controlled Fission)",
+        "रेडियोधर्मी क्षय",
+        "रासायनिक दहन"
+      ],
+      "correctIndex": 1,
+      "trick": "Nuclear Reactor & Atom Bomb = Fission (U-235); Sun, Stars & Hydrogen Bomb = Fusion!"
+    },
+    {
+      "id": "gs_sci_027",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which material is used as a moderator in heavy-water nuclear reactors to slow down neutrons?",
+      "questionHi": "न्यूट्रॉनों की गति धीमी करने के लिए परमाणु रिएक्टर में मंदक (Moderator) के रूप में क्या उपयोग होता है?",
+      "optionsEn": [
+        "Cadmium rods",
+        "Heavy Water (D₂O) or Graphite",
+        "Liquid Sodium",
+        "Uranium-238"
+      ],
+      "optionsHi": [
+        "कैडमियम छड़ें",
+        "भारी जल (D₂O) या ग्रेफाइट",
+        "द्रव सोडियम",
+        "यूरेनियम-238"
+      ],
+      "correctIndex": 1,
+      "trick": "Moderator = Heavy Water (D₂O) / Graphite; Control rods (neutron absorber) = Cadmium / Boron."
+    },
+    {
+      "id": "gs_sci_028",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the minimum distance required to hear a distinct echo in air?",
+      "questionHi": "हवा में स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए न्यूनतम दूरी कितनी होनी चाहिए?",
+      "optionsEn": [
+        "10 metres",
+        "17.2 metres",
+        "34 metres",
+        "50 metres"
+      ],
+      "optionsHi": [
+        "10 मीटर",
+        "17.2 मीटर",
+        "34 मीटर",
+        "50 मीटर"
+      ],
+      "correctIndex": 1,
+      "trick": "Persistence of hearing = 0.1 s -> 344 × 0.1 / 2 ≈ 17.2 m."
+    },
+    {
+      "id": "gs_sci_029",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures the depth of the ocean using ultrasonic waves?",
+      "questionHi": "अल्ट्रासोनिक तरंगों का उपयोग करके समुद्र की गहराई किस यंत्र से मापी जाती है?",
+      "optionsEn": [
+        "Radar",
+        "Fathometer / SONAR",
+        "Altimeter",
+        "Seismograph"
+      ],
+      "optionsHi": [
+        "रडार",
+        "फैदोमीटर / सोनार (SONAR)",
+        "अल्टीमीटर",
+        "सिस्मोग्राफ"
+      ],
+      "correctIndex": 1,
+      "trick": "SONAR (Sound Navigation and Ranging) & Fathometer = Ocean depth; Altimeter = Aircraft height; Seismograph = Earthquake."
+    },
+    {
+      "id": "gs_sci_030",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of Luminous Intensity?",
+      "questionHi": "ज्योति तीव्रता (Luminous Intensity) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Kelvin",
+        "Mole",
+        "Candela",
+        "Lux"
+      ],
+      "optionsHi": [
+        "केल्विन",
+        "मोल",
+        "कैंडेला (cd)",
+        "लक्स"
+      ],
+      "correctIndex": 2,
+      "trick": "7 SI Base Units me Luminous Intensity = Candela; Temperature = Kelvin; Amount of substance = Mole."
+    },
+    {
+      "id": "gs_sci_031",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "When a lift accelerates downwards freely (cable snaps), the apparent weight of a person inside becomes:",
+      "questionHi": "जब कोई लिफ्ट मुक्त रूप से नीचे गिरती है (केबल टूट जाए), तो अंदर खड़े व्यक्ति का आभासी भार कितना हो जाता है?",
+      "optionsEn": [
+        "Doubles",
+        "Zero (Weightlessness)",
+        "Remains unchanged",
+        "Becomes infinite"
+      ],
+      "optionsHi": [
+        "दोगुना",
+        "शून्य (भारहीनता)",
+        "अपरिवर्तित",
+        "अनंत"
+      ],
+      "correctIndex": 1,
+      "trick": "Free fall (a = g) -> R = m(g - g) = 0 (Weightlessness)."
+    },
+    {
+      "id": "gs_sci_032",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which scientist discovered X-rays in 1895?",
+      "questionHi": "1895 में एक्स-रे (X-rays) की खोज किस वैज्ञानिक ने की थी?",
+      "optionsEn": [
+        "Henri Becquerel",
+        "Wilhelm Conrad Roentgen",
+        "Marie Curie",
+        "J.J. Thomson"
+      ],
+      "optionsHi": [
+        "हेनरी बेकरेल",
+        "विल्हेम कॉनराड रॉन्टजन",
+        "मैरी क्यूरी",
+        "जे.जे. थॉमसन"
+      ],
+      "correctIndex": 1,
+      "trick": "Roentgen = X-rays (1st Physics Nobel 1901); Becquerel = Radioactivity; J.J. Thomson = Electron."
+    },
+    {
+      "id": "gs_sci_033",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "In a domestic electric circuit, appliances are connected in:",
+      "questionHi": "घरेलू विद्युत परिपथ (Domestic circuit) में उपकरण किस क्रम में जोड़े जाते हैं?",
+      "optionsEn": [
+        "Series",
+        "Parallel",
+        "Diagonal",
+        "Mixed series only"
+      ],
+      "optionsHi": [
+        "श्रेणी क्रम (Series)",
+        "समानांतर क्रम (Parallel)",
+        "विकर्ण क्रम",
+        "केवल मिश्रित श्रेणी"
+      ],
+      "correctIndex": 1,
+      "trick": "Parallel connection me sabko same 220V milta hai aur ek kharab hone par baaki chalte rehte hain."
+    },
+    {
+      "id": "gs_sci_034",
+      "ruleId": 0,
       "topic": "Chemistry",
-      "questionEn": "Which gas leaked during the Bhopal Gas Tragedy (1984)?",
-      "questionHi": "भोपाल गैस त्रासदी (1984) में कौन-सी गैस का रिसाव हुआ था?",
+      "questionEn": "What is the chemical name and formula of Baking Soda?",
+      "questionHi": "बेकिंग सोडा का रासायनिक नाम और सूत्र क्या है?",
+      "optionsEn": [
+        "Sodium Carbonate (Na₂CO₃)",
+        "Sodium Bicarbonate (NaHCO₃)",
+        "Calcium Carbonate (CaCO₃)",
+        "Sodium Hydroxide (NaOH)"
+      ],
+      "optionsHi": [
+        "सोडियम कार्बोनेट (Na₂CO₃)",
+        "सोडियम बाइकार्बोनेट (NaHCO₃)",
+        "कैल्शियम कार्बोनेट (CaCO₃)",
+        "सोडियम हाइड्रॉक्साइड (NaOH)"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 'Baking' me 'B' = Sodium Bicarbonate (NaHCO₃); Washing Soda = Na₂CO₃·10H₂O."
+    },
+    {
+      "id": "gs_sci_035",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical formula of Plaster of Paris (POP)?",
+      "questionHi": "प्लास्टर ऑफ पेरिस (POP) का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "CaSO₄·2H₂O",
+        "CaSO₄·½H₂O",
+        "CaOCl₂",
+        "Ca(OH)₂"
+      ],
+      "optionsHi": [
+        "CaSO₄·2H₂O",
+        "CaSO₄·½H₂O",
+        "CaOCl₂",
+        "Ca(OH)₂"
+      ],
+      "correctIndex": 1,
+      "trick": "POP = Calcium Sulphate Hemihydrate (½H₂O); Gypsum = 2H₂O; Bleaching Powder = CaOCl₂."
+    },
+    {
+      "id": "gs_sci_036",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is 'Dry Ice'?",
+      "questionHi": "'शुष्क बर्फ' (Dry Ice) क्या होती है?",
+      "optionsEn": [
+        "Frozen nitrogen",
+        "Solid Carbon Dioxide (CO₂)",
+        "Solid ammonia",
+        "Heavy water ice"
+      ],
+      "optionsHi": [
+        "जमी हुई नाइट्रोजन",
+        "ठोस कार्बन डाइऑक्साइड (Solid CO₂)",
+        "ठोस अमोनिया",
+        "भारी जल की बर्फ"
+      ],
+      "correctIndex": 1,
+      "trick": "Solid CO₂ directly gas me convert hoti hai (Sublimation), isliye ise Dry Ice kehte hain."
+    },
+    {
+      "id": "gs_sci_037",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is known as 'Laughing Gas'?",
+      "questionHi": "किस गैस को 'हंसाने वाली गैस' (Laughing Gas) कहा जाता है?",
+      "optionsEn": [
+        "Nitric Oxide (NO)",
+        "Nitrous Oxide (N₂O)",
+        "Nitrogen Dioxide (NO₂)",
+        "Ammonia (NH₃)"
+      ],
+      "optionsHi": [
+        "नाइट्रिक ऑक्साइड (NO)",
+        "नाइट्रस ऑक्साइड (N₂O)",
+        "नाइट्रोजन डाइऑक्साइड (NO₂)",
+        "अमोनिया (NH₃)"
+      ],
+      "correctIndex": 1,
+      "trick": "Nitrous Oxide (N₂O) = Laughing Gas (dentists mild anaesthesia me bhi use karte hain)."
+    },
+    {
+      "id": "gs_sci_038",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the pH value of pure water and human blood respectively?",
+      "questionHi": "शुद्ध जल और मानव रक्त का pH मान क्रमशः कितना होता है?",
+      "optionsEn": [
+        "7.0 and 7.4",
+        "6.5 and 7.0",
+        "7.0 and 6.4",
+        "8.0 and 7.4"
+      ],
+      "optionsHi": [
+        "7.0 और 7.4",
+        "6.5 और 7.0",
+        "7.0 और 6.4",
+        "8.0 और 7.4"
+      ],
+      "correctIndex": 0,
+      "trick": "Pure water = 7.0 (Neutral); Human Blood = 7.35–7.45 (~7.4, slightly basic); Acid rain < 5.6."
+    },
+    {
+      "id": "gs_sci_039",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is present in Vinegar?",
+      "questionHi": "सिरके (Vinegar) में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Citric acid",
+        "Acetic acid",
+        "Formic acid",
+        "Lactic acid"
+      ],
+      "optionsHi": [
+        "साइट्रिक अम्ल",
+        "एसिटिक अम्ल (CH₃COOH)",
+        "फॉर्मिक अम्ल",
+        "लैक्टिक अम्ल"
+      ],
+      "correctIndex": 1,
+      "trick": "Vinegar = Acetic acid; Lemon = Citric; Curd = Lactic; Ant sting = Formic (Methanoic); Tamarind = Tartaric; Tomato = Oxalic."
+    },
+    {
+      "id": "gs_sci_040",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Brass is an alloy of which two metals?",
+      "questionHi": "पीतल (Brass) किन दो धातुओं की मिश्रधातु (Alloy) है?",
+      "optionsEn": [
+        "Copper and Tin",
+        "Copper and Zinc",
+        "Copper and Nickel",
+        "Lead and Tin"
+      ],
+      "optionsHi": [
+        "तांबा और टिन",
+        "तांबा और जस्ता (Cu + Zn)",
+        "तांबा और निकल",
+        "सीसा और टिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'Pita-Ji': Pital (Brass) = Tamba (Cu) + Jasta (Zn). Bronze (Kansa) = Cu + Tin (Sn). Solder = Pb + Sn."
+    },
+    {
+      "id": "gs_sci_041",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is added to LPG cylinders to give a strong smell for leak detection?",
+      "questionHi": "एलपीजी सिलेंडर में रिसाव का पता लगाने के लिए तेज गंध हेतु कौन-सा रसायन मिलाया जाता है?",
+      "optionsEn": [
+        "Methane",
+        "Ethyl Mercaptan",
+        "Butane",
+        "Chlorine"
+      ],
+      "optionsHi": [
+        "मीथेन",
+        "एथिल मर्कैप्टन (Ethyl Mercaptan)",
+        "ब्यूटेन",
+        "क्लोरीन"
+      ],
+      "correctIndex": 1,
+      "trick": "LPG = Propane + Butane (odourless), leak detection ke liye Ethyl Mercaptan (Ethanethiol) milate hain."
+    },
+    {
+      "id": "gs_sci_042",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which is the ONLY metal that is liquid at room temperature?",
+      "questionHi": "कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन-सी है?",
+      "optionsEn": [
+        "Bromine",
+        "Mercury (Hg)",
+        "Gallium",
+        "Sodium"
+      ],
+      "optionsHi": [
+        "ब्रोमीन",
+        "पारा (Mercury - Hg)",
+        "गैलियम",
+        "सोडियम"
+      ],
+      "correctIndex": 1,
+      "trick": "Liquid Metal = Mercury (Hg); Liquid Non-Metal = Bromine (Br)."
+    },
+    {
+      "id": "gs_sci_043",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which is the hardest naturally occurring substance on Earth?",
+      "questionHi": "पृथ्वी पर प्राकृतिक रूप से पाया जाने वाला सबसे कठोर पदार्थ कौन-सा है?",
+      "optionsEn": [
+        "Platinum",
+        "Diamond",
+        "Tungsten",
+        "Quartz"
+      ],
+      "optionsHi": [
+        "प्लैटिनम",
+        "हीरा (Diamond)",
+        "टंगस्टन",
+        "क्वार्ट्ज"
+      ],
+      "correctIndex": 1,
+      "trick": "Diamond (allotrope of Carbon) = Hardest natural substance; Graphite = soft & good conductor of electricity."
+    },
+    {
+      "id": "gs_sci_044",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas leaked during the Bhopal Gas Tragedy (December 1984)?",
+      "questionHi": "दिसंबर 1984 की भोपाल गैस त्रासदी में कौन-सी ज़हरीली गैस लीक हुई थी?",
       "optionsEn": [
         "Carbon Monoxide",
         "Methyl Isocyanate (MIC)",
-        "Sulphur Dioxide",
+        "Phosgene",
         "Chlorine"
       ],
       "optionsHi": [
         "कार्बन मोनोऑक्साइड",
         "मिथाइल आइसोसाइनेट (MIC)",
-        "सल्फर डाइऑक्साइड",
+        "फॉस्जीन",
         "क्लोरीन"
       ],
       "correctIndex": 1,
-      "trick": "2–3 December 1984, Union Carbide plant — Methyl Isocyanate (CH3NCO)."
+      "trick": "2–3 Dec 1984, Union Carbide plant, Bhopal -> Methyl Isocyanate (CH₃NCO)."
     },
     {
-      "id": "gs_sci_004",
+      "id": "gs_sci_045",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Aqua Regia, which can dissolve Gold and Platinum, is a 3:1 mixture of:",
+      "questionHi": "एक्वा रेजिया (अम्लराज), जो सोने और प्लैटिनम को घोल सकता है, किसका 3:1 मिश्रण है?",
+      "optionsEn": [
+        "3 H₂SO₄ : 1 HNO₃",
+        "3 HCl : 1 HNO₃",
+        "3 HNO₃ : 1 HCl",
+        "3 HCl : 1 H₂SO₄"
+      ],
+      "optionsHi": [
+        "3 H₂SO₄ : 1 HNO₃",
+        "3 HCl : 1 HNO₃",
+        "3 HNO₃ : 1 HCl",
+        "3 HCl : 1 H₂SO₄"
+      ],
+      "correctIndex": 1,
+      "trick": "3 parts Concentrated Hydrochloric Acid (HCl) + 1 part Concentrated Nitric Acid (HNO₃)."
+    },
+    {
+      "id": "gs_sci_046",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Galvanization protects iron from rusting by coating it with a thin layer of:",
+      "questionHi": "लोहे को जंग से बचाने के लिए गैल्वनीकरण (Galvanization) में किस धातु की परत चढ़ाई जाती है?",
+      "optionsEn": [
+        "Copper",
+        "Zinc",
+        "Tin",
+        "Chromium"
+      ],
+      "optionsHi": [
+        "तांबा",
+        "जस्ता (Zinc)",
+        "टिन",
+        "क्रोमियम"
+      ],
+      "correctIndex": 1,
+      "trick": "Galvanization = Zinc coating on Iron. Rusting se iron ka weight BADHTA (increases) hai."
+    },
+    {
+      "id": "gs_sci_047",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is the main component of Biogas and CNG?",
+      "questionHi": "बायोगैस और सीएनजी (CNG) का मुख्य घटक कौन-सी गैस है?",
+      "optionsEn": [
+        "Butane",
+        "Methane (CH₄)",
+        "Ethane",
+        "Propane"
+      ],
+      "optionsHi": [
+        "ब्यूटेन",
+        "मीथेन (CH₄)",
+        "ईथेन",
+        "प्रोपेन"
+      ],
+      "correctIndex": 1,
+      "trick": "Methane (CH₄) = Marsh gas, Biogas, CNG, Paddy fields & Coal mines gas."
+    },
+    {
+      "id": "gs_sci_048",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Who proposed the Modern Periodic Table based on Atomic Number?",
+      "questionHi": "परमाणु क्रमांक (Atomic Number) पर आधारित आधुनिक आवर्त सारणी किसने दी थी?",
+      "optionsEn": [
+        "Dmitri Mendeleev",
+        "Henry Moseley",
+        "John Newlands",
+        "Dobereiner"
+      ],
+      "optionsHi": [
+        "दिमित्री मेंडेलीव",
+        "हेनरी मोज़ले",
+        "जॉन न्यूलैंड्स",
+        "डॉबेराइनर"
+      ],
+      "correctIndex": 1,
+      "trick": "Mendeleev = Atomic Mass par; Henry Moseley (1913) = Modern Periodic Table (Atomic Number par)."
+    },
+    {
+      "id": "gs_sci_049",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which element has the highest electronegativity in the Periodic Table?",
+      "questionHi": "आवर्त सारणी में किस तत्व की विद्युत ऋणात्मकता (Electronegativity) सबसे अधिक होती है?",
+      "optionsEn": [
+        "Oxygen",
+        "Chlorine",
+        "Fluorine",
+        "Nitrogen"
+      ],
+      "optionsHi": [
+        "ऑक्सीजन",
+        "क्लोरीन",
+        "फ्लोरीन (F)",
+        "नाइट्रोजन"
+      ],
+      "correctIndex": 2,
+      "trick": "Highest electronegativity = Fluorine (F); Highest electron affinity = Chlorine (Cl)."
+    },
+    {
+      "id": "gs_sci_050",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which metal is stored in kerosene oil because it reacts violently with air and water?",
+      "questionHi": "कौन-सी धातु हवा और पानी से तीव्र अभिक्रिया के कारण मिट्टी के तेल (Kerosene) में रखी जाती है?",
+      "optionsEn": [
+        "Magnesium",
+        "Sodium (and Potassium)",
+        "Calcium",
+        "Aluminium"
+      ],
+      "optionsHi": [
+        "मैग्नीशियम",
+        "सोडियम (और पोटैशियम)",
+        "कैल्शियम",
+        "एल्युमीनियम"
+      ],
+      "correctIndex": 1,
+      "trick": "Sodium (Na) & Potassium (K) = Kerosene me; White Phosphorus = Pani me rakha jata hai."
+    },
+    {
+      "id": "gs_sci_051",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is responsible for the greenhouse effect and global warming the most among human emissions?",
+      "questionHi": "मानव उत्सर्जन में ग्रीनहाउस प्रभाव और ग्लोबल वार्मिंग के लिए मुख्य रूप से कौन-सी गैस जिम्मेदार है?",
+      "optionsEn": [
+        "Oxygen",
+        "Carbon Dioxide (CO₂)",
+        "Nitrogen",
+        "Argon"
+      ],
+      "optionsHi": [
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "नाइट्रोजन",
+        "आर्गन"
+      ],
+      "correctIndex": 1,
+      "trick": "Main GHGs: CO₂, CH₄, N₂O, CFCs, Water vapour. Ozone layer depletion -> CFCs (Chlorofluorocarbons)."
+    },
+    {
+      "id": "gs_sci_052",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Bauxite is the chief ore of which metal?",
+      "questionHi": "बॉक्साइट (Bauxite) किस धातु का प्रमुख अयस्क (Ore) है?",
+      "optionsEn": [
+        "Iron",
+        "Aluminium",
+        "Copper",
+        "Mercury"
+      ],
+      "optionsHi": [
+        "लोहा",
+        "एल्युमीनियम",
+        "तांबा",
+        "पारा"
+      ],
+      "correctIndex": 1,
+      "trick": "Bauxite = Aluminium; Haematite/Magnetite = Iron; Cinnabar = Mercury; Galena = Lead."
+    },
+    {
+      "id": "gs_sci_053",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of 'Quick Lime'?",
+      "questionHi": "'बिना बुझा चूना' (Quick Lime) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Calcium Carbonate",
+        "Calcium Oxide (CaO)",
+        "Calcium Hydroxide",
+        "Calcium Chloride"
+      ],
+      "optionsHi": [
+        "कैल्शियम कार्बोनेट",
+        "कैल्शियम ऑक्साइड (CaO)",
+        "कैल्शियम हाइड्रॉक्साइड",
+        "कैल्शियम क्लोराइड"
+      ],
+      "correctIndex": 1,
+      "trick": "Quick Lime = CaO; Slaked Lime (bujha chuna) = Ca(OH)₂; Limestone/Marble/Chalk = CaCO₃."
+    },
+    {
+      "id": "gs_sci_054",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which element is the lightest of all elements and has no neutron in its common isotope (Protium)?",
+      "questionHi": "सबसे हल्का तत्व कौन-सा है जिसके सामान्य समस्थानिक (प्रोटियम) में कोई न्यूट्रॉन नहीं होता?",
+      "optionsEn": [
+        "Helium",
+        "Hydrogen",
+        "Lithium",
+        "Carbon"
+      ],
+      "optionsHi": [
+        "हीलियम",
+        "हाइड्रोजन",
+        "लिथियम",
+        "कार्बन"
+      ],
+      "correctIndex": 1,
+      "trick": "Hydrogen (¹H₁) = 1 proton, 1 electron, 0 neutrons. Isotopes: Protium, Deuterium (D), Tritium (T, radioactive)."
+    },
+    {
+      "id": "gs_sci_055",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which noble gas is the MOST abundant in Earth's atmosphere?",
+      "questionHi": "पृथ्वी के वायुमंडल में कौन-सी अक्रिय गैस (Noble Gas) सबसे अधिक मात्रा में पाई जाती है?",
+      "optionsEn": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Radon"
+      ],
+      "optionsHi": [
+        "हीलियम",
+        "नियॉन",
+        "आर्गन (0.93%)",
+        "रेडॉन"
+      ],
+      "correctIndex": 2,
+      "trick": "Atmosphere: N₂ (78%), O₂ (21%), Argon (0.93%), CO₂ (0.04%). Radon sirf radioactive hai, hawa me nahi hoti."
+    },
+    {
+      "id": "gs_sci_056",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Permanent hardness of water is caused by the presence of:",
+      "questionHi": "जल की स्थायी कठोरता (Permanent Hardness) किसकी उपस्थिति के कारण होती है?",
+      "optionsEn": [
+        "Bicarbonates of Ca & Mg",
+        "Chlorides and Sulphates of Calcium and Magnesium",
+        "Sodium Chloride",
+        "Potassium Nitrate"
+      ],
+      "optionsHi": [
+        "Ca और Mg के बाइकार्बोनेट",
+        "कैल्शियम और मैग्नीशियम के क्लोराइड व सल्फेट",
+        "सोडियम क्लोराइड",
+        "पोटैशियम नाइट्रेट"
+      ],
+      "correctIndex": 1,
+      "trick": "Temporary hardness = Bicarbonates (boiling se hat jati hai); Permanent hardness = Chlorides & Sulphates (Washing Soda se hatti hai)."
+    },
+    {
+      "id": "gs_sci_057",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which chemical is used for artificial rain (Cloud Seeding)?",
+      "questionHi": "कृत्रिम वर्षा (Cloud Seeding) के लिए किस रसायन का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Silver Nitrate",
+        "Silver Iodide (AgI)",
+        "Silver Bromide",
+        "Potassium Permanganate"
+      ],
+      "optionsHi": [
+        "सिल्वर नाइट्रेट",
+        "सिल्वर आयोडाइड (AgI)",
+        "सिल्वर ब्रोमाइड",
+        "पोटैशियम परमैंगनेट"
+      ],
+      "correctIndex": 1,
+      "trick": "AgI = Artificial Rain; AgNO₃ = Voter's ink; AgBr = Black & White photography!"
+    },
+    {
+      "id": "gs_sci_058",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Stainless Steel is an alloy of Iron, Carbon, Chromium, and:",
+      "questionHi": "स्टेनलेस स्टील लोहा, कार्बन, क्रोमियम और किस धातु की मिश्रधातु है?",
+      "optionsEn": [
+        "Zinc",
+        "Nickel",
+        "Tin",
+        "Lead"
+      ],
+      "optionsHi": [
+        "जस्ता",
+        "निकल (Nickel)",
+        "टिन",
+        "सीसा"
+      ],
+      "correctIndex": 1,
+      "trick": "Stainless Steel = Fe + Cr + Ni + C (Chromium ise rust-free banata hai)."
+    },
+    {
+      "id": "gs_sci_059",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is used for artificial ripening of green fruits?",
+      "questionHi": "कच्चे फलों को कृत्रिम रूप से पकाने के लिए किस गैस का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Methane",
+        "Ethylene (and Acetylene)",
+        "Nitrogen",
+        "Carbon Monoxide"
+      ],
+      "optionsHi": [
+        "मीथेन",
+        "एथिलीन (और एसिटिलीन)",
+        "नाइट्रोजन",
+        "कार्बन मोनोऑक्साइड"
+      ],
+      "correctIndex": 1,
+      "trick": "Ethylene (natural plant hormone) & Acetylene (from Calcium Carbide) fruit ripening me use hoti hain."
+    },
+    {
+      "id": "gs_sci_060",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Table Salt?",
+      "questionHi": "साधारण नमक (Table Salt) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Sodium Hydroxide",
+        "Sodium Chloride (NaCl)",
+        "Potassium Chloride",
+        "Calcium Chloride"
+      ],
+      "optionsHi": [
+        "सोडियम हाइड्रॉक्साइड",
+        "सोडियम क्लोराइड (NaCl)",
+        "पोटैशियम क्लोराइड",
+        "कैल्शियम क्लोराइड"
+      ],
+      "correctIndex": 1,
+      "trick": "NaCl = Common Salt; NaOH = Caustic Soda."
+    },
+    {
+      "id": "gs_sci_061",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which non-metal is a good conductor of electricity?",
+      "questionHi": "कौन-सी अधातु (Non-metal) विद्युत की सुचालक होती है?",
+      "optionsEn": [
+        "Sulphur",
+        "Graphite",
+        "Phosphorus",
+        "Diamond"
+      ],
+      "optionsHi": [
+        "सल्फर",
+        "ग्रेफाइट",
+        "फॉस्फोरस",
+        "हीरा"
+      ],
+      "correctIndex": 1,
+      "trick": "Graphite (free electrons hone ki wajah se electricity conduct karta hai, pencil lead me use hota hai)."
+    },
+    {
+      "id": "gs_sci_062",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is known as the 'King of Chemicals' (used in lead-acid car batteries)?",
+      "questionHi": "किस अम्ल को 'रसायनों का राजा' कहा जाता है (और कार बैटरी में उपयोग होता है)?",
+      "optionsEn": [
+        "Hydrochloric acid",
+        "Sulphuric acid (H₂SO₄)",
+        "Nitric acid",
+        "Phosphoric acid"
+      ],
+      "optionsHi": [
+        "हाइड्रोक्लोरिक अम्ल",
+        "सल्फ्यूरिक अम्ल (H₂SO₄)",
+        "नाइट्रिक अम्ल",
+        "फॉस्फोरिक अम्ल"
+      ],
+      "correctIndex": 1,
+      "trick": "H₂SO₄ = King of Chemicals / Oil of Vitriol — Car batteries me use hota hai."
+    },
+    {
+      "id": "gs_sci_063",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Who discovered the Neutron in 1932?",
+      "questionHi": "1932 में न्यूट्रॉन की खोज किसने की थी?",
+      "optionsEn": [
+        "J.J. Thomson",
+        "James Chadwick",
+        "Ernest Rutherford",
+        "E. Goldstein"
+      ],
+      "optionsHi": [
+        "जे.जे. थॉमसन",
+        "जेम्स चैडविक",
+        "अर्नेस्ट रदरफोर्ड",
+        "ई. गोल्डस्टीन"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'ईंट पर नाच': Electron = Thomson, Proton = Goldstein/Rutherford, Neutron = Chadwick!"
+    },
+    {
+      "id": "gs_sci_064",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas turns lime water milky?",
+      "questionHi": "कौन-सी गैस चूने के पानी को दूधिया कर देती है?",
+      "optionsEn": [
+        "Oxygen",
+        "Carbon Dioxide (CO₂)",
+        "Hydrogen",
+        "Nitrogen"
+      ],
+      "optionsHi": [
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "हाइड्रोजन",
+        "नाइट्रोजन"
+      ],
+      "correctIndex": 1,
+      "trick": "Ca(OH)₂ + CO₂ -> CaCO₃ (white insoluble precipitate = milky)."
+    },
+    {
+      "id": "gs_sci_065",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the primary component of glass?",
+      "questionHi": "कांच (Glass) का मुख्य घटक क्या होता है?",
+      "optionsEn": [
+        "Silica (SiO₂)",
+        "Alumina",
+        "Gypsum",
+        "Graphite"
+      ],
+      "optionsHi": [
+        "सिलिका (SiO₂)",
+        "एल्यूमिना",
+        "जिप्सम",
+        "ग्रेफाइट"
+      ],
+      "correctIndex": 0,
+      "trick": "Glass = Supercooled liquid, main component Silica (Sand, SiO₂)."
+    },
+    {
+      "id": "gs_sci_066",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which isotope of Carbon is used in Radiocarbon Dating of fossils?",
+      "questionHi": "जीवाश्मों (Fossils) की आयु ज्ञात करने के लिए कार्बन के किस समस्थानिक का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Carbon-12",
+        "Carbon-13",
+        "Carbon-14",
+        "Carbon-16"
+      ],
+      "optionsHi": [
+        "कार्बन-12",
+        "कार्बन-13",
+        "कार्बन-14",
+        "कार्बन-16"
+      ],
+      "correctIndex": 2,
+      "trick": "Carbon-14 = Fossils ki age; Uranium-238 = Rocks/Earth ki age; Cobalt-60 = Cancer treatment; Iodine-131 = Thyroid."
+    },
+    {
+      "id": "gs_sci_067",
       "ruleId": 0,
       "topic": "Biology",
-      "questionEn": "Which organelle is called the 'Powerhouse of the Cell'?",
+      "questionEn": "Which cell organelle is known as the 'Powerhouse of the Cell'?",
       "questionHi": "किस कोशिकांग को 'कोशिका का पावरहाउस' कहा जाता है?",
       "optionsEn": [
         "Ribosome",
@@ -84,85 +1407,547 @@
         "राइबोसोम",
         "माइटोकॉन्ड्रिया",
         "लाइसोसोम",
-        "गॉल्जी बॉडी"
+        "गॉल्जी काय"
       ],
       "correctIndex": 1,
-      "trick": "Mitochondria = Powerhouse (ATP); Lysosome = Suicidal Bag; Ribosome = Protein Factory."
+      "trick": "Mitochondria = Powerhouse (ATP); Ribosome = Protein factory; Lysosome = Suicidal bag; Chloroplast = Kitchen of plant cell."
     },
     {
-      "id": "gs_sci_005",
-      "ruleId": 0,
-      "topic": "Chemistry",
-      "questionEn": "What is the chemical formula of Washing Soda?",
-      "questionHi": "धोने के सोडे (Washing Soda) का रासायनिक सूत्र क्या है?",
-      "optionsEn": [
-        "NaHCO3",
-        "Na2CO3·10H2O",
-        "CaOCl2",
-        "CaSO4·2H2O"
-      ],
-      "optionsHi": [
-        "NaHCO3",
-        "Na2CO3·10H2O",
-        "CaOCl2",
-        "CaSO4·2H2O"
-      ],
-      "correctIndex": 1,
-      "trick": "Baking Soda = NaHCO3 (H = khane wala); Washing Soda = Na2CO3·10H2O."
-    },
-    {
-      "id": "gs_sci_006",
-      "ruleId": 0,
-      "topic": "Physics",
-      "questionEn": "Which mirror is used as a rear-view mirror in vehicles?",
-      "questionHi": "वाहनों में पीछे देखने (Rear-View) के लिए किस दर्पण का उपयोग होता है?",
-      "optionsEn": [
-        "Concave Mirror",
-        "Convex Mirror",
-        "Plane Mirror",
-        "Cylindrical Mirror"
-      ],
-      "optionsHi": [
-        "अवतल दर्पण",
-        "उत्तल दर्पण",
-        "समतल दर्पण",
-        "बेलनाकार दर्पण"
-      ],
-      "correctIndex": 1,
-      "trick": "Convex Mirror (wider field of view + erect image); Headlight/Dentist = Concave."
-    },
-    {
-      "id": "gs_sci_007",
+      "id": "gs_sci_068",
       "ruleId": 0,
       "topic": "Biology",
-      "questionEn": "Which blood group is known as the 'Universal Donor'?",
-      "questionHi": "किस रक्त समूह को 'सार्वभौमिक दाता' (Universal Donor) कहा जाता है?",
+      "questionEn": "Which vitamin deficiency causes Night Blindness (Nyctalopia)?",
+      "questionHi": "किस विटामिन की कमी से रतौंधी (Night Blindness) रोग होता है?",
       "optionsEn": [
-        "AB+",
-        "O-",
-        "A+",
-        "B-"
+        "Vitamin A (Retinol)",
+        "Vitamin B1",
+        "Vitamin C",
+        "Vitamin D"
       ],
       "optionsHi": [
-        "AB+",
-        "O-",
-        "A+",
-        "B-"
+        "विटामिन A (रेटिनॉल)",
+        "विटामिन B1",
+        "विटामिन C",
+        "विटामिन D"
       ],
-      "correctIndex": 1,
-      "trick": "Universal Donor = O- (no A/B/Rh antigens); Universal Recipient = AB+."
+      "correctIndex": 0,
+      "trick": "Vitamin A (Retinol) = Night Blindness & Xerophthalmia (carrot, papaya, liver)."
     },
     {
-      "id": "gs_sci_008",
+      "id": "gs_sci_069",
       "ruleId": 0,
-      "topic": "Chemistry",
-      "questionEn": "Which acid is found in human stomach gastric juice?",
-      "questionHi": "मानव आमाशय के जठर रस (Gastric Juice) में कौन-सा अम्ल पाया जाता है?",
+      "topic": "Biology",
+      "questionEn": "Which vitamin is essential for Blood Clotting?",
+      "questionHi": "रक्त का थक्का (Blood Clotting) जमाने के लिए कौन-सा विटामिन आवश्यक है?",
       "optionsEn": [
-        "Sulphuric Acid",
-        "Hydrochloric Acid (HCl)",
-        "Nitric Acid",
-        "Acetic Acid"
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin K (Phylloquinone)"
+      ],
+      "optionsHi": [
+        "विटामिन C",
+        "विटामिन D",
+        "विटामिन E",
+        "विटामिन K (फाइलोक्विनोन)"
+      ],
+      "correctIndex": 3,
+      "trick": "Vitamin K + Calcium ions + Platelets + Fibrinogen protein = Blood clotting."
+    },
+    {
+      "id": "gs_sci_070",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vitamin contains the metal Cobalt?",
+      "questionHi": "किस विटामिन में कोबाल्ट (Cobalt) धातु पाई जाती है?",
+      "optionsEn": [
+        "Vitamin B1",
+        "Vitamin B6",
+        "Vitamin B12 (Cyanocobalamin)",
+        "Vitamin C"
+      ],
+      "optionsHi": [
+        "विटामिन B1",
+        "विटामिन B6",
+        "विटामिन B12 (सायनोकोबालामिन)",
+        "विटामिन C"
+      ],
+      "correctIndex": 2,
+      "trick": "Naam me hi 'Cobal' hai -> Vitamin B12 = Cyanocobalamin (deficiency: Pernicious Anaemia)."
+    },
+    {
+      "id": "gs_sci_071",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vitamins are Water-Soluble?",
+      "questionHi": "कौन-से विटामिन जल में घुलनशील (Water-Soluble) होते हैं?",
+      "optionsEn": [
+        "Vitamins A and D",
+        "Vitamins B-complex and C",
+        "Vitamins E and K",
+        "Vitamins A, D, E, K"
+      ],
+      "optionsHi": [
+        "विटामिन A और D",
+        "विटामिन B-कॉम्प्लेक्स और C",
+        "विटामिन E और K",
+        "विटामिन A, D, E, K"
+      ],
+      "correctIndex": 1,
+      "trick": "Water-soluble = B & C; Fat-soluble = K, E, D, A (Trick: 'KEEDA')."
+    },
+    {
+      "id": "gs_sci_072",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Scurvy (bleeding gums) is caused by the deficiency of:",
+      "questionHi": "स्कर्वी (मसूड़ों से खून आना) किसकी कमी से होता है?",
+      "optionsEn": [
+        "Vitamin A",
+        "Vitamin B1",
+        "Vitamin C (Ascorbic Acid)",
+        "Vitamin D"
+      ],
+      "optionsHi": [
+        "विटामिन A",
+        "विटामिन B1",
+        "विटामिन C (एस्कॉर्बिक अम्ल)",
+        "विटामिन D"
+      ],
+      "correctIndex": 2,
+      "trick": "Vitamin C (Ascorbic Acid) = Amla & Citrus fruits me sabse zyada, heat karne par destroy ho jata hai."
+    },
+    {
+      "id": "gs_sci_073",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Rickets in children is caused by the deficiency of:",
+      "questionHi": "बच्चों में रिकेट्स (सूखा रोग) किसकी कमी से होता है?",
+      "optionsEn": [
+        "Vitamin A",
+        "Vitamin B3",
+        "Vitamin D (Calciferol)",
+        "Vitamin K"
+      ],
+      "optionsHi": [
+        "विटामिन A",
+        "विटामिन B3",
+        "विटामिन D (कैल्सीफेरॉल)",
+        "विटामिन K"
+      ],
+      "correctIndex": 2,
+      "trick": "Vitamin D (Sunshine vitamin) — Children me Rickets, Adults me Osteomalacia."
+    },
+    {
+      "id": "gs_sci_074",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which blood group is known as the 'Universal Donor' and 'Universal Recipient' respectively?",
+      "questionHi": "कौन-सा रक्त समूह क्रमशः 'सर्वदाता' (Universal Donor) और 'सर्वग्राही' (Universal Recipient) कहलाता है?",
+      "optionsEn": [
+        "O-negative and AB-positive",
+        "AB-positive and O-negative",
+        "A-positive and B-positive",
+        "O-positive and AB-negative"
+      ],
+      "optionsHi": [
+        "O-नेगेटिव और AB-पॉज़िटिव",
+        "AB-पॉज़िटिव और O-नेगेटिव",
+        "A-पॉज़िटिव और B-पॉज़िटिव",
+        "O-पॉज़िटिव और AB-नेगेटिव"
+      ],
+      "correctIndex": 0,
+      "trick": "Universal Donor = O- (no antigen); Universal Recipient = AB+ (no antibody). Karl Landsteiner ne ABO खोजा."
+    },
+    {
+      "id": "gs_sci_075",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the largest gland in the human body?",
+      "questionHi": "मानव शरीर की सबसे बड़ी ग्रंथि (Largest Gland) कौन-सी है?",
+      "optionsEn": [
+        "Pancreas",
+        "Liver",
+        "Thyroid",
+        "Pituitary"
+      ],
+      "optionsHi": [
+        "अग्न्याशय",
+        "यकृत (Liver)",
+        "थायरॉइड",
+        "पीयूष ग्रंथि"
+      ],
+      "correctIndex": 1,
+      "trick": "Largest gland = Liver (Bile juice banata hai); Largest endocrine gland = Thyroid; Master gland = Pituitary."
+    },
+    {
+      "id": "gs_sci_076",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which organ stores Bile Juice produced by the Liver?",
+      "questionHi": "यकृत (Liver) द्वारा बनाया गया पित्त रस (Bile Juice) किस अंग में जमा होता है?",
+      "optionsEn": [
+        "Pancreas",
+        "Gallbladder",
+        "Stomach",
+        "Spleen"
+      ],
+      "optionsHi": [
+        "अग्न्याशय",
+        "पित्ताशय (Gallbladder)",
+        "आमाशय",
+        "प्लीहा"
+      ],
+      "correctIndex": 1,
+      "trick": "Liver bile banata hai, Gallbladder store karta hai (fat emulsification ke liye)."
+    },
+    {
+      "id": "gs_sci_077",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Insulin hormone is secreted by which cells of the Pancreas?",
+      "questionHi": "इंसुलिन हार्मोन अग्न्याशय (Pancreas) की किन कोशिकाओं द्वारा स्रावित होता है?",
+      "optionsEn": [
+        "Alpha cells",
+        "Beta cells of Islets of Langerhans",
+        "Delta cells",
+        "Acinar cells"
+      ],
+      "optionsHi": [
+        "अल्फा कोशिकाएं",
+        "लैंगरहैंस की द्वीपिकाओं की बीटा कोशिकाएं",
+        "डेल्टा कोशिकाएं",
+        "एसिनर कोशिकाएं"
+      ],
+      "correctIndex": 1,
+      "trick": "Beta cells -> Insulin (blood sugar kam karta hai); Deficiency -> Diabetes Mellitus."
+    },
+    {
+      "id": "gs_sci_078",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which gland is known as the 'Master Gland' of the human body?",
+      "questionHi": "मानव शरीर की किस ग्रंथि को 'मास्टर ग्रंथि' (Master Gland) कहा जाता है?",
+      "optionsEn": [
+        "Adrenal",
+        "Pituitary Gland",
+        "Thyroid",
+        "Pineal"
+      ],
+      "optionsHi": [
+        "एड्रिनल",
+        "पीयूष ग्रंथि (Pituitary)",
+        "थायरॉइड",
+        "पीनियल"
+      ],
+      "correctIndex": 1,
+      "trick": "Pituitary = Master Gland; Hypothalamus = Master of Master Gland (body temp & hunger control)."
+    },
+    {
+      "id": "gs_sci_079",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "How many bones are there in an adult human body?",
+      "questionHi": "एक वयस्क मानव शरीर में कुल कितनी हड्डियाँ होती हैं?",
+      "optionsEn": [
+        "200",
+        "206",
+        "212",
+        "300"
+      ],
+      "optionsHi": [
+        "200",
+        "206",
+        "212",
+        "300"
+      ],
+      "correctIndex": 1,
+      "trick": "Adult = 206 bones (Newborn baby ≈ 300). Longest bone = Femur (thigh); Smallest bone = Stapes (ear)."
+    },
+    {
+      "id": "gs_sci_080",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the normal lifespan of Red Blood Cells (RBCs) in humans?",
+      "questionHi": "मनुष्य में लाल रक्त कणिकाओं (RBC) का सामान्य जीवनकाल कितना होता है?",
+      "optionsEn": [
+        "7–10 days",
+        "30 days",
+        "120 days",
+        "365 days"
+      ],
+      "optionsHi": [
+        "7–10 दिन",
+        "30 दिन",
+        "120 दिन",
+        "365 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "RBC = 120 days (graveyard = Spleen); WBC = 2–4 days; Platelets = 7–10 days."
+    },
+    {
+      "id": "gs_sci_081",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which pigment gives red colour to human blood and carries oxygen?",
+      "questionHi": "कौन-सा वर्णक मानव रक्त को लाल रंग देता है और ऑक्सीजन का परिवहन करता है?",
+      "optionsEn": [
+        "Chlorophyll",
+        "Haemoglobin",
+        "Melanin",
+        "Bilirubin"
+      ],
+      "optionsHi": [
+        "क्लोरोफिल",
+        "हीमोग्लोबिन (Iron)",
+        "मेलेनिन",
+        "बिलीरुबिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Haemoglobin me Iron (Fe) hota hai; Chlorophyll me Magnesium (Mg) hota hai!"
+    },
+    {
+      "id": "gs_sci_082",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the normal blood pressure of a healthy human adult?",
+      "questionHi": "एक स्वस्थ वयस्क मनुष्य का सामान्य रक्तचाप (Blood Pressure) कितना होता है?",
+      "optionsEn": [
+        "100/60 mmHg",
+        "120/80 mmHg",
+        "140/90 mmHg",
+        "80/120 mmHg"
+      ],
+      "optionsHi": [
+        "100/60 mmHg",
+        "120/80 mmHg",
+        "140/90 mmHg",
+        "80/120 mmHg"
+      ],
+      "correctIndex": 1,
+      "trick": "120 (Systolic) / 80 (Diastolic) mmHg — Sphygmomanometer se mapte hain."
+    },
+    {
+      "id": "gs_sci_083",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "How many chambers does a human heart have?",
+      "questionHi": "मानव हृदय में कितने कक्ष (Chambers) होते हैं?",
+      "optionsEn": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "optionsHi": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "Mammals & Birds = 4 chambers; Fish = 2; Amphibians & most Reptiles = 3 (Crocodile exception: 4!)."
+    },
+    {
+      "id": "gs_sci_084",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the functional and structural unit of the Human Kidney?",
+      "questionHi": "मानव गुर्दे (Kidney) की संरचनात्मक और कार्यात्मक इकाई क्या है?",
+      "optionsEn": [
+        "Neuron",
+        "Nephron",
+        "Alveoli",
+        "Villi"
+      ],
+      "optionsHi": [
+        "न्यूरॉन",
+        "नेफ्रॉन (Nephron)",
+        "एल्वियोली",
+        "विलाई"
+      ],
+      "correctIndex": 1,
+      "trick": "Kidney = Nephron; Nervous system = Neuron; Lungs = Alveoli."
+    },
+    {
+      "id": "gs_sci_085",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which part of the human brain maintains body balance and posture?",
+      "questionHi": "मानव मस्तिष्क का कौन-सा भाग शरीर का संतुलन और मुद्रा बनाए रखता है?",
+      "optionsEn": [
+        "Cerebrum",
+        "Cerebellum",
+        "Medulla Oblongata",
+        "Thalamus"
+      ],
+      "optionsHi": [
+        "सेरिब्रम",
+        "सेरिबेलम (Cerebellum)",
+        "मेडुला ऑब्लोंगाटा",
+        "थैलेमस"
+      ],
+      "correctIndex": 1,
+      "trick": "Cerebrum = Intelligence/Memory (largest); Cerebellum = Balance/Posture; Medulla = Breathing & Heartbeat."
+    },
+    {
+      "id": "gs_sci_086",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Malaria is caused by which type of pathogen and transmitted by which mosquito?",
+      "questionHi": "मलेरिया किस रोगजनक के कारण होता है और किस मच्छर द्वारा फैलता है?",
+      "optionsEn": [
+        "Virus, Aedes aegypti",
+        "Protozoa (Plasmodium), Female Anopheles",
+        "Bacteria, Culex",
+        "Fungus, Female Anopheles"
+      ],
+      "optionsHi": [
+        "वायरस, एडीज़ एजिप्टी",
+        "प्रोटोजोआ (प्लाज्मोडियम), मादा एनोफिलीज़",
+        "बैक्टीरिया, क्यूलेक्स",
+        "कवक, मादा एनोफिलीज़"
+      ],
+      "correctIndex": 1,
+      "trick": "Malaria = Plasmodium (Protozoa) via Female Anopheles; Dengue/Chikungunya = Virus via Aedes aegypti."
+    },
+    {
+      "id": "gs_sci_087",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which disease is caused by the deficiency of Iodine?",
+      "questionHi": "आयोडीन की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Anaemia",
+        "Goitre",
+        "Beriberi",
+        "Pellagra"
+      ],
+      "optionsHi": [
+        "एनीमिया",
+        "घेंघा (Goitre)",
+        "बेरी-बेरी",
+        "पेलाग्रा"
+      ],
+      "correctIndex": 1,
+      "trick": "Iodine deficiency -> Thyroid gland swelling -> Goitre; Iron deficiency -> Anaemia."
+    },
+    {
+      "id": "gs_sci_088",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "BCG vaccine is given to protect against which disease?",
+      "questionHi": "बीसीजी (BCG) का टीका किस बीमारी से बचाव के लिए लगाया जाता है?",
+      "optionsEn": [
+        "Polio",
+        "Tuberculosis (TB)",
+        "Typhoid",
+        "Hepatitis B"
+      ],
+      "optionsHi": [
+        "पोलियो",
+        "क्षय रोग (TB)",
+        "टाइफाइड",
+        "हेपेटाइटिस B"
+      ],
+      "correctIndex": 1,
+      "trick": "BCG = Bacillus Calmette-Guérin (TB — Mycobacterium tuberculosis); Widal Test = Typhoid; ELISA Test = HIV/AIDS."
+    },
+    {
+      "id": "gs_sci_089",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who discovered Penicillin, the world's first antibiotic, in 1928?",
+      "questionHi": "1928 में दुनिया की पहली एंटीबायोटिक 'पेनिसिलिन' की खोज किसने की थी?",
+      "optionsEn": [
+        "Louis Pasteur",
+        "Alexander Fleming",
+        "Edward Jenner",
+        "Robert Koch"
+      ],
+      "optionsHi": [
+        "लुई पाश्चर",
+        "अलेक्जेंडर फ्लेमिंग",
+        "एडवर्ड जेनर",
+        "रॉबर्ट कोच"
+      ],
+      "correctIndex": 1,
+      "trick": "Alexander Fleming = Penicillin (from fungus Penicillium notatum); Edward Jenner = Smallpox vaccine."
+    },
+    {
+      "id": "gs_sci_090",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "How many pairs of chromosomes are present in a normal human cell?",
+      "questionHi": "एक सामान्य मानव कोशिका में गुणसूत्रों (Chromosomes) के कितने जोड़े होते हैं?",
+      "optionsEn": [
+        "22 pairs",
+        "23 pairs (46 total)",
+        "24 pairs",
+        "46 pairs"
+      ],
+      "optionsHi": [
+        "22 जोड़े",
+        "23 जोड़े (कुल 46)",
+        "24 जोड़े",
+        "46 जोड़े"
+      ],
+      "correctIndex": 1,
+      "trick": "23 pairs = 46 chromosomes (22 pairs Autosomes + 1 pair Sex chromosomes XX/XY)."
+    },
+    {
+      "id": "gs_sci_091",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which plant tissue transports Water and Minerals from roots to leaves?",
+      "questionHi": "कौन-सा पादप ऊतक जड़ों से पत्तियों तक जल और खनिज का परिवहन करता है?",
+      "optionsEn": [
+        "Phloem",
+        "Xylem",
+        "Cambium",
+        "Parenchyma"
+      ],
+      "optionsHi": [
+        "फ्लोएम",
+        "ज़ाइलम (Xylem)",
+        "कैम्बियम",
+        "पैरेन्काइमा"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 'Jal' = Xylem (Water); 'Phal/Food' = Phloem (Food transport)."
+    },
+    {
+      "id": "gs_sci_092",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "During Photosynthesis, plants release Oxygen gas derived from:",
+      "questionHi": "प्रकाश संश्लेषण के दौरान पौधे ऑक्सीजन गैस किससे उत्पन्न करते हैं?",
+      "optionsEn": [
+        "Carbon Dioxide",
+        "Water (Photolysis of H₂O)",
+        "Glucose",
+        "Chlorophyll"
+      ],
+      "optionsHi": [
+        "कार्बन डाइऑक्साइड",
+        "जल (H₂O के प्रकाश-अपघटन से)",
+        "ग्लूकोज़",
+        "क्लोरोफिल"
+      ],
+      "correctIndex": 1,
+      "trick": "Important SSC PYQ: Released O₂ comes from Water (H₂O), NOT CO₂!"
+    },
+    {
+      "id": "gs_sci_093",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which acid is present in human gastric juice (stomach) to kill bacteria and activate pepsin?",
+      "questionHi": "बैक्टीरिया को मारने और पेप्सिन को सक्रिय करने के लिए मानव आमाशय (पेट) में कौन-सा अम्ल होता है?",
+      "optionsEn": [
+        "Sulphuric acid",
+        "Hydrochloric acid (HCl)",
+        "Nitric acid",
+        "Acetic acid"
       ],
       "optionsHi": [
         "सल्फ्यूरिक अम्ल",
@@ -171,49 +1956,154 @@
         "एसिटिक अम्ल"
       ],
       "correctIndex": 1,
-      "trick": "HCl (pH ~1.5–2.0) bacteria maarta hai aur pepsin activate karta hai."
+      "trick": "Stomach me HCl (pH ~1.5–2) hota hai; Saliva me Amylase (Ptyalin) starch ko todta hai."
     },
     {
-      "id": "gs_sci_009",
-      "ruleId": 0,
-      "topic": "Physics",
-      "questionEn": "Sound waves CANNOT travel through:",
-      "questionHi": "ध्वनि तरंगें (Sound Waves) किसमें से होकर नहीं गुजर सकतीं?",
-      "optionsEn": [
-        "Solids",
-        "Liquids",
-        "Gases",
-        "Vacuum"
-      ],
-      "optionsHi": [
-        "ठोस",
-        "द्रव",
-        "गैस",
-        "निर्वात (Vacuum)"
-      ],
-      "correctIndex": 3,
-      "trick": "Sound mechanical longitudinal wave hai — fastest in solids, zero in vacuum."
-    },
-    {
-      "id": "gs_sci_010",
+      "id": "gs_sci_094",
       "ruleId": 0,
       "topic": "Biology",
-      "questionEn": "Deficiency of Vitamin D in children causes:",
-      "questionHi": "बच्चों में विटामिन D की कमी से कौन-सा रोग होता है?",
+      "questionEn": "Where does the maximum absorption of digested food take place in the human body?",
+      "questionHi": "मानव शरीर में पचे हुए भोजन का सर्वाधिक अवशोषण कहाँ होता है?",
       "optionsEn": [
-        "Scurvy",
-        "Rickets",
-        "Beriberi",
-        "Night Blindness"
+        "Stomach",
+        "Small Intestine (Villi)",
+        "Large Intestine",
+        "Oesophagus"
       ],
       "optionsHi": [
-        "स्कर्वी",
-        "रिकेट्स",
-        "बेरीबेरी",
-        "रतौंधी"
+        "आमाशय",
+        "छोटी आंत (Small Intestine)",
+        "बड़ी आंत",
+        "ग्रासनली"
       ],
       "correctIndex": 1,
-      "trick": "A=Night Blindness, B1=Beriberi, C=Scurvy, D=Rickets."
+      "trick": "Small Intestine (Villi) = Complete digestion & maximum absorption; Large Intestine = Water absorption."
+    },
+    {
+      "id": "gs_sci_095",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which metal is present at the centre of the Chlorophyll molecule?",
+      "questionHi": "क्लोरोफिल अणु के केंद्र में कौन-सी धातु पाई जाती है?",
+      "optionsEn": [
+        "Iron",
+        "Magnesium (Mg)",
+        "Calcium",
+        "Zinc"
+      ],
+      "optionsHi": [
+        "लोहा",
+        "मैग्नीशियम (Mg)",
+        "कैल्शियम",
+        "जस्ता"
+      ],
+      "correctIndex": 1,
+      "trick": "Chlorophyll = Magnesium (Mg); Haemoglobin = Iron (Fe); Vitamin B12 = Cobalt (Co); Insulin = Zinc (Zn)."
+    },
+    {
+      "id": "gs_sci_096",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which hormone is known as the 'Fight or Flight' (Emergency) hormone?",
+      "questionHi": "किस हार्मोन को 'लड़ो या उड़ो' (आपातकालीन) हार्मोन कहा जाता है?",
+      "optionsEn": [
+        "Thyroxine",
+        "Adrenaline",
+        "Insulin",
+        "Estrogen"
+      ],
+      "optionsHi": [
+        "थायरॉक्सिन",
+        "एड्रेनालिन (Adrenaline)",
+        "इंसुलिन",
+        "एस्ट्रोजन"
+      ],
+      "correctIndex": 1,
+      "trick": "Adrenaline (Epinephrine) — Adrenal glands (kidney ke upar) se nikalta hai."
+    },
+    {
+      "id": "gs_sci_097",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which tissue connects Muscle to Bone?",
+      "questionHi": "कौन-सा ऊतक मांसपेशी (Muscle) को हड्डी (Bone) से जोड़ता है?",
+      "optionsEn": [
+        "Ligament",
+        "Tendon",
+        "Cartilage",
+        "Areolar tissue"
+      ],
+      "optionsHi": [
+        "लिगामेंट",
+        "टेंडन (Tendon)",
+        "उपास्थि (Cartilage)",
+        "एरियोलर ऊतक"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'MTB' & 'BLB': Muscle to Bone = Tendon; Bone to Bone = Ligament!"
+    },
+    {
+      "id": "gs_sci_098",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who is known as the 'Father of Genetics' for his experiments on pea plants?",
+      "questionHi": "मटर के पौधों पर प्रयोग के लिए 'आनुवंशिकी का जनक' (Father of Genetics) किसे कहा जाता है?",
+      "optionsEn": [
+        "Charles Darwin",
+        "Gregor Johann Mendel",
+        "Watson and Crick",
+        "Carl Linnaeus"
+      ],
+      "optionsHi": [
+        "चार्ल्स डार्विन",
+        "ग्रेगर जॉन मेंडल",
+        "वॉटसन और क्रिक",
+        "कार्ल लीनियस"
+      ],
+      "correctIndex": 1,
+      "trick": "Mendel = Genetics; Darwin = Evolution; Linnaeus = Taxonomy (Binomial Nomenclature); Watson & Crick = DNA double helix."
+    },
+    {
+      "id": "gs_sci_099",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which hardest substance in the human body covers the crown of teeth?",
+      "questionHi": "मानव शरीर का सबसे कठोर पदार्थ कौन-सा है जो दांतों की ऊपरी परत बनाता है?",
+      "optionsEn": [
+        "Femur bone",
+        "Tooth Enamel",
+        "Dentine",
+        "Cartilage"
+      ],
+      "optionsHi": [
+        "फीमर हड्डी",
+        "दांत का इनेमल (Tooth Enamel)",
+        "डेंटाइन",
+        "उपास्थि"
+      ],
+      "correctIndex": 1,
+      "trick": "Tooth Enamel (Calcium Phosphate / Hydroxyapatite) human body ka sabse hard substance hai."
+    },
+    {
+      "id": "gs_sci_100",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which scientist coined the term 'Cell' after observing cork slices under a microscope in 1665?",
+      "questionHi": "1665 में माइक्रोस्कोप से कॉर्क देखकर 'कोशिका' (Cell) शब्द किस वैज्ञानिक ने दिया था?",
+      "optionsEn": [
+        "Anton van Leeuwenhoek",
+        "Robert Hooke",
+        "Robert Brown",
+        "Schleiden"
+      ],
+      "optionsHi": [
+        "एंटनी वॉन ल्यूवेनहॉक",
+        "रॉबर्ट हुक",
+        "रॉबर्ट ब्राउन",
+        "श्लाइडेन"
+      ],
+      "correctIndex": 1,
+      "trick": "Robert Hooke (1665) = Dead cell; Leeuwenhoek (1674) = First living cell; Robert Brown = Nucleus."
     }
   ]
 }

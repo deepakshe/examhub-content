@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -85,6 +85,55 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack4.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 exam-repeated SSC & Banking words from Resilient to Impetuous with memorable Hinglish tricks."
+        },
+        {
+          "id": "vocab_pack_5",
+          "packNumber": 5,
+          "title": "Pack 5: Abstain to Judicious (15 New Words + Desi Tricks)",
+          "durationSec": 170.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack5.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 SSC & Banking vocab words from Abstain to Judicious with instant Hinglish desi tricks."
+        }
+      ]
+    },
+    {
+      "id": "series_gs_audio",
+      "title": "GS Master Audio",
+      "subtitle": "Polity, Modern History & General Science Rapid Revision",
+      "category": "GS",
+      "accentHex": "#DC2626",
+      "episodes": [
+        {
+          "id": "gs_polity_pack_1",
+          "packNumber": 1,
+          "title": "Pack 1: Indian Polity (12 Schedules, 5 Writs & Key Amendments)",
+          "durationSec": 202.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_polity_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "TEARS OF OLD PM trick, 12 Schedules, 5 SC/HC Writs, and 42nd/44th/61st/86th/101st/103rd/106th Amendments."
+        },
+        {
+          "id": "gs_history_pack_1",
+          "packNumber": 2,
+          "title": "Pack 2: Modern History Timeline (1857 Revolt to 1947 Freedom)",
+          "durationSec": 204.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_history_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "1857 leaders, key INC sessions, Partition of Bengal, Gandhian movements, Dandi March, Quit India & Independence."
+        },
+        {
+          "id": "gs_science_pack_1",
+          "packNumber": 3,
+          "title": "Pack 3: General Science (All Vitamins, Chemical Formulas & SI Units)",
+          "durationSec": 170.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_science_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Vitamins A-K & deficiency diseases, Washing/Baking Soda/POP/Aqua Regia formulas, and Physics SI Units."
         }
       ]
     },
@@ -114,6 +163,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack2.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 most repeated SSC CGL, CHSL & Banking idioms with Hindi meanings and quick recall cues."
+        },
+        {
+          "id": "idioms_pack_3",
+          "packNumber": 3,
+          "title": "Pack 3: Blessing in Disguise to Once in a Blue Moon (15 Idioms)",
+          "durationSec": 107.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 repeated SSC CGL/CHSL & Banking idioms with Hindi meaning and quick recall."
         }
       ]
     },
@@ -163,6 +222,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack4.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "High-yield Indian Geography & Static GK: rivers, dams, lakes, Ramsar wetlands, and UNESCO temples."
+        },
+        {
+          "id": "gk_pack_5",
+          "packNumber": 5,
+          "title": "Pack 5: International HQs, Famous Books & Important National Days",
+          "durationSec": 140.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_pack5.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Geneva/Vienna/Paris/NYC HQ tricks, 10 most repeated Books & Authors, and 8 guaranteed National Days."
         }
       ]
     },

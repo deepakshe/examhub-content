@@ -2,218 +2,2108 @@
   "id": "gs_polity_articles",
   "section": "gs",
   "subject": "Polity (GS)",
-  "title": "Constitutional Articles & Amendments",
-  "subtitle": "Fundamental Rights, DPSP, President, Parliament & Commissions",
+  "title": "Indian Polity: Constitution, Articles & Amendments (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
   "questions": [
     {
       "id": "gs_pol_001",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Which Article of the Indian Constitution abolishes Untouchability?",
-      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता (छुआछूत) का अंत करता है?",
+      "topic": "Framing",
+      "questionEn": "Who was the permanent Chairman (President) of the Constituent Assembly of India?",
+      "questionHi": "भारत की संविधान सभा के स्थायी अध्यक्ष कौन थे?",
       "optionsEn": [
-        "Article 14",
-        "Article 17",
-        "Article 19",
-        "Article 21"
+        "Dr. B.R. Ambedkar",
+        "Dr. Rajendra Prasad",
+        "Dr. Sachchidananda Sinha",
+        "Jawaharlal Nehru"
       ],
       "optionsHi": [
-        "अनुच्छेद 14",
-        "अनुच्छेद 17",
-        "अनुच्छेद 19",
-        "अनुच्छेद 21"
+        "डॉ. बी.आर. अंबेडकर",
+        "डॉ. राजेंद्र प्रसाद",
+        "डॉ. सच्चिदानंद सिन्हा",
+        "जवाहरलाल नेहरू"
       ],
       "correctIndex": 1,
-      "trick": "Article 17 = Abolition of Untouchability (Absolute Fundamental Right)."
+      "trick": "9 Dec 1946 ko Sachchidananda Sinha temporary president bane, 11 Dec 1946 ko Dr. Rajendra Prasad permanent President bane."
     },
     {
       "id": "gs_pol_002",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Which Article did Dr. B.R. Ambedkar call the 'Heart and Soul of the Constitution'?",
-      "questionHi": "डॉ. बी.आर. आंबेडकर ने किस अनुच्छेद को 'संविधान का हृदय और आत्मा' कहा था?",
+      "topic": "Framing",
+      "questionEn": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+      "questionHi": "भारतीय संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
       "optionsEn": [
-        "Article 19",
-        "Article 21A",
-        "Article 32",
-        "Article 44"
+        "Dr. B.R. Ambedkar",
+        "B.N. Rau",
+        "Sardar Vallabhbhai Patel",
+        "K.M. Munshi"
       ],
       "optionsHi": [
-        "अनुच्छेद 19",
-        "अनुच्छेद 21A",
-        "अनुच्छेद 32",
-        "अनुच्छेद 44"
+        "डॉ. बी.आर. अंबेडकर",
+        "बी.एन. राव",
+        "सरदार वल्लभभाई पटेल",
+        "के.एम. मुंशी"
       ],
-      "correctIndex": 2,
-      "trick": "Article 32 = Right to Constitutional Remedies (Supreme Court 5 Writs)."
+      "correctIndex": 0,
+      "trick": "Drafting Committee (29 Aug 1947) me 7 members the; chairman Dr. B.R. Ambedkar the."
     },
     {
       "id": "gs_pol_003",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Uniform Civil Code (UCC) is mentioned under which Article?",
-      "questionHi": "समान नागरिक संहिता (UCC) का उल्लेख किस अनुच्छेद में है?",
+      "topic": "Framing",
+      "questionEn": "Who served as the Constitutional Advisor to the Constituent Assembly?",
+      "questionHi": "संविधान सभा के संवैधानिक सलाहकार (Constitutional Advisor) कौन थे?",
       "optionsEn": [
-        "Article 40",
-        "Article 44",
-        "Article 48",
-        "Article 51"
+        "Alladi Krishnaswami Ayyar",
+        "Sir B.N. Rau",
+        "Dr. Rajendra Prasad",
+        "H.C. Mookerjee"
       ],
       "optionsHi": [
-        "अनुच्छेद 40",
-        "अनुच्छेद 44",
-        "अनुच्छेद 48",
-        "अनुच्छेद 51"
+        "अल्लादि कृष्णस्वामी अय्यर",
+        "सर बी.एन. राव",
+        "डॉ. राजेंद्र प्रसाद",
+        "एच.सी. मुखर्जी"
       ],
       "correctIndex": 1,
-      "trick": "Trick: 4 aur 4 dono equal digits -> Uniform (Equal) Civil Code!"
+      "trick": "Sir B.N. Rau (Benegal Narsing Rau) Constitutional Advisor the — baad me ICJ (Hague) ke pehle Indian judge bane."
     },
     {
       "id": "gs_pol_004",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Fundamental Duties (Article 51A) were added by which Amendment?",
-      "questionHi": "मौलिक कर्तव्य (अनुच्छेद 51A) किस संविधान संशोधन द्वारा जोड़े गए थे?",
+      "topic": "Framing",
+      "questionEn": "On which date was the Indian Constitution adopted by the Constituent Assembly?",
+      "questionHi": "संविधान सभा द्वारा भारतीय संविधान को किस तिथि को अपनाया (Adopt) गया था?",
       "optionsEn": [
-        "42nd Amendment (1976)",
-        "44th Amendment (1978)",
-        "61st Amendment (1988)",
-        "86th Amendment (2002)"
+        "15 August 1947",
+        "26 November 1949",
+        "26 January 1950",
+        "24 January 1950"
       ],
       "optionsHi": [
-        "42वाँ संशोधन (1976)",
-        "44वाँ संशोधन (1978)",
-        "61वाँ संशोधन (1988)",
-        "86वाँ संशोधन (2002)"
+        "15 अगस्त 1947",
+        "26 नवंबर 1949",
+        "26 जनवरी 1950",
+        "24 जनवरी 1950"
       ],
-      "correctIndex": 0,
-      "trick": "42nd Amendment (Mini Constitution) — Swaran Singh Committee."
+      "correctIndex": 1,
+      "trick": "26 Nov 1949 = Adoption (Constitution Day); 26 Jan 1950 = Enforcement (Republic Day)."
     },
     {
       "id": "gs_pol_005",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Which Article defines a Money Bill in the Indian Parliament?",
-      "questionHi": "भारतीय संसद में 'धन विधेयक' (Money Bill) की परिभाषा किस अनुच्छेद में है?",
+      "topic": "Framing",
+      "questionEn": "How much time did the Constituent Assembly take to frame the Indian Constitution?",
+      "questionHi": "संविधान सभा को भारतीय संविधान बनाने में कुल कितना समय लगा था?",
+      "optionsEn": [
+        "2 years, 11 months, 18 days",
+        "2 years, 10 months, 18 days",
+        "3 years, 1 month, 11 days",
+        "2 years, 11 months, 8 days"
+      ],
+      "optionsHi": [
+        "2 वर्ष, 11 माह, 18 दिन",
+        "2 वर्ष, 10 माह, 18 दिन",
+        "3 वर्ष, 1 माह, 11 दिन",
+        "2 वर्ष, 11 माह, 8 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Exact figure: 2 years, 11 months, 18 days (total 11 sessions)."
+    },
+    {
+      "id": "gs_pol_006",
+      "ruleId": 0,
+      "topic": "Framing",
+      "questionEn": "Who moved the 'Objectives Resolution' in the Constituent Assembly on 13 December 1946?",
+      "questionHi": "13 दिसंबर 1946 को संविधान सभा में 'उद्देश्य प्रस्ताव' (Objectives Resolution) किसने पेश किया था?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Dr. B.R. Ambedkar",
+        "Sardar Patel"
+      ],
+      "optionsHi": [
+        "महात्मा गांधी",
+        "जवाहरलाल नेहरू",
+        "डॉ. बी.आर. अंबेडकर",
+        "सरदार पटेल"
+      ],
+      "correctIndex": 1,
+      "trick": "Jawaharlal Nehru ne 13 Dec 1946 ko Objectives Resolution pesh kiya, jo baad me Preamble bana."
+    },
+    {
+      "id": "gs_pol_007",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "From which country's Constitution were Fundamental Rights borrowed into the Indian Constitution?",
+      "questionHi": "भारतीय संविधान में मौलिक अधिकार (Fundamental Rights) किस देश के संविधान से लिए गए हैं?",
+      "optionsEn": [
+        "United Kingdom",
+        "United States of America",
+        "Ireland",
+        "Canada"
+      ],
+      "optionsHi": [
+        "यूनाइटेड किंगडम",
+        "संयुक्त राज्य अमेरिका",
+        "आयरलैंड",
+        "कनाडा"
+      ],
+      "correctIndex": 1,
+      "trick": "USA = Fundamental Rights, Judicial Review, Impeachment of President, Preamble."
+    },
+    {
+      "id": "gs_pol_008",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "The Directive Principles of State Policy (DPSP) in the Indian Constitution are borrowed from which country?",
+      "questionHi": "भारतीय संविधान में राज्य के नीति निदेशक तत्व (DPSP) किस देश से लिए गए हैं?",
+      "optionsEn": [
+        "Ireland",
+        "Australia",
+        "Germany",
+        "South Africa"
+      ],
+      "optionsHi": [
+        "आयरलैंड",
+        "ऑस्ट्रेलिया",
+        "जर्मनी",
+        "दक्षिण अफ्रीका"
+      ],
+      "correctIndex": 0,
+      "trick": "Ireland (Irish Constitution) = DPSP + Nomination of 12 Rajya Sabha members + Presidential election method."
+    },
+    {
+      "id": "gs_pol_009",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "From which country were Fundamental Duties borrowed into the Indian Constitution?",
+      "questionHi": "भारतीय संविधान में मौलिक कर्तव्य (Fundamental Duties) किस देश से लिए गए हैं?",
+      "optionsEn": [
+        "USA",
+        "USSR (Russia)",
+        "Japan",
+        "France"
+      ],
+      "optionsHi": [
+        "अमेरिका",
+        "सोवियत संघ (रूस)",
+        "जापान",
+        "फ्रांस"
+      ],
+      "correctIndex": 1,
+      "trick": "USSR = Fundamental Duties (Art 51A) + Ideals of Justice in Preamble."
+    },
+    {
+      "id": "gs_pol_010",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "The Parliamentary System and Single Citizenship in India are borrowed from which country?",
+      "questionHi": "भारत में संसदीय प्रणाली और एकल नागरिकता (Single Citizenship) किस देश के संविधान से ली गई है?",
+      "optionsEn": [
+        "Canada",
+        "United Kingdom",
+        "Australia",
+        "USA"
+      ],
+      "optionsHi": [
+        "कनाडा",
+        "ब्रिटेन (यूके)",
+        "ऑस्ट्रेलिया",
+        "अमेरिका"
+      ],
+      "correctIndex": 1,
+      "trick": "UK = Parliamentary system, Rule of Law, Single Citizenship, Cabinet system, Writs."
+    },
+    {
+      "id": "gs_pol_011",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "The Concurrent List and Joint Sitting of both Houses of Parliament are borrowed from which country?",
+      "questionHi": "समवर्ती सूची (Concurrent List) और संसद की संयुक्त बैठक किस देश के संविधान से ली गई है?",
+      "optionsEn": [
+        "Canada",
+        "Australia",
+        "Germany",
+        "Ireland"
+      ],
+      "optionsHi": [
+        "कनाडा",
+        "ऑस्ट्रेलिया",
+        "जर्मनी",
+        "आयरलैंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Australia = Concurrent List (Schedule 7), Joint Sitting (Art 108), Freedom of Trade."
+    },
+    {
+      "id": "gs_pol_012",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "The procedure for Amendment of the Constitution (Article 368) is borrowed from which country?",
+      "questionHi": "संविधान संशोधन की प्रक्रिया (अनुच्छेद 368) किस देश के संविधान से ली गई है?",
+      "optionsEn": [
+        "South Africa",
+        "Germany",
+        "France",
+        "Canada"
+      ],
+      "optionsHi": [
+        "दक्षिण अफ्रीका",
+        "जर्मनी",
+        "फ्रांस",
+        "कनाडा"
+      ],
+      "correctIndex": 0,
+      "trick": "South Africa = Constitutional Amendment (Art 368) + Election of Rajya Sabha members."
+    },
+    {
+      "id": "gs_pol_013",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "Suspension of Fundamental Rights during Emergency is borrowed from which country?",
+      "questionHi": "आपातकाल के दौरान मौलिक अधिकारों का निलंबन किस देश के संविधान से लिया गया है?",
+      "optionsEn": [
+        "USSR",
+        "Weimar Constitution of Germany",
+        "Japan",
+        "UK"
+      ],
+      "optionsHi": [
+        "सोवियत संघ",
+        "जर्मनी का वाइमर संविधान",
+        "जापान",
+        "ब्रिटेन"
+      ],
+      "correctIndex": 1,
+      "trick": "Germany (Weimar Constitution) = Emergency ke dauran FR suspension (except Art 20 & 21)."
+    },
+    {
+      "id": "gs_pol_014",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "A Federation with a strong Centre and Residuary Powers vested in the Centre are borrowed from:",
+      "questionHi": "सशक्त केंद्र के साथ संघीय व्यवस्था और अवशिष्ट शक्तियां (Residuary Powers) किस देश से ली गई हैं?",
+      "optionsEn": [
+        "USA",
+        "Canada",
+        "Australia",
+        "UK"
+      ],
+      "optionsHi": [
+        "अमेरिका",
+        "कनाडा",
+        "ऑस्ट्रेलिया",
+        "ब्रिटेन"
+      ],
+      "correctIndex": 1,
+      "trick": "Canada = Strong Centre Federation, Residuary powers with Centre, Governor appointment by Centre."
+    },
+    {
+      "id": "gs_pol_015",
+      "ruleId": 0,
+      "topic": "Sources",
+      "questionEn": "The ideals of 'Liberty, Equality and Fraternity' in the Preamble are borrowed from which country?",
+      "questionHi": "प्रस्तावना में 'स्वतंत्रता, समानता और बंधुत्व' के आदर्श किस देश से लिए गए हैं?",
+      "optionsEn": [
+        "USA",
+        "France",
+        "Ireland",
+        "Russia"
+      ],
+      "optionsHi": [
+        "अमेरिका",
+        "फ्रांस",
+        "आयरलैंड",
+        "रूस"
+      ],
+      "correctIndex": 1,
+      "trick": "France (French Revolution 1789) = Republic + Liberty, Equality, Fraternity."
+    },
+    {
+      "id": "gs_pol_016",
+      "ruleId": 0,
+      "topic": "Preamble",
+      "questionEn": "Which Constitutional Amendment added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble?",
+      "questionHi": "किस संविधान संशोधन द्वारा प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए?",
+      "optionsEn": [
+        "42nd Amendment, 1976",
+        "44th Amendment, 1978",
+        "1st Amendment, 1951",
+        "86th Amendment, 2002"
+      ],
+      "optionsHi": [
+        "42वां संशोधन, 1976",
+        "44वां संशोधन, 1978",
+        "1वां संशोधन, 1951",
+        "86वां संशोधन, 2002"
+      ],
+      "correctIndex": 0,
+      "trick": "Preamble sirf EK baar amend hui hai — 42nd Amendment 1976 (Mini Constitution)."
+    },
+    {
+      "id": "gs_pol_017",
+      "ruleId": 0,
+      "topic": "Preamble",
+      "questionEn": "In which landmark case did the Supreme Court rule that the Preamble is part of the Constitution and established the Basic Structure Doctrine?",
+      "questionHi": "किस ऐतिहासिक मामले में सुप्रीम कोर्ट ने प्रस्तावना को संविधान का भाग माना और 'मूल संरचना सिद्धांत' (Basic Structure) दिया?",
+      "optionsEn": [
+        "Berubari Union Case (1960)",
+        "Golaknath Case (1967)",
+        "Kesavananda Bharati Case (1973)",
+        "Minerva Mills Case (1980)"
+      ],
+      "optionsHi": [
+        "बेरुबारी यूनियन केस (1960)",
+        "गोलकनाथ केस (1967)",
+        "केशवानंद भारती केस (1973)",
+        "मिनर्वा मिल्स केस (1980)"
+      ],
+      "correctIndex": 2,
+      "trick": "Kesavananda Bharati (1973) — 13-judge bench ne Basic Structure Doctrine diya."
+    },
+    {
+      "id": "gs_pol_018",
+      "ruleId": 0,
+      "topic": "Schedules",
+      "questionEn": "Which Schedule of the Indian Constitution deals with the allocation of seats in the Rajya Sabha?",
+      "questionHi": "भारतीय संविधान की कौन-सी अनुसूची राज्यसभा में सीटों के आवंटन से संबंधित है?",
+      "optionsEn": [
+        "3rd Schedule",
+        "4th Schedule",
+        "5th Schedule",
+        "7th Schedule"
+      ],
+      "optionsHi": [
+        "तीसरी अनुसूची",
+        "चौथी अनुसूची",
+        "पांचवीं अनुसूची",
+        "सातवीं अनुसूची"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick TEARS OF OLD PM: 4th letter R = Rajya Sabha seats."
+    },
+    {
+      "id": "gs_pol_019",
+      "ruleId": 0,
+      "topic": "Schedules",
+      "questionEn": "The Sixth Schedule of the Indian Constitution applies to tribal areas of which four states?",
+      "questionHi": "भारतीय संविधान की छठी अनुसूची किन चार राज्यों के जनजातीय क्षेत्रों पर लागू होती है?",
+      "optionsEn": [
+        "Assam, Meghalaya, Tripura, Mizoram",
+        "Assam, Manipur, Tripura, Mizoram",
+        "Assam, Nagaland, Meghalaya, Tripura",
+        "Assam, Arunachal, Manipur, Mizoram"
+      ],
+      "optionsHi": [
+        "असम, मेघालय, त्रिपुरा, मिज़ोरम",
+        "असम, मणिपुर, त्रिपुरा, मिज़ोरम",
+        "असम, नागालैंड, मेघालय, त्रिपुरा",
+        "असम, अरुणाचल, मणिपुर, मिज़ोरम"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick: 'ATM me Money nahi' -> Assam, Tripura, Meghalaya, Mizoram (Manipur NAHI hai!)."
+    },
+    {
+      "id": "gs_pol_020",
+      "ruleId": 0,
+      "topic": "Schedules",
+      "questionEn": "Which Schedule contains the Union List, State List, and Concurrent List?",
+      "questionHi": "संघ सूची, राज्य सूची और समवर्ती सूची किस अनुसूची में शामिल हैं?",
+      "optionsEn": [
+        "6th Schedule",
+        "7th Schedule",
+        "8th Schedule",
+        "9th Schedule"
+      ],
+      "optionsHi": [
+        "छठी अनुसूची",
+        "सातवीं अनुसूची",
+        "आठवीं अनुसूची",
+        "नौवीं अनुसूची"
+      ],
+      "correctIndex": 1,
+      "trick": "7th Schedule = Federal Lists (Union, State, Concurrent)."
+    },
+    {
+      "id": "gs_pol_021",
+      "ruleId": 0,
+      "topic": "Schedules",
+      "questionEn": "How many official languages are currently recognized in the 8th Schedule of the Indian Constitution?",
+      "questionHi": "भारतीय संविधान की आठवीं अनुसूची में वर्तमान में कितनी आधिकारिक भाषाएं मान्यता प्राप्त हैं?",
+      "optionsEn": [
+        "14",
+        "18",
+        "22",
+        "24"
+      ],
+      "optionsHi": [
+        "14",
+        "18",
+        "22",
+        "24"
+      ],
+      "correctIndex": 2,
+      "trick": "Originally 14 thi; 21st (Sindhi), 71st (KMN: Konkani, Manipuri, Nepali), 92nd (BDMS: Bodo, Dogri, Maithili, Santhali) se 22 hui."
+    },
+    {
+      "id": "gs_pol_022",
+      "ruleId": 0,
+      "topic": "Schedules",
+      "questionEn": "Which Schedule contains the Anti-Defection Law added by the 52nd Amendment Act, 1985?",
+      "questionHi": "52वें संशोधन अधिनियम 1985 द्वारा जोड़ा गया दलबदल विरोधी कानून किस अनुसूची में है?",
+      "optionsEn": [
+        "9th Schedule",
+        "10th Schedule",
+        "11th Schedule",
+        "12th Schedule"
+      ],
+      "optionsHi": [
+        "नौवीं अनुसूची",
+        "दसवीं अनुसूची",
+        "ग्यारहवीं अनुसूची",
+        "बारहवीं अनुसूची"
+      ],
+      "correctIndex": 1,
+      "trick": "10th Schedule = D for Defection (52nd Amendment, 1985)."
+    },
+    {
+      "id": "gs_pol_023",
+      "ruleId": 0,
+      "topic": "Schedules",
+      "questionEn": "How many subjects are listed under the 11th Schedule (Panchayati Raj)?",
+      "questionHi": "ग्यारहवीं अनुसूची (पंचायती राज) के अंतर्गत कुल कितने विषय शामिल हैं?",
+      "optionsEn": [
+        "18 subjects",
+        "22 subjects",
+        "29 subjects",
+        "32 subjects"
+      ],
+      "optionsHi": [
+        "18 विषय",
+        "22 विषय",
+        "29 विषय",
+        "32 विषय"
+      ],
+      "correctIndex": 2,
+      "trick": "11th Schedule (Panchayat, 73rd Amend) = 29 subjects; 12th Schedule (Municipality, 74th Amend) = 18 subjects."
+    },
+    {
+      "id": "gs_pol_024",
+      "ruleId": 0,
+      "topic": "Parts",
+      "questionEn": "Which Part of the Indian Constitution is called the 'Magna Carta of India'?",
+      "questionHi": "भारतीय संविधान के किस भाग को 'भारत का मैग्ना कार्टा' कहा जाता है?",
+      "optionsEn": [
+        "Part II (Citizenship)",
+        "Part III (Fundamental Rights)",
+        "Part IV (DPSP)",
+        "Part IV-A (Fundamental Duties)"
+      ],
+      "optionsHi": [
+        "भाग II (नागरिकता)",
+        "भाग III (मौलिक अधिकार)",
+        "भाग IV (नीति निदेशक तत्व)",
+        "भाग IV-A (मौलिक कर्तव्य)"
+      ],
+      "correctIndex": 1,
+      "trick": "Part III (Articles 12–35) = Fundamental Rights = Magna Carta of India."
+    },
+    {
+      "id": "gs_pol_025",
+      "ruleId": 0,
+      "topic": "Parts",
+      "questionEn": "Which Part of the Indian Constitution deals with Citizenship (Articles 5 to 11)?",
+      "questionHi": "भारतीय संविधान का कौन-सा भाग नागरिकता (अनुच्छेद 5 से 11) से संबंधित है?",
+      "optionsEn": [
+        "Part I",
+        "Part II",
+        "Part III",
+        "Part IV"
+      ],
+      "optionsHi": [
+        "भाग I",
+        "भाग II",
+        "भाग III",
+        "भाग IV"
+      ],
+      "correctIndex": 1,
+      "trick": "Part I = Union & Territory (1–4), Part II = Citizenship (5–11), Part III = FR (12–35), Part IV = DPSP (36–51)."
+    },
+    {
+      "id": "gs_pol_026",
+      "ruleId": 0,
+      "topic": "Parts",
+      "questionEn": "Which Part of the Constitution deals with Official Language (Articles 343–351)?",
+      "questionHi": "संविधान का कौन-सा भाग राजभाषा (अनुच्छेद 343–351) से संबंधित है?",
+      "optionsEn": [
+        "Part XV",
+        "Part XVI",
+        "Part XVII",
+        "Part XVIII"
+      ],
+      "optionsHi": [
+        "भाग XV",
+        "भाग XVI",
+        "भाग XVII",
+        "भाग XVIII"
+      ],
+      "correctIndex": 2,
+      "trick": "Part XV = Elections (324), Part XVII = Official Language (343), Part XVIII = Emergency (352–360), Part XX = Amendment (368)."
+    },
+    {
+      "id": "gs_pol_027",
+      "ruleId": 0,
+      "topic": "Parts",
+      "questionEn": "Under Article 1, India is described as:",
+      "questionHi": "अनुच्छेद 1 के अनुसार भारत को किस रूप में वर्णित किया गया है?",
+      "optionsEn": [
+        "Federation of States",
+        "Union of States",
+        "Confederation of States",
+        "Unitary Republic"
+      ],
+      "optionsHi": [
+        "राज्यों का परिसंघ",
+        "राज्यों का संघ (Union of States)",
+        "राज्यों का महासंघ",
+        "एकात्मक गणराज्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Article 1: 'India, that is Bharat, shall be a Union of States'."
+    },
+    {
+      "id": "gs_pol_028",
+      "ruleId": 0,
+      "topic": "Parts",
+      "questionEn": "Which Article empowers Parliament to form new states and alter areas, boundaries, or names of existing states?",
+      "questionHi": "कौन-सा अनुच्छेद संसद को नए राज्य बनाने और मौजूदा राज्यों की सीमा या नाम बदलने की शक्ति देता है?",
+      "optionsEn": [
+        "Article 1",
+        "Article 2",
+        "Article 3",
+        "Article 4"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 1",
+        "अनुच्छेद 2",
+        "अनुच्छेद 3",
+        "अनुच्छेद 4"
+      ],
+      "correctIndex": 2,
+      "trick": "Article 2 = Bahari territory ko India me shamil karna; Article 3 = Andar ke states ka naam/boundary badalna."
+    },
+    {
+      "id": "gs_pol_029",
+      "ruleId": 0,
+      "topic": "Parts",
+      "questionEn": "Which was the first state in India formed on a linguistic basis in 1953?",
+      "questionHi": "1953 में भाषाई आधार पर गठित होने वाला भारत का पहला राज्य कौन-सा था?",
+      "optionsEn": [
+        "Gujarat",
+        "Andhra Pradesh",
+        "Maharashtra",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "आंध्र प्रदेश",
+        "महाराष्ट्र",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 1,
+      "trick": "1 Oct 1953 ko Potti Sriramulu ke andolan ke baad Andhra Pradesh pehla linguistic state bana."
+    },
+    {
+      "id": "gs_pol_030",
+      "ruleId": 0,
+      "topic": "Parts",
+      "questionEn": "Which Commission recommended the reorganization of Indian states on linguistic lines in 1955?",
+      "questionHi": "1955 में भाषाई आधार पर राज्यों के पुनर्गठन की सिफारिश किस आयोग ने की थी?",
+      "optionsEn": [
+        "Sarkaria Commission",
+        "Fazl Ali Commission",
+        "Mandal Commission",
+        "Kothari Commission"
+      ],
+      "optionsHi": [
+        "सरकारिया आयोग",
+        "फजल अली आयोग",
+        "मंडल आयोग",
+        "कोठारी आयोग"
+      ],
+      "correctIndex": 1,
+      "trick": "Fazl Ali Commission (1953–55) -> States Reorganisation Act 1956 (14 states, 6 UTs)."
+    },
+    {
+      "id": "gs_pol_031",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Article of the Indian Constitution abolishes 'Untouchability'?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता' (Untouchability) का अंत करता है?",
+      "optionsEn": [
+        "Article 14",
+        "Article 15",
+        "Article 17",
+        "Article 18"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 14",
+        "अनुच्छेद 15",
+        "अनुच्छेद 17",
+        "अनुच्छेद 18"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 17 = Abolition of Untouchability ('Sathrah = Khatra' -> chhuachhut khatam!)."
+    },
+    {
+      "id": "gs_pol_032",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Article deals with the Abolition of Titles (except military and academic distinctions)?",
+      "questionHi": "उपाधियों का अंत (Abolition of Titles) किस अनुच्छेद से संबंधित है?",
+      "optionsEn": [
+        "Article 16",
+        "Article 17",
+        "Article 18",
+        "Article 19"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 16",
+        "अनुच्छेद 17",
+        "अनुच्छेद 18",
+        "अनुच्छेद 19"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 18 = Abolition of Titles (Bharat Ratna/Padma awards are national awards, not titles)."
+    },
+    {
+      "id": "gs_pol_033",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Freedom of Speech and Expression is guaranteed under which Article?",
+      "questionHi": "वाक् एवं अभिव्यक्ति की स्वतंत्रता (Freedom of Speech and Expression) किस अनुच्छेद में दी गई है?",
+      "optionsEn": [
+        "Article 19(1)(a)",
+        "Article 20",
+        "Article 21",
+        "Article 22"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 19(1)(a)",
+        "अनुच्छेद 20",
+        "अनुच्छेद 21",
+        "अनुच्छेद 22"
+      ],
+      "correctIndex": 0,
+      "trick": "Art 19 me 6 freedoms hain; 19(1)(a) me Freedom of Speech & Press aati hai."
+    },
+    {
+      "id": "gs_pol_034",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which two Fundamental Rights CANNOT be suspended even during a National Emergency?",
+      "questionHi": "राष्ट्रीय आपातकाल के दौरान भी कौन-से दो मौलिक अधिकार निलंबित नहीं किए जा सकते?",
+      "optionsEn": [
+        "Articles 14 and 15",
+        "Articles 19 and 20",
+        "Articles 20 and 21",
+        "Articles 21 and 22"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 14 और 15",
+        "अनुच्छेद 19 और 20",
+        "अनुच्छेद 20 और 21",
+        "अनुच्छेद 21 और 22"
+      ],
+      "correctIndex": 2,
+      "trick": "44th Amendment 1978 ke baad Art 20 & Art 21 kabhi suspend nahi ho sakte."
+    },
+    {
+      "id": "gs_pol_035",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Article 21A (Right to Free and Compulsory Education for children aged 6–14) was added by which Amendment?",
+      "questionHi": "अनुच्छेद 21A (6 से 14 वर्ष के बच्चों के लिए निःशुल्क शिक्षा) किस संशोधन से जोड़ा गया?",
+      "optionsEn": [
+        "42nd Amendment",
+        "44th Amendment",
+        "86th Amendment, 2002",
+        "91st Amendment"
+      ],
+      "optionsHi": [
+        "42वां संशोधन",
+        "44वां संशोधन",
+        "86वां संशोधन, 2002",
+        "91वां संशोधन"
+      ],
+      "correctIndex": 2,
+      "trick": "86th Amendment 2002 ne Art 21A + 11th Fundamental Duty (51A(k)) joda."
+    },
+    {
+      "id": "gs_pol_036",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Article prohibits employment of children below 14 years in factories, mines, or hazardous jobs?",
+      "questionHi": "कौन-सा अनुच्छेद 14 वर्ष से कम उम्र के बच्चों को कारखानों या खतरनाक कामों में लगाने पर रोक लगाता है?",
+      "optionsEn": [
+        "Article 22",
+        "Article 23",
+        "Article 24",
+        "Article 25"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 22",
+        "अनुच्छेद 23",
+        "अनुच्छेद 24",
+        "अनुच्छेद 25"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 23 = Human trafficking & forced labour (Begar); Art 24 = Child labour (<14 years)."
+    },
+    {
+      "id": "gs_pol_037",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Article did Dr. B.R. Ambedkar call the 'Heart and Soul of the Indian Constitution'?",
+      "questionHi": "डॉ. बी.आर. अंबेडकर ने किस अनुच्छेद को 'भारतीय संविधान का हृदय और आत्मा' कहा था?",
+      "optionsEn": [
+        "Article 14",
+        "Article 19",
+        "Article 21",
+        "Article 32"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 14",
+        "अनुच्छेद 19",
+        "अनुच्छेद 21",
+        "अनुच्छेद 32"
+      ],
+      "correctIndex": 3,
+      "trick": "Article 32 = Right to Constitutional Remedies (Supreme Court Writs)."
+    },
+    {
+      "id": "gs_pol_038",
+      "ruleId": 0,
+      "topic": "Writs",
+      "questionEn": "Which writ literally means 'To have the body of' and protects against illegal detention?",
+      "questionHi": "किस रिट का शाब्दिक अर्थ 'शरीर को प्रस्तुत किया जाए' है और यह अवैध हिरासत से बचाती है?",
+      "optionsEn": [
+        "Mandamus",
+        "Habeas Corpus",
+        "Certiorari",
+        "Quo Warranto"
+      ],
+      "optionsHi": [
+        "परमादेश (Mandamus)",
+        "बंदी प्रत्यक्षीकरण (Habeas Corpus)",
+        "उत्प्रेषण (Certiorari)",
+        "अधिकार पृच्छा (Quo Warranto)"
+      ],
+      "correctIndex": 1,
+      "trick": "Habeas Corpus = Illegal arrest/detention ke khilaf (private + public dono ke khilaf lagti hai)."
+    },
+    {
+      "id": "gs_pol_039",
+      "ruleId": 0,
+      "topic": "Writs",
+      "questionEn": "Which writ means 'We Command' and is issued to a public official to perform their legal duty?",
+      "questionHi": "किस रिट का अर्थ 'हम आदेश देते हैं' है और यह सरकारी अधिकारी को कर्तव्य पालन के लिए जारी की जाती है?",
+      "optionsEn": [
+        "Mandamus",
+        "Prohibition",
+        "Habeas Corpus",
+        "Quo Warranto"
+      ],
+      "optionsHi": [
+        "परमादेश (Mandamus)",
+        "प्रतिषेध (Prohibition)",
+        "बंदी प्रत्यक्षीकरण",
+        "अधिकार पृच्छा"
+      ],
+      "correctIndex": 0,
+      "trick": "Mandamus = 'We Command' (President ya Governor ke khilaf nahi lagti)."
+    },
+    {
+      "id": "gs_pol_040",
+      "ruleId": 0,
+      "topic": "Writs",
+      "questionEn": "Which writ literally means 'By what authority' and questions a person's claim to a public office?",
+      "questionHi": "किस रिट का अर्थ 'किस अधिकार से' है और यह किसी व्यक्ति के सार्वजनिक पद के दावे की जांच करती है?",
+      "optionsEn": [
+        "Certiorari",
+        "Prohibition",
+        "Quo Warranto",
+        "Mandamus"
+      ],
+      "optionsHi": [
+        "उत्प्रेषण",
+        "प्रतिषेध",
+        "अधिकार पृच्छा (Quo Warranto)",
+        "परमादेश"
+      ],
+      "correctIndex": 2,
+      "trick": "Quo Warranto = 'Kis adhikar se' aap is sarkari pad par baithe ho."
+    },
+    {
+      "id": "gs_pol_041",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Right to Property was removed from Fundamental Rights and made a Legal Right under Article 300A by which Amendment?",
+      "questionHi": "संपत्ति के अधिकार को मौलिक अधिकार से हटाकर अनुच्छेद 300A के तहत कानूनी अधिकार किस संशोधन से बनाया गया?",
+      "optionsEn": [
+        "42nd Amendment",
+        "44th Amendment, 1978",
+        "52nd Amendment",
+        "61st Amendment"
+      ],
+      "optionsHi": [
+        "42वां संशोधन",
+        "44वां संशोधन, 1978",
+        "52वां संशोधन",
+        "61वां संशोधन"
+      ],
+      "correctIndex": 1,
+      "trick": "44th Amendment 1978 (Morarji Desai govt) ne Art 31 hataya aur Art 300A me Legal Right banaya."
+    },
+    {
+      "id": "gs_pol_042",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Articles of Fundamental Rights are available ONLY to Indian citizens and NOT to foreigners?",
+      "questionHi": "कौन-से मौलिक अधिकार केवल भारतीय नागरिकों को उपलब्ध हैं, विदेशियों को नहीं?",
+      "optionsEn": [
+        "14, 20, 21, 21A, 22",
+        "15, 16, 19, 29, 30",
+        "14, 15, 16, 17, 18",
+        "19, 21, 25, 29, 32"
+      ],
+      "optionsHi": [
+        "14, 20, 21, 21A, 22",
+        "15, 16, 19, 29, 30",
+        "14, 15, 16, 17, 18",
+        "19, 21, 25, 29, 32"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct SSC favourite number: 15, 16, 19, 29, 30 sirf Indian Citizens ke liye hain."
+    },
+    {
+      "id": "gs_pol_043",
+      "ruleId": 0,
+      "topic": "DPSP",
+      "questionEn": "Which Article of DPSP directs the State to organize Village Panchayats?",
+      "questionHi": "नीति निदेशक तत्वों का कौन-सा अनुच्छेद राज्य को ग्राम पंचायतों के गठन का निर्देश देता है?",
+      "optionsEn": [
+        "Article 39A",
+        "Article 40",
+        "Article 43",
+        "Article 44"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 39A",
+        "अनुच्छेद 40",
+        "अनुच्छेद 43",
+        "अनुच्छेद 44"
+      ],
+      "correctIndex": 1,
+      "trick": "Article 40 = Village Panchayats (Gandhian principle)."
+    },
+    {
+      "id": "gs_pol_044",
+      "ruleId": 0,
+      "topic": "DPSP",
+      "questionEn": "Uniform Civil Code (UCC) for citizens is mentioned in which Article of the Indian Constitution?",
+      "questionHi": "नागरिकों के लिए समान नागरिक संहिता (Uniform Civil Code) किस अनुच्छेद में वर्णित है?",
+      "optionsEn": [
+        "Article 40",
+        "Article 42",
+        "Article 44",
+        "Article 48"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 40",
+        "अनुच्छेद 42",
+        "अनुच्छेद 44",
+        "अनुच्छेद 48"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: 4 aur 4 dono 'Uniform' (same) hain -> Article 44 = Uniform Civil Code."
+    },
+    {
+      "id": "gs_pol_045",
+      "ruleId": 0,
+      "topic": "DPSP",
+      "questionEn": "Which Article provides for Equal Justice and Free Legal Aid to the poor?",
+      "questionHi": "गरीबों को समान न्याय और निःशुल्क कानूनी सहायता किस अनुच्छेद में दी गई है?",
+      "optionsEn": [
+        "Article 39A",
+        "Article 41",
+        "Article 43A",
+        "Article 48A"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 39A",
+        "अनुच्छेद 41",
+        "अनुच्छेद 43A",
+        "अनुच्छेद 48A"
+      ],
+      "correctIndex": 0,
+      "trick": "Article 39A (added by 42nd Amendment 1976) = Free Legal Aid (NALSA)."
+    },
+    {
+      "id": "gs_pol_046",
+      "ruleId": 0,
+      "topic": "DPSP",
+      "questionEn": "Separation of Judiciary from the Executive is mentioned in which Article?",
+      "questionHi": "कार्यपालिका से न्यायपालिका का पृथक्करण किस अनुच्छेद में वर्णित है?",
+      "optionsEn": [
+        "Article 48",
+        "Article 49",
+        "Article 50",
+        "Article 51"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 48",
+        "अनुच्छेद 49",
+        "अनुच्छेद 50",
+        "अनुच्छेद 51"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: 50-50 batwara -> Article 50 = Separation of Judiciary & Executive."
+    },
+    {
+      "id": "gs_pol_047",
+      "ruleId": 0,
+      "topic": "DPSP",
+      "questionEn": "Promotion of International Peace and Security is stated in which Article?",
+      "questionHi": "अंतर्राष्ट्रीय शांति और सुरक्षा को बढ़ावा देना किस अनुच्छेद में निहित है?",
+      "optionsEn": [
+        "Article 48A",
+        "Article 49",
+        "Article 50",
+        "Article 51"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 48A",
+        "अनुच्छेद 49",
+        "अनुच्छेद 50",
+        "अनुच्छेद 51"
+      ],
+      "correctIndex": 3,
+      "trick": "Article 51 = International Peace & Security (DPSP ka last article)."
+    },
+    {
+      "id": "gs_pol_048",
+      "ruleId": 0,
+      "topic": "DPSP",
+      "questionEn": "Which Article directs the State to protect and improve the environment and safeguard forests and wildlife?",
+      "questionHi": "कौन-सा अनुच्छेद राज्य को पर्यावरण, वनों और वन्यजीवों की रक्षा का निर्देश देता है?",
+      "optionsEn": [
+        "Article 48",
+        "Article 48A",
+        "Article 49",
+        "Article 51A"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 48",
+        "अनुच्छेद 48A",
+        "अनुच्छेद 49",
+        "अनुच्छेद 51A"
+      ],
+      "correctIndex": 1,
+      "trick": "Article 48A (added by 42nd Amendment) = Environment, Forests & Wildlife."
+    },
+    {
+      "id": "gs_pol_049",
+      "ruleId": 0,
+      "topic": "Fundamental Duties",
+      "questionEn": "On the recommendation of which committee were Fundamental Duties added in 1976?",
+      "questionHi": "1976 में किस समिति की सिफारिश पर मौलिक कर्तव्य जोड़े गए थे?",
+      "optionsEn": [
+        "Balwant Rai Mehta Committee",
+        "Swaran Singh Committee",
+        "Sarkaria Committee",
+        "Verma Committee"
+      ],
+      "optionsHi": [
+        "बलवंत राय मेहता समिति",
+        "स्वर्ण सिंह समिति",
+        "सरकारिया समिति",
+        "वर्मा समिति"
+      ],
+      "correctIndex": 1,
+      "trick": "Swaran Singh Committee -> 42nd Amendment 1976 -> Part IV-A, Article 51A."
+    },
+    {
+      "id": "gs_pol_050",
+      "ruleId": 0,
+      "topic": "Fundamental Duties",
+      "questionEn": "How many Fundamental Duties are currently listed in Article 51A?",
+      "questionHi": "वर्तमान में अनुच्छेद 51A में कुल कितने मौलिक कर्तव्य शामिल हैं?",
+      "optionsEn": [
+        "10",
+        "11",
+        "12",
+        "8"
+      ],
+      "optionsHi": [
+        "10",
+        "11",
+        "12",
+        "8"
+      ],
+      "correctIndex": 1,
+      "trick": "1976 me 10 the; 86th Amendment 2002 se 11th duty (6–14 age education) judi."
+    },
+    {
+      "id": "gs_pol_051",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Right to Privacy was declared a Fundamental Right under Article 21 in which landmark judgment?",
+      "questionHi": "किस ऐतिहासिक फैसले में निजता के अधिकार (Right to Privacy) को अनुच्छेद 21 के तहत मौलिक अधिकार घोषित किया गया?",
+      "optionsEn": [
+        "Maneka Gandhi Case (1978)",
+        "K.S. Puttaswamy Case (2017)",
+        "Shreya Singhal Case (2015)",
+        "Navtej Singh Johar Case (2018)"
+      ],
+      "optionsHi": [
+        "मेनका गांधी केस (1978)",
+        "के.एस. पुट्टास्वामी केस (2017)",
+        "श्रेया सिंघल केस (2015)",
+        "नवतेज सिंह जौहर केस (2018)"
+      ],
+      "correctIndex": 1,
+      "trick": "Justice K.S. Puttaswamy vs Union of India (2017, 9-judge bench) -> Right to Privacy = Art 21."
+    },
+    {
+      "id": "gs_pol_052",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Article protects minorities' right to conserve their distinct language, script, or culture?",
+      "questionHi": "कौन-सा अनुच्छेद अल्पसंख्यकों को अपनी भाषा, लिपि या संस्कृति को संरक्षित रखने का अधिकार देता है?",
+      "optionsEn": [
+        "Article 25",
+        "Article 28",
+        "Article 29",
+        "Article 30"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 25",
+        "अनुच्छेद 28",
+        "अनुच्छेद 29",
+        "अनुच्छेद 30"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 29 = Language, script & culture protection; Art 30 = Educational institutions establish karna."
+    },
+    {
+      "id": "gs_pol_053",
+      "ruleId": 0,
+      "topic": "DPSP",
+      "questionEn": "Directive Principles of State Policy (DPSP) are:",
+      "questionHi": "राज्य के नीति निदेशक तत्व (DPSP) की प्रकृति कैसी है?",
+      "optionsEn": [
+        "Justiciable in court",
+        "Non-justiciable in court",
+        "Enforceable only by Supreme Court",
+        "Legally binding on citizens"
+      ],
+      "optionsHi": [
+        "न्यायालय में वाद-योग्य (Justiciable)",
+        "गैर-न्यायोचित (Non-justiciable)",
+        "केवल सुप्रीम कोर्ट द्वारा लागू",
+        "नागरिकों पर कानूनी रूप से बाध्यकारी"
+      ],
+      "correctIndex": 1,
+      "trick": "Art 37 clearly states DPSP are non-justiciable (court me challenge nahi kar sakte), whereas FR are justiciable."
+    },
+    {
+      "id": "gs_pol_054",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Article prohibits discrimination on grounds ONLY of religion, race, caste, sex, or place of birth?",
+      "questionHi": "कौन-सा अनुच्छेद केवल धर्म, मूलवंश, जाति, लिंग या जन्म स्थान के आधार पर भेदभाव को रोकता है?",
+      "optionsEn": [
+        "Article 14",
+        "Article 15",
+        "Article 16",
+        "Article 17"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 14",
+        "अनुच्छेद 15",
+        "अनुच्छेद 16",
+        "अनुच्छेद 17"
+      ],
+      "correctIndex": 1,
+      "trick": "Art 15 = Social discrimination prohibited; Art 16 = Public employment me equal opportunity."
+    },
+    {
+      "id": "gs_pol_055",
+      "ruleId": 0,
+      "topic": "Fundamental Rights",
+      "questionEn": "Which Article guarantees freedom of conscience and free profession, practice, and propagation of religion?",
+      "questionHi": "अंतःकरण की और धर्म के अबाध रूप से मानने, आचरण और प्रचार करने की स्वतंत्रता किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 24",
+        "Article 25",
+        "Article 26",
+        "Article 27"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 24",
+        "अनुच्छेद 25",
+        "अनुच्छेद 26",
+        "अनुच्छेद 27"
+      ],
+      "correctIndex": 1,
+      "trick": "Articles 25–28 = Right to Freedom of Religion; Art 25 = Individual religious freedom."
+    },
+    {
+      "id": "gs_pol_056",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "What is the minimum age required to become the President of India?",
+      "questionHi": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+      "optionsEn": [
+        "25 years",
+        "30 years",
+        "35 years",
+        "40 years"
+      ],
+      "optionsHi": [
+        "25 वर्ष",
+        "30 वर्ष",
+        "35 वर्ष",
+        "40 वर्ष"
+      ],
+      "correctIndex": 2,
+      "trick": "President, Vice-President & Governor = 35 yrs; Rajya Sabha/MLC = 30 yrs; Lok Sabha/MLA = 25 yrs; Panchayat = 21 yrs."
+    },
+    {
+      "id": "gs_pol_057",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Which Article deals with the Impeachment procedure of the President of India?",
+      "questionHi": "भारत के राष्ट्रपति पर महाभियोग (Impeachment) की प्रक्रिया किस अनुच्छेद में दी गई है?",
+      "optionsEn": [
+        "Article 52",
+        "Article 54",
+        "Article 61",
+        "Article 72"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 52",
+        "अनुच्छेद 54",
+        "अनुच्छेद 61",
+        "अनुच्छेद 72"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 61 = Impeachment (sirf 'Violation of the Constitution' par, kisi bhi House se 1/4 sign + 2/3 total majority)."
+    },
+    {
+      "id": "gs_pol_058",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Which Article grants the President of India the power to pardon, reprieve, or commute sentences (including death penalty)?",
+      "questionHi": "कौन-सा अनुच्छेद भारत के राष्ट्रपति को क्षमादान (Pardoning Power) की शक्ति देता है?",
+      "optionsEn": [
+        "Article 61",
+        "Article 72",
+        "Article 123",
+        "Article 161"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 61",
+        "अनुच्छेद 72",
+        "अनुच्छेद 123",
+        "अनुच्छेद 161"
+      ],
+      "correctIndex": 1,
+      "trick": "Art 72 = President ki Pardon power (death sentence bhi); Art 161 = Governor ki Pardon power (death sentence nahi)."
+    },
+    {
+      "id": "gs_pol_059",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Under which Article can the President promulgate an Ordinance when Parliament is not in session?",
+      "questionHi": "संसद का सत्र न चलने पर राष्ट्रपति किस अनुच्छेद के तहत अध्यादेश (Ordinance) जारी कर सकते हैं?",
+      "optionsEn": [
+        "Article 110",
+        "Article 112",
+        "Article 123",
+        "Article 213"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 110",
+        "अनुच्छेद 112",
+        "अनुच्छेद 123",
+        "अनुच्छेद 213"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: President Ordinance = 1-2-3 (Art 123); digits palto -> Governor Ordinance = 2-1-3 (Art 213)!"
+    },
+    {
+      "id": "gs_pol_060",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Who administers the oath of office to the President of India?",
+      "questionHi": "भारत के राष्ट्रपति को पद की शपथ कौन दिलाता है?",
+      "optionsEn": [
+        "Prime Minister",
+        "Chief Justice of India",
+        "Vice-President",
+        "Speaker of Lok Sabha"
+      ],
+      "optionsHi": [
+        "प्रधानमंत्री",
+        "भारत के मुख्य न्यायाधीश (CJI)",
+        "उपराष्ट्रपति",
+        "लोकसभा अध्यक्ष"
+      ],
+      "correctIndex": 1,
+      "trick": "Chief Justice of India (CJI) oath dilate hain; President apna resignation Vice-President ko dete hain."
+    },
+    {
+      "id": "gs_pol_061",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "questionHi": "राज्यसभा के पदेन सभापति (Ex-officio Chairman) कौन होते हैं?",
+      "optionsEn": [
+        "President",
+        "Prime Minister",
+        "Vice-President of India",
+        "Senior-most MP"
+      ],
+      "optionsHi": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "भारत के उपराष्ट्रपति",
+        "सबसे वरिष्ठ सांसद"
+      ],
+      "correctIndex": 2,
+      "trick": "Article 64: Vice-President of India Rajya Sabha ke ex-officio Chairman hote hain."
+    },
+    {
+      "id": "gs_pol_062",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Which Article states that the Council of Ministers shall be collectively responsible to the Lok Sabha?",
+      "questionHi": "कौन-सा अनुच्छेद कहता है कि मंत्रिपरिषद सामूहिक रूप से लोकसभा के प्रति उत्तरदायी होगी?",
+      "optionsEn": [
+        "Article 74",
+        "Article 75(3)",
+        "Article 76",
+        "Article 78"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 75(3)",
+        "अनुच्छेद 76",
+        "अनुच्छेद 78"
+      ],
+      "correctIndex": 1,
+      "trick": "Art 75(3) = Collective responsibility to Lok Sabha (NOT Parliament)."
+    },
+    {
+      "id": "gs_pol_063",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "As per the 91st Constitutional Amendment Act (2003), the total number of Ministers (including PM) cannot exceed what percentage of Lok Sabha strength?",
+      "questionHi": "91वें संविधान संशोधन अधिनियम (2003) के अनुसार, प्रधानमंत्री सहित मंत्रियों की कुल संख्या लोकसभा की कुल संख्या के कितने प्रतिशत से अधिक नहीं हो सकती?",
+      "optionsEn": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "optionsHi": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 2,
+      "trick": "91st Amendment 2003 = Maximum 15% of Lok Sabha (and 15% of State Assembly, min 12 in states)."
+    },
+    {
+      "id": "gs_pol_064",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Who is the highest law officer of the Government of India under Article 76?",
+      "questionHi": "अनुच्छेद 76 के तहत भारत सरकार का सर्वोच्च विधि अधिकारी (Highest Law Officer) कौन होता है?",
+      "optionsEn": [
+        "Chief Justice of India",
+        "Solicitor General",
+        "Attorney General of India",
+        "Advocate General"
+      ],
+      "optionsHi": [
+        "भारत के मुख्य न्यायाधीश",
+        "सॉलिसिटर जनरल",
+        "भारत के महान्यायवादी (Attorney General)",
+        "महाधिवक्ता"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 76 = Attorney General of India (Centre); Art 165 = Advocate General (State). AG Parliament me bol sakta hai, vote nahi."
+    },
+    {
+      "id": "gs_pol_065",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Who was the only President of India elected unopposed?",
+      "questionHi": "निर्विरोध चुने जाने वाले भारत के एकमात्र राष्ट्रपति कौन थे?",
+      "optionsEn": [
+        "Dr. S. Radhakrishnan",
+        "Neelam Sanjiva Reddy",
+        "Dr. Zakir Husain",
+        "V.V. Giri"
+      ],
+      "optionsHi": [
+        "डॉ. एस. राधाकृष्णन",
+        "नीलम संजीव रेड्डी",
+        "डॉ. जाकिर हुसैन",
+        "वी.वी. गिरि"
+      ],
+      "correctIndex": 1,
+      "trick": "Neelam Sanjiva Reddy (1977) — ekmatra unopposed President aur sabse young President (64 yrs)."
+    },
+    {
+      "id": "gs_pol_066",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Who participates in the election of the President of India?",
+      "questionHi": "भारत के राष्ट्रपति के चुनाव में कौन भाग लेता है?",
+      "optionsEn": [
+        "All MPs and All MLAs",
+        "Elected MPs of Parliament + Elected MLAs of States & UTs of Delhi and Puducherry",
+        "Only Lok Sabha MPs",
+        "Elected MPs + Elected MLAs + MLCs"
+      ],
+      "optionsHi": [
+        "सभी सांसद और सभी विधायक",
+        "संसद के निर्वाचित सांसद + राज्यों व दिल्ली/पुदुचेरी के निर्वाचित विधायक",
+        "केवल लोकसभा सांसद",
+        "निर्वाचित सांसद + विधायक + विधान परिषद सदस्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Nominated members aur MLCs (Legislative Council) President election me vote NAHI dete."
+    },
+    {
+      "id": "gs_pol_067",
+      "ruleId": 0,
+      "topic": "Union Executive",
+      "questionEn": "Under Article 143, the President can seek advisory opinion from which authority?",
+      "questionHi": "अनुच्छेद 143 के तहत राष्ट्रपति किससे सलाहकार राय (Advisory Opinion) मांग सकते हैं?",
+      "optionsEn": [
+        "Attorney General",
+        "Supreme Court of India",
+        "Election Commission",
+        "Prime Minister"
+      ],
+      "optionsHi": [
+        "महान्यायवादी",
+        "भारत का सर्वोच्च न्यायालय (Supreme Court)",
+        "चुनाव आयोग",
+        "प्रधानमंत्री"
+      ],
+      "correctIndex": 1,
+      "trick": "Art 143 = Supreme Court ka Advisory Jurisdiction (ye advice President par binding nahi hoti)."
+    },
+    {
+      "id": "gs_pol_068",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "Which Article defines a 'Money Bill' in the Indian Constitution?",
+      "questionHi": "भारतीय संविधान के किस अनुच्छेद में 'धन विधेयक' (Money Bill) को परिभाषित किया गया है?",
       "optionsEn": [
         "Article 108",
         "Article 110",
         "Article 112",
-        "Article 123"
+        "Article 117"
       ],
       "optionsHi": [
         "अनुच्छेद 108",
         "अनुच्छेद 110",
         "अनुच्छेद 112",
-        "अनुच्छेद 123"
+        "अनुच्छेद 117"
       ],
       "correctIndex": 1,
-      "trick": "108 = Joint Sitting, 110 = Money Bill, 112 = Budget, 123 = President Ordinance."
+      "trick": "Art 110 = Money Bill (sirf Lok Sabha me introduce hota hai, Speaker decide karta hai, RS max 14 din rok sakti hai)."
     },
     {
-      "id": "gs_pol_006",
+      "id": "gs_pol_069",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Finance Commission of India is constituted under which Article?",
-      "questionHi": "भारत के वित्त आयोग (Finance Commission) का गठन किस अनुच्छेद के तहत होता है?",
+      "topic": "Parliament",
+      "questionEn": "Who certifies whether a Bill is a Money Bill or not?",
+      "questionHi": "कोई विधेयक धन विधेयक (Money Bill) है या नहीं, इसका अंतिम निर्णय कौन करता है?",
       "optionsEn": [
-        "Article 263",
+        "President of India",
+        "Finance Minister",
+        "Speaker of Lok Sabha",
+        "Chairman of Rajya Sabha"
+      ],
+      "optionsHi": [
+        "भारत के राष्ट्रपति",
+        "वित्त मंत्री",
+        "लोकसभा अध्यक्ष (Speaker)",
+        "राज्यसभा सभापति"
+      ],
+      "correctIndex": 2,
+      "trick": "Speaker of Lok Sabha ka decision final hota hai."
+    },
+    {
+      "id": "gs_pol_070",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "Who presides over a Joint Sitting of both Houses of Parliament under Article 108?",
+      "questionHi": "अनुच्छेद 108 के तहत संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+      "optionsEn": [
+        "President",
+        "Vice-President",
+        "Speaker of Lok Sabha",
+        "Prime Minister"
+      ],
+      "optionsHi": [
+        "राष्ट्रपति",
+        "उपराष्ट्रपति",
+        "लोकसभा अध्यक्ष (Speaker)",
+        "प्रधानमंत्री"
+      ],
+      "correctIndex": 2,
+      "trick": "President joint sitting BULATA (summons) hai, par ADHYAKSHATA (presides) Lok Sabha Speaker karta hai!"
+    },
+    {
+      "id": "gs_pol_071",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "What is the term 'Budget' officially called in Article 112 of the Constitution?",
+      "questionHi": "संविधान के अनुच्छेद 112 में 'बजट' को आधिकारिक रूप से क्या कहा गया है?",
+      "optionsEn": [
+        "Annual Budget Plan",
+        "Annual Financial Statement",
+        "Union Revenue Bill",
+        "Consolidated Estimate"
+      ],
+      "optionsHi": [
+        "वार्षिक बजट योजना",
+        "वार्षिक वित्तीय विवरण (Annual Financial Statement)",
+        "संघीय राजस्व विधेयक",
+        "समेकित अनुमान"
+      ],
+      "correctIndex": 1,
+      "trick": "Constitution me 'Budget' word kahin nahi hai — Art 112 me 'Annual Financial Statement' likha hai."
+    },
+    {
+      "id": "gs_pol_072",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "What is the quorum required to hold a sitting of either House of Parliament?",
+      "questionHi": "संसद के किसी भी सदन की बैठक के लिए आवश्यक गणपूर्ति (Quorum) कितनी होती है?",
+      "optionsEn": [
+        "1/5th of total strength",
+        "1/10th of total strength",
+        "1/4th of total strength",
+        "1/3rd of total strength"
+      ],
+      "optionsHi": [
+        "कुल संख्या का 1/5 भाग",
+        "कुल संख्या का 1/10 भाग",
+        "कुल संख्या का 1/4 भाग",
+        "कुल संख्या का 1/3 भाग"
+      ],
+      "correctIndex": 1,
+      "trick": "Article 100(3): Quorum = 1/10th (10%) of total membership including presiding officer."
+    },
+    {
+      "id": "gs_pol_073",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "What is the maximum gap permissible between two sessions of Parliament?",
+      "questionHi": "संसद के दो सत्रों के बीच अधिकतम कितना अंतराल हो सकता है?",
+      "optionsEn": [
+        "3 months",
+        "4 months",
+        "6 months",
+        "1 year"
+      ],
+      "optionsHi": [
+        "3 महीने",
+        "4 महीने",
+        "6 महीने",
+        "1 वर्ष"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 85: Max gap 6 months (saal me kam se kam 2 sessions zaroori hain)."
+    },
+    {
+      "id": "gs_pol_074",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "How many members are nominated to the Rajya Sabha by the President?",
+      "questionHi": "राष्ट्रपति द्वारा राज्यसभा में कितने सदस्य मनोनीत (Nominate) किए जाते हैं?",
+      "optionsEn": [
+        "2",
+        "10",
+        "12",
+        "14"
+      ],
+      "optionsHi": [
+        "2",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 2,
+      "trick": "12 members (Literature, Science, Art, Social Service). Lok Sabha me 2 Anglo-Indian seats 104th Amendment se khatam ho gayi."
+    },
+    {
+      "id": "gs_pol_075",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "What is the tenure of a Rajya Sabha member?",
+      "questionHi": "राज्यसभा के एक सदस्य का कार्यकाल कितना होता है?",
+      "optionsEn": [
+        "4 years",
+        "5 years",
+        "6 years",
+        "Permanent"
+      ],
+      "optionsHi": [
+        "4 वर्ष",
+        "5 वर्ष",
+        "6 वर्ष",
+        "स्थायी"
+      ],
+      "correctIndex": 2,
+      "trick": "Rajya Sabha permanent house hai (dissolve nahi hoti); har 2 saal me 1/3rd members retire hote hain; member tenure = 6 years."
+    },
+    {
+      "id": "gs_pol_076",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "Under which Article can Rajya Sabha authorize Parliament to make a law on a State List subject in national interest?",
+      "questionHi": "किस अनुच्छेद के तहत राज्यसभा राष्ट्रीय हित में राज्य सूची के विषय पर संसद को कानून बनाने का अधिकार दे सकती है?",
+      "optionsEn": [
+        "Article 249",
+        "Article 250",
+        "Article 262",
+        "Article 312"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 249",
+        "अनुच्छेद 250",
+        "अनुच्छेद 262",
+        "अनुच्छेद 312"
+      ],
+      "correctIndex": 0,
+      "trick": "Art 249 = State List par law; Art 312 = New All-India Services (dono Rajya Sabha ki special powers hain)."
+    },
+    {
+      "id": "gs_pol_077",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "Who was the first Speaker of the Lok Sabha?",
+      "questionHi": "लोकसभा के पहले अध्यक्ष (Speaker) कौन थे?",
+      "optionsEn": [
+        "M.A. Ayyangar",
+        "G.V. Mavalankar",
+        "Hukam Singh",
+        "Meira Kumar"
+      ],
+      "optionsHi": [
+        "एम.ए. अयंगर",
+        "जी.वी. मावलंकर",
+        "हुकम सिंह",
+        "मीरा कुमार"
+      ],
+      "correctIndex": 1,
+      "trick": "Ganesh Vasudev Mavalankar (first Speaker); Meira Kumar (first Woman Speaker)."
+    },
+    {
+      "id": "gs_pol_078",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "Which Parliamentary Committee is the largest and consists exclusively of 30 Lok Sabha members?",
+      "questionHi": "कौन-सी संसदीय समिति सबसे बड़ी है और इसमें केवल लोकसभा के 30 सदस्य होते हैं?",
+      "optionsEn": [
+        "Public Accounts Committee (PAC)",
+        "Estimates Committee",
+        "Public Undertakings Committee",
+        "Business Advisory Committee"
+      ],
+      "optionsHi": [
+        "लोक लेखा समिति (PAC)",
+        "प्राक्कलन समिति (Estimates Committee)",
+        "सार्वजनिक उपक्रम समिति",
+        "कार्य मंत्रणा समिति"
+      ],
+      "correctIndex": 1,
+      "trick": "Estimates Committee = 30 members (all from Lok Sabha). PAC = 22 members (15 LS + 7 RS)."
+    },
+    {
+      "id": "gs_pol_079",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "What is the 'Zero Hour' in the Indian Parliament?",
+      "questionHi": "भारतीय संसद में 'शून्य काल' (Zero Hour) क्या होता है?",
+      "optionsEn": [
+        "First hour of the sitting",
+        "Informal period immediately after Question Hour (12 noon)",
+        "Last hour before adjournment",
+        "Time reserved for Money Bills"
+      ],
+      "optionsHi": [
+        "बैठक का पहला घंटा",
+        "प्रश्नकाल के तुरंत बाद (दोपहर 12 बजे) का अनौपचारिक समय",
+        "स्थगन से पहले का अंतिम घंटा",
+        "धन विधेयक के लिए आरक्षित समय"
+      ],
+      "correctIndex": 1,
+      "trick": "Zero Hour India ka khud ka innovation hai (1962 se), Rules book me mention nahi hai; 12 baje Question Hour ke baad shuru hota hai."
+    },
+    {
+      "id": "gs_pol_080",
+      "ruleId": 0,
+      "topic": "Parliament",
+      "questionEn": "From which fund can NO money be withdrawn without the approval of Parliament?",
+      "questionHi": "किस निधि से संसद की स्वीकृति के बिना कोई पैसा नहीं निकाला जा सकता?",
+      "optionsEn": [
+        "Contingency Fund of India (Art 267)",
+        "Consolidated Fund of India (Art 266)",
+        "Public Account of India",
+        "PM Relief Fund"
+      ],
+      "optionsHi": [
+        "भारत की आकस्मिकता निधि (अनुच्छेद 267)",
+        "भारत की संचित निधि (अनुच्छेद 266)",
+        "भारत का लोक लेखा",
+        "पीएम राहत कोष"
+      ],
+      "correctIndex": 1,
+      "trick": "Consolidated Fund of India (Art 266) -> Parliament approval zaroori. Contingency Fund (Art 267) -> President ke paas."
+    },
+    {
+      "id": "gs_pol_081",
+      "ruleId": 0,
+      "topic": "State Legislature",
+      "questionEn": "What is the maximum and minimum strength of a State Legislative Assembly (Vidhan Sabha) under Article 170?",
+      "questionHi": "अनुच्छेद 170 के तहत राज्य विधानसभा की अधिकतम और न्यूनतम सदस्य संख्या कितनी निर्धारित है?",
+      "optionsEn": [
+        "Max 500, Min 60",
+        "Max 450, Min 50",
+        "Max 550, Min 40",
+        "Max 400, Min 60"
+      ],
+      "optionsHi": [
+        "अधिकतम 500, न्यूनतम 60",
+        "अधिकतम 450, न्यूनतम 50",
+        "अधिकतम 550, न्यूनतम 40",
+        "अधिकतम 400, न्यूनतम 60"
+      ],
+      "correctIndex": 0,
+      "trick": "Max 500, Min 60 (Exceptions: Goa/Mizoram 40, Sikkim 32)."
+    },
+    {
+      "id": "gs_pol_082",
+      "ruleId": 0,
+      "topic": "State Legislature",
+      "questionEn": "How many Indian states currently have a bicameral legislature (both Vidhan Sabha and Vidhan Parishad)?",
+      "questionHi": "वर्तमान में भारत के कितने राज्यों में द्विसदनीय विधायिका (विधानसभा और विधान परिषद दोनों) है?",
+      "optionsEn": [
+        "5 states",
+        "6 states",
+        "7 states",
+        "8 states"
+      ],
+      "optionsHi": [
+        "5 राज्य",
+        "6 राज्य",
+        "7 राज्य",
+        "8 राज्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'KUMB-AT': Karnataka, UP, Maharashtra, Bihar, Andhra Pradesh, Telangana (6 states)."
+    },
+    {
+      "id": "gs_pol_083",
+      "ruleId": 0,
+      "topic": "Judiciary",
+      "questionEn": "Under which Article was the Supreme Court of India established?",
+      "questionHi": "भारत के सर्वोच्च न्यायालय की स्थापना किस अनुच्छेद के अंतर्गत की गई है?",
+      "optionsEn": [
+        "Article 124",
+        "Article 131",
+        "Article 148",
+        "Article 214"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 124",
+        "अनुच्छेद 131",
+        "अनुच्छेद 148",
+        "अनुच्छेद 214"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick: Supreme Court = 1-2-4 (Art 124); digits palto -> High Court = 2-1-4 (Art 214)!"
+    },
+    {
+      "id": "gs_pol_084",
+      "ruleId": 0,
+      "topic": "Judiciary",
+      "questionEn": "What is the retirement age of a Supreme Court Judge and a High Court Judge respectively?",
+      "questionHi": "सुप्रीम कोर्ट के न्यायाधीश और हाई कोर्ट के न्यायाधीश की सेवानिवृत्ति आयु क्रमशः कितनी है?",
+      "optionsEn": [
+        "65 years and 62 years",
+        "62 years and 60 years",
+        "65 years and 60 years",
+        "70 years and 65 years"
+      ],
+      "optionsHi": [
+        "65 वर्ष और 62 वर्ष",
+        "62 वर्ष और 60 वर्ष",
+        "65 वर्ष और 60 वर्ष",
+        "70 वर्ष और 65 वर्ष"
+      ],
+      "correctIndex": 0,
+      "trick": "SC Judge = 65 years; HC Judge = 62 years (15th Amendment se 60 se 62 hui)."
+    },
+    {
+      "id": "gs_pol_085",
+      "ruleId": 0,
+      "topic": "Judiciary",
+      "questionEn": "Who was the first Woman Judge of the Supreme Court of India?",
+      "questionHi": "भारत के सर्वोच्च न्यायालय की पहली महिला न्यायाधीश कौन थीं?",
+      "optionsEn": [
+        "Justice Anna Chandy",
+        "Justice Leila Seth",
+        "Justice M. Fathima Beevi",
+        "Justice Indu Malhotra"
+      ],
+      "optionsHi": [
+        "न्यायमूर्ति अन्ना चांडी",
+        "न्यायमूर्ति लीला सेठ",
+        "न्यायमूर्ति एम. फातिमा बीवी",
+        "न्यायमूर्ति इंदु मल्होत्रा"
+      ],
+      "correctIndex": 2,
+      "trick": "Fathima Beevi = First Woman Judge of SC (1989); Leila Seth = First Woman CJ of a High Court (HP); Anna Chandy = First Woman HC Judge."
+    },
+    {
+      "id": "gs_pol_086",
+      "ruleId": 0,
+      "topic": "Constitutional Bodies",
+      "questionEn": "Which Article provides for the Election Commission of India?",
+      "questionHi": "भारत के निर्वाचन आयोग (Election Commission of India) का प्रावधान किस अनुच्छेद में है?",
+      "optionsEn": [
         "Article 280",
         "Article 315",
-        "Article 324"
+        "Article 324",
+        "Article 338"
       ],
       "optionsHi": [
-        "अनुच्छेद 263",
         "अनुच्छेद 280",
         "अनुच्छेद 315",
-        "अनुच्छेद 324"
+        "अनुच्छेद 324",
+        "अनुच्छेद 338"
       ],
-      "correctIndex": 1,
-      "trick": "280 = Finance Commission; 315 = UPSC; 324 = Election Commission."
+      "correctIndex": 2,
+      "trick": "Art 324 = Election Commission (25 Jan 1950 ko bana -> National Voters' Day). First CEC: Sukumar Sen."
     },
     {
-      "id": "gs_pol_007",
+      "id": "gs_pol_087",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Impeachment of the President of India is described in which Article?",
-      "questionHi": "भारत के राष्ट्रपति पर महाभियोग (Impeachment) की प्रक्रिया किस अनुच्छेद में है?",
-      "optionsEn": [
-        "Article 52",
-        "Article 61",
-        "Article 72",
-        "Article 76"
-      ],
-      "optionsHi": [
-        "अनुच्छेद 52",
-        "अनुच्छेद 61",
-        "अनुच्छेद 72",
-        "अनुच्छेद 76"
-      ],
-      "correctIndex": 1,
-      "trick": "Article 61 = Impeachment; Article 72 = Pardoning Power; 76 = Attorney General."
-    },
-    {
-      "id": "gs_pol_008",
-      "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Which Constitutional Amendment reduced the voting age from 21 to 18 years?",
-      "questionHi": "किस संविधान संशोधन ने मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी?",
+      "topic": "Constitutional Bodies",
+      "questionEn": "Which Constitutional Amendment lowered the voting age from 21 years to 18 years?",
+      "questionHi": "किस संविधान संशोधन द्वारा मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी गई?",
       "optionsEn": [
         "42nd Amendment",
-        "44th Amendment",
-        "61st Amendment (1988)",
+        "52nd Amendment",
+        "61st Amendment, 1988",
         "73rd Amendment"
       ],
       "optionsHi": [
-        "42वाँ संशोधन",
-        "44वाँ संशोधन",
-        "61वाँ संशोधन (1988)",
-        "73वाँ संशोधन"
+        "42वां संशोधन",
+        "52वां संशोधन",
+        "61वां संशोधन, 1988",
+        "73वां संशोधन"
       ],
       "correctIndex": 2,
-      "trick": "61st Amendment Act 1988 (effective 1989) — Article 326."
+      "trick": "61st Amendment Act 1988 (enforced 1989) -> Article 326 me voting age 21 se 18 hui."
     },
     {
-      "id": "gs_pol_009",
+      "id": "gs_pol_088",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Panchayati Raj Institutions got constitutional status under which Amendment?",
-      "questionHi": "पंचायती राज संस्थाओं को किस संविधान संशोधन द्वारा संवैधानिक दर्जा मिला?",
+      "topic": "Constitutional Bodies",
+      "questionEn": "Who appoints the Comptroller and Auditor General (CAG) of India under Article 148?",
+      "questionHi": "अनुच्छेद 148 के तहत भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति कौन करता है?",
       "optionsEn": [
-        "72nd Amendment",
-        "73rd Amendment (1992)",
-        "74th Amendment (1992)",
-        "86th Amendment"
+        "Prime Minister",
+        "President of India",
+        "Finance Minister",
+        "Parliament"
       ],
       "optionsHi": [
-        "72वाँ संशोधन",
-        "73वाँ संशोधन (1992)",
-        "74वाँ संशोधन (1992)",
-        "86वाँ संशोधन"
+        "प्रधानमंत्री",
+        "भारत के राष्ट्रपति",
+        "वित्त मंत्री",
+        "संसद"
       ],
       "correctIndex": 1,
-      "trick": "73rd = Panchayats (11th Schedule, 29 subjects); 74th = Municipalities (12th Schedule)."
+      "trick": "CAG (Art 148) = Guardian of Public Purse; tenure 6 years or 65 years age."
     },
     {
-      "id": "gs_pol_010",
+      "id": "gs_pol_089",
       "ruleId": 0,
-      "topic": "Polity",
-      "questionEn": "Article 21A (Right to Free & Compulsory Education for age 6–14) was added by:",
-      "questionHi": "अनुच्छेद 21A (6–14 वर्ष के बच्चों को मुफ़्त और अनिवार्य शिक्षा) किस संशोधन से जुड़ा?",
+      "topic": "Constitutional Bodies",
+      "questionEn": "The Finance Commission of India is constituted every 5 years by the President under which Article?",
+      "questionHi": "भारत का वित्त आयोग (Finance Commission) हर 5 वर्ष में राष्ट्रपति द्वारा किस अनुच्छेद के तहत गठित किया जाता है?",
       "optionsEn": [
-        "42nd Amendment",
-        "73rd Amendment",
-        "86th Amendment (2002)",
-        "91st Amendment"
+        "Article 266",
+        "Article 279A",
+        "Article 280",
+        "Article 300"
       ],
       "optionsHi": [
-        "42वाँ संशोधन",
-        "73वाँ संशोधन",
-        "86वाँ संशोधन (2002)",
-        "91वाँ संशोधन"
+        "अनुच्छेद 266",
+        "अनुच्छेद 279A",
+        "अनुच्छेद 280",
+        "अनुच्छेद 300"
       ],
       "correctIndex": 2,
-      "trick": "86th Amendment 2002 ne 11th Fundamental Duty bhi add ki thi."
+      "trick": "Art 280 = Finance Commission (16th FC Chairman: Dr. Arvind Panagariya). Art 279A = GST Council."
+    },
+    {
+      "id": "gs_pol_090",
+      "ruleId": 0,
+      "topic": "Constitutional Bodies",
+      "questionEn": "Which Article establishes the GST Council?",
+      "questionHi": "जीएसटी परिषद (GST Council) की स्थापना किस अनुच्छेद के तहत की गई है?",
+      "optionsEn": [
+        "Article 279A",
+        "Article 280",
+        "Article 246A",
+        "Article 269A"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 279A",
+        "अनुच्छेद 280",
+        "अनुच्छेद 246A",
+        "अनुच्छेद 269A"
+      ],
+      "correctIndex": 0,
+      "trick": "101st Amendment 2016 -> Art 279A = GST Council (Chairman: Union Finance Minister)."
+    },
+    {
+      "id": "gs_pol_091",
+      "ruleId": 0,
+      "topic": "Constitutional Bodies",
+      "questionEn": "Union Public Service Commission (UPSC) is established under which Article?",
+      "questionHi": "संघ लोक सेवा आयोग (UPSC) किस अनुच्छेद के अंतर्गत स्थापित है?",
+      "optionsEn": [
+        "Article 312",
+        "Article 315",
+        "Article 320",
+        "Article 324"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 312",
+        "अनुच्छेद 315",
+        "अनुच्छेद 320",
+        "अनुच्छेद 324"
+      ],
+      "correctIndex": 1,
+      "trick": "Art 315 = UPSC & State PSCs; tenure 6 years or 65 years age (SPSC: 62 years)."
+    },
+    {
+      "id": "gs_pol_092",
+      "ruleId": 0,
+      "topic": "Constitutional Bodies",
+      "questionEn": "Which Article deals with the National Commission for Scheduled Castes (NCSC)?",
+      "questionHi": "राष्ट्रीय अनुसूचित जाति आयोग (NCSC) किस अनुच्छेद से संबंधित है?",
+      "optionsEn": [
+        "Article 338",
+        "Article 338A",
+        "Article 338B",
+        "Article 340"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 338",
+        "अनुच्छेद 338A",
+        "अनुच्छेद 338B",
+        "अनुच्छेद 340"
+      ],
+      "correctIndex": 0,
+      "trick": "338 = NCSC (SC), 338A = NCST (ST, 89th Amend), 338B = NCBC (OBC, 102nd Amend)."
+    },
+    {
+      "id": "gs_pol_093",
+      "ruleId": 0,
+      "topic": "Panchayati Raj",
+      "questionEn": "Which state was the first in India to inaugurate the Panchayati Raj system on 2 October 1959?",
+      "questionHi": "2 अक्टूबर 1959 को पंचायती राज व्यवस्था शुरू करने वाला भारत का पहला राज्य कौन-सा था?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Rajasthan (Nagaur)",
+        "Gujarat",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "राजस्थान (नागौर)",
+        "गुजरात",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "2 Oct 1959 ko Nagaur (Rajasthan) me PM Nehru ne shuru kiya; dusra state Andhra Pradesh tha."
+    },
+    {
+      "id": "gs_pol_094",
+      "ruleId": 0,
+      "topic": "Panchayati Raj",
+      "questionEn": "Which committee recommended the three-tier Panchayati Raj system in India?",
+      "questionHi": "भारत में त्रि-स्तरीय पंचायती राज व्यवस्था की सिफारिश किस समिति ने की थी?",
+      "optionsEn": [
+        "Ashok Mehta Committee",
+        "Balwant Rai Mehta Committee (1957)",
+        "L.M. Singhvi Committee",
+        "G.V.K. Rao Committee"
+      ],
+      "optionsHi": [
+        "अशोक मेहता समिति",
+        "बलवंत राय मेहता समिति (1957)",
+        "एल.एम. सिंघवी समिति",
+        "जी.वी.के. राव समिति"
+      ],
+      "correctIndex": 1,
+      "trick": "Balwant Rai Mehta (3 names = 3-tier); Ashok Mehta (2 names = 2-tier); L.M. Singhvi = Constitutional status."
+    },
+    {
+      "id": "gs_pol_095",
+      "ruleId": 0,
+      "topic": "Panchayati Raj",
+      "questionEn": "What is the minimum age required to contest a Panchayat election?",
+      "questionHi": "पंचायत चुनाव लड़ने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+      "optionsEn": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "30 years"
+      ],
+      "optionsHi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष"
+      ],
+      "correctIndex": 1,
+      "trick": "Vote = 18 yrs; Panchayat/Municipality candidate = 21 yrs; Lok Sabha/MLA = 25 yrs."
+    },
+    {
+      "id": "gs_pol_096",
+      "ruleId": 0,
+      "topic": "Emergency",
+      "questionEn": "Under which Article is a National Emergency proclaimed in India?",
+      "questionHi": "भारत में राष्ट्रीय आपातकाल (National Emergency) किस अनुच्छेद के तहत घोषित किया जाता है?",
+      "optionsEn": [
+        "Article 352",
+        "Article 356",
+        "Article 360",
+        "Article 365"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 352",
+        "अनुच्छेद 356",
+        "अनुच्छेद 360",
+        "अनुच्छेद 365"
+      ],
+      "correctIndex": 0,
+      "trick": "352 = National Emergency (3 baar laga: 1962, 1971, 1975); 356 = President's Rule; 360 = Financial Emergency."
+    },
+    {
+      "id": "gs_pol_097",
+      "ruleId": 0,
+      "topic": "Emergency",
+      "questionEn": "How many times has a Financial Emergency (Article 360) been declared in India so far?",
+      "questionHi": "भारत में अब तक वित्तीय आपातकाल (अनुच्छेद 360) कितनी बार घोषित किया गया है?",
+      "optionsEn": [
+        "Once",
+        "Twice",
+        "Thrice",
+        "Never (Zero times)"
+      ],
+      "optionsHi": [
+        "एक बार",
+        "दो बार",
+        "तीन बार",
+        "कभी नहीं (शून्य बार)"
+      ],
+      "correctIndex": 3,
+      "trick": "Financial Emergency (Art 360) India me aaj tak KABHI nahi laga (0 times)."
+    },
+    {
+      "id": "gs_pol_098",
+      "ruleId": 0,
+      "topic": "Emergency",
+      "questionEn": "Which Amendment replaced the term 'Internal Disturbance' with 'Armed Rebellion' in Article 352?",
+      "questionHi": "किस संशोधन द्वारा अनुच्छेद 352 में 'आंतरिक अशांति' शब्द को बदलकर 'सशस्त्र विद्रोह' (Armed Rebellion) कर दिया गया?",
+      "optionsEn": [
+        "42nd Amendment",
+        "44th Amendment, 1978",
+        "52nd Amendment",
+        "61st Amendment"
+      ],
+      "optionsHi": [
+        "42वां संशोधन",
+        "44वां संशोधन, 1978",
+        "52वां संशोधन",
+        "61वां संशोधन"
+      ],
+      "correctIndex": 1,
+      "trick": "44th Amendment 1978 ne 'Internal Disturbance' hatakar 'Armed Rebellion' aur written Cabinet advice compulsory kiya."
+    },
+    {
+      "id": "gs_pol_099",
+      "ruleId": 0,
+      "topic": "Amendments",
+      "questionEn": "Which Constitutional Amendment Act is known as the 'Nari Shakti Vandan Adhiniyam' (33% Women's Reservation)?",
+      "questionHi": "किस संविधान संशोधन अधिनियम को 'नारी शक्ति वंदन अधिनियम' (33% महिला आरक्षण) के रूप में जाना जाता है?",
+      "optionsEn": [
+        "103rd Amendment",
+        "104th Amendment",
+        "105th Amendment",
+        "106th Amendment, 2023"
+      ],
+      "optionsHi": [
+        "103वां संशोधन",
+        "104वां संशोधन",
+        "105वां संशोधन",
+        "106वां संशोधन, 2023"
+      ],
+      "correctIndex": 3,
+      "trick": "106th Amendment Act 2023 (128th Bill) = Lok Sabha, State Assemblies & Delhi Assembly me 33% Women's Reservation."
+    },
+    {
+      "id": "gs_pol_100",
+      "ruleId": 0,
+      "topic": "Non-Constitutional",
+      "questionEn": "NITI Aayog replaced the Planning Commission on which date?",
+      "questionHi": "नीति आयोग (NITI Aayog) ने किस तिथि को योजना आयोग का स्थान लिया था?",
+      "optionsEn": [
+        "1 January 2014",
+        "1 January 2015",
+        "15 August 2014",
+        "1 April 2015"
+      ],
+      "optionsHi": [
+        "1 जनवरी 2014",
+        "1 जनवरी 2015",
+        "15 अगस्त 2014",
+        "1 अप्रैल 2015"
+      ],
+      "correctIndex": 1,
+      "trick": "1 Jan 2015 — NITI (National Institution for Transforming India) is a non-constitutional, non-statutory body chaired by the PM."
     }
   ]
 }

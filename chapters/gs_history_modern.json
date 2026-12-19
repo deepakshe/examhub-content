@@ -2,218 +2,2108 @@
   "id": "gs_history_modern",
   "section": "gs",
   "subject": "History (GS)",
-  "title": "Modern Indian History PYQs",
-  "subtitle": "1757 to 1947 — Freedom Struggle, Movements & Sessions",
+  "title": "Modern Indian History: 1757 to 1947 (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
   "questions": [
     {
       "id": "gs_his_001",
       "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "The Battle of Plassey was fought in which year?",
-      "questionHi": "प्लासी का युद्ध किस वर्ष लड़ा गया था?",
+      "topic": "British Expansion",
+      "questionEn": "In which year was the Battle of Plassey fought between Siraj-ud-Daulah and Robert Clive?",
+      "questionHi": "सिराजुद्दौला और रॉबर्ट क्लाइव के बीच प्लासी का युद्ध किस वर्ष लड़ा गया था?",
       "optionsEn": [
         "1757",
         "1761",
         "1764",
-        "1857"
+        "1765"
       ],
       "optionsHi": [
         "1757",
         "1761",
         "1764",
-        "1857"
+        "1765"
       ],
       "correctIndex": 0,
-      "trick": "23 June 1757 (Robert Clive vs Siraj-ud-Daulah); Battle of Buxar = 1764."
+      "trick": "23 June 1757 = Battle of Plassey (Mir Jafar ne dhokha diya); 1764 = Battle of Buxar (Hector Munro)."
     },
     {
       "id": "gs_his_002",
       "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "Who founded the Brahmo Samaj in 1828?",
-      "questionHi": "1828 में ब्रह्म समाज की स्थापना किसने की थी?",
+      "topic": "British Expansion",
+      "questionEn": "Who led the British East India Company forces in the Battle of Buxar (1764)?",
+      "questionHi": "1764 के बक्सर के युद्ध में ब्रिटिश ईस्ट इंडिया कंपनी की सेना का नेतृत्व किसने किया था?",
       "optionsEn": [
-        "Swami Vivekananda",
-        "Raja Ram Mohan Roy",
-        "Dayananda Saraswati",
-        "Ishwar Chandra Vidyasagar"
+        "Robert Clive",
+        "Major Hector Munro",
+        "Warren Hastings",
+        "Lord Cornwallis"
       ],
       "optionsHi": [
-        "स्वामी विवेकानंद",
-        "राजा राममोहन राय",
-        "दयानंद सरस्वती",
-        "ईश्वर चंद्र विद्यासागर"
+        "रॉबर्ट क्लाइव",
+        "मेजर हेक्टर मुनरो",
+        "वॉरेन हेस्टिंग्स",
+        "लॉर्ड कॉर्नवालिस"
       ],
       "correctIndex": 1,
-      "trick": "Raja Ram Mohan Roy (Father of Indian Renaissance; Arya Samaj = Dayananda Saraswati 1875)."
+      "trick": "Buxar (1764) = Hector Munro vs Mir Qasim + Shuja-ud-Daulah + Shah Alam II -> Treaty of Allahabad (1765)."
     },
     {
       "id": "gs_his_003",
       "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "Who founded the Indian National Congress (INC) in 1885?",
-      "questionHi": "1885 में भारतीय राष्ट्रीय कांग्रेस (INC) की स्थापना किसने की थी?",
+      "topic": "British Expansion",
+      "questionEn": "Who introduced the Permanent Settlement (Zamindari System) in Bengal in 1793?",
+      "questionHi": "1793 में बंगाल में स्थायी बंदोबस्त (ज़मींदारी प्रथा) किसने शुरू की थी?",
+      "optionsEn": [
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord Wellesley",
+        "Thomas Munro"
+      ],
+      "optionsHi": [
+        "वॉरेन हेस्टिंग्स",
+        "लॉर्ड कॉर्नवालिस",
+        "लॉर्ड वेलेज़ली",
+        "थॉमस मुनरो"
+      ],
+      "correctIndex": 1,
+      "trick": "Permanent Settlement = Lord Cornwallis (1793); Ryotwari = Thomas Munro; Mahalwari = Holt Mackenzie."
+    },
+    {
+      "id": "gs_his_004",
+      "ruleId": 0,
+      "topic": "British Expansion",
+      "questionEn": "Who introduced the Subsidiary Alliance system in India in 1798?",
+      "questionHi": "1798 में भारत में सहायक संधि (Subsidiary Alliance) प्रणाली किसने शुरू की थी?",
+      "optionsEn": [
+        "Lord Dalhousie",
+        "Lord Wellesley",
+        "Lord Hastings",
+        "Lord Canning"
+      ],
+      "optionsHi": [
+        "लॉर्ड डलहौज़ी",
+        "लॉर्ड वेलेज़ली",
+        "लॉर्ड हेस्टिंग्स",
+        "लॉर्ड कैनिंग"
+      ],
+      "correctIndex": 1,
+      "trick": "Lord Wellesley (1798) — Nizam of Hyderabad pehla ruler tha jisne Subsidiary Alliance sign ki."
+    },
+    {
+      "id": "gs_his_005",
+      "ruleId": 0,
+      "topic": "British Expansion",
+      "questionEn": "Who introduced the 'Doctrine of Lapse' and annexed Satara as the first state in 1848?",
+      "questionHi": "'व्यपगत का सिद्धांत' (Doctrine of Lapse) किसने लागू किया और 1848 में सबसे पहले सतारा को हड़पा?",
+      "optionsEn": [
+        "Lord Wellesley",
+        "Lord Dalhousie",
+        "Lord Canning",
+        "Lord Bentinck"
+      ],
+      "optionsHi": [
+        "लॉर्ड वेलेज़ली",
+        "लॉर्ड डलहौज़ी",
+        "लॉर्ड कैनिंग",
+        "लॉर्ड बेंटिंक"
+      ],
+      "correctIndex": 1,
+      "trick": "Lord Dalhousie: Satara (1848) -> Jaitpur & Sambalpur (1849) -> Udaipur -> Jhansi (1853) -> Nagpur (1854)."
+    },
+    {
+      "id": "gs_his_006",
+      "ruleId": 0,
+      "topic": "British Expansion",
+      "questionEn": "During whose tenure was the first passenger railway line in India opened between Bombay and Thane in 1853?",
+      "questionHi": "भारत में पहली यात्री रेलवे लाइन 1853 में बॉम्बे से ठाणे के बीच किसके कार्यकाल में चली थी?",
+      "optionsEn": [
+        "Lord Canning",
+        "Lord Dalhousie",
+        "Lord Hardinge",
+        "Lord William Bentinck"
+      ],
+      "optionsHi": [
+        "लॉर्ड कैनिंग",
+        "लॉर्ड डलहौज़ी",
+        "लॉर्ड हार्डिंग",
+        "लॉर्ड विलियम बेंटिंक"
+      ],
+      "correctIndex": 1,
+      "trick": "16 April 1853 (34 km, Bombay to Thane) — Lord Dalhousie (Father of Indian Railways & Telegraph)."
+    },
+    {
+      "id": "gs_his_007",
+      "ruleId": 0,
+      "topic": "Governor-Generals",
+      "questionEn": "Who was the first Governor-General of Bengal under the Regulating Act of 1773?",
+      "questionHi": "1773 के रेगुलेटिंग एक्ट के तहत बंगाल के पहले गवर्नर-जनरल कौन बने थे?",
+      "optionsEn": [
+        "Robert Clive",
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord William Bentinck"
+      ],
+      "optionsHi": [
+        "रॉबर्ट क्लाइव",
+        "वॉरेन हेस्टिंग्स",
+        "लॉर्ड कॉर्नवालिस",
+        "लॉर्ड विलियम बेंटिंक"
+      ],
+      "correctIndex": 1,
+      "trick": "Bengal ka 1st Governor-General = Warren Hastings (1773); India ka 1st GG = William Bentinck (1833); 1st Viceroy = Canning (1858)."
+    },
+    {
+      "id": "gs_his_008",
+      "ruleId": 0,
+      "topic": "Governor-Generals",
+      "questionEn": "Who abolished the practice of Sati in 1829 with the support of Raja Ram Mohan Roy?",
+      "questionHi": "राजा राममोहन राय के सहयोग से 1829 में सती प्रथा को किसने समाप्त किया था?",
+      "optionsEn": [
+        "Lord Dalhousie",
+        "Lord William Bentinck",
+        "Lord Ripon",
+        "Lord Cornwallis"
+      ],
+      "optionsHi": [
+        "लॉर्ड डलहौज़ी",
+        "लॉर्ड विलियम बेंटिंक",
+        "लॉर्ड रिपन",
+        "लॉर्ड कॉर्नवालिस"
+      ],
+      "correctIndex": 1,
+      "trick": "Regulation XVII of 1829 — Lord William Bentinck ne Sati pratha band karwayi."
+    },
+    {
+      "id": "gs_his_009",
+      "ruleId": 0,
+      "topic": "Governor-Generals",
+      "questionEn": "Who is known as the 'Father of Local Self-Government' in India (1882 Resolution)?",
+      "questionHi": "भारत में 'स्थानीय स्वशासन का जनक' (Father of Local Self-Government) किसे कहा जाता है?",
+      "optionsEn": [
+        "Lord Lytton",
+        "Lord Ripon",
+        "Lord Curzon",
+        "Lord Mayo"
+      ],
+      "optionsHi": [
+        "लॉर्ड लिटन",
+        "लॉर्ड रिपन",
+        "लॉर्ड कर्ज़न",
+        "लॉर्ड मेयो"
+      ],
+      "correctIndex": 1,
+      "trick": "Lord Ripon (1880–84) = Local Self-Govt (1882), Vernacular Press Act repeal, Ilbert Bill, First regular Census (1881)."
+    },
+    {
+      "id": "gs_his_010",
+      "ruleId": 0,
+      "topic": "Governor-Generals",
+      "questionEn": "Who passed the Vernacular Press Act of 1878 to curb Indian-language newspapers?",
+      "questionHi": "भारतीय भाषा के समाचार पत्रों पर रोक लगाने के लिए 1878 का वर्नाक्यूलर प्रेस एक्ट किसने पारित किया था?",
+      "optionsEn": [
+        "Lord Ripon",
+        "Lord Lytton",
+        "Lord Curzon",
+        "Lord Dufferin"
+      ],
+      "optionsHi": [
+        "लॉर्ड रिपन",
+        "लॉर्ड लिटन",
+        "लॉर्ड कर्ज़न",
+        "लॉर्ड डफरिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Lord Lytton ne 1878 me lagaya; Lord Ripon ne 1882 me hataya."
+    },
+    {
+      "id": "gs_his_011",
+      "ruleId": 0,
+      "topic": "Governor-Generals",
+      "questionEn": "Under which Viceroy was the first synchronous (regular) Census of India conducted in 1881?",
+      "questionHi": "भारत की पहली नियमित जनगणना 1881 में किस वायसराय के कार्यकाल में हुई थी?",
+      "optionsEn": [
+        "Lord Mayo",
+        "Lord Ripon",
+        "Lord Lytton",
+        "Lord Curzon"
+      ],
+      "optionsHi": [
+        "लॉर्ड मेयो",
+        "लॉर्ड रिपन",
+        "लॉर्ड लिटन",
+        "लॉर्ड कर्ज़न"
+      ],
+      "correctIndex": 1,
+      "trick": "First non-synchronous Census = 1872 (Lord Mayo); First regular Census = 1881 (Lord Ripon)."
+    },
+    {
+      "id": "gs_his_012",
+      "ruleId": 0,
+      "topic": "Revolt of 1857",
+      "questionEn": "Where did the Revolt of 1857 formally break out on 10 May 1857?",
+      "questionHi": "10 मई 1857 को 1857 की क्रांति की औपचारिक शुरुआत कहाँ से हुई थी?",
+      "optionsEn": [
+        "Barrackpore",
+        "Meerut",
+        "Delhi",
+        "Kanpur"
+      ],
+      "optionsHi": [
+        "बैरकपुर",
+        "मेरठ",
+        "दिल्ली",
+        "कानपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Mangal Pandey (34th Native Infantry) ne 29 March 1857 ko Barrackpore me chingari lagayi; revolt 10 May 1857 ko Meerut se shuru hua."
+    },
+    {
+      "id": "gs_his_013",
+      "ruleId": 0,
+      "topic": "Revolt of 1857",
+      "questionEn": "Who led the Revolt of 1857 in Bihar (Jagdishpur)?",
+      "questionHi": "बिहार (जगदीशपुर) में 1857 की क्रांति का नेतृत्व किसने किया था?",
+      "optionsEn": [
+        "Nana Saheb",
+        "Kunwar Singh",
+        "Tantia Tope",
+        "Khan Bahadur Khan"
+      ],
+      "optionsHi": [
+        "नाना साहेब",
+        "कुंवर सिंह",
+        "तात्या टोपे",
+        "खान बहादुर खान"
+      ],
+      "correctIndex": 1,
+      "trick": "Veer Kunwar Singh (80-year-old zamindar of Jagdishpur, Arrah, Bihar)."
+    },
+    {
+      "id": "gs_his_014",
+      "ruleId": 0,
+      "topic": "Revolt of 1857",
+      "questionEn": "Who led the 1857 Revolt in Lucknow (Awadh)?",
+      "questionHi": "लखनऊ (अवध) में 1857 की क्रांति का नेतृत्व किसने किया था?",
+      "optionsEn": [
+        "Rani Lakshmibai",
+        "Begum Hazrat Mahal",
+        "Rani Avantibai",
+        "Zeenat Mahal"
+      ],
+      "optionsHi": [
+        "रानी लक्ष्मीबाई",
+        "बेगम हज़रत महल",
+        "रानी अवंतीबाई",
+        "जीनत महल"
+      ],
+      "correctIndex": 1,
+      "trick": "Lucknow = Begum Hazrat Mahal; Kanpur = Nana Saheb & Tantia Tope; Jhansi = Rani Lakshmibai."
+    },
+    {
+      "id": "gs_his_015",
+      "ruleId": 0,
+      "topic": "Revolt of 1857",
+      "questionEn": "Who called the Revolt of 1857 the 'First War of Indian Independence'?",
+      "questionHi": "1857 की क्रांति को 'भारत का प्रथम स्वतंत्रता संग्राम' किसने कहा था?",
+      "optionsEn": [
+        "R.C. Majumdar",
+        "V.D. Savarkar",
+        "S.N. Sen",
+        "Karl Marx"
+      ],
+      "optionsHi": [
+        "आर.सी. मजूमदार",
+        "वी.डी. सावरकर",
+        "एस.एन. सेन",
+        "कार्ल मार्क्स"
+      ],
+      "correctIndex": 1,
+      "trick": "Vinayak Damodar Savarkar ne apni book 'The Indian War of Independence of 1857' me kaha."
+    },
+    {
+      "id": "gs_his_016",
+      "ruleId": 0,
+      "topic": "Revolt of 1857",
+      "questionEn": "Who was the Governor-General of India during the Revolt of 1857 and later became the first Viceroy?",
+      "questionHi": "1857 की क्रांति के समय भारत के गवर्नर-जनरल कौन थे, जो बाद में पहले वायसराय बने?",
+      "optionsEn": [
+        "Lord Dalhousie",
+        "Lord Canning",
+        "Lord Elgin",
+        "Lord Lawrence"
+      ],
+      "optionsHi": [
+        "लॉर्ड डलहौज़ी",
+        "लॉर्ड कैनिंग",
+        "लॉर्ड एल्गिन",
+        "लॉर्ड लॉरेंस"
+      ],
+      "correctIndex": 1,
+      "trick": "Government of India Act 1858 -> East India Company rule khatam, Lord Canning 1st Viceroy bane."
+    },
+    {
+      "id": "gs_his_017",
+      "ruleId": 0,
+      "topic": "British Expansion",
+      "questionEn": "Which Battle in 1760 ended French political ambitions in India?",
+      "questionHi": "1760 के किस युद्ध ने भारत में फ्रांसीसियों की राजनीतिक महत्वाकांक्षाओं को समाप्त कर दिया?",
+      "optionsEn": [
+        "Battle of Plassey",
+        "Battle of Wandiwash",
+        "Battle of Buxar",
+        "Battle of Adyar"
+      ],
+      "optionsHi": [
+        "प्लासी का युद्ध",
+        "वांडीवाश का युद्ध",
+        "बक्सर का युद्ध",
+        "अडयार का युद्ध"
+      ],
+      "correctIndex": 1,
+      "trick": "Battle of Wandiwash (1760, 3rd Carnatic War): British (Sir Eyre Coote) defeated French (Count de Lally)."
+    },
+    {
+      "id": "gs_his_018",
+      "ruleId": 0,
+      "topic": "British Expansion",
+      "questionEn": "Which Act ended the trade monopoly of the East India Company in India (except tea and trade with China)?",
+      "questionHi": "किस अधिनियम ने भारत में ईस्ट इंडिया कंपनी का व्यापारिक एकाधिकार (चाय और चीन को छोड़कर) समाप्त कर दिया?",
+      "optionsEn": [
+        "Charter Act of 1813",
+        "Charter Act of 1833",
+        "Pitt's India Act 1784",
+        "Regulating Act 1773"
+      ],
+      "optionsHi": [
+        "चार्टर एक्ट 1813",
+        "चार्टर एक्ट 1833",
+        "पिट्स इंडिया एक्ट 1784",
+        "रेगुलेटिंग एक्ट 1773"
+      ],
+      "correctIndex": 0,
+      "trick": "1813 = Monopoly ended except tea & China; 1833 = Complete trade monopoly ended."
+    },
+    {
+      "id": "gs_his_019",
+      "ruleId": 0,
+      "topic": "British Expansion",
+      "questionEn": "Who was the Portuguese explorer who reached Calicut (Kerala) in May 1498?",
+      "questionHi": "मई 1498 में कालीकट (केरल) पहुंचने वाला पुर्तगाली यात्री कौन था?",
+      "optionsEn": [
+        "Alfonso de Albuquerque",
+        "Vasco da Gama",
+        "Francisco de Almeida",
+        "Pedro Alvares Cabral"
+      ],
+      "optionsHi": [
+        "अल्फांसो डी अल्बुकर्क",
+        "वास्को डी गामा",
+        "फ्रांसिस्को डी अल्मीडा",
+        "पेड्रो अल्वारेस कैब्राल"
+      ],
+      "correctIndex": 1,
+      "trick": "Vasco da Gama (1498) — Calicut ke ruler Zamorin ne swagat kiya; Almeida ne Blue Water Policy di; Albuquerque ne 1510 me Goa jeeta."
+    },
+    {
+      "id": "gs_his_020",
+      "ruleId": 0,
+      "topic": "British Expansion",
+      "questionEn": "The Widow Remarriage Act of 1856 was passed mainly due to the efforts of:",
+      "questionHi": "1856 का विधवा पुनर्विवाह अधिनियम मुख्य रूप से किसके प्रयासों से पारित हुआ था?",
+      "optionsEn": [
+        "Raja Ram Mohan Roy",
+        "Ishwar Chandra Vidyasagar",
+        "Swami Dayanand Saraswati",
+        "Jyotirao Phule"
+      ],
+      "optionsHi": [
+        "राजा राममोहन राय",
+        "ईश्वर चंद्र विद्यासागर",
+        "स्वामी दयानंद सरस्वती",
+        "ज्योतिराव फुले"
+      ],
+      "correctIndex": 1,
+      "trick": "Ishwar Chandra Vidyasagar ke efforts se Lord Dalhousie ne draft kiya aur Lord Canning ne 1856 me pass kiya."
+    },
+    {
+      "id": "gs_his_021",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the Brahmo Samaj in Calcutta in 1828?",
+      "questionHi": "1828 में कलकत्ता में ब्रह्म समाज की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Debendranath Tagore",
+        "Raja Ram Mohan Roy",
+        "Keshab Chandra Sen",
+        "Swami Vivekananda"
+      ],
+      "optionsHi": [
+        "देवेंद्रनाथ टैगोर",
+        "राजा राममोहन राय",
+        "केशव चंद्र सेन",
+        "स्वामी विवेकानंद"
+      ],
+      "correctIndex": 1,
+      "trick": "Raja Ram Mohan Roy: Atmiya Sabha (1815), Brahmo Samaj (1828), Sambad Kaumudi newspaper; 'Raja' title Akbar II ne diya."
+    },
+    {
+      "id": "gs_his_022",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the Arya Samaj in Bombay in 1875 and gave the slogan 'Go Back to the Vedas'?",
+      "questionHi": "1875 में बॉम्बे में आर्य समाज की स्थापना किसने की और 'वेदों की ओर लौटो' का नारा दिया?",
+      "optionsEn": [
+        "Swami Vivekananda",
+        "Swami Dayanand Saraswati",
+        "Ramakrishna Paramahamsa",
+        "Atmaram Pandurang"
+      ],
+      "optionsHi": [
+        "स्वामी विवेकानंद",
+        "स्वामी दयानंद सरस्वती",
+        "रामकृष्ण परमहंस",
+        "आत्माराम पांडुरंग"
+      ],
+      "correctIndex": 1,
+      "trick": "Swami Dayanand Saraswati (original name Mool Shankar) -> Arya Samaj (1875) + book 'Satyarth Prakash'."
+    },
+    {
+      "id": "gs_his_023",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the Satyashodhak Samaj in 1873 and wrote 'Gulamgiri'?",
+      "questionHi": "1873 में सत्यशोधक समाज की स्थापना किसने की और 'गुलामगिरी' पुस्तक लिखी?",
+      "optionsEn": [
+        "Dr. B.R. Ambedkar",
+        "Jyotirao Phule",
+        "Gopal Hari Deshmukh",
+        "Mahadev Govind Ranade"
+      ],
+      "optionsHi": [
+        "डॉ. बी.आर. अंबेडकर",
+        "ज्योतिराव फुले",
+        "गोपाल हरि देशमुख",
+        "महादेव गोविंद रानाडे"
+      ],
+      "correctIndex": 1,
+      "trick": "Mahatma Jyotirao Phule (Pune, 1873) -> Satyashodhak Samaj & Gulamgiri."
+    },
+    {
+      "id": "gs_his_024",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the Ramakrishna Mission in 1897 at Belur Math?",
+      "questionHi": "1897 में बेलूर मठ में रामकृष्ण मिशन की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Ramakrishna Paramahamsa",
+        "Swami Vivekananda",
+        "Sri Aurobindo",
+        "Sister Nivedita"
+      ],
+      "optionsHi": [
+        "रामकृष्ण परमहंस",
+        "स्वामी विवेकानंद",
+        "श्री अरबिंदो",
+        "सिस्टर निवेदिता"
+      ],
+      "correctIndex": 1,
+      "trick": "Swami Vivekananda (Narendranath Datta) — 1893 Chicago World Parliament of Religions speech, 1897 Ramakrishna Mission."
+    },
+    {
+      "id": "gs_his_025",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the Prarthana Samaj in Bombay in 1867?",
+      "questionHi": "1867 में बॉम्बे में प्रार्थना समाज की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Atmaram Pandurang",
+        "Jyotirao Phule",
+        "Dadabhai Naoroji",
+        "B.G. Tilak"
+      ],
+      "optionsHi": [
+        "आत्माराम पांडुरंग",
+        "ज्योतिराव फुले",
+        "दादाभाई नौरोजी",
+        "बाल गंगाधर तिलक"
+      ],
+      "correctIndex": 0,
+      "trick": "Dr. Atmaram Pandurang (1867); baad me M.G. Ranade ne ise popular banaya."
+    },
+    {
+      "id": "gs_his_026",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the Aligarh Muslim University (originally Mohammedan Anglo-Oriental College in 1875)?",
+      "questionHi": "1875 में मोहम्मडन एंग्लो-ओरिएंटल कॉलेज (बाद में अलीगढ़ मुस्लिम विश्वविद्यालय) की स्थापना किसने की?",
+      "optionsEn": [
+        "Maulana Abul Kalam Azad",
+        "Sir Syed Ahmad Khan",
+        "Muhammad Ali Jinnah",
+        "Shaukat Ali"
+      ],
+      "optionsHi": [
+        "मौलाना अबुल कलाम आज़ाद",
+        "सर सैयद अहमद खान",
+        "मुहम्मद अली जिन्ना",
+        "शौकत अली"
+      ],
+      "correctIndex": 1,
+      "trick": "Sir Syed Ahmad Khan (1875 -> 1920 me AMU bana)."
+    },
+    {
+      "id": "gs_his_027",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Where was the Indian headquarters of the Theosophical Society established in 1882?",
+      "questionHi": "1882 में थियोसोफिकल सोसायटी का भारतीय मुख्यालय कहाँ स्थापित किया गया था?",
+      "optionsEn": [
+        "Bombay",
+        "Adyar (Madras)",
+        "Calcutta",
+        "Varanasi"
+      ],
+      "optionsHi": [
+        "बॉम्बे",
+        "अड्यार (मद्रास)",
+        "कलकत्ता",
+        "वाराणसी"
+      ],
+      "correctIndex": 1,
+      "trick": "1875 me New York me Madame Blavatsky & Colonel Olcott ne banayi; 1882 me India HQ Adyar (Madras) bana; Annie Besant ne lead kiya."
+    },
+    {
+      "id": "gs_his_028",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the 'Servants of India Society' in 1905?",
+      "questionHi": "1905 में 'सर्वेंट्स ऑफ इंडिया सोसायटी' की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Bal Gangadhar Tilak",
+        "Gopal Krishna Gokhale",
+        "Lala Lajpat Rai",
+        "Dadabhai Naoroji"
+      ],
+      "optionsHi": [
+        "बाल गंगाधर तिलक",
+        "गोपाल कृष्ण गोखले",
+        "लाला लाजपत राय",
+        "दादाभाई नौरोजी"
+      ],
+      "correctIndex": 1,
+      "trick": "Gopal Krishna Gokhale (Mahatma Gandhi ke political guru) ne 1905 me Pune me banayi."
+    },
+    {
+      "id": "gs_his_029",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who started the Young Bengal Movement in Calcutta?",
+      "questionHi": "कलकत्ता में 'यंग बंगाल आंदोलन' की शुरुआत किसने की थी?",
+      "optionsEn": [
+        "Henry Vivian Derozio",
+        "Surendranath Banerjee",
+        "Bankim Chandra Chatterjee",
+        "David Hare"
+      ],
+      "optionsHi": [
+        "हेनरी विवियन डेरोजियो",
+        "सुरेंद्रनाथ बनर्जी",
+        "बंकिम चंद्र चटर्जी",
+        "डेविड हेयर"
+      ],
+      "correctIndex": 0,
+      "trick": "Henry Louis Vivian Derozio (Hindu College, Calcutta ke young teacher)."
+    },
+    {
+      "id": "gs_his_030",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the 'Self-Respect Movement' in Tamil Nadu in 1925?",
+      "questionHi": "1925 में तमिलनाडु में 'आत्मसम्मान आंदोलन' (Self-Respect Movement) किसने शुरू किया था?",
+      "optionsEn": [
+        "C. Rajagopalachari",
+        "E.V. Ramasamy (Periyar)",
+        "Sri Narayana Guru",
+        "C.N. Annadurai"
+      ],
+      "optionsHi": [
+        "सी. राजगोपालाचारी",
+        "ई.वी. रामास्वामी (पेरियार)",
+        "श्री नारायण गुरु",
+        "सी.एन. अन्नादुरई"
+      ],
+      "correctIndex": 1,
+      "trick": "E.V. Ramasamy Naicker (Periyar) = Self-Respect Movement (1925)."
+    },
+    {
+      "id": "gs_his_031",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who propounded the 'Drain of Wealth' theory in his book 'Poverty and Un-British Rule in India'?",
+      "questionHi": "अपनी पुस्तक 'पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया' में 'धन की निकासी' (Drain of Wealth) सिद्धांत किसने दिया?",
+      "optionsEn": [
+        "R.C. Dutt",
+        "Dadabhai Naoroji",
+        "M.G. Ranade",
+        "G.K. Gokhale"
+      ],
+      "optionsHi": [
+        "आर.सी. दत्त",
+        "दादाभाई नौरोजी",
+        "एम.जी. रानाडे",
+        "जी.के. गोखले"
+      ],
+      "correctIndex": 1,
+      "trick": "Dadabhai Naoroji = Grand Old Man of India, pehle Indian British MP (1892), 3 baar INC President."
+    },
+    {
+      "id": "gs_his_032",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who started the newspapers 'Kesari' (Marathi) and 'Mahratta' (English)?",
+      "questionHi": "'केसरी' (मराठी) और 'मराठा' (अंग्रेज़ी) समाचार पत्र किसने शुरू किए थे?",
+      "optionsEn": [
+        "Gopal Krishna Gokhale",
+        "Bal Gangadhar Tilak",
+        "Bipin Chandra Pal",
+        "Lala Lajpat Rai"
+      ],
+      "optionsHi": [
+        "गोपाल कृष्ण गोखले",
+        "बाल गंगाधर तिलक",
+        "बिपिन चंद्र पाल",
+        "लाला लाजपत राय"
+      ],
+      "correctIndex": 1,
+      "trick": "Dhyan rakhna: Kesari = Marathi me, Mahratta = English me! Dono Lokmanya Tilak ne start kiye."
+    },
+    {
+      "id": "gs_his_033",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who was the founder of the 'Tattvabodhini Sabha' (1839)?",
+      "questionHi": "1839 में 'तत्त्वबोधिनी सभा' के संस्थापक कौन थे?",
+      "optionsEn": [
+        "Raja Ram Mohan Roy",
+        "Debendranath Tagore",
+        "Rabindranath Tagore",
+        "Ishwar Chandra Vidyasagar"
+      ],
+      "optionsHi": [
+        "राजा राममोहन राय",
+        "देवेंद्रनाथ टैगोर",
+        "रवींद्रनाथ टैगोर",
+        "ईश्वर चंद्र विद्यासागर"
+      ],
+      "correctIndex": 1,
+      "trick": "Debendranath Tagore (Rabindranath Tagore ke father) ne 1839 me Tattvabodhini Sabha banayi."
+    },
+    {
+      "id": "gs_his_034",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who wrote the famous Bengali play 'Neel Darpan' highlighting the plight of indigo farmers?",
+      "questionHi": "नील किसानों की दुर्दशा पर आधारित प्रसिद्ध बंगाली नाटक 'नील दर्पण' किसने लिखा था?",
+      "optionsEn": [
+        "Bankim Chandra Chatterjee",
+        "Dinabandhu Mitra",
+        "Rabindranath Tagore",
+        "Sarat Chandra Chattopadhyay"
+      ],
+      "optionsHi": [
+        "बंकिम चंद्र चटर्जी",
+        "दीनबंधु मित्र",
+        "रवींद्रनाथ टैगोर",
+        "शरत चंद्र चट्टोपाध्याय"
+      ],
+      "correctIndex": 1,
+      "trick": "Dinabandhu Mitra (1860) — Indigo Revolt (1859–60, Bengal) par based."
+    },
+    {
+      "id": "gs_his_035",
+      "ruleId": 0,
+      "topic": "Reform Movements",
+      "questionEn": "Who founded the first newspaper in India, 'The Bengal Gazette' (1780)?",
+      "questionHi": "1780 में भारत का पहला समाचार पत्र 'द बंगाल गज़ट' किसने शुरू किया था?",
+      "optionsEn": [
+        "James Augustus Hicky",
+        "Raja Ram Mohan Roy",
+        "Robert Knight",
+        "Charles Metcalfe"
+      ],
+      "optionsHi": [
+        "जेम्स ऑगस्टस हिक्की",
+        "राजा राममोहन राय",
+        "रॉबर्ट नाइट",
+        "चार्ल्स मेटकाफ"
+      ],
+      "correctIndex": 0,
+      "trick": "James Augustus Hicky (1780, Calcutta). Charles Metcalfe ko 'Liberator of the Indian Press' kehte hain."
+    },
+    {
+      "id": "gs_his_036",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "Who founded the Indian National Congress (INC) in December 1885?",
+      "questionHi": "दिसंबर 1885 में भारतीय राष्ट्रीय कांग्रेस (INC) की स्थापना किसने की थी?",
       "optionsEn": [
         "W.C. Bonnerjee",
         "A.O. Hume",
         "Dadabhai Naoroji",
-        "Lord Curzon"
+        "Surendranath Banerjee"
       ],
       "optionsHi": [
         "डब्ल्यू.सी. बनर्जी",
         "ए.ओ. ह्यूम",
         "दादाभाई नौरोजी",
-        "लॉर्ड कर्ज़न"
+        "सुरेंद्रनाथ बनर्जी"
       ],
       "correctIndex": 1,
-      "trick": "Founder = A.O. Hume; First President = W.C. Bonnerjee (Bombay, 72 delegates)."
+      "trick": "A.O. Hume (retired ICS officer) founder the; 1st session Bombay me (72 delegates), 1st President W.C. Bonnerjee, Viceroy Lord Dufferin."
     },
     {
-      "id": "gs_his_004",
+      "id": "gs_his_037",
       "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "In which session of the INC was 'Purna Swaraj' (Complete Independence) declared?",
-      "questionHi": "कांग्रेस के किस अधिवेशन में 'पूर्ण स्वराज' की घोषणा की गई थी?",
+      "topic": "INC & Swadeshi",
+      "questionEn": "Who was the first Muslim President of the Indian National Congress (Madras, 1887)?",
+      "questionHi": "भारतीय राष्ट्रीय कांग्रेस के पहले मुस्लिम अध्यक्ष (मद्रास, 1887) कौन थे?",
       "optionsEn": [
-        "Calcutta 1928",
-        "Lahore 1929",
-        "Karachi 1931",
-        "Lucknow 1916"
+        "Maulana Abul Kalam Azad",
+        "Badruddin Tyabji",
+        "Hakim Ajmal Khan",
+        "Rahimtulla M. Sayani"
       ],
       "optionsHi": [
-        "कलकत्ता 1928",
-        "लाहौर 1929",
-        "कराची 1931",
-        "लखनऊ 1916"
+        "मौलाना अबुल कलाम आज़ाद",
+        "बदरुद्दीन तैयबजी",
+        "हकीम अजमल खान",
+        "रहमतुल्ला सयानी"
       ],
       "correctIndex": 1,
-      "trick": "Lahore Session (Dec 1929), President: Jawaharlal Nehru (Ravi river bank)."
+      "trick": "1885 W.C. Bonnerjee -> 1886 Dadabhai Naoroji -> 1887 Badruddin Tyabji (1st Muslim) -> 1888 George Yule (1st British)."
     },
     {
-      "id": "gs_his_005",
+      "id": "gs_his_038",
       "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "Mahatma Gandhi's first Satyagraha in India took place at:",
-      "questionHi": "भारत में महात्मा गांधी का पहला सत्याग्रह कहाँ हुआ था?",
+      "topic": "INC & Swadeshi",
+      "questionEn": "Who was the first Woman President of the Indian National Congress (Calcutta, 1917)?",
+      "questionHi": "भारतीय राष्ट्रीय कांग्रेस की पहली महिला अध्यक्ष (कलकत्ता, 1917) कौन थीं?",
       "optionsEn": [
-        "Kheda",
-        "Champaran",
-        "Ahmedabad",
-        "Bardoli"
-      ],
-      "optionsHi": [
-        "खेड़ा",
-        "चंपारण",
-        "अहमदाबाद",
-        "बारडोली"
-      ],
-      "correctIndex": 1,
-      "trick": "Trick: C-A-K (Champaran 1917 -> Ahmedabad 1918 -> Kheda 1918)."
-    },
-    {
-      "id": "gs_his_006",
-      "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "Who gave the slogan 'Swaraj is my birthright and I shall have it'?",
-      "questionHi": "'स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा' नारा किसने दिया था?",
-      "optionsEn": [
-        "Mahatma Gandhi",
-        "Bal Gangadhar Tilak",
-        "Lala Lajpat Rai",
-        "Subhas Chandra Bose"
-      ],
-      "optionsHi": [
-        "महात्मा गांधी",
-        "बाल गंगाधर तिलक",
-        "लाला लाजपत राय",
-        "सुभाष चंद्र बोस"
-      ],
-      "correctIndex": 1,
-      "trick": "Lokmanya Bal Gangadhar Tilak (Home Rule League 1916)."
-    },
-    {
-      "id": "gs_his_007",
-      "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "The Partition of Bengal (1905) was carried out by which Viceroy?",
-      "questionHi": "बंगाल का विभाजन (1905) किस वायसराय ने किया था?",
-      "optionsEn": [
-        "Lord Ripon",
-        "Lord Curzon",
-        "Lord Minto",
-        "Lord Hardinge"
-      ],
-      "optionsHi": [
-        "लॉर्ड रिपन",
-        "लॉर्ड कर्ज़न",
-        "लॉर्ड मिंटो",
-        "लॉर्ड हार्डिंग"
-      ],
-      "correctIndex": 1,
-      "trick": "Lord Curzon (16 Oct 1905) — annulled in 1911 by Lord Hardinge II."
-    },
-    {
-      "id": "gs_his_008",
-      "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "The Dandi March (Salt Satyagraha) started from Sabarmati Ashram on:",
-      "questionHi": "दांडी मार्च (नमक सत्याग्रह) साबरमती आश्रम से कब शुरू हुआ था?",
-      "optionsEn": [
-        "12 March 1930",
-        "6 April 1930",
-        "8 August 1942",
-        "26 January 1930"
-      ],
-      "optionsHi": [
-        "12 मार्च 1930",
-        "6 अप्रैल 1930",
-        "8 अगस्त 1942",
-        "26 जनवरी 1930"
-      ],
-      "correctIndex": 0,
-      "trick": "12 March 1930 ko start (78 followers, 240 miles), 6 April 1930 ko salt law toda."
-    },
-    {
-      "id": "gs_his_009",
-      "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "Who was the FIRST Indian woman President of the Indian National Congress?",
-      "questionHi": "भारतीय राष्ट्रीय कांग्रेस की पहली भारतीय महिला अध्यक्ष कौन थीं?",
-      "optionsEn": [
-        "Annie Besant",
         "Sarojini Naidu",
+        "Annie Besant",
         "Nellie Sengupta",
         "Sucheta Kripalani"
       ],
       "optionsHi": [
-        "एनी बेसेंट",
         "सरोजिनी नायडू",
+        "एनी बेसेंट",
         "नेली सेनगुप्ता",
         "सुचेता कृपलानी"
       ],
       "correctIndex": 1,
-      "trick": "First Woman = Annie Besant (1917 Calcutta); First INDIAN Woman = Sarojini Naidu (1925 Kanpur)."
+      "trick": "First Woman President = Annie Besant (1917, Calcutta); First INDIAN Woman President = Sarojini Naidu (1925, Kanpur)."
     },
     {
-      "id": "gs_his_010",
+      "id": "gs_his_039",
       "ruleId": 0,
-      "topic": "Modern History",
-      "questionEn": "Quit India Movement ('Do or Die') was launched in which year?",
-      "questionHi": "भारत छोड़ो आंदोलन ('करो या मरो') किस वर्ष शुरू किया गया था?",
+      "topic": "INC & Swadeshi",
+      "questionEn": "Who was the Viceroy of India when Bengal was partitioned in October 1905?",
+      "questionHi": "अक्टूबर 1905 में बंगाल विभाजन के समय भारत का वायसराय कौन था?",
       "optionsEn": [
-        "1930",
-        "1935",
-        "1942",
-        "1946"
+        "Lord Minto",
+        "Lord Curzon",
+        "Lord Hardinge II",
+        "Lord Chelmsford"
       ],
       "optionsHi": [
-        "1930",
-        "1935",
-        "1942",
-        "1946"
+        "लॉर्ड मिंटो",
+        "लॉर्ड कर्ज़न",
+        "लॉर्ड हार्डिंग द्वितीय",
+        "लॉर्ड चेम्सफोर्ड"
+      ],
+      "correctIndex": 1,
+      "trick": "16 Oct 1905 = Partition of Bengal (Lord Curzon); 1911 Delhi Durbar me Lord Hardinge II ne cancel kiya."
+    },
+    {
+      "id": "gs_his_040",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "Where was the All-India Muslim League founded in December 1906?",
+      "questionHi": "दिसंबर 1906 में ऑल-इंडिया मुस्लिम लीग की स्थापना कहाँ हुई थी?",
+      "optionsEn": [
+        "Aligarh",
+        "Dhaka",
+        "Lahore",
+        "Lucknow"
+      ],
+      "optionsHi": [
+        "अलीगढ़",
+        "ढाका",
+        "लाहौर",
+        "लखनऊ"
+      ],
+      "correctIndex": 1,
+      "trick": "Dhaka (Nawab Salimullah & Aga Khan III) — 30 Dec 1906."
+    },
+    {
+      "id": "gs_his_041",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "In which INC session did the famous 'Surat Split' between Moderates and Extremists occur?",
+      "questionHi": "कांग्रेस के किस अधिवेशन में नरम दल और गरम दल के बीच प्रसिद्ध 'सूरत विभाजन' हुआ था?",
+      "optionsEn": [
+        "1905 Banaras",
+        "1906 Calcutta",
+        "1907 Surat",
+        "1909 Lahore"
+      ],
+      "optionsHi": [
+        "1905 बनारस",
+        "1906 कलकत्ता",
+        "1907 सूरत",
+        "1909 लाहौर"
       ],
       "correctIndex": 2,
-      "trick": "8 August 1942, Gowalia Tank Maidan, Bombay."
+      "trick": "1907 Surat Session (President: Rash Behari Ghosh) -> Split; 1916 Lucknow Session (A.C. Mazumdar) -> Reunion."
+    },
+    {
+      "id": "gs_his_042",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "Which Act introduced Separate Electorates for Muslims in India (Father of Communal Electorate)?",
+      "questionHi": "किस अधिनियम ने भारत में मुसलमानों के लिए पृथक निर्वाचन मंडल (Separate Electorate) की शुरुआत की?",
+      "optionsEn": [
+        "Indian Councils Act 1892",
+        "Morley-Minto Reforms (1909)",
+        "Montagu-Chelmsford Reforms (1919)",
+        "Government of India Act 1935"
+      ],
+      "optionsHi": [
+        "भारतीय परिषद अधिनियम 1892",
+        "मार्ले-मिंटो सुधार (1909)",
+        "मोंटेग्यू-चेम्सफोर्ड सुधार (1919)",
+        "भारत सरकार अधिनियम 1935"
+      ],
+      "correctIndex": 1,
+      "trick": "1909 Morley-Minto Reforms -> Lord Minto ko 'Father of Communal Electorate' kaha jata hai."
+    },
+    {
+      "id": "gs_his_043",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "In which year was the capital of British India officially shifted from Calcutta to Delhi?",
+      "questionHi": "ब्रिटिश भारत की राजधानी आधिकारिक रूप से कलकत्ता से दिल्ली किस वर्ष स्थानांतरित की गई थी?",
+      "optionsEn": [
+        "1905",
+        "1911 (announced) / 1912 (shifted)",
+        "1919",
+        "1921"
+      ],
+      "optionsHi": [
+        "1905",
+        "1911 (घोषणा) / 1912 (स्थानांतरण)",
+        "1919",
+        "1921"
+      ],
+      "correctIndex": 1,
+      "trick": "12 Dec 1911 Delhi Durbar (King George V) me announce hua; 1912 me Delhi capital bani."
+    },
+    {
+      "id": "gs_his_044",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "Who was the President of the 1916 Lucknow Session of INC where the Lucknow Pact was signed?",
+      "questionHi": "1916 के लखनऊ अधिवेशन (लखनऊ पैक्ट) की अध्यक्षता किसने की थी?",
+      "optionsEn": [
+        "Bal Gangadhar Tilak",
+        "Ambica Charan Mazumdar",
+        "Annie Besant",
+        "Madan Mohan Malaviya"
+      ],
+      "optionsHi": [
+        "बाल गंगाधर तिलक",
+        "अंबिका चरण मजूमदार",
+        "एनी बेसेंट",
+        "मदन मोहन मालवीय"
+      ],
+      "correctIndex": 1,
+      "trick": "A.C. Mazumdar (1916, Lucknow) — Moderates + Extremists + Muslim League ek saath aaye."
+    },
+    {
+      "id": "gs_his_045",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "Who launched the Home Rule League movement in India in 1916?",
+      "questionHi": "1916 में भारत में होम रूल लीग आंदोलन किसने शुरू किया था?",
+      "optionsEn": [
+        "Mahatma Gandhi and Nehru",
+        "Bal Gangadhar Tilak and Annie Besant",
+        "Lala Lajpat Rai and B.C. Pal",
+        "Subhas Chandra Bose and C.R. Das"
+      ],
+      "optionsHi": [
+        "महात्मा गांधी और नेहरू",
+        "बाल गंगाधर तिलक और एनी बेसेंट",
+        "लाला लाजपत राय और बिपिन चंद्र पाल",
+        "सुभाष चंद्र बोस और सी.आर. दास"
+      ],
+      "correctIndex": 1,
+      "trick": "April 1916 = Tilak (Poona); Sept 1916 = Annie Besant (Madras). Tilak ka nara: 'Swaraj is my birthright and I shall have it'."
+    },
+    {
+      "id": "gs_his_046",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "In which INC session was India's National Anthem 'Jana Gana Mana' sung for the first time?",
+      "questionHi": "भारत का राष्ट्रगान 'जन गण मन' पहली बार कांग्रेस के किस अधिवेशन में गाया गया था?",
+      "optionsEn": [
+        "1896 Calcutta",
+        "1906 Calcutta",
+        "1911 Calcutta",
+        "1929 Lahore"
+      ],
+      "optionsHi": [
+        "1896 कलकत्ता",
+        "1906 कलकत्ता",
+        "1911 कलकत्ता",
+        "1929 लाहौर"
+      ],
+      "correctIndex": 2,
+      "trick": "1896 Calcutta = Vande Mataram first time; 1911 Calcutta (Bishan Narayan Dar) = Jana Gana Mana first time!"
+    },
+    {
+      "id": "gs_his_047",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "Who founded the 'Ghadar Party' in San Francisco (USA) in 1913?",
+      "questionHi": "1913 में सैन फ्रांसिस्को (अमेरिका) में 'ग़दर पार्टी' की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Lala Hardayal & Sohan Singh Bhakna",
+        "Rash Behari Bose",
+        "Shyamji Krishna Varma",
+        "Bhagat Singh"
+      ],
+      "optionsHi": [
+        "लाला हरदयाल और सोहन सिंह भकना",
+        "रास बिहारी बोस",
+        "श्यामजी कृष्ण वर्मा",
+        "भगत सिंह"
+      ],
+      "correctIndex": 0,
+      "trick": "1913 San Francisco: Sohan Singh Bhakna (President) & Lala Hardayal (General Secretary)."
+    },
+    {
+      "id": "gs_his_048",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "Who founded 'Abhinav Bharat Society' (1904)?",
+      "questionHi": "1904 में 'अभिनव भारत सोसायटी' की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Khudiram Bose",
+        "V.D. Savarkar",
+        "Aurobindo Ghosh",
+        "Chandrashekhar Azad"
+      ],
+      "optionsHi": [
+        "खुदीराम बोस",
+        "वी.डी. सावरकर",
+        "अरबिंदो घोष",
+        "चंद्रशेखर आज़ाद"
+      ],
+      "correctIndex": 1,
+      "trick": "V.D. Savarkar ne pehle Mitra Mela (1899) aur phir Abhinav Bharat (1904) banaya."
+    },
+    {
+      "id": "gs_his_049",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "Who founded 'India House' in London in 1905?",
+      "questionHi": "1905 में लंदन में 'इंडिया हाउस' की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Madam Bhikaji Cama",
+        "Shyamji Krishna Varma",
+        "Madan Lal Dhingra",
+        "Lala Hardayal"
+      ],
+      "optionsHi": [
+        "मैडम भीकाजी कामा",
+        "श्यामजी कृष्ण वर्मा",
+        "मदन लाल ढींगरा",
+        "लाला हरदयाल"
+      ],
+      "correctIndex": 1,
+      "trick": "Shyamji Krishna Varma (London, 1905); Madam Bhikaji Cama ne 1907 Stuttgart (Germany) me pehla Indian flag fehraya."
+    },
+    {
+      "id": "gs_his_050",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "In which year did the Kakori Train Action take place?",
+      "questionHi": "काकोरी ट्रेन एक्शन किस वर्ष हुआ था?",
+      "optionsEn": [
+        "1922",
+        "1925",
+        "1928",
+        "1930"
+      ],
+      "optionsHi": [
+        "1922",
+        "1925",
+        "1928",
+        "1930"
+      ],
+      "correctIndex": 1,
+      "trick": "9 August 1925 (near Lucknow) — HRA revolutionaries: Ram Prasad Bismil, Ashfaqulla Khan, Rajendra Lahiri, Roshan Singh."
+    },
+    {
+      "id": "gs_his_051",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "Who reorganized HRA into the Hindustan Socialist Republican Association (HSRA) in 1928 at Feroz Shah Kotla, Delhi?",
+      "questionHi": "1928 में दिल्ली के फिरोजशाह कोटला में HRA को हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (HSRA) में किसने पुनर्गठित किया?",
+      "optionsEn": [
+        "Sachindra Sanyal",
+        "Chandrashekhar Azad & Bhagat Singh",
+        "Surya Sen",
+        "Subhas Chandra Bose"
+      ],
+      "optionsHi": [
+        "सचिंद्र सान्याल",
+        "चंद्रशेखर आज़ाद और भगत सिंह",
+        "सूर्य सेन",
+        "सुभाष चंद्र बोस"
+      ],
+      "correctIndex": 1,
+      "trick": "1924 Kanpur = HRA (Sachindra Sanyal); 1928 Delhi = HSRA (Chandrashekhar Azad, Bhagat Singh, Sukhdev)."
+    },
+    {
+      "id": "gs_his_052",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "Who led the Chittagong Armoury Raid in April 1930?",
+      "questionHi": "अप्रैल 1930 में चटगांव शस्त्रागार छापे (Chittagong Armoury Raid) का नेतृत्व किसने किया था?",
+      "optionsEn": [
+        "Bagha Jatin",
+        "Surya Sen (Masterda)",
+        "Khudiram Bose",
+        "Batukeshwar Dutt"
+      ],
+      "optionsHi": [
+        "बाघा जतिन",
+        "सूर्य सेन (मास्टरदा)",
+        "खुदीराम बोस",
+        "बटुकेश्वर दत्त"
+      ],
+      "correctIndex": 1,
+      "trick": "Masterda Surya Sen (18 April 1930, Bengal) — Pritilata Waddedar & Kalpana Datta bhi shamil thin."
+    },
+    {
+      "id": "gs_his_053",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "Who threw harmless bombs in the Central Legislative Assembly on 8 April 1929 to 'make the deaf hear'?",
+      "questionHi": "8 अप्रैल 1929 को 'बहरों को सुनाने के लिए' केंद्रीय विधान सभा में किसने बम फेंके थे?",
+      "optionsEn": [
+        "Bhagat Singh and Rajguru",
+        "Bhagat Singh and Batukeshwar Dutt",
+        "Sukhdev and Azad",
+        "Udham Singh and Bhagat Singh"
+      ],
+      "optionsHi": [
+        "भगत सिंह और राजगुरु",
+        "भगत सिंह और बटुकेश्वर दत्त",
+        "सुखदेव और आज़ाद",
+        "उधम सिंह और भगत सिंह"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhagat Singh & Batukeshwar Dutt (Public Safety Bill & Trade Disputes Bill ke virodh me)."
+    },
+    {
+      "id": "gs_his_054",
+      "ruleId": 0,
+      "topic": "Revolutionaries",
+      "questionEn": "Who assassinated Michael O'Dwyer in London in 1940 to avenge the Jallianwala Bagh massacre?",
+      "questionHi": "जलियांवाला बाग हत्याकांड का बदला लेने के लिए 1940 में लंदन में माइकल ओ'डायर की हत्या किसने की थी?",
+      "optionsEn": [
+        "Madan Lal Dhingra",
+        "Sardar Udham Singh",
+        "Bhagat Singh",
+        "Kartar Singh Sarabha"
+      ],
+      "optionsHi": [
+        "मदन लाल ढींगरा",
+        "सरदार उधम सिंह",
+        "भगत सिंह",
+        "करतार सिंह सराभा"
+      ],
+      "correctIndex": 1,
+      "trick": "Shaheed Udham Singh — 13 March 1940, Caxton Hall, London."
+    },
+    {
+      "id": "gs_his_055",
+      "ruleId": 0,
+      "topic": "INC & Swadeshi",
+      "questionEn": "Which Act introduced 'Dyarchy' (Dual Government) in the Indian Provinces?",
+      "questionHi": "किस अधिनियम ने भारतीय प्रांतों में 'द्वैध शासन' (Dyarchy) की शुरुआत की?",
+      "optionsEn": [
+        "Act of 1909",
+        "Government of India Act 1919",
+        "Government of India Act 1935",
+        "Indian Independence Act 1947"
+      ],
+      "optionsHi": [
+        "1909 का अधिनियम",
+        "भारत सरकार अधिनियम 1919",
+        "भारत सरकार अधिनियम 1935",
+        "भारतीय स्वतंत्रता अधिनियम 1947"
+      ],
+      "correctIndex": 1,
+      "trick": "1919 (Montagu-Chelmsford) = Dyarchy in Provinces; 1935 = Provincial Autonomy + Dyarchy at Centre."
+    },
+    {
+      "id": "gs_his_056",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "When did Mahatma Gandhi permanently return to India from South Africa?",
+      "questionHi": "महात्मा गांधी दक्षिण अफ्रीका से स्थायी रूप से भारत कब लौटे थे?",
+      "optionsEn": [
+        "9 January 1914",
+        "9 January 1915",
+        "2 October 1915",
+        "15 August 1915"
+      ],
+      "optionsHi": [
+        "9 जनवरी 1914",
+        "9 जनवरी 1915",
+        "2 अक्टूबर 1915",
+        "15 अगस्त 1915"
+      ],
+      "correctIndex": 1,
+      "trick": "9 January 1915 -> Har saal Pravasi Bharatiya Divas (NRI Day) manaya jata hai."
+    },
+    {
+      "id": "gs_his_057",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Which was Mahatma Gandhi's FIRST Satyagraha in India (1917)?",
+      "questionHi": "भारत में महात्मा गांधी का पहला सत्याग्रह (1917) कौन-सा था?",
+      "optionsEn": [
+        "Kheda Satyagraha",
+        "Champaran Satyagraha",
+        "Ahmedabad Mill Strike",
+        "Rowlatt Satyagraha"
+      ],
+      "optionsHi": [
+        "खेड़ा सत्याग्रह",
+        "चंपारण सत्याग्रह",
+        "अहमदाबाद मिल हड़ताल",
+        "रॉलेट सत्याग्रह"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'CAK': 1917 Champaran (Indigo/Tinkathia, Raj Kumar Shukla ne bulaya) -> 1918 Ahmedabad (1st Hunger Strike) -> 1918 Kheda."
+    },
+    {
+      "id": "gs_his_058",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "On which date did the Jallianwala Bagh Massacre take place in Amritsar?",
+      "questionHi": "अमृतसर में जलियांवाला बाग हत्याकांड किस तिथि को हुआ था?",
+      "optionsEn": [
+        "13 April 1919",
+        "10 April 1919",
+        "13 March 1919",
+        "19 April 1919"
+      ],
+      "optionsHi": [
+        "13 अप्रैल 1919",
+        "10 अप्रैल 1919",
+        "13 मार्च 1919",
+        "19 अप्रैल 1919"
+      ],
+      "correctIndex": 0,
+      "trick": "13 April 1919 (Baisakhi) — Dr. Saifuddin Kitchlew & Dr. Satyapal ki giraftari ke virodh me; Hunter Commission ne jaanch ki."
+    },
+    {
+      "id": "gs_his_059",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who renounced his 'Knighthood' in protest against the Jallianwala Bagh massacre?",
+      "questionHi": "जलियांवाला बाग हत्याकांड के विरोध में किसने अपनी 'नाइटहुड' की उपाधि लौटा दी थी?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Rabindranath Tagore",
+        "Motilal Nehru",
+        "S. Subramania Iyer"
+      ],
+      "optionsHi": [
+        "महात्मा गांधी",
+        "रवींद्रनाथ टैगोर",
+        "मोतीलाल नेहरू",
+        "एस. सुब्रमण्यम अय्यर"
+      ],
+      "correctIndex": 1,
+      "trick": "Rabindranath Tagore ne Knighthood lautaya; Mahatma Gandhi ne Kaiser-i-Hind medal NCM (1920) ke time lautaya."
+    },
+    {
+      "id": "gs_his_060",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Which incident led Mahatma Gandhi to abruptly withdraw the Non-Cooperation Movement in February 1922?",
+      "questionHi": "किस घटना के कारण महात्मा गांधी ने फरवरी 1922 में असहयोग आंदोलन अचानक वापस ले लिया?",
+      "optionsEn": [
+        "Jallianwala Bagh Massacre",
+        "Chauri Chaura Incident",
+        "Kakori Incident",
+        "Moplah Rebellion"
+      ],
+      "optionsHi": [
+        "जलियांवाला बाग कांड",
+        "चौरी-चौरा कांड",
+        "काकोरी कांड",
+        "मोपला विद्रोह"
+      ],
+      "correctIndex": 1,
+      "trick": "Chauri Chaura (Gorakhpur, UP — Feb 1922) me 22 policemen jal gaye -> 12 Feb 1922 ko Bardoli me NCM band."
+    },
+    {
+      "id": "gs_his_061",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who founded the 'Swaraj Party' in January 1923?",
+      "questionHi": "जनवरी 1923 में 'स्वराज पार्टी' की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Mahatma Gandhi and Patel",
+        "C.R. Das and Motilal Nehru",
+        "Jawaharlal Nehru and Bose",
+        "Tilak and Lala Lajpat Rai"
+      ],
+      "optionsHi": [
+        "महात्मा गांधी और पटेल",
+        "सी.आर. दास और मोतीलाल नेहरू",
+        "जवाहरलाल नेहरू और बोस",
+        "तिलक और लाला लाजपत राय"
+      ],
+      "correctIndex": 1,
+      "trick": "Chittaranjan Das (President) & Motilal Nehru (Secretary) — 1 Jan 1923, Allahabad."
+    },
+    {
+      "id": "gs_his_062",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Which was the ONLY session of the Indian National Congress presided over by Mahatma Gandhi?",
+      "questionHi": "महात्मा गांधी ने भारतीय राष्ट्रीय कांग्रेस के किस एकमात्र अधिवेशन की अध्यक्षता की थी?",
+      "optionsEn": [
+        "1920 Nagpur",
+        "1924 Belgaum",
+        "1925 Kanpur",
+        "1929 Lahore"
+      ],
+      "optionsHi": [
+        "1920 नागपुर",
+        "1924 बेलगाम",
+        "1925 कानपुर",
+        "1929 लाहौर"
+      ],
+      "correctIndex": 1,
+      "trick": "1924 Belgaum (Karnataka) — ekmatra INC session jiske president Mahatma Gandhi the."
+    },
+    {
+      "id": "gs_his_063",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Why was the Simon Commission (1928) boycotted across India?",
+      "questionHi": "1928 में साइमन कमीशन का पूरे भारत में बहिष्कार क्यों किया गया था?",
+      "optionsEn": [
+        "It proposed Partition of India",
+        "All 7 of its members were British (No Indian member)",
+        "It banned the Congress",
+        "It doubled land revenue"
+      ],
+      "optionsHi": [
+        "इसने भारत विभाजन का प्रस्ताव रखा",
+        "इसके सभी 7 सदस्य अंग्रेज़ थे (कोई भारतीय नहीं)",
+        "इसने कांग्रेस पर प्रतिबंध लगाया",
+        "इसने लगान दोगुना कर दिया"
+      ],
+      "correctIndex": 1,
+      "trick": "All-White Commission (7 British MPs) -> 'Simon Go Back' (Lala Lajpat Rai Lahore lathicharge me shahid hue)."
+    },
+    {
+      "id": "gs_his_064",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "During which Satyagraha of 1928 did the women confer the title of 'Sardar' on Vallabhbhai Patel?",
+      "questionHi": "1928 के किस सत्याग्रह के दौरान महिलाओं ने वल्लभभाई पटेल को 'सरदार' की उपाधि दी थी?",
+      "optionsEn": [
+        "Kheda Satyagraha",
+        "Bardoli Satyagraha",
+        "Salt Satyagraha",
+        "Vaikom Satyagraha"
+      ],
+      "optionsHi": [
+        "खेड़ा सत्याग्रह",
+        "बारदोली सत्याग्रह",
+        "नमक सत्याग्रह",
+        "वाइकोम सत्याग्रह"
+      ],
+      "correctIndex": 1,
+      "trick": "Bardoli Satyagraha (Gujarat, 1928) -> Women of Bardoli ne 'Sardar' title diya."
+    },
+    {
+      "id": "gs_his_065",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "In which INC session was the resolution of 'Purna Swaraj' (Complete Independence) passed?",
+      "questionHi": "कांग्रेस के किस अधिवेशन में 'पूर्ण स्वराज' का प्रस्ताव पारित किया गया था?",
+      "optionsEn": [
+        "1928 Calcutta",
+        "1929 Lahore",
+        "1931 Karachi",
+        "1936 Lucknow"
+      ],
+      "optionsHi": [
+        "1928 कलकत्ता",
+        "1929 लाहौर",
+        "1931 कराची",
+        "1936 लखनऊ"
+      ],
+      "correctIndex": 1,
+      "trick": "Dec 1929 Lahore Session (President: Jawaharlal Nehru) -> Ravi river ke kinare 26 Jan 1930 ko Purna Swaraj Day manaya gaya."
+    },
+    {
+      "id": "gs_his_066",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "From which place and on what date did Mahatma Gandhi begin the Dandi March (Salt Satyagraha)?",
+      "questionHi": "महात्मा गांधी ने दांडी मार्च (नमक सत्याग्रह) किस स्थान और किस तिथि से शुरू किया था?",
+      "optionsEn": [
+        "Sabarmati Ashram, 12 March 1930",
+        "Wardha, 6 April 1930",
+        "Dandi, 12 March 1930",
+        "Porbandar, 26 January 1930"
+      ],
+      "optionsHi": [
+        "साबरमती आश्रम, 12 मार्च 1930",
+        "वर्धा, 6 अप्रैल 1930",
+        "दांडी, 12 मार्च 1930",
+        "पोरबंदर, 26 जनवरी 1930"
+      ],
+      "correctIndex": 0,
+      "trick": "12 March 1930 Sabarmati Ashram (78 followers, 240 miles / 24 days) -> 6 April 1930 ko Dandi me namak kanoon toda."
+    },
+    {
+      "id": "gs_his_067",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who led the 'Red Shirt' (Khudai Khidmatgar) movement in the North-West Frontier Province?",
+      "questionHi": "उत्तर-पश्चिम सीमांत प्रांत (NWFP) में 'लाल कुर्ती' (खुदाई खिदमतगार) आंदोलन का नेतृत्व किसने किया था?",
+      "optionsEn": [
+        "Maulana Azad",
+        "Khan Abdul Ghaffar Khan",
+        "Shaukat Ali",
+        "Saifuddin Kitchlew"
+      ],
+      "optionsHi": [
+        "मौलाना आज़ाद",
+        "खान अब्दुल ग़फ़्फ़ार खान",
+        "शौकत अली",
+        "सैफुद्दीन किचलू"
+      ],
+      "correctIndex": 1,
+      "trick": "Khan Abdul Ghaffar Khan = Frontier Gandhi (Seemant Gandhi), pehle foreigner jinhe Bharat Ratna (1987) mila."
+    },
+    {
+      "id": "gs_his_068",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who attended ALL THREE Round Table Conferences (1930, 1931, 1932) in London?",
+      "questionHi": "लंदन में हुए तीनों गोलमेज सम्मेलनों (1930, 1931, 1932) में किसने भाग लिया था?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Dr. B.R. Ambedkar & Tej Bahadur Sapru",
+        "Jawaharlal Nehru",
+        "Sardar Patel"
+      ],
+      "optionsHi": [
+        "महात्मा गांधी",
+        "डॉ. बी.आर. अंबेडकर और तेज बहादुर सप्रू",
+        "जवाहरलाल नेहरू",
+        "सरदार पटेल"
+      ],
+      "correctIndex": 1,
+      "trick": "Dr. B.R. Ambedkar & Tej Bahadur Sapru ne teeno attend kiye; Mahatma Gandhi ne sirf 2nd RTC (1931) attend kiya."
+    },
+    {
+      "id": "gs_his_069",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "The Gandhi-Irwin Pact was signed on 5 March 1931 just before which conference?",
+      "questionHi": "5 मार्च 1931 को गांधी-इर्विन समझौता किस सम्मेलन से ठीक पहले हुआ था?",
+      "optionsEn": [
+        "First Round Table Conference",
+        "Second Round Table Conference",
+        "Third Round Table Conference",
+        "Simla Conference"
+      ],
+      "optionsHi": [
+        "प्रथम गोलमेज सम्मेलन",
+        "द्वितीय गोलमेज सम्मेलन",
+        "तृतीय गोलमेज सम्मेलन",
+        "शिमला सम्मेलन"
+      ],
+      "correctIndex": 1,
+      "trick": "Gandhi-Irwin Pact (5 March 1931, Delhi Pact) ke baad Gandhi ji 2nd RTC (1931) me gaye."
+    },
+    {
+      "id": "gs_his_070",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "In which INC session (1931) was the Fundamental Rights and National Economic Programme resolution passed?",
+      "questionHi": "1931 के किस कांग्रेस अधिवेशन में मौलिक अधिकारों और राष्ट्रीय आर्थिक कार्यक्रम का प्रस्ताव पारित हुआ था?",
+      "optionsEn": [
+        "Lahore Session",
+        "Karachi Session",
+        "Bombay Session",
+        "Faizpur Session"
+      ],
+      "optionsHi": [
+        "लाहौर अधिवेशन",
+        "कराची अधिवेशन",
+        "बॉम्बे अधिवेशन",
+        "फैजपुर अधिवेशन"
+      ],
+      "correctIndex": 1,
+      "trick": "1931 Karachi Session — President: Sardar Vallabhbhai Patel (Drafted by Nehru)."
+    },
+    {
+      "id": "gs_his_071",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "The Poona Pact (24 September 1932) was signed at Yerwada Jail between Mahatma Gandhi and:",
+      "questionHi": "24 सितंबर 1932 को यरवदा जेल में पूना पैक्ट महात्मा गांधी और किसके बीच हुआ था?",
+      "optionsEn": [
+        "Lord Irwin",
+        "Dr. B.R. Ambedkar",
+        "Muhammad Ali Jinnah",
+        "Ramsay MacDonald"
+      ],
+      "optionsHi": [
+        "लॉर्ड इर्विन",
+        "डॉ. बी.आर. अंबेडकर",
+        "मुहम्मद अली जिन्ना",
+        "रैमसे मैकडोनाल्ड"
+      ],
+      "correctIndex": 1,
+      "trick": "Communal Award (Aug 1932) ke virodh me Gandhi ji ke fast ke baad Poona Pact hua (Separate electorates ki jagah reserved seats)."
+    },
+    {
+      "id": "gs_his_072",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Which was the first INC session held in a village (1937)?",
+      "questionHi": "गाँव में आयोजित होने वाला भारतीय राष्ट्रीय कांग्रेस का पहला अधिवेशन (1937) कौन-सा था?",
+      "optionsEn": [
+        "Haripura",
+        "Faizpur",
+        "Tripuri",
+        "Belgaum"
+      ],
+      "optionsHi": [
+        "हरिपुरा",
+        "फैजपुर",
+        "त्रिपुरी",
+        "बेलगाम"
+      ],
+      "correctIndex": 1,
+      "trick": "1937 Faizpur (Maharashtra) — President: Jawaharlal Nehru (first rural/village session)."
+    },
+    {
+      "id": "gs_his_073",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "After resigning from the Congress Presidency at Tripuri (1939), which party did Subhas Chandra Bose found?",
+      "questionHi": "1939 के त्रिपुरी अधिवेशन से कांग्रेस अध्यक्ष पद से इस्तीफा देने के बाद सुभाष चंद्र बोस ने किस पार्टी की स्थापना की?",
+      "optionsEn": [
+        "Swaraj Party",
+        "All India Forward Bloc",
+        "Ghadar Party",
+        "Azad Hind Party"
+      ],
+      "optionsHi": [
+        "स्वराज पार्टी",
+        "ऑल इंडिया फॉरवर्ड ब्लॉक",
+        "ग़दर पार्टी",
+        "आज़ाद हिंद पार्टी"
+      ],
+      "correctIndex": 1,
+      "trick": "Subhas Chandra Bose: 1938 Haripura + 1939 Tripuri (Pattabhi Sitaramayya ko haraya) -> May 1939 me Forward Bloc banaya."
+    },
+    {
+      "id": "gs_his_074",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who was the first woman Chief Minister in India (earlier active in Quit India Movement)?",
+      "questionHi": "भारत की पहली महिला मुख्यमंत्री कौन थीं (जो भारत छोड़ो आंदोलन में भी सक्रिय थीं)?",
+      "optionsEn": [
+        "Sarojini Naidu",
+        "Sucheta Kripalani",
+        "Vijayalakshmi Pandit",
+        "Aruna Asaf Ali"
+      ],
+      "optionsHi": [
+        "सरोजिनी नायडू",
+        "सुचेता कृपलानी",
+        "विजयलक्ष्मी पंडित",
+        "अरुणा आसफ अली"
+      ],
+      "correctIndex": 1,
+      "trick": "Sucheta Kripalani = 1st Woman CM (UP); Sarojini Naidu = 1st Woman Governor (UP); Vijayalakshmi Pandit = 1st Woman President of UNGA."
+    },
+    {
+      "id": "gs_his_075",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Which leader started the 'Khilafat Movement' in India in 1919?",
+      "questionHi": "1919 में भारत में 'खिलाफत आंदोलन' की शुरुआत किन नेताओं ने की थी?",
+      "optionsEn": [
+        "Muhammad Ali Jinnah",
+        "Ali Brothers (Shaukat Ali & Mohammad Ali)",
+        "Syed Ahmad Khan",
+        "Aga Khan"
+      ],
+      "optionsHi": [
+        "मुहम्मद अली जिन्ना",
+        "अली बंधु (शौकत अली और मोहम्मद अली)",
+        "सैयद अहमद खान",
+        "आगा खान"
+      ],
+      "correctIndex": 1,
+      "trick": "Ali Brothers (Mohammad Ali & Shaukat Ali) + Maulana Azad; Nov 1919 me Gandhi ji All-India Khilafat Conference ke president bane."
+    },
+    {
+      "id": "gs_his_076",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who drafted the 'Nehru Report' of 1928 — the first Indian effort to draft a Constitution?",
+      "questionHi": "1928 की 'नेहरू रिपोर्ट' (संविधान का पहला भारतीय मसौदा) किसने तैयार की थी?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Motilal Nehru",
+        "Tej Bahadur Sapru",
+        "Dr. B.R. Ambedkar"
+      ],
+      "optionsHi": [
+        "जवाहरलाल नेहरू",
+        "मोतीलाल नेहरू",
+        "तेज बहादुर सप्रू",
+        "डॉ. बी.आर. अंबेडकर"
+      ],
+      "correctIndex": 1,
+      "trick": "Trap alert: Nehru Report (1928) Motilal Nehru ne banayi thi (Jawaharlal Nehru nahi!)."
+    },
+    {
+      "id": "gs_his_077",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Which Act formed the largest structural blueprint for the Constitution of India (including Federal Court & RBI)?",
+      "questionHi": "भारतीय संविधान का सबसे बड़ा संरचनात्मक आधार (फेडरल कोर्ट और आरबीआई सहित) किस अधिनियम से लिया गया है?",
+      "optionsEn": [
+        "Act of 1909",
+        "Act of 1919",
+        "Government of India Act 1935",
+        "Act of 1947"
+      ],
+      "optionsHi": [
+        "1909 का अधिनियम",
+        "1919 का अधिनियम",
+        "भारत सरकार अधिनियम 1935",
+        "1947 का अधिनियम"
+      ],
+      "correctIndex": 2,
+      "trick": "GOI Act 1935 -> RBI (1 April 1935), Federal Court (1937), All-India Federation, Provincial Autonomy."
+    },
+    {
+      "id": "gs_his_078",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who led the Salt Satyagraha in Tamil Nadu (Vedaranyam March, 1930)?",
+      "questionHi": "1930 में तमिलनाडु (वेदारण्यम मार्च) में नमक सत्याग्रह का नेतृत्व किसने किया था?",
+      "optionsEn": [
+        "K. Kelappan",
+        "C. Rajagopalachari",
+        "Sarojini Naidu",
+        "E.V. Ramasamy"
+      ],
+      "optionsHi": [
+        "के. केलप्पन",
+        "सी. राजगोपालाचारी",
+        "सरोजिनी नायडू",
+        "ई.वी. रामास्वामी"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu = C. Rajagopalachari (Trichy to Vedaranyam); Malabar = K. Kelappan; Dharasana = Sarojini Naidu."
+    },
+    {
+      "id": "gs_his_079",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who founded the All India Kisan Sabha (AIKS) at Lucknow in 1936?",
+      "questionHi": "1936 में लखनऊ में अखिल भारतीय किसान सभा (AIKS) की स्थापना किसने की थी?",
+      "optionsEn": [
+        "Swami Sahajanand Saraswati",
+        "Baba Ramchandra",
+        "N.G. Ranga",
+        "Sardar Patel"
+      ],
+      "optionsHi": [
+        "स्वामी सहजानंद सरस्वती",
+        "बाबा रामचंद्र",
+        "एन.जी. रंगा",
+        "सरदार पटेल"
+      ],
+      "correctIndex": 0,
+      "trick": "Swami Sahajanand Saraswati (President) & N.G. Ranga (General Secretary) — Lucknow 1936."
+    },
+    {
+      "id": "gs_his_080",
+      "ruleId": 0,
+      "topic": "Gandhian Era",
+      "questionEn": "Who was the President of the INC when the 'Quit India' resolution was passed in 1942?",
+      "questionHi": "1942 में 'भारत छोड़ो' प्रस्ताव पारित होने के समय भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन थे?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Maulana Abul Kalam Azad",
+        "J.B. Kripalani",
+        "Rajendra Prasad"
+      ],
+      "optionsHi": [
+        "जवाहरलाल नेहरू",
+        "मौलाना अबुल कलाम आज़ाद",
+        "जे.बी. कृपलानी",
+        "राजेंद्र प्रसाद"
+      ],
+      "correctIndex": 1,
+      "trick": "Maulana Abul Kalam Azad (1940–46 — longest continuous & youngest INC president at 35 in 1923); 1947 Independence par J.B. Kripalani the."
+    },
+    {
+      "id": "gs_his_081",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who was the first Individual Satyagrahi chosen by Mahatma Gandhi in October 1940?",
+      "questionHi": "अक्टूबर 1940 में महात्मा गांधी द्वारा चुने गए पहले 'व्यक्तिगत सत्याग्रही' (Individual Satyagrahi) कौन थे?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Acharya Vinoba Bhave",
+        "Brahma Dutt",
+        "Sardar Patel"
+      ],
+      "optionsHi": [
+        "जवाहरलाल नेहरू",
+        "आचार्य विनोबा भावे",
+        "ब्रह्म दत्त",
+        "सरदार पटेल"
+      ],
+      "correctIndex": 1,
+      "trick": "1st = Acharya Vinoba Bhave (Paunar Ashram), 2nd = Jawaharlal Nehru, 3rd = Brahma Dutt."
+    },
+    {
+      "id": "gs_his_082",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Mahatma Gandhi called which 1942 British proposal a 'Post-dated cheque on a crashing bank'?",
+      "questionHi": "महात्मा गांधी ने 1942 के किस ब्रिटिश प्रस्ताव को 'दिवालिया बैंक का पोस्ट-डेटेड चेक' कहा था?",
+      "optionsEn": [
+        "August Offer",
+        "Cripps Mission",
+        "Wavell Plan",
+        "Cabinet Mission"
+      ],
+      "optionsHi": [
+        "अगस्त प्रस्ताव",
+        "क्रिप्स मिशन",
+        "वेवेल योजना",
+        "कैबिनेट मिशन"
+      ],
+      "correctIndex": 1,
+      "trick": "Cripps Mission (March 1942, Sir Stafford Cripps) -> Dominion status after WWII -> Gandhi ne reject kiya."
+    },
+    {
+      "id": "gs_his_083",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "On which date and from which ground was the Quit India Movement launched with the slogan 'Do or Die'?",
+      "questionHi": "'करो या मरो' के नारे के साथ भारत छोड़ो आंदोलन किस तिथि और किस मैदान से शुरू हुआ था?",
+      "optionsEn": [
+        "8 August 1942, Gowalia Tank Maidan (Bombay)",
+        "9 August 1942, Sabarmati",
+        "15 August 1942, Red Fort",
+        "8 July 1942, Wardha"
+      ],
+      "optionsHi": [
+        "8 अगस्त 1942, ग्वालिया टैंक मैदान (बॉम्बे)",
+        "9 अगस्त 1942, साबरमती",
+        "15 अगस्त 1942, लाल किला",
+        "8 जुलाई 1942, वर्धा"
+      ],
+      "correctIndex": 0,
+      "trick": "8 Aug 1942 Gowalia Tank (August Kranti Maidan, Bombay) — Aruna Asaf Ali ne tricolor fehraya."
+    },
+    {
+      "id": "gs_his_084",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who is famously known as the 'Grand Old Lady of the Independence Movement' for hoisting the flag at Gowalia Tank in 1942?",
+      "questionHi": "1942 में ग्वालिया टैंक मैदान में तिरंगा फहराने के लिए 'स्वतंत्रता आंदोलन की ग्रैंड ओल्ड लेडी' किसे कहा जाता है?",
+      "optionsEn": [
+        "Usha Mehta",
+        "Aruna Asaf Ali",
+        "Sucheta Kripalani",
+        "Kasturba Gandhi"
+      ],
+      "optionsHi": [
+        "उषा मेहता",
+        "अरुणा आसफ अली",
+        "सुचेता कृपलानी",
+        "कस्तूरबा गांधी"
+      ],
+      "correctIndex": 1,
+      "trick": "Aruna Asaf Ali = Flag hoisting; Usha Mehta = Underground Congress Radio (Bombay, 1942)."
+    },
+    {
+      "id": "gs_his_085",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who first conceived and formed the Indian National Army (INA / Azad Hind Fauj) in 1942 before handing command to Subhas Chandra Bose?",
+      "questionHi": "सुभाष चंद्र बोस को कमान सौंपने से पहले 1942 में आज़ाद हिंद फौज (INA) का विचार और गठन किसने किया था?",
+      "optionsEn": [
+        "Captain Mohan Singh & Rash Behari Bose",
+        "Shah Nawaz Khan",
+        "Lakshmi Sahgal",
+        "Lala Hardayal"
+      ],
+      "optionsHi": [
+        "कैप्टन मोहन सिंह और रास बिहारी बोस",
+        "शाहनवाज खान",
+        "लक्ष्मी सहगल",
+        "लाला हरदयाल"
+      ],
+      "correctIndex": 0,
+      "trick": "Capt Mohan Singh (Malaya) & Rash Behari Bose -> July 1943 Singapore me Subhas Chandra Bose ko command mili."
+    },
+    {
+      "id": "gs_his_086",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Where did Subhas Chandra Bose establish the Provisional Government of Free India (Azad Hind) in October 1943?",
+      "questionHi": "अक्टूबर 1943 में सुभाष चंद्र बोस ने आज़ाद हिंद की अस्थायी सरकार की स्थापना कहाँ की थी?",
+      "optionsEn": [
+        "Tokyo",
+        "Singapore",
+        "Rangoon",
+        "Berlin"
+      ],
+      "optionsHi": [
+        "टोक्यो",
+        "सिंगापुर",
+        "रंगून",
+        "बर्लिन"
+      ],
+      "correctIndex": 1,
+      "trick": "21 October 1943, Singapore — Subhas Chandra Bose ne 'Dilli Chalo' aur 'Tum mujhe khoon do, main tumhe azaadi dunga' nara diya."
+    },
+    {
+      "id": "gs_his_087",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who were the three INA officers tried in the famous Red Fort Trials (1945)?",
+      "questionHi": "1945 के प्रसिद्ध लाल किला मुकदमे (Red Fort Trials) में किन तीन INA अधिकारियों पर मुकदमा चला था?",
+      "optionsEn": [
+        "P.K. Sahgal, Shah Nawaz Khan, Gurbaksh Singh Dhillon",
+        "Mohan Singh, Bose, Dhillon",
+        "Bhagat Singh, Rajguru, Sukhdev",
+        "Surya Sen, Sahgal, Bose"
+      ],
+      "optionsHi": [
+        "पी.के. सहगल, शाहनवाज खान, गुरबख्श सिंह ढिल्लों",
+        "मोहन सिंह, बोस, ढिल्लों",
+        "भगत सिंह, राजगुरु, सुखदेव",
+        "सूर्य सेन, सहगल, बोस"
+      ],
+      "correctIndex": 0,
+      "trick": "Hindu (Sahgal), Muslim (Shah Nawaz), Sikh (Dhillon) — Defence team Bhulabhai Desai ne lead ki."
+    },
+    {
+      "id": "gs_his_088",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who were the three British Cabinet Ministers in the Cabinet Mission of 1946?",
+      "questionHi": "1946 के कैबिनेट मिशन में कौन-से तीन ब्रिटिश कैबिनेट मंत्री शामिल थे?",
+      "optionsEn": [
+        "Pethick-Lawrence, Stafford Cripps, A.V. Alexander",
+        "Mountbatten, Cripps, Wavell",
+        "Attlee, Churchill, Simon",
+        "Irwin, Linlithgow, Alexander"
+      ],
+      "optionsHi": [
+        "पेथिक-लॉरेंस, स्टैफोर्ड क्रिप्स, ए.वी. अलेक्जेंडर",
+        "माउंटबेटन, क्रिप्स, वेवेल",
+        "एटली, चर्चिल, साइमन",
+        "इर्विन, लिनलिथगो, अलेक्जेंडर"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'PAL': Pethick-Lawrence (Head), A.V. Alexander, Stafford Cripps — isi ke under Constituent Assembly bani!"
+    },
+    {
+      "id": "gs_his_089",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who was the British Prime Minister when India gained Independence in August 1947?",
+      "questionHi": "अगस्त 1947 में भारत की आज़ादी के समय ब्रिटेन के प्रधानमंत्री कौन थे?",
+      "optionsEn": [
+        "Winston Churchill",
+        "Clement Attlee",
+        "Neville Chamberlain",
+        "Ramsay MacDonald"
+      ],
+      "optionsHi": [
+        "विंस्टन चर्चिल",
+        "क्लेमेंट एटली",
+        "नेविल चेम्बरलेन",
+        "रैमसे मैकडोनाल्ड"
+      ],
+      "correctIndex": 1,
+      "trick": "Clement Attlee (Labour Party) — 20 Feb 1947 ko June 1948 se pehle power transfer ka ailan kiya."
+    },
+    {
+      "id": "gs_his_090",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "The Partition of India and Pakistan was based on which plan announced on 3 June 1947?",
+      "questionHi": "3 जून 1947 को घोषित किस योजना के आधार पर भारत और पाकिस्तान का विभाजन हुआ?",
+      "optionsEn": [
+        "Wavell Plan",
+        "Cabinet Mission Plan",
+        "Mountbatten Plan (3rd June Plan)",
+        "Cripps Plan"
+      ],
+      "optionsHi": [
+        "वेवेल योजना",
+        "कैबिनेट मिशन योजना",
+        "माउंटबेटन योजना (3 जून योजना)",
+        "क्रिप्स योजना"
+      ],
+      "correctIndex": 2,
+      "trick": "Mountbatten Plan (3 June 1947) -> Indian Independence Act 1947 (18 July 1947)."
+    },
+    {
+      "id": "gs_his_091",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who was the first and ONLY Indian Governor-General of Independent India?",
+      "questionHi": "स्वतंत्र भारत के पहले और एकमात्र भारतीय गवर्नर-जनरल कौन थे?",
+      "optionsEn": [
+        "Dr. Rajendra Prasad",
+        "C. Rajagopalachari",
+        "Lord Mountbatten",
+        "Sardar Patel"
+      ],
+      "optionsHi": [
+        "डॉ. राजेंद्र प्रसाद",
+        "सी. राजगोपालाचारी",
+        "लॉर्ड माउंटबेटन",
+        "सरदार पटेल"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Governor-General of Free India = Lord Mountbatten; 1st & ONLY Indian GG = C. Rajagopalachari (1948–50)."
+    },
+    {
+      "id": "gs_his_092",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who was the President of the Indian National Congress at the time of India's Independence (15 August 1947)?",
+      "questionHi": "15 अगस्त 1947 को भारत की स्वतंत्रता के समय भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन थे?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "J.B. Kripalani",
+        "Maulana Azad",
+        "Pattabhi Sitaramayya"
+      ],
+      "optionsHi": [
+        "जवाहरलाल नेहरू",
+        "जे.बी. कृपलानी",
+        "मौलाना आज़ाद",
+        "पट्टाभि सीतारमैय्या"
+      ],
+      "correctIndex": 1,
+      "trick": "Acharya J.B. Kripalani (1946 Meerut session me President bane, Aug 1947 me wahi the)."
+    },
+    {
+      "id": "gs_his_093",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who headed the Boundary Commission that demarcated the border between India and Pakistan in 1947?",
+      "questionHi": "1947 में भारत और पाकिस्तान के बीच सीमा निर्धारित करने वाले सीमा आयोग के अध्यक्ष कौन थे?",
+      "optionsEn": [
+        "Sir Cyril Radcliffe",
+        "Sir Henry McMahon",
+        "Sir Mortimer Durand",
+        "Lord Mountbatten"
+      ],
+      "optionsHi": [
+        "सर सिरिल रेडक्लिफ",
+        "सर हेनरी मैकमोहन",
+        "सर मॉर्टिमर डूरंड",
+        "लॉर्ड माउंटबेटन"
+      ],
+      "correctIndex": 0,
+      "trick": "Radcliffe Line = India–Pakistan & India–Bangladesh; McMahon = India–China; Durand = Pak–Afghanistan."
+    },
+    {
+      "id": "gs_his_094",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who led the Royal Indian Navy (RIN) Mutiny of February 1946 on HMIS Talwar in Bombay?",
+      "questionHi": "फरवरी 1946 में बॉम्बे में एचएमआईएस तलवार पर रॉयल इंडियन नेवी (RIN) विद्रोह की शुरुआत किसने की?",
+      "optionsEn": [
+        "Indian Naval Ratings (B.C. Dutt & M.S. Khan)",
+        "Subhas Chandra Bose",
+        "General Cariappa",
+        "Bhagat Singh"
+      ],
+      "optionsHi": [
+        "भारतीय नौसैनिक रेटिंग्स (बी.सी. दत्त और एम.एस. खान)",
+        "सुभाष चंद्र बोस",
+        "जनरल करियप्पा",
+        "भगत सिंह"
+      ],
+      "correctIndex": 0,
+      "trick": "18 Feb 1946 HMIS Talwar (Bombay) — kharab khane aur racial discrimination ke khilaf; Sardar Patel & Jinnah ne surrender karwaya."
+    },
+    {
+      "id": "gs_his_095",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who was the first Chairman of the Indian Interim Government's Executive Council (Vice-President, Sept 1946)?",
+      "questionHi": "सितंबर 1946 में बनी भारत की अंतरिम सरकार के उपाध्यक्ष (Vice-President) कौन थे?",
+      "optionsEn": [
+        "Sardar Patel",
+        "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Liaquat Ali Khan"
+      ],
+      "optionsHi": [
+        "सरदार पटेल",
+        "जवाहरलाल नेहरू",
+        "डॉ. राजेंद्र प्रसाद",
+        "लियाकत अली खान"
+      ],
+      "correctIndex": 1,
+      "trick": "2 Sept 1946 Interim Govt: Vice-President & External Affairs = Jawaharlal Nehru; Home = Patel; Defence = Baldev Singh; Finance = Liaquat Ali Khan."
+    },
+    {
+      "id": "gs_his_096",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who gave the title of 'Mahatma' to Mohandas Karamchand Gandhi?",
+      "questionHi": "मोहनदास करमचंद गांधी को 'महात्मा' की उपाधि किसने दी थी?",
+      "optionsEn": [
+        "Subhas Chandra Bose",
+        "Rabindranath Tagore",
+        "Gopal Krishna Gokhale",
+        "Jawaharlal Nehru"
+      ],
+      "optionsHi": [
+        "सुभाष चंद्र बोस",
+        "रवींद्रनाथ टैगोर",
+        "गोपाल कृष्ण गोखले",
+        "जवाहरलाल नेहरू"
+      ],
+      "correctIndex": 1,
+      "trick": "Rabindranath Tagore ne 'Mahatma' kaha; Gandhi ne Tagore ko 'Gurudev' kaha; Subhas Chandra Bose ne Gandhi ko 'Father of the Nation' (1944 Singapore radio) kaha."
+    },
+    {
+      "id": "gs_his_097",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who was known as the 'Iron Man of India' for integrating over 560 princely states into the Indian Union?",
+      "questionHi": "560 से अधिक रियासतों का भारत में विलय करने के लिए 'भारत के लौह पुरुष' के रूप में किसे जाना जाता है?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Sardar Vallabhbhai Patel",
+        "V.P. Menon",
+        "Dr. B.R. Ambedkar"
+      ],
+      "optionsHi": [
+        "जवाहरलाल नेहरू",
+        "सरदार वल्लभभाई पटेल",
+        "वी.पी. मेनन",
+        "डॉ. बी.आर. अंबेडकर"
+      ],
+      "correctIndex": 1,
+      "trick": "Sardar Patel (assisted by V.P. Menon) — Operation Polo (1948) se Hyderabad ka vilay hua."
+    },
+    {
+      "id": "gs_his_098",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who wrote the patriotic song 'Sare Jahan Se Accha'?",
+      "questionHi": "देशभक्ति गीत 'सारे जहाँ से अच्छा' किसने लिखा था?",
+      "optionsEn": [
+        "Bankim Chandra Chatterjee",
+        "Muhammad Iqbal",
+        "Ram Prasad Bismil",
+        "Josh Malihabadi"
+      ],
+      "optionsHi": [
+        "बंकिम चंद्र चटर्जी",
+        "मुहम्मद इक़बाल",
+        "राम प्रसाद बिस्मिल",
+        "जोश मलीहाबादी"
+      ],
+      "correctIndex": 1,
+      "trick": "Allama Muhammad Iqbal (1904); 'Sarfaroshi Ki Tamanna' = Bismil Azimabadi (popularized by Ram Prasad Bismil)."
+    },
+    {
+      "id": "gs_his_099",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Who founded the 'Bahishkrit Hitakarini Sabha' (1924) and led the Mahad Satyagraha (1927)?",
+      "questionHi": "1924 में 'बहिष्कृत हितकारिणी सभा' की स्थापना और 1927 के महाड सत्याग्रह का नेतृत्व किसने किया था?",
+      "optionsEn": [
+        "Jyotirao Phule",
+        "Dr. B.R. Ambedkar",
+        "Periyar",
+        "Mahatma Gandhi"
+      ],
+      "optionsHi": [
+        "ज्योतिराव फुले",
+        "डॉ. बी.आर. अंबेडकर",
+        "पेरियार",
+        "महात्मा गांधी"
+      ],
+      "correctIndex": 1,
+      "trick": "Dr. B.R. Ambedkar: Mooknayak (1920), Bahishkrit Hitakarini Sabha (1924), Mahad Satyagraha (1927), Independent Labour Party (1936)."
+    },
+    {
+      "id": "gs_his_100",
+      "ruleId": 0,
+      "topic": "Towards Independence",
+      "questionEn": "Which Viceroy of India was assassinated in the Andaman Islands in 1872?",
+      "questionHi": "1872 में अंडमान द्वीप समूह में भारत के किस वायसराय की हत्या कर दी गई थी?",
+      "optionsEn": [
+        "Lord Lytton",
+        "Lord Mayo",
+        "Lord Ripon",
+        "Lord Northbrook"
+      ],
+      "optionsHi": [
+        "लॉर्ड लिटन",
+        "लॉर्ड मेयो",
+        "लॉर्ड रिपन",
+        "लॉर्ड नॉर्थब्रुक"
+      ],
+      "correctIndex": 1,
+      "trick": "Lord Mayo — ekmatra Viceroy jinki office me hatya hui (Sher Ali Afridi dwara, Port Blair 1872)."
     }
   ]
 }
