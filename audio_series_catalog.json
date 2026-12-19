@@ -1,9 +1,9 @@
 {
-  "version": 7,
+  "version": 8,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
-    "title": "Dec 2026 Verified CA Audio (RBI 6%, Vijay Diwas, Kuno 66)",
+    "title": "2026 Verified CA Audio Series (5 Packs • Awards, Summits, Indices & Heads)",
     "subtitle": "New 20-min daily episode auto-updates from Jan 1 • Tap Audio or Watch Video",
     "seriesId": "series_daily_ca",
     "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
@@ -36,6 +36,36 @@
           "streamUrl": "",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "High-yield Polity articles asked across SSC, Banking & Railway."
+        },
+        {
+          "id": "ca_2026_awards_sports_pack_2",
+          "packNumber": 3,
+          "title": "Pack 3: 2026 Mega Awards & Sports (Asian Games 85, FIFA, IPL, Jnanpith)",
+          "durationSec": 135.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_awards_sports_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Asian Games 2026 (85 medals), FIFA WC 2026 (Spain), Tennis Grand Slams, IPL 2026 (RCB), 60th Jnanpith & 35th Saraswati Samman."
+        },
+        {
+          "id": "ca_2026_summits_indices_pack_3",
+          "packNumber": 4,
+          "title": "Pack 4: 2026 Global Summits, India Indices, Ramsar 103 & ISRO Log",
+          "durationSec": 146.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_summits_indices_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "G20 Miami, G7 Evian, COP31 Antalya, BRICS New Delhi, HDI 0.700 (127th), GII 38th, CCPI 23rd, Ramsar 103 & ISRO 2026 launches."
+        },
+        {
+          "id": "ca_2026_appointments_banking_pack_4",
+          "packNumber": 5,
+          "title": "Pack 5: Dec 2026 Constitutional Heads, Appointments & UCC/Polity",
+          "durationSec": 131.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_appointments_banking_pack4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "CJI Surya Kant, CEC Gyanesh Kumar, RBI Sanjay Malhotra, SEBI Tuhin Kanta Pandey, Foreign Secy Pavan Kapoor, Rajasthan UCC & 107th Act."
         }
       ]
     },
@@ -115,6 +145,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack7.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 SSC & Banking vocab words from Abate to Venerate with instant Hinglish desi tricks."
+        },
+        {
+          "id": "vocab_pack_8",
+          "packNumber": 8,
+          "title": "Pack 8: Ameliorate to Pernickety (15 New Words + Desi Tricks)",
+          "durationSec": 176.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack8.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 exam-repeated SSC & Banking words from Ameliorate to Pernickety with instant Hinglish desi tricks."
         }
       ]
     },
@@ -184,6 +224,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_ancient_medieval_pack1.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Harappa/Mohenjodaro/Lothal, 4 Buddhist Councils trick, 5 Delhi Sultanate Dynasties & Panipat/Khanwa/Haldighati."
+        },
+        {
+          "id": "gs_computer_awareness_pack_1",
+          "packNumber": 7,
+          "title": "Pack 7: Complete Computer Awareness (OSI 7 Layers, Full Forms & Shortcuts)",
+          "durationSec": 151.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_computer_awareness_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "OSI 7 Layers trick, Memory Units (Bits to YB), Register/Cache/RAM/ROM, HTTP/DNS/SQL/SMTP & Ctrl/F2/F5 shortcuts."
         }
       ]
     },
@@ -243,6 +293,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack5.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "15 repeated SSC/Banking idioms including Dark Horse, Red Letter Day, Gift of the Gab & Lion's Share."
+        },
+        {
+          "id": "idioms_pack_6",
+          "packNumber": 6,
+          "title": "Pack 6: Bite the Bullet to Turn a Blind Eye (15 Idioms)",
+          "durationSec": 134.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack6.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "15 repeated SSC/Banking idioms including Break the Ice, Bury the Hatchet, Jump the Gun & Spill the Beans."
         }
       ]
     },

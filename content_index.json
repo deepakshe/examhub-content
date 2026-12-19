@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -100,8 +100,26 @@
     {
       "id": "ca",
       "title": "Current Affairs",
-      "subtitle": "Schemes, RBI, Space, Defence & Awards",
+      "subtitle": "2026 Verified Daily & Mega CA: Awards, Sports, Summits, Indices, RBI & Polity",
       "chapters": [
+        {
+          "id": "ca_2026_sep_dec_mega_100",
+          "subject": "Current Affairs (2026)",
+          "title": "Sep–Dec 2026 Mega CA: Awards, Sports, Summits & Indices (100 MCQs)",
+          "subtitle": "Asian Games 2026, Nobel, Booker, Summits, HDI 0.700 & Ramsar 103 • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/ca_2026_sep_dec_mega_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_sep_dec_mega_100.json"
+        },
+        {
+          "id": "ca_2026_dec_daily_100",
+          "subject": "Current Affairs (Dec 2026)",
+          "title": "Dec 2026 Complete CA: Appointments, Economy, RBI, Polity & Defence (100 MCQs)",
+          "subtitle": "11 Dec + 16 Dec Verified Official Bank • Bilingual EN + HI + Static GK",
+          "questionCount": 100,
+          "assetPath": "chapters/ca_2026_dec_daily_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_dec_daily_100.json"
+        },
         {
           "id": "ca_dec_2026_daily_50",
           "subject": "Current Affairs (Dec 2026)",
