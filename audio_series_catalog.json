@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -66,6 +66,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_appointments_banking_pack4.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "CJI Surya Kant, CEC Gyanesh Kumar, RBI Sanjay Malhotra, SEBI Tuhin Kanta Pandey, Foreign Secy Pavan Kapoor, Rajasthan UCC & 107th Act."
+        },
+        {
+          "id": "ca_2026_schemes_rbi_exercises_pack_6",
+          "packNumber": 6,
+          "title": "Pack 6: Mega Recap — Flagship Govt Schemes, RBI Policy Tools & Military Exercises",
+          "durationSec": 114.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_schemes_awards_mega_pack6.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Jan Dhan, MUDRA Tarun Plus, Ayushman 70+, PM Vishwakarma, Repo/CRR/SLR & Yudh Abhyas/Shakti/Malabar."
         }
       ]
     },
@@ -314,6 +324,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_biology_vitamins_diseases.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Water vs Fat-soluble Vitamins (KEDA), Scientific names, Deficiency diseases, Universal Donor/Recipient & Endocrine Glands."
+        },
+        {
+          "id": "gs_environment_ecology_pack_12",
+          "packNumber": 12,
+          "title": "Pack 12: Environment & Ecology — Ramsar, Montreal, Kyoto, Paris & Indian Acts",
+          "durationSec": 123.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_environment_ecology_pack12.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Global climate protocols, 1972-1986 Indian Acts, Pollution diseases (Minamata/Itai-Itai) & Green Days."
+        },
+        {
+          "id": "gs_polity_bodies_amendments_pack_13",
+          "packNumber": 13,
+          "title": "Pack 13: Polity Bodies (ECI, CAG, UPSC, FC), 5 Writs & Latest Amendments",
+          "durationSec": 115.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_polity_bodies_amendments_pack13.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Art 76, 148, 280, 279A, 315, 324, 5 Writs (Art 32/226) & 61st/73rd/86th/101st/103rd/106th Amendments."
         }
       ]
     },
@@ -502,6 +532,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_pack4.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Misanthrope/Philanthropist, Extempore, Sinecure vs Honorary, Somnambulist, Illegible vs Indelible, Aviary vs Apiary."
+        },
+        {
+          "id": "eng_phrasal_verbs_pack_8",
+          "packNumber": 8,
+          "title": "Pack 8: 15 Super-Repeated Exam Phrasal Verbs (Call off, Put off, Look into...)",
+          "durationSec": 97.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_phrasal_verbs_pack8.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Call off, Put off/out/up with, Give up/in, Look into/after/down upon, Break down/into/out & Turn down."
+        },
+        {
+          "id": "eng_fixed_prepositions_pack_9",
+          "packNumber": 9,
+          "title": "Pack 9: 20 Guaranteed Fixed Prepositions & Error-Spotting Traps",
+          "durationSec": 166.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_fixed_prepositions_pack9.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Accused/Acquitted of, Abstain from, Senior/Prefer to, Cope with (no 'up'), Comprise (no 'of') & Congratulate on."
         }
       ]
     },
@@ -601,6 +651,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_unesco_gi_pack9.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "India's UNESCO sites (including Moidams), 11 Classical Languages, Sitar/Tabla/Flute/Santoor maestros & Folk Art."
+        },
+        {
+          "id": "gk_pack_10",
+          "packNumber": 10,
+          "title": "Pack 10: International HQs (Geneva/Vienna/Paris), Boundary Lines & Currencies",
+          "durationSec": 95.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_gk_world_hqs_currencies_pack10.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "WHO/WTO/ILO/OPEC/UNESCO/ADB/NDB/ISA HQs, Radcliffe/McMahon/Durand/49th/38th lines & World Currencies."
         }
       ]
     },

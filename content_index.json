@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -66,7 +66,7 @@
     {
       "id": "gs",
       "title": "General Studies (GS)",
-      "subtitle": "Polity, History, Science, Geography, Economics, Banking & Computer",
+      "subtitle": "Polity (200), History (200), Science, Geo, Eco, Banking, Computer & Environment",
       "chapters": [
         {
           "id": "gs_polity_articles",
@@ -139,6 +139,24 @@
           "questionCount": 100,
           "assetPath": "chapters/gs_banking_financial_awareness.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_banking_financial_awareness.json"
+        },
+        {
+          "id": "gs_environment_ecology_100",
+          "subject": "Environment & Ecology (GS)",
+          "title": "Environment, Ecology, Climate Treaties, Pollution & Disaster Mgmt (100 PYQs)",
+          "subtitle": "Montreal, Kyoto, Paris, Ramsar, Indian Acts, Hotspots, AQI & Green Days • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_environment_ecology_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_environment_ecology_100.json"
+        },
+        {
+          "id": "gs_polity_bodies_judiciary_100",
+          "subject": "Polity & Governance (Set 2)",
+          "title": "Indian Polity Set 2: Constitutional Bodies, Parliament, Judiciary, Writs & Panchayati Raj (100 PYQs)",
+          "subtitle": "ECI, CAG, UPSC, NITI, SC/HC Writs, Schedules, Emergency & 106th Amendment • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_polity_bodies_judiciary_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_polity_bodies_judiciary_100.json"
         }
       ]
     },
@@ -197,7 +215,7 @@
     {
       "id": "english",
       "title": "English Mastery",
-      "subtitle": "All 120 Golden Rules PYQs + Voice, Narration, Vocab, Idioms & OWS",
+      "subtitle": "All 120 Golden Rules + Vocab, Idioms, OWS, Phrasal Verbs, Fixed Preps & Spellings",
       "chapters": [
         {
           "id": "eng_rule_group_sva",
@@ -268,6 +286,15 @@
           "questionCount": 100,
           "assetPath": "chapters/eng_vocab_idioms_pyq_set2.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_idioms_pyq_set2.json"
+        },
+        {
+          "id": "eng_phrasal_preps_spellings_100",
+          "subject": "English Usage & Spellings",
+          "title": "Phrasal Verbs, Fixed Prepositions, Confusing Words & Spelling PYQs (100 PYQs)",
+          "subtitle": "30 Phrasal Verbs + 35 Fixed Prepositions + 20 Homonyms + 15 Spellings • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_phrasal_preps_spellings_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_phrasal_preps_spellings_100.json"
         }
       ]
     },
@@ -308,7 +335,7 @@
     {
       "id": "reasoning",
       "title": "Logical Reasoning",
-      "subtitle": "Series, Analogy, Coding, Blood, Syllogism, Inequality, Seating & Puzzles PYQs",
+      "subtitle": "Complete 300-PYQ Bank: Series, Coding, Blood, Syllogism, Inequality, Seating & Speed Drill",
       "chapters": [
         {
           "id": "reasoning_complete_100",
@@ -327,6 +354,15 @@
           "questionCount": 100,
           "assetPath": "chapters/reasoning_puzzles_seating_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_puzzles_seating_100.json"
+        },
+        {
+          "id": "reasoning_mega_mixed_100",
+          "subject": "Reasoning Mega Speed Drill",
+          "title": "Reasoning Set 3: SSC & Bank Mains Mega Mixed Speed Drill (100 PYQs)",
+          "subtitle": "Series, Analogy, Coding, Blood, Syllogism, Clock, Dice & Brain-Teaser PYQs • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/reasoning_mega_mixed_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_mega_mixed_100.json"
         }
       ]
     }

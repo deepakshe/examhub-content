@@ -1,0 +1,2109 @@
+{
+  "id": "gs_environment_ecology_100",
+  "section": "gs",
+  "subject": "Environment & Ecology (GS)",
+  "title": "Environment, Ecology, Climate Treaties, Pollution & Disaster Mgmt (100 PYQs)",
+  "subtitle": "Montreal, Kyoto, Paris, Ramsar, Indian Acts, Hotspots, AQI & Green Days • Bilingual",
+  "questions": [
+    {
+      "id": "q_env_001",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Montreal Protocol (1987) is an international treaty designed to protect:",
+      "questionHi": "मॉन्ट्रियल प्रोटोकॉल (1987) किसके संरक्षण के लिए बनाया गया एक अंतरराष्ट्रीय समझौता है?",
+      "optionsEn": [
+        "Wetlands",
+        "The Ozone Layer",
+        "Coral Reefs",
+        "Endangered Species"
+      ],
+      "optionsHi": [
+        "आर्द्रभूमि",
+        "ओजोन परत",
+        "प्रवाल भित्तियाँ",
+        "लुप्तप्राय प्रजातियाँ"
+      ],
+      "correctIndex": 1,
+      "trick": "Montreal Protocol (16 Sep 1987) -> Phasing out CFCs/ODS to save the Ozone Layer (World Ozone Day = 16 Sep)!"
+    },
+    {
+      "id": "q_env_002",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Kyoto Protocol (1997), which came into force in 2005, specifically targets the reduction of:",
+      "questionHi": "क्योटो प्रोटोकॉल (1997), जो 2005 में लागू हुआ, विशेष रूप से किसे कम करने का लक्ष्य रखता है?",
+      "optionsEn": [
+        "Marine oil spills",
+        "Greenhouse Gas (GHG) emissions",
+        "Plastic waste",
+        "Noise pollution"
+      ],
+      "optionsHi": [
+        "समुद्री तेल रिसाव",
+        "ग्रीनहाउस गैस (GHG) उत्सर्जन",
+        "प्लास्टिक कचरा",
+        "ध्वनि प्रदूषण"
+      ],
+      "correctIndex": 1,
+      "trick": "Kyoto Protocol (Japan, 1997) -> Binding targets to cut 6 Greenhouse Gases!"
+    },
+    {
+      "id": "q_env_003",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Ramsar Convention (1971, Iran) is dedicated to the conservation and wise use of:",
+      "questionHi": "रामसर कन्वेंशन (1971, ईरान) किसके संरक्षण और विवेकपूर्ण उपयोग के लिए समर्पित है?",
+      "optionsEn": [
+        "Tropical Forests",
+        "Glaciers",
+        "Wetlands",
+        "Deserts"
+      ],
+      "optionsHi": [
+        "उष्णकटिबंधीय वन",
+        "ग्लेशियर",
+        "आर्द्रभूमि (Wetlands)",
+        "मरुस्थल"
+      ],
+      "correctIndex": 2,
+      "trick": "Ramsar (2 Feb 1971) = Wetlands -> World Wetlands Day = 2 February!"
+    },
+    {
+      "id": "q_env_004",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Paris Climate Agreement (COP21, 2015) aims to limit global warming well below:",
+      "questionHi": "पेरिस जलवायु समझौता (COP21, 2015) वैश्विक तापन (global warming) को किस सीमा से नीचे रखने का लक्ष्य रखता है?",
+      "optionsEn": [
+        "1.0°C",
+        "4.0°C",
+        "3.5°C",
+        "2°C (preferably 1.5°C) above pre-industrial levels"
+      ],
+      "optionsHi": [
+        "1.0°C",
+        "4.0°C",
+        "3.5°C",
+        "पूर्व-औद्योगिक स्तर से 2°C (अधिमानतः 1.5°C) नीचे"
+      ],
+      "correctIndex": 3,
+      "trick": "Paris Agreement (2015): Well below 2°C, pursuing efforts for 1.5°C!"
+    },
+    {
+      "id": "q_env_005",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Basel Convention (1989) deals with the control of transboundary movements of:",
+      "questionHi": "बेसल कन्वेंशन (1989) किसके सीमा-पार आवागमन के नियंत्रण से संबंधित है?",
+      "optionsEn": [
+        "Fresh water",
+        "Nuclear weapons",
+        "Hazardous wastes and their disposal",
+        "Wild animals"
+      ],
+      "optionsHi": [
+        "मीठा पानी",
+        "परमाणु हथियार",
+        "खतरनाक कचरा (Hazardous wastes) और उसका निपटान",
+        "जंगली जानवर"
+      ],
+      "correctIndex": 2,
+      "trick": "Basel = Hazardous Waste; Rotterdam = Hazardous Chemicals/Pesticides; Stockholm = Persistent Organic Pollutants (POPs)!"
+    },
+    {
+      "id": "q_env_006",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Stockholm Convention (2001) aims to eliminate or restrict the production of:",
+      "questionHi": "स्टॉकहोम कन्वेंशन (2001) किसके उत्पादन को समाप्त या प्रतिबंधित करने का लक्ष्य रखता है?",
+      "optionsEn": [
+        "Carbon dioxide",
+        "Mercury only",
+        "Plastics",
+        "Persistent Organic Pollutants (POPs)"
+      ],
+      "optionsHi": [
+        "कार्बन डाइऑक्साइड",
+        "केवल पारा",
+        "प्लास्टिक",
+        "स्थायी कार्बनिक प्रदूषक (POPs)"
+      ],
+      "correctIndex": 3,
+      "trick": "Stockholm = POPs (Dirty Dozen toxic chemicals like DDT, PCBs)!"
+    },
+    {
+      "id": "q_env_007",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Minamata Convention (2013) is a global treaty to protect human health and the environment from:",
+      "questionHi": "मिनामाता कन्वेंशन (2013) मानव स्वास्थ्य और पर्यावरण को किसके दुष्प्रभाव से बचाने की वैश्विक संधि है?",
+      "optionsEn": [
+        "Lead",
+        "Cadmium",
+        "Mercury (Hg)",
+        "Arsenic"
+      ],
+      "optionsHi": [
+        "सीसा",
+        "कैडमियम",
+        "पारा (Mercury)",
+        "आर्सेनिक"
+      ],
+      "correctIndex": 2,
+      "trick": "Minamata Disease = Mercury poisoning (Japan) -> Minamata Convention = Mercury!"
+    },
+    {
+      "id": "q_env_008",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "CITES (Washington Convention, 1973) regulates international trade in:",
+      "questionHi": "CITES (वाशिंगटन कन्वेंशन, 1973) किसके अंतरराष्ट्रीय व्यापार को नियंत्रित करता है?",
+      "optionsEn": [
+        "Crude oil",
+        "Timber only",
+        "Carbon credits",
+        "Endangered species of wild fauna and flora"
+      ],
+      "optionsHi": [
+        "कच्चा तेल",
+        "केवल लकड़ी",
+        "कार्बन क्रेडिट",
+        "लुप्तप्राय वन्यजीव और वनस्पतियाँ"
+      ],
+      "correctIndex": 3,
+      "trick": "CITES = Convention on International Trade in Endangered Species!"
+    },
+    {
+      "id": "q_env_009",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Kigali Amendment (2016) to the Montreal Protocol specifically targets the phase-down of:",
+      "questionHi": "मॉन्ट्रियल प्रोटोकॉल का किगाली संशोधन (2016) विशेष रूप से किसे चरणबद्ध तरीके से कम करने का लक्ष्य रखता है?",
+      "optionsEn": [
+        "Sulfur dioxide",
+        "Hydrofluorocarbons (HFCs)",
+        "CO₂",
+        "Methane"
+      ],
+      "optionsHi": [
+        "सल्फर डाइऑक्साइड",
+        "हाइड्रोफ्लोरोकार्बन (HFCs)",
+        "CO₂",
+        "मीथेन"
+      ],
+      "correctIndex": 1,
+      "trick": "Kigali (Rwanda, 2016) -> Cuts potent greenhouse gases HFCs!"
+    },
+    {
+      "id": "q_env_010",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Cartagena Protocol (2000) under the CBD deals specifically with:",
+      "questionHi": "CBD के अंतर्गत कार्टाजेना प्रोटोकॉल (2000) विशेष रूप से किससे संबंधित है?",
+      "optionsEn": [
+        "Desertification",
+        "Migratory birds",
+        "Benefit sharing of genetic resources",
+        "Biosafety (Living Modified Organisms / GMOs)"
+      ],
+      "optionsHi": [
+        "मरुस्थलीकरण",
+        "प्रवासी पक्षी",
+        "आनुवंशिक संसाधनों का लाभ साझाकरण",
+        "जैव-सुरक्षा (LMOs / GMOs)"
+      ],
+      "correctIndex": 3,
+      "trick": "Cartagena = Biosafety (GMOs); Nagoya Protocol (2010) = Access & Benefit Sharing (ABS)!"
+    },
+    {
+      "id": "q_env_011",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Bonn Convention (CMS) is an environmental treaty dedicated to the conservation of:",
+      "questionHi": "बॉन कन्वेंशन (CMS) किसके संरक्षण के लिए समर्पित एक पर्यावरणीय संधि है?",
+      "optionsEn": [
+        "Mangroves",
+        "Migratory Species of wild animals",
+        "Coral reefs",
+        "Polar bears"
+      ],
+      "optionsHi": [
+        "मैंग्रोव",
+        "वन्य जीवों की प्रवासी प्रजातियाँ (Migratory Species)",
+        "प्रवाल भित्तियाँ",
+        "ध्रुवीय भालू"
+      ],
+      "correctIndex": 1,
+      "trick": "CMS = Convention on Migratory Species (Bonn, Germany)!"
+    },
+    {
+      "id": "q_env_012",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The Earth Summit (UNCED), which produced Agenda 21 and the Rio Declaration, was held in 1992 in:",
+      "questionHi": "पृथ्वी शिखर सम्मेलन (UNCED), जिसने एजेंडा 21 और रियो घोषणा दी, 1992 में कहाँ आयोजित हुआ था?",
+      "optionsEn": [
+        "Stockholm",
+        "Nairobi",
+        "Johannesburg",
+        "Rio de Janeiro, Brazil"
+      ],
+      "optionsHi": [
+        "स्टॉकहोम",
+        "नैरोबी",
+        "जोहान्सबर्ग",
+        "रियो डी जनेरियो, ब्राज़ील"
+      ],
+      "correctIndex": 3,
+      "trick": "1992 Rio Earth Summit birthed UNFCCC, CBD, UNCCD & Agenda 21!"
+    },
+    {
+      "id": "q_env_013",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "Where is the headquarters of the United Nations Environment Programme (UNEP) located?",
+      "questionHi": "संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Geneva, Switzerland",
+        "Paris, France",
+        "New York, USA",
+        "Nairobi, Kenya"
+      ],
+      "optionsHi": [
+        "जिनेवा, स्विट्जरलैंड",
+        "पेरिस, फ्रांस",
+        "न्यूयॉर्क, यूएसए",
+        "नैरोबी, केन्या"
+      ],
+      "correctIndex": 3,
+      "trick": "UNEP HQ = Nairobi, Kenya (founded 5 June 1972 -> World Environment Day = 5 June)!"
+    },
+    {
+      "id": "q_env_014",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "Which organization publishes the 'Red Data Book' (Red List of Threatened Species)?",
+      "questionHi": "'रेड डेटा बुक' (संकटग्रस्त प्रजातियों की लाल सूची) कौन सा संगठन प्रकाशित करता है?",
+      "optionsEn": [
+        "WWF",
+        "UNESCO",
+        "IUCN",
+        "UNEP"
+      ],
+      "optionsHi": [
+        "WWF",
+        "UNESCO",
+        "IUCN",
+        "UNEP"
+      ],
+      "correctIndex": 2,
+      "trick": "IUCN (HQ: Gland, Switzerland) publishes the Red List!"
+    },
+    {
+      "id": "q_env_015",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "Where is the headquarters of the International Solar Alliance (ISA), co-founded by India and France in 2015?",
+      "questionHi": "भारत और फ्रांस द्वारा 2015 में सह-स्थापित अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय कहाँ है?",
+      "optionsEn": [
+        "Gurugram, Haryana",
+        "New Delhi",
+        "Mumbai",
+        "Paris"
+      ],
+      "optionsHi": [
+        "गुरुग्राम, हरियाणा",
+        "नई दिल्ली",
+        "मुंबई",
+        "पेरिस"
+      ],
+      "correctIndex": 0,
+      "trick": "ISA HQ = Gurugram, Haryana (First treaty-based international org headquartered in India)!"
+    },
+    {
+      "id": "q_env_016",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "What is India's official target year to achieve 'Net Zero' carbon emissions (announced at COP26 Glasgow)?",
+      "questionHi": "COP26 ग्लासगो में घोषित भारत का 'नेट ज़ीरो' कार्बन उत्सर्जन प्राप्त करने का आधिकारिक लक्ष्य वर्ष क्या है?",
+      "optionsEn": [
+        "2050",
+        "2080",
+        "2060",
+        "2070"
+      ],
+      "optionsHi": [
+        "2050",
+        "2080",
+        "2060",
+        "2070"
+      ],
+      "correctIndex": 3,
+      "trick": "Panchamrit Pledge (COP26): India Net Zero by 2070 + 500 GW non-fossil capacity by 2030!"
+    },
+    {
+      "id": "q_env_017",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "Which country hosted the UN Climate Change Conference COP28 in 2023?",
+      "questionHi": "2023 में संयुक्त राष्ट्र जलवायु परिवर्तन सम्मेलन COP28 की मेजबानी किस देश ने की थी?",
+      "optionsEn": [
+        "Egypt",
+        "UAE (Dubai)",
+        "Brazil",
+        "Azerbaijan"
+      ],
+      "optionsHi": [
+        "मिस्र",
+        "यूएई (दुबई)",
+        "ब्राजील",
+        "अजरबैजान"
+      ],
+      "correctIndex": 1,
+      "trick": "COP27=Egypt, COP28=Dubai (UAE), COP29=Baku (Azerbaijan), COP30=Belém (Brazil)!"
+    },
+    {
+      "id": "q_env_018",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "What is the logo animal of the World Wide Fund for Nature (WWF)?",
+      "questionHi": "वर्ल्ड वाइड फंड फॉर नेचर (WWF) के लोगो में कौन सा जानवर है?",
+      "optionsEn": [
+        "Giant Panda",
+        "Snow Leopard",
+        "Bengal Tiger",
+        "African Elephant"
+      ],
+      "optionsHi": [
+        "जायंट पांडा",
+        "हिम तेंदुआ",
+        "बंगाल टाइगर",
+        "अफ्रीकी हाथी"
+      ],
+      "correctIndex": 0,
+      "trick": "WWF HQ = Gland, Switzerland; Logo = Giant Panda!"
+    },
+    {
+      "id": "q_env_019",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The 'Chipko Movement' (1973) to save trees from felling started in which present-day Indian state?",
+      "questionHi": "पेड़ों को कटने से बचाने के लिए 'चिपको आंदोलन' (1973) वर्तमान के किस भारतीय राज्य में शुरू हुआ था?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Himachal Pradesh",
+        "Uttarakhand (Chamoli)",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड (चमोली)",
+        "केरल"
+      ],
+      "correctIndex": 2,
+      "trick": "Chipko Movement (1973, Chamoli, Uttarakhand) — Chandi Prasad Bhatt, Gaura Devi & Sunderlal Bahuguna!"
+    },
+    {
+      "id": "q_env_020",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The 'Appiko Movement' (1983), inspired by Chipko, took place in which state?",
+      "questionHi": "चिपको से प्रेरित 'अप्पिको आंदोलन' (1983) किस राज्य में हुआ था?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Odisha",
+        "Maharashtra",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "ओडिशा",
+        "महाराष्ट्र",
+        "कर्नाटक"
+      ],
+      "correctIndex": 3,
+      "trick": "Appiko (Kannada for 'hug') -> Uttara Kannada, Karnataka (Pandurang Hegde)!"
+    },
+    {
+      "id": "q_env_021",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The 'Silent Valley Movement' (1970s) successfully saved a tropical evergreen forest in which state?",
+      "questionHi": "'साइलेंट वैली आंदोलन' (1970 का दशक) ने किस राज्य में उष्णकटिबंधीय सदाबहार वन को बचाया था?",
+      "optionsEn": [
+        "Goa",
+        "Tamil Nadu",
+        "Assam",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "गोवा",
+        "तमिलनाडु",
+        "असम",
+        "केरल"
+      ],
+      "correctIndex": 3,
+      "trick": "Silent Valley National Park = Palakkad, Kerala (saved from Kunthipuzha dam)!"
+    },
+    {
+      "id": "q_env_022",
+      "ruleId": 0,
+      "topic": "Conventions",
+      "questionEn": "The 'Brundtland Commission Report' (1987), titled 'Our Common Future', popularized which famous concept?",
+      "questionHi": "1987 की 'ब्रंटलैंड कमीशन रिपोर्ट' ('Our Common Future') ने किस प्रसिद्ध अवधारणा को लोकप्रिय बनाया?",
+      "optionsEn": [
+        "Sustainable Development",
+        "Carbon Trading",
+        "Green GDP",
+        "Biodiversity Hotspots"
+      ],
+      "optionsHi": [
+        "सतत विकास (Sustainable Development)",
+        "कार्बन ट्रेडिंग",
+        "ग्रीन जीडीपी",
+        "जैव विविधता हॉटस्पॉट"
+      ],
+      "correctIndex": 0,
+      "trick": "Brundtland Report (1987) gave the classic definition of Sustainable Development!"
+    },
+    {
+      "id": "q_env_023",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "In which year was the Wildlife (Protection) Act enacted in India?",
+      "questionHi": "भारत में वन्यजीव (संरक्षण) अधिनियम किस वर्ष लागू किया गया था?",
+      "optionsEn": [
+        "1972",
+        "1980",
+        "1986",
+        "1970"
+      ],
+      "optionsHi": [
+        "1972",
+        "1980",
+        "1986",
+        "1970"
+      ],
+      "correctIndex": 0,
+      "trick": "Chronology Trick: Wildlife(1972) -> Water(1974) -> Forest(1980) -> Air(1981) -> Environment(1986)!"
+    },
+    {
+      "id": "q_env_024",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "In which year was 'Project Tiger' launched by the Government of India?",
+      "questionHi": "भारत सरकार द्वारा 'प्रोजेक्ट टाइगर' किस वर्ष शुरू किया गया था?",
+      "optionsEn": [
+        "1972",
+        "1980",
+        "1975",
+        "1973"
+      ],
+      "optionsHi": [
+        "1972",
+        "1980",
+        "1975",
+        "1973"
+      ],
+      "correctIndex": 3,
+      "trick": "Project Tiger = 1 April 1973 (launched from Jim Corbett National Park)!"
+    },
+    {
+      "id": "q_env_025",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "In which year was 'Project Elephant' launched in India?",
+      "questionHi": "भारत में 'प्रोजेक्ट एलीफेंट' किस वर्ष शुरू किया गया था?",
+      "optionsEn": [
+        "2000",
+        "1992",
+        "1986",
+        "1995"
+      ],
+      "optionsHi": [
+        "2000",
+        "1992",
+        "1986",
+        "1995"
+      ],
+      "correctIndex": 1,
+      "trick": "Project Elephant = 1992 (started from Singhbhum, Jharkhand)!"
+    },
+    {
+      "id": "q_env_026",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "The Environment (Protection) Act, 1986 (umbrella legislation) was enacted in the aftermath of which tragedy?",
+      "questionHi": "पर्यावरण (संरक्षण) अधिनियम, 1986 किस त्रासदी के बाद लागू किया गया था?",
+      "optionsEn": [
+        "Bhopal Gas Tragedy (1984)",
+        "Vizag Gas Leak",
+        "Uttarakhand Floods",
+        "Chernobyl Disaster"
+      ],
+      "optionsHi": [
+        "भोपाल गैस त्रासदी (1984)",
+        "विजाग गैस रिसाव",
+        "उत्तराखंड बाढ़",
+        "चेरनोबिल आपदा"
+      ],
+      "correctIndex": 0,
+      "trick": "Bhopal Gas Tragedy (Dec 1984, Methyl Isocyanate - MIC) led directly to EPA 1986!"
+    },
+    {
+      "id": "q_env_027",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which toxic gas leaked during the Bhopal Gas Tragedy (December 2–3, 1984) from Union Carbide plant?",
+      "questionHi": "भोपाल गैस त्रासदी (2-3 दिसंबर 1984) में यूनियन कार्बाइड प्लांट से कौन सी जहरीली गैस लीक हुई थी?",
+      "optionsEn": [
+        "Methyl Isocyanate (MIC)",
+        "Carbon Monoxide",
+        "Chlorine",
+        "Phosgene"
+      ],
+      "optionsHi": [
+        "मिथाइल आइसोसाइनेट (MIC)",
+        "कार्बन मोनोऑक्साइड",
+        "क्लोरीन",
+        "फॉस्जीन"
+      ],
+      "correctIndex": 0,
+      "trick": "MIC = Methyl Isocyanate (CH₃NCO)!"
+    },
+    {
+      "id": "q_env_028",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "In which year was the National Green Tribunal (NGT) established in India?",
+      "questionHi": "भारत में राष्ट्रीय हरित अधिकरण (NGT) की स्थापना किस वर्ष की गई थी?",
+      "optionsEn": [
+        "2005",
+        "2008",
+        "2012",
+        "2010"
+      ],
+      "optionsHi": [
+        "2005",
+        "2008",
+        "2012",
+        "2010"
+      ],
+      "correctIndex": 3,
+      "trick": "NGT Act 2010 (est. 18 Oct 2010, Principal Bench: New Delhi) — India was 3rd country after Australia & NZ!"
+    },
+    {
+      "id": "q_env_029",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "The Biological Diversity Act in India was enacted in which year?",
+      "questionHi": "भारत में जैव विविधता अधिनियम (Biological Diversity Act) किस वर्ष बनाया गया था?",
+      "optionsEn": [
+        "2000",
+        "1998",
+        "2006",
+        "2002"
+      ],
+      "optionsHi": [
+        "2000",
+        "1998",
+        "2006",
+        "2002"
+      ],
+      "correctIndex": 3,
+      "trick": "Biological Diversity Act = 2002 -> Created National Biodiversity Authority (HQ: Chennai)!"
+    },
+    {
+      "id": "q_env_030",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which Indian state has the HIGHEST tiger population as per the latest All-India Tiger Estimation (2022)?",
+      "questionHi": "नवीनतम अखिल भारतीय बाघ गणना (2022) के अनुसार किस राज्य में बाघों की संख्या सर्वाधिक है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Maharashtra",
+        "Karnataka",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "महाराष्ट्र",
+        "कर्नाटक",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 3,
+      "trick": "Tiger State = Madhya Pradesh (785 tigers), followed by Karnataka (563) & Uttarakhand (560)!"
+    },
+    {
+      "id": "q_env_031",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Where were African Cheetahs reintroduced in India under 'Project Cheetah' in September 2022?",
+      "questionHi": "सितंबर 2022 में 'प्रोजेक्ट चीता' के तहत भारत में अफ्रीकी चीतों को कहाँ बसाया गया था?",
+      "optionsEn": [
+        "Sariska Tiger Reserve",
+        "Gir National Park",
+        "Kuno National Park (Madhya Pradesh)",
+        "Kanha National Park"
+      ],
+      "optionsHi": [
+        "सरिस्का टाइगर रिजर्व",
+        "गिर राष्ट्रीय उद्यान",
+        "कुनो राष्ट्रीय उद्यान (मध्य प्रदेश)",
+        "कान्हा राष्ट्रीय उद्यान"
+      ],
+      "correctIndex": 2,
+      "trick": "Kuno National Park (Sheopur, MP) — cheetahs brought from Namibia & South Africa!"
+    },
+    {
+      "id": "q_env_032",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "India's FIRST Marine National Park is located in which state?",
+      "questionHi": "भारत का पहला समुद्री राष्ट्रीय उद्यान (Marine National Park) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Kerala",
+        "Andaman & Nicobar",
+        "Tamil Nadu",
+        "Gujarat (Gulf of Kutch)"
+      ],
+      "optionsHi": [
+        "केरल",
+        "अंडमान और निकोबार",
+        "तमिलनाडु",
+        "गुजरात (कच्छ की खाड़ी)"
+      ],
+      "correctIndex": 3,
+      "trick": "Marine National Park, Gulf of Kutch (Jamnagar, Gujarat — est. 1982)!"
+    },
+    {
+      "id": "q_env_033",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Keibul Lamjao National Park, the world's ONLY floating national park (home to Sangai deer), is in:",
+      "questionHi": "विश्व का एकमात्र तैरता हुआ राष्ट्रीय उद्यान 'केबुल लामजाओ' (संगाई हिरण का घर) किस राज्य में है?",
+      "optionsEn": [
+        "Manipur (Loktak Lake)",
+        "Assam",
+        "Sikkim",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "मणिपुर (लोकतक झील)",
+        "असम",
+        "सिक्किम",
+        "मिजोरम"
+      ],
+      "correctIndex": 0,
+      "trick": "Loktak Lake, Manipur — floating biomass islands called 'Phumdis'!"
+    },
+    {
+      "id": "q_env_034",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which is the ONLY natural habitat of the Asiatic Lion in the world?",
+      "questionHi": "विश्व में एशियाई शेर (Asiatic Lion) का एकमात्र प्राकृतिक आवास कौन सा है?",
+      "optionsEn": [
+        "Corbett",
+        "Ranthambore",
+        "Gir Forest National Park (Gujarat)",
+        "Bandipur"
+      ],
+      "optionsHi": [
+        "कॉर्बेट",
+        "रणथंभौर",
+        "गिर वन राष्ट्रीय उद्यान (गुजरात)",
+        "बांदीपुर"
+      ],
+      "correctIndex": 2,
+      "trick": "Gir National Park, Gujarat!"
+    },
+    {
+      "id": "q_env_035",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which is India's FIRST Biosphere Reserve (established in 1986)?",
+      "questionHi": "भारत का पहला बायोस्फीयर रिजर्व (1986 में स्थापित) कौन सा है?",
+      "optionsEn": [
+        "Sundarbans",
+        "Nanda Devi",
+        "Nilgiri Biosphere Reserve",
+        "Gulf of Mannar"
+      ],
+      "optionsHi": [
+        "सुंदरबन",
+        "नंदा देवी",
+        "नीलगिरी बायोस्फीयर रिजर्व",
+        "मन्नार की खाड़ी"
+      ],
+      "correctIndex": 2,
+      "trick": "Nilgiri Biosphere Reserve (1986) spans Tamil Nadu, Kerala & Karnataka!"
+    },
+    {
+      "id": "q_env_036",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "How many total Biosphere Reserves exist in India (out of which 12 are in UNESCO's MAB network)?",
+      "questionHi": "भारत में कुल कितने बायोस्फीयर रिजर्व हैं (जिनमें से 12 यूनेस्को के MAB नेटवर्क में हैं)?",
+      "optionsEn": [
+        "22",
+        "18",
+        "16",
+        "14"
+      ],
+      "optionsHi": [
+        "22",
+        "18",
+        "16",
+        "14"
+      ],
+      "correctIndex": 1,
+      "trick": "18 Biosphere Reserves in India (12 in UNESCO MAB; Panna was the 12th in MAB)!"
+    },
+    {
+      "id": "q_env_037",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which state has the LARGEST forest cover in India by total area (ISFR)?",
+      "questionHi": "कुल क्षेत्रफल के हिसाब से भारत के किस राज्य में सबसे बड़ा वन आवरण (forest cover) है?",
+      "optionsEn": [
+        "Chhattisgarh",
+        "Madhya Pradesh",
+        "Arunachal Pradesh",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "छत्तीसगढ़",
+        "मध्य प्रदेश",
+        "अरुणाचल प्रदेश",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Area-wise largest forest = Madhya Pradesh; Percentage-wise highest state = Mizoram (~84.5%)!"
+    },
+    {
+      "id": "q_env_038",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "According to the National Forest Policy of India, what percentage of total geographical area should be under forest/tree cover?",
+      "questionHi": "भारत की राष्ट्रीय वन नीति के अनुसार, कुल भौगोलिक क्षेत्रफल का कितना प्रतिशत वन/वृक्ष आवरण के अंतर्गत होना चाहिए?",
+      "optionsEn": [
+        "40%",
+        "50%",
+        "33%",
+        "25%"
+      ],
+      "optionsHi": [
+        "40%",
+        "50%",
+        "33%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "trick": "Target = 33% (one-third) of total land area (and 66% in hilly/mountainous regions)!"
+    },
+    {
+      "id": "q_env_039",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which Indian river is the primary habitat of the Gangetic River Dolphin (India's National Aquatic Animal)?",
+      "questionHi": "गंगा डॉल्फिन (भारत का राष्ट्रीय जलीय जीव) का मुख्य आवास कौन सी नदी है?",
+      "optionsEn": [
+        "Tapti",
+        "Ganga–Brahmaputra–Meghna system",
+        "Kaveri",
+        "Narmada"
+      ],
+      "optionsHi": [
+        "ताप्ती",
+        "गंगा-ब्रह्मपुत्र-मेघना प्रणाली",
+        "कावेरी",
+        "नर्मदा"
+      ],
+      "correctIndex": 1,
+      "trick": "Vikramshila Gangetic Dolphin Sanctuary is in Bhagalpur, Bihar!"
+    },
+    {
+      "id": "q_env_040",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Project Snow Leopard (2009) focuses on conserving the snow leopard across how many Himalayan states/UTs?",
+      "questionHi": "प्रोजेक्ट स्नो लेपर्ड (2009) कितने हिमालयी राज्यों/केंद्र शासित प्रदेशों में हिम तेंदुए के संरक्षण पर केंद्रित है?",
+      "optionsEn": [
+        "5 (J&K/Ladakh, HP, UK, Sikkim, Arunachal)",
+        "3",
+        "8",
+        "7"
+      ],
+      "optionsHi": [
+        "5 (जम्मू-कश्मीर/लद्दाख, हिप्र, उत्तराखंड, सिक्किम, अरुणाचल)",
+        "3",
+        "8",
+        "7"
+      ],
+      "correctIndex": 0,
+      "trick": "Hemis National Park (Ladakh) is called the 'Snow Leopard Capital of the World'!"
+    },
+    {
+      "id": "q_env_041",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which is the LARGEST mangrove forest in the world, located in West Bengal and Bangladesh?",
+      "questionHi": "पश्चिम बंगाल और बांग्लादेश में स्थित विश्व का सबसे बड़ा मैंग्रोव वन कौन सा है?",
+      "optionsEn": [
+        "Coringa",
+        "Bhitarkanika",
+        "Pichavaram",
+        "Sundarbans"
+      ],
+      "optionsHi": [
+        "कोरिंगा",
+        "भितरकनिका",
+        "पिचावरम",
+        "सुंदरबन"
+      ],
+      "correctIndex": 3,
+      "trick": "Sundarbans — named after the 'Sundari' (Heritiera fomes) mangrove tree!"
+    },
+    {
+      "id": "q_env_042",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Bhitarkanika National Park (Odisha) is world-famous for the conservation of which reptile?",
+      "questionHi": "भितरकनिका राष्ट्रीय उद्यान (ओडिशा) किस सरीसृप के संरक्षण के लिए विश्व प्रसिद्ध है?",
+      "optionsEn": [
+        "King Cobra",
+        "Gharial",
+        "Saltwater Crocodile & Olive Ridley Turtles (Gahirmatha)",
+        "Komodo Dragon"
+      ],
+      "optionsHi": [
+        "किंग कोबरा",
+        "घड़ियाल",
+        "खारे पानी के मगरमच्छ और ऑलिव रिडले कछुए (गहिरमाथा)",
+        "कोमोडो ड्रैगन"
+      ],
+      "correctIndex": 2,
+      "trick": "Bhitarkanika = Saltwater Crocodile; Gahirmatha Beach (Odisha) = World's largest Olive Ridley mass nesting (Arribada)!"
+    },
+    {
+      "id": "q_env_043",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "The 'Great Indian Bustard' (Critically Endangered) is the state bird of Rajasthan and is conserved at:",
+      "questionHi": "'ग्रेट इंडियन बस्टर्ड' (गंभीर रूप से लुप्तप्राय) राजस्थान का राज्य पक्षी है और इसका संरक्षण कहाँ होता है?",
+      "optionsEn": [
+        "Desert National Park (Jaisalmer)",
+        "Keoladeo NP",
+        "Ranthambore NP",
+        "Sariska"
+      ],
+      "optionsHi": [
+        "डेजर्ट नेशनल पार्क (जैसलमेर)",
+        "केवलादेव",
+        "रणथंभौर",
+        "सरिस्का"
+      ],
+      "correctIndex": 0,
+      "trick": "Desert National Park, Jaisalmer (Rajasthan)!"
+    },
+    {
+      "id": "q_env_044",
+      "ruleId": 0,
+      "topic": "Indian Acts & Projects",
+      "questionEn": "Which statutory body is responsible for the conservation and management of Tiger Reserves in India?",
+      "questionHi": "भारत में टाइगर रिजर्व के संरक्षण और प्रबंधन के लिए कौन सा वैधानिक निकाय जिम्मेदार है?",
+      "optionsEn": [
+        "NTCA (National Tiger Conservation Authority)",
+        "NGT",
+        "CPCB",
+        "BSI"
+      ],
+      "optionsHi": [
+        "NTCA (राष्ट्रीय बाघ संरक्षण प्राधिकरण)",
+        "NGT",
+        "CPCB",
+        "BSI"
+      ],
+      "correctIndex": 0,
+      "trick": "NTCA (est. 2005 under Wildlife Protection Act amendment) — chaired by Union Environment Minister!"
+    },
+    {
+      "id": "q_env_045",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Who coined the term 'Ecosystem' in 1935?",
+      "questionHi": "1935 में 'पारिस्थितिकी तंत्र' (Ecosystem) शब्द किसने गढ़ा था?",
+      "optionsEn": [
+        "Arthur Tansley",
+        "Eugene Odum",
+        "Charles Darwin",
+        "Ernst Haeckel"
+      ],
+      "optionsHi": [
+        "आर्थर टांसले (A.G. Tansley)",
+        "यूजीन ओडम",
+        "चार्ल्स डार्विन",
+        "अर्न्स्ट हेकेल"
+      ],
+      "correctIndex": 0,
+      "trick": "Ecology = Ernst Haeckel (1866); Ecosystem = A. G. Tansley (1935); Biodiversity = Walter G. Rosen!"
+    },
+    {
+      "id": "q_env_046",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "According to Lindeman's 10% Law of energy transfer in a food chain, how much energy passes from one trophic level to the next?",
+      "questionHi": "खाद्य श्रृंखला में लिंडमैन के 10% नियम के अनुसार, एक पोषी स्तर से अगले स्तर तक कितनी ऊर्जा जाती है?",
+      "optionsEn": [
+        "50%",
+        "90%",
+        "1%",
+        "10%"
+      ],
+      "optionsHi": [
+        "50%",
+        "90%",
+        "1%",
+        "10%"
+      ],
+      "correctIndex": 3,
+      "trick": "Only 10% energy transfers forward; 90% is lost as heat/metabolism!"
+    },
+    {
+      "id": "q_env_047",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "The Pyramid of ENERGY in any ecosystem is ALWAYS:",
+      "questionHi": "किसी भी पारिस्थितिकी तंत्र में ऊर्जा का पिरामिड (Pyramid of Energy) हमेशा कैसा होता है?",
+      "optionsEn": [
+        "Upright (never inverted)",
+        "Inverted",
+        "Circular",
+        "Spindle-shaped"
+      ],
+      "optionsHi": [
+        "सीधा (हमेशा Upright)",
+        "उल्टा",
+        "गोलाकार",
+        "तर्कुरूपी"
+      ],
+      "correctIndex": 0,
+      "trick": "Energy decreases at every trophic level -> Pyramid of Energy is ALWAYS upright!"
+    },
+    {
+      "id": "q_env_048",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "In a food chain, green plants that prepare their own food via photosynthesis are called:",
+      "questionHi": "खाद्य श्रृंखला में प्रकाश संश्लेषण से अपना भोजन स्वयं बनाने वाले हरे पौधों को क्या कहते हैं?",
+      "optionsEn": [
+        "Heterotrophs",
+        "Autotrophs (Producers)",
+        "Saprophytes",
+        "Decomposers"
+      ],
+      "optionsHi": [
+        "परपोषी",
+        "स्वपोषी (उत्पादक / Producers)",
+        "मृतोपजीवी",
+        "अपघटक"
+      ],
+      "correctIndex": 1,
+      "trick": "Auto = Self, Troph = Food -> Green plants = Autotrophs / Primary Producers!"
+    },
+    {
+      "id": "q_env_049",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Bacteria and fungi that break down dead organic matter and recycle nutrients into the soil are called:",
+      "questionHi": "मृत कार्बनिक पदार्थों को तोड़कर मिट्टी में पोषक तत्व वापस मिलाने वाले बैक्टीरिया और कवक क्या कहलाते हैं?",
+      "optionsEn": [
+        "Producers",
+        "Decomposers (Saprotrophs)",
+        "Primary consumers",
+        "Herbivores"
+      ],
+      "optionsHi": [
+        "उत्पादक",
+        "अपघटक (Decomposers)",
+        "प्राथमिक उपभोक्ता",
+        "शाकाहारी"
+      ],
+      "correctIndex": 1,
+      "trick": "Decomposers = Nature's recyclers (Bacteria & Fungi)!"
+    },
+    {
+      "id": "q_env_050",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "What is a transition zone between two distinct ecosystems (such as a mangrove forest between land and sea) called?",
+      "questionHi": "दो अलग-अलग पारिस्थितिकी तंत्रों के बीच के संक्रमण क्षेत्र (जैसे मैंग्रोव वन) को क्या कहा जाता है?",
+      "optionsEn": [
+        "Habitat",
+        "Ecotone",
+        "Biome",
+        "Niche"
+      ],
+      "optionsHi": [
+        "आवास",
+        "इकोटोन (Ecotone)",
+        "बायोम",
+        "निकेत"
+      ],
+      "correctIndex": 1,
+      "trick": "Ecotone = Junction zone (shows 'Edge Effect' with higher species diversity)!"
+    },
+    {
+      "id": "q_env_051",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "The unique functional role and position of a species within its ecosystem is called its:",
+      "questionHi": "किसी पारिस्थितिकी तंत्र में किसी प्रजाति की विशिष्ट कार्यात्मक भूमिका को क्या कहा जाता है?",
+      "optionsEn": [
+        "Habitat",
+        "Trophic level",
+        "Biome",
+        "Ecological Niche"
+      ],
+      "optionsHi": [
+        "आवास",
+        "पोषी स्तर",
+        "बायोम",
+        "पारिस्थितिक निकेत (Ecological Niche)"
+      ],
+      "correctIndex": 3,
+      "trick": "Habitat = 'Address' of a species; Ecological Niche = 'Profession/Role' of a species!"
+    },
+    {
+      "id": "q_env_052",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "How many Biodiversity Hotspots are recognized in India (out of 36 globally)?",
+      "questionHi": "भारत में कितने जैव विविधता हॉटस्पॉट (Biodiversity Hotspots) मान्यता प्राप्त हैं?",
+      "optionsEn": [
+        "6",
+        "4",
+        "2",
+        "3"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "trick": "4 Hotspots in India: Himalayas, Western Ghats, Indo-Burma, and Sundaland (Nicobar)! (Term coined by Norman Myers)"
+    },
+    {
+      "id": "q_env_053",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which type of conservation protects endangered species WITHIN their natural habitat (e.g., National Parks, Sanctuaries)?",
+      "questionHi": "किस प्रकार का संरक्षण लुप्तप्राय प्रजातियों को उनके प्राकृतिक आवास के भीतर सुरक्षित रखता है?",
+      "optionsEn": [
+        "Ex-situ conservation",
+        "Cryopreservation",
+        "Botanical gardens",
+        "In-situ conservation"
+      ],
+      "optionsHi": [
+        "एक्स-सीटू संरक्षण",
+        "क्रायोप्रिजर्वेशन",
+        "वनस्पति उद्यान",
+        "इन-सीटू (स्व-स्थाने) संरक्षण"
+      ],
+      "correctIndex": 3,
+      "trick": "In-situ = Inside natural home (NP, Sanctuary, Biosphere); Ex-situ = Outside (Zoo, Seed Bank, Botanical Garden)!"
+    },
+    {
+      "id": "q_env_054",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which of the following is an example of EX-SITU conservation?",
+      "questionHi": "निम्नलिखित में से कौन सा एक्स-सीटू (बाह्य-स्थाने) संरक्षण का उदाहरण है?",
+      "optionsEn": [
+        "Sacred Groves",
+        "Wildlife Sanctuary",
+        "Seed Bank / Botanical Garden",
+        "National Park"
+      ],
+      "optionsHi": [
+        "पवित्र उपवन",
+        "वन्यजीव अभयारण्य",
+        "बीज बैंक / वनस्पति उद्यान",
+        "राष्ट्रीय उद्यान"
+      ],
+      "correctIndex": 2,
+      "trick": "Seed Banks, Zoos, Aquariums, Cryopreservation = Ex-situ!"
+    },
+    {
+      "id": "q_env_055",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Lichens (a symbiotic association of algae and fungi) are classic natural bio-indicators of which pollutant?",
+      "questionHi": "लाइकेन (शैवाल और कवक का सहजीवी संघ) किस प्रदूषक के प्रमुख प्राकृतिक जैव-सूचक (bio-indicator) हैं?",
+      "optionsEn": [
+        "Plastic pollution",
+        "Sulfur Dioxide (SO₂) air pollution",
+        "Noise pollution",
+        "Thermal pollution"
+      ],
+      "optionsHi": [
+        "प्लास्टिक प्रदूषण",
+        "सल्फर डाइऑक्साइड (SO₂) वायु प्रदूषण",
+        "ध्वनि प्रदूषण",
+        "तापीय प्रदूषण"
+      ],
+      "correctIndex": 1,
+      "trick": "Lichens die quickly in SO₂-polluted air -> classic SO₂ bio-indicator!"
+    },
+    {
+      "id": "q_env_056",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "The gradual increase in concentration of toxic chemicals (like DDT or Mercury) at higher trophic levels of a food chain is called:",
+      "questionHi": "खाद्य श्रृंखला के उच्च पोषी स्तरों पर विषैले रसायनों (जैसे DDT या पारा) की सांद्रता में क्रमिक वृद्धि को क्या कहते हैं?",
+      "optionsEn": [
+        "Photosynthesis",
+        "Biomagnification",
+        "Bioremediation",
+        "Eutrophication"
+      ],
+      "optionsHi": [
+        "प्रकाश संश्लेषण",
+        "जैव-आवर्धन (Biomagnification)",
+        "जैव-उपचार",
+        "सुपोषण"
+      ],
+      "correctIndex": 1,
+      "trick": "Bioaccumulation = inside 1 organism; Biomagnification = increases UP the food chain!"
+    },
+    {
+      "id": "q_env_057",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Excessive nutrient enrichment (nitrates & phosphates) in a lake causing dense algal blooms and oxygen depletion is called:",
+      "questionHi": "झील में अत्यधिक पोषक तत्वों (नाइट्रेट/फॉस्फेट) के कारण शैवाल प्रस्फुटन और ऑक्सीजन की कमी को क्या कहते हैं?",
+      "optionsEn": [
+        "Biomagnification",
+        "Eutrophication",
+        "Salinization",
+        "Acidification"
+      ],
+      "optionsHi": [
+        "जैव-आवर्धन",
+        "सुपोषण (Eutrophication)",
+        "लवणीकरण",
+        "अम्लीकरण"
+      ],
+      "correctIndex": 1,
+      "trick": "Eutrophication -> Algal bloom -> High BOD -> Fish death!"
+    },
+    {
+      "id": "q_env_058",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "What does high BOD (Biochemical Oxygen Demand) in a river indicate?",
+      "questionHi": "किसी नदी में उच्च BOD (जैव रासायनिक ऑक्सीजन मांग) क्या दर्शाता है?",
+      "optionsEn": [
+        "Low temperature",
+        "High organic water pollution",
+        "Very clean water",
+        "High salinity"
+      ],
+      "optionsHi": [
+        "कम तापमान",
+        "उच्च कार्बनिक जल प्रदूषण",
+        "अत्यंत स्वच्छ जल",
+        "उच्च लवणता"
+      ],
+      "correctIndex": 1,
+      "trick": "Higher BOD = More microbes consuming oxygen to break down sewage = Heavily polluted water!"
+    },
+    {
+      "id": "q_env_059",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which symbiotic relationship benefits BOTH participating organisms (e.g., Rhizobium bacteria in legume roots)?",
+      "questionHi": "किस सहजीवी संबंध में दोनों जीवों को लाभ होता है (जैसे दलहनी जड़ों में राइजोबियम बैक्टीरिया)?",
+      "optionsEn": [
+        "Parasitism",
+        "Amensalism",
+        "Mutualism",
+        "Commensalism"
+      ],
+      "optionsHi": [
+        "परजीविता",
+        "असहभोजिता",
+        "सहोपकारिता (Mutualism)",
+        "सहभोजिता"
+      ],
+      "correctIndex": 2,
+      "trick": "Mutualism = (+, +); Commensalism = (+, 0); Parasitism = (+, -)!"
+    },
+    {
+      "id": "q_env_060",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "A species whose removal causes a dramatic collapse of the entire ecosystem (e.g., Tiger, Sea Otter, Bees) is called a:",
+      "questionHi": "वह प्रजाति जिसके हटने से पूरा पारिस्थितिकी तंत्र ढह सकता है (जैसे बाघ, मधुमक्खी), क्या कहलाती है?",
+      "optionsEn": [
+        "Endemic species",
+        "Exotic species",
+        "Keystone species",
+        "Invasive species"
+      ],
+      "optionsHi": [
+        "स्थानिक प्रजाति",
+        "विदेशी प्रजाति",
+        "कीस्टोन प्रजाति (Keystone species)",
+        "आक्रामक प्रजाति"
+      ],
+      "correctIndex": 2,
+      "trick": "Keystone Species holds the ecosystem arch together!"
+    },
+    {
+      "id": "q_env_061",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Species found EXCLUSIVELY in a particular geographic region and nowhere else on Earth are called:",
+      "questionHi": "वे प्रजातियाँ जो पृथ्वी पर केवल एक विशेष भौगोलिक क्षेत्र में ही पाई जाती हैं, क्या कहलाती हैं?",
+      "optionsEn": [
+        "Invasive species",
+        "Migratory species",
+        "Cosmopolitan species",
+        "Endemic species"
+      ],
+      "optionsHi": [
+        "आक्रामक प्रजातियाँ",
+        "प्रवासी प्रजातियाँ",
+        "सर्वव्यापी प्रजातियाँ",
+        "स्थानिक प्रजातियाँ (Endemic)"
+      ],
+      "correctIndex": 3,
+      "trick": "Example: Lion-tailed Macaque & Nilgiri Tahr are Endemic to the Western Ghats!"
+    },
+    {
+      "id": "q_env_062",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which plant is notorious as the 'Terror of Bengal' for choking water bodies as an invasive alien species?",
+      "questionHi": "किस जलीय पौधे को आक्रामक विदेशी प्रजाति के रूप में जलाशयों को जाम करने के लिए 'बंगाल का आतंक' कहा जाता है?",
+      "optionsEn": [
+        "Water Hyacinth (Eichhornia crassipes)",
+        "Lotus",
+        "Hydrilla",
+        "Mangrove"
+      ],
+      "optionsHi": [
+        "जलकुंभी (Water Hyacinth)",
+        "कमल",
+        "हाइड्रिला",
+        "मैंग्रोव"
+      ],
+      "correctIndex": 0,
+      "trick": "Water Hyacinth (जलकुंभी) drains dissolved oxygen from ponds and lakes!"
+    },
+    {
+      "id": "q_env_063",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Coral bleaching occurs primarily when corals expel which symbiotic photosynthetic algae due to warming oceans?",
+      "questionHi": "समुद्र के गर्म होने पर प्रवाल (corals) किस सहजीवी शैवाल को बाहर निकाल देते हैं, जिससे कोरल ब्लीचिंग होती है?",
+      "optionsEn": [
+        "Diatoms",
+        "Spirogyra",
+        "Zooxanthellae",
+        "Kelp"
+      ],
+      "optionsHi": [
+        "डायटम",
+        "स्पाइरोगाइरा",
+        "ज़ूक्सैंथेले (Zooxanthellae)",
+        "केल्प"
+      ],
+      "correctIndex": 2,
+      "trick": "Zooxanthellae give corals both food and vibrant color -> expelled during heat stress = white skeleton!"
+    },
+    {
+      "id": "q_env_064",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which biome has the HIGHEST biodiversity on Earth?",
+      "questionHi": "पृथ्वी पर किस बायोम (biome) में सर्वाधिक जैव विविधता पाई जाती है?",
+      "optionsEn": [
+        "Tropical Rainforests",
+        "Tundra",
+        "Temperate Grasslands",
+        "Taiga"
+      ],
+      "optionsHi": [
+        "उष्णकटिबंधीय वर्षावन (Tropical Rainforests)",
+        "टुंड्रा",
+        "शीतोष्ण घास के मैदान",
+        "टैगा"
+      ],
+      "correctIndex": 0,
+      "trick": "Tropical Rainforests (e.g., Amazon = 'Lungs of the Earth') hold >50% of terrestrial species!"
+    },
+    {
+      "id": "q_env_065",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Permafrost (permanently frozen subsoil) is a defining characteristic of which biome?",
+      "questionHi": "पर्माफ्रॉस्ट (स्थायी रूप से जमी हुई उपमृदा) किस बायोम की प्रमुख विशेषता है?",
+      "optionsEn": [
+        "Tundra",
+        "Savanna",
+        "Desert",
+        "Chaparral"
+      ],
+      "optionsHi": [
+        "टुंड्रा (Tundra)",
+        "सवाना",
+        "मरुस्थल",
+        "चपराल"
+      ],
+      "correctIndex": 0,
+      "trick": "Arctic Tundra = Treeless, freezing cold, permafrost!"
+    },
+    {
+      "id": "q_env_066",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which Indian biosphere region is known for 'Sacred Groves' called 'Orans' in Rajasthan and 'Kavu' in Kerala?",
+      "questionHi": "राजस्थान में 'ओरण' और केरल में 'कावु' कहे जाने वाले पारंपरिक वन संरक्षण क्षेत्र क्या कहलाते हैं?",
+      "optionsEn": [
+        "Botanical Parks",
+        "Sacred Groves (पवित्र उपवन)",
+        "Buffer Zones",
+        "Social Forestry"
+      ],
+      "optionsHi": [
+        "वनस्पति पार्क",
+        "पवित्र उपवन (Sacred Groves)",
+        "बफर ज़ोन",
+        "सामाजिक वानिकी"
+      ],
+      "correctIndex": 1,
+      "trick": "Sacred Groves = Community-protected forest patches (Devrai in Maharashtra, Kavu in Kerala, Oran in Rajasthan)!"
+    },
+    {
+      "id": "q_env_067",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Nitrogen-fixing bacteria like Rhizobium convert atmospheric nitrogen (N₂) into:",
+      "questionHi": "राइजोबियम जैसे नाइट्रोजन-स्थिरीकरण बैक्टीरिया वायुमंडलीय नाइट्रोजन (N₂) को किसमें बदलते हैं?",
+      "optionsEn": [
+        "Ammonia / Nitrates usable by plants",
+        "Oxygen",
+        "Carbon dioxide",
+        "Methane"
+      ],
+      "optionsHi": [
+        "पौधों के लिए उपयोगी अमोनिया / नाइट्रेट",
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "मीथेन"
+      ],
+      "correctIndex": 0,
+      "trick": "Plants cannot absorb N₂ directly; Rhizobium converts it to absorbable nitrates/ammonia!"
+    },
+    {
+      "id": "q_env_068",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which veterinary painkiller drug caused the catastrophic >95% decline of vultures in India?",
+      "questionHi": "किस पशु दर्द निवारक दवा के कारण भारत में गिद्धों की संख्या में 95% से अधिक की भारी गिरावट आई?",
+      "optionsEn": [
+        "Aspirin",
+        "Paracetamol",
+        "Diclofenac",
+        "Ibuprofen"
+      ],
+      "optionsHi": [
+        "एस्पिरिन",
+        "पैरासिटामोल",
+        "डाइक्लोफेनाक (Diclofenac)",
+        "इबुप्रोफेन"
+      ],
+      "correctIndex": 2,
+      "trick": "Diclofenac caused fatal kidney failure in vultures (banned for veterinary use in India in 2006)!"
+    },
+    {
+      "id": "q_env_069",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which layer of the atmosphere contains the protective Ozone Layer (~90% of atmospheric ozone)?",
+      "questionHi": "वायुमंडल की किस परत में सुरक्षात्मक ओजोन परत (लगभग 90% ओजोन) पाई जाती है?",
+      "optionsEn": [
+        "Thermosphere",
+        "Mesosphere",
+        "Stratosphere",
+        "Troposphere"
+      ],
+      "optionsHi": [
+        "तापमंडल",
+        "मध्यमंडल",
+        "समतापमंडल (Stratosphere)",
+        "क्षोभमंडल"
+      ],
+      "correctIndex": 2,
+      "trick": "Good Ozone = Stratosphere (blocks UV-B); Bad Ozone = Troposphere (ground-level smog pollutant)!"
+    },
+    {
+      "id": "q_env_070",
+      "ruleId": 0,
+      "topic": "Ecology",
+      "questionEn": "Which unit is used to measure the thickness/concentration of the Ozone Layer?",
+      "questionHi": "ओजोन परत की मोटाई/सांद्रता मापने के लिए किस इकाई का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Becquerel",
+        "Lux",
+        "Dobson Unit (DU)",
+        "Decibel"
+      ],
+      "optionsHi": [
+        "बेकेरेल",
+        "लक्स",
+        "डॉबसन यूनिट (Dobson Unit)",
+        "डेसिबल"
+      ],
+      "correctIndex": 2,
+      "trick": "Dobson Unit (DU): Normal ozone column ≈ 300 DU; <220 DU is called an Ozone Hole!"
+    },
+    {
+      "id": "q_env_071",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Which two primary gases react with atmospheric moisture to cause ACID RAIN?",
+      "questionHi": "कौन सी दो प्रमुख गैसें वायुमंडलीय नमी के साथ अभिक्रिया करके अम्लीय वर्षा (Acid Rain) का कारण बनती हैं?",
+      "optionsEn": [
+        "Sulfur Dioxide (SO₂) and Nitrogen Oxides (NOₓ)",
+        "CO₂ and CH₄",
+        "O₂ and N₂",
+        "CFCs and Argon"
+      ],
+      "optionsHi": [
+        "सल्फर डाइऑक्साइड (SO₂) और नाइट्रोजन ऑक्साइड (NOₓ)",
+        "CO₂ और CH₄",
+        "O₂ और N₂",
+        "CFCs और आर्गन"
+      ],
+      "correctIndex": 0,
+      "trick": "SO₂ -> H₂SO₄ (Sulfuric acid) & NOₓ -> HNO₃ (Nitric acid); Acid rain pH < 5.6!"
+    },
+    {
+      "id": "q_env_072",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Which gas is the SINGLE LARGEST contributor to anthropogenic (human-caused) Global Warming?",
+      "questionHi": "मानव-जनित ग्लोबल वार्मिंग में सबसे बड़ा योगदान देने वाली गैस कौन सी है?",
+      "optionsEn": [
+        "Carbon Dioxide (CO₂)",
+        "Nitrous Oxide",
+        "Ozone",
+        "Methane"
+      ],
+      "optionsHi": [
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "नाइट्रस ऑक्साइड",
+        "ओजोन",
+        "मीथेन"
+      ],
+      "correctIndex": 0,
+      "trick": "CO₂ accounts for ~76% of human GHG warming (burning fossil fuels)!"
+    },
+    {
+      "id": "q_env_073",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Paddy (rice) fields, wetlands, and ruminant livestock (cattle) are major sources of which greenhouse gas?",
+      "questionHi": "धान के खेत, आर्द्रभूमि और जुगाली करने वाले मवेशी किस ग्रीनहाउस गैस के प्रमुख स्रोत हैं?",
+      "optionsEn": [
+        "Sulfur Dioxide",
+        "Methane (CH₄)",
+        "CFCs",
+        "Carbon Monoxide"
+      ],
+      "optionsHi": [
+        "सल्फर डाइऑक्साइड",
+        "मीथेन (CH₄)",
+        "CFCs",
+        "कार्बन मोनोऑक्साइड"
+      ],
+      "correctIndex": 1,
+      "trick": "Methane (CH₄, Marsh Gas) has ~28× higher warming potential than CO₂ over 100 years!"
+    },
+    {
+      "id": "q_env_074",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Which colorless, odorless gas binds with hemoglobin 200 times faster than oxygen, forming carboxyhemoglobin?",
+      "questionHi": "कौन सी रंगहीन, गंधहीन गैस ऑक्सीजन की तुलना में 200 गुना तेजी से हीमोग्लोबिन से जुड़कर कार्बोक्सीहीमोग्लोबिन बनाती है?",
+      "optionsEn": [
+        "Methane",
+        "Nitrogen Dioxide",
+        "Carbon Dioxide",
+        "Carbon Monoxide (CO)"
+      ],
+      "optionsHi": [
+        "मीथेन",
+        "नाइट्रोजन डाइऑक्साइड",
+        "कार्बन डाइऑक्साइड",
+        "कार्बन मोनोऑक्साइड (CO)"
+      ],
+      "correctIndex": 3,
+      "trick": "Incomplete combustion of fuel produces deadly Carbon Monoxide (CO)!"
+    },
+    {
+      "id": "q_env_075",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "'Itai-Itai' disease (causing severe bone pain and kidney damage) is caused by poisoning from which heavy metal?",
+      "questionHi": "'इटाई-इटाई' रोग (हड्डियों में तीव्र दर्द और किडनी क्षति) किस भारी धातु के विषाक्तन से होता है?",
+      "optionsEn": [
+        "Lead",
+        "Arsenic",
+        "Cadmium (Cd)",
+        "Mercury"
+      ],
+      "optionsHi": [
+        "सीसा",
+        "आर्सेनिक",
+        "कैडमियम (Cadmium)",
+        "पारा"
+      ],
+      "correctIndex": 2,
+      "trick": "Big 4 Water-Poisoning Diseases: Minamata = Mercury, Itai-Itai = Cadmium, Blue Baby = Nitrate, Blackfoot = Arsenic!"
+    },
+    {
+      "id": "q_env_076",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "'Blue Baby Syndrome' (Methemoglobinemia) in infants is caused by excess of which pollutant in drinking water?",
+      "questionHi": "शिशुओं में 'ब्लू बेबी सिंड्रोम' पीने के पानी में किस प्रदूषक की अधिकता के कारण होता है?",
+      "optionsEn": [
+        "Iron",
+        "Arsenic",
+        "Fluoride",
+        "Nitrates (NO₃⁻)"
+      ],
+      "optionsHi": [
+        "लोहा",
+        "आर्सेनिक",
+        "फ्लोराइड",
+        "नाइट्रेट्स (Nitrates)"
+      ],
+      "correctIndex": 3,
+      "trick": "Excess Nitrates in groundwater -> Blue Baby Syndrome!"
+    },
+    {
+      "id": "q_env_077",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "'Blackfoot Disease' and skin keratosis are caused by chronic exposure to drinking water contaminated with:",
+      "questionHi": "'ब्लैकफुट रोग' किससे दूषित पेयजल के लंबे समय तक सेवन के कारण होता है?",
+      "optionsEn": [
+        "Chromium",
+        "Arsenic (As)",
+        "Lead",
+        "Mercury"
+      ],
+      "optionsHi": [
+        "क्रोमियम",
+        "आर्सेनिक (Arsenic)",
+        "सीसा",
+        "पारा"
+      ],
+      "correctIndex": 1,
+      "trick": "Arsenic contamination (common in Ganga-Brahmaputra alluvial belt) -> Blackfoot Disease!"
+    },
+    {
+      "id": "q_env_078",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "How many air pollutants are measured to calculate India's National Air Quality Index (AQI)?",
+      "questionHi": "भारत का राष्ट्रीय वायु गुणवत्ता सूचकांक (AQI) निकालने के लिए कितने वायु प्रदूषकों को मापा जाता है?",
+      "optionsEn": [
+        "8",
+        "6",
+        "5",
+        "12"
+      ],
+      "optionsHi": [
+        "8",
+        "6",
+        "5",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "8 AQI Pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃, and Lead (Pb)! (Note: CO₂ is NOT in AQI!)."
+    },
+    {
+      "id": "q_env_079",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Which gas is NOT included among the 8 pollutants used to compute India's National Air Quality Index (AQI)?",
+      "questionHi": "भारत के राष्ट्रीय वायु गुणवत्ता सूचकांक (AQI) के 8 प्रदूषकों में कौन सी गैस शामिल नहीं है?",
+      "optionsEn": [
+        "PM2.5",
+        "Ammonia (NH₃)",
+        "Carbon Dioxide (CO₂)",
+        "Ozone (O₃)"
+      ],
+      "optionsHi": [
+        "PM2.5",
+        "अमोनिया (NH₃)",
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "ओजोन (O₃)"
+      ],
+      "correctIndex": 2,
+      "trick": "Classic UPSC/SSC Trap: CO is in AQI, but CO₂ is NOT in AQI!"
+    },
+    {
+      "id": "q_env_080",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Photochemical Smog (Los Angeles smog) is formed when sunlight reacts with NOₓ and VOCs to produce:",
+      "questionHi": "फोटोकेमिकल स्मॉग (लॉस एंजिल्स स्मॉग) सूर्य के प्रकाश की NOₓ और VOCs से क्रिया पर क्या बनाता है?",
+      "optionsEn": [
+        "Pure nitrogen",
+        "Carbonic acid",
+        "Ground-level Ozone (O₃) and PAN",
+        "Sulfur only"
+      ],
+      "optionsHi": [
+        "शुद्ध नाइट्रोजन",
+        "कार्बोनिक एसिड",
+        "जमीनी ओजोन (O₃) और PAN",
+        "केवल सल्फर"
+      ],
+      "correctIndex": 2,
+      "trick": "PAN = Peroxyacetyl Nitrate + Ground-level Ozone = Photochemical Smog!"
+    },
+    {
+      "id": "q_env_081",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Which emission norm for vehicles did India directly jump to from BS-IV in April 2020 (skipping BS-V)?",
+      "questionHi": "अप्रैल 2020 में भारत ने BS-V को छोड़कर BS-IV से सीधे किस वाहन उत्सर्जन मानक पर छलांग लगाई?",
+      "optionsEn": [
+        "Euro-4",
+        "BS-VI",
+        "BS-VII",
+        "BS-III"
+      ],
+      "optionsHi": [
+        "यूरो-4",
+        "BS-VI",
+        "BS-VII",
+        "BS-III"
+      ],
+      "correctIndex": 1,
+      "trick": "BS-VI (Bharat Stage 6, April 2020) cut sulfur in fuel from 50 ppm down to 10 ppm!"
+    },
+    {
+      "id": "q_env_082",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "The 'Taj Trapezium Zone' (TTZ) was created to protect the Taj Mahal from yellowing ('Marble Cancer') caused by:",
+      "questionHi": "ताजमहल को 'मार्बल कैंसर' (पीला पड़ने) से बचाने के लिए ताज ट्रेपेज़ियम ज़ोन (TTZ) किसके कारण बनाया गया था?",
+      "optionsEn": [
+        "Acid Rain (SO₂ from Mathura Refinery & industries)",
+        "Methane",
+        "Noise",
+        "Dust only"
+      ],
+      "optionsHi": [
+        "अम्लीय वर्षा (मथुरा रिफाइनरी व उद्योगों से SO₂)",
+        "मीथेन",
+        "शोर",
+        "केवल धूल"
+      ],
+      "correctIndex": 0,
+      "trick": "Acid Rain (H₂SO₄) reacts with marble (CaCO₃) -> Calcium Sulfate (gypsum) = Marble Cancer!"
+    },
+    {
+      "id": "q_env_083",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Fly ash, a major solid waste utilized in making eco-friendly bricks and cement, is primarily generated by:",
+      "questionHi": "फ्लाई ऐश, जिसका उपयोग पर्यावरण-अनुकूल ईंटें और सीमेंट बनाने में होता है, मुख्य रूप से किससे उत्पन्न होती है?",
+      "optionsEn": [
+        "Coal-based Thermal Power Plants",
+        "Wind farms",
+        "Solar plants",
+        "Hydroelectric dams"
+      ],
+      "optionsHi": [
+        "कोयला आधारित ताप विद्युत संयंत्र (Thermal Power Plants)",
+        "पवन चक्की",
+        "सौर संयंत्र",
+        "जलविद्युत बांध"
+      ],
+      "correctIndex": 0,
+      "trick": "Coal combustion in Thermal Power Plants generates Fly Ash!"
+    },
+    {
+      "id": "q_env_084",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Bioremediation refers to the use of:",
+      "questionHi": "बायोरेमेडिएशन (जैव-उपचार) से क्या तात्पर्य है?",
+      "optionsEn": [
+        "Chemicals to burn waste",
+        "Burying plastic",
+        "Microorganisms/plants to degrade environmental pollutants",
+        "Artificial rain"
+      ],
+      "optionsHi": [
+        "कचरा जलाने के रसायन",
+        "प्लास्टिक दफनाना",
+        "प्रदूषकों को नष्ट करने के लिए सूक्ष्मजीवों/पौधों का उपयोग",
+        "कृत्रिम वर्षा"
+      ],
+      "correctIndex": 2,
+      "trick": "Example: 'Oilzapper' bacteria developed by TERI to clean marine oil spills!"
+    },
+    {
+      "id": "q_env_085",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "The '3Rs' of sustainable waste management stand for:",
+      "questionHi": "सतत अपशिष्ट प्रबंधन के '3R' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Refine, Rebuild, Recover",
+        "Read, Write, Recall",
+        "Reduce, Reuse, Recycle",
+        "Remove, Replace, Restore"
+      ],
+      "optionsHi": [
+        "सुधारें, बनाएं, बचाएं",
+        "पढ़ें, लिखें, याद करें",
+        "कम करें (Reduce), पुनः उपयोग (Reuse), पुनर्चक्रण (Recycle)",
+        "हटाएं, बदलें, बहाल करें"
+      ],
+      "correctIndex": 2,
+      "trick": "Reduce -> Reuse -> Recycle!"
+    },
+    {
+      "id": "q_env_086",
+      "ruleId": 0,
+      "topic": "Climate & Energy",
+      "questionEn": "Which renewable energy source contributes the LARGEST share to India's installed renewable power capacity?",
+      "questionHi": "भारत की स्थापित नवीकरणीय ऊर्जा क्षमता में सबसे बड़ा हिस्सा किस स्रोत का है?",
+      "optionsEn": [
+        "Small Hydro",
+        "Geothermal",
+        "Solar Energy",
+        "Biomass"
+      ],
+      "optionsHi": [
+        "लघु जलविद्युत",
+        "भूतापीय",
+        "सौर ऊर्जा (Solar Energy)",
+        "बायोमास"
+      ],
+      "correctIndex": 2,
+      "trick": "Solar Energy leads India's renewable mix, followed by Wind & Large Hydro!"
+    },
+    {
+      "id": "q_env_087",
+      "ruleId": 0,
+      "topic": "Climate & Energy",
+      "questionEn": "Which gas is the main component (~55–70%) of Biogas (Gobar Gas)?",
+      "questionHi": "बायोगैस (गोबर गैस) का मुख्य घटक (~55-70%) कौन सी गैस होती है?",
+      "optionsEn": [
+        "Hydrogen",
+        "Butane",
+        "Methane (CH₄)",
+        "Propane"
+      ],
+      "optionsHi": [
+        "हाइड्रोजन",
+        "ब्यूटेन",
+        "मीथेन (CH₄)",
+        "प्रोपेन"
+      ],
+      "correctIndex": 2,
+      "trick": "Biogas = Methane (CH₄) + CO₂ (produced by anaerobic digestion)!"
+    },
+    {
+      "id": "q_env_088",
+      "ruleId": 0,
+      "topic": "Climate & Energy",
+      "questionEn": "What is 'Green Hydrogen' produced from?",
+      "questionHi": "'ग्रीन हाइड्रोजन' का उत्पादन किससे किया जाता है?",
+      "optionsEn": [
+        "Electrolysis of water using Renewable Energy (Solar/Wind)",
+        "Natural gas without capture",
+        "Crude oil refining",
+        "Burning coal"
+      ],
+      "optionsHi": [
+        "नवीकरणीय ऊर्जा (सौर/पवन) से पानी के इलेक्ट्रोलिसिस द्वारा",
+        "प्राकृतिक गैस से",
+        "कच्चे तेल से",
+        "कोयला जलाकर"
+      ],
+      "correctIndex": 0,
+      "trick": "Green = Renewable electrolysis; Grey = Natural gas; Blue = Natural gas + Carbon capture!"
+    },
+    {
+      "id": "q_env_089",
+      "ruleId": 0,
+      "topic": "Climate & Energy",
+      "questionEn": "What does the 'Albedo Effect' measure in climate science?",
+      "questionHi": "जलवायु विज्ञान में 'एल्बिडो प्रभाव' (Albedo Effect) क्या मापता है?",
+      "optionsEn": [
+        "Fraction of solar radiation reflected back by a surface",
+        "Soil acidity",
+        "Ocean depth",
+        "Wind speed"
+      ],
+      "optionsHi": [
+        "किसी सतह द्वारा परावर्तित सौर विकिरण का अंश",
+        "मिट्टी की अम्लता",
+        "समुद्र की गहराई",
+        "पवन की गति"
+      ],
+      "correctIndex": 0,
+      "trick": "Fresh Snow has the HIGHEST albedo (~80–90% reflection); dark oceans/asphalt have low albedo!"
+    },
+    {
+      "id": "q_env_090",
+      "ruleId": 0,
+      "topic": "Climate & Energy",
+      "questionEn": "Which chemical is commonly used for 'Cloud Seeding' (artificial rain)?",
+      "questionHi": "'क्लाउड सीडिंग' (कृत्रिम वर्षा) के लिए सामान्यतः किस रसायन का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Calcium Carbonate",
+        "Silver Iodide (AgI)",
+        "Sodium Chloride only",
+        "Potassium Permanganate"
+      ],
+      "optionsHi": [
+        "कैल्शियम कार्बोनेट",
+        "सिल्वर आयोडाइड (Silver Iodide - AgI)",
+        "केवल सोडियम क्लोराइड",
+        "पोटेशियम परमैंगनेट"
+      ],
+      "correctIndex": 1,
+      "trick": "Silver Iodide (AgI) & Dry Ice (solid CO₂) are used in cloud seeding!"
+    },
+    {
+      "id": "q_env_091",
+      "ruleId": 0,
+      "topic": "Disaster Management",
+      "questionEn": "Who is the ex-officio Chairperson of the National Disaster Management Authority (NDMA) of India?",
+      "questionHi": "भारत के राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA) के पदेन अध्यक्ष कौन होते हैं?",
+      "optionsEn": [
+        "Environment Minister",
+        "Home Minister",
+        "Prime Minister of India",
+        "President of India"
+      ],
+      "optionsHi": [
+        "पर्यावरण मंत्री",
+        "गृह मंत्री",
+        "भारत के प्रधानमंत्री",
+        "भारत के राष्ट्रपति"
+      ],
+      "correctIndex": 2,
+      "trick": "Disaster Management Act 2005 -> NDMA is headed by the Prime Minister!"
+    },
+    {
+      "id": "q_env_092",
+      "ruleId": 0,
+      "topic": "Disaster Management",
+      "questionEn": "The 'Sendai Framework' (2015–2030) is a UN global agreement focused on:",
+      "questionHi": "'सेंदाई फ्रेमवर्क' (2015-2030) किस पर केंद्रित एक संयुक्त राष्ट्र वैश्विक समझौता है?",
+      "optionsEn": [
+        "Disaster Risk Reduction (DRR)",
+        "Space debris",
+        "Nuclear disarmament",
+        "Cyber security"
+      ],
+      "optionsHi": [
+        "आपदा जोखिम न्यूनीकरण (Disaster Risk Reduction)",
+        "अंतरिक्ष मलबा",
+        "परमाणु निरस्त्रीकरण",
+        "साइबर सुरक्षा"
+      ],
+      "correctIndex": 0,
+      "trick": "Sendai (Japan, 2015) succeeded the Hyogo Framework for Disaster Risk Reduction!"
+    },
+    {
+      "id": "q_env_093",
+      "ruleId": 0,
+      "topic": "Disaster Management",
+      "questionEn": "Which instrument is used to measure the magnitude of an earthquake (Richter / Moment Magnitude scale)?",
+      "questionHi": "भूकंप की तीव्रता/परिमाण मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Hygrometer",
+        "Seismograph",
+        "Anemometer",
+        "Barometer"
+      ],
+      "optionsHi": [
+        "हाइग्रोमीटर",
+        "सीस्मोग्राफ (Seismograph)",
+        "एनीमोमीटर",
+        "बैरोमीटर"
+      ],
+      "correctIndex": 1,
+      "trick": "Seismograph records seismic waves; Richter Scale = Magnitude; Mercalli Scale = Damage Intensity!"
+    },
+    {
+      "id": "q_env_094",
+      "ruleId": 0,
+      "topic": "Disaster Management",
+      "questionEn": "Under which Union Ministry does the National Disaster Response Force (NDRF) operate?",
+      "questionHi": "राष्ट्रीय आपदा मोचन बल (NDRF) किस केंद्रीय मंत्रालय के अधीन कार्य करता है?",
+      "optionsEn": [
+        "Ministry of Defence",
+        "Ministry of Home Affairs",
+        "Ministry of Environment",
+        "Ministry of Health"
+      ],
+      "optionsHi": [
+        "रक्षा मंत्रालय",
+        "गृह मंत्रालय (Ministry of Home Affairs)",
+        "पर्यावरण मंत्रालय",
+        "स्वास्थ्य मंत्रालय"
+      ],
+      "correctIndex": 1,
+      "trick": "NDRF (est. 2006) operates under the Ministry of Home Affairs!"
+    },
+    {
+      "id": "q_env_095",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "When is World Environment Day celebrated globally every year?",
+      "questionHi": "विश्व पर्यावरण दिवस प्रतिवर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "5 June",
+        "16 September",
+        "22 April",
+        "2 February"
+      ],
+      "optionsHi": [
+        "5 जून",
+        "16 सितंबर",
+        "22 अप्रैल",
+        "2 फरवरी"
+      ],
+      "correctIndex": 0,
+      "trick": "Big 5 Green Days: 2 Feb Wetlands, 22 Mar Water, 22 Apr Earth, 22 May Biodiversity, 5 Jun Environment!"
+    },
+    {
+      "id": "q_env_096",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "When is International Day for Biological Diversity observed every year?",
+      "questionHi": "अंतर्राष्ट्रीय जैव विविधता दिवस प्रतिवर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "22 April",
+        "5 June",
+        "22 May",
+        "22 March"
+      ],
+      "optionsHi": [
+        "22 अप्रैल",
+        "5 जून",
+        "22 मई",
+        "22 मार्च"
+      ],
+      "correctIndex": 2,
+      "trick": "22-Triple Trick: 22 March = Water, 22 April = Earth, 22 May = Biodiversity!"
+    },
+    {
+      "id": "q_env_097",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "When is World Ozone Day observed every year?",
+      "questionHi": "विश्व ओजोन दिवस प्रतिवर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "21 March",
+        "16 September",
+        "5 June",
+        "29 July"
+      ],
+      "optionsHi": [
+        "21 मार्च",
+        "16 सितंबर",
+        "5 जून",
+        "29 जुलाई"
+      ],
+      "correctIndex": 1,
+      "trick": "16 September (commemorates signing of Montreal Protocol on 16 Sep 1987)!"
+    },
+    {
+      "id": "q_env_098",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "When is International Tiger Day celebrated every year?",
+      "questionHi": "अंतर्राष्ट्रीय बाघ दिवस प्रतिवर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "3 March",
+        "4 October",
+        "29 July",
+        "12 August"
+      ],
+      "optionsHi": [
+        "3 मार्च",
+        "4 अक्टूबर",
+        "29 जुलाई",
+        "12 अगस्त"
+      ],
+      "correctIndex": 2,
+      "trick": "29 July = Global Tiger Day (St. Petersburg Tiger Summit 2010); 12 Aug = World Elephant Day!"
+    },
+    {
+      "id": "q_env_099",
+      "ruleId": 0,
+      "topic": "Important Days",
+      "questionEn": "When is World Wildlife Day observed globally every year?",
+      "questionHi": "विश्व वन्यजीव दिवस प्रतिवर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "22 April",
+        "21 March",
+        "3 March",
+        "5 June"
+      ],
+      "optionsHi": [
+        "22 अप्रैल",
+        "21 March",
+        "3 मार्च",
+        "5 जून"
+      ],
+      "correctIndex": 2,
+      "trick": "3 March = World Wildlife Day (CITES signed 3 March 1973); 21 March = International Day of Forests!"
+    },
+    {
+      "id": "q_env_100",
+      "ruleId": 0,
+      "topic": "Pollution",
+      "questionEn": "Which organization is India's apex statutory body for monitoring and controlling air and water pollution?",
+      "questionHi": "भारत में वायु और जल प्रदूषण की निगरानी और नियंत्रण के लिए शीर्ष वैधानिक निकाय कौन सा है?",
+      "optionsEn": [
+        "CPCB (Central Pollution Control Board)",
+        "NABARD",
+        "NITI Aayog",
+        "FSSAI"
+      ],
+      "optionsHi": [
+        "CPCB (केंद्रीय प्रदूषण नियंत्रण बोर्ड)",
+        "नाबार्ड",
+        "नीति आयोग",
+        "FSSAI"
+      ],
+      "correctIndex": 0,
+      "trick": "CPCB (est. 1974 under Water Act, HQ: New Delhi)!"
+    }
+  ]
+}
