@@ -1,0 +1,2109 @@
+{
+  "id": "eng_voice_narration_pqrs_cloze_100",
+  "section": "english",
+  "subject": "English (Voice, Narration, PQRS & Cloze)",
+  "title": "English Tier-2 & Bank Pack: Active/Passive, Narration, PQRS & Cloze (100 PYQs)",
+  "subtitle": "30 Voice + 30 Narration + 20 Para-Jumbles + 20 Cloze Fillers • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_engvn_001",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'She writes a letter every week.'",
+      "questionHi": "Passive Voice में बदलें: 'She writes a letter every week.'",
+      "optionsEn": [
+        "A letter has been written by her every week.",
+        "A letter was written by her every week.",
+        "A letter is being written by her every week.",
+        "A letter is written by her every week."
+      ],
+      "optionsHi": [
+        "A letter has been written by her every week.",
+        "A letter was written by her every week.",
+        "A letter is being written by her every week.",
+        "A letter is written by her every week."
+      ],
+      "correctIndex": 3,
+      "trick": "Simple Present (V1/V5) -> is/am/are + V3!"
+    },
+    {
+      "id": "q_engvn_002",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'The chef is preparing a special dish.'",
+      "questionHi": "Passive Voice में बदलें: 'The chef is preparing a special dish.'",
+      "optionsEn": [
+        "A special dish is prepared by the chef.",
+        "A special dish was being prepared by the chef.",
+        "A special dish has been prepared by the chef.",
+        "A special dish is being prepared by the chef."
+      ],
+      "optionsHi": [
+        "A special dish is prepared by the chef.",
+        "A special dish was being prepared by the chef.",
+        "A special dish has been prepared by the chef.",
+        "A special dish is being prepared by the chef."
+      ],
+      "correctIndex": 3,
+      "trick": "Present Continuous (is/am/are + V-ing) -> is/am/are + BEING + V3!"
+    },
+    {
+      "id": "q_engvn_003",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'They have completed the project on time.'",
+      "questionHi": "Passive Voice में बदलें: 'They have completed the project on time.'",
+      "optionsEn": [
+        "The project has been completed by them on time.",
+        "The project is being completed by them on time.",
+        "The project had been completed by them on time.",
+        "The project was completed by them on time."
+      ],
+      "optionsHi": [
+        "The project has been completed by them on time.",
+        "The project is being completed by them on time.",
+        "The project had been completed by them on time.",
+        "The project was completed by them on time."
+      ],
+      "correctIndex": 0,
+      "trick": "Present Perfect (has/have + V3) -> has/have + BEEN + V3!"
+    },
+    {
+      "id": "q_engvn_004",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Columbus discovered America in 1492.'",
+      "questionHi": "Passive Voice में बदलें: 'Columbus discovered America in 1492.'",
+      "optionsEn": [
+        "America was discovered by Columbus in 1492.",
+        "America had been discovered by Columbus in 1492.",
+        "America is discovered by Columbus in 1492.",
+        "America was being discovered by Columbus in 1492."
+      ],
+      "optionsHi": [
+        "America was discovered by Columbus in 1492.",
+        "America had been discovered by Columbus in 1492.",
+        "America is discovered by Columbus in 1492.",
+        "America was being discovered by Columbus in 1492."
+      ],
+      "correctIndex": 0,
+      "trick": "Simple Past (V2) -> was/were + V3!"
+    },
+    {
+      "id": "q_engvn_005",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'The mechanic was repairing the car.'",
+      "questionHi": "Passive Voice में बदलें: 'The mechanic was repairing the car.'",
+      "optionsEn": [
+        "The car was repaired by the mechanic.",
+        "The car is being repaired by the mechanic.",
+        "The car had been repaired by the mechanic.",
+        "The car was being repaired by the mechanic."
+      ],
+      "optionsHi": [
+        "The car was repaired by the mechanic.",
+        "The car is being repaired by the mechanic.",
+        "The car had been repaired by the mechanic.",
+        "The car was being repaired by the mechanic."
+      ],
+      "correctIndex": 3,
+      "trick": "Past Continuous (was/were + V-ing) -> was/were + BEING + V3!"
+    },
+    {
+      "id": "q_engvn_006",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'She had already posted the parcel.'",
+      "questionHi": "Passive Voice में बदलें: 'She had already posted the parcel.'",
+      "optionsEn": [
+        "The parcel has already been posted by her.",
+        "The parcel would have been posted by her.",
+        "The parcel was already posted by her.",
+        "The parcel had already been posted by her."
+      ],
+      "optionsHi": [
+        "The parcel has already been posted by her.",
+        "The parcel would have been posted by her.",
+        "The parcel was already posted by her.",
+        "The parcel had already been posted by her."
+      ],
+      "correctIndex": 3,
+      "trick": "Past Perfect (had + V3) -> had + BEEN + V3!"
+    },
+    {
+      "id": "q_engvn_007",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'The committee will announce the results tomorrow.'",
+      "questionHi": "Passive Voice में बदलें: 'The committee will announce the results tomorrow.'",
+      "optionsEn": [
+        "The results will have been announced tomorrow.",
+        "The results are announced by the committee tomorrow.",
+        "The results will be announced by the committee tomorrow.",
+        "The results would be announced by the committee tomorrow."
+      ],
+      "optionsHi": [
+        "The results will have been announced tomorrow.",
+        "The results are announced by the committee tomorrow.",
+        "The results will be announced by the committee tomorrow.",
+        "The results would be announced by the committee tomorrow."
+      ],
+      "correctIndex": 2,
+      "trick": "Modal/Future (will + V1) -> will + BE + V3!"
+    },
+    {
+      "id": "q_engvn_008",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Who wrote the Ramayana?'",
+      "questionHi": "Passive Voice में बदलें: 'Who wrote the Ramayana?'",
+      "optionsEn": [
+        "By who was the Ramayana written?",
+        "Who was the Ramayana written by?",
+        "By whom was the Ramayana written?",
+        "By whom is the Ramayana written?"
+      ],
+      "optionsHi": [
+        "By who was the Ramayana written?",
+        "Who was the Ramayana written by?",
+        "By whom was the Ramayana written?",
+        "By whom is the Ramayana written?"
+      ],
+      "correctIndex": 2,
+      "trick": "SSC Golden Rule: 'Who' changes to 'By whom' + auxiliary + subject + V3!"
+    },
+    {
+      "id": "q_engvn_009",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Whom did you invite to the party?'",
+      "questionHi": "Passive Voice में बदलें: 'Whom did you invite to the party?'",
+      "optionsEn": [
+        "Who was invited by you to the party?",
+        "By whom were you invited to the party?",
+        "Who is invited by you to the party?",
+        "Whom was invited by you to the party?"
+      ],
+      "optionsHi": [
+        "Who was invited by you to the party?",
+        "By whom were you invited to the party?",
+        "Who is invited by you to the party?",
+        "Whom was invited by you to the party?"
+      ],
+      "correctIndex": 0,
+      "trick": "'Whom' in Active becomes 'Who' in Passive! (did + V1 -> was/were + V3)."
+    },
+    {
+      "id": "q_engvn_010",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Open the door immediately.'",
+      "questionHi": "Passive Voice में बदलें: 'Open the door immediately.'",
+      "optionsEn": [
+        "Let the door is opened immediately.",
+        "The door should opened immediately.",
+        "Let the door be opened immediately.",
+        "You are ordered open the door immediately."
+      ],
+      "optionsHi": [
+        "Let the door is opened immediately.",
+        "The door should opened immediately.",
+        "Let the door be opened immediately.",
+        "You are ordered open the door immediately."
+      ],
+      "correctIndex": 2,
+      "trick": "Imperative with object: Let + Object + be + V3!"
+    },
+    {
+      "id": "q_engvn_011",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Please help the poor.'",
+      "questionHi": "Passive Voice में बदलें: 'Please help the poor.'",
+      "optionsEn": [
+        "You are requested to help the poor.",
+        "Let the poor be requested to help.",
+        "The poor are helped by you.",
+        "You are ordered to help the poor."
+      ],
+      "optionsHi": [
+        "You are requested to help the poor.",
+        "Let the poor be requested to help.",
+        "The poor are helped by you.",
+        "You are ordered to help the poor."
+      ],
+      "correctIndex": 0,
+      "trick": "'Please/Kindly' -> 'You are requested to + V1' (drop 'please')!"
+    },
+    {
+      "id": "q_engvn_012",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'I know him very well.'",
+      "questionHi": "Passive Voice में बदलें: 'I know him very well.'",
+      "optionsEn": [
+        "He was known to me very well.",
+        "He is known by me very well.",
+        "He is known to me very well.",
+        "He is being known to me very well."
+      ],
+      "optionsHi": [
+        "He was known to me very well.",
+        "He is known by me very well.",
+        "He is known to me very well.",
+        "He is being known to me very well."
+      ],
+      "correctIndex": 2,
+      "trick": "Fixed Preposition Trap: 'Known' takes 'TO', never 'by'! (Also: married to, obliged to)."
+    },
+    {
+      "id": "q_engvn_013",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'His behaviour surprised everyone.'",
+      "questionHi": "Passive Voice में बदलें: 'His behaviour surprised everyone.'",
+      "optionsEn": [
+        "Everyone was surprised by his behaviour.",
+        "Everyone is surprised at his behaviour.",
+        "Everyone had been surprised with his behaviour.",
+        "Everyone was surprised at his behaviour."
+      ],
+      "optionsHi": [
+        "Everyone was surprised by his behaviour.",
+        "Everyone is surprised at his behaviour.",
+        "Everyone had been surprised with his behaviour.",
+        "Everyone was surprised at his behaviour."
+      ],
+      "correctIndex": 3,
+      "trick": "Fixed Preposition Trap: Surprised / Astonished / Amazed / Shocked take 'AT'!"
+    },
+    {
+      "id": "q_engvn_014",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Smoke filled the entire room.'",
+      "questionHi": "Passive Voice में बदलें: 'Smoke filled the entire room.'",
+      "optionsEn": [
+        "The entire room is filled with smoke.",
+        "The entire room was filled by smoke.",
+        "The entire room was being filled by smoke.",
+        "The entire room was filled with smoke."
+      ],
+      "optionsHi": [
+        "The entire room is filled with smoke.",
+        "The entire room was filled by smoke.",
+        "The entire room was being filled by smoke.",
+        "The entire room was filled with smoke."
+      ],
+      "correctIndex": 3,
+      "trick": "Fixed Preposition Trap: Filled WITH, Covered WITH, Pleased WITH, Satisfied WITH!"
+    },
+    {
+      "id": "q_engvn_015",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'This jar contains pure honey.'",
+      "questionHi": "Passive Voice में बदलें: 'This jar contains pure honey.'",
+      "optionsEn": [
+        "Pure honey is contained in this jar.",
+        "Pure honey is contained by this jar.",
+        "Pure honey has been contained in this jar.",
+        "Pure honey was contained in this jar."
+      ],
+      "optionsHi": [
+        "Pure honey is contained in this jar.",
+        "Pure honey is contained by this jar.",
+        "Pure honey has been contained in this jar.",
+        "Pure honey was contained in this jar."
+      ],
+      "correctIndex": 0,
+      "trick": "Fixed Preposition Trap: Contained IN, Interested IN!"
+    },
+    {
+      "id": "q_engvn_016",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Rose smells sweet.' (Quasi-Passive)",
+      "questionHi": "Passive Voice में बदलें: 'Rose smells sweet.'",
+      "optionsEn": [
+        "Sweet is smelled by rose.",
+        "Rose was sweet when smelt.",
+        "Rose is smelled sweet.",
+        "Rose is sweet when it is smelt."
+      ],
+      "optionsHi": [
+        "Sweet is smelled by rose.",
+        "Rose was sweet when smelt.",
+        "Rose is smelled sweet.",
+        "Rose is sweet when it is smelt."
+      ],
+      "correctIndex": 3,
+      "trick": "Quasi-Passive formula: Subject + be + Adjective + when + pronoun + be + V3!"
+    },
+    {
+      "id": "q_engvn_017",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'It is time to close the shop.'",
+      "questionHi": "Passive Voice में बदलें: 'It is time to close the shop.'",
+      "optionsEn": [
+        "It is time for the shop to be closed.",
+        "The shop is time to be closed.",
+        "It is time to be closed the shop.",
+        "It is time the shop was closed."
+      ],
+      "optionsHi": [
+        "It is time for the shop to be closed.",
+        "The shop is time to be closed.",
+        "It is time to be closed the shop.",
+        "It is time the shop was closed."
+      ],
+      "correctIndex": 0,
+      "trick": "Pattern: 'It is time to + V1 + Obj' -> 'It is time for + Obj + to be + V3'!"
+    },
+    {
+      "id": "q_engvn_018",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'People say that honesty is the best policy.'",
+      "questionHi": "Passive Voice में बदलें: 'People say that honesty is the best policy.'",
+      "optionsEn": [
+        "People are said that honesty is the best policy.",
+        "Honesty is said by people best policy.",
+        "It was said that honesty is the best policy.",
+        "It is said that honesty is the best policy."
+      ],
+      "optionsHi": [
+        "People are said that honesty is the best policy.",
+        "Honesty is said by people best policy.",
+        "It was said that honesty is the best policy.",
+        "It is said that honesty is the best policy."
+      ],
+      "correctIndex": 3,
+      "trick": "Impersonal Passive: 'People say that...' -> 'It is said that...' (omit vague agent 'by people')!"
+    },
+    {
+      "id": "q_engvn_019",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'One should keep one's promises.'",
+      "questionHi": "Passive Voice में बदलें: 'One should keep one's promises.'",
+      "optionsEn": [
+        "One's promises should be kept by one.",
+        "Promises should be kept.",
+        "Promises should have been kept.",
+        "Promises must be kept by one."
+      ],
+      "optionsHi": [
+        "One's promises should be kept by one.",
+        "Promises should be kept.",
+        "Promises should have been kept.",
+        "Promises must be kept by one."
+      ],
+      "correctIndex": 1,
+      "trick": "SSC Favorite: Drop indefinite subject 'one' & 'one's' -> 'Promises should be kept.'"
+    },
+    {
+      "id": "q_engvn_020",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Someone has stolen my wristwatch.'",
+      "questionHi": "Passive Voice में बदलें: 'Someone has stolen my wristwatch.'",
+      "optionsEn": [
+        "My wristwatch is stolen.",
+        "My wristwatch had been stolen.",
+        "My wristwatch has been stolen.",
+        "My wristwatch was stolen by someone."
+      ],
+      "optionsHi": [
+        "My wristwatch is stolen.",
+        "My wristwatch had been stolen.",
+        "My wristwatch has been stolen.",
+        "My wristwatch was stolen by someone."
+      ],
+      "correctIndex": 2,
+      "trick": "Indefinite agent ('someone/somebody') is dropped in Passive -> 'has been stolen'!"
+    },
+    {
+      "id": "q_engvn_021",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Did she break the glass?'",
+      "questionHi": "Passive Voice में बदलें: 'Did she break the glass?'",
+      "optionsEn": [
+        "Had the glass been broken by her?",
+        "Is the glass broken by her?",
+        "Were the glass broken by her?",
+        "Was the glass broken by her?"
+      ],
+      "optionsHi": [
+        "Had the glass been broken by her?",
+        "Is the glass broken by her?",
+        "Were the glass broken by her?",
+        "Was the glass broken by her?"
+      ],
+      "correctIndex": 3,
+      "trick": "Interrogative Simple Past (Did + S + V1) -> Was/Were + Obj + V3 + by + S?"
+    },
+    {
+      "id": "q_engvn_022",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Do you speak French?'",
+      "questionHi": "Passive Voice में बदलें: 'Do you speak French?'",
+      "optionsEn": [
+        "Are French spoken by you?",
+        "Is French spoken by you?",
+        "Is French being spoken by you?",
+        "Was French spoken by you?"
+      ],
+      "optionsHi": [
+        "Are French spoken by you?",
+        "Is French spoken by you?",
+        "Is French being spoken by you?",
+        "Was French spoken by you?"
+      ],
+      "correctIndex": 1,
+      "trick": "Do/Does + S + V1 -> Is/Am/Are + Obj + V3 + by + S?"
+    },
+    {
+      "id": "q_engvn_023",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'She gave me a book.' (Double Object)",
+      "questionHi": "Passive Voice में बदलें: 'She gave me a book.'",
+      "optionsEn": [
+        "I am given a book by her.",
+        "A book is given to me by her.",
+        "I was given a book by her.",
+        "I had been given a book by her."
+      ],
+      "optionsHi": [
+        "I am given a book by her.",
+        "A book is given to me by her.",
+        "I was given a book by her.",
+        "I had been given a book by her."
+      ],
+      "correctIndex": 2,
+      "trick": "Either object can become subject: 'I was given a book by her' OR 'A book was given to me by her'!"
+    },
+    {
+      "id": "q_engvn_024",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'We must obey the traffic rules.'",
+      "questionHi": "Passive Voice में बदलें: 'We must obey the traffic rules.'",
+      "optionsEn": [
+        "The traffic rules might be obeyed.",
+        "The traffic rules must have been obeyed.",
+        "The traffic rules should obeyed by us.",
+        "The traffic rules must be obeyed."
+      ],
+      "optionsHi": [
+        "The traffic rules might be obeyed.",
+        "The traffic rules must have been obeyed.",
+        "The traffic rules should obeyed by us.",
+        "The traffic rules must be obeyed."
+      ],
+      "correctIndex": 3,
+      "trick": "Modal + V1 -> Modal + BE + V3!"
+    },
+    {
+      "id": "q_engvn_025",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'I saw him cross the road.' (Bare Infinitive)",
+      "questionHi": "Passive Voice में बदलें: 'I saw him cross the road.'",
+      "optionsEn": [
+        "He was seen cross the road by me.",
+        "He was seen crossing the road.",
+        "He is seen to cross the road by me.",
+        "He was seen to cross the road by me."
+      ],
+      "optionsHi": [
+        "He was seen cross the road by me.",
+        "He was seen crossing the road.",
+        "He is seen to cross the road by me.",
+        "He was seen to cross the road by me."
+      ],
+      "correctIndex": 3,
+      "trick": "SSC Tier-2 Trap: Bare infinitive after see/make/hear/help takes 'TO + V1' in Passive!"
+    },
+    {
+      "id": "q_engvn_026",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'She made me laugh.'",
+      "questionHi": "Passive Voice में बदलें: 'She made me laugh.'",
+      "optionsEn": [
+        "I was made to laugh by her.",
+        "I was making to laugh by her.",
+        "I was made laugh by her.",
+        "I am made to laugh by her."
+      ],
+      "optionsHi": [
+        "I was made to laugh by her.",
+        "I was making to laugh by her.",
+        "I was made laugh by her.",
+        "I am made to laugh by her."
+      ],
+      "correctIndex": 0,
+      "trick": "'Make' takes bare infinitive in Active ('made me laugh'), but FULL infinitive in Passive ('was made TO laugh')!"
+    },
+    {
+      "id": "q_engvn_027",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'They will have finished the work by Monday.'",
+      "questionHi": "Passive Voice में बदलें: 'They will have finished the work by Monday.'",
+      "optionsEn": [
+        "The work would have been finished by Monday.",
+        "The work has been finished by Monday.",
+        "The work will have been finished by Monday.",
+        "The work will be finished by Monday."
+      ],
+      "optionsHi": [
+        "The work would have been finished by Monday.",
+        "The work has been finished by Monday.",
+        "The work will have been finished by Monday.",
+        "The work will be finished by Monday."
+      ],
+      "correctIndex": 2,
+      "trick": "Future Perfect (will have + V3) -> will have + BEEN + V3!"
+    },
+    {
+      "id": "q_engvn_028",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Active: 'The thief was caught red-handed by the police.'",
+      "questionHi": "Active Voice में बदलें: 'The thief was caught red-handed by the police.'",
+      "optionsEn": [
+        "The police were catching the thief red-handed.",
+        "The police had caught the thief red-handed.",
+        "The police catches the thief red-handed.",
+        "The police caught the thief red-handed."
+      ],
+      "optionsHi": [
+        "The police were catching the thief red-handed.",
+        "The police had caught the thief red-handed.",
+        "The police catches the thief red-handed.",
+        "The police caught the thief red-handed."
+      ],
+      "correctIndex": 3,
+      "trick": "Reverse check: 'was caught' (was + V3) -> Simple Past V2 ('caught')!"
+    },
+    {
+      "id": "q_engvn_029",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Active: 'The letter is being typed by the clerk.'",
+      "questionHi": "Active Voice में बदलें: 'The letter is being typed by the clerk.'",
+      "optionsEn": [
+        "The clerk was typing the letter.",
+        "The clerk is typing the letter.",
+        "The clerk types the letter.",
+        "The clerk has typed the letter."
+      ],
+      "optionsHi": [
+        "The clerk was typing the letter.",
+        "The clerk is typing the letter.",
+        "The clerk types the letter.",
+        "The clerk has typed the letter."
+      ],
+      "correctIndex": 1,
+      "trick": "'is being typed' -> Present Continuous Active ('is typing')!"
+    },
+    {
+      "id": "q_engvn_030",
+      "ruleId": 0,
+      "topic": "Active/Passive Voice",
+      "questionEn": "Change to Passive: 'Do not insult the weak.'",
+      "questionHi": "Passive Voice में बदलें: 'Do not insult the weak.'",
+      "optionsEn": [
+        "Let not the weak is insulted.",
+        "Let the weak not be insulted.",
+        "You are ordered not insult the weak.",
+        "The weak should not insulted."
+      ],
+      "optionsHi": [
+        "Let not the weak is insulted.",
+        "Let the weak not be insulted.",
+        "You are ordered not insult the weak.",
+        "The weak should not insulted."
+      ],
+      "correctIndex": 1,
+      "trick": "Negative Imperative: Let + Object + not + be + V3!"
+    },
+    {
+      "id": "q_engvn_031",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said, \"I am busy now.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"I am busy now.\"",
+      "optionsEn": [
+        "He said that I was busy then.",
+        "He told that he was busy then.",
+        "He said that he is busy now.",
+        "He said that he was busy then."
+      ],
+      "optionsHi": [
+        "He said that I was busy then.",
+        "He told that he was busy then.",
+        "He said that he is busy now.",
+        "He said that he was busy then."
+      ],
+      "correctIndex": 3,
+      "trick": "Past reporting verb -> am->was, I->he, now->then! (Never use 'told that' without an object)."
+    },
+    {
+      "id": "q_engvn_032",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: She said to me, \"I have finished my work.\"",
+      "questionHi": "Indirect Speech में बदलें: She said to me, \"I have finished my work.\"",
+      "optionsEn": [
+        "She told me that she had finished her work.",
+        "She told to me that she had finished her work.",
+        "She told me that she has finished her work.",
+        "She said to me that she had finished my work."
+      ],
+      "optionsHi": [
+        "She told me that she had finished her work.",
+        "She told to me that she had finished her work.",
+        "She told me that she has finished her work.",
+        "She said to me that she had finished my work."
+      ],
+      "correctIndex": 0,
+      "trick": "said to -> told (NO 'to' after told!); have finished -> had finished!"
+    },
+    {
+      "id": "q_engvn_033",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: The teacher said, \"The Earth revolves around the Sun.\"",
+      "questionHi": "Indirect Speech में बदलें: The teacher said, \"The Earth revolves around the Sun.\"",
+      "optionsEn": [
+        "The teacher told that the Earth revolves around the Sun.",
+        "The teacher said that the Earth is revolving around the Sun.",
+        "The teacher said that the Earth revolves around the Sun.",
+        "The teacher said that the Earth revolved around the Sun."
+      ],
+      "optionsHi": [
+        "The teacher told that the Earth revolves around the Sun.",
+        "The teacher said that the Earth is revolving around the Sun.",
+        "The teacher said that the Earth revolves around the Sun.",
+        "The teacher said that the Earth revolved around the Sun."
+      ],
+      "correctIndex": 2,
+      "trick": "Universal Truth / Scientific Fact: TENSE NEVER CHANGES!"
+    },
+    {
+      "id": "q_engvn_034",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He says, \"I will go to Delhi tomorrow.\"",
+      "questionHi": "Indirect Speech में बदलें: He says, \"I will go to Delhi tomorrow.\"",
+      "optionsEn": [
+        "He said that he will go to Delhi tomorrow.",
+        "He says that he will go to Delhi tomorrow.",
+        "He says that I will go to Delhi tomorrow.",
+        "He says that he would go to Delhi the next day."
+      ],
+      "optionsHi": [
+        "He said that he will go to Delhi tomorrow.",
+        "He says that he will go to Delhi tomorrow.",
+        "He says that I will go to Delhi tomorrow.",
+        "He says that he would go to Delhi the next day."
+      ],
+      "correctIndex": 1,
+      "trick": "Reporting verb in Present/Future ('says' / 'will say') -> NO tense change in reported speech!"
+    },
+    {
+      "id": "q_engvn_035",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: She said, \"I bought a car yesterday.\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"I bought a car yesterday.\"",
+      "optionsEn": [
+        "She said that she has bought a car yesterday.",
+        "She said that she bought a car the previous day.",
+        "She said that she had bought a car the previous day.",
+        "She said that she had bought a car yesterday."
+      ],
+      "optionsHi": [
+        "She said that she has bought a car yesterday.",
+        "She said that she bought a car the previous day.",
+        "She said that she had bought a car the previous day.",
+        "She said that she had bought a car yesterday."
+      ],
+      "correctIndex": 2,
+      "trick": "Simple Past (V2) -> Past Perfect (had + V3); yesterday -> the previous day!"
+    },
+    {
+      "id": "q_engvn_036",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said to her, \"Are you coming to the party?\"",
+      "questionHi": "Indirect Speech में बदलें: He said to her, \"Are you coming to the party?\"",
+      "optionsEn": [
+        "He asked her that if she was coming to the party.",
+        "He told her whether she is coming to the party.",
+        "He asked her if was she coming to the party.",
+        "He asked her if she was coming to the party."
+      ],
+      "optionsHi": [
+        "He asked her that if she was coming to the party.",
+        "He told her whether she is coming to the party.",
+        "He asked her if was she coming to the party.",
+        "He asked her if she was coming to the party."
+      ],
+      "correctIndex": 3,
+      "trick": "Yes/No Question: asked + if/whether + Subject + Verb (Assertive order, NEVER 'that if')!"
+    },
+    {
+      "id": "q_engvn_037",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said to me, \"Where do you live?\"",
+      "questionHi": "Indirect Speech में बदलें: He said to me, \"Where do you live?\"",
+      "optionsEn": [
+        "He asked me where do I live.",
+        "He asked me that where I lived.",
+        "He asked me where did I live.",
+        "He asked me where I lived."
+      ],
+      "optionsHi": [
+        "He asked me where do I live.",
+        "He asked me that where I lived.",
+        "He asked me where did I live.",
+        "He asked me where I lived."
+      ],
+      "correctIndex": 3,
+      "trick": "WH-Question: NO 'that', NO 'did' — use Assertive order (where + Subject + V2)!"
+    },
+    {
+      "id": "q_engvn_038",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: The doctor said to the patient, \"Take this medicine daily.\"",
+      "questionHi": "Indirect Speech में बदलें: The doctor said to the patient, \"Take this medicine daily.\"",
+      "optionsEn": [
+        "The doctor advised the patient to take that medicine daily.",
+        "The doctor ordered the patient take that medicine daily.",
+        "The doctor advised the patient that take this medicine daily.",
+        "The doctor requested the patient to take this medicine daily."
+      ],
+      "optionsHi": [
+        "The doctor advised the patient to take that medicine daily.",
+        "The doctor ordered the patient take that medicine daily.",
+        "The doctor advised the patient that take this medicine daily.",
+        "The doctor requested the patient to take this medicine daily."
+      ],
+      "correctIndex": 0,
+      "trick": "Imperative: advised + Obj + TO + V1; 'this' -> 'that'!"
+    },
+    {
+      "id": "q_engvn_039",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: Mother said to me, \"Do not waste your time.\"",
+      "questionHi": "Indirect Speech में बदलें: Mother said to me, \"Do not waste your time.\"",
+      "optionsEn": [
+        "Mother advised me to not waste my time.",
+        "Mother forbade me not to waste my time.",
+        "Mother advised me not to waste my time.",
+        "Mother told me do not waste my time."
+      ],
+      "optionsHi": [
+        "Mother advised me to not waste my time.",
+        "Mother forbade me not to waste my time.",
+        "Mother advised me not to waste my time.",
+        "Mother told me do not waste my time."
+      ],
+      "correctIndex": 2,
+      "trick": "Negative Imperative: 'not to + V1' (OR 'forbade me to waste' — never 'forbade + not')!"
+    },
+    {
+      "id": "q_engvn_040",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said, \"Alas! I have lost my purse.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"Alas! I have lost my purse.\"",
+      "optionsEn": [
+        "He exclaimed with sorrow that he has lost his purse.",
+        "He said alas he had lost his purse.",
+        "He exclaimed with joy that he had lost his purse.",
+        "He exclaimed with sorrow that he had lost his purse."
+      ],
+      "optionsHi": [
+        "He exclaimed with sorrow that he has lost his purse.",
+        "He said alas he had lost his purse.",
+        "He exclaimed with joy that he had lost his purse.",
+        "He exclaimed with sorrow that he had lost his purse."
+      ],
+      "correctIndex": 3,
+      "trick": "'Alas!' -> exclaimed with sorrow; have lost -> had lost!"
+    },
+    {
+      "id": "q_engvn_041",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: They said, \"Hurrah! We have won the match.\"",
+      "questionHi": "Indirect Speech में बदलें: They said, \"Hurrah! We have won the match.\"",
+      "optionsEn": [
+        "They exclaimed with joy that they had won the match.",
+        "They exclaimed with joy that we had won the match.",
+        "They exclaimed with surprise that they won the match.",
+        "They said with joy that they have won the match."
+      ],
+      "optionsHi": [
+        "They exclaimed with joy that they had won the match.",
+        "They exclaimed with joy that we had won the match.",
+        "They exclaimed with surprise that they won the match.",
+        "They said with joy that they have won the match."
+      ],
+      "correctIndex": 0,
+      "trick": "'Hurrah!' -> exclaimed with joy; We -> they; have won -> had won!"
+    },
+    {
+      "id": "q_engvn_042",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: She said, \"What a beautiful painting it is!\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"What a beautiful painting it is!\"",
+      "optionsEn": [
+        "She exclaimed that it was a very beautiful painting.",
+        "She said that it is a very beautiful painting.",
+        "She exclaimed that what a beautiful painting it was.",
+        "She exclaimed with sorrow that it was a beautiful painting."
+      ],
+      "optionsHi": [
+        "She exclaimed that it was a very beautiful painting.",
+        "She said that it is a very beautiful painting.",
+        "She exclaimed that what a beautiful painting it was.",
+        "She exclaimed with sorrow that it was a beautiful painting."
+      ],
+      "correctIndex": 0,
+      "trick": "Exclamatory 'What a + Adj + Noun' -> 'a VERY + Adj + Noun' in assertive Indirect Speech!"
+    },
+    {
+      "id": "q_engvn_043",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: She said to me, \"May God bless you!\"",
+      "questionHi": "Indirect Speech में बदलें: She said to me, \"May God bless you!\"",
+      "optionsEn": [
+        "She wished me that God blessed me.",
+        "She prayed that God may bless me.",
+        "She prayed that God might bless me.",
+        "She told me that God might bless you."
+      ],
+      "optionsHi": [
+        "She wished me that God blessed me.",
+        "She prayed that God may bless me.",
+        "She prayed that God might bless me.",
+        "She told me that God might bless you."
+      ],
+      "correctIndex": 2,
+      "trick": "Optative sentence: 'May God...' -> prayed that God + MIGHT + V1!"
+    },
+    {
+      "id": "q_engvn_044",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said to his friend, \"Let us go for a walk.\"",
+      "questionHi": "Indirect Speech में बदलें: He said to his friend, \"Let us go for a walk.\"",
+      "optionsEn": [
+        "He ordered his friend to go for a walk.",
+        "He suggested his friend that we should go for a walk.",
+        "He proposed to his friend that they should go for a walk.",
+        "He told his friend let them go for a walk."
+      ],
+      "optionsHi": [
+        "He ordered his friend to go for a walk.",
+        "He suggested his friend that we should go for a walk.",
+        "He proposed to his friend that they should go for a walk.",
+        "He told his friend let them go for a walk."
+      ],
+      "correctIndex": 2,
+      "trick": "'Let us' proposal -> proposed/suggested TO + obj + that + they/we + SHOULD + V1!"
+    },
+    {
+      "id": "q_engvn_045",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: The captain said, \"Bravo! You have played well.\"",
+      "questionHi": "Indirect Speech में बदलें: The captain said, \"Bravo! You have played well.\"",
+      "optionsEn": [
+        "The captain exclaimed with sorrow that they played well.",
+        "The captain said bravo that they had played well.",
+        "The captain ordered them to play well.",
+        "The captain applauded them, saying that they had played well."
+      ],
+      "optionsHi": [
+        "The captain exclaimed with sorrow that they played well.",
+        "The captain said bravo that they had played well.",
+        "The captain ordered them to play well.",
+        "The captain applauded them, saying that they had played well."
+      ],
+      "correctIndex": 3,
+      "trick": "'Bravo!' -> applauded + object + saying that...!"
+    },
+    {
+      "id": "q_engvn_046",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said, \"I can solve this puzzle.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"I can solve this puzzle.\"",
+      "optionsEn": [
+        "He said that he could solve that puzzle.",
+        "He said that he can solve that puzzle.",
+        "He said that I could solve that puzzle.",
+        "He said that he could solve this puzzle."
+      ],
+      "optionsHi": [
+        "He said that he could solve that puzzle.",
+        "He said that he can solve that puzzle.",
+        "He said that I could solve that puzzle.",
+        "He said that he could solve this puzzle."
+      ],
+      "correctIndex": 0,
+      "trick": "can -> could; this -> that!"
+    },
+    {
+      "id": "q_engvn_047",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: Ravi said, \"I was watching TV when she called.\"",
+      "questionHi": "Indirect Speech में बदलें: Ravi said, \"I was watching TV when she called.\"",
+      "optionsEn": [
+        "Ravi said that he had been watching TV when she called.",
+        "Ravi said that he was watching TV when she called.",
+        "Ravi said that he is watching TV when she calls.",
+        "Ravi told that he watched TV when she called."
+      ],
+      "optionsHi": [
+        "Ravi said that he had been watching TV when she called.",
+        "Ravi said that he was watching TV when she called.",
+        "Ravi said that he is watching TV when she calls.",
+        "Ravi told that he watched TV when she called."
+      ],
+      "correctIndex": 0,
+      "trick": "Past Continuous (was/were + V-ing) -> Past Perfect Continuous (had been + V-ing)!"
+    },
+    {
+      "id": "q_engvn_048",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: She said, \"I must finish the report tonight.\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"I must finish the report tonight.\"",
+      "optionsEn": [
+        "She said that she must finished the report tonight.",
+        "She said that she had to finish the report that night.",
+        "She said that she would finish the report tonight.",
+        "She said that she has to finish the report that night."
+      ],
+      "optionsHi": [
+        "She said that she must finished the report tonight.",
+        "She said that she had to finish the report that night.",
+        "She said that she would finish the report tonight.",
+        "She said that she has to finish the report that night."
+      ],
+      "correctIndex": 1,
+      "trick": "Obligation 'must' -> 'had to'; 'tonight' -> 'that night'!"
+    },
+    {
+      "id": "q_engvn_049",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said to me, \"Please lend me your pen.\"",
+      "questionHi": "Indirect Speech में बदलें: He said to me, \"Please lend me your pen.\"",
+      "optionsEn": [
+        "He ordered me to lend him my pen.",
+        "He requested me to lend him my pen.",
+        "He asked me that lend him my pen.",
+        "He requested me please lend him my pen."
+      ],
+      "optionsHi": [
+        "He ordered me to lend him my pen.",
+        "He requested me to lend him my pen.",
+        "He asked me that lend him my pen.",
+        "He requested me please lend him my pen."
+      ],
+      "correctIndex": 1,
+      "trick": "'Please' -> requested + Obj + to + V1; me->him, your->my!"
+    },
+    {
+      "id": "q_engvn_050",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: The officer said to the soldier, \"March forward!\"",
+      "questionHi": "Indirect Speech में बदलें: The officer said to the soldier, \"March forward!\"",
+      "optionsEn": [
+        "The officer requested the soldier to march forward.",
+        "The officer told the soldier that march forward.",
+        "The officer commanded the soldier to march forward.",
+        "The officer suggested the soldier to march forward."
+      ],
+      "optionsHi": [
+        "The officer requested the soldier to march forward.",
+        "The officer told the soldier that march forward.",
+        "The officer commanded the soldier to march forward.",
+        "The officer suggested the soldier to march forward."
+      ],
+      "correctIndex": 2,
+      "trick": "Military command -> commanded/ordered + Obj + to + V1!"
+    },
+    {
+      "id": "q_engvn_051",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: She said, \"I will meet you here next week.\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"I will meet you here next week.\"",
+      "optionsEn": [
+        "She said that she would meet you there next week.",
+        "She said that she will meet me here next week.",
+        "She said that she would meet me there the following week.",
+        "She told that she would meet me there the following week."
+      ],
+      "optionsHi": [
+        "She said that she would meet you there next week.",
+        "She said that she will meet me here next week.",
+        "She said that she would meet me there the following week.",
+        "She told that she would meet me there the following week."
+      ],
+      "correctIndex": 2,
+      "trick": "will->would, here->there, next week->the following week!"
+    },
+    {
+      "id": "q_engvn_052",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said, \"Honesty is the best policy.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"Honesty is the best policy.\"",
+      "optionsEn": [
+        "He said that honesty was the best policy.",
+        "He said that honesty is the best policy.",
+        "He told that honesty is the best policy.",
+        "He said that honesty had been the best policy."
+      ],
+      "optionsHi": [
+        "He said that honesty was the best policy.",
+        "He said that honesty is the best policy.",
+        "He told that honesty is the best policy.",
+        "He said that honesty had been the best policy."
+      ],
+      "correctIndex": 1,
+      "trick": "Proverbs & Idioms keep their original Present Tense in Indirect Speech!"
+    },
+    {
+      "id": "q_engvn_053",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: Rahul said to Priya, \"Why are you crying?\"",
+      "questionHi": "Indirect Speech में बदलें: Rahul said to Priya, \"Why are you crying?\"",
+      "optionsEn": [
+        "Rahul asked Priya that why she was crying.",
+        "Rahul asked Priya why she was crying.",
+        "Rahul asked Priya why was she crying.",
+        "Rahul asked Priya why is she crying."
+      ],
+      "optionsHi": [
+        "Rahul asked Priya that why she was crying.",
+        "Rahul asked Priya why she was crying.",
+        "Rahul asked Priya why was she crying.",
+        "Rahul asked Priya why is she crying."
+      ],
+      "correctIndex": 1,
+      "trick": "WH-word + Subject + Verb ('why she was crying'), NEVER inverted!"
+    },
+    {
+      "id": "q_engvn_054",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: She said, \"Good morning, Sir!\"",
+      "questionHi": "Indirect Speech में बदलें: She said, \"Good morning, Sir!\"",
+      "optionsEn": [
+        "She exclaimed good morning.",
+        "She respectfully wished him good morning.",
+        "She said good morning to Sir.",
+        "She told him respectfully good morning."
+      ],
+      "optionsHi": [
+        "She exclaimed good morning.",
+        "She respectfully wished him good morning.",
+        "She said good morning to Sir.",
+        "She told him respectfully good morning."
+      ],
+      "correctIndex": 1,
+      "trick": "'Sir/Madam' -> respectfully; 'Good morning' -> wished good morning!"
+    },
+    {
+      "id": "q_engvn_055",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said, \"I had already seen that movie.\"",
+      "questionHi": "Indirect Speech में बदलें: He said, \"I had already seen that movie.\"",
+      "optionsEn": [
+        "He said that he already saw that movie.",
+        "He said that he has already seen that movie.",
+        "He said that he had already seen that movie.",
+        "He said that he would have seen that movie."
+      ],
+      "optionsHi": [
+        "He said that he already saw that movie.",
+        "He said that he has already seen that movie.",
+        "He said that he had already seen that movie.",
+        "He said that he would have seen that movie."
+      ],
+      "correctIndex": 2,
+      "trick": "Past Perfect ('had + V3') remains UNCHANGED in Indirect Speech!"
+    },
+    {
+      "id": "q_engvn_056",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: The teacher said to the boys, \"If you work hard, you will pass.\"",
+      "questionHi": "Indirect Speech में बदलें: The teacher said to the boys, \"If you work hard, you will pass.\"",
+      "optionsEn": [
+        "The teacher asked the boys if they worked hard, they would pass.",
+        "The teacher told the boys that if they work hard, they will pass.",
+        "The teacher told the boys that if you worked hard, you would pass.",
+        "The teacher told the boys that if they worked hard, they would pass."
+      ],
+      "optionsHi": [
+        "The teacher asked the boys if they worked hard, they would pass.",
+        "The teacher told the boys that if they work hard, they will pass.",
+        "The teacher told the boys that if you worked hard, you would pass.",
+        "The teacher told the boys that if they worked hard, they would pass."
+      ],
+      "correctIndex": 3,
+      "trick": "Conditional Type 1 backshifts to Type 2: work->worked, will->would, you->they!"
+    },
+    {
+      "id": "q_engvn_057",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Direct: She asked me if I knew her brother.",
+      "questionHi": "Direct Speech में बदलें: She asked me if I knew her brother.",
+      "optionsEn": [
+        "She said to me, \"Are you knowing my brother?\"",
+        "She said to me, \"Do you knew my brother?\"",
+        "She said to me, \"Do you know my brother?\"",
+        "She said to me, \"Did you know my brother?\""
+      ],
+      "optionsHi": [
+        "She said to me, \"Are you knowing my brother?\"",
+        "She said to me, \"Do you knew my brother?\"",
+        "She said to me, \"Do you know my brother?\"",
+        "She said to me, \"Did you know my brother?\""
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse: 'knew' (V2) came from Simple Present ('Do you know')!"
+    },
+    {
+      "id": "q_engvn_058",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Direct: He said that he had been waiting for two hours.",
+      "questionHi": "Direct Speech में बदलें: He said that he had been waiting for two hours.",
+      "optionsEn": [
+        "He said, \"I will be waiting for two hours.\"",
+        "He said, \"I wait for two hours.\"",
+        "He said, \"I am waiting for two hours.\"",
+        "He said, \"I have been waiting for two hours.\""
+      ],
+      "optionsHi": [
+        "He said, \"I will be waiting for two hours.\"",
+        "He said, \"I wait for two hours.\"",
+        "He said, \"I am waiting for two hours.\"",
+        "He said, \"I have been waiting for two hours.\""
+      ],
+      "correctIndex": 3,
+      "trick": "'for two hours' takes Present Perfect Continuous ('have been waiting') -> shifts to 'had been waiting'!"
+    },
+    {
+      "id": "q_engvn_059",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: My friend said to me, \"Two and two make four.\"",
+      "questionHi": "Indirect Speech में बदलें: My friend said to me, \"Two and two make four.\"",
+      "optionsEn": [
+        "My friend said me that two and two make four.",
+        "My friend told to me that two and two make four.",
+        "My friend told me that two and two made four.",
+        "My friend told me that two and two make four."
+      ],
+      "optionsHi": [
+        "My friend said me that two and two make four.",
+        "My friend told to me that two and two make four.",
+        "My friend told me that two and two made four.",
+        "My friend told me that two and two make four."
+      ],
+      "correctIndex": 3,
+      "trick": "Mathematical truth = NO tense change ('make' stays 'make')!"
+    },
+    {
+      "id": "q_engvn_060",
+      "ruleId": 0,
+      "topic": "Direct/Indirect Narration",
+      "questionEn": "Convert to Indirect: He said to me, \"May you live long!\"",
+      "questionHi": "Indirect Speech में बदलें: He said to me, \"May you live long!\"",
+      "optionsEn": [
+        "He asked me that I might live long.",
+        "He blessed me that I might live long.",
+        "He blessed me that I may live long.",
+        "He told me that you might live long."
+      ],
+      "optionsHi": [
+        "He asked me that I might live long.",
+        "He blessed me that I might live long.",
+        "He blessed me that I may live long.",
+        "He told me that you might live long."
+      ],
+      "correctIndex": 1,
+      "trick": "Blessing -> blessed/wished + that + I + might + V1!"
+    },
+    {
+      "id": "q_engvn_061",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) is the key (Q) consistent hard work (R) to long-term success (S) in every competitive exam.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) is the key (Q) consistent hard work (R) to long-term success (S) in every competitive exam.",
+      "optionsEn": [
+        "RQPS",
+        "SQPR",
+        "QPRS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "RQPS",
+        "SQPR",
+        "QPRS",
+        "PQRS"
+      ],
+      "correctIndex": 2,
+      "trick": "Subject (Q: consistent hard work) + Verb (P: is the key) + Prepositional Phrase (R: to long-term success) + Place (S)!"
+    },
+    {
+      "id": "q_engvn_062",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) a balanced diet (Q) to maintain good health (R) and regular exercise (S) everyone must follow.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) a balanced diet (Q) to maintain good health (R) and regular exercise (S) everyone must follow.",
+      "optionsEn": [
+        "SRPQ",
+        "PQRS",
+        "QSPR",
+        "SPRQ"
+      ],
+      "optionsHi": [
+        "SRPQ",
+        "PQRS",
+        "QSPR",
+        "SPRQ"
+      ],
+      "correctIndex": 3,
+      "trick": "S (everyone must follow) -> P (a balanced diet) -> R (and regular exercise) -> Q (to maintain good health)!"
+    },
+    {
+      "id": "q_engvn_063",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) because he had forgotten (Q) Rahul could not enter (R) his admit card at home (S) the examination hall.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) because he had forgotten (Q) Rahul could not enter (R) his admit card at home (S) the examination hall.",
+      "optionsEn": [
+        "QSPR",
+        "SQPR",
+        "PQRS",
+        "QPSR"
+      ],
+      "optionsHi": [
+        "QSPR",
+        "SQPR",
+        "PQRS",
+        "QPSR"
+      ],
+      "correctIndex": 0,
+      "trick": "Q (Rahul could not enter) + S (the examination hall) + P (because he had forgotten) + R (his admit card at home)!"
+    },
+    {
+      "id": "q_engvn_064",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) the digital payment ecosystem (Q) UPI has revolutionized (R) across both urban (S) and rural India.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) the digital payment ecosystem (Q) UPI has revolutionized (R) across both urban (S) and rural India.",
+      "optionsEn": [
+        "PQRS",
+        "RPQS",
+        "QPRS",
+        "QRPS"
+      ],
+      "optionsHi": [
+        "PQRS",
+        "RPQS",
+        "QPRS",
+        "QRPS"
+      ],
+      "correctIndex": 2,
+      "trick": "Subject-Verb Q (UPI has revolutionized) + Object P + Mandatory pair 'both...and' (R->S)!"
+    },
+    {
+      "id": "q_engvn_065",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) not only reduces pollution (Q) switching to solar energy (R) electricity bills significantly (S) but also lowers.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) not only reduces pollution (Q) switching to solar energy (R) electricity bills significantly (S) but also lowers.",
+      "optionsEn": [
+        "QSPR",
+        "RQPS",
+        "PQRS",
+        "QPSR"
+      ],
+      "optionsHi": [
+        "QSPR",
+        "RQPS",
+        "PQRS",
+        "QPSR"
+      ],
+      "correctIndex": 3,
+      "trick": "Correlative conjunction lock: 'not only' (P) MUST pair with 'but also' (S) -> Q-P-S-R!"
+    },
+    {
+      "id": "q_engvn_066",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) before the train arrived (Q) at the railway station (R) we had reached (S) well in time.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) before the train arrived (Q) at the railway station (R) we had reached (S) well in time.",
+      "optionsEn": [
+        "RQSP",
+        "RPQS",
+        "PQRS",
+        "SQPR"
+      ],
+      "optionsHi": [
+        "RQSP",
+        "RPQS",
+        "PQRS",
+        "SQPR"
+      ],
+      "correctIndex": 0,
+      "trick": "R (we had reached) + Q (at the railway station) + S (well in time) + P (before the train arrived)!"
+    },
+    {
+      "id": "q_engvn_067",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) Although she was tired, (Q) she stayed up late (R) for the morning interview (S) to finish her presentation.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) Although she was tired, (Q) she stayed up late (R) for the morning interview (S) to finish her presentation.",
+      "optionsEn": [
+        "QPSR",
+        "PQSR",
+        "SPQR",
+        "PRQS"
+      ],
+      "optionsHi": [
+        "QPSR",
+        "PQSR",
+        "SPQR",
+        "PRQS"
+      ],
+      "correctIndex": 1,
+      "trick": "P (Although clause) -> Q (main clause) -> S (purpose: to finish...) -> R (for the morning interview)!"
+    },
+    {
+      "id": "q_engvn_068",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) Climate change poses (Q) to global food security (R) a serious threat (S) and coastal livelihoods.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) Climate change poses (Q) to global food security (R) a serious threat (S) and coastal livelihoods.",
+      "optionsEn": [
+        "PSQR",
+        "RPQS",
+        "PRQS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "PSQR",
+        "RPQS",
+        "PRQS",
+        "PQRS"
+      ],
+      "correctIndex": 2,
+      "trick": "Collocation lock: 'poses a serious threat (P->R) to X and Y (Q->S)'!"
+    },
+    {
+      "id": "q_engvn_069",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange 4 sentences: (A) As a result, its streets were flooded within an hour. (B) Last evening, heavy monsoon rain hit the city. (C) Traffic came to a complete standstill across major roads. (D) Commuters had to wait late into the night to reach home.",
+      "questionHi": "4 वाक्यों को सही क्रम में लगाएँ: (A) As a result, its streets were flooded... (B) Last evening, heavy monsoon rain hit the city. (C) Traffic came to a standstill... (D) Commuters had to wait...",
+      "optionsEn": [
+        "BCAD",
+        "CABD",
+        "BACD",
+        "ABCD"
+      ],
+      "optionsHi": [
+        "BCAD",
+        "CABD",
+        "BACD",
+        "ABCD"
+      ],
+      "correctIndex": 2,
+      "trick": "Cause-Effect Chain: B (intro: heavy rain) -> A ('As a result, its streets' refers to 'the city') -> C (traffic) -> D (commuters)!"
+    },
+    {
+      "id": "q_engvn_070",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange 4 sentences: (A) However, he never gave up on his dream. (B) Thomas Edison failed thousands of times before inventing the bulb. (C) Today, his perseverance inspires millions worldwide. (D) Each failure taught him one more way that did not work.",
+      "questionHi": "4 वाक्यों को सही क्रम में लगाएँ: (A) However, he never gave up... (B) Thomas Edison failed... (C) Today, his perseverance... (D) Each failure taught him...",
+      "optionsEn": [
+        "BDAC",
+        "ABCD",
+        "BACD",
+        "BADC"
+      ],
+      "optionsHi": [
+        "BDAC",
+        "ABCD",
+        "BACD",
+        "BADC"
+      ],
+      "correctIndex": 3,
+      "trick": "Noun before Pronoun Lock: B (Thomas Edison) -> A (he never gave up) -> D (Each failure) -> C (Today conclusion)!"
+    },
+    {
+      "id": "q_engvn_071",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) the Reserve Bank of India (Q) regulates inflation and liquidity (R) through its monetary policy (S) as the central bank.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) the Reserve Bank of India (Q) regulates inflation and liquidity (R) through its monetary policy (S) as the central bank.",
+      "optionsEn": [
+        "PSQR",
+        "SPQR",
+        "PRQS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "PSQR",
+        "SPQR",
+        "PRQS",
+        "PQRS"
+      ],
+      "correctIndex": 0,
+      "trick": "P (RBI) + S (appositive: as the central bank) + Q (regulates...) + R (through its monetary policy)!"
+    },
+    {
+      "id": "q_engvn_072",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) No sooner had the bell rung (Q) out of the classroom (R) than the students rushed (S) happily.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) No sooner had the bell rung (Q) out of the classroom (R) than the students rushed (S) happily.",
+      "optionsEn": [
+        "PRQS",
+        "RPQS",
+        "PQRS",
+        "PSQR"
+      ],
+      "optionsHi": [
+        "PRQS",
+        "RPQS",
+        "PQRS",
+        "PSQR"
+      ],
+      "correctIndex": 0,
+      "trick": "Mandatory Pair: 'No sooner' (P) ALWAYS pairs with 'than' (R) -> P-R-Q-S!"
+    },
+    {
+      "id": "q_engvn_073",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) reading newspapers daily (Q) improves both vocabulary (R) and general awareness (S) for competitive exams.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) reading newspapers daily (Q) improves both vocabulary (R) and general awareness (S) for competitive exams.",
+      "optionsEn": [
+        "SPQR",
+        "QPRS",
+        "PQRS",
+        "PRQS"
+      ],
+      "optionsHi": [
+        "SPQR",
+        "QPRS",
+        "PQRS",
+        "PRQS"
+      ],
+      "correctIndex": 2,
+      "trick": "Already in natural SVO order: P (Subject) -> Q (verb + both X) -> R (and Y) -> S!"
+    },
+    {
+      "id": "q_engvn_074",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange 4 sentences: (A) These wetlands also filter polluted water naturally. (B) Wetlands are often called the 'kidneys of the Earth'. (C) Therefore, conserving them is vital for human survival. (D) They absorb excess rainwater and prevent severe floods.",
+      "questionHi": "4 वाक्यों को सही क्रम में लगाएँ: (A) These wetlands also filter... (B) Wetlands are often called... (C) Therefore, conserving them... (D) They absorb excess rainwater...",
+      "optionsEn": [
+        "DBAC",
+        "ABCD",
+        "BDAC",
+        "BADC"
+      ],
+      "optionsHi": [
+        "DBAC",
+        "ABCD",
+        "BDAC",
+        "BADC"
+      ],
+      "correctIndex": 2,
+      "trick": "B (definition intro) -> D (first function) -> A ('also' second function) -> C ('Therefore' conclusion)!"
+    },
+    {
+      "id": "q_engvn_075",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) despite facing severe injuries (Q) the Indian athlete won (R) at the international championship (S) a historic gold medal.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) despite facing severe injuries (Q) the Indian athlete won (R) at the international championship (S) a historic gold medal.",
+      "optionsEn": [
+        "QPRS",
+        "PRSQ",
+        "SQPR",
+        "PQSR"
+      ],
+      "optionsHi": [
+        "QPRS",
+        "PRSQ",
+        "SQPR",
+        "PQSR"
+      ],
+      "correctIndex": 3,
+      "trick": "P (Despite clause) -> Q (Subject+Verb: won) -> S (Object: a historic gold medal) -> R (Venue)!"
+    },
+    {
+      "id": "q_engvn_076",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) Hardly had we stepped (Q) it began to pour (R) out of the house (S) when suddenly.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) Hardly had we stepped (Q) it began to pour (R) out of the house (S) when suddenly.",
+      "optionsEn": [
+        "RPSQ",
+        "PSRQ",
+        "PRSQ",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "RPSQ",
+        "PSRQ",
+        "PRSQ",
+        "PQRS"
+      ],
+      "correctIndex": 2,
+      "trick": "Mandatory Pair: 'Hardly/Scarcely' pairs with 'when' -> P-R (stepped out of the house) + S-Q (when suddenly it began to pour)!"
+    },
+    {
+      "id": "q_engvn_077",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange 4 sentences: (A) This shift has created millions of new tech jobs. (B) Artificial Intelligence is transforming modern industries rapidly. (C) However, workers must continuously upskill to stay relevant. (D) Tasks that once took days now take mere seconds.",
+      "questionHi": "4 वाक्यों को सही क्रम में लगाएँ: (A) This shift has created... (B) Artificial Intelligence is transforming... (C) However, workers must... (D) Tasks that once took days...",
+      "optionsEn": [
+        "ABCD",
+        "BADC",
+        "BCDA",
+        "BDAC"
+      ],
+      "optionsHi": [
+        "ABCD",
+        "BADC",
+        "BCDA",
+        "BDAC"
+      ],
+      "correctIndex": 3,
+      "trick": "B (AI intro) -> D (elaborates transformation) -> A ('This shift' positive impact) -> C ('However' contrast/advice)!"
+    },
+    {
+      "id": "q_engvn_078",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) the committee recommended (Q) stricter cybersecurity norms (R) after a thorough audit (S) for all digital banks.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) the committee recommended (Q) stricter cybersecurity norms (R) after a thorough audit (S) for all digital banks.",
+      "optionsEn": [
+        "PRQS",
+        "RPQS",
+        "PQRS",
+        "PSQR"
+      ],
+      "optionsHi": [
+        "PRQS",
+        "RPQS",
+        "PQRS",
+        "PSQR"
+      ],
+      "correctIndex": 1,
+      "trick": "R (After a thorough audit,) + P (the committee recommended) + Q (stricter cybersecurity norms) + S (for all digital banks)!"
+    },
+    {
+      "id": "q_engvn_079",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange PQRS: (P) neither the manager (Q) was present at (R) nor the assistants (S) the emergency meeting.",
+      "questionHi": "PQRS को सही क्रम में लगाएँ: (P) neither the manager (Q) was present at (R) nor the assistants (S) the emergency meeting.",
+      "optionsEn": [
+        "PRQS",
+        "PQSR",
+        "PQRS",
+        "RPQS"
+      ],
+      "optionsHi": [
+        "PRQS",
+        "PQSR",
+        "PQRS",
+        "RPQS"
+      ],
+      "correctIndex": 0,
+      "trick": "Correlative pair 'neither...nor' (P->R) + Verb (Q) + Object (S)!"
+    },
+    {
+      "id": "q_engvn_080",
+      "ruleId": 0,
+      "topic": "Para-Jumbles (PQRS)",
+      "questionEn": "Rearrange 4 sentences: (A) Finally, review your mistakes in a dedicated error notebook. (B) First, understand the exact syllabus and previous year papers. (C) Next, build strong conceptual basics before chasing shortcuts. (D) Cracking any government exam requires a disciplined strategy.",
+      "questionHi": "4 वाक्यों को सही क्रम में लगाएँ: (A) Finally, review... (B) First, understand... (C) Next, build... (D) Cracking any government exam...",
+      "optionsEn": [
+        "DBCA",
+        "BCAD",
+        "DCBA",
+        "BDCA"
+      ],
+      "optionsHi": [
+        "DBCA",
+        "BCAD",
+        "DCBA",
+        "BDCA"
+      ],
+      "correctIndex": 0,
+      "trick": "Sequence markers: D (Topic intro) -> B (First) -> C (Next) -> A (Finally)!"
+    },
+    {
+      "id": "q_engvn_081",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The government has launched a new scheme to ___ rural infrastructure across the country.",
+      "questionHi": "रिक्त स्थान भरें: The government has launched a new scheme to ___ rural infrastructure across the country.",
+      "optionsEn": [
+        "neglect",
+        "abolish",
+        "deteriorate",
+        "bolster"
+      ],
+      "optionsHi": [
+        "neglect",
+        "abolish",
+        "deteriorate",
+        "bolster (मजबूत करना)"
+      ],
+      "correctIndex": 3,
+      "trick": "Positive context (new scheme for infrastructure) -> 'bolster' (strengthen/support)!"
+    },
+    {
+      "id": "q_engvn_082",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "Despite repeated warnings, the driver remained ___ to the traffic signals.",
+      "questionHi": "रिक्त स्थान भरें: Despite repeated warnings, the driver remained ___ to the traffic signals.",
+      "optionsEn": [
+        "obedient",
+        "oblivious",
+        "attentive",
+        "vigilant"
+      ],
+      "optionsHi": [
+        "obedient",
+        "oblivious (अनजान/लापरवाह)",
+        "attentive",
+        "vigilant"
+      ],
+      "correctIndex": 1,
+      "trick": "'Despite' signals contrast + preposition 'to' -> 'oblivious to' (unaware/heedless of)!"
+    },
+    {
+      "id": "q_engvn_083",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The scientist's ___ research led to a breakthrough vaccine against the deadly virus.",
+      "questionHi": "रिक्त स्थान भरें: The scientist's ___ research led to a breakthrough vaccine against the deadly virus.",
+      "optionsEn": [
+        "haphazard",
+        "trivial",
+        "meticulous",
+        "careless"
+      ],
+      "optionsHi": [
+        "haphazard",
+        "trivial",
+        "meticulous (अति सूक्ष्म/सावधानीपूर्वक)",
+        "careless"
+      ],
+      "correctIndex": 2,
+      "trick": "Breakthrough requires careful, thorough research -> 'meticulous'!"
+    },
+    {
+      "id": "q_engvn_084",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "She decided to ___ from voting on the resolution due to a conflict of interest.",
+      "questionHi": "रिक्त स्थान भरें: She decided to ___ from voting on the resolution due to a conflict of interest.",
+      "optionsEn": [
+        "participate",
+        "abstain",
+        "persist",
+        "insist"
+      ],
+      "optionsHi": [
+        "participate",
+        "abstain (परहेज करना/मतदान से दूर रहना)",
+        "persist",
+        "insist"
+      ],
+      "correctIndex": 1,
+      "trick": "Fixed collocation: 'abstain FROM voting'!"
+    },
+    {
+      "id": "q_engvn_085",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The judge reprimanded the witness for giving a ___ statement that misled the court.",
+      "questionHi": "रिक्त स्थान भरें: The judge reprimanded the witness for giving a ___ statement that misled the court.",
+      "optionsEn": [
+        "genuine",
+        "verified",
+        "fabricated",
+        "candid"
+      ],
+      "optionsHi": [
+        "genuine",
+        "verified",
+        "fabricated (मनगढ़ंत/झूठा)",
+        "candid"
+      ],
+      "correctIndex": 2,
+      "trick": "Misled the court -> 'fabricated' (invented/false)!"
+    },
+    {
+      "id": "q_engvn_086",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The sudden surge in crude oil prices has ___ inflationary pressures globally.",
+      "questionHi": "रिक्त स्थान भरें: The sudden surge in crude oil prices has ___ inflationary pressures globally.",
+      "optionsEn": [
+        "pacified",
+        "mitigated",
+        "exacerbated",
+        "alleviated"
+      ],
+      "optionsHi": [
+        "pacified",
+        "mitigated",
+        "exacerbated (और बिगाड़ना/बढ़ाना)",
+        "alleviated"
+      ],
+      "correctIndex": 2,
+      "trick": "High oil prices worsen inflation -> 'exacerbated' (made worse)!"
+    },
+    {
+      "id": "q_engvn_087",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "To succeed in banking exams, one must ___ a habit of reading editorials daily.",
+      "questionHi": "रिक्त स्थान भरें: To succeed in banking exams, one must ___ a habit of reading editorials daily.",
+      "optionsEn": [
+        "shun",
+        "cultivate",
+        "abandon",
+        "eradicate"
+      ],
+      "optionsHi": [
+        "shun",
+        "cultivate (विकसित करना)",
+        "abandon",
+        "eradicate"
+      ],
+      "correctIndex": 1,
+      "trick": "Standard collocation: 'cultivate a habit'!"
+    },
+    {
+      "id": "q_engvn_088",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The peace treaty helped to ___ the long-standing border dispute between the two neighbours.",
+      "questionHi": "रिक्त स्थान भरें: The peace treaty helped to ___ the long-standing border dispute between the two neighbours.",
+      "optionsEn": [
+        "provoke",
+        "resolve",
+        "aggravate",
+        "ignite"
+      ],
+      "optionsHi": [
+        "provoke",
+        "resolve (सुलझाना)",
+        "aggravate",
+        "ignite"
+      ],
+      "correctIndex": 1,
+      "trick": "Peace treaty settles/solves a dispute -> 'resolve'!"
+    },
+    {
+      "id": "q_engvn_089",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "His ___ attitude during the crisis earned him the respect of the entire team.",
+      "questionHi": "रिक्त स्थान भरें: His ___ attitude during the crisis earned him the respect of the entire team.",
+      "optionsEn": [
+        "erratic",
+        "reckless",
+        "pragmatic",
+        "frivolous"
+      ],
+      "optionsHi": [
+        "erratic",
+        "reckless",
+        "pragmatic (व्यावहारिक)",
+        "frivolous"
+      ],
+      "correctIndex": 2,
+      "trick": "Positive trait earning respect in a crisis -> 'pragmatic' (practical & realistic)!"
+    },
+    {
+      "id": "q_engvn_090",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The company had to ___ its expansion plans owing to a severe shortage of funds.",
+      "questionHi": "रिक्त स्थान भरें: The company had to ___ its expansion plans owing to a severe shortage of funds.",
+      "optionsEn": [
+        "amplify",
+        "curtail",
+        "expand",
+        "accelerate"
+      ],
+      "optionsHi": [
+        "amplify",
+        "curtail (कटौती/सीमित करना)",
+        "expand",
+        "accelerate"
+      ],
+      "correctIndex": 1,
+      "trick": "Shortage of funds forces cutting back -> 'curtail'!"
+    },
+    {
+      "id": "q_engvn_091",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The witness gave a ___ account of the accident, leaving no room for doubt.",
+      "questionHi": "रिक्त स्थान भरें: The witness gave a ___ account of the accident, leaving no room for doubt.",
+      "optionsEn": [
+        "ambiguous",
+        "lucid",
+        "obscure",
+        "vague"
+      ],
+      "optionsHi": [
+        "ambiguous",
+        "lucid (स्पष्ट/साफ)",
+        "obscure",
+        "vague"
+      ],
+      "correctIndex": 1,
+      "trick": "'No room for doubt' -> 'lucid' (clear and easy to understand)!"
+    },
+    {
+      "id": "q_engvn_092",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "Excessive use of chemical fertilizers can ___ soil fertility over time.",
+      "questionHi": "रिक्त स्थान भरें: Excessive use of chemical fertilizers can ___ soil fertility over time.",
+      "optionsEn": [
+        "replenish",
+        "enrich",
+        "deplete",
+        "restore"
+      ],
+      "optionsHi": [
+        "replenish",
+        "enrich",
+        "deplete (कम/समाप्त करना)",
+        "restore"
+      ],
+      "correctIndex": 2,
+      "trick": "Negative ecological effect -> 'deplete' (exhaust/reduce)!"
+    },
+    {
+      "id": "q_engvn_093",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The minister assured the citizens that strict action would be taken against the ___.",
+      "questionHi": "रिक्त स्थान भरें: The minister assured the citizens that strict action would be taken against the ___.",
+      "optionsEn": [
+        "saviours",
+        "victims",
+        "beneficiaries",
+        "culprits"
+      ],
+      "optionsHi": [
+        "saviours",
+        "victims",
+        "beneficiaries",
+        "culprits (दोषी/अपराधी)"
+      ],
+      "correctIndex": 3,
+      "trick": "Strict action is taken against 'culprits' (guilty persons)!"
+    },
+    {
+      "id": "q_engvn_094",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The startup's innovative product quickly gained ___ in both domestic and foreign markets.",
+      "questionHi": "रिक्त स्थान भरें: The startup's innovative product quickly gained ___ in both domestic and foreign markets.",
+      "optionsEn": [
+        "resistance",
+        "traction",
+        "apathy",
+        "stagnation"
+      ],
+      "optionsHi": [
+        "resistance",
+        "traction (लोकप्रियता/पकड़)",
+        "apathy",
+        "stagnation"
+      ],
+      "correctIndex": 1,
+      "trick": "Business/Bank Cloze idiom: 'gain traction' (gain momentum/popularity)!"
+    },
+    {
+      "id": "q_engvn_095",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "No country can afford to be ___ about cybersecurity in an increasingly connected world.",
+      "questionHi": "रिक्त स्थान भरें: No country can afford to be ___ about cybersecurity in an increasingly connected world.",
+      "optionsEn": [
+        "proactive",
+        "complacent",
+        "alert",
+        "cautious"
+      ],
+      "optionsHi": [
+        "proactive",
+        "complacent (आत्मसंतुष्ट/लापरवाह)",
+        "alert",
+        "cautious"
+      ],
+      "correctIndex": 1,
+      "trick": "'Cannot afford to be complacent' (self-satisfied/unaware of danger)!"
+    },
+    {
+      "id": "q_engvn_096",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The newly discovered manuscript sheds ___ on the trade practices of ancient India.",
+      "questionHi": "रिक्त स्थान भरें: The newly discovered manuscript sheds ___ on the trade practices of ancient India.",
+      "optionsEn": [
+        "weight",
+        "darkness",
+        "shadow",
+        "light"
+      ],
+      "optionsHi": [
+        "weight",
+        "darkness",
+        "shadow",
+        "light (प्रकाश डालना)"
+      ],
+      "correctIndex": 3,
+      "trick": "Fixed idiom: 'shed light on' (clarify/explain)!"
+    },
+    {
+      "id": "q_engvn_097",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "Because the evidence was purely ___, the jury could not convict the suspect.",
+      "questionHi": "रिक्त स्थान भरें: Because the evidence was purely ___, the jury could not convict the suspect.",
+      "optionsEn": [
+        "irrefutable",
+        "undeniable",
+        "conclusive",
+        "circumstantial"
+      ],
+      "optionsHi": [
+        "irrefutable",
+        "undeniable",
+        "conclusive",
+        "circumstantial (परिस्थितिजन्य)"
+      ],
+      "correctIndex": 3,
+      "trick": "Indirect/insufficient proof -> 'circumstantial evidence'!"
+    },
+    {
+      "id": "q_engvn_098",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The central bank intervened to ___ excessive volatility in the foreign exchange market.",
+      "questionHi": "रिक्त स्थान भरें: The central bank intervened to ___ excessive volatility in the foreign exchange market.",
+      "optionsEn": [
+        "escalate",
+        "fuel",
+        "curb",
+        "encourage"
+      ],
+      "optionsHi": [
+        "escalate",
+        "fuel",
+        "curb (अंकुश लगाना/रोकना)",
+        "encourage"
+      ],
+      "correctIndex": 2,
+      "trick": "RBI/Central Bank collocation: 'curb volatility / curb inflation'!"
+    },
+    {
+      "id": "q_engvn_099",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "Her ___ nature makes her popular among colleagues, as she gets along with everyone.",
+      "questionHi": "रिक्त स्थान भरें: Her ___ nature makes her popular among colleagues, as she gets along with everyone.",
+      "optionsEn": [
+        "irritable",
+        "aloof",
+        "hostile",
+        "affable"
+      ],
+      "optionsHi": [
+        "irritable",
+        "aloof",
+        "hostile",
+        "affable (मिलनसार)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Gets along with everyone' -> 'affable' (friendly & easy to talk to)!"
+    },
+    {
+      "id": "q_engvn_100",
+      "ruleId": 0,
+      "topic": "Cloze & Fillers",
+      "questionEn": "The committee's final report was ___ in recommending immediate reforms in the education sector.",
+      "questionHi": "रिक्त स्थान भरें: The committee's final report was ___ in recommending immediate reforms in the education sector.",
+      "optionsEn": [
+        "unanimous",
+        "hesitant",
+        "divided",
+        "reluctant"
+      ],
+      "optionsHi": [
+        "unanimous (सर्वसम्मत)",
+        "hesitant",
+        "divided",
+        "reluctant"
+      ],
+      "correctIndex": 0,
+      "trick": "All members agreeing together -> 'unanimous'!"
+    }
+  ]
+}

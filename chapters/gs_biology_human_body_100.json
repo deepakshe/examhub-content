@@ -1,0 +1,2109 @@
+{
+  "id": "gs_biology_human_body_100",
+  "section": "gs",
+  "subject": "Biology (GS Science)",
+  "title": "Complete Biology: Cell, Genetics, Human Body, Vitamins, Diseases & Botany (100 PYQs)",
+  "subtitle": "Railway, SSC CGL/CHSL & State PCS High-Yield Biology Bank • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_bio_001",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Who discovered the living cell for the first time in 1674 using an improved microscope?",
+      "questionHi": "1674 में उन्नत सूक्ष्मदर्शी से पहली बार जीवित कोशिका (living cell) की खोज किसने की थी?",
+      "optionsEn": [
+        "Robert Hooke",
+        "Robert Brown",
+        "Schleiden",
+        "Antonie van Leeuwenhoek"
+      ],
+      "optionsHi": [
+        "रॉबर्ट हुक",
+        "रॉबर्ट ब्राउन",
+        "श्लीडेन",
+        "एंटोनी वैन लीउवेनहोक"
+      ],
+      "correctIndex": 3,
+      "trick": "Dead cork cell = Robert Hooke (1665); First LIVING cell = Leeuwenhoek (1674); Nucleus = Robert Brown (1831)!"
+    },
+    {
+      "id": "q_bio_002",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Which cell organelle is called the 'Powerhouse of the Cell' because it synthesizes ATP?",
+      "questionHi": "किस कोशिकांग को ATP संश्लेषण के कारण 'कोशिका का पावरहाउस' कहा जाता है?",
+      "optionsEn": [
+        "Golgi Body",
+        "Ribosome",
+        "Lysosome",
+        "Mitochondria"
+      ],
+      "optionsHi": [
+        "गॉल्जी बॉडी",
+        "राइबोसोम",
+        "लाइसोसोम",
+        "माइटोकॉन्ड्रिया (Mitochondria)"
+      ],
+      "correctIndex": 3,
+      "trick": "Mitochondria = Powerhouse (produces ATP); has its OWN circular DNA!"
+    },
+    {
+      "id": "q_bio_003",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Which cell organelle is known as the 'Suicidal Bag of the Cell' due to its digestive enzymes?",
+      "questionHi": "पाचक एंजाइमों के कारण किस कोशिकांग को 'कोशिका की आत्मघाती थैली' कहा जाता है?",
+      "optionsEn": [
+        "Lysosome",
+        "Ribosome",
+        "Centrosome",
+        "Vacuole"
+      ],
+      "optionsHi": [
+        "लाइसोसोम (Lysosome)",
+        "राइबोसोम",
+        "सेंट्रोसोम",
+        "रिक्तिका"
+      ],
+      "correctIndex": 0,
+      "trick": "Lysosome = Suicidal Bag; Ribosome = Protein Factory; Chloroplast = Kitchen of the Plant Cell!"
+    },
+    {
+      "id": "q_bio_004",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Which cell organelle is known as the 'Protein Factory of the Cell'?",
+      "questionHi": "किस कोशिकांग को 'कोशिका की प्रोटीन फैक्ट्री' कहा जाता है?",
+      "optionsEn": [
+        "Lysosome",
+        "Ribosome",
+        "Peroxisome",
+        "Mitochondria"
+      ],
+      "optionsHi": [
+        "लाइसोसोम",
+        "राइबोसोम (Ribosome)",
+        "पेरॉक्सिसोम",
+        "माइटोकॉन्ड्रिया"
+      ],
+      "correctIndex": 1,
+      "trick": "Ribosomes (discovered by George Palade) synthesize proteins — they have NO membrane!"
+    },
+    {
+      "id": "q_bio_005",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Which two organelles in a eukaryotic plant cell possess their OWN DNA besides the nucleus?",
+      "questionHi": "केंद्रक के अलावा यूकैरियोटिक पादप कोशिका के किन दो कोशिकांगों में उनका स्वयं का DNA होता है?",
+      "optionsEn": [
+        "Golgi & ER",
+        "Ribosome & Lysosome",
+        "Mitochondria & Chloroplast (Plastids)",
+        "Vacuole & Centrosome"
+      ],
+      "optionsHi": [
+        "गॉल्जी और ईआर",
+        "राइबोसोम और लाइसोसोम",
+        "माइटोकॉन्ड्रिया और क्लोरोप्लास्ट (प्लास्टिड)",
+        "रिक्तिका और सेंट्रोसोम"
+      ],
+      "correctIndex": 2,
+      "trick": "Semi-autonomous organelles with own DNA & 70S ribosomes: Mitochondria & Chloroplasts!"
+    },
+    {
+      "id": "q_bio_006",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "What is the primary chemical constituent of a plant cell wall?",
+      "questionHi": "पादप कोशिका भित्ति (plant cell wall) का मुख्य रासायनिक घटक क्या होता है?",
+      "optionsEn": [
+        "Cellulose",
+        "Peptidoglycan",
+        "Keratin",
+        "Chitin"
+      ],
+      "optionsHi": [
+        "सेल्यूलोज (Cellulose)",
+        "पेप्टिडोग्लाइकन",
+        "केराटिन",
+        "काइटिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Plant cell wall = Cellulose; Fungi cell wall = Chitin; Bacteria cell wall = Peptidoglycan!"
+    },
+    {
+      "id": "q_bio_007",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Which organelle acts as the 'Post Office / Traffic Police' of the cell by packaging and dispatching proteins?",
+      "questionHi": "प्रोटीन की पैकेजिंग और वितरण के कारण कौन सा कोशिकांग कोशिका का 'पोस्ट ऑफिस / ट्रैफिक पुलिस' कहलाता है?",
+      "optionsEn": [
+        "Lysosome",
+        "Golgi Apparatus",
+        "Ribosome",
+        "Nucleolus"
+      ],
+      "optionsHi": [
+        "लाइसोसोम",
+        "गॉल्जी उपकरण (Golgi Apparatus)",
+        "राइबोसोम",
+        "न्यूक्लियोलस"
+      ],
+      "correctIndex": 1,
+      "trick": "Golgi Body (discovered by Camillo Golgi) packages & transports biomolecules!"
+    },
+    {
+      "id": "q_bio_008",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Which is the LONGEST cell in the human body?",
+      "questionHi": "मानव शरीर की सबसे लंबी कोशिका कौन सी है?",
+      "optionsEn": [
+        "Ovum",
+        "Neuron (Nerve Cell)",
+        "Liver cell",
+        "RBC"
+      ],
+      "optionsHi": [
+        "अंडाणु",
+        "न्यूरॉन (तंत्रिका कोशिका)",
+        "यकृत कोशिका",
+        "आरबीसी"
+      ],
+      "correctIndex": 1,
+      "trick": "Longest human cell = Neuron; Largest human cell = Ovum; Smallest human cell = Sperm!"
+    },
+    {
+      "id": "q_bio_009",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "How many pairs of chromosomes are present in a normal human somatic cell?",
+      "questionHi": "एक सामान्य मानव कायिक कोशिका में गुणसूत्रों (chromosomes) के कितने जोड़े होते हैं?",
+      "optionsEn": [
+        "46 pairs",
+        "23 pairs (46 total)",
+        "24 pairs",
+        "22 pairs"
+      ],
+      "optionsHi": [
+        "46 जोड़े",
+        "23 जोड़े (कुल 46)",
+        "24 जोड़े",
+        "22 जोड़े"
+      ],
+      "correctIndex": 1,
+      "trick": "22 pairs Autosomes + 1 pair Sex Chromosomes (XX female, XY male) = 23 pairs (46)!"
+    },
+    {
+      "id": "q_bio_010",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "Who proposed the Double-Helix structure of DNA in 1953 (Nobel Prize 1962)?",
+      "questionHi": "1953 में DNA की डबल-हेलिक्स संरचना किसने प्रस्तावित की थी (नोबेल पुरस्कार 1962)?",
+      "optionsEn": [
+        "James Watson and Francis Crick",
+        "Charles Darwin",
+        "Hargobind Khorana",
+        "Gregor Mendel"
+      ],
+      "optionsHi": [
+        "जेम्स वॉटसन और फ्रांसिस क्रिक",
+        "चार्ल्स डार्विन",
+        "हरगोबिंद खुराना",
+        "ग्रेगर मेंडल"
+      ],
+      "correctIndex": 0,
+      "trick": "Watson & Crick (with Rosalind Franklin's X-ray data)!"
+    },
+    {
+      "id": "q_bio_011",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "Which nitrogenous base is present in RNA instead of Thymine (which is in DNA)?",
+      "questionHi": "DNA के थायमीन के स्थान पर RNA में कौन सा नाइट्रोजनी क्षार (base) पाया जाता है?",
+      "optionsEn": [
+        "Cytosine",
+        "Adenine",
+        "Guanine",
+        "Uracil"
+      ],
+      "optionsHi": [
+        "साइटोसिन",
+        "एडेनिन",
+        "गुआनिन",
+        "यूरेसिल (Uracil)"
+      ],
+      "correctIndex": 3,
+      "trick": "DNA bases = A, T, G, C; RNA bases = A, U (Uracil), G, C!"
+    },
+    {
+      "id": "q_bio_012",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "Who is known as the 'Father of Genetics' for his experiments on garden pea plants (Pisum sativum)?",
+      "questionHi": "मटर के पौधों पर प्रयोगों के लिए 'आनुवंशिकी का जनक' (Father of Genetics) किसे कहा जाता है?",
+      "optionsEn": [
+        "Hugo de Vries",
+        "Lamarck",
+        "Charles Darwin",
+        "Gregor Johann Mendel"
+      ],
+      "optionsHi": [
+        "ह्यूगो डी व्रीज़",
+        "लैमार्क",
+        "चार्ल्स डार्विन",
+        "ग्रेगर जोहान मेंडल"
+      ],
+      "correctIndex": 3,
+      "trick": "Gregor Mendel studied 7 contrasting traits of pea plants!"
+    },
+    {
+      "id": "q_bio_013",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "Down Syndrome (Trisomy 21) is caused by an extra copy of which chromosome?",
+      "questionHi": "डाउन सिंड्रोम (ट्राइसोमी 21) किस गुणसूत्र की एक अतिरिक्त प्रति के कारण होता है?",
+      "optionsEn": [
+        "Chromosome 21",
+        "Chromosome 18",
+        "Y Chromosome",
+        "X Chromosome"
+      ],
+      "optionsHi": [
+        "गुणसूत्र 21",
+        "गुणसूत्र 18",
+        "Y गुणसूत्र",
+        "X गुणसूत्र"
+      ],
+      "correctIndex": 0,
+      "trick": "Trisomy 21 = 47 chromosomes -> Down Syndrome!"
+    },
+    {
+      "id": "q_bio_014",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "Which type of cell division occurs in reproductive cells (gametes) and reduces chromosome number by HALF?",
+      "questionHi": "प्रजनन कोशिकाओं (युग्मकों) में किस प्रकार का कोशिका विभाजन होता है जो गुणसूत्रों की संख्या आधी कर देता है?",
+      "optionsEn": [
+        "Binary fission",
+        "Meiosis",
+        "Mitosis",
+        "Budding"
+      ],
+      "optionsHi": [
+        "द्विविखंडन",
+        "अर्धसूत्री विभाजन (Meiosis)",
+        "समसूत्री विभाजन",
+        "मुकुलन"
+      ],
+      "correctIndex": 1,
+      "trick": "Mitosis = Growth/repair (2 identical diploid cells); Meiosis = Gametes (4 haploid cells)!"
+    },
+    {
+      "id": "q_bio_015",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "Which is the smallest known living cell (capable of surviving without a cell wall)?",
+      "questionHi": "सबसे छोटी ज्ञात जीवित कोशिका (जो बिना कोशिका भित्ति के जीवित रह सकती है) कौन सी है?",
+      "optionsEn": [
+        "Mycoplasma (PPLO)",
+        "Amoeba",
+        "Ostrich egg",
+        "E. coli"
+      ],
+      "optionsHi": [
+        "माइकोप्लाज्मा (Mycoplasma / PPLO)",
+        "अमीबा",
+        "शुतुरमुर्ग का अंडा",
+        "ई. कोलाई"
+      ],
+      "correctIndex": 0,
+      "trick": "Smallest cell = Mycoplasma; Largest single cell in nature = Ostrich egg!"
+    },
+    {
+      "id": "q_bio_016",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "Who was awarded the 1968 Nobel Prize in Medicine for deciphering the Genetic Code?",
+      "questionHi": "आनुवंशिक कोड (Genetic Code) को समझने के लिए 1968 का चिकित्सा नोबेल पुरस्कार किसे मिला था?",
+      "optionsEn": [
+        "Har Gobind Khorana",
+        "Venkatraman Ramakrishnan",
+        "C. V. Raman",
+        "Subrahmanyan Chandrasekhar"
+      ],
+      "optionsHi": [
+        "हर गोबिंद खुराना",
+        "वेंकटरमण रामकृष्णन",
+        "सी. वी. रमन",
+        "सुब्रह्मण्यम चंद्रशेखर"
+      ],
+      "correctIndex": 0,
+      "trick": "Dr. Har Gobind Khorana (also synthesized first artificial gene)!"
+    },
+    {
+      "id": "q_bio_017",
+      "ruleId": 0,
+      "topic": "Genetics",
+      "questionEn": "Hemophilia (Royal Disease) and Red-Green Color Blindness are examples of:",
+      "questionHi": "हीमोफीलिया (शाही रोग) और लाल-हरी वर्णांधता किस प्रकार के रोगों के उदाहरण हैं?",
+      "optionsEn": [
+        "Bacterial infections",
+        "X-linked Recessive Genetic Disorders",
+        "Fungal infections",
+        "Vitamin deficiencies"
+      ],
+      "optionsHi": [
+        "जीवाणु संक्रमण",
+        "X-लिंक्ड रिसेसिव आनुवंशिक विकार",
+        "कवक संक्रमण",
+        "विटामिन की कमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Women are usually carriers; men express X-linked recessive traits!"
+    },
+    {
+      "id": "q_bio_018",
+      "ruleId": 0,
+      "topic": "Cell Biology",
+      "questionEn": "What is the jelly-like fluid inside a cell (excluding the nucleus) where organelles float called?",
+      "questionHi": "कोशिका के अंदर (केंद्रक को छोड़कर) जेली जैसा तरल जिसमें कोशिकांग तैरते हैं, क्या कहलाता है?",
+      "optionsEn": [
+        "Nucleoplasm",
+        "Serum",
+        "Cytoplasm",
+        "Lymph"
+      ],
+      "optionsHi": [
+        "न्यूक्लियोप्लाज्म",
+        "सीरम",
+        "कोशिका द्रव्य (Cytoplasm)",
+        "लसीका"
+      ],
+      "correctIndex": 2,
+      "trick": "Protoplasm = Cytoplasm + Nucleus (coined by Purkinje)!"
+    },
+    {
+      "id": "q_bio_019",
+      "ruleId": 0,
+      "topic": "Human Blood",
+      "questionEn": "What is the normal pH value of human blood?",
+      "questionHi": "मानव रक्त का सामान्य pH मान कितना होता है?",
+      "optionsEn": [
+        "6.4",
+        "7.4 (slightly alkaline)",
+        "8.2",
+        "7.0"
+      ],
+      "optionsHi": [
+        "6.4",
+        "7.4 (हल्का क्षारीय)",
+        "8.2",
+        "7.0"
+      ],
+      "correctIndex": 1,
+      "trick": "Blood pH = 7.35–7.45 (avg 7.4)!"
+    },
+    {
+      "id": "q_bio_020",
+      "ruleId": 0,
+      "topic": "Human Blood",
+      "questionEn": "Which blood group is the Universal Donor and which is the Universal Recipient respectively?",
+      "questionHi": "कौन सा रक्त समूह सर्वदाता (Universal Donor) और कौन सा सर्वग्राही (Universal Recipient) है?",
+      "optionsEn": [
+        "O- and AB+",
+        "AB+ and O-",
+        "O+ and AB-",
+        "A+ and B+"
+      ],
+      "optionsHi": [
+        "O- और AB+",
+        "AB+ और O-",
+        "O+ और AB-",
+        "A+ और B+"
+      ],
+      "correctIndex": 0,
+      "trick": "O- has no A/B/Rh antigens (Universal Donor); AB+ has no antibodies (Universal Recipient)! (ABO discovered by Karl Landsteiner)."
+    },
+    {
+      "id": "q_bio_021",
+      "ruleId": 0,
+      "topic": "Human Blood",
+      "questionEn": "What is the average lifespan of human Red Blood Cells (RBCs / Erythrocytes)?",
+      "questionHi": "मानव लाल रक्त कोशिकाओं (RBC) का औसत जीवनकाल कितना होता है?",
+      "optionsEn": [
+        "60 days",
+        "120 days",
+        "180 days",
+        "30 days"
+      ],
+      "optionsHi": [
+        "60 दिन",
+        "120 दिन",
+        "180 दिन",
+        "30 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "RBC = 120 days (destroyed in Spleen -> 'Graveyard of RBCs'); Platelets = 7–10 days!"
+    },
+    {
+      "id": "q_bio_022",
+      "ruleId": 0,
+      "topic": "Human Blood",
+      "questionEn": "Which metal ion is present at the center of the Hemoglobin molecule?",
+      "questionHi": "हीमोग्लोबिन अणु के केंद्र में कौन सा धातु आयन मौजूद होता है?",
+      "optionsEn": [
+        "Iron (Fe²⁺)",
+        "Magnesium",
+        "Zinc",
+        "Copper"
+      ],
+      "optionsHi": [
+        "लोहा (Iron - Fe²⁺)",
+        "मैग्नीशियम",
+        "जिंक",
+        "तांबा"
+      ],
+      "correctIndex": 0,
+      "trick": "Hemoglobin = Iron (Fe); Chlorophyll = Magnesium (Mg); Vitamin B12 = Cobalt (Co)!"
+    },
+    {
+      "id": "q_bio_023",
+      "ruleId": 0,
+      "topic": "Human Blood",
+      "questionEn": "Which blood cells are responsible for blood clotting at the site of an injury?",
+      "questionHi": "चोट लगने पर रक्त का थक्का जमाने के लिए कौन सी रक्त कोशिकाएँ जिम्मेदार होती हैं?",
+      "optionsEn": [
+        "WBCs",
+        "Platelets (Thrombocytes)",
+        "Plasma only",
+        "RBCs"
+      ],
+      "optionsHi": [
+        "डब्ल्यूबीसी",
+        "प्लेटलेट्स (थ्रोम्बोसाइट्स)",
+        "केवल प्लाज्मा",
+        "आरबीसी"
+      ],
+      "correctIndex": 1,
+      "trick": "Platelets + Fibrinogen + Vitamin K + Calcium ions (Ca²⁺) work together to clot blood!"
+    },
+    {
+      "id": "q_bio_024",
+      "ruleId": 0,
+      "topic": "Human Blood",
+      "questionEn": "Which natural anticoagulant prevents blood from clotting inside normal blood vessels?",
+      "questionHi": "कौन सा प्राकृतिक थक्का-रोधी (anticoagulant) सामान्य रक्त वाहिकाओं के अंदर खून जमने से रोकता है?",
+      "optionsEn": [
+        "Fibrin",
+        "Thrombin",
+        "Insulin",
+        "Heparin"
+      ],
+      "optionsHi": [
+        "फाइब्रिन",
+        "थ्रोम्बिन",
+        "इंसुलिन",
+        "हेपरिन (Heparin)"
+      ],
+      "correctIndex": 3,
+      "trick": "Heparin (produced by liver/basophils) prevents internal clotting!"
+    },
+    {
+      "id": "q_bio_025",
+      "ruleId": 0,
+      "topic": "Human Heart",
+      "questionEn": "How many chambers does a normal human heart have?",
+      "questionHi": "एक सामान्य मानव हृदय में कितने कक्ष (chambers) होते हैं?",
+      "optionsEn": [
+        "4 (2 Atria + 2 Ventricles)",
+        "5",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "4 (2 अलिंद + 2 निलय)",
+        "5",
+        "3",
+        "2"
+      ],
+      "correctIndex": 0,
+      "trick": "Fish=2, Amphibians/Reptiles=3 (Crocodile=4!), Birds & Mammals=4!"
+    },
+    {
+      "id": "q_bio_026",
+      "ruleId": 0,
+      "topic": "Human Heart",
+      "questionEn": "What is the normal resting blood pressure of a healthy human adult (measured by Sphygmomanometer)?",
+      "questionHi": "एक स्वस्थ वयस्क मानव का सामान्य रक्तचाप (स्फिग्मोमैनोमीटर से मापा गया) कितना होता है?",
+      "optionsEn": [
+        "100/60 mmHg",
+        "140/90 mmHg",
+        "120/80 mmHg",
+        "110/70 mmHg"
+      ],
+      "optionsHi": [
+        "100/60 mmHg",
+        "140/90 mmHg",
+        "120/80 mmHg",
+        "110/70 mmHg"
+      ],
+      "correctIndex": 2,
+      "trick": "120 (Systolic) / 80 (Diastolic) mmHg!"
+    },
+    {
+      "id": "q_bio_027",
+      "ruleId": 0,
+      "topic": "Human Heart",
+      "questionEn": "Which blood vessel is the ONLY artery in the human body that carries deoxygenated (impure) blood?",
+      "questionHi": "मानव शरीर की एकमात्र धमनी (artery) कौन सी है जो अशुद्ध (डीऑक्सीजनेटेड) रक्त ले जाती है?",
+      "optionsEn": [
+        "Pulmonary Artery",
+        "Renal Artery",
+        "Coronary Artery",
+        "Aorta"
+      ],
+      "optionsHi": [
+        "फुफ्फुसीय धमनी (Pulmonary Artery)",
+        "रीनल धमनी",
+        "कोरोनरी धमनी",
+        "महाधमनी"
+      ],
+      "correctIndex": 0,
+      "trick": "Pulmonary Artery = Impure blood (Heart -> Lungs); Pulmonary Vein = Pure blood (Lungs -> Heart)!"
+    },
+    {
+      "id": "q_bio_028",
+      "ruleId": 0,
+      "topic": "Human Heart",
+      "questionEn": "Which part of the heart is called the 'Natural Pacemaker'?",
+      "questionHi": "हृदय के किस भाग को 'प्राकृतिक पेसमेकर' (Natural Pacemaker) कहा जाता है?",
+      "optionsEn": [
+        "Aorta",
+        "SA Node (Sinoatrial Node)",
+        "AV Node",
+        "Tricuspid Valve"
+      ],
+      "optionsHi": [
+        "महाधमनी",
+        "एसए नोड (SA Node)",
+        "एवी नोड",
+        "ट्राइकस्पिड वाल्व"
+      ],
+      "correctIndex": 1,
+      "trick": "SA Node in the right atrium initiates every heartbeat (~72 beats/min)!"
+    },
+    {
+      "id": "q_bio_029",
+      "ruleId": 0,
+      "topic": "Digestive System",
+      "questionEn": "Which enzyme present in human saliva begins the digestion of starch in the mouth?",
+      "questionHi": "मानव लार में मौजूद कौन सा एंजाइम मुंह में ही स्टार्च का पाचन शुरू कर देता है?",
+      "optionsEn": [
+        "Salivary Amylase (Ptyalin)",
+        "Trypsin",
+        "Lipase",
+        "Pepsin"
+      ],
+      "optionsHi": [
+        "लार एमाइलेज (टायलिन / Ptyalin)",
+        "ट्रिप्सिन",
+        "लाइपेज",
+        "पेप्सिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Mouth = Starch (Amylase); Stomach = Protein (Pepsin + HCl)!"
+    },
+    {
+      "id": "q_bio_030",
+      "ruleId": 0,
+      "topic": "Digestive System",
+      "questionEn": "Bile juice (which emulsifies fats) is produced by the ___ and stored in the ___.",
+      "questionHi": "पित्त रस (जो वसा का पायसीकरण करता है) ___ द्वारा बनाया जाता है और ___ में संग्रहित होता है।",
+      "optionsEn": [
+        "Kidney; Liver",
+        "Pancreas; Spleen",
+        "Stomach; Pancreas",
+        "Liver; Gall Bladder"
+      ],
+      "optionsHi": [
+        "किडनी; यकृत",
+        "अग्न्याशय; प्लीहा",
+        "आमाशय; अग्न्याशय",
+        "यकृत (Liver); पित्ताशय (Gall Bladder)"
+      ],
+      "correctIndex": 3,
+      "trick": "Classic Trap: Liver PRODUCES bile (no enzymes in bile!), Gall Bladder only STORES it!"
+    },
+    {
+      "id": "q_bio_031",
+      "ruleId": 0,
+      "topic": "Digestive System",
+      "questionEn": "Where does the COMPLETE digestion and maximum absorption of food take place in the human body?",
+      "questionHi": "मानव शरीर में भोजन का पूर्ण पाचन और अधिकतम अवशोषण कहाँ होता है?",
+      "optionsEn": [
+        "Stomach",
+        "Small Intestine (via Villi)",
+        "Esophagus",
+        "Large Intestine"
+      ],
+      "optionsHi": [
+        "आमाशय",
+        "छोटी आंत (Small Intestine - Villi द्वारा)",
+        "ग्रासनली",
+        "बड़ी आंत"
+      ],
+      "correctIndex": 1,
+      "trick": "Small intestine has finger-like projections called Villi for absorption; Large intestine absorbs water!"
+    },
+    {
+      "id": "q_bio_032",
+      "ruleId": 0,
+      "topic": "Digestive System",
+      "questionEn": "Which acid is secreted in the human stomach to kill bacteria and activate pepsin?",
+      "questionHi": "बैक्टीरिया को मारने और पेप्सिन को सक्रिय करने के लिए मानव पेट में कौन सा अम्ल स्रावित होता है?",
+      "optionsEn": [
+        "Nitric acid",
+        "Sulfuric acid",
+        "Acetic acid",
+        "Hydrochloric acid (HCl)"
+      ],
+      "optionsHi": [
+        "नाइट्रिक अम्ल",
+        "सल्फ्यूरिक अम्ल",
+        "एसिटिक अम्ल",
+        "हाइड्रोक्लोरिक अम्ल (HCl)"
+      ],
+      "correctIndex": 3,
+      "trick": "Stomach pH ≈ 1.5–2 due to HCl (mucus protects stomach lining)!"
+    },
+    {
+      "id": "q_bio_033",
+      "ruleId": 0,
+      "topic": "Excretory System",
+      "questionEn": "What is the basic structural and functional filtration unit of the human kidney?",
+      "questionHi": "मानव गुर्दे (किडनी) की मूल संरचनात्मक और कार्यात्मक निस्यंदन इकाई क्या है?",
+      "optionsEn": [
+        "Villi",
+        "Neuron",
+        "Nephron",
+        "Alveoli"
+      ],
+      "optionsHi": [
+        "विली",
+        "न्यूरॉन",
+        "नेफ्रॉन (Nephron)",
+        "एल्वियोली"
+      ],
+      "correctIndex": 2,
+      "trick": "Kidney = Nephron; Brain = Neuron; Lungs = Alveoli!"
+    },
+    {
+      "id": "q_bio_034",
+      "ruleId": 0,
+      "topic": "Nervous System",
+      "questionEn": "Which part of the human brain controls body balance, posture, and muscular coordination?",
+      "questionHi": "मानव मस्तिष्क का कौन सा भाग शरीर के संतुलन, मुद्रा और मांसपेशियों के समन्वय को नियंत्रित करता है?",
+      "optionsEn": [
+        "Hypothalamus",
+        "Medulla Oblongata",
+        "Cerebrum",
+        "Cerebellum"
+      ],
+      "optionsHi": [
+        "हाइपोथैलेमस",
+        "मेडुला ऑब्लोंगाटा",
+        "सेरेब्रम",
+        "सेरेबेलम (अनुमस्तिष्क)"
+      ],
+      "correctIndex": 3,
+      "trick": "Cerebrum = Thinking/Memory; Cerebellum = Balance (affected by alcohol!); Medulla = Breathing/Heartbeat; Hypothalamus = Hunger/Thirst/Temp!"
+    },
+    {
+      "id": "q_bio_035",
+      "ruleId": 0,
+      "topic": "Nervous System",
+      "questionEn": "Which part of the human brain regulates body temperature, hunger, thirst, and sleep?",
+      "questionHi": "मानव मस्तिष्क का कौन सा भाग शरीर के तापमान, भूख, प्यास और नींद को नियंत्रित करता है?",
+      "optionsEn": [
+        "Cerebellum",
+        "Pons",
+        "Spinal cord",
+        "Hypothalamus"
+      ],
+      "optionsHi": [
+        "सेरेबेलम",
+        "पॉन्स",
+        "मेरुदंड",
+        "हाइपोथैलेमस (Hypothalamus)"
+      ],
+      "correctIndex": 3,
+      "trick": "Hypothalamus = Thermostat of the body & 'Master of Master Gland'!"
+    },
+    {
+      "id": "q_bio_036",
+      "ruleId": 0,
+      "topic": "Endocrine System",
+      "questionEn": "Which gland is known as the 'Master Gland' of the human endocrine system?",
+      "questionHi": "मानव अंतःस्रावी तंत्र की 'मास्टर ग्रंथि' (Master Gland) किसे कहा जाता है?",
+      "optionsEn": [
+        "Thyroid Gland",
+        "Pituitary Gland (पीयूष ग्रंथि)",
+        "Adrenal Gland",
+        "Pancreas"
+      ],
+      "optionsHi": [
+        "थायरॉइड ग्रंथि",
+        "पिट्यूटरी ग्रंथि (पीयूष ग्रंथि)",
+        "अधिवृक्क ग्रंथि",
+        "अग्न्याशय"
+      ],
+      "correctIndex": 1,
+      "trick": "Pituitary Gland (at base of brain) controls almost all other endocrine glands!"
+    },
+    {
+      "id": "q_bio_037",
+      "ruleId": 0,
+      "topic": "Endocrine System",
+      "questionEn": "Which hormone is secreted by the Beta cells of the Islets of Langerhans in the Pancreas to lower blood sugar?",
+      "questionHi": "रक्त शर्करा को कम करने के लिए अग्न्याशय के लैंगरहैंस द्वीपों की बीटा कोशिकाओं द्वारा कौन सा हार्मोन स्रावित होता है?",
+      "optionsEn": [
+        "Adrenaline",
+        "Thyroxine",
+        "Glucagon",
+        "Insulin"
+      ],
+      "optionsHi": [
+        "एड्रेनालिन",
+        "थायरोक्सिन",
+        "ग्लूकागन",
+        "इंसुलिन (Insulin)"
+      ],
+      "correctIndex": 3,
+      "trick": "Deficiency of Insulin causes Diabetes Mellitus! Pancreas is a MIXED gland (both endocrine & exocrine)."
+    },
+    {
+      "id": "q_bio_038",
+      "ruleId": 0,
+      "topic": "Endocrine System",
+      "questionEn": "Which hormone is called the 'Fight or Flight' (Emergency) hormone?",
+      "questionHi": "किस हार्मोन को 'लड़ो या भागो' (आपातकालीन) हार्मोन कहा जाता है?",
+      "optionsEn": [
+        "Insulin",
+        "Melatonin",
+        "Adrenaline (Epinephrine)",
+        "Estrogen"
+      ],
+      "optionsHi": [
+        "इंसुलिन",
+        "मेलाटोनिन",
+        "एड्रेनालिन (Adrenaline)",
+        "एस्ट्रोजन"
+      ],
+      "correctIndex": 2,
+      "trick": "Secreted by Adrenal Glands located atop the kidneys!"
+    },
+    {
+      "id": "q_bio_039",
+      "ruleId": 0,
+      "topic": "Endocrine System",
+      "questionEn": "Which is the LARGEST gland (and largest internal organ) in the human body?",
+      "questionHi": "मानव शरीर की सबसे बड़ी ग्रंथि (और सबसे बड़ा आंतरिक अंग) कौन सी है?",
+      "optionsEn": [
+        "Liver (यकृत)",
+        "Kidney",
+        "Pancreas",
+        "Thyroid"
+      ],
+      "optionsHi": [
+        "यकृत (Liver)",
+        "गुर्दा",
+        "अग्न्याशय",
+        "थायरॉइड"
+      ],
+      "correctIndex": 0,
+      "trick": "Largest gland = Liver; Largest ENDOCRINE gland = Thyroid; Largest ORGAN overall = Skin!"
+    },
+    {
+      "id": "q_bio_040",
+      "ruleId": 0,
+      "topic": "Endocrine System",
+      "questionEn": "Deficiency of Iodine in the diet causes enlargement of the Thyroid gland, a condition called:",
+      "questionHi": "आहार में आयोडीन की कमी से थायरॉइड ग्रंथि बढ़ जाती है, इस रोग को क्या कहते हैं?",
+      "optionsEn": [
+        "Rickets",
+        "Anemia",
+        "Goitre (घेंघा)",
+        "Scurvy"
+      ],
+      "optionsHi": [
+        "रिकेट्स",
+        "एनीमिया",
+        "घेंघा (Goitre)",
+        "स्कर्वी"
+      ],
+      "correctIndex": 2,
+      "trick": "Iodine is required to make Thyroxine hormone -> deficiency = Goitre!"
+    },
+    {
+      "id": "q_bio_041",
+      "ruleId": 0,
+      "topic": "Skeletal System",
+      "questionEn": "How many bones are present in an adult human skeleton?",
+      "questionHi": "एक वयस्क मानव कंकाल में कुल कितनी हड्डियाँ होती हैं?",
+      "optionsEn": [
+        "200",
+        "300",
+        "212",
+        "206"
+      ],
+      "optionsHi": [
+        "200",
+        "300",
+        "212",
+        "206"
+      ],
+      "correctIndex": 3,
+      "trick": "Newborn baby ≈ 300 bones (fuse as we grow) -> Adult = 206 bones!"
+    },
+    {
+      "id": "q_bio_042",
+      "ruleId": 0,
+      "topic": "Skeletal System",
+      "questionEn": "Which are the LONGEST and SHORTEST bones in the human body respectively?",
+      "questionHi": "मानव शरीर की सबसे लंबी और सबसे छोटी हड्डी क्रमशः कौन सी हैं?",
+      "optionsEn": [
+        "Radius and Patella",
+        "Femur (thigh) and Stapes (middle ear)",
+        "Tibia and Incus",
+        "Humerus and Malleus"
+      ],
+      "optionsHi": [
+        "रेडियस और पटेला",
+        "फीमर (जांघ) और स्टेपीज (मध्य कान)",
+        "टिबिया और इंकस",
+        "ह्यूमरस और मैलियस"
+      ],
+      "correctIndex": 1,
+      "trick": "Longest = Femur; Smallest = Stapes (ear); Hardest substance in body = Tooth Enamel!"
+    },
+    {
+      "id": "q_bio_043",
+      "ruleId": 0,
+      "topic": "Skeletal System",
+      "questionEn": "What connects a Bone to another Bone, and what connects a Muscle to a Bone?",
+      "questionHi": "हड्डी को हड्डी से क्या जोड़ता है, और मांसपेशी को हड्डी से क्या जोड़ता है?",
+      "optionsEn": [
+        "Nerve; Tendon",
+        "Cartilage; Plasma",
+        "Tendon; Ligament",
+        "Ligament; Tendon"
+      ],
+      "optionsHi": [
+        "तंत्रिका; टेंडन",
+        "उपास्थि; प्लाज्मा",
+        "टेंडन; लिगामेंट",
+        "लिगामेंट (स्नायु); टेंडन (कंडरा)"
+      ],
+      "correctIndex": 3,
+      "trick": "Trick 'BLB & MTB': Bone-Ligament-Bone; Muscle-Tendon-Bone!"
+    },
+    {
+      "id": "q_bio_044",
+      "ruleId": 0,
+      "topic": "Sensory Organs",
+      "questionEn": "In a normal human eye, where is the image of an object formed?",
+      "questionHi": "एक सामान्य मानव आंख में किसी वस्तु का प्रतिबिंब कहाँ बनता है?",
+      "optionsEn": [
+        "Cornea",
+        "Retina",
+        "Pupil",
+        "Iris"
+      ],
+      "optionsHi": [
+        "कॉर्निया",
+        "रेटिना (दृष्टिपटल)",
+        "पुतली",
+        "आइरिस"
+      ],
+      "correctIndex": 1,
+      "trick": "Image on Retina is Real & Inverted! Cornea is the part donated during Eye Donation."
+    },
+    {
+      "id": "q_bio_045",
+      "ruleId": 0,
+      "topic": "Sensory Organs",
+      "questionEn": "Which part of the human eye is transplanted during an Eye Donation?",
+      "questionHi": "नेत्रदान (Eye Donation) के दौरान मानव आंख का कौन सा हिस्सा प्रत्यारोपित किया जाता है?",
+      "optionsEn": [
+        "Lens",
+        "Retina",
+        "Optic Nerve",
+        "Cornea"
+      ],
+      "optionsHi": [
+        "लेंस",
+        "रेटिना",
+        "ऑप्टिक तंत्रिका",
+        "कॉर्निया (Cornea)"
+      ],
+      "correctIndex": 3,
+      "trick": "Cornea has no blood vessels -> low rejection rate -> donated in eye donation!"
+    },
+    {
+      "id": "q_bio_046",
+      "ruleId": 0,
+      "topic": "Sensory Organs",
+      "questionEn": "Which cells in the retina are responsible for Color Vision in bright light?",
+      "questionHi": "रेटिना की कौन सी कोशिकाएँ तेज रोशनी में रंग देखने (Color Vision) के लिए जिम्मेदार हैं?",
+      "optionsEn": [
+        "Stem cells",
+        "Rod cells",
+        "Cone cells",
+        "Glial cells"
+      ],
+      "optionsHi": [
+        "स्टेम कोशिकाएँ",
+        "रॉड कोशिकाएँ",
+        "कोन कोशिकाएँ (Cone cells)",
+        "ग्लियल कोशिकाएँ"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: 'C' for Color = Cone cells; 'R' for dim/night = Rod cells!"
+    },
+    {
+      "id": "q_bio_047",
+      "ruleId": 0,
+      "topic": "Respiration",
+      "questionEn": "During strenuous exercise, anaerobic respiration in human muscles produces which acid, causing muscle cramps?",
+      "questionHi": "कठिन व्यायाम के दौरान मानव मांसपेशियों में अवायवीय श्वसन से कौन सा अम्ल बनता है जिससे ऐंठन होती है?",
+      "optionsEn": [
+        "Citric acid",
+        "Lactic acid",
+        "Acetic acid",
+        "Formic acid"
+      ],
+      "optionsHi": [
+        "सिट्रिक अम्ल",
+        "लैक्टिक अम्ल (Lactic acid)",
+        "एसिटिक अम्ल",
+        "फॉर्मिक अम्ल"
+      ],
+      "correctIndex": 1,
+      "trick": "Glucose -> Lactic Acid (without enough O₂) -> Muscle fatigue/cramps!"
+    },
+    {
+      "id": "q_bio_048",
+      "ruleId": 0,
+      "topic": "Human Body",
+      "questionEn": "Which pigment gives human skin and hair their dark color and protects against UV rays?",
+      "questionHi": "कौन सा वर्णक (pigment) मानव त्वचा और बालों को गहरा रंग देता है और UV किरणों से बचाता है?",
+      "optionsEn": [
+        "Chlorophyll",
+        "Melanin",
+        "Hemoglobin",
+        "Bilirubin"
+      ],
+      "optionsHi": [
+        "क्लोरोफिल",
+        "मेलेनिन (Melanin)",
+        "हीमोग्लोबिन",
+        "बिलीरुबिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Melanin = skin/hair pigment; Bilirubin = yellow pigment causing Jaundice!"
+    },
+    {
+      "id": "q_bio_049",
+      "ruleId": 0,
+      "topic": "Human Body",
+      "questionEn": "Which organ is primarily affected by Jaundice (Hepatitis) and Cirrhosis?",
+      "questionHi": "पीलिया (हेपेटाइटिस) और सिरोसिस से मुख्य रूप से कौन सा अंग प्रभावित होता है?",
+      "optionsEn": [
+        "Liver",
+        "Lungs",
+        "Heart",
+        "Kidney"
+      ],
+      "optionsHi": [
+        "यकृत (Liver)",
+        "फेफड़े",
+        "हृदय",
+        "गुर्दा"
+      ],
+      "correctIndex": 0,
+      "trick": "Excess bilirubin from impaired liver turns eyes/skin yellow!"
+    },
+    {
+      "id": "q_bio_050",
+      "ruleId": 0,
+      "topic": "Human Body",
+      "questionEn": "How many total teeth does a normal adult human have (Dental formula 2123/2123)?",
+      "questionHi": "एक सामान्य वयस्क मानव में कुल कितने दांत होते हैं?",
+      "optionsEn": [
+        "28",
+        "36",
+        "20",
+        "32"
+      ],
+      "optionsHi": [
+        "28",
+        "36",
+        "20",
+        "32"
+      ],
+      "correctIndex": 3,
+      "trick": "Milk teeth = 20; Permanent adult teeth = 32 (Incisors, Canines, Premolars, Molars)!"
+    },
+    {
+      "id": "q_bio_051",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "Which vitamins are Water-Soluble (not stored long-term in the body)?",
+      "questionHi": "कौन से विटामिन पानी में घुलनशील (Water-Soluble) होते हैं?",
+      "optionsEn": [
+        "A and C only",
+        "A, D, E, K",
+        "D and K only",
+        "Vitamins B-complex and C"
+      ],
+      "optionsHi": [
+        "केवल A और C",
+        "A, D, E, K",
+        "केवल D और K",
+        "विटामिन B-कॉम्प्लेक्स और C"
+      ],
+      "correctIndex": 3,
+      "trick": "Fat-soluble Trick = 'KEDA' (K, E, D, A); Water-soluble = B & C!"
+    },
+    {
+      "id": "q_bio_052",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "What is the chemical name of Vitamin A, whose deficiency causes Night Blindness (Nyctalopia)?",
+      "questionHi": "विटामिन A का रासायनिक नाम क्या है, जिसकी कमी से रतौंधी (Night Blindness) होती है?",
+      "optionsEn": [
+        "Retinol",
+        "Thiamine",
+        "Calciferol",
+        "Ascorbic acid"
+      ],
+      "optionsHi": [
+        "रेटिनॉल (Retinol)",
+        "थायमिन",
+        "कैल्सीफेरॉल",
+        "एस्कॉर्बिक एसिड"
+      ],
+      "correctIndex": 0,
+      "trick": "Retina -> Retinol (Vitamin A)!"
+    },
+    {
+      "id": "q_bio_053",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "Deficiency of Vitamin B1 (Thiamine) causes which disease?",
+      "questionHi": "विटामिन B1 (थायमिन) की कमी से कौन सा रोग होता है?",
+      "optionsEn": [
+        "Scurvy",
+        "Pellagra",
+        "Rickets",
+        "Beri-Beri"
+      ],
+      "optionsHi": [
+        "स्कर्वी",
+        "पेलाग्रा",
+        "रिकेट्स",
+        "बेरी-बेरी (Beri-Beri)"
+      ],
+      "correctIndex": 3,
+      "trick": "B1 = Beri-Beri; B3 (Niacin) = Pellagra; B12 = Pernicious Anemia!"
+    },
+    {
+      "id": "q_bio_054",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "Which vitamin contains the metal COBALT (chemical name: Cyanocobalamin)?",
+      "questionHi": "किस विटामिन में कोबाल्ट (Cobalt) धातु पाई जाती है (रासायनिक नाम: सायनोकोबालामिन)?",
+      "optionsEn": [
+        "Vitamin B12",
+        "Vitamin B6",
+        "Vitamin B1",
+        "Vitamin K"
+      ],
+      "optionsHi": [
+        "विटामिन B12",
+        "विटामिन B6",
+        "विटामिन B1",
+        "विटामिन K"
+      ],
+      "correctIndex": 0,
+      "trick": "Cyano-COBAL-amin -> Cobalt in Vitamin B12!"
+    },
+    {
+      "id": "q_bio_055",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "What is the chemical name of Vitamin C, whose deficiency causes Scurvy (bleeding gums)?",
+      "questionHi": "विटामिन C का रासायनिक नाम क्या है, जिसकी कमी से स्कर्वी (मसूड़ों से खून) होता है?",
+      "optionsEn": [
+        "Citric acid",
+        "Tartaric acid",
+        "Folic acid",
+        "Ascorbic acid"
+      ],
+      "optionsHi": [
+        "सिट्रिक एसिड",
+        "टार्टरिक एसिड",
+        "फोलिक एसिड",
+        "एस्कॉर्बिक एसिड (Ascorbic acid)"
+      ],
+      "correctIndex": 3,
+      "trick": "Richest natural source of Vitamin C = Amla (Indian Gooseberry)!"
+    },
+    {
+      "id": "q_bio_056",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "Which vitamin is synthesized in human skin upon exposure to sunlight (chemical name: Calciferol)?",
+      "questionHi": "सूर्य के प्रकाश के संपर्क में आने पर मानव त्वचा में कौन सा विटामिन बनता है (कैल्सीफेरॉल)?",
+      "optionsEn": [
+        "Vitamin K",
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin E"
+      ],
+      "optionsHi": [
+        "विटामिन K",
+        "विटामिन A",
+        "विटामिन D",
+        "विटामिन E"
+      ],
+      "correctIndex": 2,
+      "trick": "Vitamin D deficiency -> Rickets (children) & Osteomalacia (adults)!"
+    },
+    {
+      "id": "q_bio_057",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "Which vitamin is called the 'Beauty Vitamin' (chemical name: Tocopherol)?",
+      "questionHi": "किस विटामिन को 'ब्यूटी विटामिन' (रासायनिक नाम: टोकोफेरॉल) कहा जाता है?",
+      "optionsEn": [
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin E"
+      ],
+      "optionsHi": [
+        "विटामिन K",
+        "विटामिन D",
+        "विटामिन C",
+        "विटामिन E"
+      ],
+      "correctIndex": 3,
+      "trick": "Vitamin E = Tocopherol (antioxidant for skin/reproductive health)!"
+    },
+    {
+      "id": "q_bio_058",
+      "ruleId": 0,
+      "topic": "Vitamins",
+      "questionEn": "Which vitamin is essential for blood clotting (chemical name: Phylloquinone)?",
+      "questionHi": "रक्त का थक्का जमाने के लिए कौन सा विटामिन आवश्यक है (फाइलोक्विनोन)?",
+      "optionsEn": [
+        "Vitamin A",
+        "Vitamin E",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "optionsHi": [
+        "विटामिन A",
+        "विटामिन E",
+        "विटामिन C",
+        "विटामिन K"
+      ],
+      "correctIndex": 3,
+      "trick": "Vitamin K = K for Klotting!"
+    },
+    {
+      "id": "q_bio_059",
+      "ruleId": 0,
+      "topic": "Nutrition",
+      "questionEn": "Severe protein deficiency in young children causes which disease (swollen belly, discolored hair)?",
+      "questionHi": "छोटे बच्चों में प्रोटीन की गंभीर कमी से कौन सा रोग होता है?",
+      "optionsEn": [
+        "Kwashiorkor",
+        "Rickets",
+        "Scurvy",
+        "Goitre"
+      ],
+      "optionsHi": [
+        "क्वाशियोरकोर (Kwashiorkor)",
+        "रिकेट्स",
+        "स्कर्वी",
+        "घेंघा"
+      ],
+      "correctIndex": 0,
+      "trick": "Protein-only deficiency = Kwashiorkor; Protein + Calorie deficiency = Marasmus!"
+    },
+    {
+      "id": "q_bio_060",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Malaria is caused by the protozoan 'Plasmodium' and transmitted by which mosquito?",
+      "questionHi": "मलेरिया प्रोटोजोआ 'प्लाज्मोडियम' से होता है और किस मच्छर द्वारा फैलता है?",
+      "optionsEn": [
+        "Female Anopheles mosquito",
+        "Male Anopheles",
+        "Culex",
+        "Aedes aegypti"
+      ],
+      "optionsHi": [
+        "मादा एनोफिलीज मच्छर (Female Anopheles)",
+        "नर एनोफिलीज",
+        "क्यूलेक्स",
+        "एडीज एजिप्टी"
+      ],
+      "correctIndex": 0,
+      "trick": "Female Anopheles = Malaria; Aedes aegypti = Dengue, Chikungunya & Zika!"
+    },
+    {
+      "id": "q_bio_061",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Dengue fever (Break-bone fever), which drastically reduces blood platelets, is transmitted by:",
+      "questionHi": "डेंगू बुखार (हड्डी तोड़ बुखार), जो प्लेटलेट्स को तेजी से कम करता है, किसके द्वारा फैलता है?",
+      "optionsEn": [
+        "Aedes aegypti mosquito",
+        "Female Anopheles",
+        "Sandfly",
+        "Tsetse fly"
+      ],
+      "optionsHi": [
+        "एडीज एजिप्टी मच्छर (Aedes aegypti)",
+        "मादा एनोफिलीज",
+        "सैंडफ्लाई",
+        "त्सेत्से मक्खी"
+      ],
+      "correctIndex": 0,
+      "trick": "Aedes aegypti is a daytime-biting viral vector!"
+    },
+    {
+      "id": "q_bio_062",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Which diagnostic test is widely used to confirm Typhoid fever (caused by Salmonella typhi)?",
+      "questionHi": "टाइफाइड बुखार (साल्मोनेला टाइफी) की पुष्टि के लिए कौन सा परीक्षण किया जाता है?",
+      "optionsEn": [
+        "ELISA Test",
+        "ECG",
+        "Mantoux Test",
+        "Widal Test"
+      ],
+      "optionsHi": [
+        "एलिसा टेस्ट",
+        "ईसीजी",
+        "मंटौक्स टेस्ट",
+        "विडाल टेस्ट (Widal Test)"
+      ],
+      "correctIndex": 3,
+      "trick": "Widal = Typhoid; ELISA = HIV/AIDS; Mantoux = Tuberculosis (TB)!"
+    },
+    {
+      "id": "q_bio_063",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "The BCG (Bacillus Calmette–Guérin) vaccine is administered to infants to protect against:",
+      "questionHi": "शिशुओं को BCG का टीका किस बीमारी से बचाव के लिए लगाया जाता है?",
+      "optionsEn": [
+        "Tuberculosis (TB)",
+        "Hepatitis B",
+        "Polio",
+        "Measles"
+      ],
+      "optionsHi": [
+        "तपेदिक / क्षय रोग (Tuberculosis - TB)",
+        "हेपेटाइटिस B",
+        "पोलियो",
+        "खसरा"
+      ],
+      "correctIndex": 0,
+      "trick": "BCG = TB (caused by bacterium Mycobacterium tuberculosis)!"
+    },
+    {
+      "id": "q_bio_064",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "The DPT (Triple Antigen) vaccine protects children against which three bacterial diseases?",
+      "questionHi": "DPT (ट्रिपल एंटीजन) टीका बच्चों को किन तीन जीवाणु रोगों से बचाता है?",
+      "optionsEn": [
+        "Diabetes, Polio, Tetanus",
+        "Diphtheria, Pertussis (Whooping Cough) & Tetanus",
+        "Dengue, Polio, Typhoid",
+        "Diarrhea, Plague, TB"
+      ],
+      "optionsHi": [
+        "डायबिटीज, पोलियो, टिटनेस",
+        "डिप्थीरिया, काली खांसी (Pertussis) और टिटनेस",
+        "डेंगू, पोलियो, टाइफाइड",
+        "डायरिया, प्लेग, टीबी"
+      ],
+      "correctIndex": 1,
+      "trick": "D = Diphtheria, P = Pertussis, T = Tetanus!"
+    },
+    {
+      "id": "q_bio_065",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Kala-azar (Visceral Leishmaniasis) is caused by the protozoan Leishmania and spread by:",
+      "questionHi": "काला-अजार प्रोटोजोआ लीशमैनिया से होता है और किसके द्वारा फैलता है?",
+      "optionsEn": [
+        "Sandfly (बालू मक्खी)",
+        "Tsetse fly",
+        "Housefly",
+        "Mosquito"
+      ],
+      "optionsHi": [
+        "बालू मक्खी (Sandfly)",
+        "त्सेत्से मक्खी",
+        "घरेलू मक्खी",
+        "मच्छर"
+      ],
+      "correctIndex": 0,
+      "trick": "Sandfly = Kala-azar; Tsetse fly = African Sleeping Sickness!"
+    },
+    {
+      "id": "q_bio_066",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Who discovered Penicillin (the world's first antibiotic) in 1928 from the fungus Penicillium notatum?",
+      "questionHi": "1928 में कवक पेनिसिलियम नोटैटम से विश्व की पहली एंटीबायोटिक पेनिसिलिन की खोज किसने की थी?",
+      "optionsEn": [
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Robert Koch",
+        "Alexander Fleming"
+      ],
+      "optionsHi": [
+        "लुई पाश्चर",
+        "एडवर्ड जेनर",
+        "रॉबर्ट कोच",
+        "अलेक्जेंडर फ्लेमिंग"
+      ],
+      "correctIndex": 3,
+      "trick": "Fleming = Penicillin; Edward Jenner = Smallpox Vaccine (1796); Jonas Salk = Polio Vaccine!"
+    },
+    {
+      "id": "q_bio_067",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Who developed the world's first vaccine (for Smallpox) in 1796 and is called the 'Father of Immunology'?",
+      "questionHi": "1796 में चेचक का पहला टीका किसने विकसित किया और किसे 'इम्यूनोलॉजी का जनक' कहा जाता है?",
+      "optionsEn": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner",
+        "Ronald Ross"
+      ],
+      "optionsHi": [
+        "लुई पाश्चर",
+        "रॉबर्ट कोच",
+        "एडवर्ड जेनर",
+        "रोनाल्ड रॉस"
+      ],
+      "correctIndex": 2,
+      "trick": "Edward Jenner = Smallpox; Louis Pasteur = Rabies vaccine & Pasteurization!"
+    },
+    {
+      "id": "q_bio_068",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "AIDS is caused by the HIV retrovirus, which destroys which specific immune cells in the human body?",
+      "questionHi": "एड्स (AIDS) HIV रेट्रोवायरस से होता है, जो शरीर की किन प्रतिरक्षा कोशिकाओं को नष्ट करता है?",
+      "optionsEn": [
+        "Helper T-Lymphocytes (CD4 T-cells)",
+        "Neurons",
+        "Platelets",
+        "RBCs"
+      ],
+      "optionsHi": [
+        "हेल्पर T-लिम्फोसाइट्स (CD4 T-cells)",
+        "न्यूरॉन्स",
+        "प्लेटलेट्स",
+        "आरबीसी"
+      ],
+      "correctIndex": 0,
+      "trick": "HIV attacks CD4+ Helper T-cells, collapsing immunity! World AIDS Day = 1 December."
+    },
+    {
+      "id": "q_bio_069",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Rabies (Hydrophobia), transmitted by the bite of an infected dog/animal, is caused by a:",
+      "questionHi": "संक्रमित कुत्ते/जानवर के काटने से होने वाला रेबीज (हाइड्रोफोबिया) किसके कारण होता है?",
+      "optionsEn": [
+        "Bacterium",
+        "Virus (Lyssavirus)",
+        "Protozoan",
+        "Fungus"
+      ],
+      "optionsHi": [
+        "जीवाणु",
+        "विषाणु (Virus)",
+        "प्रोटोजोआ",
+        "कवक"
+      ],
+      "correctIndex": 1,
+      "trick": "Rabies = Viral disease affecting the central nervous system!"
+    },
+    {
+      "id": "q_bio_070",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Which antimalarial drug is traditionally extracted from the bark of the Cinchona tree?",
+      "questionHi": "मलेरिया-रोधी दवा पारंपरिक रूप से सिनकोना पेड़ की छाल से निकाली जाती है, उसका नाम क्या है?",
+      "optionsEn": [
+        "Aspirin",
+        "Penicillin",
+        "Quinine (कुनैन)",
+        "Morphine"
+      ],
+      "optionsHi": [
+        "एस्पिरिन",
+        "पेनिसिलिन",
+        "कुनैन (Quinine)",
+        "मॉर्फिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Cinchona bark -> Quinine!"
+    },
+    {
+      "id": "q_bio_071",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Athlete's Foot and Ringworm (दाद) are human skin infections caused by:",
+      "questionHi": "एथलीट फुट और दाद (Ringworm) किसके कारण होने वाले त्वचा संक्रमण हैं?",
+      "optionsEn": [
+        "Fungi (कवक)",
+        "Protozoa",
+        "Viruses",
+        "Bacteria"
+      ],
+      "optionsHi": [
+        "कवक (Fungi)",
+        "प्रोटोजोआ",
+        "विषाणु",
+        "जीवाणु"
+      ],
+      "correctIndex": 0,
+      "trick": "Ringworm is NOT a worm — it is a FUNGAL infection!"
+    },
+    {
+      "id": "q_bio_072",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Myopia (nearsightedness — distant objects look blurry) is corrected using which type of lens?",
+      "questionHi": "मायोपिया (निकट दृष्टि दोष — दूर की वस्तुएं धुंधली) को किस लेंस से ठीक किया जाता है?",
+      "optionsEn": [
+        "Cylindrical lens",
+        "Concave lens (अवतल लेंस)",
+        "Bifocal lens",
+        "Convex lens"
+      ],
+      "optionsHi": [
+        "बेलनाकार लेंस",
+        "अवतल लेंस (Concave lens)",
+        "द्विफोकसी लेंस",
+        "उत्तल लेंस"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Myopia (short word) -> Concave; Hypermetropia (long word) -> Convex; Astigmatism -> Cylindrical!"
+    },
+    {
+      "id": "q_bio_073",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Which vector-borne parasitic disease is caused by Wuchereria bancrofti (Filarial worm) leading to Elephantiasis?",
+      "questionHi": "वुचेरेरिया बैनक्रॉफ्टी (फाइलेरिया कृमि) से होने वाला हाथीपांव (Elephantiasis) रोग किस मच्छर से फैलता है?",
+      "optionsEn": [
+        "Tsetse fly",
+        "Aedes",
+        "Anopheles",
+        "Culex mosquito"
+      ],
+      "optionsHi": [
+        "त्सेत्से मक्खी",
+        "एडीज",
+        "एनोफिलीज",
+        "क्यूलेक्स मच्छर (Culex)"
+      ],
+      "correctIndex": 3,
+      "trick": "Culex mosquito -> Filariasis (Elephantiasis)!"
+    },
+    {
+      "id": "q_bio_074",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Which scientist won the 1902 Nobel Prize for discovering in India that Malaria is transmitted by Anopheles mosquitoes?",
+      "questionHi": "भारत में यह खोजने के लिए कि मलेरिया एनोफिलीज मच्छर से फैलता है, 1902 का नोबेल पुरस्कार किसने जीता?",
+      "optionsEn": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Alexander Fleming",
+        "Sir Ronald Ross"
+      ],
+      "optionsHi": [
+        "लुई पाश्चर",
+        "रॉबर्ट कोच",
+        "अलेक्जेंडर फ्लेमिंग",
+        "सर रोनाल्ड रॉस"
+      ],
+      "correctIndex": 3,
+      "trick": "Ronald Ross made this discovery in Secunderabad (India) on 20 Aug 1897 -> World Mosquito Day = 20 Aug!"
+    },
+    {
+      "id": "q_bio_075",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Cholera (Vibrio cholerae) and Typhoid are primarily transmitted through:",
+      "questionHi": "हैजा (विब्रियो कोलेरा) और टाइफाइड मुख्य रूप से किसके माध्यम से फैलते हैं?",
+      "optionsEn": [
+        "Direct blood transfusion",
+        "Airborne droplets only",
+        "Mosquito bites",
+        "Contaminated water and food"
+      ],
+      "optionsHi": [
+        "रक्त आधान से",
+        "केवल हवा से",
+        "मच्छर के काटने से",
+        "दूषित पानी और भोजन"
+      ],
+      "correctIndex": 3,
+      "trick": "Water-borne bacterial diseases: Cholera & Typhoid!"
+    },
+    {
+      "id": "q_bio_076",
+      "ruleId": 0,
+      "topic": "Diseases",
+      "questionEn": "Polio (Poliomyelitis) is caused by a virus that primarily damages which system of the body?",
+      "questionHi": "पोलियो एक विषाणु से होता है जो मुख्य रूप से शरीर के किस तंत्र को नुकसान पहुंचाता है?",
+      "optionsEn": [
+        "Respiratory system",
+        "Nervous system (Spinal cord motor neurons)",
+        "Digestive system",
+        "Circulatory system"
+      ],
+      "optionsHi": [
+        "श्वसन तंत्र",
+        "तंत्रिका तंत्र (मेरुदंड की तंत्रिकाएँ)",
+        "पाचन तंत्र",
+        "परिसंचरण तंत्र"
+      ],
+      "correctIndex": 1,
+      "trick": "India was declared Polio-free by WHO in March 2014!"
+    },
+    {
+      "id": "q_bio_077",
+      "ruleId": 0,
+      "topic": "Nutrition",
+      "questionEn": "Which nutrient provides the HIGHEST energy per gram (~9 kcal/g) in the human diet?",
+      "questionHi": "मानव आहार में कौन सा पोषक तत्व प्रति ग्राम सर्वाधिक ऊर्जा (~9 kcal/g) प्रदान करता है?",
+      "optionsEn": [
+        "Vitamins",
+        "Proteins",
+        "Carbohydrates",
+        "Fats (Lipids)"
+      ],
+      "optionsHi": [
+        "विटामिन",
+        "प्रोटीन",
+        "कार्बोहाइड्रेट",
+        "वसा (Fats / Lipids)"
+      ],
+      "correctIndex": 3,
+      "trick": "Fats = 9 kcal/g; Carbs & Proteins = 4 kcal/g!"
+    },
+    {
+      "id": "q_bio_078",
+      "ruleId": 0,
+      "topic": "Nutrition",
+      "questionEn": "Which sugar is commonly called 'Blood Sugar' and serves as the primary energy fuel for cells?",
+      "questionHi": "किस शर्करा को सामान्यतः 'ब्लड शुगर' कहा जाता है जो कोशिकाओं का मुख्य ऊर्जा ईंधन है?",
+      "optionsEn": [
+        "Sucrose",
+        "Glucose",
+        "Fructose",
+        "Lactose"
+      ],
+      "optionsHi": [
+        "सुक्रोज",
+        "ग्लूकोज (Glucose)",
+        "फ्रुक्टोज",
+        "लैक्टोज"
+      ],
+      "correctIndex": 1,
+      "trick": "Blood sugar = Glucose; Fruit sugar = Fructose (sweetest natural sugar); Milk sugar = Lactose; Table sugar = Sucrose!"
+    },
+    {
+      "id": "q_bio_079",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which vascular tissue in plants transports WATER and minerals upward from roots to leaves?",
+      "questionHi": "पौधों में कौन सा संवहन ऊतक जड़ों से पत्तियों तक जल और खनिजों का परिवहन करता है?",
+      "optionsEn": [
+        "Xylem (जाइलम)",
+        "Parenchyma",
+        "Phloem",
+        "Cambium"
+      ],
+      "optionsHi": [
+        "जाइलम (Xylem)",
+        "पैरेन्काइमा",
+        "फ्लोएम",
+        "कैम्बियम"
+      ],
+      "correctIndex": 0,
+      "trick": "Desi Trick: 'ज' से जाइलम = 'ज' से जल (Water); 'फ' से फ्लोएम = 'फ' से फूड (Food)!"
+    },
+    {
+      "id": "q_bio_080",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which vascular tissue in plants transports prepared FOOD (sugars) from leaves to all parts?",
+      "questionHi": "पौधों में पत्तियों से बने भोजन को सभी भागों तक कौन सा ऊतक पहुंचाता है?",
+      "optionsEn": [
+        "Phloem (फ्लोएम)",
+        "Epidermis",
+        "Cortex",
+        "Xylem"
+      ],
+      "optionsHi": [
+        "फ्लोएम (Phloem)",
+        "एपिडर्मिस",
+        "कॉर्टेक्स",
+        "जाइलम"
+      ],
+      "correctIndex": 0,
+      "trick": "Phloem = Food transport (bidirectional); Xylem = Water (unidirectional upward)!"
+    },
+    {
+      "id": "q_bio_081",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which gaseous plant hormone is responsible for the natural RIPENING of fruits?",
+      "questionHi": "फलों के प्राकृतिक रूप से पकने के लिए कौन सा गैसीय पादप हार्मोन जिम्मेदार है?",
+      "optionsEn": [
+        "Abscisic acid",
+        "Ethylene (एथिलीन)",
+        "Gibberellin",
+        "Auxin"
+      ],
+      "optionsHi": [
+        "एब्सिसिक एसिड",
+        "एथिलीन (Ethylene)",
+        "जिबरेलिन",
+        "ऑक्सिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Ethylene (C₂H₄) = ONLY gaseous plant hormone (fruit ripening)!"
+    },
+    {
+      "id": "q_bio_082",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which plant hormone is known as the 'Stress Hormone' because it induces dormancy and closes stomata during drought?",
+      "questionHi": "किस पादप हार्मोन को 'स्ट्रेस हार्मोन' कहा जाता है जो सूखे में रंध्र (stomata) बंद करता है?",
+      "optionsEn": [
+        "Cytokinin",
+        "Auxin",
+        "Abscisic Acid (ABA)",
+        "Gibberellin"
+      ],
+      "optionsHi": [
+        "साइटोकाइनिन",
+        "ऑक्सिन",
+        "एब्सिसिक एसिड (ABA)",
+        "जिबरेलिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Growth promoters = Auxin, Gibberellin, Cytokinin; Growth inhibitor/Stress = Abscisic Acid (ABA)!"
+    },
+    {
+      "id": "q_bio_083",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "During photosynthesis, plants release Oxygen (O₂) which comes from the splitting (photolysis) of:",
+      "questionHi": "प्रकाश संश्लेषण के दौरान पौधे जो ऑक्सीजन (O₂) छोड़ते हैं, वह किसके टूटने से प्राप्त होती है?",
+      "optionsEn": [
+        "Chlorophyll",
+        "Glucose",
+        "Water (H₂O)",
+        "Carbon dioxide (CO₂)"
+      ],
+      "optionsHi": [
+        "क्लोरोफिल",
+        "ग्लूकोज",
+        "जल (Water - H₂O)",
+        "कार्बन डाइऑक्साइड"
+      ],
+      "correctIndex": 2,
+      "trick": "Classic SSC/NEET Trap: O₂ comes from WATER (H₂O), NOT from CO₂!"
+    },
+    {
+      "id": "q_bio_084",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "In which colors of visible light is the rate of photosynthesis MAXIMUM?",
+      "questionHi": "दृश्य प्रकाश के किन रंगों में प्रकाश संश्लेषण की दर अधिकतम होती है?",
+      "optionsEn": [
+        "Green and Yellow",
+        "Orange and Green",
+        "Violet and Green",
+        "Red and Blue"
+      ],
+      "optionsHi": [
+        "हरा और पीला",
+        "नारंगी और हरा",
+        "बैंगनी और हरा",
+        "लाल और नीला (Red and Blue)"
+      ],
+      "correctIndex": 3,
+      "trick": "Max in Red & Blue; MINIMUM in Green (because chlorophyll reflects green light)!"
+    },
+    {
+      "id": "q_bio_085",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which metal atom sits at the center of the Chlorophyll molecule?",
+      "questionHi": "क्लोरोफिल अणु के केंद्र में कौन सा धातु परमाणु होता है?",
+      "optionsEn": [
+        "Iron",
+        "Potassium",
+        "Magnesium (Mg)",
+        "Calcium"
+      ],
+      "optionsHi": [
+        "लोहा",
+        "पोटेशियम",
+        "मैग्नीशियम (Magnesium)",
+        "कैल्शियम"
+      ],
+      "correctIndex": 2,
+      "trick": "Magnesium (Mg) = Chlorophyll!"
+    },
+    {
+      "id": "q_bio_086",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "The loss of water in the form of water vapor from the aerial parts (stomata) of a plant is called:",
+      "questionHi": "पौधे के वायवीय भागों (रंध्रों) से जलवाष्प के रूप में पानी की हानि क्या कहलाती है?",
+      "optionsEn": [
+        "Transpiration (वाष्पोत्सर्जन)",
+        "Translocation",
+        "Germination",
+        "Respiration"
+      ],
+      "optionsHi": [
+        "वाष्पोत्सर्जन (Transpiration)",
+        "स्थानांतरण",
+        "अंकुरण",
+        "श्वसन"
+      ],
+      "correctIndex": 0,
+      "trick": "Transpiration cools the plant and creates transpiration pull for water ascent!"
+    },
+    {
+      "id": "q_bio_087",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which group of plants is known as the 'Amphibians of the Plant Kingdom'?",
+      "questionHi": "पौधों के किस समूह को 'पादप जगत का उभयचर' (Amphibians of Plant Kingdom) कहा जाता है?",
+      "optionsEn": [
+        "Gymnosperms",
+        "Thallophyta",
+        "Bryophyta (Mosses & Liverworts)",
+        "Pteridophyta"
+      ],
+      "optionsHi": [
+        "जिम्नोस्पर्म",
+        "थैलोफाइटा",
+        "ब्रायोफाइटा (Bryophyta)",
+        "टेरिडोफाइटा"
+      ],
+      "correctIndex": 2,
+      "trick": "Bryophytes live on land but NEED water for sexual reproduction!"
+    },
+    {
+      "id": "q_bio_088",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "In plants, potato and ginger are modified underground ___, whereas carrot and radish are modified ___.",
+      "questionHi": "पौधों में आलू और अदरक रूपांतरित भूमिगत ___ हैं, जबकि गाजर और मूली रूपांतरित ___ हैं।",
+      "optionsEn": [
+        "Fruits; Roots",
+        "Roots; Stems",
+        "Leaves; Stems",
+        "Stems; Roots"
+      ],
+      "optionsHi": [
+        "फल; जड़ें",
+        "जड़ें; तने",
+        "पत्तियाँ; तने",
+        "तने (Stems); जड़ें (Roots)"
+      ],
+      "correctIndex": 3,
+      "trick": "Underground Stems = Potato (tuber), Ginger/Turmeric (rhizome), Onion/Garlic (bulb); Roots = Carrot, Radish, Turnip, Sweet Potato!"
+    },
+    {
+      "id": "q_bio_089",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which plant pigment gives tomatoes their red color?",
+      "questionHi": "कौन सा पादप वर्णक टमाटर को लाल रंग देता है?",
+      "optionsEn": [
+        "Xanthophyll",
+        "Lycopene (लाइकोपीन)",
+        "Anthocyanin",
+        "Carotene"
+      ],
+      "optionsHi": [
+        "ज़ैंथोफिल",
+        "लाइकोपीन (Lycopene)",
+        "एंथोसायनिन",
+        "कैरोटीन"
+      ],
+      "correctIndex": 1,
+      "trick": "Tomato = Lycopene; Carrot = Beta-Carotene; Turmeric = Curcumin; Chili pungency = Capsaicin!"
+    },
+    {
+      "id": "q_bio_090",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which enzyme in the digestive juice of insectivorous plants like Pitcher Plant helps them survive in nitrogen-poor soil?",
+      "questionHi": "घटपर्णी (Pitcher Plant) जैसे कीटभक्षी पौधे किस तत्व की कमी वाली मिट्टी में उगने के कारण कीड़े खाते हैं?",
+      "optionsEn": [
+        "Calcium",
+        "Carbon",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "optionsHi": [
+        "कैल्शियम",
+        "कार्बन",
+        "नाइट्रोजन (Nitrogen)",
+        "ऑक्सीजन"
+      ],
+      "correctIndex": 2,
+      "trick": "Insectivorous plants (Nepenthes, Venus Flytrap) trap insects strictly to fulfill NITROGEN deficiency!"
+    },
+    {
+      "id": "q_bio_091",
+      "ruleId": 0,
+      "topic": "Taxonomy",
+      "questionEn": "Who proposed the Five-Kingdom Classification (Monera, Protista, Fungi, Plantae, Animalia) in 1969?",
+      "questionHi": "1969 में पांच-जगत वर्गीकरण (मोनेरा, प्रोटिस्टा, कवक, पादप, जंतु) किसने प्रस्तावित किया था?",
+      "optionsEn": [
+        "Ernst Haeckel",
+        "Aristotle",
+        "Carl Linnaeus",
+        "R. H. Whittaker"
+      ],
+      "optionsHi": [
+        "अर्न्स्ट हेकेल",
+        "अरस्तू",
+        "कार्ल लीनियस",
+        "आर. एच. व्हिटेकर (R. H. Whittaker)"
+      ],
+      "correctIndex": 3,
+      "trick": "Carl Linnaeus = Father of Taxonomy & Binomial Nomenclature; R. H. Whittaker = 5-Kingdom Classification!"
+    },
+    {
+      "id": "q_bio_092",
+      "ruleId": 0,
+      "topic": "Taxonomy",
+      "questionEn": "Which is the LARGEST phylum in the Animal Kingdom (including insects, spiders, and crabs)?",
+      "questionHi": "जंतु जगत का सबसे बड़ा संघ (phylum) कौन सा है (जिसमें कीड़े, मकड़ियाँ और केकड़े आते हैं)?",
+      "optionsEn": [
+        "Chordata",
+        "Annelida",
+        "Mollusca",
+        "Arthropoda (आर्थ्रोपोडा)"
+      ],
+      "optionsHi": [
+        "कॉर्डेटा",
+        "एनेलिडा",
+        "मोलस्का",
+        "आर्थ्रोपोडा (Arthropoda)"
+      ],
+      "correctIndex": 3,
+      "trick": "1st Largest Phylum = Arthropoda (~80% of all animal species); 2nd Largest = Mollusca!"
+    },
+    {
+      "id": "q_bio_093",
+      "ruleId": 0,
+      "topic": "Taxonomy",
+      "questionEn": "What is the scientific (binomial) name of modern Human Beings?",
+      "questionHi": "आधुनिक मानव का वैज्ञानिक (द्विनाम) नाम क्या है?",
+      "optionsEn": [
+        "Mangifera indica",
+        "Panthera tigris",
+        "Rana tigrina",
+        "Homo sapiens"
+      ],
+      "optionsHi": [
+        "मैंगीफेरा इंडिका",
+        "पैंथेरा टाइग्रिस",
+        "राना टिग्रिना",
+        "होमो सेपियंस (Homo sapiens)"
+      ],
+      "correctIndex": 3,
+      "trick": "Homo (Genus) + sapiens (Species) — Tiger = Panthera tigris, Mango = Mangifera indica!"
+    },
+    {
+      "id": "q_bio_094",
+      "ruleId": 0,
+      "topic": "Microbiology",
+      "questionEn": "Which bacterium converts milk into curd by producing lactic acid?",
+      "questionHi": "कौन सा जीवाणु लैक्टिक अम्ल बनाकर दूध को दही में बदलता है?",
+      "optionsEn": [
+        "E. coli",
+        "Acetobacter",
+        "Lactobacillus",
+        "Rhizobium"
+      ],
+      "optionsHi": [
+        "ई. कोलाई",
+        "एसिटोबैक्टर",
+        "लैक्टोबैसिलस (Lactobacillus)",
+        "राइजोबियम"
+      ],
+      "correctIndex": 2,
+      "trick": "Lactobacillus converts milk sugar (Lactose) into Lactic Acid!"
+    },
+    {
+      "id": "q_bio_095",
+      "ruleId": 0,
+      "topic": "Microbiology",
+      "questionEn": "Yeast (Saccharomyces cerevisiae) used in baking bread and brewing alcohol belongs to which kingdom?",
+      "questionHi": "ब्रेड बेकिंग और शराब बनाने में प्रयुक्त खमीर (Yeast) किस जगत से संबंधित है?",
+      "optionsEn": [
+        "Protista",
+        "Algae",
+        "Bacteria (Monera)",
+        "Fungi (कवक)"
+      ],
+      "optionsHi": [
+        "प्रोटिस्टा",
+        "शैवाल",
+        "जीवाणु",
+        "कवक (Fungi)"
+      ],
+      "correctIndex": 3,
+      "trick": "Yeast is a unicellular FUNGUS that performs fermentation (releases CO₂ making bread fluffy)!"
+    },
+    {
+      "id": "q_bio_096",
+      "ruleId": 0,
+      "topic": "Human Body",
+      "questionEn": "Which instrument is used to record the electrical activity of the human HEART vs BRAIN?",
+      "questionHi": "मानव हृदय और मस्तिष्क की विद्युत गतिविधि को रिकॉर्ड करने के लिए क्रमशः कौन से यंत्र प्रयुक्त होते हैं?",
+      "optionsEn": [
+        "MRI for both",
+        "EEG for Heart; ECG for Brain",
+        "ECG for Heart; EEG for Brain",
+        "X-Ray for both"
+      ],
+      "optionsHi": [
+        "दोनों के लिए MRI",
+        "हृदय के लिए EEG; मस्तिष्क के लिए ECG",
+        "हृदय के लिए ECG; मस्तिष्क के लिए EEG",
+        "दोनों के लिए X-Ray"
+      ],
+      "correctIndex": 2,
+      "trick": "Electro-Cardio-Gram (ECG) = Heart; Electro-Encephalo-Gram (EEG) = Brain!"
+    },
+    {
+      "id": "q_bio_097",
+      "ruleId": 0,
+      "topic": "Human Body",
+      "questionEn": "Which blood protein helps maintain osmotic balance and is found abundantly in egg white?",
+      "questionHi": "कौन सा प्रोटीन रक्त में परासरण संतुलन बनाए रखता है और अंडे के सफेद भाग में प्रचुर मात्रा में होता है?",
+      "optionsEn": [
+        "Keratin",
+        "Collagen",
+        "Casein",
+        "Albumin"
+      ],
+      "optionsHi": [
+        "केराटिन",
+        "कोलेजन",
+        "केसीन",
+        "एल्ब्यूमिन (Albumin)"
+      ],
+      "correctIndex": 3,
+      "trick": "Hair/Nails = Keratin; Milk protein = Casein; Egg white = Albumin!"
+    },
+    {
+      "id": "q_bio_098",
+      "ruleId": 0,
+      "topic": "Botany",
+      "questionEn": "Which age-determining technique counts the annual growth rings in a tree trunk?",
+      "questionHi": "पेड़ के तने में वार्षिक वृद्धि वलयों (growth rings) को गिनकर उसकी आयु ज्ञात करने की तकनीक क्या कहलाती है?",
+      "optionsEn": [
+        "Dendrochronology",
+        "Horticulture",
+        "Sericulture",
+        "Radiology"
+      ],
+      "optionsHi": [
+        "डेंड्रोक्रोनोलॉजी (Dendrochronology)",
+        "हॉर्टिकल्चर",
+        "सेरीकल्चर",
+        "रेडियोलॉजी"
+      ],
+      "correctIndex": 0,
+      "trick": "Dendro = Tree, Chrono = Time -> Dendrochronology!"
+    },
+    {
+      "id": "q_bio_099",
+      "ruleId": 0,
+      "topic": "Agriculture",
+      "questionEn": "What is the scientific term for the commercial rearing of Silkworms to produce silk?",
+      "questionHi": "रेशम उत्पादन के लिए रेशम के कीड़ों के व्यावसायिक पालन को क्या कहा जाता है?",
+      "optionsEn": [
+        "Viticulture",
+        "Sericulture (सेरीकल्चर)",
+        "Pisciculture",
+        "Apiculture"
+      ],
+      "optionsHi": [
+        "विटीकल्चर",
+        "सेरीकल्चर (Sericulture)",
+        "पीसीकल्चर",
+        "एपीकल्चर"
+      ],
+      "correctIndex": 1,
+      "trick": "Big 5 Cultures: Seri=Silk, Api=Honeybee, Pisci=Fish, Viti=Grapes, Vermi=Earthworm!"
+    },
+    {
+      "id": "q_bio_100",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who is widely recognized as the 'Father of Biology' and 'Father of Zoology'?",
+      "questionHi": "'जीव विज्ञान के जनक' और 'जंतु विज्ञान के जनक' के रूप में किसे जाना जाता है?",
+      "optionsEn": [
+        "Hippocrates",
+        "Theophrastus",
+        "Charles Darwin",
+        "Aristotle (अरस्तू)"
+      ],
+      "optionsHi": [
+        "हिप्पोक्रेट्स",
+        "थियोफ्रेस्टस",
+        "चार्ल्स डार्विन",
+        "अरस्तू (Aristotle)"
+      ],
+      "correctIndex": 3,
+      "trick": "Biology & Zoology = Aristotle; Botany = Theophrastus; Medicine = Hippocrates!"
+    }
+  ]
+}

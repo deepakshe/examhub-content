@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -66,7 +66,7 @@
     {
       "id": "gs",
       "title": "General Studies (GS)",
-      "subtitle": "Polity (200), History (200), Science, Geo, Eco, Banking, Computer & Environment",
+      "subtitle": "Polity (200), History (200), Science (300: Bio/Phy/Chem), Geo, Eco, Banking, Computer & Env",
       "chapters": [
         {
           "id": "gs_polity_articles",
@@ -157,13 +157,31 @@
           "questionCount": 100,
           "assetPath": "chapters/gs_polity_bodies_judiciary_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_polity_bodies_judiciary_100.json"
+        },
+        {
+          "id": "gs_biology_human_body_100",
+          "subject": "Biology (GS Science)",
+          "title": "Complete Biology: Cell, Genetics, Human Body, Vitamins, Diseases & Botany (100 PYQs)",
+          "subtitle": "Railway, SSC CGL/CHSL & State PCS High-Yield Biology Bank • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_biology_human_body_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_biology_human_body_100.json"
+        },
+        {
+          "id": "gs_physics_chemistry_100",
+          "subject": "Physics & Chemistry (GS Science)",
+          "title": "Complete Physics & Chemistry: Units, Optics, Electricity, Formulas, Alloys & Acids (100 PYQs)",
+          "subtitle": "50 Physics + 50 Chemistry Most-Repeated SSC/RRB PYQs • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_physics_chemistry_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_physics_chemistry_100.json"
         }
       ]
     },
     {
       "id": "ca",
       "title": "Current Affairs",
-      "subtitle": "2026 Verified Daily & Mega CA: Awards, Sports, Summits, Indices, RBI & Polity",
+      "subtitle": "Full Year Jan–Dec 2026 Verified CA (Budget, Awards, Sports, Summits, ISRO & Daily Dec)",
       "chapters": [
         {
           "id": "ca_2026_sep_dec_mega_100",
@@ -209,13 +227,22 @@
           "questionCount": 10,
           "assetPath": "chapters/ca_2026_national_space_awards.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_national_space_awards.json"
+        },
+        {
+          "id": "ca_2026_jan_aug_mega_100",
+          "subject": "Current Affairs 2026",
+          "title": "Jan–Aug 2026 Mega Current Affairs: Budget 2026-27, Padma, T20 WC, FIFA, ISRO & Summits (100 Verified)",
+          "subtitle": "Completes Full Jan–Dec 2026 Current Affairs Coverage • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/ca_2026_jan_aug_mega_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_jan_aug_mega_100.json"
         }
       ]
     },
     {
       "id": "english",
       "title": "English Mastery",
-      "subtitle": "All 120 Golden Rules + Vocab, Idioms, OWS, Phrasal Verbs, Fixed Preps & Spellings",
+      "subtitle": "Vocab, Idioms, Grammar, Errors, One-Word, Phrasal/Preps & Voice/Narration/PQRS/Cloze",
       "chapters": [
         {
           "id": "eng_rule_group_sva",
@@ -295,6 +322,15 @@
           "questionCount": 100,
           "assetPath": "chapters/eng_phrasal_preps_spellings_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_phrasal_preps_spellings_100.json"
+        },
+        {
+          "id": "eng_voice_narration_pqrs_cloze_100",
+          "subject": "English (Voice, Narration, PQRS & Cloze)",
+          "title": "English Tier-2 & Bank Pack: Active/Passive, Narration, PQRS & Cloze (100 PYQs)",
+          "subtitle": "30 Voice + 30 Narration + 20 Para-Jumbles + 20 Cloze Fillers • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_voice_narration_pqrs_cloze_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_voice_narration_pqrs_cloze_100.json"
         }
       ]
     },

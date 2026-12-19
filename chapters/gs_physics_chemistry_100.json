@@ -1,0 +1,2109 @@
+{
+  "id": "gs_physics_chemistry_100",
+  "section": "gs",
+  "subject": "Physics & Chemistry (GS Science)",
+  "title": "Complete Physics & Chemistry: SI Units, Optics, Electricity, Formulas, Alloys & Periodic Table (100 PYQs)",
+  "subtitle": "50 Core Physics + 50 Core Chemistry • SSC, Railway & Defence Guaranteed Bank • Bilingual",
+  "questions": [
+    {
+      "id": "q_phychem_001",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "What is the SI unit of Electric Current?",
+      "questionHi": "विद्युत धारा (Electric Current) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Ohm",
+        "Ampere",
+        "Watt",
+        "Volt"
+      ],
+      "optionsHi": [
+        "ओम",
+        "एम्पियर (Ampere)",
+        "वाट",
+        "वोल्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "Current=Ampere, Voltage=Volt, Resistance=Ohm, Power=Watt, Charge=Coulomb!"
+    },
+    {
+      "id": "q_phychem_002",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "What is the SI unit of Force?",
+      "questionHi": "बल (Force) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Joule",
+        "Pascal",
+        "Newton",
+        "Watt"
+      ],
+      "optionsHi": [
+        "जूल",
+        "पास्कल",
+        "न्यूटन (Newton)",
+        "वाट"
+      ],
+      "correctIndex": 2,
+      "trick": "Force = Newton (kg·m/s²); Pressure = Pascal (N/m²); Work/Energy = Joule!"
+    },
+    {
+      "id": "q_phychem_003",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "A 'Light Year' (प्रकाश वर्ष) is a unit used to measure:",
+      "questionHi": "'प्रकाश वर्ष' (Light Year) किसे मापने की इकाई है?",
+      "optionsEn": [
+        "Speed of light",
+        "Intensity of light",
+        "Time",
+        "Astronomical Distance"
+      ],
+      "optionsHi": [
+        "प्रकाश की गति",
+        "प्रकाश की तीव्रता",
+        "समय",
+        "खगोलीय दूरी (Distance)"
+      ],
+      "correctIndex": 3,
+      "trick": "1 Light Year ≈ 9.46 × 10¹⁵ meters! Largest astronomical distance unit = Parsec (3.26 light years)."
+    },
+    {
+      "id": "q_phychem_004",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "What is the SI unit of Power of a Lens?",
+      "questionHi": "लेंस की क्षमता (Power of a Lens) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Hertz",
+        "Candela",
+        "Meter",
+        "Dioptre (D)"
+      ],
+      "optionsHi": [
+        "हर्ट्ज़",
+        "कैंडेला",
+        "मीटर",
+        "डायोप्टर (Dioptre)"
+      ],
+      "correctIndex": 3,
+      "trick": "P = 1 / f (in meters) -> Dioptre! Convex lens = +D, Concave lens = -D."
+    },
+    {
+      "id": "q_phychem_005",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "What is the SI unit of Frequency?",
+      "questionHi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Tesla",
+        "Decibel",
+        "Hertz (Hz)",
+        "Joule"
+      ],
+      "optionsHi": [
+        "टेस्ला",
+        "डेसिबल",
+        "हर्ट्ज़ (Hertz)",
+        "जूल"
+      ],
+      "correctIndex": 2,
+      "trick": "Frequency = Hertz (cycles/sec); Sound loudness = Decibel (dB); Magnetic field = Tesla!"
+    },
+    {
+      "id": "q_phychem_006",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "Which instrument is used to measure the purity/density of milk?",
+      "questionHi": "दूध की शुद्धता/घनत्व मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Hygrometer",
+        "Barometer",
+        "Hydrometer",
+        "Lactometer"
+      ],
+      "optionsHi": [
+        "हाइग्रोमीटर",
+        "बैरोमीटर",
+        "हाइड्रोमीटर",
+        "लैक्टोमीटर (Lactometer)"
+      ],
+      "correctIndex": 3,
+      "trick": "Lacto = Milk -> Lactometer (based on Archimedes' Principle)! Hygrometer = Humidity; Hydrometer = Liquid density."
+    },
+    {
+      "id": "q_phychem_007",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "Which instrument is used to measure very high temperatures (such as inside a furnace or the Sun)?",
+      "questionHi": "अत्यधिक उच्च तापमान (जैसे भट्टी या सूर्य) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Galvanometer",
+        "Pyrometer",
+        "Barometer",
+        "Thermometer"
+      ],
+      "optionsHi": [
+        "गैल्वेनोमीटर",
+        "पायरोमीटर (Pyrometer)",
+        "बैरोमीटर",
+        "थर्मामीटर"
+      ],
+      "correctIndex": 1,
+      "trick": "Pyro = Fire -> Pyrometer measures >800°C without touching!"
+    },
+    {
+      "id": "q_phychem_008",
+      "ruleId": 0,
+      "topic": "Physics Units",
+      "questionEn": "Which instrument is used to measure wind speed?",
+      "questionHi": "हवा की गति (wind speed) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Hygrometer",
+        "Anemometer",
+        "Altimeter",
+        "Barometer"
+      ],
+      "optionsHi": [
+        "हाइग्रोमीटर",
+        "एनीमोमीटर (Anemometer)",
+        "अल्टीमीटर",
+        "बैरोमीटर"
+      ],
+      "correctIndex": 1,
+      "trick": "Anemometer = Wind speed; Altimeter = Altitude; Fathometer = Ocean depth!"
+    },
+    {
+      "id": "q_phychem_009",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "Newton's First Law of Motion is also known as the:",
+      "questionHi": "न्यूटन के गति के प्रथम नियम को और किस नाम से जाना जाता है?",
+      "optionsEn": [
+        "Law of Action-Reaction",
+        "Law of Gravitation",
+        "Law of Momentum",
+        "Law of Inertia (जड़त्व का नियम)"
+      ],
+      "optionsHi": [
+        "क्रिया-प्रतिक्रिया का नियम",
+        "गुरुत्वाकर्षण का नियम",
+        "संवेग का नियम",
+        "जड़त्व का नियम (Law of Inertia)"
+      ],
+      "correctIndex": 3,
+      "trick": "1st = Inertia (seatbelt/falling forward when bus brakes); 2nd = F = ma; 3rd = Rocket propulsion/recoil of gun!"
+    },
+    {
+      "id": "q_phychem_010",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "Rocket propulsion works strictly on Newton's Third Law and the Principle of Conservation of:",
+      "questionHi": "रॉकेट प्रणोदन न्यूटन के तीसरे नियम और किसके संरक्षण के सिद्धांत पर कार्य करता है?",
+      "optionsEn": [
+        "Linear Momentum (रेखीय संवेग)",
+        "Volume",
+        "Mass",
+        "Charge"
+      ],
+      "optionsHi": [
+        "रेखीय संवेग (Linear Momentum)",
+        "आयतन",
+        "द्रव्यमान",
+        "आवेश"
+      ],
+      "correctIndex": 0,
+      "trick": "Rocket propulsion = Conservation of Linear Momentum!"
+    },
+    {
+      "id": "q_phychem_011",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "What is the Escape Velocity required for an object to leave Earth's gravitational pull?",
+      "questionHi": "पृथ्वी के गुरुत्वाकर्षण से बाहर निकलने के लिए आवश्यक पलायन वेग (Escape Velocity) कितना है?",
+      "optionsEn": [
+        "7.9 km/s",
+        "9.8 km/s",
+        "2.4 km/s",
+        "11.2 km/s"
+      ],
+      "optionsHi": [
+        "7.9 किमी/सेकंड",
+        "9.8 किमी/सेकंड",
+        "2.4 किमी/सेकंड",
+        "11.2 किमी/सेकंड"
+      ],
+      "correctIndex": 3,
+      "trick": "Earth escape velocity = 11.2 km/s; Moon = 2.38 km/s (no atmosphere on Moon because gas molecules exceed 2.38 km/s)!"
+    },
+    {
+      "id": "q_phychem_012",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "If a person weighs 60 N on Earth, what will be their WEIGHT and MASS on the Moon?",
+      "questionHi": "यदि किसी व्यक्ति का भार पृथ्वी पर 60 N है, तो चंद्रमा पर उसका भार (Weight) और द्रव्यमान (Mass) क्या होगा?",
+      "optionsEn": [
+        "Both become 1/6th",
+        "Weight 10 N; Mass unchanged",
+        "Weight 60 N; Mass 1/6th",
+        "Both become zero"
+      ],
+      "optionsHi": [
+        "दोनों 1/6 हो जाएंगे",
+        "भार 10 N; द्रव्यमान अपरिवर्तित",
+        "भार 60 N; द्रव्यमान 1/6",
+        "दोनों शून्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Weight = m×g becomes 1/6th (10 N) on Moon; MASS NEVER changes anywhere in the universe!"
+    },
+    {
+      "id": "q_phychem_013",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "Why are raindrops spherical in shape?",
+      "questionHi": "वर्षा की बूंदें गोलाकार क्यों होती हैं?",
+      "optionsEn": [
+        "Atmospheric pressure",
+        "Surface Tension (पृष्ठ तनाव)",
+        "Viscosity",
+        "Gravity"
+      ],
+      "optionsHi": [
+        "वायुमंडलीय दाब",
+        "पृष्ठ तनाव (Surface Tension)",
+        "श्यानता",
+        "गुरुत्वाकर्षण"
+      ],
+      "correctIndex": 1,
+      "trick": "Surface Tension minimizes surface area -> Sphere has the minimum surface area for a given volume!"
+    },
+    {
+      "id": "q_phychem_014",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "The rise of oil in the wick of a lamp and water in plant xylem is due to:",
+      "questionHi": "दीपक की बत्ती में तेल का ऊपर चढ़ना किस घटना के कारण होता है?",
+      "optionsEn": [
+        "Diffusion",
+        "Capillary Action (केशिकत्व)",
+        "Osmosis",
+        "Refraction"
+      ],
+      "optionsHi": [
+        "विसरण",
+        "केशिकत्व (Capillary Action)",
+        "परासरण",
+        "अपवर्तन"
+      ],
+      "correctIndex": 1,
+      "trick": "Capillarity = Oil wick, blotting paper, water rise in soil!"
+    },
+    {
+      "id": "q_phychem_015",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "At what temperature does water have its MAXIMUM density (and minimum volume)?",
+      "questionHi": "किस तापमान पर जल का घनत्व अधिकतम (और आयतन न्यूनतम) होता है?",
+      "optionsEn": [
+        "10°C",
+        "100°C",
+        "0°C",
+        "4°C"
+      ],
+      "optionsHi": [
+        "10°C",
+        "100°C",
+        "0°C",
+        "4°C"
+      ],
+      "correctIndex": 3,
+      "trick": "Anomalous expansion of water -> Max density at 4°C (that's why ice floats and fish survive under frozen lakes)!"
+    },
+    {
+      "id": "q_phychem_016",
+      "ruleId": 0,
+      "topic": "Physics Heat",
+      "questionEn": "At what temperature do the Celsius and Fahrenheit scales show the EXACT same numerical reading?",
+      "questionHi": "किस तापमान पर सेल्सियस और फारेनहाइट पैमाने बिल्कुल समान मान दिखाते हैं?",
+      "optionsEn": [
+        "-32°",
+        "32°",
+        "-40°",
+        "0°"
+      ],
+      "optionsHi": [
+        "-32°",
+        "32°",
+        "-40°",
+        "0°"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: C/5 = (F-32)/9 -> Put C = F = -40 -> -8 = -8!"
+    },
+    {
+      "id": "q_phychem_017",
+      "ruleId": 0,
+      "topic": "Physics Heat",
+      "questionEn": "Why does food cook much faster inside a Pressure Cooker?",
+      "questionHi": "प्रेशर कुकर के अंदर खाना बहुत तेजी से क्यों पकता है?",
+      "optionsEn": [
+        "Steam escapes quickly",
+        "High pressure lowers boiling point",
+        "Heat is lost",
+        "High pressure RAISES the boiling point of water above 100°C"
+      ],
+      "optionsHi": [
+        "भाप जल्दी निकलती है",
+        "उच्च दाब क्वथनांक घटाता है",
+        "ऊष्मा कम होती है",
+        "उच्च दाब पानी के क्वथनांक को 100°C से ऊपर बढ़ा देता है"
+      ],
+      "correctIndex": 3,
+      "trick": "Pressure ↑ -> Boiling Point ↑! (On high mountains, low pressure lowers boiling point -> takes longer to cook)."
+    },
+    {
+      "id": "q_phychem_018",
+      "ruleId": 0,
+      "topic": "Physics Heat",
+      "questionEn": "Heat from the Sun reaches Earth through the vacuum of space by which mode of heat transfer?",
+      "questionHi": "सूर्य की ऊष्मा अंतरिक्ष के निर्वात से पृथ्वी तक ऊष्मा संचरण की किस विधि से पहुँचती है?",
+      "optionsEn": [
+        "Convection",
+        "Conduction",
+        "Radiation (विकिरण)",
+        "Advection"
+      ],
+      "optionsHi": [
+        "संवहन",
+        "चालन",
+        "विकिरण (Radiation)",
+        "अभिवहन"
+      ],
+      "correctIndex": 2,
+      "trick": "Conduction = Solids; Convection = Liquids/Gases; Radiation = Needs NO medium (Sun to Earth)!"
+    },
+    {
+      "id": "q_phychem_019",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "What is the speed of light in vacuum?",
+      "questionHi": "निर्वात (vacuum) में प्रकाश की गति कितनी होती है?",
+      "optionsEn": [
+        "3 × 10⁸ m/s",
+        "332 m/s",
+        "3 × 10¹⁰ m/s",
+        "3 × 10⁶ m/s"
+      ],
+      "optionsHi": [
+        "3 × 10⁸ मी/से",
+        "332 मी/से",
+        "3 × 10¹⁰ मी/से",
+        "3 × 10⁶ मी/से"
+      ],
+      "correctIndex": 0,
+      "trick": "Light = 3 × 10⁸ m/s (takes ~8 min 20 sec from Sun to Earth); Sound in air ≈ 332–343 m/s!"
+    },
+    {
+      "id": "q_phychem_020",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "Optical fibers (used in high-speed internet) and the sparkling of a diamond work on which phenomenon?",
+      "questionHi": "ऑप्टिकल फाइबर और हीरे का चमकना प्रकाश की किस घटना पर आधारित है?",
+      "optionsEn": [
+        "Total Internal Reflection (पूर्ण आंतरिक परावर्तन)",
+        "Diffraction",
+        "Refraction",
+        "Polarization"
+      ],
+      "optionsHi": [
+        "पूर्ण आंतरिक परावर्तन (TIR)",
+        "विवर्तन",
+        "अपवर्तन",
+        "ध्रुवण"
+      ],
+      "correctIndex": 0,
+      "trick": "TIR = Optical fibers, Mirage in deserts, Sparkling of diamond, Endoscopy!"
+    },
+    {
+      "id": "q_phychem_021",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "Why does the sky appear blue and the Sun appear red at sunrise and sunset?",
+      "questionHi": "आकाश नीला और सूर्योदय/सूर्यास्त के समय सूर्य लाल क्यों दिखाई देता है?",
+      "optionsEn": [
+        "Scattering of Light (प्रकाश का प्रकीर्णन - Rayleigh)",
+        "Interference",
+        "Reflection",
+        "Dispersion"
+      ],
+      "optionsHi": [
+        "प्रकाश का प्रकीर्णन (Scattering of Light)",
+        "व्यतिकरण",
+        "परावर्तन",
+        "वर्ण विक्षेपण"
+      ],
+      "correctIndex": 0,
+      "trick": "Blue (short wavelength) scatters most -> Blue sky! Red (longest wavelength) scatters least -> Danger signals & sunset!"
+    },
+    {
+      "id": "q_phychem_022",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "Which type of mirror is used as a rear-view mirror in vehicles to get a wider field of view?",
+      "questionHi": "वाहनों में पीछे का दृश्य देखने (rear-view mirror) के लिए किस दर्पण का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Concave mirror",
+        "Plane mirror",
+        "Parabolic mirror",
+        "Convex mirror (उत्तल दर्पण)"
+      ],
+      "optionsHi": [
+        "अवतल दर्पण",
+        "समतल दर्पण",
+        "परवलयिक दर्पण",
+        "उत्तल दर्पण (Convex mirror)"
+      ],
+      "correctIndex": 3,
+      "trick": "Rear-view = Convex (always erect, diminished, wide field); Headlights/Shaving/Dentist = Concave!"
+    },
+    {
+      "id": "q_phychem_023",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "Which mirror is used by dentists, in shaving mirrors, and in car headlights?",
+      "questionHi": "दंत चिकित्सकों, शेविंग दर्पण और कार की हेडलाइट में किस दर्पण का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Cylindrical mirror",
+        "Concave mirror (अवतल दर्पण)",
+        "Plane mirror",
+        "Convex mirror"
+      ],
+      "optionsHi": [
+        "बेलनाकार दर्पण",
+        "अवतल दर्पण (Concave mirror)",
+        "समतल दर्पण",
+        "उत्तल दर्पण"
+      ],
+      "correctIndex": 1,
+      "trick": "Concave mirror magnifies close objects (dentist/shaving) & focuses parallel beams (headlights/solar furnace)!"
+    },
+    {
+      "id": "q_phychem_024",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "Twinkling of stars at night is caused by:",
+      "questionHi": "रात में तारों का टिमटिमाना किसके कारण होता है?",
+      "optionsEn": [
+        "Total Internal Reflection",
+        "Dispersion",
+        "Scattering",
+        "Atmospheric Refraction (वायुमंडलीय अपवर्तन)"
+      ],
+      "optionsHi": [
+        "पूर्ण आंतरिक परावर्तन",
+        "वर्ण विक्षेपण",
+        "प्रकीर्णन",
+        "वायुमंडलीय अपवर्तन (Atmospheric Refraction)"
+      ],
+      "correctIndex": 3,
+      "trick": "Atmospheric Refraction = Twinkling of stars, Early sunrise & Delayed sunset (2 min each)!"
+    },
+    {
+      "id": "q_phychem_025",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "In the visible spectrum (VIBGYOR), which color has the LONGEST wavelength and which bends the MOST in a prism?",
+      "questionHi": "दृश्य स्पेक्ट्रम (VIBGYOR) में किस रंग की तरंगदैर्ध्य सबसे अधिक होती है और प्रिज्म में कौन सबसे अधिक मुड़ता है?",
+      "optionsEn": [
+        "Green; Blue",
+        "Red (longest wavelength); Violet (bends most)",
+        "Red; Yellow",
+        "Violet; Red"
+      ],
+      "optionsHi": [
+        "हरा; नीला",
+        "लाल (अधिकतम तरंगदैर्ध्य); बैंगनी (सर्वाधिक विचलन)",
+        "लाल; पीला",
+        "बैंगनी; लाल"
+      ],
+      "correctIndex": 1,
+      "trick": "Red = Longest wavelength, least bending; Violet = Shortest wavelength, maximum bending!"
+    },
+    {
+      "id": "q_phychem_026",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "What are the three Primary Colors of Light (RGB — used in TV/mobile screens)?",
+      "questionHi": "प्रकाश के तीन प्राथमिक रंग (टीवी/मोबाइल स्क्रीन में प्रयुक्त) कौन से हैं?",
+      "optionsEn": [
+        "Red, Green, Blue (RGB)",
+        "Red, White, Black",
+        "Red, Yellow, Blue",
+        "Cyan, Magenta, Yellow"
+      ],
+      "optionsHi": [
+        "लाल, हरा, नीला (RGB)",
+        "लाल, सफेद, काला",
+        "लाल, पीला, नीला",
+        "सियान, मैजेंटा, पीला"
+      ],
+      "correctIndex": 0,
+      "trick": "RGB = Red, Green, Blue (mixing all 3 gives White light)!"
+    },
+    {
+      "id": "q_phychem_027",
+      "ruleId": 0,
+      "topic": "Physics Sound",
+      "questionEn": "Sound waves CANNOT travel through which of the following?",
+      "questionHi": "ध्वनि तरंगें निम्नलिखित में से किसमें गमन नहीं कर सकतीं?",
+      "optionsEn": [
+        "Air",
+        "Steel",
+        "Water",
+        "Vacuum (निर्वात)"
+      ],
+      "optionsHi": [
+        "हवा",
+        "स्टील",
+        "पानी",
+        "निर्वात (Vacuum)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sound is a mechanical longitudinal wave (needs medium). Speed: Solids (fastest) > Liquids > Gases!"
+    },
+    {
+      "id": "q_phychem_028",
+      "ruleId": 0,
+      "topic": "Physics Sound",
+      "questionEn": "What is the audible frequency range for a normal healthy human ear?",
+      "questionHi": "एक सामान्य स्वस्थ मानव कान के लिए श्रव्य आवृत्ति सीमा कितनी होती है?",
+      "optionsEn": [
+        "0 Hz to 100 Hz",
+        "100 Hz to 5,000 Hz",
+        "20 kHz to 100 kHz",
+        "20 Hz to 20,000 Hz (20 kHz)"
+      ],
+      "optionsHi": [
+        "0 Hz से 100 Hz",
+        "100 Hz से 5,000 Hz",
+        "20 kHz से 100 kHz",
+        "20 Hz से 20,000 Hz (20 kHz)"
+      ],
+      "correctIndex": 3,
+      "trick": "<20 Hz = Infrasonic (elephants/earthquakes); >20,000 Hz = Ultrasonic (bats/SONAR/ultrasound)!"
+    },
+    {
+      "id": "q_phychem_029",
+      "ruleId": 0,
+      "topic": "Physics Sound",
+      "questionEn": "SONAR (Sound Navigation and Ranging) used by submarines to detect underwater objects uses:",
+      "questionHi": "पनडुब्बियों द्वारा पानी के भीतर वस्तुओं का पता लगाने के लिए प्रयुक्त SONAR किन तरंगों का उपयोग करता है?",
+      "optionsEn": [
+        "X-rays",
+        "Ultrasonic waves (पराश्रव्य तरंगें)",
+        "Radio waves",
+        "Infrasonic waves"
+      ],
+      "optionsHi": [
+        "एक्स-रे",
+        "पराश्रव्य तरंगें (Ultrasonic waves)",
+        "रेडियो तरंगें",
+        "अवश्रव्य तरंगें"
+      ],
+      "correctIndex": 1,
+      "trick": "SONAR = Ultrasonic sound waves; RADAR = Radio/Microwaves!"
+    },
+    {
+      "id": "q_phychem_030",
+      "ruleId": 0,
+      "topic": "Physics Sound",
+      "questionEn": "What is the minimum distance required between a speaker and a reflecting wall to hear a clear ECHO?",
+      "questionHi": "स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए वक्ता और परावर्तक दीवार के बीच न्यूनतम दूरी कितनी होनी चाहिए?",
+      "optionsEn": [
+        "50 m",
+        "10 m",
+        "34 m",
+        "17.2 m (approx 17 m)"
+      ],
+      "optionsHi": [
+        "50 मी",
+        "10 मी",
+        "34 मी",
+        "17.2 मी (लगभग 17 मी)"
+      ],
+      "correctIndex": 3,
+      "trick": "Persistence of hearing = 0.1 s -> Distance = (344 × 0.1)/2 = 17.2 meters!"
+    },
+    {
+      "id": "q_phychem_031",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "According to Ohm's Law, the relationship between Voltage (V), Current (I), and Resistance (R) is:",
+      "questionHi": "ओम के नियम के अनुसार वोल्टेज (V), धारा (I) और प्रतिरोध (R) के बीच संबंध क्या है?",
+      "optionsEn": [
+        "I = V × R",
+        "R = V × I",
+        "V = I × R",
+        "V = I / R"
+      ],
+      "optionsHi": [
+        "I = V × R",
+        "R = V × I",
+        "V = I × R",
+        "V = I / R"
+      ],
+      "correctIndex": 2,
+      "trick": "V = I R (at constant temperature)!"
+    },
+    {
+      "id": "q_phychem_032",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "The filament of an electric bulb is made of which metal due to its extremely high melting point (~3,422°C)?",
+      "questionHi": "अत्यधिक उच्च गलनांक (~3,422°C) के कारण बिजली के बल्ब का फिलामेंट किस धातु का बना होता है?",
+      "optionsEn": [
+        "Nichrome",
+        "Copper",
+        "Tungsten (W)",
+        "Aluminium"
+      ],
+      "optionsHi": [
+        "नाइक्रोम",
+        "तांबा",
+        "टंगस्टन (Tungsten - W)",
+        "एल्युमिनियम"
+      ],
+      "correctIndex": 2,
+      "trick": "Bulb filament = Tungsten (W); Electric heater coil = Nichrome; Fuse wire = Tin + Lead (low melting point)!"
+    },
+    {
+      "id": "q_phychem_033",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "An Electric Fuse wire (safety device connected in SERIES) must have:",
+      "questionHi": "इलेक्ट्रिक फ्यूज वायर (जो श्रेणीक्रम में जुड़ा होता है) में क्या गुण होने चाहिए?",
+      "optionsEn": [
+        "High melting point & low resistance",
+        "Zero resistance",
+        "High melting point & high resistance",
+        "Low melting point & high resistance"
+      ],
+      "optionsHi": [
+        "उच्च गलनांक व निम्न प्रतिरोध",
+        "शून्य प्रतिरोध",
+        "उच्च गलनांक व उच्च प्रतिरोध",
+        "निम्न गलनांक व उच्च प्रतिरोध"
+      ],
+      "correctIndex": 3,
+      "trick": "Melts instantly on overload to break the circuit! Made of Tin (Sn) + Lead (Pb) alloy."
+    },
+    {
+      "id": "q_phychem_034",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "How are electrical appliances wired in domestic household circuits?",
+      "questionHi": "घरेलू विद्युत परिपथों में बिजली के उपकरण किस क्रम में जोड़े जाते हैं?",
+      "optionsEn": [
+        "Parallel (समानांतर क्रम)",
+        "Mixed",
+        "Random",
+        "Series"
+      ],
+      "optionsHi": [
+        "समानांतर क्रम (Parallel)",
+        "मिश्रित",
+        "यादृच्छिक",
+        "श्रेणीक्रम"
+      ],
+      "correctIndex": 0,
+      "trick": "Parallel ensures every appliance gets full 220V (50 Hz in India) and operates independently!"
+    },
+    {
+      "id": "q_phychem_035",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "1 Kilowatt-hour (1 kWh — '1 Unit' on an electricity bill) is equal to how many Joules?",
+      "questionHi": "1 किलोवाट-घंटा (बिजली बिल की '1 यूनिट') कितने जूल के बराबर होती है?",
+      "optionsEn": [
+        "3600 J",
+        "1000 J",
+        "3.6 × 10⁶ J",
+        "3.6 × 10³ J"
+      ],
+      "optionsHi": [
+        "3600 J",
+        "1000 J",
+        "3.6 × 10⁶ J",
+        "3.6 × 10³ J"
+      ],
+      "correctIndex": 2,
+      "trick": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ Joules!"
+    },
+    {
+      "id": "q_phychem_036",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "Which device converts Alternating Current (AC) into Direct Current (DC)?",
+      "questionHi": "कौन सा उपकरण प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में बदलता है?",
+      "optionsEn": [
+        "Rectifier (दिष्टकारी)",
+        "Dynamo",
+        "Inverter",
+        "Transformer"
+      ],
+      "optionsHi": [
+        "रेक्टिफायर (Rectifier)",
+        "डायनेमो",
+        "इन्वर्टर",
+        "ट्रांसफार्मर"
+      ],
+      "correctIndex": 0,
+      "trick": "AC -> DC = Rectifier; DC -> AC = Inverter; Mechanical -> Electrical = Dynamo/Generator; Electrical -> Mechanical = Motor!"
+    },
+    {
+      "id": "q_phychem_037",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "A Transformer works on the principle of Mutual Induction and operates ONLY on:",
+      "questionHi": "ट्रांसफार्मर अन्योन्य प्रेरण (Mutual Induction) के सिद्धांत पर काम करता है और यह केवल किस पर चलता है?",
+      "optionsEn": [
+        "Both AC and DC",
+        "Alternating Current (AC)",
+        "Static charge",
+        "Direct Current (DC)"
+      ],
+      "optionsHi": [
+        "AC और DC दोनों",
+        "प्रत्यावर्ती धारा (AC)",
+        "स्थिर आवेश",
+        "दिष्ट धारा (DC)"
+      ],
+      "correctIndex": 1,
+      "trick": "Transformer works ONLY on AC (never DC)!"
+    },
+    {
+      "id": "q_phychem_038",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "Which metal is the BEST conductor of electricity at room temperature?",
+      "questionHi": "कमरे के तापमान पर बिजली का सबसे अच्छा सुचालक (best conductor) कौन सी धातु है?",
+      "optionsEn": [
+        "Gold",
+        "Aluminium",
+        "Copper",
+        "Silver (Ag)"
+      ],
+      "optionsHi": [
+        "सोना",
+        "एल्युमिनियम",
+        "तांबा",
+        "चांदी (Silver - Ag)"
+      ],
+      "correctIndex": 3,
+      "trick": "Best conductor = Silver (Ag), followed by Copper (Cu) & Gold (Au)!"
+    },
+    {
+      "id": "q_phychem_039",
+      "ruleId": 0,
+      "topic": "Physics Modern",
+      "questionEn": "The Sun and stars generate immense energy through which nuclear reaction?",
+      "questionHi": "सूर्य और तारे किस नाभिकीय अभिक्रिया के माध्यम से अपार ऊर्जा उत्पन्न करते हैं?",
+      "optionsEn": [
+        "Nuclear Fusion (नाभिकीय संलयन)",
+        "Radioactive decay",
+        "Nuclear Fission",
+        "Chemical combustion"
+      ],
+      "optionsHi": [
+        "नाभिकीय संलयन (Nuclear Fusion)",
+        "रेडियोधर्मी क्षय",
+        "नाभिकीय विखंडन",
+        "रासायनिक दहन"
+      ],
+      "correctIndex": 0,
+      "trick": "Sun & Hydrogen Bomb = Nuclear Fusion (H -> He); Atom Bomb & Nuclear Reactors = Nuclear Fission (U-235)!"
+    },
+    {
+      "id": "q_phychem_040",
+      "ruleId": 0,
+      "topic": "Physics Modern",
+      "questionEn": "In a Nuclear Reactor, Heavy Water (D₂O) and Graphite are used as:",
+      "questionHi": "परमाणु रिएक्टर में भारी जल (D₂O) और ग्रेफाइट का उपयोग किस रूप में किया जाता है?",
+      "optionsEn": [
+        "Shielding",
+        "Control rods",
+        "Fuel",
+        "Moderator (मंदक — slows down neutrons)"
+      ],
+      "optionsHi": [
+        "कवच",
+        "नियंत्रण छड़ें",
+        "ईंधन",
+        "मंदक (Moderator — न्यूट्रॉन को धीमा करने हेतु)"
+      ],
+      "correctIndex": 3,
+      "trick": "Moderator = Heavy Water (D₂O)/Graphite; Control Rods = Boron/Cadmium (absorb neutrons)!"
+    },
+    {
+      "id": "q_phychem_041",
+      "ruleId": 0,
+      "topic": "Physics Modern",
+      "questionEn": "Who discovered X-Rays in 1895 (winner of the 1st Nobel Prize in Physics in 1901)?",
+      "questionHi": "1895 में एक्स-रे की खोज किसने की थी (1901 के पहले भौतिकी नोबेल विजेता)?",
+      "optionsEn": [
+        "Albert Einstein",
+        "Wilhelm Conrad Roentgen",
+        "J. J. Thomson",
+        "Marie Curie"
+      ],
+      "optionsHi": [
+        "अल्बर्ट आइंस्टीन",
+        "विल्हेम कॉनराड रॉन्टगन",
+        "जे. जे. थॉमसन",
+        "मैरी क्यूरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Roentgen = X-rays; Henri Becquerel = Radioactivity; Einstein = Photoelectric Effect (Nobel 1921)!"
+    },
+    {
+      "id": "q_phychem_042",
+      "ruleId": 0,
+      "topic": "Physics Modern",
+      "questionEn": "Who discovered the Electron, Proton, and Neutron respectively?",
+      "questionHi": "इलेक्ट्रॉन, प्रोटॉन और न्यूट्रॉन की खोज क्रमशः किसने की थी?",
+      "optionsEn": [
+        "Dalton, Thomson, Chadwick",
+        "Thomson, Rutherford/Goldstein, Chadwick",
+        "Chadwick, Thomson, Bohr",
+        "Bohr, Dalton, Rutherford"
+      ],
+      "optionsHi": [
+        "डाल्टन, थॉमसन, चैडविक",
+        "थॉमसन, रदरफोर्ड/गोल्डस्टीन, चैडविक",
+        "चैडविक, थॉमसन, बोहर",
+        "बोहर, डाल्टन, रदरफोर्ड"
+      ],
+      "correctIndex": 1,
+      "trick": "Desi Trick 'ईंट पर नाच' (E-T, P-R, N-C): Electron-Thomson, Proton-Rutherford/Goldstein, Neutron-Chadwick!"
+    },
+    {
+      "id": "q_phychem_043",
+      "ruleId": 0,
+      "topic": "Physics Modern",
+      "questionEn": "Which Indian physicist won the 1930 Nobel Prize in Physics for the scattering of light (Raman Effect)?",
+      "questionHi": "प्रकाश के प्रकीर्णन (रमन प्रभाव) के लिए 1930 का भौतिकी नोबेल किस भारतीय वैज्ञानिक ने जीता?",
+      "optionsEn": [
+        "Homi Bhabha",
+        "Meghnad Saha",
+        "Satyendra Nath Bose",
+        "Sir C. V. Raman"
+      ],
+      "optionsHi": [
+        "होमी भाभा",
+        "मेघनाद साहा",
+        "सत्येंद्र नाथ बोस",
+        "सर सी. वी. रमन"
+      ],
+      "correctIndex": 3,
+      "trick": "Discovered on 28 February 1928 -> National Science Day = 28 February!"
+    },
+    {
+      "id": "q_phychem_044",
+      "ruleId": 0,
+      "topic": "Physics Space",
+      "questionEn": "What is the time period of a Geostationary Satellite orbiting Earth?",
+      "questionHi": "पृथ्वी की परिक्रमा करने वाले भू-स्थिर उपग्रह (Geostationary Satellite) का आवर्तकाल कितना होता है?",
+      "optionsEn": [
+        "24 hours (at ~35,786 km altitude)",
+        "12 hours",
+        "90 minutes",
+        "365 days"
+      ],
+      "optionsHi": [
+        "24 घंटे (~35,786 किमी ऊंचाई पर)",
+        "12 घंटे",
+        "90 मिनट",
+        "365 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "24 hours (matches Earth's rotation from West to East)!"
+    },
+    {
+      "id": "q_phychem_045",
+      "ruleId": 0,
+      "topic": "Physics Optics",
+      "questionEn": "Why is a danger signal light always RED in color?",
+      "questionHi": "खतरे का सिग्नल हमेशा लाल रंग का ही क्यों होता है?",
+      "optionsEn": [
+        "Red is cheapest",
+        "Red has the longest wavelength and scatters the LEAST in fog/smoke",
+        "Red looks scary",
+        "Red has highest frequency"
+      ],
+      "optionsHi": [
+        "लाल सबसे सस्ता है",
+        "लाल की तरंगदैर्ध्य सबसे अधिक होती है और कोहरे/धुएं में सबसे कम फैलता है",
+        "लाल डरावना लगता है",
+        "लाल की आवृत्ति सर्वाधिक है"
+      ],
+      "correctIndex": 1,
+      "trick": "Longest wavelength = Least scattering = Visible from far away even in fog!"
+    },
+    {
+      "id": "q_phychem_046",
+      "ruleId": 0,
+      "topic": "Physics Electricity",
+      "questionEn": "Which gas is commonly filled inside incandescent electric bulbs to prevent oxidation of the tungsten filament?",
+      "questionHi": "टंगस्टन फिलामेंट को ऑक्सीकरण से बचाने के लिए बिजली के बल्ब में सामान्यतः कौन सी गैस भरी जाती है?",
+      "optionsEn": [
+        "Argon / Nitrogen (inert gases)",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Oxygen"
+      ],
+      "optionsHi": [
+        "आर्गन / नाइट्रोजन (अक्रिय गैसें)",
+        "कार्बन डाइऑक्साइड",
+        "हाइड्रोजन",
+        "ऑक्सीजन"
+      ],
+      "correctIndex": 0,
+      "trick": "Inert Argon (+ Nitrogen) stops filament evaporation and oxidation!"
+    },
+    {
+      "id": "q_phychem_047",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "A washing machine dryer and cream separator (milk centrifuge) work on which force?",
+      "questionHi": "वॉशिंग मशीन ड्रायर और दूध से मक्खन निकालने की मशीन किस बल पर काम करती है?",
+      "optionsEn": [
+        "Gravitational force",
+        "Centrifugal Force (अपकेंद्रीय बल)",
+        "Magnetic force",
+        "Frictional force"
+      ],
+      "optionsHi": [
+        "गुरुत्वाकर्षण बल",
+        "अपकेंद्रीय बल (Centrifugal Force)",
+        "चुंबकीय बल",
+        "घर्षण बल"
+      ],
+      "correctIndex": 1,
+      "trick": "Centrifugal Force pushes outward away from the center!"
+    },
+    {
+      "id": "q_phychem_048",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "Hydraulic brakes and hydraulic lifts in automobiles operate on which principle?",
+      "questionHi": "वाहनों में हाइड्रोलिक ब्रेक और हाइड्रोलिक लिफ्ट किस सिद्धांत पर काम करते हैं?",
+      "optionsEn": [
+        "Bernoulli's Principle",
+        "Boyle's Law",
+        "Pascal's Law (पास्कल का नियम)",
+        "Archimedes' Principle"
+      ],
+      "optionsHi": [
+        "बर्नौली का सिद्धांत",
+        "बॉयल का नियम",
+        "पास्कल का नियम (Pascal's Law)",
+        "आर्किमिडीज का सिद्धांत"
+      ],
+      "correctIndex": 2,
+      "trick": "Pascal's Law: Pressure applied to a confined fluid is transmitted equally in all directions!"
+    },
+    {
+      "id": "q_phychem_049",
+      "ruleId": 0,
+      "topic": "Physics Mechanics",
+      "questionEn": "Why does a ship made of iron float on water while an iron nail sinks?",
+      "questionHi": "लोहे से बना जहाज पानी पर तैरता है जबकि लोहे की कील डूब जाती है, क्यों?",
+      "optionsEn": [
+        "Archimedes' Principle (ship's hollow shape displaces water equal to its weight)",
+        "Surface tension",
+        "Gravity is less on ships",
+        "Magnetism"
+      ],
+      "optionsHi": [
+        "आर्किमिडीज का सिद्धांत (जहाज का खोखला आकार अपने भार के बराबर पानी हटाता है)",
+        "पृष्ठ तनाव",
+        "जहाज पर गुरुत्व कम है",
+        "चुंबकत्व"
+      ],
+      "correctIndex": 0,
+      "trick": "Average density of hollow ship < density of water -> Buoyant force supports it!"
+    },
+    {
+      "id": "q_phychem_050",
+      "ruleId": 0,
+      "topic": "Physics Waves",
+      "questionEn": "Which electromagnetic waves have the HIGHEST frequency and penetrating power?",
+      "questionHi": "किन विद्युतचुंबकीय तरंगों की आवृत्ति और भेदन क्षमता (penetrating power) सर्वाधिक होती है?",
+      "optionsEn": [
+        "Microwaves",
+        "Infrared rays",
+        "Gamma Rays (गामा किरणें)",
+        "Radio waves"
+      ],
+      "optionsHi": [
+        "माइक्रोवेव",
+        "अवरक्त किरणें",
+        "गामा किरणें (Gamma Rays)",
+        "रेडियो तरंगें"
+      ],
+      "correctIndex": 2,
+      "trick": "Gamma Rays = Highest frequency & energy; Radio waves = Longest wavelength!"
+    },
+    {
+      "id": "q_phychem_051",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "What is the chemical name and formula of Baking Soda?",
+      "questionHi": "बेकिंग सोडा (खाने का सोडा) का रासायनिक नाम और सूत्र क्या है?",
+      "optionsEn": [
+        "Sodium Bicarbonate (NaHCO₃)",
+        "Calcium Carbonate (CaCO₃)",
+        "Sodium Carbonate (Na₂CO₃)",
+        "Sodium Hydroxide (NaOH)"
+      ],
+      "optionsHi": [
+        "सोडियम बाइकार्बोनेट (NaHCO₃)",
+        "कैल्शियम कार्बोनेट",
+        "सोडियम कार्बोनेट",
+        "सोडियम हाइड्रॉक्साइड"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick: 'BI' in Baking -> Sodium BIcarbonate (NaHCO₃); Washing Soda = Na₂CO₃·10H₂O!"
+    },
+    {
+      "id": "q_phychem_052",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "What is the chemical formula of Bleaching Powder (Calcium Oxychloride)?",
+      "questionHi": "ब्लीचिंग पाउडर (विरंजक चूर्ण) का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "CaCO₃",
+        "CaOCl₂",
+        "Ca(OH)₂",
+        "CaSO₄"
+      ],
+      "optionsHi": [
+        "CaCO₃",
+        "CaOCl₂",
+        "Ca(OH)₂",
+        "CaSO₄"
+      ],
+      "correctIndex": 1,
+      "trick": "Bleaching Powder = CaOCl₂; Quick Lime = CaO; Slaked Lime = Ca(OH)₂; Chalk/Marble = CaCO₃!"
+    },
+    {
+      "id": "q_phychem_053",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "What is the chemical formula of Plaster of Paris (POP)?",
+      "questionHi": "प्लास्टर ऑफ पेरिस (POP) का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "CaSO₄ · 2H₂O",
+        "CaCO₃",
+        "Na₂SO₄",
+        "CaSO₄ · ½H₂O"
+      ],
+      "optionsHi": [
+        "CaSO₄ · 2H₂O",
+        "CaCO₃",
+        "Na₂SO₄",
+        "CaSO₄ · ½H₂O"
+      ],
+      "correctIndex": 3,
+      "trick": "Gypsum = CaSO₄·2H₂O; Heat Gypsum at 373K -> Plaster of Paris = CaSO₄·½H₂O!"
+    },
+    {
+      "id": "q_phychem_054",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "What is 'Dry Ice' chemically?",
+      "questionHi": "'शुष्क बर्फ' (Dry Ice) रासायनिक रूप से क्या है?",
+      "optionsEn": [
+        "Solid Nitrogen",
+        "Frozen water",
+        "Solid Carbon Dioxide (CO₂)",
+        "Calcium Oxide"
+      ],
+      "optionsHi": [
+        "ठोस नाइट्रोजन",
+        "जमा हुआ पानी",
+        "ठोस कार्बन डाइऑक्साइड (Solid CO₂)",
+        "कैल्शियम ऑक्साइड"
+      ],
+      "correctIndex": 2,
+      "trick": "Dry Ice sublimates directly from solid to gas without melting into liquid!"
+    },
+    {
+      "id": "q_phychem_055",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "Which gas is famously known as 'Laughing Gas'?",
+      "questionHi": "किस गैस को 'लाफिंग गैस' (हंसाने वाली गैस) कहा जाता है?",
+      "optionsEn": [
+        "Nitric Oxide (NO)",
+        "Nitrous Oxide (N₂O)",
+        "Nitrogen Dioxide (NO₂)",
+        "Ammonia (NH₃)"
+      ],
+      "optionsHi": [
+        "नाइट्रिक ऑक्साइड",
+        "नाइट्रस ऑक्साइड (N₂O)",
+        "नाइट्रोजन डाइऑक्साइड",
+        "अमोनिया"
+      ],
+      "correctIndex": 1,
+      "trick": "Laughing Gas = Nitrous Oxide (N₂O)!"
+    },
+    {
+      "id": "q_phychem_056",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "What is 'Aqua Regia' (Royal Water — capable of dissolving Gold and Platinum)?",
+      "questionHi": "'एक्वा रेजिया' (अम्लराज — जो सोने और प्लैटिनम को घोल सकता है) किसका मिश्रण है?",
+      "optionsEn": [
+        "H₂SO₄ + HCl",
+        "3 parts HCl + 1 part HNO₃",
+        "H₂SO₄ + HNO₃",
+        "3 parts HNO₃ + 1 part HCl"
+      ],
+      "optionsHi": [
+        "H₂SO₄ + HCl",
+        "3 भाग HCl + 1 भाग HNO₃",
+        "H₂SO₄ + HNO₃",
+        "3 भाग HNO₃ + 1 भाग HCl"
+      ],
+      "correctIndex": 1,
+      "trick": "Ratio 3:1 -> 3 parts Concentrated HCl + 1 part Concentrated HNO₃!"
+    },
+    {
+      "id": "q_phychem_057",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "Which acid is called the 'King of Chemicals' (Oil of Vitriol) and used in car lead-acid batteries?",
+      "questionHi": "किस अम्ल को 'रसायनों का राजा' कहा जाता है और कार की बैटरी में उपयोग किया जाता है?",
+      "optionsEn": [
+        "Nitric acid",
+        "Sulfuric Acid (H₂SO₄)",
+        "Hydrochloric acid",
+        "Acetic acid"
+      ],
+      "optionsHi": [
+        "नाइट्रिक अम्ल",
+        "सल्फ्यूरिक अम्ल (H₂SO₄)",
+        "हाइड्रोक्लोरिक अम्ल",
+        "एसिटिक अम्ल"
+      ],
+      "correctIndex": 1,
+      "trick": "H₂SO₄ = King of Chemicals & Car Battery Acid!"
+    },
+    {
+      "id": "q_phychem_058",
+      "ruleId": 0,
+      "topic": "Chemistry Formulas",
+      "questionEn": "What is the chemical name of 'Blue Vitriol' (नीला थोथा)?",
+      "questionHi": "'नीला थोथा' (Blue Vitriol) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Copper Sulfate (CuSO₄ · 5H₂O)",
+        "Zinc Sulfate",
+        "Ferrous Sulfate",
+        "Magnesium Sulfate"
+      ],
+      "optionsHi": [
+        "कॉपर सल्फेट (CuSO₄ · 5H₂O)",
+        "जिंक सल्फेट",
+        "फेरस सल्फेट",
+        "मैग्नीशियम सल्फेट"
+      ],
+      "correctIndex": 0,
+      "trick": "Blue = Copper Sulfate; Green = Ferrous Sulfate; White = Zinc Sulfate!"
+    },
+    {
+      "id": "q_phychem_059",
+      "ruleId": 0,
+      "topic": "Acids & Bases",
+      "questionEn": "Which acid is found in Vinegar (सिरका)?",
+      "questionHi": "सिरके (Vinegar) में कौन सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Acetic acid (CH₃COOH)",
+        "Formic acid",
+        "Citric acid",
+        "Oxalic acid"
+      ],
+      "optionsHi": [
+        "एसिटिक अम्ल (Acetic acid)",
+        "फॉर्मिक अम्ल",
+        "सिट्रिक अम्ल",
+        "ऑक्सालिक अम्ल"
+      ],
+      "correctIndex": 0,
+      "trick": "Vinegar = 5–8% Acetic acid!"
+    },
+    {
+      "id": "q_phychem_060",
+      "ruleId": 0,
+      "topic": "Acids & Bases",
+      "questionEn": "Which acid is injected by the sting of an ant or bee?",
+      "questionHi": "चींटी या मधुमक्खी के डंक में कौन सा अम्ल होता है?",
+      "optionsEn": [
+        "Acetic acid",
+        "Formic Acid (Methanoic acid)",
+        "Tartaric acid",
+        "Malic acid"
+      ],
+      "optionsHi": [
+        "एसिटिक अम्ल",
+        "फॉर्मिक अम्ल (मेथेनोइक अम्ल)",
+        "टार्टरिक अम्ल",
+        "मैलिक अम्ल"
+      ],
+      "correctIndex": 1,
+      "trick": "Ant/Nettle sting = Formic acid; Tamarind/Grapes = Tartaric; Apple = Malic; Tomato/Spinach = Oxalic; Lemon = Citric!"
+    },
+    {
+      "id": "q_phychem_061",
+      "ruleId": 0,
+      "topic": "Acids & Bases",
+      "questionEn": "On the pH scale (0 to 14), acids have a pH ___, neutral water is ___, and bases are ___.",
+      "questionHi": "pH पैमाने (0 से 14) पर अम्ल का pH ___, उदासीन जल ___ और क्षार ___ होता है।",
+      "optionsEn": [
+        "<5, 7, >10",
+        ">7, 7, <7",
+        "<7, 7, >7",
+        "0, 5, 10"
+      ],
+      "optionsHi": [
+        "<5, 7, >10",
+        ">7, 7, <7",
+        "<7, 7, >7",
+        "0, 5, 10"
+      ],
+      "correctIndex": 2,
+      "trick": "pH scale invented by S. P. L. Sorensen! Acid turns BLUE litmus RED (ABR); Base turns RED litmus BLUE!"
+    },
+    {
+      "id": "q_phychem_062",
+      "ruleId": 0,
+      "topic": "Acids & Bases",
+      "questionEn": "What is 'Milk of Magnesia' (used as an antacid to neutralize stomach acidity) chemically?",
+      "questionHi": "पेट की अम्लता दूर करने वाले एंटासिड 'मिल्क ऑफ मैग्नीशिया' का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Magnesium Oxide",
+        "Sodium Hydroxide",
+        "Magnesium Hydroxide — Mg(OH)₂",
+        "Magnesium Sulfate"
+      ],
+      "optionsHi": [
+        "मैग्नीशियम ऑक्साइड",
+        "सोडियम हाइड्रॉक्साइड",
+        "मैग्नीशियम हाइड्रॉक्साइड — Mg(OH)₂",
+        "मैग्नीशियम सल्फेट"
+      ],
+      "correctIndex": 2,
+      "trick": "Mg(OH)₂ (pH ≈ 10.5) safely neutralizes excess stomach HCl!"
+    },
+    {
+      "id": "q_phychem_063",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Brass (पीतल) and Bronze (कांसा) are alloys of Copper with which metals respectively?",
+      "questionHi": "पीतल (Brass) और कांसा (Bronze) तांबे के साथ क्रमशः किन धातुओं की मिश्रधातुएँ हैं?",
+      "optionsEn": [
+        "Lead and Nickel",
+        "Zinc (Zn) and Tin (Sn)",
+        "Tin and Zinc",
+        "Iron and Chromium"
+      ],
+      "optionsHi": [
+        "सीसा और निकेल",
+        "जिंक (Zn) और टिन (Sn)",
+        "टिन और जिंक",
+        "लोहा और क्रोमियम"
+      ],
+      "correctIndex": 1,
+      "trick": "Desi Trick: 'पिताजी' -> पीतल = तांबा + जिंक (Cu+Zn)! Bronze (कांसा) = Cu + Sn (Tin)!"
+    },
+    {
+      "id": "q_phychem_064",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Solder (used to join electrical wires) is an alloy of which two metals?",
+      "questionHi": "बिजली के तार जोड़ने वाला सोल्डर (टाँका) किन दो धातुओं की मिश्रधातु है?",
+      "optionsEn": [
+        "Copper + Zinc",
+        "Copper + Tin",
+        "Lead (Pb) + Tin (Sn)",
+        "Iron + Carbon"
+      ],
+      "optionsHi": [
+        "तांबा + जिंक",
+        "तांबा + टिन",
+        "सीसा (Pb) + टिन (Sn)",
+        "लोहा + कार्बन"
+      ],
+      "correctIndex": 2,
+      "trick": "Solder = Lead + Tin (low melting point)!"
+    },
+    {
+      "id": "q_phychem_065",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Stainless Steel is an alloy of Iron with Carbon, Chromium, and:",
+      "questionHi": "स्टेनलेस स्टील लोहे के साथ कार्बन, क्रोमियम और किस धातु की मिश्रधातु है?",
+      "optionsEn": [
+        "Lead",
+        "Tin",
+        "Nickel (Ni)",
+        "Zinc"
+      ],
+      "optionsHi": [
+        "सीसा",
+        "टिन",
+        "निकेल (Nickel)",
+        "जिंक"
+      ],
+      "correctIndex": 2,
+      "trick": "Stainless Steel = Fe + Cr (prevents rust!) + Ni + C!"
+    },
+    {
+      "id": "q_phychem_066",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Which metal is coated on Iron sheets during 'Galvanization' to prevent rusting?",
+      "questionHi": "लोहे को जंग से बचाने के लिए 'गैल्वनीकरण' (Galvanization) में किस धातु की परत चढ़ाई जाती है?",
+      "optionsEn": [
+        "Tin",
+        "Zinc (Zn)",
+        "Copper",
+        "Aluminium"
+      ],
+      "optionsHi": [
+        "टिन",
+        "जस्ता / जिंक (Zinc)",
+        "तांबा",
+        "एल्युमिनियम"
+      ],
+      "correctIndex": 1,
+      "trick": "Galvanization = Zinc coating on iron!"
+    },
+    {
+      "id": "q_phychem_067",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Which is the ONLY metal that exists in LIQUID state at room temperature?",
+      "questionHi": "कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन सी है?",
+      "optionsEn": [
+        "Gallium",
+        "Bromine",
+        "Mercury (Hg)",
+        "Sodium"
+      ],
+      "optionsHi": [
+        "गैलियम",
+        "ब्रोमीन",
+        "पारा (Mercury - Hg)",
+        "सोडियम"
+      ],
+      "correctIndex": 2,
+      "trick": "Liquid Metal = Mercury (Hg); Liquid NON-Metal = Bromine (Br)!"
+    },
+    {
+      "id": "q_phychem_068",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Which is the ONLY NON-METAL that is a liquid at room temperature?",
+      "questionHi": "कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र अधातु (Non-metal) कौन सी है?",
+      "optionsEn": [
+        "Iodine",
+        "Chlorine",
+        "Bromine (Br)",
+        "Mercury"
+      ],
+      "optionsHi": [
+        "आयोडीन",
+        "क्लोरीन",
+        "ब्रोमीन (Bromine)",
+        "पारा"
+      ],
+      "correctIndex": 2,
+      "trick": "Bromine (Br) = Reddish-brown liquid non-metal!"
+    },
+    {
+      "id": "q_phychem_069",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Why are Sodium (Na) and Potassium (K) stored immersed in Kerosene oil?",
+      "questionHi": "सोडियम (Na) और पोटेशियम (K) को मिट्टी के तेल (केरोसिन) में डुबोकर क्यों रखा जाता है?",
+      "optionsEn": [
+        "They melt in air",
+        "They turn into gas",
+        "They react violently/catch fire with air and water",
+        "To make them shiny"
+      ],
+      "optionsHi": [
+        "वे हवा में पिघलते हैं",
+        "वे गैस बन जाते हैं",
+        "वे हवा और पानी के साथ तीव्र अभिक्रिया कर आग पकड़ लेते हैं",
+        "चमक के लिए"
+      ],
+      "correctIndex": 2,
+      "trick": "Soft metals (can be cut with a knife) + ultra-reactive with O₂/H₂O!"
+    },
+    {
+      "id": "q_phychem_070",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "What is the main ore of Aluminium (Al)?",
+      "questionHi": "एल्युमिनियम (Al) का मुख्य अयस्क (ore) कौन सा है?",
+      "optionsEn": [
+        "Galena",
+        "Hematite",
+        "Cinnabar",
+        "Bauxite (बॉक्साइट)"
+      ],
+      "optionsHi": [
+        "गैलेना",
+        "हेमेटाइट",
+        "सिनेबार",
+        "बॉक्साइट (Bauxite)"
+      ],
+      "correctIndex": 3,
+      "trick": "Big 4 Ores: Iron=Hematite/Magnetite, Aluminium=Bauxite, Lead=Galena, Mercury=Cinnabar!"
+    },
+    {
+      "id": "q_phychem_071",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Which is the most abundant METAL in the Earth's crust?",
+      "questionHi": "पृथ्वी की भूपर्पटी (crust) में सर्वाधिक मात्रा में पाई जाने वाली धातु कौन सी है?",
+      "optionsEn": [
+        "Iron",
+        "Calcium",
+        "Aluminium (Al)",
+        "Copper"
+      ],
+      "optionsHi": [
+        "लोहा",
+        "कैल्शियम",
+        "एल्युमिनियम (Al)",
+        "तांबा"
+      ],
+      "correctIndex": 2,
+      "trick": "Crust Element order: Oxygen(46%) > Silicon(28%) > Aluminium(8% — #1 metal) > Iron(5% — #2 metal)!"
+    },
+    {
+      "id": "q_phychem_072",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "Pure Gold is 24 Karat. What percentage of pure gold is in 18 Karat gold?",
+      "questionHi": "शुद्ध सोना 24 कैरेट का होता है। 18 कैरेट सोने में शुद्ध सोने का प्रतिशत कितना होता है?",
+      "optionsEn": [
+        "80%",
+        "75%",
+        "60%",
+        "91.6%"
+      ],
+      "optionsHi": [
+        "80%",
+        "75%",
+        "60%",
+        "91.6%"
+      ],
+      "correctIndex": 1,
+      "trick": "18 / 24 × 100 = 75%! (22K = 91.6%)."
+    },
+    {
+      "id": "q_phychem_073",
+      "ruleId": 0,
+      "topic": "Metals & Alloys",
+      "questionEn": "An 'Amalgam' is ALWAYS an alloy of any metal with:",
+      "questionHi": "'अमलगम' (Amalgam) हमेशा किसी धातु के साथ किसकी मिश्रधातु होती है?",
+      "optionsEn": [
+        "Zinc",
+        "Mercury (Hg)",
+        "Silver",
+        "Gold"
+      ],
+      "optionsHi": [
+        "जिंक",
+        "पारा (Mercury)",
+        "चांदी",
+        "सोना"
+      ],
+      "correctIndex": 1,
+      "trick": "Amalgam = Mercury + another metal (Iron does NOT form amalgam -> Mercury is stored in iron bottles!)."
+    },
+    {
+      "id": "q_phychem_074",
+      "ruleId": 0,
+      "topic": "Periodic Table",
+      "questionEn": "Who arranged the Modern Periodic Table based on ATOMIC NUMBER (not atomic mass)?",
+      "questionHi": "आधुनिक आवर्त सारणी को परमाणु द्रव्यमान के बजाय परमाणु क्रमांक (Atomic Number) के आधार पर किसने व्यवस्थित किया?",
+      "optionsEn": [
+        "Henry Moseley (1913)",
+        "John Newlands",
+        "Dobereiner",
+        "Dmitri Mendeleev"
+      ],
+      "optionsHi": [
+        "हेनरी मोसले (1913)",
+        "जॉन न्यूलैंड्स",
+        "डोबेराइनर",
+        "दिमित्री मेंडलीफ"
+      ],
+      "correctIndex": 0,
+      "trick": "Mendeleev = Atomic Mass; Henry Moseley = Modern Periodic Table (Atomic Number, 18 groups & 7 periods)!"
+    },
+    {
+      "id": "q_phychem_075",
+      "ruleId": 0,
+      "topic": "Periodic Table",
+      "questionEn": "Which element has the HIGHEST electronegativity in the entire Periodic Table?",
+      "questionHi": "पूरी आवर्त सारणी में किस तत्व की विद्युत ऋणात्मकता (electronegativity) सर्वाधिक है?",
+      "optionsEn": [
+        "Oxygen",
+        "Chlorine",
+        "Fluorine (F)",
+        "Nitrogen"
+      ],
+      "optionsHi": [
+        "ऑक्सीजन",
+        "क्लोरीन",
+        "फ्लोरीन (Fluorine)",
+        "नाइट्रोजन"
+      ],
+      "correctIndex": 2,
+      "trick": "Highest Electronegativity = Fluorine; Highest Electron Affinity = Chlorine!"
+    },
+    {
+      "id": "q_phychem_076",
+      "ruleId": 0,
+      "topic": "Periodic Table",
+      "questionEn": "Group 18 elements (He, Ne, Ar, Kr, Xe, Rn) are called Noble/Inert Gases because they have:",
+      "questionHi": "समूह 18 के तत्वों (He, Ne, Ar, Kr, Xe, Rn) को अक्रिय गैसें क्यों कहा जाता है?",
+      "optionsEn": [
+        "Metallic nature",
+        "Zero protons",
+        "High reactivity",
+        "Completely filled outer valence shells (stable octet/duplet)"
+      ],
+      "optionsHi": [
+        "धात्विक प्रकृति",
+        "शून्य प्रोटॉन",
+        "उच्च अभिक्रियाशीलता",
+        "पूर्ण रूप से भरा बाहरी संयोजकता कोश (स्थायी अष्टक)"
+      ],
+      "correctIndex": 3,
+      "trick": "Radon (Rn) is the heaviest radioactive noble gas (absent in atmosphere)!"
+    },
+    {
+      "id": "q_phychem_077",
+      "ruleId": 0,
+      "topic": "Periodic Table",
+      "questionEn": "Which is the LIGHTEST element (and lightest gas) in the universe?",
+      "questionHi": "ब्रह्मांड में सबसे हल्का तत्व (और सबसे हल्की गैस) कौन सा है?",
+      "optionsEn": [
+        "Hydrogen (H)",
+        "Nitrogen",
+        "Lithium",
+        "Helium"
+      ],
+      "optionsHi": [
+        "हाइड्रोजन (H)",
+        "नाइट्रोजन",
+        "लिथियम",
+        "हीलियम"
+      ],
+      "correctIndex": 0,
+      "trick": "Lightest element = Hydrogen; Lightest METAL = Lithium; Heaviest natural metal = Osmium!"
+    },
+    {
+      "id": "q_phychem_078",
+      "ruleId": 0,
+      "topic": "Periodic Table",
+      "questionEn": "Isotopes of an element have the SAME ___ but DIFFERENT ___.",
+      "questionHi": "किसी तत्व के समस्थानिकों (Isotopes) में ___ समान होता है लेकिन ___ भिन्न होता है।",
+      "optionsEn": [
+        "Neutrons; Protons",
+        "Mass number; Atomic number",
+        "Atomic number (protons); Mass number (neutrons)",
+        "Electrons; Protons"
+      ],
+      "optionsHi": [
+        "न्यूट्रॉन; प्रोटॉन",
+        "द्रव्यमान संख्या; परमाणु संख्या",
+        "परमाणु संख्या (प्रोटॉन); द्रव्यमान संख्या (न्यूट्रॉन)",
+        "इलेक्ट्रॉन; प्रोटॉन"
+      ],
+      "correctIndex": 2,
+      "trick": "IsoTOPes = Same Protons (e.g., ¹H, ²H, ³H); IsoBARs = Same Mass Number (e.g., ⁴⁰Ar & ⁴⁰Ca)!"
+    },
+    {
+      "id": "q_phychem_079",
+      "ruleId": 0,
+      "topic": "Periodic Table",
+      "questionEn": "Which radioactive isotope of Carbon is used for Carbon Dating of ancient fossils?",
+      "questionHi": "प्राचीन जीवाश्मों की आयु (कार्बन डेटिंग) ज्ञात करने के लिए कार्बन के किस समस्थानिक का उपयोग होता है?",
+      "optionsEn": [
+        "Carbon-13",
+        "Carbon-16",
+        "Carbon-12",
+        "Carbon-14 (C-14)"
+      ],
+      "optionsHi": [
+        "कार्बन-13",
+        "कार्बन-16",
+        "कार्बन-12",
+        "कार्बन-14 (C-14)"
+      ],
+      "correctIndex": 3,
+      "trick": "C-14 = Fossils/organic remains; Uranium-238 = Age of Earth/rocks!"
+    },
+    {
+      "id": "q_phychem_080",
+      "ruleId": 0,
+      "topic": "Carbon & Allotropes",
+      "questionEn": "Which allotrope of Carbon is the HARDEST natural substance, and which is a good conductor of electricity?",
+      "questionHi": "कार्बन का कौन सा अपररूप सबसे कठोर प्राकृतिक पदार्थ है, और कौन सा बिजली का सुचालक है?",
+      "optionsEn": [
+        "Graphite; Diamond",
+        "Diamond (hardest); Graphite (conductor)",
+        "Coal; Diamond",
+        "Fullerene; Coal"
+      ],
+      "optionsHi": [
+        "ग्रेफाइट; हीरा",
+        "हीरा (सबसे कठोर); ग्रेफाइट (सुचालक)",
+        "कोयला; हीरा",
+        "फुलरीन; कोयला"
+      ],
+      "correctIndex": 1,
+      "trick": "Diamond (sp³, 3D tetrahedron) = Hardest insulator; Graphite (sp², layered free electron) = Conductor & pencil lead!"
+    },
+    {
+      "id": "q_phychem_081",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "What are the two main gases in domestic LPG (Liquefied Petroleum Gas) cylinders?",
+      "questionHi": "घरेलू एलपीजी (LPG) सिलेंडर में मुख्य रूप से कौन सी दो गैसें होती हैं?",
+      "optionsEn": [
+        "Butane and Propane",
+        "Methane and Ethane",
+        "Nitrogen and Methane",
+        "Hydrogen and Oxygen"
+      ],
+      "optionsHi": [
+        "ब्यूटेन और प्रोपेन (Butane & Propane)",
+        "मीथेन और एथेन",
+        "नाइट्रोजन और मीथेन",
+        "हाइड्रोजन और ऑक्सीजन"
+      ],
+      "correctIndex": 0,
+      "trick": "LPG = Butane + Propane; CNG = Methane (~90%)!"
+    },
+    {
+      "id": "q_phychem_082",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which foul-smelling sulfur compound is added to odorless LPG to detect gas leaks?",
+      "questionHi": "गंधहीन LPG में रिसाव का पता लगाने के लिए कौन सा दुर्गंधयुक्त सल्फर यौगिक मिलाया जाता है?",
+      "optionsEn": [
+        "Hydrogen Sulfide",
+        "Ethyl Mercaptan (Ethanethiol)",
+        "Ammonia",
+        "Chlorine"
+      ],
+      "optionsHi": [
+        "हाइड्रोजन सल्फाइड",
+        "एथिल मर्कैप्टन (Ethyl Mercaptan)",
+        "अमोनिया",
+        "क्लोरीन"
+      ],
+      "correctIndex": 1,
+      "trick": "Ethyl Mercaptan (C₂H₅SH) gives LPG its strong warning smell!"
+    },
+    {
+      "id": "q_phychem_083",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Hardness of water (which prevents soap from lathering) is caused by dissolved salts of which two metals?",
+      "questionHi": "जल की कठोरता (जिससे साबुन झाग नहीं देता) किन दो धातुओं के घुले लवणों के कारण होती है?",
+      "optionsEn": [
+        "Silver and Gold",
+        "Sodium and Potassium",
+        "Iron and Copper",
+        "Calcium (Ca²⁺) and Magnesium (Mg²⁺)"
+      ],
+      "optionsHi": [
+        "चांदी और सोना",
+        "सोडियम और पोटेशियम",
+        "लोहा और तांबा",
+        "कैल्शियम (Ca²⁺) और मैग्नीशियम (Mg²⁺)"
+      ],
+      "correctIndex": 3,
+      "trick": "Temporary hardness = Ca/Mg Bicarbonates (removed by boiling); Permanent = Ca/Mg Chlorides & Sulfates (removed by Washing Soda)!"
+    },
+    {
+      "id": "q_phychem_084",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Vulcanization of natural rubber (to make it strong and elastic for tyres) involves heating it with:",
+      "questionHi": "प्राकृतिक रबर को मजबूत बनाने के लिए वल्कनीकरण (Vulcanization) में इसे किसके साथ गर्म किया जाता है?",
+      "optionsEn": [
+        "Chlorine",
+        "Carbon",
+        "Phosphorus",
+        "Sulfur (सल्फर)"
+      ],
+      "optionsHi": [
+        "क्लोरीन",
+        "कार्बन",
+        "फॉस्फोरस",
+        "सल्फर (Sulfur)"
+      ],
+      "correctIndex": 3,
+      "trick": "Charles Goodyear discovered Vulcanization (Rubber + Sulfur)!"
+    },
+    {
+      "id": "q_phychem_085",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which chemical is coated on the striking surface of a safety matchbox?",
+      "questionHi": "माचिस की डिब्बी की रगड़ने वाली सतह पर किस रसायन का लेप होता है?",
+      "optionsEn": [
+        "White Phosphorus",
+        "Red Phosphorus (लाल फॉस्फोरस)",
+        "Sodium",
+        "Sulfur only"
+      ],
+      "optionsHi": [
+        "सफेद फॉस्फोरस",
+        "लाल फॉस्फोरस (Red Phosphorus)",
+        "सोडियम",
+        "केवल सल्फर"
+      ],
+      "correctIndex": 1,
+      "trick": "Box side = Red Phosphorus + powdered glass; Matchstick tip = Potassium Chlorate + Antimony Trisulfide!"
+    },
+    {
+      "id": "q_phychem_086",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which chemical is used to make voter's indelible ink (which stays on fingernails for weeks)?",
+      "questionHi": "मतदाताओं की उंगली पर लगाई जाने वाली अमिट स्याही बनाने में किस रसायन का उपयोग होता है?",
+      "optionsEn": [
+        "Silver Nitrate (AgNO₃)",
+        "Silver Bromide",
+        "Silver Iodide",
+        "Copper Sulfate"
+      ],
+      "optionsHi": [
+        "सिल्वर नाइट्रेट (AgNO₃)",
+        "सिल्वर ब्रोमाइड",
+        "सिल्वर आयोडाइड",
+        "कॉपर सल्फेट"
+      ],
+      "correctIndex": 0,
+      "trick": "Silver Nitrate = Voter ink; Silver Iodide = Artificial rain; Silver Bromide = Photography!"
+    },
+    {
+      "id": "q_phychem_087",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "What happens to the weight of an Iron nail when it rusts (forms hydrated ferric oxide)?",
+      "questionHi": "लोहे की कील में जंग लगने (हाइड्रेटेड फेरिक ऑक्साइड बनने) पर उसके भार में क्या परिवर्तन होता है?",
+      "optionsEn": [
+        "Becomes zero",
+        "Remains same",
+        "Decreases",
+        "Increases (increases due to added oxygen & moisture)"
+      ],
+      "optionsHi": [
+        "शून्य हो जाता है",
+        "समान रहता है",
+        "घटता है",
+        "बढ़ता है (ऑक्सीजन और नमी जुड़ने से)"
+      ],
+      "correctIndex": 3,
+      "trick": "Rusting is oxidation: Fe + O₂ + H₂O -> Fe₂O₃·xH₂O -> Weight INCREASES!"
+    },
+    {
+      "id": "q_phychem_088",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which gas turns lime water (calcium hydroxide) milky?",
+      "questionHi": "कौन सी गैस चूने के पानी (कैल्शियम हाइड्रॉक्साइड) को दूधिया कर देती है?",
+      "optionsEn": [
+        "Carbon Dioxide (CO₂)",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "optionsHi": [
+        "कार्बन डाइऑक्साइड (CO₂)",
+        "ऑक्सीजन",
+        "नाइट्रोजन",
+        "हाइड्रोजन"
+      ],
+      "correctIndex": 0,
+      "trick": "Ca(OH)₂ + CO₂ -> CaCO₃ (white milky precipitate) + H₂O!"
+    },
+    {
+      "id": "q_phychem_089",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which gas is most abundant (~78%) in Earth's atmosphere?",
+      "questionHi": "पृथ्वी के वायुमंडल में सर्वाधिक मात्रा (~78%) में कौन सी गैस पाई जाती है?",
+      "optionsEn": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon",
+        "Nitrogen (N₂)"
+      ],
+      "optionsHi": [
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "आर्गन",
+        "नाइट्रोजन (N₂)"
+      ],
+      "correctIndex": 3,
+      "trick": "Air: Nitrogen 78%, Oxygen 21%, Argon 0.93% (#1 inert gas in air!), CO₂ 0.04%!"
+    },
+    {
+      "id": "q_phychem_090",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which noble gas is used to fill weather balloons and aircraft tyres because it is light and non-flammable?",
+      "questionHi": "हल्की और अज्वलनशील होने के कारण मौसम के गुब्बारों और विमान के टायरों में कौन सी गैस भरी जाती है?",
+      "optionsEn": [
+        "Hydrogen",
+        "Helium (He)",
+        "Neon",
+        "Argon"
+      ],
+      "optionsHi": [
+        "हाइड्रोजन",
+        "हीलियम (Helium)",
+        "नियॉन",
+        "आर्गन"
+      ],
+      "correctIndex": 1,
+      "trick": "Helium is non-inflammable (unlike Hydrogen)!"
+    },
+    {
+      "id": "q_phychem_091",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which polymer is used as the non-stick coating on frying pans and cookware?",
+      "questionHi": "नॉन-स्टिक बर्तनों और फ्राइंग पैन की कोटिंग के लिए किस पॉलिमर का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Teflon (PTFE — Polytetrafluoroethylene)",
+        "PVC",
+        "Bakelite",
+        "Nylon"
+      ],
+      "optionsHi": [
+        "टेफ्लॉन (Teflon / PTFE)",
+        "पीवीसी",
+        "बैकेलाइट",
+        "नायलॉन"
+      ],
+      "correctIndex": 0,
+      "trick": "Non-stick = Teflon; Electric switches/handles = Bakelite (thermosetting plastic)!"
+    },
+    {
+      "id": "q_phychem_092",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "The process of conversion of a solid directly into gas without passing through the liquid state (e.g., Camphor, Naphthalene) is:",
+      "questionHi": "ठोस का बिना द्रव में बदले सीधे गैस में परिवर्तित होना (जैसे कपूर, नेफ़थलीन) क्या कहलाता है?",
+      "optionsEn": [
+        "Evaporation",
+        "Distillation",
+        "Sublimation (ऊर्ध्वपातन)",
+        "Condensation"
+      ],
+      "optionsHi": [
+        "वाष्पीकरण",
+        "आसवन",
+        "ऊर्ध्वपातन (Sublimation)",
+        "संघनन"
+      ],
+      "correctIndex": 2,
+      "trick": "Camphor, Iodine, Dry Ice, Naphthalene balls -> Sublimation!"
+    },
+    {
+      "id": "q_phychem_093",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which isotope of Hydrogen is called 'Heavy Hydrogen' (used to make Heavy Water D₂O)?",
+      "questionHi": "हाइड्रोजन के किस समस्थानिक को 'भारी हाइड्रोजन' (भारी जल D₂O बनाने हेतु) कहा जाता है?",
+      "optionsEn": [
+        "Tritium",
+        "Deuterium (²H or D)",
+        "Protium",
+        "Helium"
+      ],
+      "optionsHi": [
+        "ट्रिटियम",
+        "ड्यूटेरियम (Deuterium)",
+        "प्रोटियम",
+        "हीलियम"
+      ],
+      "correctIndex": 1,
+      "trick": "3 Isotopes of H: Protium (0 neutrons), Deuterium (1 neutron), Tritium (2 neutrons, radioactive)!"
+    },
+    {
+      "id": "q_phychem_094",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "What is the main chemical component of Portland Cement?",
+      "questionHi": "पोर्टलैंड सीमेंट का मुख्य रासायनिक घटक क्या है?",
+      "optionsEn": [
+        "Sodium Chloride",
+        "Potassium Nitrate",
+        "Calcium Oxide (Lime) & Silica",
+        "Iron Oxide only"
+      ],
+      "optionsHi": [
+        "सोडियम क्लोराइड",
+        "पोटेशियम नाइट्रेट",
+        "कैल्शियम ऑक्साइड (चूना) और सिलिका",
+        "केवल आयरन ऑक्साइड"
+      ],
+      "correctIndex": 2,
+      "trick": "Lime (CaO ~60%) + Silica (~22%) + Alumina; Gypsum is added to SLOW DOWN setting time of cement!"
+    },
+    {
+      "id": "q_phychem_095",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which chemical causes tears when chopping onions?",
+      "questionHi": "प्याज काटते समय आंखों में आंसू किस रसायन के कारण आते हैं?",
+      "optionsEn": [
+        "Ammonia",
+        "Chlorine",
+        "Nitric acid",
+        "Sulfur compound (Syn-propanethial-S-oxide)"
+      ],
+      "optionsHi": [
+        "अमोनिया",
+        "क्लोरीन",
+        "नाइट्रिक अम्ल",
+        "सल्फर यौगिक (Sulfur compound)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sulfur compounds in onion react with eye moisture to form mild sulfuric acid -> tears!"
+    },
+    {
+      "id": "q_phychem_096",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which gas is produced when an active metal like Zinc reacts with dilute Hydrochloric acid (HCl)?",
+      "questionHi": "जब जिंक जैसी सक्रिय धातु तनु हाइड्रोक्लोरिक अम्ल (HCl) से अभिक्रिया करती है, तो कौन सी गैस निकलती है?",
+      "optionsEn": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Hydrogen (H₂ — burns with 'pop' sound)",
+        "Chlorine"
+      ],
+      "optionsHi": [
+        "कार्बन डाइऑक्साइड",
+        "ऑक्सीजन",
+        "हाइड्रोजन (H₂ — पॉप ध्वनि से जलती है)",
+        "क्लोरीन"
+      ],
+      "correctIndex": 2,
+      "trick": "Metal + Acid -> Salt + Hydrogen gas (H₂)!"
+    },
+    {
+      "id": "q_phychem_097",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "What is the chemical name of 'Table Salt' (साधारण नमक)?",
+      "questionHi": "साधारण नमक (Table Salt) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Calcium Chloride",
+        "Sodium Carbonate",
+        "Potassium Chloride",
+        "Sodium Chloride (NaCl)"
+      ],
+      "optionsHi": [
+        "कैल्शियम क्लोराइड",
+        "सोडियम कार्बोनेट",
+        "पोटेशियम क्लोराइड",
+        "सोडियम क्लोराइड (NaCl)"
+      ],
+      "correctIndex": 3,
+      "trick": "NaCl = Common Salt (Neutral pH = 7)!"
+    },
+    {
+      "id": "q_phychem_098",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Which gas is used in fire extinguishers to cut off oxygen supply?",
+      "questionHi": "ऑक्सीजन की आपूर्ति काटने के लिए अग्निशामक यंत्रों (fire extinguishers) में किस गैस का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Methane",
+        "Hydrogen",
+        "Oxygen",
+        "Carbon Dioxide (CO₂)"
+      ],
+      "optionsHi": [
+        "मीथेन",
+        "हाइड्रोजन",
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड (CO₂)"
+      ],
+      "correctIndex": 3,
+      "trick": "CO₂ is heavier than air and non-combustible -> forms a blanket over fire!"
+    },
+    {
+      "id": "q_phychem_099",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "What is the pH of pure distilled water at 25°C?",
+      "questionHi": "25°C पर शुद्ध आसुत जल (distilled water) का pH मान कितना होता है?",
+      "optionsEn": [
+        "7",
+        "5",
+        "14",
+        "0"
+      ],
+      "optionsHi": [
+        "7",
+        "5",
+        "14",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "Pure water is neutral -> pH = 7 (bad conductor of electricity until salts/ions are added)!"
+    },
+    {
+      "id": "q_phychem_100",
+      "ruleId": 0,
+      "topic": "Everyday Chemistry",
+      "questionEn": "Who is known as the 'Father of Modern Chemistry' for establishing the Law of Conservation of Mass?",
+      "questionHi": "द्रव्यमान संरक्षण का नियम स्थापित करने के लिए 'आधुनिक रसायन विज्ञान का जनक' किसे कहा जाता है?",
+      "optionsEn": [
+        "Antoine Lavoisier",
+        "Dmitri Mendeleev",
+        "Robert Boyle",
+        "John Dalton"
+      ],
+      "optionsHi": [
+        "एंटोनी लावोसिए (Antoine Lavoisier)",
+        "दिमित्री मेंडलीफ",
+        "रॉबर्ट बॉयल",
+        "जॉन डाल्टन"
+      ],
+      "correctIndex": 0,
+      "trick": "Antoine Lavoisier = Father of Modern Chemistry (also named Oxygen & Hydrogen)!"
+    }
+  ]
+}

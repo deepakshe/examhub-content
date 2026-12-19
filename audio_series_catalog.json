@@ -1,9 +1,9 @@
 {
-  "version": 13,
+  "version": 14,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
-    "title": "2026 Verified CA Audio Series (5 Packs • Awards, Summits, Indices & Heads)",
+    "title": "2026 Verified CA Audio Series (7 Packs • Full Jan–Dec 2026 + Budget)",
     "subtitle": "New 20-min daily episode auto-updates from Jan 1 • Tap Audio or Watch Video",
     "seriesId": "series_daily_ca",
     "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
@@ -76,6 +76,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_schemes_awards_mega_pack6.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Jan Dhan, MUDRA Tarun Plus, Ayushman 70+, PM Vishwakarma, Repo/CRR/SLR & Yudh Abhyas/Shakti/Malabar."
+        },
+        {
+          "id": "ca_2026_budget_jan_aug_pack_7",
+          "packNumber": 7,
+          "title": "Pack 7: Jan–Aug 2026 Superhits (Budget 2026-27, Padma, T20 WC, IPL & Skyroot)",
+          "durationSec": 165.2,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_budget_jan_aug_pack7.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Biopharma SHAKTI ₹10k Cr, ISM 2.0, Rare Earth Corridors, RD 2026 EU Guests, 131 Padma Awards, India T20 WC, RCB Double & Vikram-I."
         }
       ]
     },
@@ -205,6 +215,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack12.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Panacea, Quixotic, Reticent, Sagacious, Taciturn, Unctuous, Vacillate, Wary, Zealous & 6 more."
+        },
+        {
+          "id": "vocab_mnemonics_pack_13",
+          "packNumber": 13,
+          "title": "Pack 13: 15 High-Frequency SSC/Bank Words + Desi Tricks (Acquiesce to Obstinate)",
+          "durationSec": 199.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack13.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Acquiesce, Animosity, Benign, Capricious, Debilitate, Ephemeral, Fastidious, Garrulous, Haphazard, Impeccable, Juxtapose, Lucid, Magnanimous, Nebulous, Obstinate."
         }
       ]
     },
@@ -344,6 +364,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_polity_bodies_amendments_pack13.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Art 76, 148, 280, 279A, 315, 324, 5 Writs (Art 32/226) & 61st/73rd/86th/101st/103rd/106th Amendments."
+        },
+        {
+          "id": "gs_physics_units_laws_pack_14",
+          "packNumber": 14,
+          "title": "Pack 14: Physics SI Units, Laws, Mirrors & Electricity Shortcuts",
+          "durationSec": 114.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_physics_units_laws_pack14.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Newton Laws, Ohm/Joule, Convex vs Concave Mirrors, Myopia/Hypermetropia, Sound & Nuclear Fission/Fusion."
+        },
+        {
+          "id": "gs_chemistry_formulas_alloys_pack_15",
+          "packNumber": 15,
+          "title": "Pack 15: Chemistry Common Names, Alloys, Acids & pH Values",
+          "durationSec": 107.2,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_chemistry_formulas_alloys_pack15.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Baking/Washing Soda, POP, Bleaching Powder, Brass/Bronze/Solder/Stainless Steel, Aqua Regia & pH Scale."
         }
       ]
     },
@@ -453,6 +493,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack10.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Dark horse, Wild goose chase, At loggerheads, Close shave, Cold feet, Cut the mustard, Elbow grease & 8 more."
+        },
+        {
+          "id": "idioms_pack_11",
+          "packNumber": 11,
+          "title": "Pack 11: 15 Repeated SSC/Bank Idioms (Burn Midnight Oil to Keep Chin Up)",
+          "durationSec": 106.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack11.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Burn midnight oil, Bite the bullet, Break the ice, Cut corners, Hit nail on head, Let cat out of bag, Once in blue moon, Spill the beans & more."
         }
       ]
     },
@@ -552,6 +602,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_fixed_prepositions_pack9.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Accused/Acquitted of, Abstain from, Senior/Prefer to, Cope with (no 'up'), Comprise (no 'of') & Congratulate on."
+        },
+        {
+          "id": "eng_voice_narration_shortcuts_pack_10",
+          "packNumber": 10,
+          "title": "Pack 10: Active/Passive Voice & Direct/Indirect Narration 10-Sec Hacks",
+          "durationSec": 118.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_voice_narration_shortcuts_pack10.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Zero-confusion Tense Backshift, Fixed Preposition Passive Traps (known to/surprised at), Imperatives & WH-Questions."
         }
       ]
     },
