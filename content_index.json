@@ -1,11 +1,11 @@
 {
-  "version": 9,
+  "version": 10,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
       "id": "static_gk",
       "title": "Static GK",
-      "subtitle": "Parks, Dances, Rivers/Temples, Books/HQs & Space/Defence/First in India",
+      "subtitle": "Parks, Dances, Rivers/Temples, Books/HQs, Space/Defence & Art/Culture/UNESCO",
       "chapters": [
         {
           "id": "static_national_parks",
@@ -51,6 +51,15 @@
           "questionCount": 100,
           "assetPath": "chapters/static_space_defence_science_gk.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_space_defence_science_gk.json"
+        },
+        {
+          "id": "static_art_culture_unesco_100",
+          "subject": "Art & Culture (Static GK)",
+          "title": "Indian Art & Culture: UNESCO Sites, Musical Maestros, Paintings, Tribes & GI Tags (100 PYQs)",
+          "subtitle": "All 11 Classical Languages, UNESCO, Gharanas, Martial Arts & Folk Theatre • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/static_art_culture_unesco_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_art_culture_unesco_100.json"
         }
       ]
     },
@@ -265,7 +274,7 @@
     {
       "id": "quant",
       "title": "Quantitative Aptitude (Maths)",
-      "subtitle": "Arithmetic & Advance Maths Zero-x PYQs (SSC, Banking & Railway)",
+      "subtitle": "Arithmetic, Advance Maths, Simplification, Quadratic, Probability, P&C & DI PYQs",
       "chapters": [
         {
           "id": "quant_arithmetic_100",
@@ -284,13 +293,22 @@
           "questionCount": 100,
           "assetPath": "chapters/quant_advance_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_advance_100.json"
+        },
+        {
+          "id": "quant_di_simplification_100",
+          "subject": "DI, Quadratic & P&C (Maths)",
+          "title": "Speed Maths, Quadratic, Probability, P&C, DI & Statistics (100 PYQs)",
+          "subtitle": "Banking & SSC Tier-2 Must-Do: Simplification, Quadratic Sign Tricks, DI & Stats • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/quant_di_simplification_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_di_simplification_100.json"
         }
       ]
     },
     {
       "id": "reasoning",
       "title": "Logical Reasoning",
-      "subtitle": "Series, Analogy, Coding, Blood Relations, Syllogism, Clock & Dice PYQs",
+      "subtitle": "Series, Analogy, Coding, Blood, Syllogism, Inequality, Seating & Puzzles PYQs",
       "chapters": [
         {
           "id": "reasoning_complete_100",
@@ -300,6 +318,15 @@
           "questionCount": 100,
           "assetPath": "chapters/reasoning_complete_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_complete_100.json"
+        },
+        {
+          "id": "reasoning_puzzles_seating_100",
+          "subject": "Logical Reasoning (Set 2)",
+          "title": "Reasoning Set 2: Inequality, Seating, Puzzles, Data Sufficiency & Non-Verbal (100 PYQs)",
+          "subtitle": "Golden Gate Rule, Circular/Floor Puzzles, Mirror/Water & Critical Reasoning • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/reasoning_puzzles_seating_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_puzzles_seating_100.json"
         }
       ]
     }

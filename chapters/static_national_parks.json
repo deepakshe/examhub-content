@@ -2,183 +2,1884 @@
   "id": "static_national_parks",
   "section": "static_gk",
   "subject": "Static GK",
-  "title": "National Parks & Wildlife",
-  "subtitle": "India's Top Exam-Repeated National Parks & Sanctuaries",
+  "title": "National Parks, Tiger & Biosphere Reserves (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Exam Bank • Zero Repeat",
   "questions": [
     {
       "id": "sgk_np_001",
       "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "India's ONLY floating National Park, Keibul Lamjao, is located in which state?",
-      "questionHi": "भारत का एकमात्र तैरता हुआ राष्ट्रीय उद्यान 'केबुल लामजाओ' किस राज्य में स्थित है?",
+      "topic": "First & Records",
+      "questionEn": "Which was India's FIRST National Park, established in 1936 as Hailey National Park?",
+      "questionHi": "1936 में हैली नेशनल पार्क के रूप में स्थापित भारत का पहला राष्ट्रीय उद्यान कौन-सा था?",
       "optionsEn": [
-        "Assam",
-        "Manipur",
-        "Meghalaya",
-        "Mizoram"
-      ],
-      "optionsHi": [
-        "असम",
-        "मणिपुर",
-        "मेघालय",
-        "मिज़ोरम"
-      ],
-      "correctIndex": 1,
-      "trick": "Loktak Lake (Manipur) par sthit hai — Sangai (dancing deer) ka ghar."
-    },
-    {
-      "id": "sgk_np_002",
-      "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Which is the largest National Park in India by area?",
-      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राष्ट्रीय उद्यान कौन-सा है?",
-      "optionsEn": [
-        "Jim Corbett",
-        "Kaziranga",
-        "Hemis",
-        "Desert NP"
-      ],
-      "optionsHi": [
-        "जिम कॉर्बेट",
-        "काज़ीरंगा",
-        "हेमिस",
-        "डेज़र्ट नेशनल पार्क"
-      ],
-      "correctIndex": 2,
-      "trick": "Hemis National Park (Ladakh) — Snow Leopard ke liye famous."
-    },
-    {
-      "id": "sgk_np_003",
-      "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Dachigam National Park, famous for Hangul (Kashmir Stag), is located in:",
-      "questionHi": "हंगुल (कश्मीरी हिरण) के लिए प्रसिद्ध 'दचीगाम राष्ट्रीय उद्यान' कहाँ स्थित है?",
-      "optionsEn": [
-        "Himachal Pradesh",
-        "Uttarakhand",
-        "Jammu & Kashmir",
-        "Ladakh"
-      ],
-      "optionsHi": [
-        "हिमाचल प्रदेश",
-        "उत्तराखंड",
-        "जम्मू और कश्मीर",
-        "लद्दाख"
-      ],
-      "correctIndex": 2,
-      "trick": "Dachigam = Srinagar, Jammu & Kashmir."
-    },
-    {
-      "id": "sgk_np_004",
-      "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Simlipal and Bhitarkanika National Parks are located in:",
-      "questionHi": "सिमलीपाल और भीतरकनिका राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
-      "optionsEn": [
-        "West Bengal",
-        "Odisha",
-        "Jharkhand",
-        "Chhattisgarh"
-      ],
-      "optionsHi": [
-        "पश्चिम बंगाल",
-        "ओडिशा",
-        "झारखंड",
-        "छत्तीसगढ़"
-      ],
-      "correctIndex": 1,
-      "trick": "Odisha — Bhitarkanika saltwater crocodiles aur Olive Ridley turtles ke liye famous hai."
-    },
-    {
-      "id": "sgk_np_005",
-      "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Which was India's FIRST National Park (established in 1936 as Hailey National Park)?",
-      "questionHi": "भारत का पहला राष्ट्रीय उद्यान (1936 में हैली नेशनल पार्क के रूप में स्थापित) कौन-सा था?",
-      "optionsEn": [
-        "Kanha",
-        "Jim Corbett",
-        "Gir",
-        "Bandipur"
+        "Kanha NP",
+        "Jim Corbett NP",
+        "Gir NP",
+        "Kaziranga NP"
       ],
       "optionsHi": [
         "कान्हा",
         "जिम कॉर्बेट",
         "गिर",
-        "बांदीपुर"
+        "काज़ीरंगा"
       ],
       "correctIndex": 1,
-      "trick": "Jim Corbett (Uttarakhand) — 1973 mein Project Tiger yahin se shuru hua."
+      "trick": "Jim Corbett (Uttarakhand) — 1936 mein Hailey NP bana, 1956 mein Corbett naam mila."
+    },
+    {
+      "id": "sgk_np_002",
+      "ruleId": 0,
+      "topic": "First & Records",
+      "questionEn": "Which is the largest National Park in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राष्ट्रीय उद्यान कौन-सा है?",
+      "optionsEn": [
+        "Desert NP",
+        "Hemis NP",
+        "Namdapha NP",
+        "Sundarbans NP"
+      ],
+      "optionsHi": [
+        "डेज़र्ट नेशनल पार्क",
+        "हेमिस नेशनल पार्क",
+        "नामदफा",
+        "सुंदरबन"
+      ],
+      "correctIndex": 1,
+      "trick": "Hemis National Park (Ladakh, ~4,400 sq km) — Snow Leopard capital of the world."
+    },
+    {
+      "id": "sgk_np_003",
+      "ruleId": 0,
+      "topic": "First & Records",
+      "questionEn": "Which is the smallest National Park in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे छोटा राष्ट्रीय उद्यान कौन-सा है?",
+      "optionsEn": [
+        "South Button Island NP",
+        "Guindy NP",
+        "Fossil NP",
+        "Keoladeo NP"
+      ],
+      "optionsHi": [
+        "साउथ बटन आइलैंड",
+        "गिंडी नेशनल पार्क",
+        "फॉसिल नेशनल पार्क",
+        "केवलादेव"
+      ],
+      "correctIndex": 0,
+      "trick": "South Button Island NP (Andaman & Nicobar Islands, ~0.03 sq km)."
+    },
+    {
+      "id": "sgk_np_004",
+      "ruleId": 0,
+      "topic": "First & Records",
+      "questionEn": "India's ONLY floating National Park, Keibul Lamjao, is situated on which lake?",
+      "questionHi": "भारत का एकमात्र तैरता हुआ राष्ट्रीय उद्यान 'केबुल लामजाओ' किस झील पर स्थित है?",
+      "optionsEn": [
+        "Chilika Lake",
+        "Loktak Lake",
+        "Wular Lake",
+        "Pulicat Lake"
+      ],
+      "optionsHi": [
+        "चिल्का झील",
+        "लोकटक झील",
+        "वुलर झील",
+        "पुलिकट झील"
+      ],
+      "correctIndex": 1,
+      "trick": "Loktak Lake (Manipur) — Phumdis (floating biomass) aur Sangai deer ke liye famous."
+    },
+    {
+      "id": "sgk_np_005",
+      "ruleId": 0,
+      "topic": "First & Records",
+      "questionEn": "Which Indian state has the highest number of National Parks?",
+      "questionHi": "भारत के किस राज्य में सर्वाधिक राष्ट्रीय उद्यान (National Parks) हैं?",
+      "optionsEn": [
+        "Assam",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "असम",
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Madhya Pradesh (11 National Parks) ko 'Tiger State of India' bhi kaha jata hai."
     },
     {
       "id": "sgk_np_006",
       "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Gir National Park in Gujarat is the only natural habitat of:",
-      "questionHi": "गुजरात का गिर राष्ट्रीय उद्यान किसका एकमात्र प्राकृतिक आवास है?",
+      "topic": "First & Records",
+      "questionEn": "Which Indian state/UT has the largest number of Wildlife Sanctuaries?",
+      "questionHi": "किस भारतीय राज्य/केंद्रशासित प्रदेश में सबसे अधिक वन्यजीव अभयारण्य (Wildlife Sanctuaries) हैं?",
       "optionsEn": [
-        "Royal Bengal Tiger",
-        "Asiatic Lion",
-        "One-horned Rhino",
-        "Snow Leopard"
+        "Maharashtra",
+        "Andaman & Nicobar Islands",
+        "Madhya Pradesh",
+        "Assam"
       ],
       "optionsHi": [
-        "रॉयल बंगाल टाइगर",
-        "एशियाई शेर",
-        "एक सींग वाला गैंडा",
-        "हिम तेंदुआ"
+        "महाराष्ट्र",
+        "अंडमान और निकोबार द्वीप समूह",
+        "मध्य प्रदेश",
+        "असम"
       ],
       "correctIndex": 1,
-      "trick": "Gir (Gujarat) = Asiatic Lions; Kaziranga (Assam) = One-horned Rhino."
+      "trick": "Andaman & Nicobar Islands mein 90+ Wildlife Sanctuaries hain."
     },
     {
       "id": "sgk_np_007",
       "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Kuno National Park, where African cheetahs were reintroduced, is in:",
-      "questionHi": "कुनो राष्ट्रीय उद्यान, जहाँ अफ्रीकी चीते लाए गए थे, किस राज्य में है?",
+      "topic": "First & Records",
+      "questionEn": "Which was India's FIRST Marine National Park?",
+      "questionHi": "भारत का पहला समुद्री राष्ट्रीय उद्यान (Marine National Park) कौन-सा था?",
       "optionsEn": [
-        "Rajasthan",
-        "Gujarat",
-        "Madhya Pradesh",
-        "Maharashtra"
+        "Gulf of Mannar",
+        "Gulf of Kutch",
+        "Mahatma Gandhi Marine NP",
+        "Gahirmatha"
       ],
       "optionsHi": [
-        "राजस्थान",
-        "गुजरात",
-        "मध्य प्रदेश",
-        "महाराष्ट्र"
+        "मन्नार की खाड़ी",
+        "कच्छ की खाड़ी",
+        "महात्मा गांधी मरीन NP",
+        "गहिरमाथा"
       ],
-      "correctIndex": 2,
-      "trick": "Madhya Pradesh (Tiger State — sabse zyada National Parks MP mein hain)."
+      "correctIndex": 1,
+      "trick": "Marine National Park, Gulf of Kutch (Gujarat, 1982)."
     },
     {
       "id": "sgk_np_008",
       "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Namdapha National Park is located in which northeastern state?",
-      "questionHi": "नामदफा राष्ट्रीय उद्यान किस पूर्वोत्तर राज्य में स्थित है?",
+      "topic": "First & Records",
+      "questionEn": "Project Tiger was launched in India in 1973 from which National Park?",
+      "questionHi": "1973 में भारत में 'प्रोजेक्ट टाइगर' किस राष्ट्रीय उद्यान से शुरू किया गया था?",
+      "optionsEn": [
+        "Bandipur NP",
+        "Jim Corbett NP",
+        "Kanha NP",
+        "Ranthambore NP"
+      ],
+      "optionsHi": [
+        "बांदीपुर",
+        "जिम कॉर्बेट",
+        "कान्हा",
+        "रणथंभौर"
+      ],
+      "correctIndex": 1,
+      "trick": "1 April 1973 ko Jim Corbett NP (Uttarakhand) se Project Tiger launch hua."
+    },
+    {
+      "id": "sgk_np_009",
+      "ruleId": 0,
+      "topic": "First & Records",
+      "questionEn": "Which is the largest Tiger Reserve in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा टाइगर रिज़र्व कौन-सा है?",
+      "optionsEn": [
+        "Nagarjunsagar-Srisailam",
+        "Manas",
+        "Jim Corbett",
+        "Sundarbans"
+      ],
+      "optionsHi": [
+        "नागार्जुनसागर-श्रीशैलम",
+        "मानस",
+        "जिम कॉर्बेट",
+        "सुंदरबन"
+      ],
+      "correctIndex": 0,
+      "trick": "Nagarjunsagar-Srisailam Tiger Reserve (Andhra Pradesh & Telangana)."
+    },
+    {
+      "id": "sgk_np_010",
+      "ruleId": 0,
+      "topic": "First & Records",
+      "questionEn": "Which is the smallest Tiger Reserve in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे छोटा टाइगर रिज़र्व कौन-सा है?",
+      "optionsEn": [
+        "Bor Tiger Reserve",
+        "Orang Tiger Reserve",
+        "Panna Tiger Reserve",
+        "Valmiki Tiger Reserve"
+      ],
+      "optionsHi": [
+        "बोर टाइगर रिज़र्व",
+        "ओरांग टाइगर रिज़र्व",
+        "पन्ना",
+        "वाल्मीकि"
+      ],
+      "correctIndex": 0,
+      "trick": "Bor Tiger Reserve (Wardha district, Maharashtra)."
+    },
+    {
+      "id": "sgk_np_011",
+      "ruleId": 0,
+      "topic": "Assam",
+      "questionEn": "Kaziranga National Park (Assam) is world-famous for which animal?",
+      "questionHi": "काज़ीरंगा राष्ट्रीय उद्यान (असम) किस जानवर के लिए विश्व प्रसिद्ध है?",
+      "optionsEn": [
+        "Asiatic Lion",
+        "Great Indian One-Horned Rhinoceros",
+        "Snow Leopard",
+        "Hangul"
+      ],
+      "optionsHi": [
+        "एशियाई शेर",
+        "एक सींग वाला गैंडा",
+        "हिम तेंदुआ",
+        "हंगुल"
+      ],
+      "correctIndex": 1,
+      "trick": "Kaziranga (UNESCO 1985) duniya ke 2/3rd One-horned Rhinos ka ghar hai."
+    },
+    {
+      "id": "sgk_np_012",
+      "ruleId": 0,
+      "topic": "Assam",
+      "questionEn": "Manas National Park (a UNESCO World Heritage Site) is located in:",
+      "questionHi": "मानस राष्ट्रीय उद्यान (यूनेस्को विश्व धरोहर स्थल) किस राज्य में है?",
+      "optionsEn": [
+        "Arunachal Pradesh",
+        "Assam",
+        "Meghalaya",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "अरुणाचल प्रदेश",
+        "असम",
+        "मेघालय",
+        "पश्चिम बंगाल"
+      ],
+      "correctIndex": 1,
+      "trick": "Assam — Golden Langur aur Pygmy Hog ke liye famous."
+    },
+    {
+      "id": "sgk_np_013",
+      "ruleId": 0,
+      "topic": "Assam",
+      "questionEn": "Orang National Park (often called 'Mini Kaziranga') is located in:",
+      "questionHi": "ओरांग राष्ट्रीय उद्यान (जिसे 'मिनी काज़ीरंगा' भी कहते हैं) कहाँ स्थित है?",
       "optionsEn": [
         "Assam",
-        "Arunachal Pradesh",
+        "Tripura",
         "Nagaland",
         "Sikkim"
       ],
       "optionsHi": [
         "असम",
-        "अरुणाचल प्रदेश",
+        "त्रिपुरा",
         "नागालैंड",
         "सिक्किम"
       ],
-      "correctIndex": 1,
-      "trick": "Namdapha = Arunachal Pradesh (India ka easternmost tiger reserve)."
+      "correctIndex": 0,
+      "trick": "Assam — Brahmaputra ke north bank par sthit."
     },
     {
-      "id": "sgk_np_009",
+      "id": "sgk_np_014",
       "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Silent Valley and Periyar National Parks are located in:",
-      "questionHi": "साइलेंट वैली और पेरियार राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "topic": "Assam",
+      "questionEn": "Dibru-Saikhowa and Nameri National Parks are situated in:",
+      "questionHi": "डिब्रू-सैखोवा और नामेरी राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Manipur",
+        "Assam",
+        "Odisha",
+        "Bihar"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "असम",
+        "ओडिशा",
+        "बिहार"
+      ],
+      "correctIndex": 1,
+      "trick": "Assam ke 7 NPs yaad rakho: Kaziranga, Manas, Nameri, Orang, Dibru-Saikhowa, Raimona, Dehing Patkai."
+    },
+    {
+      "id": "sgk_np_015",
+      "ruleId": 0,
+      "topic": "Assam",
+      "questionEn": "Raimona and Dehing Patkai are the newest National Parks of which state?",
+      "questionHi": "रायमोना और देहिंग पटकाई किस राज्य के नवीनतम राष्ट्रीय उद्यान हैं?",
+      "optionsEn": [
+        "Meghalaya",
+        "Assam",
+        "Mizoram",
+        "Nagaland"
+      ],
+      "optionsHi": [
+        "मेघालय",
+        "असम",
+        "मिज़ोरम",
+        "नागालैंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Assam (2021 mein 6th aur 7th NP bane; Dehing Patkai ko 'Amazon of the East' kehte hain)."
+    },
+    {
+      "id": "sgk_np_016",
+      "ruleId": 0,
+      "topic": "Madhya Pradesh",
+      "questionEn": "Kuno National Park, where cheetahs from Namibia & South Africa were reintroduced, is in:",
+      "questionHi": "कुनो राष्ट्रीय उद्यान, जहाँ नामीबिया और दक्षिण अफ़्रीका से चीते लाए गए, किस राज्य में है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Gujarat",
+        "Madhya Pradesh",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "गुजरात",
+        "मध्य प्रदेश",
+        "छत्तीसगढ़"
+      ],
+      "correctIndex": 2,
+      "trick": "Sheopur district, Madhya Pradesh (Sept 2022 Project Cheetah)."
+    },
+    {
+      "id": "sgk_np_017",
+      "ruleId": 0,
+      "topic": "Madhya Pradesh",
+      "questionEn": "Kanha National Park (famous for Barasingha / Hard-ground Swamp Deer) is in:",
+      "questionHi": "बारहसिंगा के लिए प्रसिद्ध 'कान्हा राष्ट्रीय उद्यान' किस राज्य में है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "उत्तर प्रदेश",
+        "झारखंड"
+      ],
+      "correctIndex": 0,
+      "trick": "Kanha NP (MP) ka official mascot 'Bhoorsingh the Barasingha' hai."
+    },
+    {
+      "id": "sgk_np_018",
+      "ruleId": 0,
+      "topic": "Madhya Pradesh",
+      "questionEn": "Bandhavgarh National Park (known for the highest density of Royal Bengal Tigers) is in:",
+      "questionHi": "रॉयल बंगाल टाइगर के उच्चतम घनत्व के लिए प्रसिद्ध 'बांधवगढ़ राष्ट्रीय उद्यान' कहाँ है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Karnataka",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "कर्नाटक",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Umaria district, Madhya Pradesh."
+    },
+    {
+      "id": "sgk_np_019",
+      "ruleId": 0,
+      "topic": "Madhya Pradesh",
+      "questionEn": "Panna, Satpura, Sanjay, and Van Vihar National Parks are located in:",
+      "questionHi": "पन्ना, सतपुड़ा, संजय और वन विहार राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Gujarat",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "छत्तीसगढ़"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabhi Madhya Pradesh mein hain (Panna UNESCO Biosphere Reserve bhi hai)."
+    },
+    {
+      "id": "sgk_np_020",
+      "ruleId": 0,
+      "topic": "Madhya Pradesh",
+      "questionEn": "Pench National Park (inspiration for Rudyard Kipling's 'The Jungle Book') is shared by MP and:",
+      "questionHi": "पेंच राष्ट्रीय उद्यान ('द जंगल बुक' की प्रेरणा) मध्य प्रदेश और किस अन्य राज्य में फैला है?",
+      "optionsEn": [
+        "Gujarat",
+        "Maharashtra",
+        "Chhattisgarh",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "छत्तीसगढ़",
+        "राजस्थान"
+      ],
+      "correctIndex": 1,
+      "trick": "Madhya Pradesh aur Maharashtra dono mein Pench NP spread hai."
+    },
+    {
+      "id": "sgk_np_021",
+      "ruleId": 0,
+      "topic": "Madhya Pradesh",
+      "questionEn": "Madhav National Park and Mandla Plant Fossils National Park are in:",
+      "questionHi": "माधव राष्ट्रीय उद्यान और मंडला प्लांट फॉसिल्स नेशनल पार्क कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Bihar",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "उत्तर प्रदेश",
+        "मध्य प्रदेश",
+        "बिहार",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Madhya Pradesh (Shivpuri = Madhav NP; Dindori/Mandla = Fossil NP)."
+    },
+    {
+      "id": "sgk_np_022",
+      "ruleId": 0,
+      "topic": "Uttarakhand",
+      "questionEn": "Valley of Flowers and Nanda Devi National Parks (UNESCO sites) are located in:",
+      "questionHi": "फूलों की घाटी (Valley of Flowers) और नंदा देवी राष्ट्रीय उद्यान कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Sikkim",
+        "Jammu & Kashmir"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "सिक्किम",
+        "जम्मू और कश्मीर"
+      ],
+      "correctIndex": 1,
+      "trick": "Chamoli district, Uttarakhand — UNESCO Natural World Heritage Site."
+    },
+    {
+      "id": "sgk_np_023",
+      "ruleId": 0,
+      "topic": "Uttarakhand",
+      "questionEn": "Rajaji, Gangotri, and Govind Pashu Vihar National Parks are in:",
+      "questionHi": "राजाजी, गंगोत्री और गोविंद पशु विहार राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Uttar Pradesh",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "उत्तर प्रदेश",
+        "लद्दाख"
+      ],
+      "correctIndex": 1,
+      "trick": "Uttarakhand ke 6 NPs: Corbett, Rajaji, Nanda Devi, Valley of Flowers, Gangotri, Govind."
+    },
+    {
+      "id": "sgk_np_024",
+      "ruleId": 0,
+      "topic": "Rajasthan",
+      "questionEn": "Keoladeo Ghana National Park (formerly Bharatpur Bird Sanctuary, UNESCO site) is in:",
+      "questionHi": "केवलादेव घाना राष्ट्रीय उद्यान (पूर्व में भरतपुर पक्षी अभयारण्य) किस राज्य में है?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Haryana",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "हरियाणा",
+        "उत्तर प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Bharatpur, Rajasthan — Siberian Crane aur migratory birds ke liye world famous."
+    },
+    {
+      "id": "sgk_np_025",
+      "ruleId": 0,
+      "topic": "Rajasthan",
+      "questionEn": "Ranthambore and Sariska National Parks are located in:",
+      "questionHi": "रणथंभौर और सरिस्का राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Gujarat",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "राजस्थान",
+        "गुजरात",
+        "हरियाणा"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajasthan (Ranthambore = Sawai Madhopur; Sariska = Alwar)."
+    },
+    {
+      "id": "sgk_np_026",
+      "ruleId": 0,
+      "topic": "Rajasthan",
+      "questionEn": "Desert National Park (famous for the critically endangered Great Indian Bustard) is in:",
+      "questionHi": "ग्रेट इंडियन बस्टर्ड (गोडावण) के लिए प्रसिद्ध 'डेज़र्ट नेशनल पार्क' कहाँ है?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Haryana",
+        "Punjab"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "हरियाणा",
+        "पंजाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Jaisalmer & Barmer, Rajasthan — Great Indian Bustard Rajasthan ka state bird hai."
+    },
+    {
+      "id": "sgk_np_027",
+      "ruleId": 0,
+      "topic": "Rajasthan",
+      "questionEn": "Mukundra Hills (Darrah) National Park is located in which state?",
+      "questionHi": "मुकुंदरा हिल्स (दर्रा) राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Maharashtra",
+        "Himachal Pradesh"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "राजस्थान",
+        "महाराष्ट्र",
+        "हिमाचल प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Kota, Rajasthan (3rd Tiger Reserve of Rajasthan)."
+    },
+    {
+      "id": "sgk_np_028",
+      "ruleId": 0,
+      "topic": "Gujarat",
+      "questionEn": "Gir National Park (only natural home of the Asiatic Lion) is in:",
+      "questionHi": "एशियाई शेरों का एकमात्र प्राकृतिक घर 'गिर राष्ट्रीय उद्यान' किस राज्य में है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "गुजरात",
+        "महाराष्ट्र",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Junagadh/Gir Somnath, Gujarat."
+    },
+    {
+      "id": "sgk_np_029",
+      "ruleId": 0,
+      "topic": "Gujarat",
+      "questionEn": "Blackbuck National Park (Velavadar) and Vansda National Park are located in:",
+      "questionHi": "ब्लैकबक नेशनल पार्क (वेलावदर) और वंसदा राष्ट्रीय उद्यान कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Gujarat",
+        "Maharashtra",
+        "Rajasthan",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "राजस्थान",
+        "कर्नाटक"
+      ],
+      "correctIndex": 0,
+      "trick": "Gujarat ke 4 NPs: Gir, Blackbuck (Velavadar), Vansda, Marine (Gulf of Kutch)."
+    },
+    {
+      "id": "sgk_np_030",
+      "ruleId": 0,
+      "topic": "Gujarat",
+      "questionEn": "Indian Wild Ass Sanctuary (Little Rann of Kutch) is located in:",
+      "questionHi": "भारतीय जंगली गधा अभयारण्य (कच्छ का छोटा रण) किस राज्य में है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Gujarat",
+        "Ladakh",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "गुजरात",
+        "लद्दाख",
+        "हरियाणा"
+      ],
+      "correctIndex": 1,
+      "trick": "Gujarat — Ghudkhur (Indian Wild Ass) ka aakhiri natural habitat."
+    },
+    {
+      "id": "sgk_np_031",
+      "ruleId": 0,
+      "topic": "Karnataka",
+      "questionEn": "Bandipur, Nagarhole (Rajiv Gandhi), and Bannerghatta National Parks are in:",
+      "questionHi": "बांदीपुर, नागरहोल और बन्नेरघट्टा राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Karnataka ke 5 NPs: Bandipur, Nagarhole, Bannerghatta, Kudremukh, Anshi (Kali)."
+    },
+    {
+      "id": "sgk_np_032",
+      "ruleId": 0,
+      "topic": "Karnataka",
+      "questionEn": "Kudremukh and Anshi (Kali Tiger Reserve) National Parks are situated in:",
+      "questionHi": "कुद्रेमुख और अंशी राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Goa",
+        "Karnataka",
+        "Kerala",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "गोवा",
+        "कर्नाटक",
+        "केरल",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Karnataka (Western Ghats hotspot)."
+    },
+    {
+      "id": "sgk_np_033",
+      "ruleId": 0,
+      "topic": "Kerala",
+      "questionEn": "Silent Valley National Park (famous for Lion-tailed Macaque) is located in:",
+      "questionHi": "लायन-टेल्ड मकाक के लिए प्रसिद्ध 'साइलेंट वैली नेशनल पार्क' कहाँ है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala",
+        "Goa"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "कर्नाटक",
+        "केरल",
+        "गोवा"
+      ],
+      "correctIndex": 2,
+      "trick": "Palakkad district, Kerala — Nilgiri Biosphere Reserve ka hissa."
+    },
+    {
+      "id": "sgk_np_034",
+      "ruleId": 0,
+      "topic": "Kerala",
+      "questionEn": "Periyar National Park (famous for Asian Elephants & Periyar Lake) is in:",
+      "questionHi": "एशियाई हाथियों के लिए प्रसिद्ध 'पेरियार राष्ट्रीय उद्यान' किस राज्य में है?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "केरल",
+        "तमिलनाडु",
+        "कर्नाटक",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 0,
+      "trick": "Idukki/Pathanamthitta, Kerala."
+    },
+    {
+      "id": "sgk_np_035",
+      "ruleId": 0,
+      "topic": "Kerala",
+      "questionEn": "Eravikulam National Park (home to the endangered Nilgiri Tahr) is located in:",
+      "questionHi": "नीलगिरि तहर के लिए प्रसिद्ध 'एराविकुलम राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "कर्नाटक",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Munnar (Idukki), Kerala — Anamudi (South India's highest peak) yahin hai."
+    },
+    {
+      "id": "sgk_np_036",
+      "ruleId": 0,
+      "topic": "Kerala",
+      "questionEn": "Mathikettan Shola, Anamudi Shola, and Pampadum Shola National Parks are in:",
+      "questionHi": "मथिकेट्टन शोला, अनामुडी शोला और पंपादुम शोला राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "कर्नाटक",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Jahan bhi 'Shola' naam aaye -> seedha Kerala tick karo!"
+    },
+    {
+      "id": "sgk_np_037",
+      "ruleId": 0,
+      "topic": "Tamil Nadu",
+      "questionEn": "Mudumalai, Mukurthi, and Guindy National Parks are located in:",
+      "questionHi": "मुदुमलाई, मुकुर्ती और गिंडी राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "केरल",
+        "तमिलनाडु",
+        "कर्नाटक",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu — Guindy NP Chennai city ke andar sthit hai."
+    },
+    {
+      "id": "sgk_np_038",
+      "ruleId": 0,
+      "topic": "Tamil Nadu",
+      "questionEn": "Gulf of Mannar Marine National Park (famous for Dugong / Sea Cow) is in:",
+      "questionHi": "डुगोंग (समुद्री गाय) के लिए प्रसिद्ध 'मन्नार की खाड़ी समुद्री राष्ट्रीय उद्यान' कहाँ है?",
+      "optionsEn": [
+        "Gujarat",
+        "Tamil Nadu",
+        "Kerala",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "तमिलनाडु",
+        "केरल",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu (India's first Dugong Conservation Reserve Palk Bay, TN mein bana)."
+    },
+    {
+      "id": "sgk_np_039",
+      "ruleId": 0,
+      "topic": "Tamil Nadu",
+      "questionEn": "Indira Gandhi (Anamalai) National Park is located in:",
+      "questionHi": "इंदिरा गांधी (अन्नामलाई) राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Telangana"
+      ],
+      "optionsHi": [
+        "केरल",
+        "तमिलनाडु",
+        "कर्नाटक",
+        "तेलंगाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Coimbatore/Tiruppur, Tamil Nadu."
+    },
+    {
+      "id": "sgk_np_040",
+      "ruleId": 0,
+      "topic": "West Bengal",
+      "questionEn": "Sundarbans National Park (largest Mangrove forest & UNESCO site) is in:",
+      "questionHi": "सुंदरबन राष्ट्रीय उद्यान (विश्व का सबसे बड़ा मैंग्रोव वन) किस राज्य में है?",
+      "optionsEn": [
+        "Odisha",
+        "West Bengal",
+        "Assam",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "पश्चिम बंगाल",
+        "असम",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "West Bengal — Sundari trees aur Royal Bengal Tigers ke liye world famous."
+    },
+    {
+      "id": "sgk_np_041",
+      "ruleId": 0,
+      "topic": "West Bengal",
+      "questionEn": "Buxa, Gorumara, Jaldapara, Singalila, and Neora Valley National Parks are in:",
+      "questionHi": "बक्सा, गोरुमारा, जलदापाड़ा, सिंगालीला और नेओरा वैली राष्ट्रीय उद्यान कहाँ हैं?",
+      "optionsEn": [
+        "Sikkim",
+        "West Bengal",
+        "Assam",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "सिक्किम",
+        "पश्चिम बंगाल",
+        "असम",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabhi 6 NPs West Bengal mein hain (Singalila Red Panda ke liye famous hai)."
+    },
+    {
+      "id": "sgk_np_042",
+      "ruleId": 0,
+      "topic": "Odisha",
+      "questionEn": "Simlipal and Bhitarkanika National Parks are situated in:",
+      "questionHi": "सिमलीपाल और भीतरकनिका राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "West Bengal",
+        "Odisha",
+        "Jharkhand",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "ओडिशा",
+        "झारखंड",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha — Bhitarkanika mein Saltwater Crocodiles aur paas hi Gahirmatha mein Olive Ridley Turtles."
+    },
+    {
+      "id": "sgk_np_043",
+      "ruleId": 0,
+      "topic": "Odisha",
+      "questionEn": "Gahirmatha Marine Sanctuary (world's largest nesting site for Olive Ridley Turtles) is in:",
+      "questionHi": "ओलिव रिडले कछुओं का विश्व का सबसे बड़ा प्रजनन स्थल 'गहिरमाथा' किस राज्य में है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Odisha",
+        "Andhra Pradesh",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "ओडिशा",
+        "आंध्र प्रदेश",
+        "गुजरात"
+      ],
+      "correctIndex": 1,
+      "trick": "Kendrapara district, Odisha."
+    },
+    {
+      "id": "sgk_np_044",
+      "ruleId": 0,
+      "topic": "Uttar Pradesh",
+      "questionEn": "Dudhwa National Park (the only National Park in Uttar Pradesh) is in which district?",
+      "questionHi": "दुधवा राष्ट्रीय उद्यान (उत्तर प्रदेश का एकमात्र राष्ट्रीय उद्यान) किस ज़िले में है?",
+      "optionsEn": [
+        "Pilibhit",
+        "Lakhimpur Kheri",
+        "Bahraich",
+        "Mirzapur"
+      ],
+      "optionsHi": [
+        "पीलीभीत",
+        "लखीमपुर खीरी",
+        "बहराइच",
+        "मिर्ज़ापुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Lakhimpur Kheri (UP) — Swamp Deer aur Tigers ke liye famous."
+    },
+    {
+      "id": "sgk_np_045",
+      "ruleId": 0,
+      "topic": "Uttar Pradesh",
+      "questionEn": "Ranipur Tiger Reserve (India's 53rd Tiger Reserve) is located in:",
+      "questionHi": "रानीपुर टाइगर रिज़र्व (भारत का 53वाँ टाइगर रिज़र्व) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Uttar Pradesh",
+        "Bihar",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "उत्तर प्रदेश",
+        "बिहार",
+        "राजस्थान"
+      ],
+      "correctIndex": 1,
+      "trick": "Chitrakoot district, Uttar Pradesh (UP ka 4th Tiger Reserve: Dudhwa, Pilibhit, Amangarh, Ranipur)."
+    },
+    {
+      "id": "sgk_np_046",
+      "ruleId": 0,
+      "topic": "Bihar & Jharkhand",
+      "questionEn": "Valmiki National Park (the only National Park of Bihar) is located in:",
+      "questionHi": "वाल्मीकि राष्ट्रीय उद्यान (बिहार का एकमात्र राष्ट्रीय उद्यान) किस ज़िले में है?",
+      "optionsEn": [
+        "Gaya",
+        "West Champaran",
+        "Bhagalpur",
+        "Kaimur"
+      ],
+      "optionsHi": [
+        "गया",
+        "पश्चिम चंपारण",
+        "भागलपुर",
+        "कैमूर"
+      ],
+      "correctIndex": 1,
+      "trick": "West Champaran, Bihar (Nepal border par Gandak river ke paas)."
+    },
+    {
+      "id": "sgk_np_047",
+      "ruleId": 0,
+      "topic": "Bihar & Jharkhand",
+      "questionEn": "Betla National Park (part of Palamau Tiger Reserve) is situated in:",
+      "questionHi": "बेतला राष्ट्रीय उद्यान (पलामू टाइगर रिज़र्व का हिस्सा) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Bihar",
+        "Jharkhand",
+        "Chhattisgarh",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "बिहार",
+        "झारखंड",
+        "छत्तीसगढ़",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Latehar district, Jharkhand (Jharkhand ka ekmatra NP)."
+    },
+    {
+      "id": "sgk_np_048",
+      "ruleId": 0,
+      "topic": "Chhattisgarh",
+      "questionEn": "Indravati, Kanger Valley, and Guru Ghasidas National Parks are in:",
+      "questionHi": "इंद्रावती, कांगेर घाटी और गुरु घासीदास राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Jharkhand",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "छत्तीसगढ़",
+        "झारखंड",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Chhattisgarh — Guru Ghasidas-Tamor Pingla Tiger Reserve bhi yahin hai."
+    },
+    {
+      "id": "sgk_np_049",
+      "ruleId": 0,
+      "topic": "Maharashtra",
+      "questionEn": "Tadoba-Andhari (oldest NP of Maharashtra), Sanjay Gandhi, and Navegaon are in:",
+      "questionHi": "ताडोबा-अंधारी, संजय गांधी और नवेगांव राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Goa"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "मध्य प्रदेश",
+        "गोवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Maharashtra ke NPs: Tadoba, Sanjay Gandhi (Mumbai), Chandoli, Gugamal, Navegaon, Pench."
+    },
+    {
+      "id": "sgk_np_050",
+      "ruleId": 0,
+      "topic": "Goa",
+      "questionEn": "Mollem National Park (Bhagwan Mahavir Wildlife Sanctuary) is located in:",
+      "questionHi": "मोलेम राष्ट्रीय उद्यान (भगवान महावीर वन्यजीव अभयारण्य) किस राज्य में है?",
+      "optionsEn": [
+        "Karnataka",
+        "Goa",
+        "Maharashtra",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "कर्नाटक",
+        "गोवा",
+        "महाराष्ट्र",
+        "केरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Goa — Dudhsagar Waterfall isi park ke andar hai!"
+    },
+    {
+      "id": "sgk_np_051",
+      "ruleId": 0,
+      "topic": "Himachal Pradesh",
+      "questionEn": "Great Himalayan National Park (a UNESCO World Heritage Site) is in:",
+      "questionHi": "ग्रेट हिमालयन राष्ट्रीय उद्यान (यूनेस्को विश्व धरोहर स्थल) किस राज्य में है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "हिमाचल प्रदेश",
+        "जम्मू और कश्मीर",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Kullu district, Himachal Pradesh (UNESCO 2014)."
+    },
+    {
+      "id": "sgk_np_052",
+      "ruleId": 0,
+      "topic": "Himachal Pradesh",
+      "questionEn": "Pin Valley, Inderkilla, Khirganga, and Simbalbara National Parks are in:",
+      "questionHi": "पिन वैली, इंदरकिला, खीरगंगा और सिंबलबारा राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Ladakh",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "हिमाचल प्रदेश",
+        "लद्दाख",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Himachal Pradesh (Pin Valley = Lahaul & Spiti cold desert)."
+    },
+    {
+      "id": "sgk_np_053",
+      "ruleId": 0,
+      "topic": "J&K & Ladakh",
+      "questionEn": "Dachigam, Kishtwar, and Kazinag National Parks are located in:",
+      "questionHi": "दचीगाम, किश्तवाड़ और काज़ीनाग राष्ट्रीय उद्यान कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Ladakh",
+        "Jammu & Kashmir",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "लद्दाख",
+        "जम्मू और कश्मीर",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Jammu & Kashmir (Dachigam = Hangul deer; Hemis ab Ladakh UT mein hai)."
+    },
+    {
+      "id": "sgk_np_054",
+      "ruleId": 0,
+      "topic": "J&K & Ladakh",
+      "questionEn": "Salim Ali National Park (City Forest NP) is located in:",
+      "questionHi": "सलीम अली राष्ट्रीय उद्यान (सिटी फ़ॉरेस्ट NP) कहाँ स्थित है?",
+      "optionsEn": [
+        "Goa",
+        "Srinagar (Jammu & Kashmir)",
+        "Maharashtra",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "गोवा",
+        "श्रीनगर (जम्मू और कश्मीर)",
+        "महाराष्ट्र",
+        "केरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Confuse mat hona: Salim Ali NATIONAL PARK = Srinagar (J&K); Salim Ali BIRD SANCTUARY = Goa!"
+    },
+    {
+      "id": "sgk_np_055",
+      "ruleId": 0,
+      "topic": "Haryana",
+      "questionEn": "Sultanpur and Kalesar National Parks are located in which state?",
+      "questionHi": "सुल्तानपुर और कलेसर राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Punjab",
+        "Haryana",
+        "Rajasthan",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "पंजाब",
+        "हरियाणा",
+        "राजस्थान",
+        "उत्तर प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Haryana (Sultanpur = Gurugram, Ramsar site; Kalesar = Yamunanagar)."
+    },
+    {
+      "id": "sgk_np_056",
+      "ruleId": 0,
+      "topic": "Sikkim",
+      "questionEn": "Khangchendzonga National Park (India's ONLY 'Mixed' UNESCO World Heritage Site) is in:",
+      "questionHi": "कंचनजंगा राष्ट्रीय उद्यान (भारत की एकमात्र 'मिश्रित' यूनेस्को धरोहर) किस राज्य में है?",
+      "optionsEn": [
+        "Arunachal Pradesh",
+        "Sikkim",
+        "West Bengal",
+        "Himachal Pradesh"
+      ],
+      "optionsHi": [
+        "अरुणाचल प्रदेश",
+        "सिक्किम",
+        "पश्चिम बंगाल",
+        "हिमाचल प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Sikkim — 2016 mein India ka pehla aur ekmatra Mixed (Natural + Cultural) UNESCO site bana."
+    },
+    {
+      "id": "sgk_np_057",
+      "ruleId": 0,
+      "topic": "Northeast",
+      "questionEn": "Namdapha and Mouling National Parks are located in:",
+      "questionHi": "नामदफा और मौलिंग राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Nagaland",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "असम",
+        "अरुणाचल प्रदेश",
+        "नागालैंड",
+        "मणिपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Arunachal Pradesh — Namdapha mein charo big cats (Tiger, Leopard, Snow Leopard, Clouded Leopard) milti hain."
+    },
+    {
+      "id": "sgk_np_058",
+      "ruleId": 0,
+      "topic": "Northeast",
+      "questionEn": "Nokrek and Balpakram National Parks are located in which state?",
+      "questionHi": "नोकरेक और बलपक्रम राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "मेघालय",
+        "मिज़ोरम",
+        "नागालैंड",
+        "त्रिपुरा"
+      ],
+      "correctIndex": 0,
+      "trick": "Meghalaya — Nokrek Garo Hills mein hai (Red Panda & Citrus indica)."
+    },
+    {
+      "id": "sgk_np_059",
+      "ruleId": 0,
+      "topic": "Northeast",
+      "questionEn": "Murlen and Phawngpui (Blue Mountain) National Parks are in:",
+      "questionHi": "मुरलेन और फावंगपुई (ब्लू माउंटेन) राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Manipur",
+        "Mizoram",
+        "Nagaland",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "मिज़ोरम",
+        "नागालैंड",
+        "त्रिपुरा"
+      ],
+      "correctIndex": 1,
+      "trick": "Mizoram — Phawngpui Mizoram ki highest peak bhi hai."
+    },
+    {
+      "id": "sgk_np_060",
+      "ruleId": 0,
+      "topic": "Northeast",
+      "questionEn": "Intanki (Ntangki) National Park is located in which state?",
+      "questionHi": "इंटांकी (Ntangki) राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Manipur",
+        "Nagaland",
+        "Tripura",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "नागालैंड",
+        "त्रिपुरा",
+        "मिज़ोरम"
+      ],
+      "correctIndex": 1,
+      "trick": "Peren district, Nagaland (Hoolock Gibbon ke liye famous)."
+    },
+    {
+      "id": "sgk_np_061",
+      "ruleId": 0,
+      "topic": "Northeast",
+      "questionEn": "Clouded Leopard National Park and Bison (Rajbari) National Park are in:",
+      "questionHi": "क्लाउडेड लेपर्ड नेशनल पार्क और बाइसन (राजबारी) नेशनल पार्क कहाँ हैं?",
+      "optionsEn": [
+        "Tripura",
+        "Meghalaya",
+        "Mizoram",
+        "Assam"
+      ],
+      "optionsHi": [
+        "त्रिपुरा",
+        "मेघालय",
+        "मिज़ोरम",
+        "असम"
+      ],
+      "correctIndex": 0,
+      "trick": "Tripura (Clouded Leopard Meghalaya ka state animal hai, par NP Tripura mein hai!)."
+    },
+    {
+      "id": "sgk_np_062",
+      "ruleId": 0,
+      "topic": "Northeast",
+      "questionEn": "Sirohi (Shirui) National Park, famous for the rare Shirui Lily, is in:",
+      "questionHi": "दुर्लभ शिरुई लिली के लिए प्रसिद्ध 'सिरोही राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "optionsEn": [
+        "Nagaland",
+        "Manipur",
+        "Mizoram",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "नागालैंड",
+        "मणिपुर",
+        "मिज़ोरम",
+        "अरुणाचल प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Ukhrul district, Manipur."
+    },
+    {
+      "id": "sgk_np_063",
+      "ruleId": 0,
+      "topic": "Andhra & Telangana",
+      "questionEn": "Sri Venkateswara, Papikonda, and Rajiv Gandhi (Rameswaram) National Parks are in:",
+      "questionHi": "श्री वेंकटेश्वर, पापीकोंडा और राजीव गांधी राष्ट्रीय उद्यान किस राज्य में हैं?",
+      "optionsEn": [
+        "Telangana",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "तेलंगाना",
+        "आंध्र प्रदेश",
+        "तमिलनाडु",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Andhra Pradesh (Papikonda Godavari river ke paas hai)."
+    },
+    {
+      "id": "sgk_np_064",
+      "ruleId": 0,
+      "topic": "Andhra & Telangana",
+      "questionEn": "Kasu Brahmananda Reddy (KBR), Mahavir Harina Vanasthali, and Mrugavani NPs are in:",
+      "questionHi": "कासू ब्रह्मानंद रेड्डी (KBR), महावीर हरिना वनस्थली और मृगवनी राष्ट्रीय उद्यान कहाँ हैं?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "तेलंगाना",
+        "कर्नाटक",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Telangana (Hyderabad ke aas-paas sthit)."
+    },
+    {
+      "id": "sgk_np_065",
+      "ruleId": 0,
+      "topic": "Andaman & Nicobar",
+      "questionEn": "Saddle Peak, Mahatma Gandhi Marine, Mount Harriet (Mount Manipur), and Galathea NPs are in:",
+      "questionHi": "सैडल पीक, महात्मा गांधी मरीन, माउंट हैरियट (माउंट मणिपुर) और गैलाथिया NP कहाँ हैं?",
+      "optionsEn": [
+        "Lakshadweep",
+        "Andaman & Nicobar Islands",
+        "Goa",
+        "Puducherry"
+      ],
+      "optionsHi": [
+        "लक्षद्वीप",
+        "अंडमान और निकोबार द्वीप समूह",
+        "गोवा",
+        "पुडुचेरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Andaman & Nicobar — saath mein Campbell Bay aur North/Middle/South Button bhi yahin hain."
+    },
+    {
+      "id": "sgk_np_066",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Which was the FIRST Biosphere Reserve established in India (1986)?",
+      "questionHi": "भारत में स्थापित पहला बायोस्फीयर रिज़र्व (1986) कौन-सा था?",
+      "optionsEn": [
+        "Nanda Devi",
+        "Nilgiri",
+        "Sundarbans",
+        "Gulf of Mannar"
+      ],
+      "optionsHi": [
+        "नंदा देवी",
+        "नीलगिरि",
+        "सुंदरबन",
+        "मन्नार की खाड़ी"
+      ],
+      "correctIndex": 1,
+      "trick": "Nilgiri Biosphere Reserve (1986) — Tamil Nadu, Kerala aur Karnataka mein faila hai."
+    },
+    {
+      "id": "sgk_np_067",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "How many Biosphere Reserves are there in India in total?",
+      "questionHi": "भारत में कुल कितने बायोस्फीयर रिज़र्व (Biosphere Reserves) हैं?",
+      "optionsEn": [
+        "12",
+        "15",
+        "18",
+        "22"
+      ],
+      "optionsHi": [
+        "12",
+        "15",
+        "18",
+        "22"
+      ],
+      "correctIndex": 2,
+      "trick": "Total 18 Biosphere Reserves in India (jinmein se 12 UNESCO MAB network mein hain)."
+    },
+    {
+      "id": "sgk_np_068",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Which is the largest Biosphere Reserve in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा बायोस्फीयर रिज़र्व कौन-सा है?",
+      "optionsEn": [
+        "Sundarbans",
+        "Great Rann of Kutch",
+        "Gulf of Mannar",
+        "Cold Desert"
+      ],
+      "optionsHi": [
+        "सुंदरबन",
+        "कच्छ का रण",
+        "मन्नार की खाड़ी",
+        "कोल्ड डेज़र्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "Kachchh / Great Rann of Kutch (Gujarat, ~12,454 sq km)."
+    },
+    {
+      "id": "sgk_np_069",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Which is the smallest Biosphere Reserve in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे छोटा बायोस्फीयर रिज़र्व कौन-सा है?",
+      "optionsEn": [
+        "Dibru-Saikhowa",
+        "Panna",
+        "Nokrek",
+        "Seshachalam"
+      ],
+      "optionsHi": [
+        "डिब्रू-सैखोवा",
+        "पन्ना",
+        "नोकरेक",
+        "शेषाचलम"
+      ],
+      "correctIndex": 0,
+      "trick": "Dibru-Saikhowa (Assam, ~765 sq km)."
+    },
+    {
+      "id": "sgk_np_070",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Achanakmar-Amarkantak Biosphere Reserve is spread across MP and:",
+      "questionHi": "अचानकमार-अमरकंटक बायोस्फीयर रिज़र्व मध्य प्रदेश और किस राज्य में फैला है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Chhattisgarh",
+        "Uttar Pradesh",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "छत्तीसगढ़",
+        "उत्तर प्रदेश",
+        "झारखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Madhya Pradesh & Chhattisgarh (Narmada, Son aur Johila rivers ka origin area)."
+    },
+    {
+      "id": "sgk_np_071",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Agasthyamalai Biosphere Reserve is located in which two states?",
+      "questionHi": "अगस्त्यमलाई बायोस्फीयर रिज़र्व किन दो राज्यों में स्थित है?",
+      "optionsEn": [
+        "Kerala & Tamil Nadu",
+        "Karnataka & Kerala",
+        "Tamil Nadu & Andhra Pradesh",
+        "Goa & Karnataka"
+      ],
+      "optionsHi": [
+        "केरल और तमिलनाडु",
+        "कर्नाटक और केरल",
+        "तमिलनाडु और आंध्र प्रदेश",
+        "गोवा और कर्नाटक"
+      ],
+      "correctIndex": 0,
+      "trick": "Kerala & Tamil Nadu (UNESCO MAB 2016)."
+    },
+    {
+      "id": "sgk_np_072",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Cold Desert Biosphere Reserve is situated in which state?",
+      "questionHi": "कोल्ड डेज़र्ट बायोस्फीयर रिज़र्व किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Ladakh",
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "लद्दाख",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Himachal Pradesh (Pin Valley NP + Chandratal + Kibber WLS cover karta hai)."
+    },
+    {
+      "id": "sgk_np_073",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Seshachalam Hills Biosphere Reserve is located in:",
+      "questionHi": "शेषाचलम पहाड़ियाँ बायोस्फीयर रिज़र्व किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Telangana",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "तेलंगाना",
+        "आंध्र प्रदेश",
+        "तमिलनाडु",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Andhra Pradesh (Red Sanders / Lal Chandan ke liye famous)."
+    },
+    {
+      "id": "sgk_np_074",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Pachmarhi Biosphere Reserve (Satpura Range) is located in:",
+      "questionHi": "पचमढ़ी बायोस्फीयर रिज़र्व (सतपुड़ा पर्वतमाला) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "मध्य प्रदेश",
+        "छत्तीसगढ़",
+        "गुजरात"
+      ],
+      "correctIndex": 1,
+      "trick": "Madhya Pradesh (Dhupgarh peak yahin hai)."
+    },
+    {
+      "id": "sgk_np_075",
+      "ruleId": 0,
+      "topic": "Biosphere Reserves",
+      "questionEn": "Dihang-Dibang Biosphere Reserve is situated in:",
+      "questionHi": "दिहांग-दिबांग बायोस्फीयर रिज़र्व किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Sikkim",
+        "Nagaland"
+      ],
+      "optionsHi": [
+        "असम",
+        "अरुणाचल प्रदेश",
+        "सिक्किम",
+        "नागालैंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Arunachal Pradesh."
+    },
+    {
+      "id": "sgk_np_076",
+      "ruleId": 0,
+      "topic": "Wildlife Acts",
+      "questionEn": "The Wildlife (Protection) Act of India was enacted in which year?",
+      "questionHi": "भारत का वन्यजीव (संरक्षण) अधिनियम किस वर्ष पारित किया गया था?",
+      "optionsEn": [
+        "1970",
+        "1972",
+        "1973",
+        "1980"
+      ],
+      "optionsHi": [
+        "1970",
+        "1972",
+        "1973",
+        "1980"
+      ],
+      "correctIndex": 1,
+      "trick": "Wildlife Protection Act = 1972; Project Tiger = 1973; Forest Conservation Act = 1980."
+    },
+    {
+      "id": "sgk_np_077",
+      "ruleId": 0,
+      "topic": "Wildlife Acts",
+      "questionEn": "Project Elephant was launched by the Government of India in which year?",
+      "questionHi": "भारत सरकार द्वारा 'प्रोजेक्ट एलीफेंट' किस वर्ष शुरू किया गया था?",
+      "optionsEn": [
+        "1973",
+        "1986",
+        "1992",
+        "2002"
+      ],
+      "optionsHi": [
+        "1973",
+        "1986",
+        "1992",
+        "2002"
+      ],
+      "correctIndex": 2,
+      "trick": "1992 (Elephant = National Heritage Animal of India since 2010)."
+    },
+    {
+      "id": "sgk_np_078",
+      "ruleId": 0,
+      "topic": "Wildlife Acts",
+      "questionEn": "Project Crocodile (Crocodile Conservation Project) was launched in India in:",
+      "questionHi": "भारत में 'प्रोजेक्ट क्रोकोडाइल' किस वर्ष शुरू किया गया था?",
+      "optionsEn": [
+        "1973",
+        "1975",
+        "1982",
+        "1992"
+      ],
+      "optionsHi": [
+        "1973",
+        "1975",
+        "1982",
+        "1992"
+      ],
+      "correctIndex": 1,
+      "trick": "1975 (Odisha ke Tikarpada/Bhitarkanika se shuru hua)."
+    },
+    {
+      "id": "sgk_np_079",
+      "ruleId": 0,
+      "topic": "Wildlife Acts",
+      "questionEn": "National Tiger Conservation Authority (NTCA) was established in which year?",
+      "questionHi": "राष्ट्रीय बाघ संरक्षण प्राधिकरण (NTCA) की स्थापना किस वर्ष हुई थी?",
+      "optionsEn": [
+        "1973",
+        "1995",
+        "2005",
+        "2010"
+      ],
+      "optionsHi": [
+        "1973",
+        "1995",
+        "2005",
+        "2010"
+      ],
+      "correctIndex": 2,
+      "trick": "December 2005 (statutory status via 2006 amendment; Chairperson = Environment Minister)."
+    },
+    {
+      "id": "sgk_np_080",
+      "ruleId": 0,
+      "topic": "Wildlife Acts",
+      "questionEn": "International Tiger Day is observed globally every year on:",
+      "questionHi": "अंतर्राष्ट्रीय बाघ दिवस हर वर्ष कब मनाया जाता है?",
+      "optionsEn": [
+        "5 June",
+        "29 July",
+        "12 August",
+        "22 May"
+      ],
+      "optionsHi": [
+        "5 जून",
+        "29 जुलाई",
+        "12 अगस्त",
+        "22 मई"
+      ],
+      "correctIndex": 1,
+      "trick": "29 July (2010 St. Petersburg Tiger Summit ke baad se; 12 Aug = World Elephant Day)."
+    },
+    {
+      "id": "sgk_np_081",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Ramgarh Vishdhari Tiger Reserve (52nd Tiger Reserve of India) is in:",
+      "questionHi": "रामगढ़ विषधारी टाइगर रिज़र्व (भारत का 52वाँ टाइगर रिज़र्व) किस राज्य में है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Gujarat",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "राजस्थान",
+        "गुजरात",
+        "उत्तर प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Bundi district, Rajasthan (Ranthambore aur Mukundra ke beech corridor)."
+    },
+    {
+      "id": "sgk_np_082",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Veerangana Durgavati Tiger Reserve (54th Tiger Reserve of India) is in:",
+      "questionHi": "वीरांगना दुर्गावती टाइगर रिज़र्व किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "छत्तीसगढ़"
+      ],
+      "correctIndex": 1,
+      "trick": "Madhya Pradesh (Sagar, Damoh, Narsinghpur districts — MP ka 7th Tiger Reserve)."
+    },
+    {
+      "id": "sgk_np_083",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Dholpur-Karauli Tiger Reserve is located in which state?",
+      "questionHi": "धौलपुर-करौली टाइगर रिज़र्व किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "उत्तर प्रदेश",
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "हरियाणा"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajasthan (5th Tiger Reserve of Rajasthan)."
+    },
+    {
+      "id": "sgk_np_084",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Pakke (Pakhui) and Kamlang Tiger Reserves are located in:",
+      "questionHi": "पक्के (पखुई) और कमलांग टाइगर रिज़र्व किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Mizoram",
+        "Nagaland"
+      ],
+      "optionsHi": [
+        "असम",
+        "अरुणाचल प्रदेश",
+        "मिज़ोरम",
+        "नागालैंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Arunachal Pradesh (Namdapha + Pakke + Kamlang = 3 Tiger Reserves)."
+    },
+    {
+      "id": "sgk_np_085",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Dampa Tiger Reserve is situated in which northeastern state?",
+      "questionHi": "डम्पा टाइगर रिज़र्व किस पूर्वोत्तर राज्य में स्थित है?",
+      "optionsEn": [
+        "Manipur",
+        "Mizoram",
+        "Tripura",
+        "Meghalaya"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "मिज़ोरम",
+        "त्रिपुरा",
+        "मेघालय"
+      ],
+      "correctIndex": 1,
+      "trick": "Mizoram ka sabse bada wildlife sanctuary aur Tiger Reserve."
+    },
+    {
+      "id": "sgk_np_086",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Satyamangalam Tiger Reserve (winner of TX2 Award for doubling tiger population) is in:",
+      "questionHi": "बाघों की संख्या दोगुनी करने के लिए TX2 पुरस्कार जीतने वाला 'सत्यमंगलम टाइगर रिज़र्व' कहाँ है?",
+      "optionsEn": [
+        "Karnataka",
+        "Tamil Nadu",
+        "Kerala",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "कर्नाटक",
+        "तमिलनाडु",
+        "केरल",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Erode district, Tamil Nadu (Western & Eastern Ghats ka junction)."
+    },
+    {
+      "id": "sgk_np_087",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Pilibhit Tiger Reserve (also won TX2 Award) is located in:",
+      "questionHi": "पीलीभीत टाइगर रिज़र्व किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Uttar Pradesh",
+        "Bihar",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "उत्तर प्रदेश",
+        "बिहार",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Uttar Pradesh (Terai Arc Landscape, Nepal border)."
+    },
+    {
+      "id": "sgk_np_088",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Kawal and Amrabad Tiger Reserves are located in which state?",
+      "questionHi": "कवल और अमराबाद टाइगर रिज़र्व किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "तेलंगाना",
+        "कर्नाटक",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Telangana."
+    },
+    {
+      "id": "sgk_np_089",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Parambikulam Tiger Reserve is located in which state?",
+      "questionHi": "परम्बिकुलम टाइगर रिज़र्व किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Goa"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "कर्नाटक",
+        "गोवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Palakkad district, Kerala (Periyar & Parambikulam = Kerala ke 2 Tiger Reserves)."
+    },
+    {
+      "id": "sgk_np_090",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Bhadra and Biligiri Ranganatha Temple (BRT) Tiger Reserves are in:",
+      "questionHi": "भद्रा और बिलिगिरि रंगनाथ मंदिर (BRT) टाइगर रिज़र्व कहाँ स्थित हैं?",
       "optionsEn": [
         "Tamil Nadu",
         "Karnataka",
@@ -191,29 +1892,218 @@
         "केरल",
         "आंध्र प्रदेश"
       ],
-      "correctIndex": 2,
-      "trick": "Kerala — Silent Valley (Lion-tailed macaque) aur Periyar (elephants)."
+      "correctIndex": 1,
+      "trick": "Karnataka."
     },
     {
-      "id": "sgk_np_010",
+      "id": "sgk_np_091",
       "ruleId": 0,
-      "topic": "National Parks",
-      "questionEn": "Bandipur and Nagarhole National Parks are in which state?",
-      "questionHi": "बांदीपुर और नागरहोल राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "topic": "Tiger Reserves",
+      "questionEn": "Sahyadri and Melghat Tiger Reserves are situated in:",
+      "questionHi": "सह्याद्रि और मेलघाट टाइगर रिज़र्व किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Gujarat",
+        "Maharashtra",
+        "Goa",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "गोवा",
+        "कर्नाटक"
+      ],
+      "correctIndex": 1,
+      "trick": "Maharashtra (Melghat 1973 ke original 9 Tiger Reserves mein se ek tha)."
+    },
+    {
+      "id": "sgk_np_092",
+      "ruleId": 0,
+      "topic": "Tiger Reserves",
+      "questionEn": "Satkosia Tiger Reserve (Mahanadi Gorge) is located in:",
+      "questionHi": "सतकोसिया टाइगर रिज़र्व (महानदी गॉर्ज) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Chhattisgarh",
+        "Odisha",
+        "West Bengal",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "छत्तीसगढ़",
+        "ओडिशा",
+        "पश्चिम बंगाल",
+        "झारखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha (Simlipal & Satkosia = Odisha ke 2 Tiger Reserves)."
+    },
+    {
+      "id": "sgk_np_093",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "Vikramshila Gangetic Dolphin Sanctuary (India's only dolphin sanctuary) is in:",
+      "questionHi": "विक्रमशिला गंगा डॉल्फिन अभयारण्य (भारत का एकमात्र डॉल्फिन अभयारण्य) किस राज्य में है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Bihar",
+        "West Bengal",
+        "Assam"
+      ],
+      "optionsHi": [
+        "उत्तर प्रदेश",
+        "बिहार",
+        "पश्चिम बंगाल",
+        "असम"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhagalpur district, Bihar (Gangetic Dolphin = National Aquatic Animal of India)."
+    },
+    {
+      "id": "sgk_np_094",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "National Chambal Sanctuary (famous for Gharial) is a tri-state sanctuary shared by MP, Rajasthan and:",
+      "questionHi": "घड़ियाल के लिए प्रसिद्ध 'राष्ट्रीय चंबल अभयारण्य' MP, राजस्थान और किस राज्य में फैला है?",
+      "optionsEn": [
+        "Gujarat",
+        "Uttar Pradesh",
+        "Haryana",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "उत्तर प्रदेश",
+        "हरियाणा",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "MP, Rajasthan & Uttar Pradesh."
+    },
+    {
+      "id": "sgk_np_095",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "Ranganathittu Bird Sanctuary (largest bird sanctuary in Karnataka) is on which river?",
+      "questionHi": "रंगनाथिट्टू पक्षी अभयारण्य (कर्नाटक) किस नदी के द्वीपों पर स्थित है?",
+      "optionsEn": [
+        "Krishna",
+        "Kaveri",
+        "Tungabhadra",
+        "Godavari"
+      ],
+      "optionsHi": [
+        "कृष्णा",
+        "कावेरी",
+        "तुंगभद्रा",
+        "गोदावरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Kaveri river, Mandya district, Karnataka (Ramsar Site)."
+    },
+    {
+      "id": "sgk_np_096",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "Point Calimere Wildlife and Bird Sanctuary is located in:",
+      "questionHi": "पॉइंट कैलिमेरे वन्यजीव और पक्षी अभयारण्य किस राज्य में स्थित है?",
       "optionsEn": [
         "Kerala",
-        "Karnataka",
         "Tamil Nadu",
-        "Telangana"
+        "Andhra Pradesh",
+        "Odisha"
       ],
       "optionsHi": [
         "केरल",
-        "कर्नाटक",
         "तमिलनाडु",
-        "तेलंगाना"
+        "आंध्र प्रदेश",
+        "ओडिशा"
       ],
       "correctIndex": 1,
-      "trick": "Karnataka — saath mein Bannerghatta aur Kudremukh bhi yaad rakho."
+      "trick": "Nagapattinam district, Tamil Nadu (Ramsar Site)."
+    },
+    {
+      "id": "sgk_np_097",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "Kumbhalgarh and Tal Chhapar (famous for Blackbucks) Sanctuaries are in:",
+      "questionHi": "कुंभलगढ़ और ताल छापर (काले हिरण के लिए प्रसिद्ध) अभयारण्य कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Haryana",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "हरियाणा",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajasthan (Tal Chhapar = Churu district)."
+    },
+    {
+      "id": "sgk_np_098",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "Coringa Wildlife Sanctuary (second largest mangrove forest in India after Sundarbans) is in:",
+      "questionHi": "सुंदरबन के बाद भारत का दूसरा सबसे बड़ा मैंग्रोव वन 'कोरिंगा अभयारण्य' कहाँ है?",
+      "optionsEn": [
+        "Odisha",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "आंध्र प्रदेश",
+        "तमिलनाडु",
+        "गुजरात"
+      ],
+      "correctIndex": 1,
+      "trick": "Kakinada, Andhra Pradesh (Godavari estuary)."
+    },
+    {
+      "id": "sgk_np_099",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "Pobitora Wildlife Sanctuary (highest density of One-horned Rhinos in the world) is in:",
+      "questionHi": "विश्व में एक सींग वाले गैंडे के सर्वाधिक घनत्व वाला 'पोबितोरा अभयारण्य' कहाँ है?",
+      "optionsEn": [
+        "Assam",
+        "West Bengal",
+        "Arunachal Pradesh",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "असम",
+        "पश्चिम बंगाल",
+        "अरुणाचल प्रदेश",
+        "मणिपुर"
+      ],
+      "correctIndex": 0,
+      "trick": "Morigaon district, Assam (Guwahati ke paas)."
+    },
+    {
+      "id": "sgk_np_100",
+      "ruleId": 0,
+      "topic": "Sanctuaries",
+      "questionEn": "Which Indian state has ZERO National Parks (only Wildlife Sanctuaries)?",
+      "questionHi": "भारत के किस राज्य में एक भी राष्ट्रीय उद्यान (National Park) नहीं है?",
+      "optionsEn": [
+        "Punjab",
+        "Haryana",
+        "Goa",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "पंजाब",
+        "हरियाणा",
+        "गोवा",
+        "सिक्किम"
+      ],
+      "correctIndex": 0,
+      "trick": "Punjab mein 0 National Parks hain (Harike, Abohar jaisi 13 Wildlife Sanctuaries hain)."
     }
   ]
 }

@@ -1,0 +1,2109 @@
+{
+  "id": "quant_di_simplification_100",
+  "section": "quant",
+  "subject": "DI, Quadratic & P&C (Maths)",
+  "title": "Speed Maths, Quadratic, Probability, P&C, DI & Statistics (100 PYQs)",
+  "subtitle": "Banking & SSC Tier-2 Must-Do: Simplification, Quadratic Sign Tricks, DI & Stats • Bilingual",
+  "questions": [
+    {
+      "id": "q_qdi_001",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: 25% of 480 + 15% of 200",
+      "questionHi": "मान ज्ञात कीजिए: 480 का 25% + 200 का 15%",
+      "optionsEn": [
+        "160",
+        "150",
+        "130",
+        "140"
+      ],
+      "optionsHi": [
+        "160",
+        "150",
+        "130",
+        "140"
+      ],
+      "correctIndex": 1,
+      "trick": "25% = 1/4 -> 480/4 = 120; 15% of 200 = 30 -> 120 + 30 = 150!"
+    },
+    {
+      "id": "q_qdi_002",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: 18² - 12²",
+      "questionHi": "मान ज्ञात कीजिए: 18² - 12²",
+      "optionsEn": [
+        "160",
+        "150",
+        "180",
+        "200"
+      ],
+      "optionsHi": [
+        "160",
+        "150",
+        "180",
+        "200"
+      ],
+      "correctIndex": 2,
+      "trick": "a² - b² = (a+b)(a-b) = (18+12)(18-12) = 30 × 6 = 180!"
+    },
+    {
+      "id": "q_qdi_003",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "What is the value of: √1764 + √1225?",
+      "questionHi": "√1764 + √1225 का मान क्या है?",
+      "optionsEn": [
+        "81",
+        "77",
+        "79",
+        "75"
+      ],
+      "optionsHi": [
+        "81",
+        "77",
+        "79",
+        "75"
+      ],
+      "correctIndex": 1,
+      "trick": "√1764 = 42, √1225 = 35 -> 42 + 35 = 77!"
+    },
+    {
+      "id": "q_qdi_004",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Evaluate: 37.5% of 640",
+      "questionHi": "मान ज्ञात कीजिए: 640 का 37.5%",
+      "optionsEn": [
+        "210",
+        "220",
+        "260",
+        "240"
+      ],
+      "optionsHi": [
+        "210",
+        "220",
+        "260",
+        "240"
+      ],
+      "correctIndex": 3,
+      "trick": "Fraction Trick: 37.5% = 3/8 -> (3/8) × 640 = 3 × 80 = 240!"
+    },
+    {
+      "id": "q_qdi_005",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: 62.5% of 400 - 16.67% of 300",
+      "questionHi": "मान ज्ञात कीजिए: 400 का 62.5% - 300 का 16.67%",
+      "optionsEn": [
+        "220",
+        "200",
+        "150",
+        "180"
+      ],
+      "optionsHi": [
+        "220",
+        "200",
+        "150",
+        "180"
+      ],
+      "correctIndex": 1,
+      "trick": "62.5% = 5/8 -> 250; 16.67% = 1/6 -> 50 -> 250 - 50 = 200!"
+    },
+    {
+      "id": "q_qdi_006",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: ∛1728 + ∛512",
+      "questionHi": "सरल कीजिए: ∛1728 + ∛512",
+      "optionsEn": [
+        "20",
+        "22",
+        "18",
+        "24"
+      ],
+      "optionsHi": [
+        "20",
+        "22",
+        "18",
+        "24"
+      ],
+      "correctIndex": 0,
+      "trick": "12³ = 1728, 8³ = 512 -> 12 + 8 = 20!"
+    },
+    {
+      "id": "q_qdi_007",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Evaluate: (999)² using identity shortcut.",
+      "questionHi": "सर्वसमिका का उपयोग करके (999)² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "999001",
+        "998009",
+        "997001",
+        "998001"
+      ],
+      "optionsHi": [
+        "999001",
+        "998009",
+        "997001",
+        "998001"
+      ],
+      "correctIndex": 3,
+      "trick": "(1000 - 1)² = 1,000,000 - 2000 + 1 = 998001!"
+    },
+    {
+      "id": "q_qdi_008",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: 45 × 55",
+      "questionHi": "मान ज्ञात कीजिए: 45 × 55",
+      "optionsEn": [
+        "2525",
+        "2375",
+        "2475",
+        "2425"
+      ],
+      "optionsHi": [
+        "2525",
+        "2375",
+        "2475",
+        "2425"
+      ],
+      "correctIndex": 2,
+      "trick": "(50 - 5)(50 + 5) = 50² - 5² = 2500 - 25 = 2475!"
+    },
+    {
+      "id": "q_qdi_009",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Evaluate: 14.28% of 490 + 11.11% of 180",
+      "questionHi": "मान ज्ञात कीजिए: 490 का 14.28% + 180 का 11.11%",
+      "optionsEn": [
+        "90",
+        "100",
+        "85",
+        "80"
+      ],
+      "optionsHi": [
+        "90",
+        "100",
+        "85",
+        "80"
+      ],
+      "correctIndex": 0,
+      "trick": "14.28% = 1/7 -> 70; 11.11% = 1/9 -> 20 -> 70 + 20 = 90!"
+    },
+    {
+      "id": "q_qdi_010",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "What is the value of: 85²?",
+      "questionHi": "85² का मान क्या है?",
+      "optionsEn": [
+        "7225",
+        "7025",
+        "7425",
+        "6825"
+      ],
+      "optionsHi": [
+        "7225",
+        "7025",
+        "7425",
+        "6825"
+      ],
+      "correctIndex": 0,
+      "trick": "Ending-in-5 Trick: 8 × (8+1) | 25 = 72 | 25 = 7225!"
+    },
+    {
+      "id": "q_qdi_011",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify using BODMAS: 48 ÷ 6 × 2 + 10 - 4",
+      "questionHi": "BODMAS से सरल कीजिए: 48 ÷ 6 × 2 + 10 - 4",
+      "optionsEn": [
+        "20",
+        "24",
+        "22",
+        "10"
+      ],
+      "optionsHi": [
+        "20",
+        "24",
+        "22",
+        "10"
+      ],
+      "correctIndex": 2,
+      "trick": "Left to right ÷ then ×: (48/6) × 2 + 10 - 4 = 8 × 2 + 6 = 22!"
+    },
+    {
+      "id": "q_qdi_012",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Evaluate: 11 × 453",
+      "questionHi": "मान ज्ञात कीजिए: 11 × 453",
+      "optionsEn": [
+        "4983",
+        "5083",
+        "4973",
+        "4883"
+      ],
+      "optionsHi": [
+        "4983",
+        "5083",
+        "4973",
+        "4883"
+      ],
+      "correctIndex": 0,
+      "trick": "11-Trick: 4 | (4+5) | (5+3) | 3 = 4983!"
+    },
+    {
+      "id": "q_qdi_013",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: 1/2 + 1/6 + 1/12 + 1/20 + 1/30",
+      "questionHi": "मान ज्ञात कीजिए: 1/2 + 1/6 + 1/12 + 1/20 + 1/30",
+      "optionsEn": [
+        "5/6",
+        "4/5",
+        "7/8",
+        "6/7"
+      ],
+      "optionsHi": [
+        "5/6",
+        "4/5",
+        "7/8",
+        "6/7"
+      ],
+      "correctIndex": 0,
+      "trick": "Telescoping Series: 1/(1×2) + ... + 1/(5×6) = 1 - 1/6 = 5/6!"
+    },
+    {
+      "id": "q_qdi_014",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Evaluate: (2.5)² + (3.5)²",
+      "questionHi": "मान ज्ञात कीजिए: (2.5)² + (3.5)²",
+      "optionsEn": [
+        "18.25",
+        "17.5",
+        "19.5",
+        "18.5"
+      ],
+      "optionsHi": [
+        "18.25",
+        "17.5",
+        "19.5",
+        "18.5"
+      ],
+      "correctIndex": 3,
+      "trick": "6.25 + 12.25 = 18.5!"
+    },
+    {
+      "id": "q_qdi_015",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √(6 + √(6 + √(6 + ... ∞)))",
+      "questionHi": "मान ज्ञात कीजिए: √(6 + √(6 + √(6 + ... ∞)))",
+      "optionsEn": [
+        "6",
+        "3",
+        "2",
+        "4"
+      ],
+      "optionsHi": [
+        "6",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctIndex": 1,
+      "trick": "Factor 6 into consecutive numbers (2 × 3): '+' sign takes the BIGGER factor = 3!"
+    },
+    {
+      "id": "q_qdi_016",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √(12 - √(12 - √(12 - ... ∞)))",
+      "questionHi": "मान ज्ञात कीजिए: √(12 - √(12 - √(12 - ... ∞)))",
+      "optionsEn": [
+        "3",
+        "6",
+        "2",
+        "4"
+      ],
+      "optionsHi": [
+        "3",
+        "6",
+        "2",
+        "4"
+      ],
+      "correctIndex": 0,
+      "trick": "Factor 12 into consecutive numbers (3 × 4): '-' sign takes the SMALLER factor = 3!"
+    },
+    {
+      "id": "q_qdi_017",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √(7 × √(7 × √(7 × ... ∞)))",
+      "questionHi": "मान ज्ञात कीजिए: √(7 × √(7 × √(7 × ... ∞)))",
+      "optionsEn": [
+        "49",
+        "7",
+        "1",
+        "√7"
+      ],
+      "optionsHi": [
+        "49",
+        "7",
+        "1",
+        "√7"
+      ],
+      "correctIndex": 1,
+      "trick": "Infinite product root ALWAYS equals the number itself => 7!"
+    },
+    {
+      "id": "q_qdi_018",
+      "ruleId": 0,
+      "topic": "Approximation",
+      "questionEn": "Approximate value of: 29.98% of 499.89 + 19.95% of 250.12",
+      "questionHi": "लगभग मान ज्ञात कीजिए: 499.89 का 29.98% + 250.12 का 19.95%",
+      "optionsEn": [
+        "190",
+        "180",
+        "210",
+        "200"
+      ],
+      "optionsHi": [
+        "190",
+        "180",
+        "210",
+        "200"
+      ],
+      "correctIndex": 3,
+      "trick": "30% of 500 (=150) + 20% of 250 (=50) = 200!"
+    },
+    {
+      "id": "q_qdi_019",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: 999(995/999) × 999",
+      "questionHi": "मान ज्ञात कीजिए: 999(995/999) × 999",
+      "optionsEn": [
+        "998995",
+        "999995",
+        "998996",
+        "998004"
+      ],
+      "optionsHi": [
+        "998995",
+        "999995",
+        "998996",
+        "998004"
+      ],
+      "correctIndex": 2,
+      "trick": "999² + 995 = 998001 + 995 = 998996!"
+    },
+    {
+      "id": "q_qdi_020",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "What is the value of: 2⁵ × 5⁵?",
+      "questionHi": "2⁵ × 5⁵ का मान क्या है?",
+      "optionsEn": [
+        "1,00,000",
+        "50,000",
+        "10,000",
+        "10,00,000"
+      ],
+      "optionsHi": [
+        "1,00,000",
+        "50,000",
+        "10,000",
+        "10,00,000"
+      ],
+      "correctIndex": 0,
+      "trick": "(2 × 5)⁵ = 10⁵ = 1,00,000!"
+    },
+    {
+      "id": "q_qdi_021",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² - 7x + 12 = 0  |  II. y² - 5y + 6 = 0.\nCompare x and y:",
+      "questionHi": "I. x² - 7x + 12 = 0  |  II. y² - 5y + 6 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x > y",
+        "x < y",
+        "x ≥ y",
+        "x ≤ y"
+      ],
+      "optionsHi": [
+        "x > y",
+        "x < y",
+        "x ≥ y",
+        "x ≤ y"
+      ],
+      "correctIndex": 2,
+      "trick": "Roots: x = +4, +3; y = +3, +2 -> Comparing all pairs gives x ≥ y!"
+    },
+    {
+      "id": "q_qdi_022",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² + 5x + 6 = 0  |  II. y² - 5y + 6 = 0.\nCompare x and y:",
+      "questionHi": "I. x² + 5x + 6 = 0  |  II. y² - 5y + 6 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x < y",
+        "x > y",
+        "No relation",
+        "x ≥ y"
+      ],
+      "optionsHi": [
+        "x < y",
+        "x > y",
+        "कोई संबंध नहीं",
+        "x ≥ y"
+      ],
+      "correctIndex": 0,
+      "trick": "Sign Trick! (+,+) gives (-,-) roots; (-,+) gives (+,+) roots -> Without solving: x < y!"
+    },
+    {
+      "id": "q_qdi_023",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² - 9 = 0  |  II. y² - 7y + 12 = 0.\nCompare x and y:",
+      "questionHi": "I. x² - 9 = 0  |  II. y² - 7y + 12 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x > y",
+        "x < y",
+        "No relation",
+        "x ≤ y"
+      ],
+      "optionsHi": [
+        "x > y",
+        "x < y",
+        "कोई संबंध नहीं",
+        "x ≤ y"
+      ],
+      "correctIndex": 3,
+      "trick": "x = +3, -3; y = +3, +4 -> Both +3 and -3 are ≤ +3 and +4 => x ≤ y!"
+    },
+    {
+      "id": "q_qdi_024",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² - 2x - 15 = 0  |  II. y² - 3y - 10 = 0.\nCompare x and y:",
+      "questionHi": "I. x² - 2x - 15 = 0  |  II. y² - 3y - 10 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x ≥ y",
+        "x < y",
+        "x = y or No relation (CND)",
+        "x > y"
+      ],
+      "optionsHi": [
+        "x ≥ y",
+        "x < y",
+        "x = y या कोई संबंध नहीं (CND)",
+        "x > y"
+      ],
+      "correctIndex": 2,
+      "trick": "GOLDEN BANKING TRICK: When BOTH constant terms are negative (-15 and -10), answer is ALWAYS CND (No relation) in 1 second!"
+    },
+    {
+      "id": "q_qdi_025",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² = 64  |  II. y = √64.\nCompare x and y:",
+      "questionHi": "I. x² = 64  |  II. y = √64।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x > y",
+        "x ≤ y",
+        "x < y",
+        "x = y"
+      ],
+      "optionsHi": [
+        "x > y",
+        "x ≤ y",
+        "x < y",
+        "x = y"
+      ],
+      "correctIndex": 1,
+      "trick": "Trap Alert! x² = 64 has TWO roots (+8, -8), whereas √64 is ONLY +8 -> x ≤ y!"
+    },
+    {
+      "id": "q_qdi_026",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x³ = 27  |  II. y² = 9.\nCompare x and y:",
+      "questionHi": "I. x³ = 27  |  II. y² = 9।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "No relation",
+        "x ≤ y",
+        "x ≥ y",
+        "x > y"
+      ],
+      "optionsHi": [
+        "कोई संबंध नहीं",
+        "x ≤ y",
+        "x ≥ y",
+        "x > y"
+      ],
+      "correctIndex": 2,
+      "trick": "x³ = 27 gives ONLY x = +3; y² = 9 gives y = +3, -3 => x ≥ y!"
+    },
+    {
+      "id": "q_qdi_027",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² - 11x + 28 = 0  |  II. y² - 6y + 8 = 0.\nCompare x and y:",
+      "questionHi": "I. x² - 11x + 28 = 0  |  II. y² - 6y + 8 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x < y",
+        "x ≥ y",
+        "x > y",
+        "No relation"
+      ],
+      "optionsHi": [
+        "x < y",
+        "x ≥ y",
+        "x > y",
+        "कोई संबंध नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "x = +7, +4; y = +4, +2 => x ≥ y!"
+    },
+    {
+      "id": "q_qdi_028",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. 2x² - 7x + 6 = 0  |  II. y² - 7y + 10 = 0.\nCompare x and y:",
+      "questionHi": "I. 2x² - 7x + 6 = 0  |  II. y² - 7y + 10 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x ≤ y",
+        "x > y",
+        "x ≥ y",
+        "x < y"
+      ],
+      "optionsHi": [
+        "x ≤ y",
+        "x > y",
+        "x ≥ y",
+        "x < y"
+      ],
+      "correctIndex": 0,
+      "trick": "x = 4/2, 3/2 = 2, 1.5; y = 5, 2 => x ≤ y!"
+    },
+    {
+      "id": "q_qdi_029",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "For the quadratic equation 3x² - 12x + 9 = 0, what is the sum of its roots?",
+      "questionHi": "द्विघात समीकरण 3x² - 12x + 9 = 0 के मूलों का योग क्या है?",
+      "optionsEn": [
+        "3",
+        "9",
+        "4",
+        "-4"
+      ],
+      "optionsHi": [
+        "3",
+        "9",
+        "4",
+        "-4"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum of roots = -b/a = -(-12)/3 = 4!"
+    },
+    {
+      "id": "q_qdi_030",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "For the quadratic equation 2x² - 5x + 8 = 0, what is the product of its roots?",
+      "questionHi": "द्विघात समीकरण 2x² - 5x + 8 = 0 के मूलों का गुणनफल क्या है?",
+      "optionsEn": [
+        "8",
+        "-4",
+        "4",
+        "2.5"
+      ],
+      "optionsHi": [
+        "8",
+        "-4",
+        "4",
+        "2.5"
+      ],
+      "correctIndex": 2,
+      "trick": "Product of roots = c/a = 8/2 = 4!"
+    },
+    {
+      "id": "q_qdi_031",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "For what value of k will the equation x² - 6x + k = 0 have EQUAL roots?",
+      "questionHi": "k के किस मान के लिए समीकरण x² - 6x + k = 0 के मूल समान होंगे?",
+      "optionsEn": [
+        "12",
+        "9",
+        "36",
+        "6"
+      ],
+      "optionsHi": [
+        "12",
+        "9",
+        "36",
+        "6"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal roots => Discriminant D = b² - 4ac = 0 -> 36 - 4k = 0 -> k = 9!"
+    },
+    {
+      "id": "q_qdi_032",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² + 9x + 20 = 0  |  II. y² + 7y + 12 = 0.\nCompare x and y:",
+      "questionHi": "I. x² + 9x + 20 = 0  |  II. y² + 7y + 12 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x ≤ y",
+        "x ≥ y",
+        "x > y",
+        "x < y"
+      ],
+      "optionsHi": [
+        "x ≤ y",
+        "x ≥ y",
+        "x > y",
+        "x < y"
+      ],
+      "correctIndex": 0,
+      "trick": "x = -5, -4; y = -4, -3 -> Both -5 and -4 are ≤ -4 and -3 => x ≤ y!"
+    },
+    {
+      "id": "q_qdi_033",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² - 13x + 42 = 0  |  II. y² - 9y + 20 = 0.\nCompare x and y:",
+      "questionHi": "I. x² - 13x + 42 = 0  |  II. y² - 9y + 20 = 0।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x < y",
+        "x > y",
+        "x ≥ y",
+        "No relation"
+      ],
+      "optionsHi": [
+        "x < y",
+        "x > y",
+        "x ≥ y",
+        "कोई संबंध नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "x = 7, 6; y = 5, 4 => Clearly x > y!"
+    },
+    {
+      "id": "q_qdi_034",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. 3x + 2y = 16  |  II. 2x + 3y = 14.\nFind x + y.",
+      "questionHi": "I. 3x + 2y = 16  |  II. 2x + 3y = 14।\nx + y ज्ञात कीजिए।",
+      "optionsEn": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "optionsHi": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctIndex": 3,
+      "trick": "Add both equations: 5(x + y) = 30 -> x + y = 6!"
+    },
+    {
+      "id": "q_qdi_035",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "I. x² = 144  |  II. y³ = -1728.\nCompare x and y:",
+      "questionHi": "I. x² = 144  |  II. y³ = -1728।\nx और y की तुलना करें:",
+      "optionsEn": [
+        "x ≥ y",
+        "No relation",
+        "x > y",
+        "x < y"
+      ],
+      "optionsHi": [
+        "x ≥ y",
+        "कोई संबंध नहीं",
+        "x > y",
+        "x < y"
+      ],
+      "correctIndex": 0,
+      "trick": "x = +12, -12; y = -12 => x ≥ y!"
+    },
+    {
+      "id": "q_qdi_036",
+      "ruleId": 0,
+      "topic": "Quadratic Equations",
+      "questionEn": "If roots of a quadratic equation are 3 and 5, what is the equation?",
+      "questionHi": "यदि किसी द्विघात समीकरण के मूल 3 और 5 हैं, तो समीकरण क्या है?",
+      "optionsEn": [
+        "x² + 8x + 15 = 0",
+        "x² - 15x + 8 = 0",
+        "x² - 8x + 15 = 0",
+        "x² - 2x + 15 = 0"
+      ],
+      "optionsHi": [
+        "x² + 8x + 15 = 0",
+        "x² - 15x + 8 = 0",
+        "x² - 8x + 15 = 0",
+        "x² - 2x + 15 = 0"
+      ],
+      "correctIndex": 2,
+      "trick": "x² - (Sum)x + Product = 0 => x² - 8x + 15 = 0!"
+    },
+    {
+      "id": "q_qdi_037",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "When a fair dice is thrown once, what is the probability of getting an EVEN number?",
+      "questionHi": "एक निष्पक्ष पासा एक बार फेंकने पर सम संख्या आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "2/3",
+        "1/6",
+        "1/2",
+        "1/3"
+      ],
+      "optionsHi": [
+        "2/3",
+        "1/6",
+        "1/2",
+        "1/3"
+      ],
+      "correctIndex": 2,
+      "trick": "Even numbers = {2, 4, 6} -> 3/6 = 1/2!"
+    },
+    {
+      "id": "q_qdi_038",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "When two fair coins are tossed simultaneously, what is the probability of getting AT LEAST one Head?",
+      "questionHi": "दो निष्पक्ष सिक्के एक साथ उछालने पर कम से कम एक चित (Head) आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "3/4",
+        "2/3",
+        "1/4",
+        "1/2"
+      ],
+      "optionsHi": [
+        "3/4",
+        "2/3",
+        "1/4",
+        "1/2"
+      ],
+      "correctIndex": 0,
+      "trick": "Total = 4 {HH, HT, TH, TT}. At least 1 H = 1 - P(TT) = 1 - 1/4 = 3/4!"
+    },
+    {
+      "id": "q_qdi_039",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A card is drawn at random from a standard deck of 52 cards. What is the probability that it is a King?",
+      "questionHi": "52 ताश के पत्तों की गड्डी से एक पत्ता निकाला जाता है। इसके बादशाह (King) होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/13",
+        "1/26",
+        "1/4",
+        "1/52"
+      ],
+      "optionsHi": [
+        "1/13",
+        "1/26",
+        "1/4",
+        "1/52"
+      ],
+      "correctIndex": 0,
+      "trick": "4 Kings in 52 cards -> 4/52 = 1/13!"
+    },
+    {
+      "id": "q_qdi_040",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A bag contains 4 red balls and 6 blue balls. One ball is drawn at random. What is the probability that it is red?",
+      "questionHi": "एक बैग में 4 लाल और 6 नीली गेंदें हैं। एक गेंद निकाली जाती है। इसके लाल होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/2",
+        "4/6",
+        "3/5",
+        "2/5"
+      ],
+      "optionsHi": [
+        "1/2",
+        "4/6",
+        "3/5",
+        "2/5"
+      ],
+      "correctIndex": 3,
+      "trick": "4 / (4+6) = 4/10 = 2/5!"
+    },
+    {
+      "id": "q_qdi_041",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "Two fair dice are thrown together. What is the probability of getting a sum of 7?",
+      "questionHi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। योग 7 आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "5/36",
+        "7/36",
+        "1/6",
+        "1/9"
+      ],
+      "optionsHi": [
+        "5/36",
+        "7/36",
+        "1/6",
+        "1/9"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum=7 pairs: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6/36 = 1/6!"
+    },
+    {
+      "id": "q_qdi_042",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "What is the probability of drawing a Face Card (Jack, Queen, King) from a 52-card deck?",
+      "questionHi": "52 पत्तों की गड्डी से एक फेस कार्ड (गुलाम, बेगम, बादशाह) निकालने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/4",
+        "4/13",
+        "3/52",
+        "3/13"
+      ],
+      "optionsHi": [
+        "1/4",
+        "4/13",
+        "3/52",
+        "3/13"
+      ],
+      "correctIndex": 3,
+      "trick": "12 Face Cards in 52 -> 12/52 = 3/13!"
+    },
+    {
+      "id": "q_qdi_043",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "Three fair coins are tossed together. What is the probability of getting all three Heads?",
+      "questionHi": "तीन निष्पक्ष सिक्के एक साथ उछाले जाते हैं। तीनों पर चित (Head) आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/6",
+        "1/8",
+        "3/8",
+        "1/4"
+      ],
+      "optionsHi": [
+        "1/6",
+        "1/8",
+        "3/8",
+        "1/4"
+      ],
+      "correctIndex": 1,
+      "trick": "Total outcomes = 2³ = 8. Only {HHH} -> 1/8!"
+    },
+    {
+      "id": "q_qdi_044",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A bag has 3 white and 5 black balls. Two balls are drawn together. What is the probability that BOTH are black?",
+      "questionHi": "एक बैग में 3 सफेद और 5 काली गेंदें हैं। दो गेंदें एक साथ निकाली जाती हैं। दोनों के काली होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "10/28",
+        "5/14",
+        "3/14",
+        "5/28"
+      ],
+      "optionsHi": [
+        "10/28",
+        "5/14",
+        "3/14",
+        "5/28"
+      ],
+      "correctIndex": 1,
+      "trick": "⁵C₂ / ⁸C₂ = 10 / 28 = 5/14!"
+    },
+    {
+      "id": "q_qdi_045",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "If the probability of winning a game is 0.35, what is the probability of NOT winning it?",
+      "questionHi": "यदि किसी खेल को जीतने की प्रायिकता 0.35 है, तो उसे न जीतने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "0.55",
+        "0.65",
+        "0.75",
+        "0.35"
+      ],
+      "optionsHi": [
+        "0.55",
+        "0.65",
+        "0.75",
+        "0.35"
+      ],
+      "correctIndex": 1,
+      "trick": "P(Not E) = 1 - P(E) = 1 - 0.35 = 0.65!"
+    },
+    {
+      "id": "q_qdi_046",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A fair dice is rolled once. What is the probability of getting a PRIME number?",
+      "questionHi": "एक निष्पक्ष पासा एक बार फेंकने पर अभाज्य संख्या (Prime) आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "2/3",
+        "1/2",
+        "1/6",
+        "1/3"
+      ],
+      "optionsHi": [
+        "2/3",
+        "1/2",
+        "1/6",
+        "1/3"
+      ],
+      "correctIndex": 1,
+      "trick": "Primes on dice = {2, 3, 5} (1 is NOT prime!) -> 3/6 = 1/2!"
+    },
+    {
+      "id": "q_qdi_047",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "Two dice are thrown. What is the probability of getting a DOUBLET (same number on both dice)?",
+      "questionHi": "दो पासे फेंके जाते हैं। दोनों पर समान संख्या (Doublet) आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/3",
+        "1/6",
+        "1/36",
+        "1/12"
+      ],
+      "optionsHi": [
+        "1/3",
+        "1/6",
+        "1/36",
+        "1/12"
+      ],
+      "correctIndex": 1,
+      "trick": "6 doublets {(1,1)...(6,6)} out of 36 -> 6/36 = 1/6!"
+    },
+    {
+      "id": "q_qdi_048",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "One card is drawn from 52 cards. What is the probability that it is a Spade OR an Ace?",
+      "questionHi": "52 पत्तों में से एक पत्ता निकाला जाता है। इसके हुकुम (Spade) या इक्का (Ace) होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "17/52",
+        "4/13",
+        "1/4",
+        "15/52"
+      ],
+      "optionsHi": [
+        "17/52",
+        "4/13",
+        "1/4",
+        "15/52"
+      ],
+      "correctIndex": 1,
+      "trick": "13 Spades + 4 Aces - 1 Ace of Spades = 16/52 = 4/13!"
+    },
+    {
+      "id": "q_qdi_049",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A number is chosen at random from 1 to 20. What is the probability that it is a multiple of 4?",
+      "questionHi": "1 से 20 तक एक संख्या यादृच्छिक रूप से चुनी जाती है। इसके 4 का गुणज होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "3/20",
+        "1/5",
+        "1/4",
+        "1/2"
+      ],
+      "optionsHi": [
+        "3/20",
+        "1/5",
+        "1/4",
+        "1/2"
+      ],
+      "correctIndex": 2,
+      "trick": "Multiples of 4 = {4, 8, 12, 16, 20} -> 5/20 = 1/4!"
+    },
+    {
+      "id": "q_qdi_050",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "What is the probability that a non-leap year has 53 Sundays?",
+      "questionHi": "एक गैर-लीप वर्ष में 53 रविवार होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "53/365",
+        "2/7",
+        "1/7",
+        "1/365"
+      ],
+      "optionsHi": [
+        "53/365",
+        "2/7",
+        "1/7",
+        "1/365"
+      ],
+      "correctIndex": 2,
+      "trick": "365 days = 52 weeks + 1 extra day -> 1/7! (Leap year has 2/7)."
+    },
+    {
+      "id": "q_qdi_051",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "What is the probability that a LEAP year has 53 Sundays?",
+      "questionHi": "एक लीप वर्ष में 53 रविवार होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "3/7",
+        "1/7",
+        "2/7",
+        "1/2"
+      ],
+      "optionsHi": [
+        "3/7",
+        "1/7",
+        "2/7",
+        "1/2"
+      ],
+      "correctIndex": 2,
+      "trick": "366 days = 52 weeks + 2 extra consecutive days -> 2/7!"
+    },
+    {
+      "id": "q_qdi_052",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A letter is chosen at random from the word 'EXAM'. What is the probability that it is a vowel?",
+      "questionHi": "'EXAM' शब्द से एक अक्षर यादृच्छिक रूप से चुना जाता है। इसके स्वर (vowel) होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/4",
+        "3/4",
+        "1/2",
+        "1/3"
+      ],
+      "optionsHi": [
+        "1/4",
+        "3/4",
+        "1/2",
+        "1/3"
+      ],
+      "correctIndex": 2,
+      "trick": "Vowels = E, A (2 out of 4 letters) -> 2/4 = 1/2!"
+    },
+    {
+      "id": "q_qdi_053",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can the letters of the word 'CAT' be arranged?",
+      "questionHi": "'CAT' शब्द के अक्षरों को कितने तरीकों से व्यवस्थित किया जा सकता है?",
+      "optionsEn": [
+        "3",
+        "12",
+        "9",
+        "6"
+      ],
+      "optionsHi": [
+        "3",
+        "12",
+        "9",
+        "6"
+      ],
+      "correctIndex": 3,
+      "trick": "3 distinct letters -> 3! = 3 × 2 × 1 = 6 ways!"
+    },
+    {
+      "id": "q_qdi_054",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can 5 students sit in a row of 5 chairs?",
+      "questionHi": "5 छात्र 5 कुर्सियों की एक पंक्ति में कितने तरीकों से बैठ सकते हैं?",
+      "optionsEn": [
+        "120",
+        "100",
+        "60",
+        "24"
+      ],
+      "optionsHi": [
+        "120",
+        "100",
+        "60",
+        "24"
+      ],
+      "correctIndex": 0,
+      "trick": "5! = 5 × 4 × 3 × 2 × 1 = 120 ways!"
+    },
+    {
+      "id": "q_qdi_055",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can 5 people sit around a CIRCULAR table?",
+      "questionHi": "5 लोग एक गोल मेज के चारों ओर कितने तरीकों से बैठ सकते हैं?",
+      "optionsEn": [
+        "12",
+        "120",
+        "60",
+        "24"
+      ],
+      "optionsHi": [
+        "12",
+        "120",
+        "60",
+        "24"
+      ],
+      "correctIndex": 3,
+      "trick": "Circular Arrangement Formula: (n - 1)! = (5 - 1)! = 4! = 24 ways!"
+    },
+    {
+      "id": "q_qdi_056",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can the letters of the word 'APPLE' be arranged?",
+      "questionHi": "'APPLE' शब्द के अक्षरों को कितने तरीकों से व्यवस्थित किया जा सकता है?",
+      "optionsEn": [
+        "40",
+        "24",
+        "60",
+        "120"
+      ],
+      "optionsHi": [
+        "40",
+        "24",
+        "60",
+        "120"
+      ],
+      "correctIndex": 2,
+      "trick": "5 letters with 'P' repeated twice -> 5! / 2! = 120 / 2 = 60 ways!"
+    },
+    {
+      "id": "q_qdi_057",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "What is the value of ⁶C₂?",
+      "questionHi": "⁶C₂ का मान क्या है?",
+      "optionsEn": [
+        "15",
+        "20",
+        "30",
+        "12"
+      ],
+      "optionsHi": [
+        "15",
+        "20",
+        "30",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "⁶C₂ = (6 × 5) / (2 × 1) = 15!"
+    },
+    {
+      "id": "q_qdi_058",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can a committee of 3 people be selected from 7 people?",
+      "questionHi": "7 लोगों में से 3 लोगों की एक समिति कितने तरीकों से चुनी जा सकती है?",
+      "optionsEn": [
+        "210",
+        "21",
+        "35",
+        "42"
+      ],
+      "optionsHi": [
+        "210",
+        "21",
+        "35",
+        "42"
+      ],
+      "correctIndex": 2,
+      "trick": "Selection = Combination: ⁷C₃ = (7 × 6 × 5) / 6 = 35!"
+    },
+    {
+      "id": "q_qdi_059",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "How many 3-digit numbers can be formed using digits 1, 2, 3, 4, 5 WITHOUT repetition?",
+      "questionHi": "अंक 1, 2, 3, 4, 5 का उपयोग करके बिना पुनरावृत्ति के कितनी 3-अंकीय संख्याएँ बनाई जा सकती हैं?",
+      "optionsEn": [
+        "20",
+        "120",
+        "60",
+        "125"
+      ],
+      "optionsHi": [
+        "20",
+        "120",
+        "60",
+        "125"
+      ],
+      "correctIndex": 2,
+      "trick": "5 × 4 × 3 = 60 numbers!"
+    },
+    {
+      "id": "q_qdi_060",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can the letters of 'DELHI' be arranged so that the vowels ALWAYS come together?",
+      "questionHi": "'DELHI' के अक्षरों को कितने तरीकों से व्यवस्थित किया जा सकता है ताकि स्वर (vowels) हमेशा साथ आएं?",
+      "optionsEn": [
+        "120",
+        "48",
+        "24",
+        "60"
+      ],
+      "optionsHi": [
+        "120",
+        "48",
+        "24",
+        "60"
+      ],
+      "correctIndex": 1,
+      "trick": "Tie vowels (E,I) as 1 block -> 4 blocks (D,L,H,[EI]) = 4! × 2! = 24 × 2 = 48!"
+    },
+    {
+      "id": "q_qdi_061",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "How many diagonals does a regular hexagon (6 sides) have?",
+      "questionHi": "एक नियमित षट्भुज (6 भुजाएँ) में कितने विकर्ण होते हैं?",
+      "optionsEn": [
+        "6",
+        "9",
+        "15",
+        "12"
+      ],
+      "optionsHi": [
+        "6",
+        "9",
+        "15",
+        "12"
+      ],
+      "correctIndex": 1,
+      "trick": "Diagonals = n(n - 3)/2 = 6 × 3 / 2 = 9!"
+    },
+    {
+      "id": "q_qdi_062",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "What is the value of 0! (zero factorial)?",
+      "questionHi": "0! (शून्य फैक्टोरियल) का मान क्या होता है?",
+      "optionsEn": [
+        "∞",
+        "0",
+        "Undefined",
+        "1"
+      ],
+      "optionsHi": [
+        "∞",
+        "0",
+        "अपरिभाषित",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "Standard Math Fact: 0! = 1 (and 1! = 1)!"
+    },
+    {
+      "id": "q_qdi_063",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can 2 boys and 1 girl be chosen from 4 boys and 3 girls?",
+      "questionHi": "4 लड़कों और 3 लड़कियों में से 2 लड़के और 1 लड़की कितने तरीकों से चुने जा सकते हैं?",
+      "optionsEn": [
+        "24",
+        "18",
+        "36",
+        "12"
+      ],
+      "optionsHi": [
+        "24",
+        "18",
+        "36",
+        "12"
+      ],
+      "correctIndex": 1,
+      "trick": "⁴C₂ × ³C₁ = 6 × 3 = 18 ways!"
+    },
+    {
+      "id": "q_qdi_064",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "How many 2-digit even numbers can be formed from digits 1, 2, 3, 4, 5 if repetition is allowed?",
+      "questionHi": "यदि पुनरावृत्ति की अनुमति हो, तो अंक 1, 2, 3, 4, 5 से कितनी 2-अंकीय सम संख्याएँ बन सकती हैं?",
+      "optionsEn": [
+        "15",
+        "10",
+        "12",
+        "8"
+      ],
+      "optionsHi": [
+        "15",
+        "10",
+        "12",
+        "8"
+      ],
+      "correctIndex": 1,
+      "trick": "Tens place = 5 choices; Units place (even: 2 or 4) = 2 choices -> 5 × 2 = 10!"
+    },
+    {
+      "id": "q_qdi_065",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "In how many ways can 4 different books be distributed among 3 students (any student can get any number)?",
+      "questionHi": "4 अलग-अलग किताबें 3 छात्रों में कितने तरीकों से बांटी जा सकती हैं?",
+      "optionsEn": [
+        "64",
+        "12",
+        "81",
+        "24"
+      ],
+      "optionsHi": [
+        "64",
+        "12",
+        "81",
+        "24"
+      ],
+      "correctIndex": 2,
+      "trick": "Each of 4 books has 3 choices -> 3⁴ = 81 ways!"
+    },
+    {
+      "id": "q_qdi_066",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "What is the value of ⁸C₆?",
+      "questionHi": "⁸C₆ का मान क्या है?",
+      "optionsEn": [
+        "28",
+        "16",
+        "48",
+        "56"
+      ],
+      "optionsHi": [
+        "28",
+        "16",
+        "48",
+        "56"
+      ],
+      "correctIndex": 0,
+      "trick": "Symmetry Shortcut: ⁸C₆ = ⁸C₂ = (8 × 7)/2 = 28!"
+    },
+    {
+      "id": "q_qdi_067",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "How many words can be formed from the letters of 'NOON'?",
+      "questionHi": "'NOON' के अक्षरों से कितने शब्द बनाए जा सकते हैं?",
+      "optionsEn": [
+        "24",
+        "6",
+        "4",
+        "12"
+      ],
+      "optionsHi": [
+        "24",
+        "6",
+        "4",
+        "12"
+      ],
+      "correctIndex": 1,
+      "trick": "4! / (2! × 2!) = 24 / 4 = 6!"
+    },
+    {
+      "id": "q_qdi_068",
+      "ruleId": 0,
+      "topic": "P & C",
+      "questionEn": "How many triangles can be formed by joining 6 non-collinear points?",
+      "questionHi": "6 असंरेख बिंदुओं को मिलाकर कितने त्रिभुज बनाए जा सकते हैं?",
+      "optionsEn": [
+        "20",
+        "18",
+        "15",
+        "30"
+      ],
+      "optionsHi": [
+        "20",
+        "18",
+        "15",
+        "30"
+      ],
+      "correctIndex": 0,
+      "trick": "Choose any 3 points -> ⁶C₃ = (6 × 5 × 4) / 6 = 20 triangles!"
+    },
+    {
+      "id": "q_qdi_069",
+      "ruleId": 0,
+      "topic": "Pie Chart DI",
+      "questionEn": "In a Pie Chart, what central angle represents 25% of the total?",
+      "questionHi": "एक पाई चार्ट में, 25% भाग को कितने डिग्री का केंद्रीय कोण दर्शाता है?",
+      "optionsEn": [
+        "45°",
+        "60°",
+        "120°",
+        "90°"
+      ],
+      "optionsHi": [
+        "45°",
+        "60°",
+        "120°",
+        "90°"
+      ],
+      "correctIndex": 3,
+      "trick": "100% = 360° -> 1% = 3.6° -> 25% = 1/4 of 360° = 90°!"
+    },
+    {
+      "id": "q_qdi_070",
+      "ruleId": 0,
+      "topic": "Pie Chart DI",
+      "questionEn": "In a Pie Chart, a sector has a central angle of 72°. What percentage of the total does it represent?",
+      "questionHi": "एक पाई चार्ट में एक सेक्टर का केंद्रीय कोण 72° है। यह कुल का कितना प्रतिशत दर्शाता है?",
+      "optionsEn": [
+        "20%",
+        "15%",
+        "18%",
+        "25%"
+      ],
+      "optionsHi": [
+        "20%",
+        "15%",
+        "18%",
+        "25%"
+      ],
+      "correctIndex": 0,
+      "trick": "72° / 360° = 1/5 = 20% (or 72 ÷ 3.6 = 20%)!"
+    },
+    {
+      "id": "q_qdi_071",
+      "ruleId": 0,
+      "topic": "Pie Chart DI",
+      "questionEn": "Total monthly budget is ₹50,000. If Rent is 30% and Food is 22% in a pie chart, what is the difference between Rent and Food spending?",
+      "questionHi": "कुल मासिक बजट ₹50,000 है। यदि पाई चार्ट में किराया 30% और भोजन 22% है, तो दोनों के खर्च में कितना अंतर है?",
+      "optionsEn": [
+        "₹3,000",
+        "₹4,500",
+        "₹5,000",
+        "₹4,000"
+      ],
+      "optionsHi": [
+        "₹3,000",
+        "₹4,500",
+        "₹5,000",
+        "₹4,000"
+      ],
+      "correctIndex": 3,
+      "trick": "Don't find both! Subtract % first: (30% - 22%) = 8% of 50,000 = ₹4,000!"
+    },
+    {
+      "id": "q_qdi_072",
+      "ruleId": 0,
+      "topic": "Pie Chart DI",
+      "questionEn": "In a Pie Chart, Education is 54° and Health is 36°. What is the ratio of Education to Health expenditure?",
+      "questionHi": "एक पाई चार्ट में शिक्षा 54° और स्वास्थ्य 36° है। शिक्षा और स्वास्थ्य के व्यय का अनुपात क्या है?",
+      "optionsEn": [
+        "3 : 2",
+        "2 : 1",
+        "4 : 3",
+        "5 : 3"
+      ],
+      "optionsHi": [
+        "3 : 2",
+        "2 : 1",
+        "4 : 3",
+        "5 : 3"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Angle Ratio (ignore total!): 54° : 36° = 3 : 2!"
+    },
+    {
+      "id": "q_qdi_073",
+      "ruleId": 0,
+      "topic": "Table DI",
+      "questionEn": "Sales of Company A in 2024 were 400 units and in 2025 rose to 500 units. Find the percentage growth.",
+      "questionHi": "कंपनी A की बिक्री 2024 में 400 यूनिट थी और 2025 में बढ़कर 500 यूनिट हो गई। प्रतिशत वृद्धि ज्ञात कीजिए।",
+      "optionsEn": [
+        "30%",
+        "20%",
+        "25%",
+        "15%"
+      ],
+      "optionsHi": [
+        "30%",
+        "20%",
+        "25%",
+        "15%"
+      ],
+      "correctIndex": 2,
+      "trick": "Growth% = (500 - 400) / 400 × 100 = 100/400 = 25%!"
+    },
+    {
+      "id": "q_qdi_074",
+      "ruleId": 0,
+      "topic": "Table DI",
+      "questionEn": "Company B's Revenue = ₹800 Cr and Expenditure = ₹640 Cr. What is its Profit percentage on Expenditure?",
+      "questionHi": "कंपनी B का राजस्व = ₹800 करोड़ और व्यय = ₹640 करोड़ है। व्यय पर इसका लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "30%",
+        "16%",
+        "20%",
+        "25%"
+      ],
+      "optionsHi": [
+        "30%",
+        "16%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "Profit = 160 Cr. Profit% on Exp = (160 / 640) × 100 = 1/4 = 25%!"
+    },
+    {
+      "id": "q_qdi_075",
+      "ruleId": 0,
+      "topic": "Bar Graph DI",
+      "questionEn": "Exports in 4 years are 120, 150, 180, 150 (in ₹ Cr). What is the average annual export?",
+      "questionHi": "4 वर्षों में निर्यात 120, 150, 180, 150 (₹ करोड़ में) है। औसत वार्षिक निर्यात क्या है?",
+      "optionsEn": [
+        "145",
+        "150",
+        "160",
+        "155"
+      ],
+      "optionsHi": [
+        "145",
+        "150",
+        "160",
+        "155"
+      ],
+      "correctIndex": 1,
+      "trick": "Deviation from 150: (-30) + 0 + (+30) + 0 = 0 => Average = 150!"
+    },
+    {
+      "id": "q_qdi_076",
+      "ruleId": 0,
+      "topic": "Table DI",
+      "questionEn": "In a college of 1,200 students, the ratio of Boys to Girls is 7 : 5. How many more Boys are there than Girls?",
+      "questionHi": "1,200 छात्रों के कॉलेज में लड़कों और लड़कियों का अनुपात 7 : 5 है। लड़कियों की तुलना में कितने अधिक लड़के हैं?",
+      "optionsEn": [
+        "200",
+        "100",
+        "150",
+        "250"
+      ],
+      "optionsHi": [
+        "200",
+        "100",
+        "150",
+        "250"
+      ],
+      "correctIndex": 0,
+      "trick": "Total = 12 units = 1,200 -> 1 unit = 100 -> Diff (7-5) = 2 units = 200!"
+    },
+    {
+      "id": "q_qdi_077",
+      "ruleId": 0,
+      "topic": "Table DI",
+      "questionEn": "Marks of a student in 5 subjects are 72, 78, 80, 85, 85 (out of 100 each). What is his overall percentage?",
+      "questionHi": "5 विषयों में एक छात्र के अंक 72, 78, 80, 85, 85 (प्रत्येक 100 में से) हैं। उसका कुल प्रतिशत क्या है?",
+      "optionsEn": [
+        "82%",
+        "78%",
+        "80%",
+        "79%"
+      ],
+      "optionsHi": [
+        "82%",
+        "78%",
+        "80%",
+        "79%"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum = 150 + 80 + 170 = 400 -> 400 / 5 = 80%!"
+    },
+    {
+      "id": "q_qdi_078",
+      "ruleId": 0,
+      "topic": "Line Graph DI",
+      "questionEn": "A product's price dropped from ₹250 in Jan to ₹200 in Feb. By what percentage did the price decrease?",
+      "questionHi": "एक उत्पाद की कीमत जनवरी में ₹250 से घटकर फरवरी में ₹200 हो गई। कीमत में कितने प्रतिशत की कमी आई?",
+      "optionsEn": [
+        "18%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "optionsHi": [
+        "18%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "trick": "Decrease% = (50 / 250) × 100 = 1/5 = 20%!"
+    },
+    {
+      "id": "q_qdi_079",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the MEDIAN of the data: 12, 5, 18, 9, 14",
+      "questionHi": "डेटा की माध्यिका (Median) ज्ञात कीजिए: 12, 5, 18, 9, 14",
+      "optionsEn": [
+        "12",
+        "14",
+        "9",
+        "11.6"
+      ],
+      "optionsHi": [
+        "12",
+        "14",
+        "9",
+        "11.6"
+      ],
+      "correctIndex": 0,
+      "trick": "Sort first: 5, 9, 12, 14, 18 -> Exact middle term = 12!"
+    },
+    {
+      "id": "q_qdi_080",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the MEDIAN of: 4, 8, 10, 14, 16, 20",
+      "questionHi": "माध्यिका (Median) ज्ञात कीजिए: 4, 8, 10, 14, 16, 20",
+      "optionsEn": [
+        "12",
+        "14",
+        "10",
+        "13"
+      ],
+      "optionsHi": [
+        "12",
+        "14",
+        "10",
+        "13"
+      ],
+      "correctIndex": 0,
+      "trick": "Even count (6 terms): Average of 3rd & 4th terms = (10 + 14) / 2 = 12!"
+    },
+    {
+      "id": "q_qdi_081",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the MODE of the data: 3, 7, 5, 7, 2, 7, 5, 8",
+      "questionHi": "डेटा का बहुलक (Mode) ज्ञात कीजिए: 3, 7, 5, 7, 2, 7, 5, 8",
+      "optionsEn": [
+        "7",
+        "6",
+        "3",
+        "5"
+      ],
+      "optionsHi": [
+        "7",
+        "6",
+        "3",
+        "5"
+      ],
+      "correctIndex": 0,
+      "trick": "Mode = Most frequently occurring value -> 7 appears 3 times!"
+    },
+    {
+      "id": "q_qdi_082",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If Mean = 20 and Median = 22, find the Mode using the empirical formula.",
+      "questionHi": "यदि माध्य = 20 और माध्यिका = 22 है, तो आनुभविक सूत्र से बहुलक ज्ञात कीजिए।",
+      "optionsEn": [
+        "28",
+        "26",
+        "18",
+        "24"
+      ],
+      "optionsHi": [
+        "28",
+        "26",
+        "18",
+        "24"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden SSC Formula: Mode = 3(Median) - 2(Mean) = 3(22) - 2(20) = 66 - 40 = 26!"
+    },
+    {
+      "id": "q_qdi_083",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the RANGE of the observations: 15, 42, 8, 29, 53, 19",
+      "questionHi": "प्रेक्षणों का परिसर (Range) ज्ञात कीजिए: 15, 42, 8, 29, 53, 19",
+      "optionsEn": [
+        "45",
+        "35",
+        "53",
+        "38"
+      ],
+      "optionsHi": [
+        "45",
+        "35",
+        "53",
+        "38"
+      ],
+      "correctIndex": 0,
+      "trick": "Range = Maximum - Minimum = 53 - 8 = 45!"
+    },
+    {
+      "id": "q_qdi_084",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the Variance of a dataset is 36, what is its Standard Deviation?",
+      "questionHi": "यदि किसी डेटासेट का प्रसरण (Variance) 36 है, तो इसका मानक विचलन (Standard Deviation) क्या है?",
+      "optionsEn": [
+        "18",
+        "6",
+        "12",
+        "1296"
+      ],
+      "optionsHi": [
+        "18",
+        "6",
+        "12",
+        "1296"
+      ],
+      "correctIndex": 1,
+      "trick": "Standard Deviation = √(Variance) = √36 = 6!"
+    },
+    {
+      "id": "q_qdi_085",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the Standard Deviation of a dataset is 5 and Mean is 25, find the Coefficient of Variation (CV).",
+      "questionHi": "यदि मानक विचलन 5 और माध्य 25 है, तो विचरण गुणांक (CV) ज्ञात कीजिए।",
+      "optionsEn": [
+        "5%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "optionsHi": [
+        "5%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "trick": "CV = (SD / Mean) × 100 = (5 / 25) × 100 = 20%!"
+    },
+    {
+      "id": "q_qdi_086",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If every observation in a dataset is increased by 5, what happens to its Standard Deviation?",
+      "questionHi": "यदि डेटासेट के प्रत्येक प्रेक्षण में 5 जोड़ दिया जाए, तो इसके मानक विचलन (SD) पर क्या प्रभाव पड़ेगा?",
+      "optionsEn": [
+        "Remains unchanged",
+        "Becomes 5 times",
+        "Increases by 5",
+        "Decreases by 5"
+      ],
+      "optionsHi": [
+        "अपरिवर्तित रहेगा",
+        "5 गुना हो जाएगा",
+        "5 बढ़ जाएगा",
+        "5 घट जाएगा"
+      ],
+      "correctIndex": 0,
+      "trick": "SD is independent of change of origin (+/-)! Only multiplication/division scales SD."
+    },
+    {
+      "id": "q_qdi_087",
+      "ruleId": 0,
+      "topic": "Number Series (Quant)",
+      "questionEn": "Find the missing number: 12, 13, 17, 26, 42, ?",
+      "questionHi": "लुप्त संख्या ज्ञात कीजिए: 12, 13, 17, 26, 42, ?",
+      "optionsEn": [
+        "69",
+        "63",
+        "67",
+        "65"
+      ],
+      "optionsHi": [
+        "69",
+        "63",
+        "67",
+        "65"
+      ],
+      "correctIndex": 2,
+      "trick": "Differences: +1², +2², +3², +4², +5² (+25) -> 42 + 25 = 67!"
+    },
+    {
+      "id": "q_qdi_088",
+      "ruleId": 0,
+      "topic": "Number Series (Quant)",
+      "questionEn": "Find the missing number: 4, 6, 12, 30, 90, ?",
+      "questionHi": "लुप्त संख्या ज्ञात कीजिए: 4, 6, 12, 30, 90, ?",
+      "optionsEn": [
+        "270",
+        "315",
+        "360",
+        "225"
+      ],
+      "optionsHi": [
+        "270",
+        "315",
+        "360",
+        "225"
+      ],
+      "correctIndex": 1,
+      "trick": "Banking Classic: ×1.5, ×2, ×2.5, ×3, ×3.5 -> 90 × 3.5 = 315!"
+    },
+    {
+      "id": "q_qdi_089",
+      "ruleId": 0,
+      "topic": "Number Series (Quant)",
+      "questionEn": "Find the wrong number: 2, 5, 11, 23, 46, 95",
+      "questionHi": "गलत संख्या ज्ञात कीजिए: 2, 5, 11, 23, 46, 95",
+      "optionsEn": [
+        "46",
+        "11",
+        "95",
+        "23"
+      ],
+      "optionsHi": [
+        "46",
+        "11",
+        "95",
+        "23"
+      ],
+      "correctIndex": 0,
+      "trick": "Pattern ×2 + 1: 23 × 2 + 1 = 47 (not 46), and 47 × 2 + 1 = 95!"
+    },
+    {
+      "id": "q_qdi_090",
+      "ruleId": 0,
+      "topic": "Number Series (Quant)",
+      "questionEn": "Find the next term: 100, 96, 87, 71, 46, ?",
+      "questionHi": "अगला पद ज्ञात कीजिए: 100, 96, 87, 71, 46, ?",
+      "optionsEn": [
+        "15",
+        "10",
+        "20",
+        "12"
+      ],
+      "optionsHi": [
+        "15",
+        "10",
+        "20",
+        "12"
+      ],
+      "correctIndex": 1,
+      "trick": "Differences: -2², -3², -4², -5², -6² (-36) -> 46 - 36 = 10!"
+    },
+    {
+      "id": "q_qdi_091",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the distance between points (0, 0) and (6, 8).",
+      "questionHi": "बिंदु (0, 0) और (6, 8) के बीच की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "14",
+        "10",
+        "8",
+        "12"
+      ],
+      "optionsHi": [
+        "14",
+        "10",
+        "8",
+        "12"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras Triplet (6-8-10): √(6² + 8²) = 10!"
+    },
+    {
+      "id": "q_qdi_092",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the midpoint of the line segment joining (2, 6) and (8, 10).",
+      "questionHi": "(2, 6) और (8, 10) को मिलाने वाले रेखाखंड का मध्यबिंदु ज्ञात कीजिए।",
+      "optionsEn": [
+        "(6, 8)",
+        "(5, 8)",
+        "(5, 7)",
+        "(4, 8)"
+      ],
+      "optionsHi": [
+        "(6, 8)",
+        "(5, 8)",
+        "(5, 7)",
+        "(4, 8)"
+      ],
+      "correctIndex": 1,
+      "trick": "Midpoint = ((x₁+x₂)/2, (y₁+y₂)/2) = (10/2, 16/2) = (5, 8)!"
+    },
+    {
+      "id": "q_qdi_093",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "What is the slope of the line 2x - y + 5 = 0?",
+      "questionHi": "रेखा 2x - y + 5 = 0 की ढाल (slope) क्या है?",
+      "optionsEn": [
+        "2",
+        "-2",
+        "1/2",
+        "-5"
+      ],
+      "optionsHi": [
+        "2",
+        "-2",
+        "1/2",
+        "-5"
+      ],
+      "correctIndex": 0,
+      "trick": "Convert to y = mx + c -> y = 2x + 5 -> Slope m = 2!"
+    },
+    {
+      "id": "q_qdi_094",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "In which quadrant does the point (-3, 4) lie?",
+      "questionHi": "बिंदु (-3, 4) किस चतुर्थांश (quadrant) में स्थित है?",
+      "optionsEn": [
+        "2nd Quadrant",
+        "4th Quadrant",
+        "3rd Quadrant",
+        "1st Quadrant"
+      ],
+      "optionsHi": [
+        "द्वितीय चतुर्थांश",
+        "चतुर्थ चतुर्थांश",
+        "तृतीय चतुर्थांश",
+        "प्रथम चतुर्थांश"
+      ],
+      "correctIndex": 0,
+      "trick": "Sign Rule: Q1(+,+), Q2(-,+), Q3(-,-), Q4(+,-) => (-3, 4) is in 2nd Quadrant!"
+    },
+    {
+      "id": "q_qdi_095",
+      "ruleId": 0,
+      "topic": "Logarithms",
+      "questionEn": "What is the value of log₁₀(1000)?",
+      "questionHi": "log₁₀(1000) का मान क्या है?",
+      "optionsEn": [
+        "10",
+        "2",
+        "4",
+        "3"
+      ],
+      "optionsHi": [
+        "10",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "trick": "10³ = 1000 => log₁₀(1000) = 3!"
+    },
+    {
+      "id": "q_qdi_096",
+      "ruleId": 0,
+      "topic": "AP & GP",
+      "questionEn": "Find the 10th term of the Arithmetic Progression (AP): 3, 7, 11, 15, ...",
+      "questionHi": "समांतर श्रेणी (AP) 3, 7, 11, 15, ... का 10वां पद ज्ञात कीजिए।",
+      "optionsEn": [
+        "35",
+        "43",
+        "39",
+        "37"
+      ],
+      "optionsHi": [
+        "35",
+        "43",
+        "39",
+        "37"
+      ],
+      "correctIndex": 2,
+      "trick": "Tₙ = a + (n-1)d = 3 + 9(4) = 3 + 36 = 39!"
+    },
+    {
+      "id": "q_qdi_097",
+      "ruleId": 0,
+      "topic": "AP & GP",
+      "questionEn": "Find the sum of the first 20 natural numbers (1 + 2 + ... + 20).",
+      "questionHi": "प्रथम 20 प्राकृत संख्याओं (1 + 2 + ... + 20) का योग ज्ञात कीजिए।",
+      "optionsEn": [
+        "200",
+        "210",
+        "220",
+        "190"
+      ],
+      "optionsHi": [
+        "200",
+        "210",
+        "220",
+        "190"
+      ],
+      "correctIndex": 1,
+      "trick": "Sum = n(n+1)/2 = 20 × 21 / 2 = 210!"
+    },
+    {
+      "id": "q_qdi_098",
+      "ruleId": 0,
+      "topic": "AP & GP",
+      "questionEn": "Find the sum of the first 10 odd natural numbers (1 + 3 + 5 + ... + 19).",
+      "questionHi": "प्रथम 10 विषम प्राकृत संख्याओं (1 + 3 + 5 + ... + 19) का योग ज्ञात कीजिए।",
+      "optionsEn": [
+        "110",
+        "121",
+        "90",
+        "100"
+      ],
+      "optionsHi": [
+        "110",
+        "121",
+        "90",
+        "100"
+      ],
+      "correctIndex": 3,
+      "trick": "Super Shortcut: Sum of first n odd numbers = n² = 10² = 100!"
+    },
+    {
+      "id": "q_qdi_099",
+      "ruleId": 0,
+      "topic": "AP & GP",
+      "questionEn": "Find the 5th term of the Geometric Progression (GP): 2, 6, 18, ...",
+      "questionHi": "गुणोत्तर श्रेणी (GP) 2, 6, 18, ... का 5वां पद ज्ञात कीजिए।",
+      "optionsEn": [
+        "54",
+        "243",
+        "162",
+        "108"
+      ],
+      "optionsHi": [
+        "54",
+        "243",
+        "162",
+        "108"
+      ],
+      "correctIndex": 2,
+      "trick": "T₅ = a × r⁴ = 2 × 3⁴ = 2 × 81 = 162!"
+    },
+    {
+      "id": "q_qdi_100",
+      "ruleId": 0,
+      "topic": "DI Caselet",
+      "questionEn": "In a class of 80 students, 60% like Tea, 50% like Coffee, and every student likes at least one. How many students like BOTH Tea and Coffee?",
+      "questionHi": "80 छात्रों की एक कक्षा में 60% चाय पसंद करते हैं, 50% कॉफी पसंद करते हैं और हर छात्र कम से कम एक पसंद करता है। कितने छात्र चाय और कॉफी दोनों पसंद करते हैं?",
+      "optionsEn": [
+        "16",
+        "12",
+        "8",
+        "10"
+      ],
+      "optionsHi": [
+        "16",
+        "12",
+        "8",
+        "10"
+      ],
+      "correctIndex": 2,
+      "trick": "Both% = (60% + 50%) - 100% = 10% -> 10% of 80 = 8 students!"
+    }
+  ]
+}

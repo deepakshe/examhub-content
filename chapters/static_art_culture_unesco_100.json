@@ -1,0 +1,2109 @@
+{
+  "id": "static_art_culture_unesco_100",
+  "section": "static_gk",
+  "subject": "Art & Culture (Static GK)",
+  "title": "Indian Art & Culture: UNESCO Sites, Musical Maestros, Paintings, Tribes & GI Tags (100 PYQs)",
+  "subtitle": "All 11 Classical Languages, UNESCO, Gharanas, Martial Arts & Folk Theatre • Bilingual",
+  "questions": [
+    {
+      "id": "q_art_001",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Which were the first Indian sites inscribed on the UNESCO World Heritage List in 1983?",
+      "questionHi": "1983 में यूनेस्को विश्व धरोहर सूची में शामिल होने वाले भारत के पहले स्थल कौन से थे?",
+      "optionsEn": [
+        "Konark, Hampi, Khajuraho & Sanchi",
+        "Ajanta, Ellora, Agra Fort & Taj Mahal",
+        "Kaziranga, Manas, Keoladeo & Sundarbans",
+        "Red Fort, Qutub Minar, Fatehpur Sikri & Goa"
+      ],
+      "optionsHi": [
+        "कोणार्क, हम्पी, खजुराहो और सांची",
+        "अजंता, एलोरा, आगरा किला और ताजमहल",
+        "काजीरंगा, मानस, केवलादेव और सुंदरबन",
+        "लाल किला, कुतुब मीनार, फतेहपुर सीकरी और गोवा"
+      ],
+      "correctIndex": 1,
+      "trick": "1983 Fab Four: Ajanta, Ellora, Agra Fort & Taj Mahal!"
+    },
+    {
+      "id": "q_art_002",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "In which Indian state is India's ONLY 'Mixed' UNESCO World Heritage Site (Khangchendzonga National Park) located?",
+      "questionHi": "भारत का एकमात्र 'मिश्रित' (Mixed) यूनेस्को विश्व धरोहर स्थल (कंचनजंगा राष्ट्रीय उद्यान) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Sikkim",
+        "Arunachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "सिक्किम",
+        "अरुणाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Khangchendzonga National Park (Sikkim, 2016) is India's ONLY Mixed (Cultural + Natural) UNESCO site!"
+    },
+    {
+      "id": "q_art_003",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Moidams — the mound-burial system of the Ahom Dynasty, inscribed by UNESCO in 2024 — is located in which state?",
+      "questionHi": "2024 में यूनेस्को द्वारा शामिल किए गए अहोम राजवंश के 'मोइदाम' (टीला-दफन प्रणाली) किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Assam",
+        "Nagaland",
+        "Manipur",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "असम",
+        "नागालैंड",
+        "मणिपुर",
+        "त्रिपुरा"
+      ],
+      "correctIndex": 0,
+      "trick": "Charaideo Moidams of Assam (43rd UNESCO site of India, 2024) — royal tombs of Ahom kings!"
+    },
+    {
+      "id": "q_art_004",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Dholavira, the Harappan UNESCO World Heritage Site famous for its water management system, is in which state?",
+      "questionHi": "अपनी जल प्रबंधन प्रणाली के लिए प्रसिद्ध हड़प्पा यूनेस्को स्थल 'धोलावीरा' किस राज्य में है?",
+      "optionsEn": [
+        "Haryana",
+        "Rajasthan",
+        "Gujarat",
+        "Punjab"
+      ],
+      "optionsHi": [
+        "हरियाणा",
+        "राजस्थान",
+        "गुजरात",
+        "पंजाब"
+      ],
+      "correctIndex": 2,
+      "trick": "Dholavira (Kutch, Gujarat) was inscribed in 2021 (40th site)."
+    },
+    {
+      "id": "q_art_005",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Ramappa Temple (Kakatiya Rudreshwara Temple), a UNESCO World Heritage Site, is located in which state?",
+      "questionHi": "यूनेस्को विश्व धरोहर स्थल रामप्पा मंदिर (काकतीय रुद्रेश्वर मंदिर) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Telangana",
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "तेलंगाना",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 0,
+      "trick": "Ramappa Temple (Mulugu, Telangana, 2021) — built with lightweight floating bricks!"
+    },
+    {
+      "id": "q_art_006",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "The Hoysala Sacred Ensembles (Belur, Halebidu, Somanathapura) inscribed by UNESCO in 2023 are located in:",
+      "questionHi": "2023 में यूनेस्को द्वारा शामिल होयसल के पवित्र मंदिर समूह (बेलूर, हलेबिदु, सोमनाथपुरा) कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "केरल",
+        "तमिलनाडु",
+        "कर्नाटक",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 2,
+      "trick": "42nd UNESCO site (2023): Hoysala Temples of Karnataka (star-shaped soapstone architecture)."
+    },
+    {
+      "id": "q_art_007",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Santiniketan, founded by Rabindranath Tagore and inscribed by UNESCO in 2023, is in which state?",
+      "questionHi": "रवींद्रनाथ टैगोर द्वारा स्थापित और 2023 में यूनेस्को में शामिल 'शांतिनिकेतन' किस राज्य में है?",
+      "optionsEn": [
+        "Bihar",
+        "Assam",
+        "Odisha",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "बिहार",
+        "असम",
+        "ओडिशा",
+        "पश्चिम बंगाल"
+      ],
+      "correctIndex": 3,
+      "trick": "41st UNESCO site (2023): Santiniketan (Birbhum, West Bengal)."
+    },
+    {
+      "id": "q_art_008",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "The Group of Monuments at Hampi (Vijayanagara Empire capital) stands on the banks of which river?",
+      "questionHi": "हम्पी के स्मारक समूह (विजयनगर साम्राज्य की राजधानी) किस नदी के तट पर स्थित हैं?",
+      "optionsEn": [
+        "Godavari",
+        "Kaveri",
+        "Tungabhadra",
+        "Krishna"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "कावेरी",
+        "तुंगभद्रा",
+        "कृष्णा"
+      ],
+      "correctIndex": 2,
+      "trick": "Hampi (Karnataka) is on the banks of the Tungabhadra river (featured on ₹50 note)!"
+    },
+    {
+      "id": "q_art_009",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Rani ki Vav (the Queen's Stepwell), featured on the ₹100 Indian currency note, is located in:",
+      "questionHi": "₹100 के भारतीय नोट पर छपी 'रानी की वाव' (बावड़ी) किस स्थान पर स्थित है?",
+      "optionsEn": [
+        "Aurangabad, Maharashtra",
+        "Patan, Gujarat",
+        "Bhopal, MP",
+        "Jaipur, Rajasthan"
+      ],
+      "optionsHi": [
+        "औरंगाबाद, महाराष्ट्र",
+        "पाटन, गुजरात",
+        "भोपाल, मध्य प्रदेश",
+        "जयपुर, राजस्थान"
+      ],
+      "correctIndex": 1,
+      "trick": "Rani ki Vav in Patan, Gujarat — built by Queen Udayamati (Solanki dynasty)!"
+    },
+    {
+      "id": "q_art_010",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Which UNESCO site in Madhya Pradesh is famous for prehistoric rock shelters and cave paintings?",
+      "questionHi": "मध्य प्रदेश का कौन सा यूनेस्को स्थल प्रागैतिहासिक शैलाश्रयों और गुफा चित्रों के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Khajuraho",
+        "Udayagiri",
+        "Sanchi Stupa",
+        "Bhimbetka"
+      ],
+      "optionsHi": [
+        "खजुराहो",
+        "उदयगिरि",
+        "सांची स्तूप",
+        "भीमबेटका"
+      ],
+      "correctIndex": 3,
+      "trick": "Rock Shelters of Bhimbetka (Raisen, MP) — Paleolithic/Mesolithic cave art!"
+    },
+    {
+      "id": "q_art_011",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "The Sun Temple at Konark (Black Pagoda) was built by which ruler of the Eastern Ganga dynasty?",
+      "questionHi": "कोणार्क का सूर्य मंदिर (ब्लैक पैगोडा) पूर्वी गंग वंश के किस शासक ने बनवाया था?",
+      "optionsEn": [
+        "Anantavarman Chodaganga",
+        "Kapilendradeva",
+        "Narasimhadeva I",
+        "Kharavela"
+      ],
+      "optionsHi": [
+        "अनंतवर्मन चोडगंग",
+        "कपिलेंद्रदेव",
+        "नरसिंहदेव प्रथम",
+        "खारवेल"
+      ],
+      "correctIndex": 2,
+      "trick": "Narasimhadeva I (13th century, Odisha) — featured on the ₹10 note!"
+    },
+    {
+      "id": "q_art_012",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "The Great Living Chola Temples (Brihadisvara at Thanjavur, Gangaikonda Cholapuram, Airavatesvara) are in:",
+      "questionHi": "महान जीवंत चोल मंदिर (तंजौर का बृहदीश्वर, गंगईकोंडा चोलपुरम, ऐरावतेश्वर) किस राज्य में हैं?",
+      "optionsEn": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "केरल",
+        "आंध्र प्रदेश",
+        "कर्नाटक",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 3,
+      "trick": "Brihadisvara Temple at Thanjavur (Tamil Nadu) was built by Rajaraja Chola I."
+    },
+    {
+      "id": "q_art_013",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Which Indian city was the FIRST to be declared a UNESCO World Heritage City in 2017?",
+      "questionHi": "2017 में यूनेस्को विश्व धरोहर शहर घोषित होने वाला भारत का पहला शहर कौन सा था?",
+      "optionsEn": [
+        "Udaipur",
+        "Ahmedabad",
+        "Jaipur",
+        "Varanasi"
+      ],
+      "optionsHi": [
+        "उदयपुर",
+        "अहमदाबाद",
+        "जयपुर",
+        "वाराणसी"
+      ],
+      "correctIndex": 1,
+      "trick": "1st: Historic City of Ahmedabad (2017); 2nd: Pink City of Jaipur (2019)!"
+    },
+    {
+      "id": "q_art_014",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "The Khajuraho Group of Monuments in Madhya Pradesh was built by which dynasty?",
+      "questionHi": "मध्य प्रदेश में खजुराहो के स्मारक समूह किस राजवंश द्वारा बनवाए गए थे?",
+      "optionsEn": [
+        "Rashtrakuta",
+        "Pallava",
+        "Chola",
+        "Chandela"
+      ],
+      "optionsHi": [
+        "राष्ट्रकूट",
+        "पल्लव",
+        "चोल",
+        "चंदेल"
+      ],
+      "correctIndex": 3,
+      "trick": "Chandela Dynasty (950–1050 CE) — Nagara style architecture!"
+    },
+    {
+      "id": "q_art_015",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Elephanta Caves, dedicated primarily to Lord Shiva, are located on an island near which city?",
+      "questionHi": "भगवान शिव को समर्पित एलीफेंटा की गुफाएं किस शहर के पास एक द्वीप पर स्थित हैं?",
+      "optionsEn": [
+        "Kochi",
+        "Mumbai",
+        "Pune",
+        "Goa"
+      ],
+      "optionsHi": [
+        "कोच्चि",
+        "मुंबई",
+        "पुणे",
+        "गोवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Elephanta Island (Gharapuri) in Mumbai Harbour, Maharashtra."
+    },
+    {
+      "id": "q_art_016",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "The Mountain Railways of India (UNESCO site) include Darjeeling, Nilgiri, and which third railway?",
+      "questionHi": "भारत की पर्वतीय रेलवे (यूनेस्को स्थल) में दार्जिलिंग, नीलगिरी और कौन सी तीसरी रेलवे शामिल है?",
+      "optionsEn": [
+        "Kalka–Shimla",
+        "Kangra Valley",
+        "Matheran",
+        "Konkan"
+      ],
+      "optionsHi": [
+        "कालका-शिमला",
+        "कांगड़ा घाटी",
+        "माथेरान",
+        "कोंकण"
+      ],
+      "correctIndex": 0,
+      "trick": "Triplet: Darjeeling Himalayan (1999), Nilgiri Mountain (2005), Kalka–Shimla (2008)!"
+    },
+    {
+      "id": "q_art_017",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Which UNESCO site in Bihar was the world's most famous ancient Buddhist Mahavihara (university)?",
+      "questionHi": "बिहार का कौन सा यूनेस्को स्थल विश्व का सबसे प्रसिद्ध प्राचीन बौद्ध महाविहार (विश्वविद्यालय) था?",
+      "optionsEn": [
+        "Rajgir",
+        "Vaishali",
+        "Nalanda Mahavihara",
+        "Vikramshila"
+      ],
+      "optionsHi": [
+        "राजगीर",
+        "वैशाली",
+        "नालंदा महाविहार",
+        "विक्रमशिला"
+      ],
+      "correctIndex": 2,
+      "trick": "Nalanda Mahavihara — founded by Gupta Emperor Kumaragupta I (UNESCO 2016)!"
+    },
+    {
+      "id": "q_art_018",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Pattadakal Group of Monuments (a blend of Nagara and Dravida styles) in Karnataka was built by:",
+      "questionHi": "कर्नाटक में पट्टडकल स्मारक समूह (नागर और द्रविड़ शैली का संगम) किसने बनवाया था?",
+      "optionsEn": [
+        "Chalukyas of Badami",
+        "Pallavas",
+        "Satavahanas",
+        "Pandyas"
+      ],
+      "optionsHi": [
+        "बादामी के चालुक्य",
+        "पल्लव",
+        "सातवाहन",
+        "पांड्य"
+      ],
+      "correctIndex": 0,
+      "trick": "Chalukyas of Badami (7th–8th century, Karnataka)."
+    },
+    {
+      "id": "q_art_019",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Which Mughal garden-tomb in Delhi is considered the architectural precursor to the Taj Mahal?",
+      "questionHi": "दिल्ली का कौन सा मुगल उद्यान-मकबरा ताजमहल का वास्तुशिल्प अग्रदूत माना जाता है?",
+      "optionsEn": [
+        "Safdarjung Tomb",
+        "Bibi ka Maqbara",
+        "Akbar's Tomb",
+        "Humayun's Tomb"
+      ],
+      "optionsHi": [
+        "सफदरजंग मकबरा",
+        "बीबी का मकबरा",
+        "अकबर का मकबरा",
+        "हुमायूँ का मकबरा"
+      ],
+      "correctIndex": 3,
+      "trick": "Humayun's Tomb (Delhi, 1570) — commissioned by Empress Bega Begum!"
+    },
+    {
+      "id": "q_art_020",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "The Capitol Complex designed by architect Le Corbusier (UNESCO site) is located in which Indian city?",
+      "questionHi": "वास्तुकार ली कोर्बुजिए द्वारा डिज़ाइन किया गया कैपिटल कॉम्प्लेक्स (यूनेस्को स्थल) किस शहर में है?",
+      "optionsEn": [
+        "Chandigarh",
+        "New Delhi",
+        "Gandhinagar",
+        "Bhubaneswar"
+      ],
+      "optionsHi": [
+        "चंडीगढ़",
+        "नई दिल्ली",
+        "गांधीनगर",
+        "भुवनेश्वर"
+      ],
+      "correctIndex": 0,
+      "trick": "Chandigarh Capitol Complex (UNESCO 2016) — houses the Open Hand Monument!"
+    },
+    {
+      "id": "q_art_021",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Which UNESCO Intangible Cultural Heritage from Gujarat was inscribed in December 2023?",
+      "questionHi": "दिसंबर 2023 में गुजरात की किस अमूर्त सांस्कृतिक विरासत को यूनेस्को सूची में शामिल किया गया?",
+      "optionsEn": [
+        "Patola",
+        "Garba of Gujarat",
+        "Bhavai",
+        "Dandiya"
+      ],
+      "optionsHi": [
+        "पटोला",
+        "गुजरात का गरबा",
+        "भवई",
+        "डांडिया"
+      ],
+      "correctIndex": 1,
+      "trick": "Garba of Gujarat (15th Intangible Cultural Heritage from India, Dec 2023)!"
+    },
+    {
+      "id": "q_art_022",
+      "ruleId": 0,
+      "topic": "UNESCO Sites",
+      "questionEn": "Durga Puja in Kolkata was inscribed on UNESCO's Intangible Cultural Heritage list in which year?",
+      "questionHi": "कोलकाता की दुर्गा पूजा को यूनेस्को की अमूर्त सांस्कृतिक विरासत सूची में किस वर्ष शामिल किया गया था?",
+      "optionsEn": [
+        "2021",
+        "2020",
+        "2022",
+        "2019"
+      ],
+      "optionsHi": [
+        "2021",
+        "2020",
+        "2022",
+        "2019"
+      ],
+      "correctIndex": 0,
+      "trick": "Durga Puja in Kolkata = December 2021 (14th element from India)."
+    },
+    {
+      "id": "q_art_023",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Ravi Shankar, India's Bharat Ratna recipient (1999), was a world-renowned exponent of which instrument?",
+      "questionHi": "भारत रत्न (1999) प्राप्तकर्ता पंडित रविशंकर किस वाद्य यंत्र के विश्व प्रसिद्ध वादक थे?",
+      "optionsEn": [
+        "Sarod",
+        "Flute",
+        "Tabla",
+        "Sitar"
+      ],
+      "optionsHi": [
+        "सरोद",
+        "बांसुरी",
+        "तबला",
+        "सितार"
+      ],
+      "correctIndex": 3,
+      "trick": "Sitar Maestro: Pt. Ravi Shankar (Maihar Gharana) — also Vilayat Khan & Nikhil Banerjee!"
+    },
+    {
+      "id": "q_art_024",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Ustad Bismillah Khan (Bharat Ratna 2001) brought global fame to which traditional wind instrument?",
+      "questionHi": "उस्ताद बिस्मिल्लाह खान (भारत रत्न 2001) ने किस पारंपरिक सुषिर वाद्य यंत्र को विश्वव्यापी प्रसिद्धि दिलाई?",
+      "optionsEn": [
+        "Sarangi",
+        "Shehnai",
+        "Flute",
+        "Nadaswaram"
+      ],
+      "optionsHi": [
+        "सारंगी",
+        "शहनाई",
+        "बांसुरी",
+        "नादस्वरम"
+      ],
+      "correctIndex": 1,
+      "trick": "Shehnai Samrat: Ustad Bismillah Khan — played at Red Fort on 15 Aug 1947!"
+    },
+    {
+      "id": "q_art_025",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Ustad Zakir Hussain (Padma Vibhushan 2023) and his father Ustad Alla Rakha are legendary maestros of:",
+      "questionHi": "उस्ताद जाकिर हुसैन (पद्म विभूषण 2023) और उनके पिता उस्ताद अल्ला रक्खा किस वाद्य के महान उस्ताद हैं?",
+      "optionsEn": [
+        "Mridangam",
+        "Pakhawaj",
+        "Tabla",
+        "Ghatam"
+      ],
+      "optionsHi": [
+        "मृदंगम",
+        "पखावज",
+        "तबला",
+        "घटम"
+      ],
+      "correctIndex": 2,
+      "trick": "Tabla Maestros (Punjab Gharana): Alla Rakha & Zakir Hussain!"
+    },
+    {
+      "id": "q_art_026",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Hariprasad Chaurasia and Pannalal Ghosh are celebrated maestros of which instrument?",
+      "questionHi": "पंडित हरिप्रसाद चौरसिया और पन्नालाल घोष किस वाद्य यंत्र के प्रसिद्ध वादक हैं?",
+      "optionsEn": [
+        "Violin",
+        "Santoor",
+        "Sitar",
+        "Flute (Bansuri)"
+      ],
+      "optionsHi": [
+        "वायलिन",
+        "संतूर",
+        "सितार",
+        "बांसुरी"
+      ],
+      "correctIndex": 3,
+      "trick": "Trick: Hari (Krishna) plays Bansuri (Flute)!"
+    },
+    {
+      "id": "q_art_027",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Shivkumar Sharma and Bhajan Sopori are legendary exponents of which Kashmiri string instrument?",
+      "questionHi": "पंडित शिवकुमार शर्मा और भजन सोपोरी किस कश्मीरी तंतु वाद्य यंत्र के प्रसिद्ध वादक हैं?",
+      "optionsEn": [
+        "Sarod",
+        "Veena",
+        "Santoor",
+        "Rudra Veena"
+      ],
+      "optionsHi": [
+        "सरोद",
+        "वीणा",
+        "संतूर",
+        "रुद्र वीणा"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: Shiv ji + Sant (Santoor) -> Pt. Shivkumar Sharma & Bhajan Sopori!"
+    },
+    {
+      "id": "q_art_028",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Ustad Amjad Ali Khan and Ali Akbar Khan are famous exponents of which string instrument?",
+      "questionHi": "उस्ताद अमजद अली खान और अली अकबर खान किस तंतु वाद्य यंत्र के प्रसिद्ध वादक हैं?",
+      "optionsEn": [
+        "Sarod",
+        "Sitar",
+        "Santoor",
+        "Sarangi"
+      ],
+      "optionsHi": [
+        "सरोद",
+        "सितार",
+        "संतूर",
+        "सारंगी"
+      ],
+      "correctIndex": 0,
+      "trick": "Sarod Maestros: Amjad Ali Khan (Senia Bangash Gharana) & Ali Akbar Khan!"
+    },
+    {
+      "id": "q_art_029",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Ram Narayan and Ustad Sultan Khan are famous exponents of which bowed string instrument?",
+      "questionHi": "पंडित राम नारायण और उस्ताद सुल्तान खान किस वाद्य यंत्र के प्रसिद्ध वादक हैं?",
+      "optionsEn": [
+        "Violin",
+        "Esraj",
+        "Veena",
+        "Sarangi"
+      ],
+      "optionsHi": [
+        "वायलिन",
+        "इसराज",
+        "वीणा",
+        "सारंगी"
+      ],
+      "correctIndex": 3,
+      "trick": "Sarangi = 'Voice of 100 Colors' -> Pt. Ram Narayan & Ustad Sultan Khan!"
+    },
+    {
+      "id": "q_art_030",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "T. H. Vinayakram (Grammy winner) is famously associated with which South Indian clay-pot percussion instrument?",
+      "questionHi": "ग्रैमी विजेता टी. एच. विनायकराम किस दक्षिण भारतीय मिट्टी के घड़े वाले ताल वाद्य से जुड़े हैं?",
+      "optionsEn": [
+        "Tabla",
+        "Mridangam",
+        "Ghatam",
+        "Kanjira"
+      ],
+      "optionsHi": [
+        "तबला",
+        "मृदंगम",
+        "घटम",
+        "खंजीरा"
+      ],
+      "correctIndex": 2,
+      "trick": "Ghatam (clay pot percussion) -> 'Vikku' T. H. Vinayakram!"
+    },
+    {
+      "id": "q_art_031",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Bhimsen Joshi (Bharat Ratna 2009) belonged to which famous Hindustani vocal Gharana?",
+      "questionHi": "पंडित भीमसेन जोशी (भारत रत्न 2009) किस प्रसिद्ध हिंदुस्तानी गायन घराने से संबंधित थे?",
+      "optionsEn": [
+        "Agra Gharana",
+        "Kirana Gharana",
+        "Patiala Gharana",
+        "Gwalior Gharana"
+      ],
+      "optionsHi": [
+        "आगरा घराना",
+        "किराना घराना",
+        "पटियाला घराना",
+        "ग्वालियर घराना"
+      ],
+      "correctIndex": 1,
+      "trick": "Kirana Gharana: Abdul Karim Khan, Bhimsen Joshi, Gangubai Hangal!"
+    },
+    {
+      "id": "q_art_032",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Which is considered the OLDEST Hindustani classical vocal Gharana?",
+      "questionHi": "किसे सबसे पुराना हिंदुस्तानी शास्त्रीय गायन घराना माना जाता है?",
+      "optionsEn": [
+        "Kirana Gharana",
+        "Jaipur-Atrauli Gharana",
+        "Rampur-Sahaswan Gharana",
+        "Gwalior Gharana"
+      ],
+      "optionsHi": [
+        "किराना घराना",
+        "जयपुर-अतरौली घराना",
+        "रामपुर-सहसवान घराना",
+        "ग्वालियर घराना"
+      ],
+      "correctIndex": 3,
+      "trick": "Gwalior Gharana is the oldest Khyal Gharana (associated with Tansen's legacy)!"
+    },
+    {
+      "id": "q_art_033",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "M. S. Subbulakshmi, the FIRST musician to receive the Bharat Ratna (1998), was a legend of:",
+      "questionHi": "भारत रत्न (1998) पाने वाली पहली संगीतकार एम. एस. सुब्बुलक्ष्मी किस संगीत शैली की दिग्गज थीं?",
+      "optionsEn": [
+        "Sufi Qawwali",
+        "Rabindra Sangeet",
+        "Carnatic Classical",
+        "Hindustani Classical"
+      ],
+      "optionsHi": [
+        "सूफी कव्वाली",
+        "रबींद्र संगीत",
+        "कर्नाटक शास्त्रीय",
+        "हिंदुस्तानी शास्त्रीय"
+      ],
+      "correctIndex": 2,
+      "trick": "Carnatic Vocalist M. S. Subbulakshmi — also 1st Indian musician to win Ramon Magsaysay Award!"
+    },
+    {
+      "id": "q_art_034",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Who is widely revered as the 'Father of Carnatic Music' (Karnataka Sangeeta Pitamaha)?",
+      "questionHi": "'कर्नाटक संगीत के पितामह' के रूप में किसे जाना जाता है?",
+      "optionsEn": [
+        "Purandara Dasa",
+        "Muthuswami Dikshitar",
+        "Syama Sastri",
+        "Tyagaraja"
+      ],
+      "optionsHi": [
+        "पुरंदर दास",
+        "मुथुस्वामी दीक्षितार",
+        "श्यामा शास्त्री",
+        "त्यागराज"
+      ],
+      "correctIndex": 0,
+      "trick": "Purandara Dasa = Father of Carnatic Music. Trinity of Carnatic Music = Tyagaraja, Dikshitar, Syama Sastri!"
+    },
+    {
+      "id": "q_art_035",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Ustad Bade Ghulam Ali Khan belonged to which famous Hindustani vocal Gharana?",
+      "questionHi": "उस्ताद बड़े गुलाम अली खान किस प्रसिद्ध हिंदुस्तानी गायन घराने से संबंधित थे?",
+      "optionsEn": [
+        "Indore Gharana",
+        "Patiala Gharana",
+        "Agra Gharana",
+        "Benaras Gharana"
+      ],
+      "optionsHi": [
+        "इंदौर घराना",
+        "पटियाला घराना",
+        "आगरा घराना",
+        "बनारस घराना"
+      ],
+      "correctIndex": 1,
+      "trick": "Patiala Gharana: Ustad Bade Ghulam Ali Khan (called 'Tansen of the 20th Century')!"
+    },
+    {
+      "id": "q_art_036",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Kishan Maharaj and Pandit Gudai Maharaj (Samta Prasad) were Tabla legends of which Gharana?",
+      "questionHi": "पंडित किशन महाराज और पंडित गुदई महाराज (समता प्रसाद) किस घराने के तबला वादक थे?",
+      "optionsEn": [
+        "Delhi Gharana",
+        "Benaras Gharana",
+        "Lucknow Gharana",
+        "Punjab Gharana"
+      ],
+      "optionsHi": [
+        "दिल्ली घराना",
+        "बनारस घराना",
+        "लखनऊ घराना",
+        "पंजाब घराना"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 'Maharaj' title in Tabla -> Benaras Gharana (Kishan Maharaj, Samta Prasad)!"
+    },
+    {
+      "id": "q_art_037",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Who is credited with inventing the Sitar and Tabla (and popularizing Qawwali) in medieval India?",
+      "questionHi": "मध्यकालीन भारत में सितार और तबला के आविष्कार (और कव्वाली को लोकप्रिय बनाने) का श्रेय किसे दिया जाता है?",
+      "optionsEn": [
+        "Baiju Bawra",
+        "Tansen",
+        "Amir Khusrau",
+        "Swami Haridas"
+      ],
+      "optionsHi": [
+        "बैजू बावरा",
+        "तानसेन",
+        "अमीर खुसरो",
+        "स्वामी हरिदास"
+      ],
+      "correctIndex": 2,
+      "trick": "Amir Khusrau ('Tuti-e-Hind' / Parrot of India) — court poet of Alauddin Khilji!"
+    },
+    {
+      "id": "q_art_038",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Asad Ali Khan and Zia Mohiuddin Dagar were maestros of which ancient string instrument?",
+      "questionHi": "असद अली खान और जिया मोहिउद्दीन डागर किस प्राचीन तंतु वाद्य यंत्र के उस्ताद थे?",
+      "optionsEn": [
+        "Sitar",
+        "Esraj",
+        "Rudra Veena",
+        "Sarod"
+      ],
+      "optionsHi": [
+        "सितार",
+        "इसराज",
+        "रुद्र वीणा",
+        "सरोद"
+      ],
+      "correctIndex": 2,
+      "trick": "Rudra Veena (Dhrupad tradition): Asad Ali Khan & Dagar brothers!"
+    },
+    {
+      "id": "q_art_039",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "L. Subramaniam, N. Rajam, and T. N. Krishnan are renowned Indian maestros of which instrument?",
+      "questionHi": "एल. सुब्रमण्यम, एन. राजम और टी. एन. कृष्णन किस वाद्य यंत्र के प्रसिद्ध भारतीय वादक हैं?",
+      "optionsEn": [
+        "Violin",
+        "Guitar",
+        "Flute",
+        "Veena"
+      ],
+      "optionsHi": [
+        "वायलिन",
+        "गिटार",
+        "बांसुरी",
+        "वीणा"
+      ],
+      "correctIndex": 0,
+      "trick": "Violin Maestros: L. Subramaniam (Carnatic), Dr. N. Rajam (Hindustani)!"
+    },
+    {
+      "id": "q_art_040",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Vishwa Mohan Bhatt (Grammy winner) invented which modified guitar instrument?",
+      "questionHi": "ग्रैमी विजेता पंडित विश्व मोहन भट्ट ने किस संशोधित गिटार वाद्य का आविष्कार किया?",
+      "optionsEn": [
+        "Saraswati Veena",
+        "Mohan Veena",
+        "Chitra Veena",
+        "Vichitra Veena"
+      ],
+      "optionsHi": [
+        "सरस्वती वीणा",
+        "मोहन वीणा",
+        "चित्र वीणा",
+        "विचित्र वीणा"
+      ],
+      "correctIndex": 1,
+      "trick": "Name link: Vishwa MOHAN Bhatt -> Mohan Veena!"
+    },
+    {
+      "id": "q_art_041",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Begum Akhtar is famously known as the 'Mallika-e-Ghazal' (Queen of Ghazals) and was also a master of:",
+      "questionHi": "बेगम अख्तर को 'मल्लिका-ए-ग़ज़ल' कहा जाता है और वे किस उप-शास्त्रीय शैली की उस्ताद थीं?",
+      "optionsEn": [
+        "Thumri & Dadra",
+        "Tappa",
+        "Kirtan",
+        "Dhrupad"
+      ],
+      "optionsHi": [
+        "ठुमरी और दादरा",
+        "टप्पा",
+        "कीर्तन",
+        "ध्रुपद"
+      ],
+      "correctIndex": 0,
+      "trick": "Begum Akhtar = Queen of Ghazal, Thumri & Dadra!"
+    },
+    {
+      "id": "q_art_042",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Which ancient Sanskrit treatise by Bharata Muni is the foundational text of Indian music, dance, and drama?",
+      "questionHi": "भरत मुनि का कौन सा प्राचीन संस्कृत ग्रंथ भारतीय संगीत, नृत्य और नाटक का आधार ग्रंथ है?",
+      "optionsEn": [
+        "Brihaddeshi",
+        "Abhinaya Darpana",
+        "Natya Shastra",
+        "Sangeet Ratnakara"
+      ],
+      "optionsHi": [
+        "बृहद्देशी",
+        "अभिनय दर्पण",
+        "नाट्य शास्त्र",
+        "संगीत रत्नाकर"
+      ],
+      "correctIndex": 2,
+      "trick": "Natya Shastra by Bharata Muni (called the 'Fifth Veda')!"
+    },
+    {
+      "id": "q_art_043",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Pandit Birju Maharaj (Padma Vibhushan) was the doyen of which Gharana of Kathak dance?",
+      "questionHi": "पंडित बिरजू महाराज (पद्म विभूषण) कथक नृत्य के किस घराने के प्रमुख थे?",
+      "optionsEn": [
+        "Raigarh Gharana",
+        "Benaras Gharana",
+        "Lucknow Gharana (Kalka-Bindadin)",
+        "Jaipur Gharana"
+      ],
+      "optionsHi": [
+        "रायगढ़ घराना",
+        "बनारस घराना",
+        "लखनऊ घराना (कालका-बिंदादीन)",
+        "जयपुर घराना"
+      ],
+      "correctIndex": 2,
+      "trick": "Pt. Birju Maharaj, Lachhu Maharaj, Shambhu Maharaj -> Lucknow Gharana of Kathak!"
+    },
+    {
+      "id": "q_art_044",
+      "ruleId": 0,
+      "topic": "Musical Maestros",
+      "questionEn": "Palghat Mani Iyer and Umayalpuram K. Sivaraman are legendary exponents of which percussion instrument?",
+      "questionHi": "पालघाट मणि अय्यर और उमायलपुरम के. शिवरामन किस ताल वाद्य के दिग्गज वादक हैं?",
+      "optionsEn": [
+        "Dholak",
+        "Pakhawaj",
+        "Tabla",
+        "Mridangam"
+      ],
+      "optionsHi": [
+        "ढोलक",
+        "पखावज",
+        "तबला",
+        "मृदंगम"
+      ],
+      "correctIndex": 3,
+      "trick": "Mridangam = primary percussion of Carnatic music (Palghat Mani Iyer)!"
+    },
+    {
+      "id": "q_art_045",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Madhubani (Mithila) folk painting, known for natural dyes and geometric patterns, originated in which state?",
+      "questionHi": "प्राकृतिक रंगों और ज्यामितीय पैटर्न के लिए प्रसिद्ध मधुबनी (मिथिला) लोक चित्रकला किस राज्य की है?",
+      "optionsEn": [
+        "Odisha",
+        "Jharkhand",
+        "Bihar",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "झारखंड",
+        "बिहार",
+        "उत्तर प्रदेश"
+      ],
+      "correctIndex": 2,
+      "trick": "Madhubani / Mithila Painting = Bihar (GI Tag)!"
+    },
+    {
+      "id": "q_art_046",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Warli tribal painting, using white rice paste on red ochre mud walls, belongs to which state?",
+      "questionHi": "लाल गेरू की दीवारों पर सफेद चावल के पेस्ट से बनी वारली आदिवासी चित्रकला किस राज्य की है?",
+      "optionsEn": [
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "मध्य प्रदेश",
+        "छत्तीसगढ़"
+      ],
+      "correctIndex": 1,
+      "trick": "Warli Tribe & Painting = Maharashtra (Palghar/Thane belt)!"
+    },
+    {
+      "id": "q_art_047",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Pattachitra (cloth-based scroll painting depicting Jagannath & Krishna) is native to which state?",
+      "questionHi": "पट्टचित्र (जगन्नाथ और कृष्ण को दर्शाने वाली कपड़े की चित्रकला) किस राज्य की है?",
+      "optionsEn": [
+        "Odisha & West Bengal",
+        "Assam",
+        "Rajasthan",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "ओडिशा और पश्चिम बंगाल",
+        "असम",
+        "राजस्थान",
+        "केरल"
+      ],
+      "correctIndex": 0,
+      "trick": "Patta = Cloth, Chitra = Picture -> Odisha (Raghurajpur) & West Bengal!"
+    },
+    {
+      "id": "q_art_048",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Kalamkari painting (hand-painted/block-printed cotton using a bamboo pen) belongs primarily to:",
+      "questionHi": "कलमकारी चित्रकला (बांस की कलम से सूती कपड़े पर चित्रकारी) मुख्य रूप से किस राज्य की है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "तमिलनाडु",
+        "आंध्र प्रदेश",
+        "कर्नाटक"
+      ],
+      "correctIndex": 2,
+      "trick": "Kalamkari (Srikalahasti & Machilipatnam) = Andhra Pradesh!"
+    },
+    {
+      "id": "q_art_049",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Phad (scroll) and Pichwai (Nathdwara) traditional paintings belong to which state?",
+      "questionHi": "फड़ और पिछवाई (नाथद्वारा) पारंपरिक चित्रकलाएँ किस राज्य से संबंधित हैं?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Gujarat",
+        "Rajasthan",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "गुजरात",
+        "Rajasthan (राजस्थान)",
+        "हरियाणा"
+      ],
+      "correctIndex": 2,
+      "trick": "Phad (Bhilwara) & Pichwai (Nathdwara) = Rajasthan!"
+    },
+    {
+      "id": "q_art_050",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Kishangarh School of miniature painting is world-famous for which iconic portrait?",
+      "questionHi": "किशनगढ़ लघु चित्रकला शैली किस प्रसिद्ध चित्र के लिए विश्व प्रसिद्ध है?",
+      "optionsEn": [
+        "Shakuntala",
+        "Bharat Mata",
+        "Bani Thani",
+        "Radha-Krishna"
+      ],
+      "optionsHi": [
+        "शकुंतला",
+        "भारत माता",
+        "बनी ठनी",
+        "राधा-कृष्ण"
+      ],
+      "correctIndex": 2,
+      "trick": "Bani Thani ('Mona Lisa of India') — painted by Nihal Chand (Kishangarh, Rajasthan)!"
+    },
+    {
+      "id": "q_art_051",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Who painted the iconic nationalist painting 'Bharat Mata' in 1905 during the Swadeshi Movement?",
+      "questionHi": "1905 के स्वदेशी आंदोलन के दौरान प्रसिद्ध राष्ट्रवादी चित्र 'भारत माता' किसने बनाया था?",
+      "optionsEn": [
+        "Abanindranath Tagore",
+        "Nandalal Bose",
+        "Raja Ravi Varma",
+        "Jamini Roy"
+      ],
+      "optionsHi": [
+        "अवनींद्रनाथ टैगोर",
+        "नंदलाल बोस",
+        "राजा रवि वर्मा",
+        "जामिनी रॉय"
+      ],
+      "correctIndex": 0,
+      "trick": "Abanindranath Tagore (founder of Bengal School of Art)!"
+    },
+    {
+      "id": "q_art_052",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Which Indian painter is known as the 'Father of Modern Indian Art' for blending European oil technique with Indian epics?",
+      "questionHi": "भारतीय महाकाव्यों में यूरोपीय तैल चित्रकला तकनीक मिलाने वाले किस चित्रकार को 'आधुनिक भारतीय कला का जनक' कहा जाता है?",
+      "optionsEn": [
+        "Amrita Sher-Gil",
+        "Raja Ravi Varma",
+        "S. H. Raza",
+        "M. F. Husain"
+      ],
+      "optionsHi": [
+        "अमृता शेरगिल",
+        "राजा रवि वर्मा",
+        "एस. एच. रज़ा",
+        "एम. एफ. हुसैन"
+      ],
+      "correctIndex": 1,
+      "trick": "Raja Ravi Varma (Travancore, Kerala) — famous for Shakuntala & Damayanti!"
+    },
+    {
+      "id": "q_art_053",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Gond art (intricate dots and lines depicting nature) is the traditional tribal painting of which state?",
+      "questionHi": "गोंड कला (प्रकृति को दर्शाने वाले बारीक बिंदु और रेखाएं) किस राज्य की पारंपरिक आदिवासी चित्रकला है?",
+      "optionsEn": [
+        "Odisha",
+        "Madhya Pradesh",
+        "Tripura",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "मध्य प्रदेश",
+        "त्रिपुरा",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Gond Painting = Madhya Pradesh (GI Tag 2023)!"
+    },
+    {
+      "id": "q_art_054",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Thangka scroll paintings (depicting Buddhist deities on cotton/silk) are traditional to:",
+      "questionHi": "थांगका चित्रकला (सूती/रेशम पर बौद्ध देवताओं का चित्रण) कहाँ की पारंपरिक कला है?",
+      "optionsEn": [
+        "Bihar & Jharkhand",
+        "Kerala & Tamil Nadu",
+        "Gujarat & Rajasthan",
+        "Ladakh, Sikkim & Himachal Pradesh"
+      ],
+      "optionsHi": [
+        "बिहार और झारखंड",
+        "केरल और तमिलनाडु",
+        "गुजरात और राजस्थान",
+        "लद्दाख, सिक्किम और हिमाचल प्रदेश"
+      ],
+      "correctIndex": 3,
+      "trick": "Thangka = Himalayan Buddhist art (Ladakh, Sikkim, HP, Arunachal)!"
+    },
+    {
+      "id": "q_art_055",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Tanjore (Thanjavur) painting is distinctively known for using:",
+      "questionHi": "तंजौर (तंजावुर) चित्रकला विशेष रूप से किसके उपयोग के लिए जानी जाती है?",
+      "optionsEn": [
+        "Charcoal only",
+        "Bamboo ink",
+        "Rice paste",
+        "Gold foil and semi-precious stones"
+      ],
+      "optionsHi": [
+        "केवल चारकोल",
+        "बांस की स्याही",
+        "चावल का पेस्ट",
+        "सोने की पन्नी (Gold foil) और रत्न"
+      ],
+      "correctIndex": 3,
+      "trick": "Tanjore Painting (Tamil Nadu) -> Rich colors + 22-carat gold foil embossing!"
+    },
+    {
+      "id": "q_art_056",
+      "ruleId": 0,
+      "topic": "Indian Paintings",
+      "questionEn": "Kalighat painting originated in the 19th century around Kalighat temple in which city?",
+      "questionHi": "19वीं सदी में कालीघाट मंदिर के आसपास कालीघाट चित्रकला की शुरुआत किस शहर में हुई थी?",
+      "optionsEn": [
+        "Kolkata",
+        "Patna",
+        "Cuttack",
+        "Varanasi"
+      ],
+      "optionsHi": [
+        "कोलकाता",
+        "पटना",
+        "कटक",
+        "वाराणसी"
+      ],
+      "correctIndex": 0,
+      "trick": "Kalighat Painting = Kolkata, West Bengal!"
+    },
+    {
+      "id": "q_art_057",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "Which style of Indian temple architecture is characterized by a beehive-shaped Shikhara and no boundary walls?",
+      "questionHi": "भारतीय मंदिर वास्तुकला की किस शैली की विशेषता मधुमक्खी के छत्ते जैसा शिखर और बिना चारदीवारी का परिसर है?",
+      "optionsEn": [
+        "Dravida Style",
+        "Vesara Style",
+        "Nagara Style",
+        "Indo-Islamic Style"
+      ],
+      "optionsHi": [
+        "द्रविड़ शैली",
+        "वेसर शैली",
+        "नागर शैली",
+        "इंडो-इस्लामिक शैली"
+      ],
+      "correctIndex": 2,
+      "trick": "North India = Nagara (curvilinear Shikhara); South India = Dravida (pyramidal Vimana + Gopuram); Deccan = Vesara (Hybrid)!"
+    },
+    {
+      "id": "q_art_058",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "In South Indian Dravida temple architecture, what is the towering ornate entrance gateway called?",
+      "questionHi": "दक्षिण भारतीय द्रविड़ मंदिर वास्तुकला में विशाल अलंकृत प्रवेश द्वार को क्या कहा जाता है?",
+      "optionsEn": [
+        "Mandapa",
+        "Gopuram",
+        "Amalaka",
+        "Garbhagriha"
+      ],
+      "optionsHi": [
+        "मंडप",
+        "गोपुरम",
+        "आमलक",
+        "गर्भगृह"
+      ],
+      "correctIndex": 1,
+      "trick": "Gopuram = Towering gateway (e.g., Meenakshi Temple, Madurai)!"
+    },
+    {
+      "id": "q_art_059",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "The Kailasa Temple (Cave 16 at Ellora), the world's largest monolithic rock-cut temple, was built by:",
+      "questionHi": "एलोरा की गुफा 16 में स्थित कैलाश मंदिर (विश्व का सबसे बड़ा एकाश्म शैलकृत मंदिर) किसने बनवाया था?",
+      "optionsEn": [
+        "Narasimhavarman I",
+        "Krishna I (Rashtrakuta)",
+        "Rajaraja Chola",
+        "Pulakeshin II"
+      ],
+      "optionsHi": [
+        "नरसिंहवर्मन प्रथम",
+        "कृष्ण प्रथम (राष्ट्रकूट)",
+        "राजराज चोल",
+        "पुलकेशिन द्वितीय"
+      ],
+      "correctIndex": 1,
+      "trick": "Rashtrakuta King Krishna I carved it top-down from a single basalt rock!"
+    },
+    {
+      "id": "q_art_060",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "The Shore Temple and Pancha Rathas at Mahabalipuram (Mamallapuram) were built by which dynasty?",
+      "questionHi": "महाबलीपुरम (मामल्लपुरम) के शोर मंदिर और पंच रथ किस राजवंश द्वारा बनवाए गए थे?",
+      "optionsEn": [
+        "Chera",
+        "Pallava",
+        "Pandya",
+        "Chola"
+      ],
+      "optionsHi": [
+        "चेर",
+        "पल्लव",
+        "पांड्य",
+        "चोल"
+      ],
+      "correctIndex": 1,
+      "trick": "Pallava Dynasty (Narasimhavarman I & II, Tamil Nadu)!"
+    },
+    {
+      "id": "q_art_061",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "The Sanchi Stupa in Madhya Pradesh was originally commissioned by which emperor?",
+      "questionHi": "मध्य प्रदेश में सांची स्तूप का मूल निर्माण किस सम्राट ने करवाया था?",
+      "optionsEn": [
+        "Chandragupta Maurya",
+        "Harshavardhana",
+        "Emperor Ashoka",
+        "Kanishka"
+      ],
+      "optionsHi": [
+        "चंद्रगुप्त मौर्य",
+        "हर्षवर्धन",
+        "सम्राट अशोक",
+        "कनिष्क"
+      ],
+      "correctIndex": 2,
+      "trick": "Emperor Ashoka (3rd century BCE) — featured on the ₹200 Indian note!"
+    },
+    {
+      "id": "q_art_062",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "The Dilwara Jain Temples, famous for extraordinary white marble carvings, are located at:",
+      "questionHi": "अद्भुत सफेद संगमरमर की नक्काशी के लिए प्रसिद्ध दिलवाड़ा जैन मंदिर कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Palitana, Gujarat",
+        "Pavapuri, Bihar",
+        "Shravanabelagola, Karnataka",
+        "Mount Abu, Rajasthan"
+      ],
+      "optionsHi": [
+        "पालीताना, गुजरात",
+        "पावापुरी, बिहार",
+        "श्रवणबेलगोला, कर्नाटक",
+        "माउंट आबू, राजस्थान"
+      ],
+      "correctIndex": 3,
+      "trick": "Dilwara Temples = Mount Abu, Rajasthan (built by Vimal Shah & Vastupala-Tejapala)!"
+    },
+    {
+      "id": "q_art_063",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "The iconic 'Pietra Dura' (inlay of semi-precious stones in marble) was first extensively used in which Mughal tomb?",
+      "questionHi": "संगमरमर में कीमती पत्थरों की जड़ाई ('पिएत्रा ड्यूरा') का पहली बार व्यापक उपयोग किस मुगल मकबरे में हुआ था?",
+      "optionsEn": [
+        "Bibi ka Maqbara",
+        "Akbar's Tomb",
+        "Tomb of Itimad-ud-Daulah (Baby Taj)",
+        "Humayun's Tomb"
+      ],
+      "optionsHi": [
+        "बीबी का मकबरा",
+        "अकबर का मकबरा",
+        "एतमाद-उद-दौला का मकबरा (बेबी ताज)",
+        "हुमायूँ का मकबरा"
+      ],
+      "correctIndex": 2,
+      "trick": "Tomb of Itimad-ud-Daulah (Agra) — built by Nur Jahan for her father!"
+    },
+    {
+      "id": "q_art_064",
+      "ruleId": 0,
+      "topic": "Architecture",
+      "questionEn": "Gol Gumbaz in Vijayapura (Bijapur), Karnataka, famous for its Whispering Gallery, is the mausoleum of:",
+      "questionHi": "अपनी व्हिस्परिंग गैलरी के लिए प्रसिद्ध कर्नाटक के विजयपुरा (बीजापुर) का गोल गुंबज किसका मकबरा है?",
+      "optionsEn": [
+        "Mohammed Adil Shah",
+        "Tipu Sultan",
+        "Quli Qutb Shah",
+        "Ibrahim Adil Shah"
+      ],
+      "optionsHi": [
+        "मोहम्मद आदिल शाह",
+        "टीपू सुल्तान",
+        "कुली कुतुब शाह",
+        "इब्राहिम आदिल शाह"
+      ],
+      "correctIndex": 0,
+      "trick": "Mohammed Adil Shah (1656) — one of the largest domes in the world!"
+    },
+    {
+      "id": "q_art_065",
+      "ruleId": 0,
+      "topic": "Classical Languages",
+      "questionEn": "Which was the FIRST Indian language to be granted 'Classical Language' status in 2004?",
+      "questionHi": "2004 में 'शास्त्रीय भाषा' (Classical Language) का दर्जा पाने वाली पहली भारतीय भाषा कौन सी थी?",
+      "optionsEn": [
+        "Telugu",
+        "Kannada",
+        "Sanskrit",
+        "Tamil"
+      ],
+      "optionsHi": [
+        "तेलुगु",
+        "कन्नड़",
+        "संस्कृत",
+        "तमिल"
+      ],
+      "correctIndex": 3,
+      "trick": "Order: Tamil(2004), Sanskrit(2005), Kannada & Telugu(2008), Malayalam(2013), Odia(2014)!"
+    },
+    {
+      "id": "q_art_066",
+      "ruleId": 0,
+      "topic": "Classical Languages",
+      "questionEn": "How many total Indian languages now hold 'Classical Language' status after the October 2024 Union Cabinet approval?",
+      "questionHi": "अक्टूबर 2024 में केंद्रीय कैबिनेट की मंजूरी के बाद अब भारत में कुल कितनी 'शास्त्रीय भाषाएं' हैं?",
+      "optionsEn": [
+        "14",
+        "6",
+        "11",
+        "8"
+      ],
+      "optionsHi": [
+        "14",
+        "6",
+        "11",
+        "8"
+      ],
+      "correctIndex": 2,
+      "trick": "6 old + 5 new (Marathi, Pali, Prakrit, Assamese, Bengali) = 11 Classical Languages!"
+    },
+    {
+      "id": "q_art_067",
+      "ruleId": 0,
+      "topic": "Classical Languages",
+      "questionEn": "Which of the following is NOT one of the 5 languages newly granted Classical Language status in October 2024?",
+      "questionHi": "अक्टूबर 2024 में शास्त्रीय भाषा का दर्जा पाने वाली 5 नई भाषाओं में से कौन सी शामिल नहीं है?",
+      "optionsEn": [
+        "Pali",
+        "Assamese",
+        "Maithili",
+        "Marathi"
+      ],
+      "optionsHi": [
+        "पाली",
+        "असमिया",
+        "मैथिली",
+        "मराठी"
+      ],
+      "correctIndex": 2,
+      "trick": "5 New (Oct 2024): Marathi, Pali, Prakrit, Assamese, Bengali (NOT Maithili)!"
+    },
+    {
+      "id": "q_art_068",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "According to Census 2011, which is the LARGEST Scheduled Tribe (ST) community in India by population?",
+      "questionHi": "जनगणना 2011 के अनुसार, जनसंख्या की दृष्टि से भारत का सबसे बड़ा अनुसूचित जनजाति (ST) समुदाय कौन सा है?",
+      "optionsEn": [
+        "Munda",
+        "Gond",
+        "Bhil",
+        "Santhal"
+      ],
+      "optionsHi": [
+        "मुंडा",
+        "गोंड",
+        "भील",
+        "संथाल"
+      ],
+      "correctIndex": 2,
+      "trick": "Census 2011 Top 3 STs: 1. Bhil (largest), 2. Gond, 3. Santhal!"
+    },
+    {
+      "id": "q_art_069",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "The Toda tribe (known for buffalo herding and Toda embroidery) inhabits which hills?",
+      "questionHi": "टोडा जनजाति (भैंस पालन और टोडा कढ़ाई के लिए प्रसिद्ध) किन पहाड़ियों में निवास करती है?",
+      "optionsEn": [
+        "Garo Hills",
+        "Nilgiri Hills (Tamil Nadu)",
+        "Aravalli Hills",
+        "Satpura Hills"
+      ],
+      "optionsHi": [
+        "गारो पहाड़ियाँ",
+        "नीलगिरी पहाड़ियाँ (तमिलनाडु)",
+        "अरावली पहाड़ियाँ",
+        "सतपुड़ा पहाड़ियाँ"
+      ],
+      "correctIndex": 1,
+      "trick": "Toda, Kota & Badaga tribes -> Nilgiri Hills, Tamil Nadu!"
+    },
+    {
+      "id": "q_art_070",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "The Jarawa, Onge, Shompen, and Sentinelese are Particularly Vulnerable Tribal Groups (PVTGs) of:",
+      "questionHi": "जारवा, ओंगे, शोम्पेन और सेंटिनलीज कहाँ के विशेष रूप से कमजोर जनजातीय समूह (PVTG) हैं?",
+      "optionsEn": [
+        "Odisha",
+        "Lakshadweep",
+        "Chhattisgarh",
+        "Andaman & Nicobar Islands"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "लक्षद्वीप",
+        "छत्तीसगढ़",
+        "अंडमान और निकोबार द्वीप समूह"
+      ],
+      "correctIndex": 3,
+      "trick": "Andaman & Nicobar Islands (Sentinelese live on North Sentinel Island)!"
+    },
+    {
+      "id": "q_art_071",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "Garo, Khasi, and Jaintia are the three major matrilineal tribes of which Northeastern state?",
+      "questionHi": "गारो, खासी और जयंतिया किस पूर्वोत्तर राज्य की तीन प्रमुख मातृसत्तात्मक जनजातियाँ हैं?",
+      "optionsEn": [
+        "Nagaland",
+        "Mizoram",
+        "Assam",
+        "Meghalaya"
+      ],
+      "optionsHi": [
+        "नागालैंड",
+        "मिजोरम",
+        "असम",
+        "मेघालय"
+      ],
+      "correctIndex": 3,
+      "trick": "Garo-Khasi-Jaintia hills & tribes = Meghalaya!"
+    },
+    {
+      "id": "q_art_072",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "The Apatani, Nyishi, and Adi tribes are native to which Indian state?",
+      "questionHi": "अपातानी, न्यीशी और आदि जनजातियाँ किस भारतीय राज्य की मूल निवासी हैं?",
+      "optionsEn": [
+        "Tripura",
+        "Manipur",
+        "Sikkim",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "त्रिपुरा",
+        "मणिपुर",
+        "सिक्किम",
+        "अरुणाचल प्रदेश"
+      ],
+      "correctIndex": 3,
+      "trick": "Apatani (Ziro Valley) = Arunachal Pradesh!"
+    },
+    {
+      "id": "q_art_073",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "The Changpa nomadic tribe (famous for rearing Pashmina goats) belongs to which region?",
+      "questionHi": "पश्मीना बकरियाँ पालने के लिए प्रसिद्ध चांगपा खानाबदोश जनजाति किस क्षेत्र की है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Sikkim",
+        "Assam",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "सिक्किम",
+        "असम",
+        "लद्दाख"
+      ],
+      "correctIndex": 3,
+      "trick": "Changpa tribe of Changthang plateau, Ladakh -> world's finest Pashmina wool!"
+    },
+    {
+      "id": "q_art_074",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "Lepcha and Bhutia are the major indigenous tribes of which Himalayan state?",
+      "questionHi": "लेप्चा और भूटिया किस हिमालयी राज्य की प्रमुख मूल जनजातियाँ हैं?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Sikkim",
+        "Mizoram",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "सिक्किम",
+        "मिजोरम",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Lepcha & Bhutia = Sikkim!"
+    },
+    {
+      "id": "q_art_075",
+      "ruleId": 0,
+      "topic": "Indian Tribes",
+      "questionEn": "Which Indian state has the HIGHEST Scheduled Tribe (ST) population in absolute numbers (Census 2011)?",
+      "questionHi": "जनगणना 2011 के अनुसार किस भारतीय राज्य में अनुसूचित जनजाति (ST) की जनसंख्या सर्वाधिक है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Odisha",
+        "Jharkhand",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "ओडिशा",
+        "झारखंड",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 3,
+      "trick": "Highest ST population (number) = Madhya Pradesh; Highest ST % among states = Mizoram (~94.4%)!"
+    },
+    {
+      "id": "q_art_076",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Which was the FIRST Indian product to receive a Geographical Indication (GI) tag in 2004?",
+      "questionHi": "2004 में भौगोलिक संकेतक (GI) टैग पाने वाला भारत का पहला उत्पाद कौन सा था?",
+      "optionsEn": [
+        "Alphonso Mango",
+        "Darjeeling Tea",
+        "Kanchipuram Silk",
+        "Basmati Rice"
+      ],
+      "optionsHi": [
+        "अल्फांसो आम",
+        "दार्जिलिंग चाय",
+        "कांचीपुरम सिल्क",
+        "बासमती चावल"
+      ],
+      "correctIndex": 1,
+      "trick": "Darjeeling Tea (West Bengal, 2004–05) was India's 1st GI-tagged product!"
+    },
+    {
+      "id": "q_art_077",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "For how many years is a Geographical Indication (GI) tag registration valid in India before renewal?",
+      "questionHi": "भारत में भौगोलिक संकेतक (GI) टैग का पंजीकरण नवीनीकरण से पहले कितने वर्षों के लिए वैध होता है?",
+      "optionsEn": [
+        "5 years",
+        "20 years",
+        "10 years",
+        "15 years"
+      ],
+      "optionsHi": [
+        "5 वर्ष",
+        "20 वर्ष",
+        "10 वर्ष",
+        "15 वर्ष"
+      ],
+      "correctIndex": 2,
+      "trick": "GI Tag validity = 10 years (renewable indefinitely for further 10-year periods)!"
+    },
+    {
+      "id": "q_art_078",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Muga Silk (golden-yellow silk) has a GI tag from which Indian state?",
+      "questionHi": "मूगा सिल्क (सुनहरा-पीला रेशम) का GI टैग किस भारतीय राज्य के पास है?",
+      "optionsEn": [
+        "West Bengal",
+        "Bihar",
+        "Karnataka",
+        "Assam"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "बिहार",
+        "कर्नाटक",
+        "असम"
+      ],
+      "correctIndex": 3,
+      "trick": "Assam's Golden Muga Silk (exclusively produced in Assam)!"
+    },
+    {
+      "id": "q_art_079",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Chanderi and Maheshwari handloom sarees hold GI tags from which state?",
+      "questionHi": "चंदेरी और माहेश्वरी हथकरघा साड़ियों को किस राज्य का GI टैग प्राप्त है?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "उत्तर प्रदेश",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 3,
+      "trick": "Chanderi & Maheshwari Sarees = Madhya Pradesh!"
+    },
+    {
+      "id": "q_art_080",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Pochampally Ikat silk sarees hold a GI tag from which state?",
+      "questionHi": "पोचमपल्ली इकत सिल्क साड़ियों को किस राज्य का GI टैग प्राप्त है?",
+      "optionsEn": [
+        "Telangana",
+        "Karnataka",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "तेलंगाना",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "केरल"
+      ],
+      "correctIndex": 0,
+      "trick": "Pochampally (Bhoodan Pochampally, Telangana) — also named UNWTO Best Tourism Village!"
+    },
+    {
+      "id": "q_art_081",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Kangra Tea and Chamba Rumal hold GI tags from which Indian state?",
+      "questionHi": "कांगड़ा चाय और चंबा रुमाल को किस भारतीय राज्य का GI टैग प्राप्त है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Assam",
+        "Himachal Pradesh",
+        "Jammu & Kashmir"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "असम",
+        "हिमाचल प्रदेश",
+        "जम्मू और कश्मीर"
+      ],
+      "correctIndex": 2,
+      "trick": "Kangra Tea (also got European GI tag in 2023) & Chamba Rumal = Himachal Pradesh!"
+    },
+    {
+      "id": "q_art_082",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Kashmiri Saffron (Pampore) and Basohli Painting hold GI tags from:",
+      "questionHi": "कश्मीरी केसर (पंपोर) और बसोहली चित्रकला को कहाँ का GI टैग प्राप्त है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Ladakh",
+        "Jammu & Kashmir"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "लद्दाख",
+        "जम्मू और कश्मीर"
+      ],
+      "correctIndex": 3,
+      "trick": "Pampore Saffron & Basohli Painting (Kathua) = Jammu & Kashmir!"
+    },
+    {
+      "id": "q_art_083",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Aranmula Kannadi (traditional handmade metal-alloy mirror) holds a GI tag from which state?",
+      "questionHi": "अरनमुला कन्नड़ी (पारंपरिक हस्तनिर्मित धातु दर्पण) को किस राज्य का GI टैग प्राप्त है?",
+      "optionsEn": [
+        "Karnataka",
+        "Goa",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "कर्नाटक",
+        "गोवा",
+        "तमिलनाडु",
+        "केरल"
+      ],
+      "correctIndex": 3,
+      "trick": "Aranmula Kannadi = Kerala (made of secret copper-tin alloy, not glass)!"
+    },
+    {
+      "id": "q_art_084",
+      "ruleId": 0,
+      "topic": "GI Tags",
+      "questionEn": "Shahi Litchi (Muzaffarpur) and Magahi Paan hold GI tags from which state?",
+      "questionHi": "शाही लीची (मुजफ्फरपुर) और मगही पान को किस राज्य का GI टैग प्राप्त है?",
+      "optionsEn": [
+        "Jharkhand",
+        "Uttar Pradesh",
+        "Bihar",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "झारखंड",
+        "उत्तर प्रदेश",
+        "बिहार",
+        "पश्चिम बंगाल"
+      ],
+      "correctIndex": 2,
+      "trick": "Shahi Litchi, Magahi Paan, Jardalu Mango & Makhana = Bihar!"
+    },
+    {
+      "id": "q_art_085",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Yakshagana (vibrant night-long dance-drama with elaborate headgear) is the traditional theatre of:",
+      "questionHi": "यक्षगान (भव्य मुकुट के साथ रात भर चलने वाला नृत्य-नाटक) किस राज्य का पारंपरिक रंगमंच है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Kerala",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "कर्नाटक",
+        "केरल",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 1,
+      "trick": "Yakshagana = Karnataka!"
+    },
+    {
+      "id": "q_art_086",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Tamasha and Lavani are iconic traditional folk theatre/dance forms of which state?",
+      "questionHi": "तमाशा और लावणी किस राज्य की प्रसिद्ध पारंपरिक लोक नाट्य/नृत्य शैलियाँ हैं?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Goa",
+        "Maharashtra",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "गोवा",
+        "महाराष्ट्र",
+        "गुजरात"
+      ],
+      "correctIndex": 2,
+      "trick": "Tamasha & Lavani = Maharashtra!"
+    },
+    {
+      "id": "q_art_087",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Jatra (open-air folk theatre) is predominantly popular in which Indian states?",
+      "questionHi": "जात्रा (खुले मंच का लोक नाट्य) मुख्य रूप से किन भारतीय राज्यों में लोकप्रिय है?",
+      "optionsEn": [
+        "Punjab & Haryana",
+        "Rajasthan & Gujarat",
+        "Kerala & Tamil Nadu",
+        "West Bengal & Odisha"
+      ],
+      "optionsHi": [
+        "पंजाब और हरियाणा",
+        "राजस्थान और गुजरात",
+        "केरल और तमिलनाडु",
+        "पश्चिम बंगाल और ओडिशा"
+      ],
+      "correctIndex": 3,
+      "trick": "Jatra = West Bengal, Odisha & Eastern India!"
+    },
+    {
+      "id": "q_art_088",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Bhand Pather is the traditional satirical folk theatre of which region?",
+      "questionHi": "भांड पाथेर किस क्षेत्र का पारंपरिक व्यंग्यात्मक लोक नाट्य है?",
+      "optionsEn": [
+        "Kashmir (J&K)",
+        "Himachal Pradesh",
+        "Rajasthan",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "कश्मीर (जम्मू-कश्मीर)",
+        "हिमाचल प्रदेश",
+        "राजस्थान",
+        "उत्तर प्रदेश"
+      ],
+      "correctIndex": 0,
+      "trick": "Bhand Pather = Kashmir!"
+    },
+    {
+      "id": "q_art_089",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Bhavai is a traditional folk theatre form belonging to which state?",
+      "questionHi": "भवई किस राज्य की पारंपरिक लोक नाट्य शैली है?",
+      "optionsEn": [
+        "Kerala",
+        "Bihar",
+        "Assam",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "केरल",
+        "बिहार",
+        "असम",
+        "गुजरात"
+      ],
+      "correctIndex": 3,
+      "trick": "Bhavai = Gujarat (and folk dance in Rajasthan)!"
+    },
+    {
+      "id": "q_art_090",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Ankiya Naat (Bhaona), created by saint Srimanta Sankardev, is the traditional theatre of:",
+      "questionHi": "संत श्रीमंत शंकरदेव द्वारा रचित अंकिया नाट (भाओना) किस राज्य का पारंपरिक नाट्य है?",
+      "optionsEn": [
+        "Tripura",
+        "Manipur",
+        "Assam",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "त्रिपुरा",
+        "मणिपुर",
+        "असम",
+        "पश्चिम बंगाल"
+      ],
+      "correctIndex": 2,
+      "trick": "Srimanta Sankardev -> Sattriya dance + Ankiya Naat = Assam!"
+    },
+    {
+      "id": "q_art_091",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Nautanki and Ramlila are famous folk theatre traditions of which state?",
+      "questionHi": "नौटंकी और रामलीला किस राज्य की प्रसिद्ध लोक नाट्य परंपराएँ हैं?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Uttar Pradesh",
+        "Odisha",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "उत्तर प्रदेश",
+        "ओडिशा",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Nautanki, Ramlila & Raslila = Uttar Pradesh!"
+    },
+    {
+      "id": "q_art_092",
+      "ruleId": 0,
+      "topic": "Folk Theatre",
+      "questionEn": "Koodiyattam (India's oldest surviving Sanskrit theatre, recognized by UNESCO) belongs to:",
+      "questionHi": "कूडियाट्टम (भारत का सबसे पुराना जीवित संस्कृत रंगमंच, यूनेस्को मान्यता प्राप्त) किस राज्य का है?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Odisha",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "ओडिशा",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 0,
+      "trick": "Koodiyattam = Kerala (1st Indian tradition on UNESCO Intangible Heritage list)!"
+    },
+    {
+      "id": "q_art_093",
+      "ruleId": 0,
+      "topic": "Martial Arts",
+      "questionEn": "Kalaripayattu, regarded as the 'Mother of all Martial Arts', originated in which Indian state?",
+      "questionHi": "सभी मार्शल आर्ट्स की जननी माना जाने वाला 'कलरीपयट्टू' किस भारतीय राज्य में उत्पन्न हुआ?",
+      "optionsEn": [
+        "Manipur",
+        "Karnataka",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "केरल"
+      ],
+      "correctIndex": 3,
+      "trick": "Kalaripayattu = Kerala!"
+    },
+    {
+      "id": "q_art_094",
+      "ruleId": 0,
+      "topic": "Martial Arts",
+      "questionEn": "Thang-Ta (sword and spear martial art) belongs to which Northeastern state?",
+      "questionHi": "थांग-ता (तलवार और भाला मार्शल आर्ट) किस पूर्वोत्तर राज्य से संबंधित है?",
+      "optionsEn": [
+        "Mizoram",
+        "Nagaland",
+        "Manipur",
+        "Assam"
+      ],
+      "optionsHi": [
+        "मिजोरम",
+        "नागालैंड",
+        "मणिपुर",
+        "असम"
+      ],
+      "correctIndex": 2,
+      "trick": "Thang (Sword) + Ta (Spear) = Manipur!"
+    },
+    {
+      "id": "q_art_095",
+      "ruleId": 0,
+      "topic": "Martial Arts",
+      "questionEn": "Gatka (traditional stick and sword martial art) is associated with which state/community?",
+      "questionHi": "गतका (पारंपरिक लाठी और तलवार मार्शल आर्ट) किस राज्य/समुदाय से जुड़ा है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Maharashtra",
+        "Punjab (Sikh tradition)",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "महाराष्ट्र",
+        "पंजाब (सिख परंपरा)",
+        "ओडिशा"
+      ],
+      "correctIndex": 2,
+      "trick": "Gatka = Punjab!"
+    },
+    {
+      "id": "q_art_096",
+      "ruleId": 0,
+      "topic": "Martial Arts",
+      "questionEn": "Silambam (bamboo staff-fencing martial art) is traditional to which state?",
+      "questionHi": "सिलंबम (बांस की लाठी से जुड़ा मार्शल आर्ट) किस राज्य की परंपरा है?",
+      "optionsEn": [
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "कर्नाटक",
+        "आंध्र प्रदेश",
+        "केरल",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 3,
+      "trick": "Silambam = Tamil Nadu!"
+    },
+    {
+      "id": "q_art_097",
+      "ruleId": 0,
+      "topic": "Martial Arts",
+      "questionEn": "Mardani Khel (weapon-based martial art using Patta sword & Vita) belongs to:",
+      "questionHi": "मर्दानी खेल (पट्टा तलवार और वीटा का उपयोग करने वाला मार्शल आर्ट) किस राज्य का है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "मध्य प्रदेश",
+        "गुजरात",
+        "राजस्थान"
+      ],
+      "correctIndex": 0,
+      "trick": "Mardani Khel = Maharashtra (Maratha warrior tradition)!"
+    },
+    {
+      "id": "q_art_098",
+      "ruleId": 0,
+      "topic": "Puppetry",
+      "questionEn": "Kathputli (wooden string puppetry) is the iconic traditional puppet art of which state?",
+      "questionHi": "कठपुतली (लकड़ी की धागे वाली पुतली कला) किस राज्य की प्रसिद्ध पारंपरिक कला है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Bihar",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "राजस्थान",
+        "बिहार",
+        "गुजरात"
+      ],
+      "correctIndex": 1,
+      "trick": "Kath (Wood) + Putli (Doll) = Rajasthan!"
+    },
+    {
+      "id": "q_art_099",
+      "ruleId": 0,
+      "topic": "Puppetry",
+      "questionEn": "Tholu Bommalata (colorful leather shadow puppetry) is traditional to which state?",
+      "questionHi": "थोलू बोम्मालता (रंगीन चमड़े की छाया पुतली कला) किस राज्य की परंपरा है?",
+      "optionsEn": [
+        "Odisha",
+        "Andhra Pradesh",
+        "Kerala",
+        "Assam"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "आंध्र प्रदेश",
+        "केरल",
+        "असम"
+      ],
+      "correctIndex": 1,
+      "trick": "Tholu Bommalata = Andhra Pradesh (Togalu Gombeyaata = Karnataka)!"
+    },
+    {
+      "id": "q_art_100",
+      "ruleId": 0,
+      "topic": "Cultural Institutions",
+      "questionEn": "Where is the headquarters of the Sangeet Natak Akademi, Lalit Kala Akademi, and Sahitya Akademi located?",
+      "questionHi": "संगीत नाटक अकादमी, ललित कला अकादमी और साहित्य अकादमी का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Kolkata",
+        "Chennai",
+        "New Delhi",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "कोलकाता",
+        "चेन्नई",
+        "नई दिल्ली",
+        "मुंबई"
+      ],
+      "correctIndex": 2,
+      "trick": "All three national academies are at Rabindra Bhavan, New Delhi (founded 1953–54)!"
+    }
+  ]
+}

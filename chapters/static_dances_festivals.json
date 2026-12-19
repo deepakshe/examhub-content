@@ -2,99 +2,540 @@
   "id": "static_dances_festivals",
   "section": "static_gk",
   "subject": "Static GK",
-  "title": "Classical & Folk Dances + Festivals",
-  "subtitle": "8 Classical Dances, State Folk Dances & Harvest Festivals",
+  "title": "Dances, Festivals, Fairs & Music (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Art & Culture Bank • Zero Repeat",
   "questions": [
     {
       "id": "sgk_df_001",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Sattriya is the classical dance form of which Indian state?",
-      "questionHi": "सत्त्रिया किस भारतीय राज्य का शास्त्रीय नृत्य है?",
+      "topic": "Classical Dances",
+      "questionEn": "How many classical dance forms are officially recognized by the Sangeet Natak Akademi?",
+      "questionHi": "संगीत नाटक अकादमी द्वारा आधिकारिक रूप से कितने शास्त्रीय नृत्यों को मान्यता प्राप्त है?",
+      "optionsEn": [
+        "6",
+        "8",
+        "9",
+        "10"
+      ],
+      "optionsHi": [
+        "6",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctIndex": 1,
+      "trick": "8 classical dances: Bharatanatyam, Kathak, Kathakali, Mohiniyattam, Kuchipudi, Odissi, Manipuri, Sattriya."
+    },
+    {
+      "id": "sgk_df_002",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "Bharatanatyam is the classical dance form of which Indian state?",
+      "questionHi": "भरतनाट्यम किस भारतीय राज्य का शास्त्रीय नृत्य है?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "केरल",
+        "तमिलनाडु",
+        "कर्नाटक",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu — sabse purana classical dance, Natyashastra (Bharata Muni) par aadharit."
+    },
+    {
+      "id": "sgk_df_003",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "Sattriya classical dance was introduced in the 15th century by Srimanta Sankardev in:",
+      "questionHi": "15वीं शताब्दी में श्रीमंत शंकरदेव द्वारा 'सत्त्रिया' शास्त्रीय नृत्य की शुरुआत कहाँ की गई थी?",
       "optionsEn": [
         "Manipur",
         "Assam",
         "Odisha",
-        "Kerala"
+        "West Bengal"
       ],
       "optionsHi": [
         "मणिपुर",
         "असम",
         "ओडिशा",
-        "केरल"
+        "पश्चिम बंगाल"
       ],
       "correctIndex": 1,
-      "trick": "Assam — Srimanta Sankardev ne 15th century mein shuru kiya (2000 mein classical status)."
+      "trick": "Assam — 2000 mein Sangeet Natak Akademi ne 8th classical dance ka darja diya."
     },
     {
-      "id": "sgk_df_002",
+      "id": "sgk_df_004",
       "ruleId": 0,
-      "topic": "Dance & Culture",
+      "topic": "Classical Dances",
       "questionEn": "Kuchipudi classical dance originated in which state?",
-      "questionHi": "कुचिपुड़ी शास्त्रीय नृत्य की उत्पत्ति किस राज्य में हुई?",
+      "questionHi": "कुचिपुड़ी शास्त्रीय नृत्य किस राज्य से संबंधित है?",
       "optionsEn": [
         "Tamil Nadu",
         "Andhra Pradesh",
-        "Karnataka",
-        "Kerala"
+        "Telangana",
+        "Karnataka"
       ],
       "optionsHi": [
         "तमिलनाडु",
         "आंध्र प्रदेश",
-        "कर्नाटक",
-        "केरल"
+        "तेलंगाना",
+        "कर्नाटक"
       ],
       "correctIndex": 1,
       "trick": "Desi Trick: Andhere mein Kaccha Pudi -> Andhra Pradesh = Kuchipudi."
     },
     {
-      "id": "sgk_df_003",
+      "id": "sgk_df_005",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Hornbill Festival ('Festival of Festivals') is celebrated every December in:",
-      "questionHi": "हॉर्नबिल महोत्सव ('त्योहारों का त्योहार') हर दिसंबर में कहाँ मनाया जाता है?",
-      "optionsEn": [
-        "Manipur",
-        "Nagaland",
-        "Mizoram",
-        "Tripura"
-      ],
-      "optionsHi": [
-        "मणिपुर",
-        "नागालैंड",
-        "मिज़ोरम",
-        "त्रिपुरा"
-      ],
-      "correctIndex": 1,
-      "trick": "Kisama Heritage Village, Nagaland (1–10 December)."
-    },
-    {
-      "id": "sgk_df_004",
-      "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Mohiniyattam and Kathakali are classical dances of:",
-      "questionHi": "मोहिनीअट्टम और कथकली किस राज्य के शास्त्रीय नृत्य हैं?",
+      "topic": "Classical Dances",
+      "questionEn": "Which Indian state is the ONLY state with TWO recognized classical dance forms?",
+      "questionHi": "भारत का एकमात्र राज्य कौन-सा है जिसके पास दो मान्यता प्राप्त शास्त्रीय नृत्य हैं?",
       "optionsEn": [
         "Tamil Nadu",
         "Kerala",
-        "Karnataka",
-        "Telangana"
+        "Andhra Pradesh",
+        "Assam"
       ],
       "optionsHi": [
         "तमिलनाडु",
         "केरल",
-        "कर्नाटक",
-        "तेलंगाना"
+        "आंध्र प्रदेश",
+        "असम"
       ],
       "correctIndex": 1,
-      "trick": "Kerala akela state hai jiske 2 classical dances hain: Kathakali & Mohiniyattam."
+      "trick": "Kerala — Kathakali aur Mohiniyattam dono Kerala ke hain."
     },
     {
-      "id": "sgk_df_005",
+      "id": "sgk_df_006",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Kalbeliya folk dance (UNESCO Intangible Heritage) belongs to:",
-      "questionHi": "कालबेलिया लोक नृत्य (यूनेस्को अमूर्त विरासत) किस राज्य से संबंधित है?",
+      "topic": "Classical Dances",
+      "questionEn": "Kathak is the primary classical dance form of:",
+      "questionHi": "कथक मुख्य रूप से किस क्षेत्र/राज्य का शास्त्रीय नृत्य है?",
+      "optionsEn": [
+        "North India / Uttar Pradesh",
+        "Kerala",
+        "Odisha",
+        "Assam"
+      ],
+      "optionsHi": [
+        "उत्तर भारत / उत्तर प्रदेश",
+        "केरल",
+        "ओडिशा",
+        "असम"
+      ],
+      "correctIndex": 0,
+      "trick": "Uttar Pradesh / North India — 3 major Gharanas: Lucknow, Jaipur, Banaras."
+    },
+    {
+      "id": "sgk_df_007",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "Odissi classical dance is associated with which state?",
+      "questionHi": "ओडिसी शास्त्रीय नृत्य किस राज्य से संबंधित है?",
+      "optionsEn": [
+        "West Bengal",
+        "Odisha",
+        "Jharkhand",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "ओडिशा",
+        "झारखंड",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha — Tribhanga posture Odissi ki khas pehchan hai."
+    },
+    {
+      "id": "sgk_df_008",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "Manipuri classical dance is deeply rooted in which religious theme?",
+      "questionHi": "मणिपुरी शास्त्रीय नृत्य मुख्य रूप से किस धार्मिक विषय पर आधारित है?",
+      "optionsEn": [
+        "Shaivism",
+        "Vaishnavism (Raas Leela)",
+        "Buddhism",
+        "Jainism"
+      ],
+      "optionsHi": [
+        "शैव धर्म",
+        "वैष्णव धर्म (रास लीला)",
+        "बौद्ध धर्म",
+        "जैन धर्म"
+      ],
+      "correctIndex": 1,
+      "trick": "Radha-Krishna Raas Leela — Jhaveri Sisters (Darshana, Nayana, Ranjana, Suverna) iske liye famous hain."
+    },
+    {
+      "id": "sgk_df_009",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Pandit Birju Maharaj (Padma Vibhushan) was a legendary maestro of which dance?",
+      "questionHi": "पंडित बिरजू महाराज (पद्म विभूषण) किस नृत्य के महान गुरु थे?",
+      "optionsEn": [
+        "Bharatanatyam",
+        "Kathak",
+        "Odissi",
+        "Kuchipudi"
+      ],
+      "optionsHi": [
+        "भरतनाट्यम",
+        "कथक",
+        "ओडिसी",
+        "कुचिपुड़ी"
+      ],
+      "correctIndex": 1,
+      "trick": "Kathak (Lucknow Gharana / Kalka-Bindadin Gharana)."
+    },
+    {
+      "id": "sgk_df_010",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Rukmini Devi Arundale, who founded Kalakshetra, revived which classical dance?",
+      "questionHi": "कलाक्षेत्र (Kalakshetra) की संस्थापक रुक्मिणी देवी अरुंडेल ने किस नृत्य को पुनर्जीवित किया?",
+      "optionsEn": [
+        "Kathakali",
+        "Bharatanatyam",
+        "Mohiniyattam",
+        "Odissi"
+      ],
+      "optionsHi": [
+        "कथकली",
+        "भरतनाट्यम",
+        "मोहिनीअट्टम",
+        "ओडिसी"
+      ],
+      "correctIndex": 1,
+      "trick": "Bharatanatyam — Rajya Sabha mein nominate hone wali pehli mahila bhi thin."
+    },
+    {
+      "id": "sgk_df_011",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Kelucharan Mohapatra is universally revered as the greatest guru of:",
+      "questionHi": "केलुचरण महापात्र को किस शास्त्रीय नृत्य के महानतम गुरु के रूप में जाना जाता है?",
+      "optionsEn": [
+        "Manipuri",
+        "Odissi",
+        "Kathak",
+        "Sattriya"
+      ],
+      "optionsHi": [
+        "मणिपुरी",
+        "ओडिसी",
+        "कथक",
+        "सत्त्रिया"
+      ],
+      "correctIndex": 1,
+      "trick": "Odissi — Odisha se Padma Vibhushan paane wale pehle vyakti."
+    },
+    {
+      "id": "sgk_df_012",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Sonal Mansingh (youngest Padma Bhushan & Padma Vibhushan recipient) is renowned for:",
+      "questionHi": "सोनल मानसिंह किन दो शास्त्रीय नृत्यों के लिए विश्व प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Bharatanatyam & Odissi",
+        "Kathak & Manipuri",
+        "Kathakali & Kuchipudi",
+        "Sattriya & Odissi"
+      ],
+      "optionsHi": [
+        "भरतनाट्यम और ओडिसी",
+        "कथक और मणिपुरी",
+        "कथकली और कुचिपुड़ी",
+        "सत्त्रिया और ओडिसी"
+      ],
+      "correctIndex": 0,
+      "trick": "Bharatanatyam aur Odissi dono ki legend."
+    },
+    {
+      "id": "sgk_df_013",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Yamini Krishnamurthy is celebrated for which two classical dances?",
+      "questionHi": "यामिनी कृष्णमूर्ति किन दो शास्त्रीय नृत्यों के लिए प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Bharatanatyam & Kuchipudi",
+        "Kathak & Odissi",
+        "Mohiniyattam & Kathakali",
+        "Manipuri & Sattriya"
+      ],
+      "optionsHi": [
+        "भरतनाट्यम और कुचिपुड़ी",
+        "कथक और ओडिसी",
+        "मोहिनीअट्टम और कथकली",
+        "मणिपुरी और सत्त्रिया"
+      ],
+      "correctIndex": 0,
+      "trick": "Bharatanatyam & Kuchipudi (Autobiography: 'A Passion for Dance')."
+    },
+    {
+      "id": "sgk_df_014",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Raja Reddy and Radha Reddy are iconic exponents of:",
+      "questionHi": "राजा रेड्डी और राधा रेड्डी किस शास्त्रीय नृत्य के प्रसिद्ध कलाकार हैं?",
+      "optionsEn": [
+        "Bharatanatyam",
+        "Kuchipudi",
+        "Odissi",
+        "Kathak"
+      ],
+      "optionsHi": [
+        "भरतनाट्यम",
+        "कुचिपुड़ी",
+        "ओडिसी",
+        "कथक"
+      ],
+      "correctIndex": 1,
+      "trick": "Kuchipudi (saath mein Vempati Chinna Satyam bhi Kuchipudi ke guru hain)."
+    },
+    {
+      "id": "sgk_df_015",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Mallika Sarabhai and Mrinalini Sarabhai are famous exponents of:",
+      "questionHi": "मल्लिका साराभाई और मृणालिनी साराभाई किस नृत्य से जुड़ी हैं?",
+      "optionsEn": [
+        "Bharatanatyam & Kuchipudi",
+        "Kathak & Sattriya",
+        "Manipuri & Odissi",
+        "Kathakali only"
+      ],
+      "optionsHi": [
+        "भरतनाट्यम और कुचिपुड़ी",
+        "कथक और सत्त्रिया",
+        "मणिपुरी और ओडिसी",
+        "केवल कथकली"
+      ],
+      "correctIndex": 0,
+      "trick": "Darpana Academy of Performing Arts (Ahmedabad)."
+    },
+    {
+      "id": "sgk_df_016",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Sitara Devi ('Kathak Queen') and Shovana Narayan belong to which dance form?",
+      "questionHi": "सितारा देवी ('कथक क्वीन') और शोवना नारायण किस नृत्य शैली से संबंधित हैं?",
+      "optionsEn": [
+        "Odissi",
+        "Kathak",
+        "Bharatanatyam",
+        "Mohiniyattam"
+      ],
+      "optionsHi": [
+        "ओडिसी",
+        "कथक",
+        "भरतनाट्यम",
+        "मोहिनीअट्टम"
+      ],
+      "correctIndex": 1,
+      "trick": "Kathak (Rabindranath Tagore ne Sitara Devi ko 'Nritya Samragini' kaha tha)."
+    },
+    {
+      "id": "sgk_df_017",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Sunanda Nair, Kalamandalam Kshemavathy, and Kanak Rele are famous for:",
+      "questionHi": "सुनंदा नायर, कलामंडलम क्षेमावती और कनक रेले किस नृत्य के लिए प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Kathakali",
+        "Mohiniyattam",
+        "Kuchipudi",
+        "Manipuri"
+      ],
+      "optionsHi": [
+        "कथकली",
+        "मोहिनीअट्टम",
+        "कुचिपुड़ी",
+        "मणिपुरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Mohiniyattam (Kerala — Lord Vishnu ke Mohini avatar par aadharit)."
+    },
+    {
+      "id": "sgk_df_018",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Kalamandalam Gopi and Guru Kunchu Kurup are legends of which dance?",
+      "questionHi": "कलामंडलम गोपी और गुरु कुंचू कुरुप किस नृत्य के दिग्गज हैं?",
+      "optionsEn": [
+        "Kathakali",
+        "Bharatanatyam",
+        "Odissi",
+        "Kathak"
+      ],
+      "optionsHi": [
+        "कथकली",
+        "भरतनाट्यम",
+        "ओडिसी",
+        "कथक"
+      ],
+      "correctIndex": 0,
+      "trick": "Kathakali (Kerala — heavy facial makeup aur colorful headgear)."
+    },
+    {
+      "id": "sgk_df_019",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Guru Bipin Singh is widely regarded as the 'Father of Modern ___ Dance':",
+      "questionHi": "गुरु बिपिन सिंह को किस आधुनिक शास्त्रीय नृत्य का जनक माना जाता है?",
+      "optionsEn": [
+        "Odissi",
+        "Manipuri",
+        "Sattriya",
+        "Kathak"
+      ],
+      "optionsHi": [
+        "ओडिसी",
+        "मणिपुरी",
+        "सत्त्रिया",
+        "कथक"
+      ],
+      "correctIndex": 1,
+      "trick": "Manipuri Dance."
+    },
+    {
+      "id": "sgk_df_020",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Padma Subrahmanyam and Alarmel Valli are renowned exponents of:",
+      "questionHi": "पद्मा सुब्रह्मण्यम और अलार्मेल वल्ली किस शास्त्रीय नृत्य की प्रसिद्ध नृत्यांगनाएँ हैं?",
+      "optionsEn": [
+        "Bharatanatyam",
+        "Kuchipudi",
+        "Mohiniyattam",
+        "Odissi"
+      ],
+      "optionsHi": [
+        "भरतनाट्यम",
+        "कुचिपुड़ी",
+        "मोहिनीअट्टम",
+        "ओडिसी"
+      ],
+      "correctIndex": 0,
+      "trick": "Bharatanatyam (Padma Subrahmanyam ko 2024 mein Padma Vibhushan mila)."
+    },
+    {
+      "id": "sgk_df_021",
+      "ruleId": 0,
+      "topic": "Exponents",
+      "questionEn": "Jatin Goswami and Ghanakanta Bora are Padma awardee gurus of:",
+      "questionHi": "जतिन गोस्वामी और घनकांत बोरा किस शास्त्रीय नृत्य के पद्म पुरस्कार विजेता गुरु हैं?",
+      "optionsEn": [
+        "Manipuri",
+        "Sattriya",
+        "Odissi",
+        "Kathak"
+      ],
+      "optionsHi": [
+        "मणिपुरी",
+        "सत्त्रिया",
+        "ओडिसी",
+        "कथक"
+      ],
+      "correctIndex": 1,
+      "trick": "Sattriya (Assam)."
+    },
+    {
+      "id": "sgk_df_022",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "The ancient treatise 'Natyashastra', the foundation of Indian classical dance, was written by:",
+      "questionHi": "भारतीय शास्त्रीय नृत्य का आधार ग्रंथ 'नाट्यशास्त्र' किसके द्वारा लिखा गया था?",
+      "optionsEn": [
+        "Patanjali",
+        "Bharata Muni",
+        "Kalidasa",
+        "Abhinavagupta"
+      ],
+      "optionsHi": [
+        "पतंजलि",
+        "भरत मुनि",
+        "कालिदास",
+        "अभिनवगुप्त"
+      ],
+      "correctIndex": 1,
+      "trick": "Bharata Muni (Nandikeshwara ne 'Abhinaya Darpana' likha tha)."
+    },
+    {
+      "id": "sgk_df_023",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "Which classical dance features 'Tarangam' (balancing on the rim of a brass plate)?",
+      "questionHi": "किस शास्त्रीय नृत्य में 'तरंगम' (पीतल की थाली के किनारे पर संतुलन बनाना) होता है?",
+      "optionsEn": [
+        "Bharatanatyam",
+        "Kuchipudi",
+        "Odissi",
+        "Mohiniyattam"
+      ],
+      "optionsHi": [
+        "भरतनाट्यम",
+        "कुचिपुड़ी",
+        "ओडिसी",
+        "मोहिनीअट्टम"
+      ],
+      "correctIndex": 1,
+      "trick": "Kuchipudi (Andhra Pradesh)."
+    },
+    {
+      "id": "sgk_df_024",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "The 'Tribhanga' (three-bend body posture) is the signature pose of:",
+      "questionHi": "'त्रिभंग' (शरीर के तीन मोड़ वाली मुद्रा) किस शास्त्रीय नृत्य की विशिष्ट पहचान है?",
+      "optionsEn": [
+        "Kathak",
+        "Odissi",
+        "Manipuri",
+        "Kathakali"
+      ],
+      "optionsHi": [
+        "कथक",
+        "ओडिसी",
+        "मणिपुरी",
+        "कथकली"
+      ],
+      "correctIndex": 1,
+      "trick": "Odissi (Konark aur Jagannath temple sculptures se inspired)."
+    },
+    {
+      "id": "sgk_df_025",
+      "ruleId": 0,
+      "topic": "Classical Dances",
+      "questionEn": "Which classical dance is traditionally performed ONLY by women (Lasya style)?",
+      "questionHi": "कौन-सा शास्त्रीय नृत्य पारंपरिक रूप से केवल महिलाओं (लास्य शैली) द्वारा किया जाता है?",
+      "optionsEn": [
+        "Kathakali",
+        "Mohiniyattam",
+        "Kathak",
+        "Sattriya"
+      ],
+      "optionsHi": [
+        "कथकली",
+        "मोहिनीअट्टम",
+        "कथक",
+        "सत्त्रिया"
+      ],
+      "correctIndex": 1,
+      "trick": "Mohiniyattam (white & gold Kasavu saree)."
+    },
+    {
+      "id": "sgk_df_026",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Ghoomar, Kalbeliya, and Bhavai are famous folk dances of:",
+      "questionHi": "घूमर, कालबेलिया और भवाई किस राज्य के प्रसिद्ध लोक नृत्य हैं?",
       "optionsEn": [
         "Gujarat",
         "Rajasthan",
@@ -108,112 +549,1561 @@
         "मध्य प्रदेश"
       ],
       "correctIndex": 1,
-      "trick": "Rajasthan — saath mein Ghoomar aur Bhavai bhi Rajasthan ke hain."
+      "trick": "Rajasthan (Kalbeliya 2010 mein UNESCO Intangible Cultural Heritage bana)."
     },
     {
-      "id": "sgk_df_006",
+      "id": "sgk_df_027",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Yakshagana is a famous traditional theatre/dance form of:",
-      "questionHi": "यक्षगान किस राज्य का प्रसिद्ध पारंपरिक लोक नृत्य-नाट्य है?",
+      "topic": "Folk Dances",
+      "questionEn": "Garba and Dandiya Raas are famous folk dances of:",
+      "questionHi": "गरबा और डांडिया रास किस राज्य के प्रसिद्ध लोक नृत्य हैं?",
       "optionsEn": [
-        "Kerala",
-        "Karnataka",
-        "Andhra Pradesh",
-        "Odisha"
+        "Maharashtra",
+        "Gujarat",
+        "Rajasthan",
+        "Goa"
       ],
       "optionsHi": [
-        "केरल",
-        "कर्नाटक",
-        "आंध्र प्रदेश",
-        "ओडिशा"
+        "महाराष्ट्र",
+        "गुजरात",
+        "राजस्थान",
+        "गोवा"
       ],
       "correctIndex": 1,
-      "trick": "Desi Trick: Kaan (Karnataka) mein Gaan (Yakshagana)!"
+      "trick": "Gujarat (Garba 2023 mein UNESCO Intangible Cultural Heritage bana!)."
     },
     {
-      "id": "sgk_df_007",
+      "id": "sgk_df_028",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Lavani and Tamasha are famous folk dance forms of:",
-      "questionHi": "लावणी और तमाशा किस राज्य के प्रसिद्ध लोक नृत्य हैं?",
+      "topic": "Folk Dances",
+      "questionEn": "Lavani, Tamasha, and Koli are famous folk dances of:",
+      "questionHi": "लावणी, तमाशा और कोली किस राज्य के प्रसिद्ध लोक नृत्य हैं?",
       "optionsEn": [
         "Gujarat",
         "Maharashtra",
         "Goa",
-        "Rajasthan"
+        "Karnataka"
       ],
       "optionsHi": [
         "गुजरात",
         "महाराष्ट्र",
         "गोवा",
+        "कर्नाटक"
+      ],
+      "correctIndex": 1,
+      "trick": "Maharashtra."
+    },
+    {
+      "id": "sgk_df_029",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Bhangra and Giddha are energetic folk dances of:",
+      "questionHi": "भांगड़ा और गिद्धा किस राज्य के ऊर्जावान लोक नृत्य हैं?",
+      "optionsEn": [
+        "Haryana",
+        "Punjab",
+        "Himachal Pradesh",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "हरियाणा",
+        "पंजाब",
+        "हिमाचल प्रदेश",
         "राजस्थान"
       ],
       "correctIndex": 1,
-      "trick": "Maharashtra = Lavani + Tamasha; Gujarat = Garba + Dandiya."
+      "trick": "Punjab (Bhangra = men; Giddha = women)."
     },
     {
-      "id": "sgk_df_008",
+      "id": "sgk_df_030",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Bihu is the famous harvest festival and folk dance of:",
-      "questionHi": "बिहू किस राज्य का प्रसिद्ध फसल उत्सव और लोक नृत्य है?",
+      "topic": "Folk Dances",
+      "questionEn": "Phag, Daph, Dhamal, and Loor are traditional folk dances of:",
+      "questionHi": "फाग, डफ, धमाल और लूर किस राज्य के पारंपरिक लोक नृत्य हैं?",
+      "optionsEn": [
+        "Punjab",
+        "Haryana",
+        "Rajasthan",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "पंजाब",
+        "हरियाणा",
+        "राजस्थान",
+        "उत्तर प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Haryana (Dhamal Mahabharata kal se juda hua hai)."
+    },
+    {
+      "id": "sgk_df_031",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Nati (Guinness World Record for largest folk dance) belongs to:",
+      "questionHi": "नाटी (सबसे बड़े लोक नृत्य का गिनीज़ रिकॉर्ड) किस राज्य से संबंधित है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "हिमाचल प्रदेश",
+        "जम्मू और कश्मीर",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Himachal Pradesh (Kullu Nati)."
+    },
+    {
+      "id": "sgk_df_032",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Rouf and Dumhal are famous folk dances of:",
+      "questionHi": "रऊफ़ और दुमहल किस क्षेत्र के प्रसिद्ध लोक नृत्य हैं?",
+      "optionsEn": [
+        "Ladakh",
+        "Jammu & Kashmir",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "लद्दाख",
+        "जम्मू और कश्मीर",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Jammu & Kashmir (Rouf harvest & Eid par mahilayein karti hain)."
+    },
+    {
+      "id": "sgk_df_033",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Chholiya (sword dance) and Garhwali are folk dances of:",
+      "questionHi": "छोलिया (तलवार नृत्य) और गढ़वाली किस राज्य के लोक नृत्य हैं?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Uttar Pradesh",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "उत्तर प्रदेश",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Uttarakhand (Kumaon region ka famous wedding sword dance)."
+    },
+    {
+      "id": "sgk_df_034",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Nautanki, Raslila, Kajri, and Charkula belong to which state?",
+      "questionHi": "नौटंकी, रासलीला, कजरी और चरकुला किस राज्य के लोक नृत्य हैं?",
+      "optionsEn": [
+        "Bihar",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "बिहार",
+        "उत्तर प्रदेश",
+        "मध्य प्रदेश",
+        "राजस्थान"
+      ],
+      "correctIndex": 1,
+      "trick": "Uttar Pradesh (Charkula Braj region mein sar par 108 diye rakh kar kiya jata hai)."
+    },
+    {
+      "id": "sgk_df_035",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Jat-Jatin, Bidesia, and Jhijhiya are famous folk dances of:",
+      "questionHi": "जट-जटिन, बिदेसिया और झिझिया किस राज्य के प्रसिद्ध लोक नृत्य हैं?",
+      "optionsEn": [
+        "Jharkhand",
+        "Bihar",
+        "Uttar Pradesh",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "झारखंड",
+        "बिहार",
+        "उत्तर प्रदेश",
+        "पश्चिम बंगाल"
+      ],
+      "correctIndex": 1,
+      "trick": "Bihar."
+    },
+    {
+      "id": "sgk_df_036",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Chhau (UNESCO Intangible Heritage) is a semi-classical martial dance of Jharkhand, West Bengal and:",
+      "questionHi": "छऊ (यूनेस्को अमूर्त विरासत) झारखंड, पश्चिम बंगाल और किस राज्य का नृत्य है?",
+      "optionsEn": [
+        "Bihar",
+        "Odisha",
+        "Assam",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "बिहार",
+        "ओडिशा",
+        "असम",
+        "छत्तीसगढ़"
+      ],
+      "correctIndex": 1,
+      "trick": "3 styles: Seraikela (Jharkhand), Purulia (WB), Mayurbhanj (Odisha — bina mask ke!)."
+    },
+    {
+      "id": "sgk_df_037",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Paika, Gotipua, and Dalkhai are traditional folk dances of:",
+      "questionHi": "पाइका, गोटीपुआ और दलखाई किस राज्य के पारंपरिक लोक नृत्य हैं?",
       "optionsEn": [
         "West Bengal",
-        "Assam",
-        "Bihar",
-        "Odisha"
+        "Odisha",
+        "Chhattisgarh",
+        "Jharkhand"
       ],
       "optionsHi": [
         "पश्चिम बंगाल",
-        "असम",
-        "बिहार",
+        "ओडिशा",
+        "छत्तीसगढ़",
+        "झारखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha (Gotipua Odissi ka precursor maana jata hai)."
+    },
+    {
+      "id": "sgk_df_038",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Pandavani (famous exponent: Teejan Bai) and Panthi are folk arts of:",
+      "questionHi": "पंडवानी (प्रसिद्ध कलाकार: तीजन बाई) और पंथी किस राज्य की लोक कलाएँ हैं?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Jharkhand",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "छत्तीसगढ़",
+        "झारखंड",
         "ओडिशा"
       ],
       "correctIndex": 1,
-      "trick": "Assam — 3 Bihus: Bohag (Rongali), Kongali (Kati), Bhogali (Magh)."
+      "trick": "Chhattisgarh — Teejan Bai ko Padma Shri, Bhushan, Vibhushan teeno mile hain."
     },
     {
-      "id": "sgk_df_009",
+      "id": "sgk_df_039",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Losar festival is predominantly celebrated in:",
-      "questionHi": "लोसार महोत्सव मुख्य रूप से कहाँ मनाया जाता है?",
+      "topic": "Folk Dances",
+      "questionEn": "Matki, Jawara, and Grida are traditional folk dances of:",
+      "questionHi": "मटकी, जवारा और ग्रीडा किस राज्य के पारंपरिक लोक नृत्य हैं?",
       "optionsEn": [
-        "Ladakh & Arunachal Pradesh",
-        "Kerala",
+        "Rajasthan",
+        "Madhya Pradesh",
         "Gujarat",
-        "Tamil Nadu"
+        "Chhattisgarh"
       ],
       "optionsHi": [
-        "लद्दाख और अरुणाचल प्रदेश",
-        "केरल",
+        "राजस्थान",
+        "मध्य प्रदेश",
         "गुजरात",
-        "तमिलनाडु"
+        "छत्तीसगढ़"
       ],
-      "correctIndex": 0,
-      "trick": "Losar = Tibetan New Year (Ladakh, Sikkim, Arunachal Pradesh)."
+      "correctIndex": 1,
+      "trick": "Madhya Pradesh (Matki = Malwa region; Jawara = Bundelkhand)."
     },
     {
-      "id": "sgk_df_010",
+      "id": "sgk_df_040",
       "ruleId": 0,
-      "topic": "Dance & Culture",
-      "questionEn": "Pongal is a four-day harvest festival celebrated in:",
-      "questionHi": "पोंगल चार दिवसीय फसल उत्सव किस राज्य में मनाया जाता है?",
+      "topic": "Folk Dances",
+      "questionEn": "Bihu, Bagurumba (Bodo tribe), and Bhortal are folk dances of:",
+      "questionHi": "बिहू, बागुरुम्बा (बोडो जनजाति) और भोरताल किस राज्य के लोक नृत्य हैं?",
+      "optionsEn": [
+        "Manipur",
+        "Assam",
+        "Tripura",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "असम",
+        "त्रिपुरा",
+        "अरुणाचल प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Assam (Bagurumba ko 'Butterfly Dance' bhi kehte hain)."
+    },
+    {
+      "id": "sgk_df_041",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Cheraw (famous Bamboo Dance) is the signature folk dance of:",
+      "questionHi": "चेराव (प्रसिद्ध बाँस नृत्य / Bamboo Dance) किस राज्य का विशिष्ट लोक नृत्य है?",
+      "optionsEn": [
+        "Nagaland",
+        "Mizoram",
+        "Manipur",
+        "Meghalaya"
+      ],
+      "optionsHi": [
+        "नागालैंड",
+        "मिज़ोरम",
+        "मणिपुर",
+        "मेघालय"
+      ],
+      "correctIndex": 1,
+      "trick": "Mizoram — 4 log baans ke dande bajate hain aur dancers beech mein koodte hain."
+    },
+    {
+      "id": "sgk_df_042",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Nongkrem and Laho are traditional folk dances of:",
+      "questionHi": "नोंगक्रेम और लाहो किस राज्य के पारंपरिक लोक नृत्य हैं?",
+      "optionsEn": [
+        "Meghalaya",
+        "Nagaland",
+        "Tripura",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "मेघालय",
+        "नागालैंड",
+        "त्रिपुरा",
+        "सिक्किम"
+      ],
+      "correctIndex": 0,
+      "trick": "Meghalaya (Nongkrem = Khasi tribe; Laho = Jaintia tribe)."
+    },
+    {
+      "id": "sgk_df_043",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Hojagiri (balancing on an earthen pitcher) is a famous folk dance of:",
+      "questionHi": "होजागिरी (मिट्टी के घड़े पर संतुलन बनाना) किस राज्य का प्रसिद्ध लोक नृत्य है?",
+      "optionsEn": [
+        "Assam",
+        "Tripura",
+        "Mizoram",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "असम",
+        "त्रिपुरा",
+        "मिज़ोरम",
+        "मणिपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Tripura (Reang / Bru tribe dwara kiya jata hai)."
+    },
+    {
+      "id": "sgk_df_044",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Thang-Ta (martial art dance) and Pung Cholom belong to:",
+      "questionHi": "थांग-टा (मार्शल आर्ट नृत्य) और पुंग चोलोम किस राज्य से संबंधित हैं?",
+      "optionsEn": [
+        "Nagaland",
+        "Manipur",
+        "Mizoram",
+        "Assam"
+      ],
+      "optionsHi": [
+        "नागालैंड",
+        "मणिपुर",
+        "मिज़ोरम",
+        "असम"
+      ],
+      "correctIndex": 1,
+      "trick": "Manipur (Thang = sword, Ta = spear)."
+    },
+    {
+      "id": "sgk_df_045",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Wancho, Ponung, and Bardo Chham are folk dances of:",
+      "questionHi": "वांचो, पोनुंग और बारडो छम किस राज्य के लोक नृत्य हैं?",
+      "optionsEn": [
+        "Sikkim",
+        "Arunachal Pradesh",
+        "Nagaland",
+        "Assam"
+      ],
+      "optionsHi": [
+        "सिक्किम",
+        "अरुणाचल प्रदेश",
+        "नागालैंड",
+        "असम"
+      ],
+      "correctIndex": 1,
+      "trick": "Arunachal Pradesh."
+    },
+    {
+      "id": "sgk_df_046",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Singhi Chham (Snow Lion dance) and Maruni belong to:",
+      "questionHi": "सिंघी छम (स्नो लायन नृत्य) और मारुनी किस राज्य से संबंधित हैं?",
+      "optionsEn": [
+        "Ladakh",
+        "Sikkim",
+        "Himachal Pradesh",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "लद्दाख",
+        "सिक्किम",
+        "हिमाचल प्रदेश",
+        "अरुणाचल प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Sikkim."
+    },
+    {
+      "id": "sgk_df_047",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Yakshagana and Dollu Kunitha (drum dance) are folk forms of:",
+      "questionHi": "यक्षगान और डोलू कुनीथा किस राज्य के प्रसिद्ध लोक नृत्य हैं?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Karnataka (Trick: Kaan mein Gaan = Yakshagana)."
+    },
+    {
+      "id": "sgk_df_048",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Theyyam, Thiruvathirakali, and Koodiyattam belong to:",
+      "questionHi": "थेय्यम, तिरुवातिरकली और कुडियाट्टम किस राज्य से संबंधित हैं?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Goa"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "कर्नाटक",
+        "गोवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Kerala (Koodiyattam UNESCO recognized Sanskrit theatre hai)."
+    },
+    {
+      "id": "sgk_df_049",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Karakattam, Kavadi Attam, and Kummi are folk dances of:",
+      "questionHi": "करकट्टम, कावड़ी अट्टम और कुम्मी किस राज्य के लोक नृत्य हैं?",
       "optionsEn": [
         "Kerala",
         "Tamil Nadu",
-        "Karnataka",
-        "Odisha"
+        "Andhra Pradesh",
+        "Karnataka"
       ],
       "optionsHi": [
         "केरल",
         "तमिलनाडु",
+        "आंध्र प्रदेश",
+        "कर्नाटक"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu."
+    },
+    {
+      "id": "sgk_df_050",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Dhimsa, Lambadi, and Kolattam are folk dances of:",
+      "questionHi": "धिमसा, लाम्बाडी और कोलाट्टम किस राज्य के लोक नृत्य हैं?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Odisha",
+        "Kerala",
+        "Goa"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "ओडिशा",
+        "केरल",
+        "गोवा"
+      ],
+      "correctIndex": 0,
+      "trick": "Andhra Pradesh (Dhimsa Araku Valley ki tribal dance hai)."
+    },
+    {
+      "id": "sgk_df_051",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Perini Shivatandavam and Bathukamma dance belong to:",
+      "questionHi": "पेरिनी शिवतांडवम और बतुकम्मा नृत्य किस राज्य से संबंधित हैं?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "तेलंगाना",
+        "तमिलनाडु",
+        "कर्नाटक"
+      ],
+      "correctIndex": 1,
+      "trick": "Telangana (Perini Kakatiya warriors ka dance tha)."
+    },
+    {
+      "id": "sgk_df_052",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Fugdi, Dekhni, and Shigmo dances belong to which state?",
+      "questionHi": "फुगड़ी, देखनी और शिगमो लोक नृत्य किस राज्य से संबंधित हैं?",
+      "optionsEn": [
+        "Maharashtra",
+        "Goa",
+        "Karnataka",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "गोवा",
         "कर्नाटक",
+        "गुजरात"
+      ],
+      "correctIndex": 1,
+      "trick": "Goa (Shigmo = Goa ka spring/Holi festival)."
+    },
+    {
+      "id": "sgk_df_053",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Karma, Sarhul, and Jhumair are major tribal folk dances of:",
+      "questionHi": "करमा, सरहुल और झूमर किस राज्य के प्रमुख आदिवासी लोक नृत्य हैं?",
+      "optionsEn": [
+        "Jharkhand",
+        "Rajasthan",
+        "Punjab",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "झारखंड",
+        "राजस्थान",
+        "पंजाब",
+        "केरल"
+      ],
+      "correctIndex": 0,
+      "trick": "Jharkhand (Sarhul = New Year spring festival of Jharkhand tribes)."
+    },
+    {
+      "id": "sgk_df_054",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Baul, Gambhira, and Brita are folk arts of which state?",
+      "questionHi": "बाउल, गंभीरा और बृता किस राज्य की लोक कलाएँ हैं?",
+      "optionsEn": [
+        "Assam",
+        "West Bengal",
+        "Odisha",
+        "Bihar"
+      ],
+      "optionsHi": [
+        "असम",
+        "पश्चिम बंगाल",
+        "ओडिशा",
+        "बिहार"
+      ],
+      "correctIndex": 1,
+      "trick": "West Bengal (Baul mystic singers UNESCO recognized hain)."
+    },
+    {
+      "id": "sgk_df_055",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Lava dance is the most popular traditional folk dance of:",
+      "questionHi": "लावा नृत्य किस केंद्रशासित प्रदेश का सबसे लोकप्रिय लोक नृत्य है?",
+      "optionsEn": [
+        "Andaman & Nicobar",
+        "Lakshadweep",
+        "Puducherry",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "अंडमान और निकोबार",
+        "लक्षद्वीप",
+        "पुडुचेरी",
+        "लद्दाख"
+      ],
+      "correctIndex": 1,
+      "trick": "Minicoy Island, Lakshadweep."
+    },
+    {
+      "id": "sgk_df_056",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Jabro and Shondol ('Royal Dance of Ladakh') belong to:",
+      "questionHi": "जबरो और शोंडोल ('लद्दाख का शाही नृत्य') कहाँ से संबंधित हैं?",
+      "optionsEn": [
+        "Sikkim",
+        "Ladakh",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "सिक्किम",
+        "लद्दाख",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Ladakh (Shondol ne Guinness World Record banaya tha)."
+    },
+    {
+      "id": "sgk_df_057",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Garadi is the traditional folk dance of which Union Territory?",
+      "questionHi": "गराड़ी किस केंद्रशासित प्रदेश का पारंपरिक लोक नृत्य है?",
+      "optionsEn": [
+        "Lakshadweep",
+        "Puducherry",
+        "Chandigarh",
+        "Daman & Diu"
+      ],
+      "optionsHi": [
+        "लक्षद्वीप",
+        "पुडुचेरी",
+        "चंडीगढ़",
+        "दमन और दीव"
+      ],
+      "correctIndex": 1,
+      "trick": "Puducherry (Ramayana mein Vanara sena ki victory se juda hai)."
+    },
+    {
+      "id": "sgk_df_058",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Chang Lo (Sua Lua) and Zeliang are folk dances of:",
+      "questionHi": "चांग लो और ज़ेलियांग किस राज्य के लोक नृत्य हैं?",
+      "optionsEn": [
+        "Manipur",
+        "Nagaland",
+        "Mizoram",
+        "Meghalaya"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "नागालैंड",
+        "मिज़ोरम",
+        "मेघालय"
+      ],
+      "correctIndex": 1,
+      "trick": "Nagaland."
+    },
+    {
+      "id": "sgk_df_059",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Tera Tali (performed sitting with 13 manjeeras tied to the body) belongs to:",
+      "questionHi": "तेरहताली (शरीर पर 13 मंजीरे बांधकर बैठकर किया जाने वाला नृत्य) किस राज्य का है?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Haryana",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "हरियाणा",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajasthan (Kamada tribe Baba Ramdev ji ke samman mein karti hai)."
+    },
+    {
+      "id": "sgk_df_060",
+      "ruleId": 0,
+      "topic": "Folk Dances",
+      "questionEn": "Gatka (martial art) is traditionally associated with which state?",
+      "questionHi": "गतका (मार्शल आर्ट) पारंपरिक रूप से किस राज्य से जुड़ा है?",
+      "optionsEn": [
+        "Haryana",
+        "Punjab",
+        "Maharashtra",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "हरियाणा",
+        "पंजाब",
+        "महाराष्ट्र",
+        "केरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Punjab (Kalaripayattu = Kerala; Silambam = Tamil Nadu; Mallakhamb = MP/MH)."
+    },
+    {
+      "id": "sgk_df_061",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Hornbill Festival ('Festival of Festivals', 1–10 Dec) is celebrated in:",
+      "questionHi": "हॉर्नबिल महोत्सव (1–10 दिसंबर) किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Manipur",
+        "Nagaland",
+        "Mizoram",
+        "Assam"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "नागालैंड",
+        "मिज़ोरम",
+        "असम"
+      ],
+      "correctIndex": 1,
+      "trick": "Kisama Heritage Village, Nagaland (Statehood Day 1 Dec ko start hota hai)."
+    },
+    {
+      "id": "sgk_df_062",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Sangai Festival (named after the state animal Sangai deer) is celebrated in:",
+      "questionHi": "संगाई महोत्सव किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Nagaland",
+        "Manipur",
+        "Mizoram",
+        "Assam"
+      ],
+      "optionsHi": [
+        "नागालैंड",
+        "मणिपुर",
+        "मिज़ोरम",
+        "असम"
+      ],
+      "correctIndex": 1,
+      "trick": "Manipur (November mein)."
+    },
+    {
+      "id": "sgk_df_063",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Chapchar Kut (spring festival after Jhum clearing) is the biggest festival of:",
+      "questionHi": "चापचार कुट किस राज्य का सबसे बड़ा त्योहार है?",
+      "optionsEn": [
+        "Meghalaya",
+        "Mizoram",
+        "Tripura",
+        "Nagaland"
+      ],
+      "optionsHi": [
+        "मेघालय",
+        "मिज़ोरम",
+        "त्रिपुरा",
+        "नागालैंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Mizoram (saath mein Mim Kut aur Pawl Kut bhi Mizoram ke hain)."
+    },
+    {
+      "id": "sgk_df_064",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Wangala Festival ('100 Drums Festival') is celebrated by the Garo tribe in:",
+      "questionHi": "वांगला महोत्सव ('100 ढोल का त्योहार') गारो जनजाति द्वारा कहाँ मनाया जाता है?",
+      "optionsEn": [
+        "Assam",
+        "Meghalaya",
+        "Tripura",
+        "Nagaland"
+      ],
+      "optionsHi": [
+        "असम",
+        "मेघालय",
+        "त्रिपुरा",
+        "नागालैंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Meghalaya (Sun God Saljong ko samarpit)."
+    },
+    {
+      "id": "sgk_df_065",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Ambubachi Mela ('Mahakumbh of the East') is held annually at Kamakhya Temple in:",
+      "questionHi": "अंबुबाची मेला ('पूर्व का महाकुंभ') प्रतिवर्ष कामाख्या मंदिर में कहाँ लगता है?",
+      "optionsEn": [
+        "West Bengal",
+        "Assam (Guwahati)",
+        "Odisha",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "असम (गुवाहाटी)",
+        "ओडिशा",
+        "त्रिपुरा"
+      ],
+      "correctIndex": 1,
+      "trick": "Guwahati, Assam (Nilachal Hills par Kamakhya Temple)."
+    },
+    {
+      "id": "sgk_df_066",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Losar (Tibetan New Year) and Hemis Festival are major festivals of:",
+      "questionHi": "लोसार और हेमिस महोत्सव मुख्य रूप से कहाँ मनाए जाते हैं?",
+      "optionsEn": [
+        "Ladakh",
+        "Goa",
+        "Kerala",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "लद्दाख",
+        "गोवा",
+        "केरल",
+        "गुजरात"
+      ],
+      "correctIndex": 0,
+      "trick": "Ladakh (Hemis Festival Guru Padmasambhava ki jayanti par hota hai)."
+    },
+    {
+      "id": "sgk_df_067",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Losoong (Sikkimese New Year) and Saga Dawa are celebrated in:",
+      "questionHi": "लोसूंग (सिक्किमी नव वर्ष) और सागा दावा कहाँ मनाए जाते हैं?",
+      "optionsEn": [
+        "Arunachal Pradesh",
+        "Sikkim",
+        "Ladakh",
+        "Himachal Pradesh"
+      ],
+      "optionsHi": [
+        "अरुणाचल प्रदेश",
+        "सिक्किम",
+        "लद्दाख",
+        "हिमाचल प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Sikkim (Confuse mat hona: Losar = Ladakh; Losoong = Sikkim!)."
+    },
+    {
+      "id": "sgk_df_068",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Onam (10-day harvest festival featuring Vallam Kali boat race) is celebrated in:",
+      "questionHi": "ओणम (वल्लम कली नौका दौड़ वाला 10-दिवसीय फसल उत्सव) कहाँ मनाया जाता है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "कर्नाटक",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Kerala (King Mahabali ke swagat mein; Nehru Trophy Boat Race = Punnamada Lake)."
+    },
+    {
+      "id": "sgk_df_069",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Pongal (4-day harvest festival featuring Jallikattu) is celebrated in:",
+      "questionHi": "पोंगल (जल्लीकट्टू वाला 4-दिवसीय फसल उत्सव) किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "केरल",
+        "तमिलनाडु",
+        "आंध्र प्रदेश",
+        "कर्नाटक"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu (Bhogi, Thai Pongal, Mattu Pongal, Kaanum Pongal)."
+    },
+    {
+      "id": "sgk_df_070",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Bonalu and Bathukamma (floral festival) are official state festivals of:",
+      "questionHi": "बोनालू और बतुकम्मा (फूलों का त्योहार) किस राज्य के आधिकारिक राज्य उत्सव हैं?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "तेलंगाना",
+        "कर्नाटक",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 1,
+      "trick": "Telangana."
+    },
+    {
+      "id": "sgk_df_071",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Ugadi is celebrated as the New Year festival in Andhra Pradesh, Telangana and:",
+      "questionHi": "उगादी नववर्ष उत्सव आंध्र प्रदेश, तेलंगाना और किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "तमिलनाडु",
         "ओडिशा"
       ],
       "correctIndex": 1,
-      "trick": "Tamil Nadu = Pongal (Jan); Kerala = Onam (Aug-Sep)."
+      "trick": "Karnataka (Maharashtra = Gudi Padwa; Kerala = Vishu; Tamil Nadu = Puthandu)."
+    },
+    {
+      "id": "sgk_df_072",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Nuakhai and Raja Parba (3-day festival celebrating womanhood & earth) belong to:",
+      "questionHi": "नुआखाई और राजा पर्व किस राज्य के प्रमुख त्योहार हैं?",
+      "optionsEn": [
+        "West Bengal",
+        "Odisha",
+        "Jharkhand",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "ओडिशा",
+        "झारखंड",
+        "छत्तीसगढ़"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha (saath mein Puri Rath Yatra aur Dhanu Jatra bhi Odisha ke hain)."
+    },
+    {
+      "id": "sgk_df_073",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Chhath Puja (dedicated to Sun God Surya & Chhathi Maiya) is the premier festival of:",
+      "questionHi": "छठ पूजा (सूर्य देव को समर्पित) किस राज्य का प्रमुख महापर्व है?",
+      "optionsEn": [
+        "Bihar",
+        "Gujarat",
+        "Kerala",
+        "Assam"
+      ],
+      "optionsHi": [
+        "बिहार",
+        "गुजरात",
+        "केरल",
+        "असम"
+      ],
+      "correctIndex": 0,
+      "trick": "Bihar (Jharkhand aur Purvanchal UP mein bhi dhoom-dham se manaya jata hai)."
+    },
+    {
+      "id": "sgk_df_074",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Surajkund International Crafts Mela is held every February in:",
+      "questionHi": "सूरजकुंड अंतर्राष्ट्रीय शिल्प मेला हर फ़रवरी में कहाँ आयोजित होता है?",
+      "optionsEn": [
+        "Gurugram, Haryana",
+        "Faridabad, Haryana",
+        "Jaipur, Rajasthan",
+        "Noida, UP"
+      ],
+      "optionsHi": [
+        "गुरुग्राम, हरियाणा",
+        "फरीदाबाद, हरियाणा",
+        "जयपुर, राजस्थान",
+        "नोएडा, यूपी"
+      ],
+      "correctIndex": 1,
+      "trick": "Faridabad, Haryana (duniya ka sabse bada crafts fair)."
+    },
+    {
+      "id": "sgk_df_075",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Pushkar Camel Fair (Kartik Purnima) is held in which district of Rajasthan?",
+      "questionHi": "पुष्कर ऊँट मेला (कार्तिक पूर्णिमा) राजस्थान के किस ज़िले में लगता है?",
+      "optionsEn": [
+        "Jaipur",
+        "Ajmer",
+        "Jaisalmer",
+        "Bikaner"
+      ],
+      "optionsHi": [
+        "जयपुर",
+        "अजमेर",
+        "जैसलमेर",
+        "बीकानेर"
+      ],
+      "correctIndex": 1,
+      "trick": "Ajmer, Rajasthan (Brahma ji ka world-famous mandir bhi Pushkar mein hai)."
+    },
+    {
+      "id": "sgk_df_076",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Sonepur Cattle Fair (Asia's largest cattle fair) is held in which state?",
+      "questionHi": "सोनपुर पशु मेला (एशिया का सबसे बड़ा पशु मेला) किस राज्य में लगता है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Rajasthan",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "उत्तर प्रदेश",
+        "बिहार",
+        "राजस्थान",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Saran/Vaishali border, Bihar (Ganga aur Gandak ke sangam par)."
+    },
+    {
+      "id": "sgk_df_077",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Kumbh Mela is rotated among four cities: Prayagraj, Haridwar, Ujjain and:",
+      "questionHi": "कुंभ मेला चार शहरों में लगता है: प्रयागराज, हरिद्वार, उज्जैन और:",
+      "optionsEn": [
+        "Varanasi",
+        "Nashik",
+        "Ayodhya",
+        "Mathura"
+      ],
+      "optionsHi": [
+        "वाराणसी",
+        "नासिक",
+        "अयोध्या",
+        "मथुरा"
+      ],
+      "correctIndex": 1,
+      "trick": "Nashik (Godavari); Prayagraj (Sangam); Haridwar (Ganga); Ujjain (Shipra)."
+    },
+    {
+      "id": "sgk_df_078",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Medaram Jatara (Sammakka Saralamma Jatara — Asia's largest tribal fair) is in:",
+      "questionHi": "मेदारम जतारा (एशिया का सबसे बड़ा आदिवासी मेला) किस राज्य में होता है?",
+      "optionsEn": [
+        "Odisha",
+        "Telangana",
+        "Chhattisgarh",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "तेलंगाना",
+        "छत्तीसगढ़",
+        "झारखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Mulugu district, Telangana (Koya tribe, har 2 saal mein hota hai)."
+    },
+    {
+      "id": "sgk_df_079",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Kharchi Puja (worship of 14 deities) is a major festival of:",
+      "questionHi": "खारची पूजा (14 देवताओं की पूजा) किस राज्य का प्रमुख त्योहार है?",
+      "optionsEn": [
+        "Assam",
+        "Tripura",
+        "Meghalaya",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "असम",
+        "त्रिपुरा",
+        "मेघालय",
+        "मणिपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Agartala, Tripura."
+    },
+    {
+      "id": "sgk_df_080",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Solung and Ziro Music Festival are celebrated in:",
+      "questionHi": "सोलुंग और ज़ीरो म्यूज़िक फेस्टिवल किस राज्य में मनाए जाते हैं?",
+      "optionsEn": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Nagaland",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "असम",
+        "अरुणाचल प्रदेश",
+        "नागालैंड",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Arunachal Pradesh (Solung = Adi tribe; Ziro = Apatani tribe)."
+    },
+    {
+      "id": "sgk_df_081",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Rann Utsav (White Desert cultural festival) is celebrated in:",
+      "questionHi": "रण उत्सव (सफ़ेद रेगिस्तान सांस्कृतिक महोत्सव) कहाँ मनाया जाता है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Gujarat (Kutch)",
+        "Ladakh",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "गुजरात (कच्छ)",
+        "लद्दाख",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Kutch, Gujarat."
+    },
+    {
+      "id": "sgk_df_082",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Bastar Dussehra (world's longest 75-day Dussehra festival) is celebrated in:",
+      "questionHi": "बस्तर दशहरा (विश्व का सबसे लंबा 75-दिवसीय दशहरा) कहाँ मनाया जाता है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Odisha",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "छत्तीसगढ़",
+        "ओडिशा",
+        "झारखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Jagdalpur (Bastar), Chhattisgarh (Devi Danteshwari ko samarpit)."
+    },
+    {
+      "id": "sgk_df_083",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Hareli festival is celebrated in Chhattisgarh, while 'Harela' festival is celebrated in:",
+      "questionHi": "हरेली त्योहार छत्तीसगढ़ में मनाया जाता है, जबकि 'हरेला' त्योहार किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Bihar",
+        "Assam"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "बिहार",
+        "असम"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Hareli (ई = Chhattisgarh); Harela (आ = Uttarakhand)!"
+    },
+    {
+      "id": "sgk_df_084",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Gangaur and Teej are major festivals of which state?",
+      "questionHi": "गणगौर और तीज किस राज्य के प्रमुख त्योहार हैं?",
+      "optionsEn": [
+        "Rajasthan",
+        "Kerala",
+        "Assam",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "केरल",
+        "असम",
+        "ओडिशा"
+      ],
+      "correctIndex": 0,
+      "trick": "Rajasthan (Lord Shiva & Goddess Parvati ko samarpit)."
+    },
+    {
+      "id": "sgk_df_085",
+      "ruleId": 0,
+      "topic": "Festivals",
+      "questionEn": "Kambala (traditional buffalo race in slushy paddy fields) belongs to:",
+      "questionHi": "कंबाला (पारंपरिक भैंस दौड़) किस राज्य से संबंधित है?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Coastal Karnataka (Tulu Nadu region)."
+    },
+    {
+      "id": "sgk_df_086",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Ustad Bismillah Khan (Bharat Ratna 2001) was the greatest maestro of:",
+      "questionHi": "उस्ताद बिस्मिल्लाह खान (भारत रत्न 2001) किस वाद्य यंत्र के महान वादक थे?",
+      "optionsEn": [
+        "Tabla",
+        "Shehnai",
+        "Sarod",
+        "Sitar"
+      ],
+      "optionsHi": [
+        "तबला",
+        "शहनाई",
+        "सरोद",
+        "सितार"
+      ],
+      "correctIndex": 1,
+      "trick": "Shehnai — 15 August 1947 ko Lal Qila par Shehnai bajayi thi."
+    },
+    {
+      "id": "sgk_df_087",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Pandit Ravi Shankar (Bharat Ratna 1999) was globally famous for playing:",
+      "questionHi": "पंडित रविशंकर (भारत रत्न 1999) किस वाद्य यंत्र के लिए विश्व प्रसिद्ध थे?",
+      "optionsEn": [
+        "Sarod",
+        "Sitar",
+        "Santoor",
+        "Flute"
+      ],
+      "optionsHi": [
+        "सरोद",
+        "सितार",
+        "संतूर",
+        "बांसुरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Sitar (5 Grammy Awards jeete; autobiography: 'My Life, My Music')."
+    },
+    {
+      "id": "sgk_df_088",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Ustad Zakir Hussain and Ustad Allah Rakha are world-famous maestros of:",
+      "questionHi": "उस्ताद ज़ाकिर हुसैन और उस्ताद अल्ला रक्खा किस वाद्य यंत्र के विश्व प्रसिद्ध वादक हैं?",
+      "optionsEn": [
+        "Tabla",
+        "Mridangam",
+        "Ghatam",
+        "Pakhawaj"
+      ],
+      "optionsHi": [
+        "तबला",
+        "मृदंगम",
+        "घटम",
+        "पखावज"
+      ],
+      "correctIndex": 0,
+      "trick": "Tabla (Punjab Gharana; Zakir Hussain ko Padma Vibhushan 2023 & multiple Grammys mile)."
+    },
+    {
+      "id": "sgk_df_089",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Pandit Shivkumar Sharma and Bhajan Sopori were legendary maestros of:",
+      "questionHi": "पंडित शिवकुमार शर्मा और भजन सोपोरी किस वाद्य यंत्र के महान वादक थे?",
+      "optionsEn": [
+        "Sitar",
+        "Santoor",
+        "Sarangi",
+        "Veena"
+      ],
+      "optionsHi": [
+        "सितार",
+        "संतूर",
+        "सारंगी",
+        "वीणा"
+      ],
+      "correctIndex": 1,
+      "trick": "Santoor (Jammu & Kashmir ka 100-string instrument)."
+    },
+    {
+      "id": "sgk_df_090",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Pandit Hariprasad Chaurasia and Pannalal Ghosh are legendary exponents of:",
+      "questionHi": "पंडित हरिप्रसाद चौरसिया और पन्नालाल घोष किस वाद्य यंत्र के महान कलाकार हैं?",
+      "optionsEn": [
+        "Shehnai",
+        "Flute (Bansuri)",
+        "Sitar",
+        "Violin"
+      ],
+      "optionsHi": [
+        "शहनाई",
+        "बांसुरी (Flute)",
+        "सितार",
+        "वायलिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Bansuri (Flute) — Trick: Hari (Krishna) bansuri bajate hain!"
+    },
+    {
+      "id": "sgk_df_091",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Ustad Amjad Ali Khan and Ali Akbar Khan are legendary maestros of:",
+      "questionHi": "उस्ताद अमजद अली खान और अली अकबर खान किस वाद्य यंत्र के दिग्गज हैं?",
+      "optionsEn": [
+        "Sitar",
+        "Sarod",
+        "Sarangi",
+        "Tabla"
+      ],
+      "optionsHi": [
+        "सितार",
+        "सरोद",
+        "सारंगी",
+        "तबला"
+      ],
+      "correctIndex": 1,
+      "trick": "Sarod (Gwalior/Senia Bangash Gharana)."
+    },
+    {
+      "id": "sgk_df_092",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "T.H. Vinayakram (Grammy winner) is famous for playing which South Indian percussion instrument?",
+      "questionHi": "टी.एच. विनायकराम (ग्रैमी विजेता) किस दक्षिण भारतीय ताल वाद्य के लिए प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Tabla",
+        "Ghatam",
+        "Santoor",
+        "Sarod"
+      ],
+      "optionsHi": [
+        "तबला",
+        "घटम (Ghatam)",
+        "संतूर",
+        "सरोद"
+      ],
+      "correctIndex": 1,
+      "trick": "Ghatam (mitti ka ghada — Carnatic music)."
+    },
+    {
+      "id": "sgk_df_093",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "M.S. Subbulakshmi was the FIRST musician ever to receive the:",
+      "questionHi": "एम.एस. सुब्बुलक्ष्मी कौन-सा सम्मान पाने वाली भारत की पहली संगीतकार थीं?",
+      "optionsEn": [
+        "Padma Shri",
+        "Bharat Ratna (1998)",
+        "Grammy Award",
+        "Oscar Award"
+      ],
+      "optionsHi": [
+        "पद्म श्री",
+        "भारत रत्न (1998)",
+        "ग्रैमी पुरस्कार",
+        "ऑस्कर पुरस्कार"
+      ],
+      "correctIndex": 1,
+      "trick": "Carnatic vocalist — 1998 mein Bharat Ratna (UN General Assembly mein bhi gaaya tha)."
+    },
+    {
+      "id": "sgk_df_094",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Pandit Bhimsen Joshi (Bharat Ratna 2008) belonged to which Hindustani Gharana?",
+      "questionHi": "पंडित भीमसेन जोशी (भारत रत्न 2008) किस हिंदुस्तानी घराने से संबंधित थे?",
+      "optionsEn": [
+        "Gwalior Gharana",
+        "Kirana Gharana",
+        "Agra Gharana",
+        "Patiala Gharana"
+      ],
+      "optionsHi": [
+        "ग्वालियर घराना",
+        "किराना घराना",
+        "आगरा घराना",
+        "पटियाला घराना"
+      ],
+      "correctIndex": 1,
+      "trick": "Kirana Gharana (Khyal vocal & 'Mile Sur Mera Tumhara')."
+    },
+    {
+      "id": "sgk_df_095",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Ustad Ram Narayan is credited with popularizing which bowed instrument as a solo concert instrument?",
+      "questionHi": "उस्ताद राम नारायण को किस वाद्य यंत्र को एकल मंच पर लोकप्रिय बनाने का श्रेय जाता है?",
+      "optionsEn": [
+        "Violin",
+        "Sarangi",
+        "Sitar",
+        "Esraj"
+      ],
+      "optionsHi": [
+        "वायलिन",
+        "सारंगी (Sarangi)",
+        "सितार",
+        "इसराज"
+      ],
+      "correctIndex": 1,
+      "trick": "Sarangi."
+    },
+    {
+      "id": "sgk_df_096",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "L. Subramaniam and Dr. N. Rajam are renowned Indian maestros of:",
+      "questionHi": "एल. सुब्रमण्यम और डॉ. एन. राजम किस वाद्य यंत्र के प्रसिद्ध भारतीय वादक हैं?",
+      "optionsEn": [
+        "Violin",
+        "Veena",
+        "Flute",
+        "Tabla"
+      ],
+      "optionsHi": [
+        "वायलिन",
+        "वीणा",
+        "बांसुरी",
+        "तबला"
+      ],
+      "correctIndex": 0,
+      "trick": "Violin (L. Subramaniam = Carnatic; Dr. N. Rajam = Hindustani)."
+    },
+    {
+      "id": "sgk_df_097",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Asad Ali Khan and S. Balachander are famous maestros of:",
+      "questionHi": "असद अली खान और एस. बालचंदर किस वाद्य यंत्र के प्रसिद्ध वादक हैं?",
+      "optionsEn": [
+        "Sitar",
+        "Veena (Rudra / Saraswati Veena)",
+        "Sarod",
+        "Santoor"
+      ],
+      "optionsHi": [
+        "सितार",
+        "वीणा (रुद्र / सरस्वती वीणा)",
+        "सरोद",
+        "संतूर"
+      ],
+      "correctIndex": 1,
+      "trick": "Veena (Asad Ali Khan = Rudra Veena; S. Balachander = Saraswati Veena)."
+    },
+    {
+      "id": "sgk_df_098",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Which is considered the OLDEST Gharana of Hindustani Classical Music?",
+      "questionHi": "हिंदुस्तानी शास्त्रीय संगीत का सबसे पुराना घराना कौन-सा माना जाता है?",
+      "optionsEn": [
+        "Kirana Gharana",
+        "Gwalior Gharana",
+        "Jaipur Gharana",
+        "Patiala Gharana"
+      ],
+      "optionsHi": [
+        "किराना घराना",
+        "ग्वालियर घराना",
+        "जयपुर घराना",
+        "पटियाला घराना"
+      ],
+      "correctIndex": 1,
+      "trick": "Gwalior Gharana (Tansen ka janm bhi Gwalior ke paas Behat mein hua tha)."
+    },
+    {
+      "id": "sgk_df_099",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Miyan Tansen, one of Akbar's Navratnas, was a master of which vocal style?",
+      "questionHi": "अकबर के नवरत्नों में से एक मियाँ तानसेन किस गायन शैली के महान गुरु थे?",
+      "optionsEn": [
+        "Thumri",
+        "Dhrupad",
+        "Ghazal",
+        "Qawwali"
+      ],
+      "optionsHi": [
+        "ठुमरी",
+        "ध्रुपद (Dhrupad)",
+        "ग़ज़ल",
+        "क़व्वाली"
+      ],
+      "correctIndex": 1,
+      "trick": "Dhrupad (Tansen ka asli naam Ramtanu Pandey tha; Tansen Samaroh = Gwalior)."
+    },
+    {
+      "id": "sgk_df_100",
+      "ruleId": 0,
+      "topic": "Music & Maestros",
+      "questionEn": "Who is popularly known as the 'Father of Carnatic Music'?",
+      "questionHi": "'कर्नाटक संगीत के जनक' (Father of Carnatic Music) के रूप में किसे जाना जाता है?",
+      "optionsEn": [
+        "Tyagaraja",
+        "Purandara Dasa",
+        "Muthuswami Dikshitar",
+        "Syama Sastri"
+      ],
+      "optionsHi": [
+        "त्यागराज",
+        "पुरंदर दास",
+        "मुत्तुस्वामी दीक्षितार",
+        "श्यामा शास्त्री"
+      ],
+      "correctIndex": 1,
+      "trick": "Purandara Dasa (Carnatic Trinity = Tyagaraja, Muthuswami Dikshitar, Syama Sastri)."
     }
   ]
 }

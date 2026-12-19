@@ -2,120 +2,120 @@
   "id": "static_rivers_dams_temples",
   "section": "static_gk",
   "subject": "Static GK",
-  "title": "Rivers, Dams, Lakes & Temples",
-  "subtitle": "Major Indian Dams, Lakes, Ramsar Sites & UNESCO Temples",
+  "title": "Rivers, Dams, Lakes & Temples (100 PYQs)",
+  "subtitle": "Complete 100-MCQ Bilingual Geography & Heritage Bank • Zero Repeat",
   "questions": [
     {
       "id": "sgk_rdt_001",
       "ruleId": 0,
-      "topic": "Dams & Rivers",
-      "questionEn": "Hirakud Dam, the longest earthen dam in the world, is built on which river?",
-      "questionHi": "विश्व का सबसे लंबा मिट्टी का बाँध 'हीराकुंड बाँध' किस नदी पर बना है?",
+      "topic": "Rivers",
+      "questionEn": "The Ganga river is formed at Devprayag by the confluence of Alaknanda and:",
+      "questionHi": "देवप्रयाग में अलकनंदा और किस नदी के संगम से गंगा नदी बनती है?",
       "optionsEn": [
-        "Godavari",
-        "Mahanadi",
-        "Narmada",
-        "Sutlej"
+        "Mandakini",
+        "Bhagirathi",
+        "Pindar",
+        "Dhauliganga"
       ],
       "optionsHi": [
-        "गोदावरी",
-        "महानदी",
-        "नर्मदा",
-        "सतलुज"
+        "मंदाकिनी",
+        "भागीरथी",
+        "पिंडर",
+        "धौलीगंगा"
       ],
       "correctIndex": 1,
-      "trick": "Mahanadi river, Sambalpur (Odisha)."
+      "trick": "Panch Prayag trick: Vishnu(Dhauli), Nand(Nandakini), Karna(Pindar), Rudra(Mandakini), Dev(Bhagirathi)."
     },
     {
       "id": "sgk_rdt_002",
       "ruleId": 0,
-      "topic": "Dams & Rivers",
-      "questionEn": "Tehri Dam, the highest dam in India, is located on which river?",
-      "questionHi": "भारत का सबसे ऊँचा बाँध 'टिहरी बाँध' किस नदी पर स्थित है?",
+      "topic": "Rivers",
+      "questionEn": "Which is the longest tributary of the Ganga river?",
+      "questionHi": "गंगा नदी की सबसे लंबी सहायक नदी (Tributary) कौन-सी है?",
       "optionsEn": [
-        "Alaknanda",
-        "Bhagirathi",
+        "Ghaghara",
         "Yamuna",
-        "Ganga"
+        "Son",
+        "Kosi"
       ],
       "optionsHi": [
-        "अलकनंदा",
-        "भागीरथी",
+        "घाघरा",
         "यमुना",
-        "गंगा"
+        "सोन",
+        "कोसी"
       ],
       "correctIndex": 1,
-      "trick": "Bhagirathi river, Uttarakhand (height ~260.5 m)."
+      "trick": "Yamuna (Yamunotri Glacier se nikalti hai, Prayagraj mein Ganga se milti hai)."
     },
     {
       "id": "sgk_rdt_003",
       "ruleId": 0,
-      "topic": "Lakes",
-      "questionEn": "Chilika Lake, Asia's largest brackish water lagoon and India's first Ramsar site, is in:",
-      "questionHi": "एशिया की सबसे बड़ी खारे पानी की झील 'चिल्का झील' (भारत की पहली रामसर साइट) कहाँ है?",
+      "topic": "Rivers",
+      "questionEn": "Which river is known as the 'Sorrow of Bihar' due to frequent course-shifting and floods?",
+      "questionHi": "बार-बार मार्ग बदलने और बाढ़ के कारण किस नदी को 'बिहार का शोक' कहा जाता है?",
       "optionsEn": [
-        "Andhra Pradesh",
-        "Odisha",
-        "Kerala",
-        "Tamil Nadu"
+        "Gandak",
+        "Kosi",
+        "Son",
+        "Damodar"
       ],
       "optionsHi": [
-        "आंध्र प्रदेश",
-        "ओडिशा",
-        "केरल",
-        "तमिलनाडु"
+        "गंडक",
+        "कोसी",
+        "सोन",
+        "दामोदर"
       ],
       "correctIndex": 1,
-      "trick": "Odisha — 1981 mein Chilika aur Keoladeo India ki pehli Ramsar sites bani."
+      "trick": "Kosi = Sorrow of Bihar; Damodar = Sorrow of Bengal; Mahanadi = Sorrow of Odisha."
     },
     {
       "id": "sgk_rdt_004",
       "ruleId": 0,
-      "topic": "Temples",
-      "questionEn": "Konark Sun Temple (Black Pagoda) in Odisha was built by:",
-      "questionHi": "ओडिशा का कोणार्क सूर्य मंदिर (ब्लैक पैगोडा) किसने बनवाया था?",
+      "topic": "Rivers",
+      "questionEn": "Which river is called 'Tsangpo' in Tibet and 'Jamuna' in Bangladesh?",
+      "questionHi": "किस नदी को तिब्बत में 'सांगपो' और बांग्लादेश में 'जमुना' कहा जाता है?",
       "optionsEn": [
-        "Raja Raja Chola I",
-        "Narasimhadeva I",
-        "Krishnadevaraya",
-        "Ashoka"
+        "Indus",
+        "Brahmaputra",
+        "Ganga",
+        "Teesta"
       ],
       "optionsHi": [
-        "राजाराज चोल प्रथम",
-        "नरसिंहदेव प्रथम",
-        "कृष्णदेवराय",
-        "अशोक"
+        "सिंधु",
+        "ब्रह्मपुत्र",
+        "गंगा",
+        "तीस्ता"
       ],
       "correctIndex": 1,
-      "trick": "Eastern Ganga dynasty ke King Narasimhadeva I (13th century)."
+      "trick": "Brahmaputra — Tibet: Tsangpo, Arunachal: Dihang/Siang, Assam: Brahmaputra, Bangladesh: Jamuna."
     },
     {
       "id": "sgk_rdt_005",
       "ruleId": 0,
-      "topic": "Temples",
-      "questionEn": "Brihadeeswarar Temple (Thanjavur, Tamil Nadu) was built by:",
-      "questionHi": "बृहदीश्वर मंदिर (तंजावुर, तमिलनाडु) किसने बनवाया था?",
+      "topic": "Rivers",
+      "questionEn": "Majuli, the world's largest inhabited river island, is situated on which river?",
+      "questionHi": "विश्व का सबसे बड़ा बसा हुआ नदी द्वीप 'माजुली' किस नदी पर स्थित है?",
       "optionsEn": [
-        "Raja Raja Chola I",
-        "Rajendra Chola I",
-        "Narasimhavarman",
-        "Pulakeshin II"
+        "Ganga",
+        "Brahmaputra",
+        "Godavari",
+        "Indus"
       ],
       "optionsHi": [
-        "राजाराज चोल प्रथम",
-        "राजेंद्र चोल प्रथम",
-        "नरसिंहवर्मन",
-        "पुलकेशिन द्वितीय"
+        "गंगा",
+        "ब्रह्मपुत्र",
+        "गोदावरी",
+        "सिंधु"
       ],
-      "correctIndex": 0,
-      "trick": "Raja Raja Chola I (1010 AD) — UNESCO Great Living Chola Temples."
+      "correctIndex": 1,
+      "trick": "Brahmaputra river, Assam (India ka pehla river island district)."
     },
     {
       "id": "sgk_rdt_006",
       "ruleId": 0,
       "topic": "Rivers",
-      "questionEn": "Which river is known as 'Dakshin Ganga' (Ganga of the South)?",
-      "questionHi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?",
+      "questionEn": "Which river is known as 'Dakshin Ganga' and is the longest peninsular river of India?",
+      "questionHi": "किस नदी को 'दक्षिण गंगा' कहा जाता है और यह प्रायद्वीपीय भारत की सबसे लंबी नदी है?",
       "optionsEn": [
         "Krishna",
         "Kaveri",
@@ -129,14 +129,707 @@
         "महानदी"
       ],
       "correctIndex": 2,
-      "trick": "Godavari — sabse lambi peninsular river (Origin: Trimbakeshwar, Nashik)."
+      "trick": "Godavari (1,465 km; Origin: Trimbakeshwar, Nashik, Maharashtra)."
     },
     {
       "id": "sgk_rdt_007",
       "ruleId": 0,
-      "topic": "Dams & Rivers",
-      "questionEn": "Sardar Sarovar Dam is built on which river?",
-      "questionHi": "सरदार सरोवर बाँध किस नदी पर बना है?",
+      "topic": "Rivers",
+      "questionEn": "Which river is called the 'Ganga of the South' (Dakshin Bharat ki Ganga) by cultural sanctity?",
+      "questionHi": "सांस्कृतिक पवित्रता के कारण किस नदी को 'दक्षिण भारत की गंगा' कहा जाता है?",
+      "optionsEn": [
+        "Godavari",
+        "Kaveri",
+        "Krishna",
+        "Tungabhadra"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "कावेरी",
+        "कृष्णा",
+        "तुंगभद्रा"
+      ],
+      "correctIndex": 1,
+      "trick": "Kaveri (Origin: Talakaveri, Brahmagiri Hills, Karnataka)."
+    },
+    {
+      "id": "sgk_rdt_008",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which two major peninsular rivers flow westward into the Arabian Sea through rift valleys?",
+      "questionHi": "कौन-सी दो प्रमुख प्रायद्वीपीय नदियाँ भ्रंश घाटी से होकर पश्चिम की ओर अरब सागर में गिरती हैं?",
+      "optionsEn": [
+        "Godavari & Krishna",
+        "Narmada & Tapi",
+        "Mahanadi & Kaveri",
+        "Luni & Sabarmati"
+      ],
+      "optionsHi": [
+        "गोदावरी और कृष्णा",
+        "नर्मदा और तापी",
+        "महानदी और कावेरी",
+        "लूनी और साबरमती"
+      ],
+      "correctIndex": 1,
+      "trick": "Narmada (Origin: Amarkantak, MP) aur Tapi (Origin: Multai, Betul, MP) — estuary banati hain."
+    },
+    {
+      "id": "sgk_rdt_009",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which is the ONLY river in India that crosses the Tropic of Cancer TWICE?",
+      "questionHi": "भारत की एकमात्र नदी कौन-सी है जो कर्क रेखा (Tropic of Cancer) को दो बार काटती है?",
+      "optionsEn": [
+        "Narmada",
+        "Mahi",
+        "Chambal",
+        "Sabarmati"
+      ],
+      "optionsHi": [
+        "नर्मदा",
+        "माही",
+        "चंबल",
+        "साबरमती"
+      ],
+      "correctIndex": 1,
+      "trick": "Mahi river (MP -> Rajasthan -> Gujarat)."
+    },
+    {
+      "id": "sgk_rdt_010",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which river of Rajasthan is an ephemeral inland river that disappears in the Rann of Kutch?",
+      "questionHi": "राजस्थान की कौन-सी अंतःस्थलीय नदी कच्छ के रण में विलुप्त हो जाती है?",
+      "optionsEn": [
+        "Banas",
+        "Luni",
+        "Chambal",
+        "Mahi"
+      ],
+      "optionsHi": [
+        "बनास",
+        "लूनी",
+        "चंबल",
+        "माही"
+      ],
+      "correctIndex": 1,
+      "trick": "Luni river (Aravalli/Pushkar Valley se nikalti hai; 'Salt River' bhi kehte hain)."
+    },
+    {
+      "id": "sgk_rdt_011",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "The Indus Water Treaty (1960) between India and Pakistan was brokered by:",
+      "questionHi": "भारत और पाकिस्तान के बीच सिंधु जल संधि (1960) की मध्यस्थता किसने की थी?",
+      "optionsEn": [
+        "United Nations",
+        "World Bank",
+        "IMF",
+        "ADB"
+      ],
+      "optionsHi": [
+        "संयुक्त राष्ट्र",
+        "विश्व बैंक (World Bank)",
+        "आईएमएफ",
+        "एडीबी"
+      ],
+      "correctIndex": 1,
+      "trick": "World Bank (19 Sept 1960) — Eastern rivers (Ravi, Beas, Sutlej) -> India; Western (Indus, Jhelum, Chenab) -> Pakistan."
+    },
+    {
+      "id": "sgk_rdt_012",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which is the largest tributary of the Indus river?",
+      "questionHi": "सिंधु नदी की सबसे बड़ी सहायक नदी कौन-सी है?",
+      "optionsEn": [
+        "Jhelum",
+        "Chenab",
+        "Ravi",
+        "Sutlej"
+      ],
+      "optionsHi": [
+        "झेलम",
+        "चिनाब",
+        "रावी",
+        "सतलुज"
+      ],
+      "correctIndex": 1,
+      "trick": "Chenab (Chandra + Bhaga rivers ke milne se Himachal Pradesh mein banti hai)."
+    },
+    {
+      "id": "sgk_rdt_013",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which tributary of the Indus lies ENTIRELY within Indian territory?",
+      "questionHi": "सिंधु की कौन-सी सहायक नदी पूरी तरह भारतीय क्षेत्र के भीतर बहती है?",
+      "optionsEn": [
+        "Ravi",
+        "Beas",
+        "Sutlej",
+        "Jhelum"
+      ],
+      "optionsHi": [
+        "रावी",
+        "ब्यास (Beas)",
+        "सतलुज",
+        "झेलम"
+      ],
+      "correctIndex": 1,
+      "trick": "Beas (Rohtang Pass se nikalkar Harike, Punjab mein Sutlej se mil jati hai)."
+    },
+    {
+      "id": "sgk_rdt_014",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "The Krishna river originates near which hill station in Maharashtra?",
+      "questionHi": "कृष्णा नदी का उद्गम महाराष्ट्र के किस हिल स्टेशन के पास से होता है?",
+      "optionsEn": [
+        "Lonavala",
+        "Mahabaleshwar",
+        "Matheran",
+        "Panchgani"
+      ],
+      "optionsHi": [
+        "लोनावाला",
+        "महाबलेश्वर",
+        "माथेरान",
+        "पंचगनी"
+      ],
+      "correctIndex": 1,
+      "trick": "Mahabaleshwar (Western Ghats) — major tributaries: Tungabhadra, Bhima, Koyna, Musi."
+    },
+    {
+      "id": "sgk_rdt_015",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "The Mahanadi river originates in which state?",
+      "questionHi": "महानदी का उद्गम किस राज्य में होता है?",
+      "optionsEn": [
+        "Odisha",
+        "Chhattisgarh",
+        "Jharkhand",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "ओडिशा",
+        "छत्तीसगढ़",
+        "झारखंड",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Sihawa Hills, Dhamtari district, Chhattisgarh."
+    },
+    {
+      "id": "sgk_rdt_016",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "The Narmada and Son rivers both originate from which plateau/hill?",
+      "questionHi": "नर्मदा और सोन दोनों नदियाँ किस पठार/पहाड़ी से निकलती हैं?",
+      "optionsEn": [
+        "Chota Nagpur",
+        "Amarkantak",
+        "Malwa",
+        "Satpura"
+      ],
+      "optionsHi": [
+        "छोटा नागपुर",
+        "अमरकंटक",
+        "मालवा",
+        "सतपुड़ा"
+      ],
+      "correctIndex": 1,
+      "trick": "Amarkantak Plateau (Maikal Range, Madhya Pradesh) — radial drainage ka best example."
+    },
+    {
+      "id": "sgk_rdt_017",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Dhuandhar Falls (Marble Rocks, Bhedaghat) is formed by which river?",
+      "questionHi": "धुआँधार जलप्रपात (भेड़ाघाट, जबलपुर) किस नदी द्वारा बनाया गया है?",
+      "optionsEn": [
+        "Chambal",
+        "Narmada",
+        "Tapi",
+        "Betwa"
+      ],
+      "optionsHi": [
+        "चंबल",
+        "नर्मदा",
+        "तापी",
+        "बेतवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Narmada river, Jabalpur (MP)."
+    },
+    {
+      "id": "sgk_rdt_018",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Jog Falls (Gersoppa Falls) in Karnataka is formed by which river?",
+      "questionHi": "कर्नाटक का जोग जलप्रपात (गरसोप्पा) किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Kaveri",
+        "Sharavathi",
+        "Krishna",
+        "Netravati"
+      ],
+      "optionsHi": [
+        "कावेरी",
+        "शरावती",
+        "कृष्णा",
+        "नेत्रावती"
+      ],
+      "correctIndex": 1,
+      "trick": "Sharavathi river (Shimoga, Karnataka)."
+    },
+    {
+      "id": "sgk_rdt_019",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Kunchikal Falls (the highest tiered waterfall in India) is formed by which river?",
+      "questionHi": "भारत का सबसे ऊँचा जलप्रपात 'कुंचिकल फॉल्स' किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Sharavathi",
+        "Varahi",
+        "Mandovi",
+        "Kaveri"
+      ],
+      "optionsHi": [
+        "शरावती",
+        "वाराही (Varahi)",
+        "मांडोवी",
+        "कावेरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Varahi river, Shimoga district, Karnataka (~455 m)."
+    },
+    {
+      "id": "sgk_rdt_020",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Dudhsagar Falls (on the Goa-Karnataka border) is on which river?",
+      "questionHi": "दूधसागर जलप्रपात (गोवा-कर्नाटक सीमा) किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Zuari",
+        "Mandovi",
+        "Sharavathi",
+        "Kali"
+      ],
+      "optionsHi": [
+        "जुआरी",
+        "मांडोवी (Mandovi)",
+        "शरावती",
+        "काली"
+      ],
+      "correctIndex": 1,
+      "trick": "Mandovi river (Mollem National Park, Goa)."
+    },
+    {
+      "id": "sgk_rdt_021",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which city is situated on the banks of the Musi river?",
+      "questionHi": "कौन-सा शहर मूसी नदी के तट पर स्थित है?",
+      "optionsEn": [
+        "Vijayawada",
+        "Hyderabad",
+        "Bengaluru",
+        "Chennai"
+      ],
+      "optionsHi": [
+        "विजयवाड़ा",
+        "हैदराबाद",
+        "बेंगलुरु",
+        "चेन्नई"
+      ],
+      "correctIndex": 1,
+      "trick": "Hyderabad (Musi Krishna ki tributary hai)."
+    },
+    {
+      "id": "sgk_rdt_022",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Lucknow and Jaunpur are situated on the banks of which river?",
+      "questionHi": "लखनऊ और जौनपुर किस नदी के तट पर स्थित हैं?",
+      "optionsEn": [
+        "Yamuna",
+        "Gomti",
+        "Saryu",
+        "Ramganga"
+      ],
+      "optionsHi": [
+        "यमुना",
+        "गोमती",
+        "सरयू",
+        "रामगंगा"
+      ],
+      "correctIndex": 1,
+      "trick": "Gomti river (Fulhar Jheel, Pilibhit se nikalti hai)."
+    },
+    {
+      "id": "sgk_rdt_023",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Ayodhya is situated on the banks of which river?",
+      "questionHi": "अयोध्या किस नदी के तट पर स्थित है?",
+      "optionsEn": [
+        "Ganga",
+        "Saryu (Ghaghara)",
+        "Gomti",
+        "Yamuna"
+      ],
+      "optionsHi": [
+        "गंगा",
+        "सरयू (घाघरा)",
+        "गोमती",
+        "यमुना"
+      ],
+      "correctIndex": 1,
+      "trick": "Saryu river, Uttar Pradesh."
+    },
+    {
+      "id": "sgk_rdt_024",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Ujjain (famous for Mahakaleshwar Jyotirlinga) is situated on which river?",
+      "questionHi": "उज्जैन (महाकालेश्वर ज्योतिर्लिंग के लिए प्रसिद्ध) किस नदी के तट पर स्थित है?",
+      "optionsEn": [
+        "Narmada",
+        "Shipra",
+        "Chambal",
+        "Betwa"
+      ],
+      "optionsHi": [
+        "नर्मदा",
+        "क्षिप्रा (Shipra)",
+        "चंबल",
+        "बेतवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Shipra river (Chambal ki tributary — Simhastha Kumbh yahin lagta hai)."
+    },
+    {
+      "id": "sgk_rdt_025",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Surat (Diamond City of India) is located on the banks of which river?",
+      "questionHi": "सूरत (भारत की डायमंड सिटी) किस नदी के तट पर स्थित है?",
+      "optionsEn": [
+        "Narmada",
+        "Tapi",
+        "Sabarmati",
+        "Mahi"
+      ],
+      "optionsHi": [
+        "नर्मदा",
+        "तापी (Tapi)",
+        "साबरमती",
+        "माही"
+      ],
+      "correctIndex": 1,
+      "trick": "Tapi river; Ahmedabad & Gandhinagar = Sabarmati; Bharuch = Narmada."
+    },
+    {
+      "id": "sgk_rdt_026",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Nashik and Rajahmundry are located on the banks of which river?",
+      "questionHi": "नासिक और राजमुंदरी किस नदी के तट पर स्थित हैं?",
+      "optionsEn": [
+        "Krishna",
+        "Godavari",
+        "Kaveri",
+        "Tapi"
+      ],
+      "optionsHi": [
+        "कृष्णा",
+        "गोदावरी",
+        "कावेरी",
+        "तापी"
+      ],
+      "correctIndex": 1,
+      "trick": "Godavari river."
+    },
+    {
+      "id": "sgk_rdt_027",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Vijayawada (Andhra Pradesh) is situated on the banks of which river?",
+      "questionHi": "विजयवाड़ा (आंध्र प्रदेश) किस नदी के तट पर स्थित है?",
+      "optionsEn": [
+        "Godavari",
+        "Krishna",
+        "Penna",
+        "Kaveri"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "कृष्णा",
+        "पेन्ना",
+        "कावेरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Krishna river."
+    },
+    {
+      "id": "sgk_rdt_028",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Cuttack and Sambalpur (Odisha) are situated on the banks of:",
+      "questionHi": "कटक और संबलपुर (ओडिशा) किस नदी के तट पर स्थित हैं?",
+      "optionsEn": [
+        "Brahmani",
+        "Mahanadi",
+        "Subarnarekha",
+        "Baitarani"
+      ],
+      "optionsHi": [
+        "ब्राह्मणी",
+        "महानदी",
+        "सुवर्णरेखा",
+        "बैतरणी"
+      ],
+      "correctIndex": 1,
+      "trick": "Mahanadi river."
+    },
+    {
+      "id": "sgk_rdt_029",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Srinagar (Jammu & Kashmir) is situated on the banks of which river?",
+      "questionHi": "श्रीनगर (जम्मू और कश्मीर) किस नदी के तट पर स्थित है?",
+      "optionsEn": [
+        "Chenab",
+        "Jhelum",
+        "Indus",
+        "Ravi"
+      ],
+      "optionsHi": [
+        "चिनाब",
+        "झेलम",
+        "सिंधु",
+        "रावी"
+      ],
+      "correctIndex": 1,
+      "trick": "Jhelum river (Verinag spring se nikalti hai)."
+    },
+    {
+      "id": "sgk_rdt_030",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Leh (Ladakh) is situated on the banks of which river?",
+      "questionHi": "लेह (लद्दाख) किस नदी के तट पर स्थित है?",
+      "optionsEn": [
+        "Jhelum",
+        "Indus",
+        "Sutlej",
+        "Shyok"
+      ],
+      "optionsHi": [
+        "झेलम",
+        "सिंधु (Indus)",
+        "सतलुज",
+        "श्योक"
+      ],
+      "correctIndex": 1,
+      "trick": "Indus river (Zanskar & Indus ka sangam Nimmu mein hota hai)."
+    },
+    {
+      "id": "sgk_rdt_031",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Guwahati and Dibrugarh (Assam) are located on the banks of:",
+      "questionHi": "गुवाहाटी और डिब्रूगढ़ (असम) किस नदी के तट पर स्थित हैं?",
+      "optionsEn": [
+        "Barak",
+        "Brahmaputra",
+        "Teesta",
+        "Subansiri"
+      ],
+      "optionsHi": [
+        "बराक",
+        "ब्रह्मपुत्र",
+        "तीस्ता",
+        "सुबनसिरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Brahmaputra river."
+    },
+    {
+      "id": "sgk_rdt_032",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Kolkata is situated on the banks of which distributary of the Ganga?",
+      "questionHi": "कोलकाता गंगा की किस वितरिका (Distributary) के तट पर स्थित है?",
+      "optionsEn": [
+        "Padma",
+        "Hooghly",
+        "Damodar",
+        "Teesta"
+      ],
+      "optionsHi": [
+        "पद्मा",
+        "हुगली (Hooghly)",
+        "दामोदर",
+        "तीस्ता"
+      ],
+      "correctIndex": 1,
+      "trick": "Hooghly river (Farakka Barrage ke baad Ganga Bhagirathi-Hooghly aur Padma mein bat jati hai)."
+    },
+    {
+      "id": "sgk_rdt_033",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Jamshedpur (Steel City) is located at the confluence of Kharkai and:",
+      "questionHi": "जमशेदपुर (स्टील सिटी) खरकई और किस नदी के संगम पर स्थित है?",
+      "optionsEn": [
+        "Damodar",
+        "Subarnarekha",
+        "Son",
+        "Mahanadi"
+      ],
+      "optionsHi": [
+        "दामोदर",
+        "सुवर्णरेखा",
+        "सोन",
+        "महानदी"
+      ],
+      "correctIndex": 1,
+      "trick": "Subarnarekha river, Jharkhand."
+    },
+    {
+      "id": "sgk_rdt_034",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Tiruchirappalli (Trichy) and Thanjavur (Tamil Nadu) lie on which river?",
+      "questionHi": "तिरुचिरापल्ली (त्रिची) और तंजावुर (तमिलनाडु) किस नदी के किनारे स्थित हैं?",
+      "optionsEn": [
+        "Vaigai",
+        "Kaveri",
+        "Palar",
+        "Krishna"
+      ],
+      "optionsHi": [
+        "वैगई",
+        "कावेरी",
+        "पलार",
+        "कृष्णा"
+      ],
+      "correctIndex": 1,
+      "trick": "Kaveri river (Madurai = Vaigai river par hai!)."
+    },
+    {
+      "id": "sgk_rdt_035",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which river is called 'Padma' after entering Bangladesh?",
+      "questionHi": "बांग्लादेश में प्रवेश करने के बाद किस नदी को 'पद्मा' कहा जाता है?",
+      "optionsEn": [
+        "Brahmaputra",
+        "Ganga",
+        "Teesta",
+        "Barak"
+      ],
+      "optionsHi": [
+        "ब्रह्मपुत्र",
+        "गंगा",
+        "तीस्ता",
+        "बराक"
+      ],
+      "correctIndex": 1,
+      "trick": "Ganga = Padma; Brahmaputra = Jamuna; dono milkar Meghna banke Bay of Bengal mein girti hain."
+    },
+    {
+      "id": "sgk_rdt_036",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Tehri Dam, the highest dam in India (~260.5 m), is built on which river?",
+      "questionHi": "भारत का सबसे ऊँचा बाँध 'टिहरी बाँध' किस नदी पर बना है?",
+      "optionsEn": [
+        "Alaknanda",
+        "Bhagirathi",
+        "Yamuna",
+        "Ganga"
+      ],
+      "optionsHi": [
+        "अलकनंदा",
+        "भागीरथी",
+        "यमुना",
+        "गंगा"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhagirathi river, Uttarakhand."
+    },
+    {
+      "id": "sgk_rdt_037",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Hirakud Dam, the longest earthen dam in the world (~25.8 km), is on:",
+      "questionHi": "विश्व का सबसे लंबा मिट्टी का बाँध 'हीराकुंड बाँध' किस नदी पर है?",
+      "optionsEn": [
+        "Godavari",
+        "Mahanadi",
+        "Krishna",
+        "Narmada"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "महानदी",
+        "कृष्णा",
+        "नर्मदा"
+      ],
+      "correctIndex": 1,
+      "trick": "Mahanadi river, Sambalpur, Odisha."
+    },
+    {
+      "id": "sgk_rdt_038",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Kallanai Dam (Grand Anicut — oldest functional dam in India, ~2nd century AD) is on:",
+      "questionHi": "भारत का सबसे पुराना जीवित बाँध 'कल्लनई बाँध' (ग्रैंड एनीकट) किस नदी पर है?",
+      "optionsEn": [
+        "Vaigai",
+        "Kaveri",
+        "Krishna",
+        "Godavari"
+      ],
+      "optionsHi": [
+        "वैगई",
+        "कावेरी",
+        "कृष्णा",
+        "गोदावरी"
+      ],
+      "correctIndex": 1,
+      "trick": "Kaveri river, Tamil Nadu (Chola King Karikalan ne banwaya tha)."
+    },
+    {
+      "id": "sgk_rdt_039",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Bhakra Nangal Dam (Gobind Sagar Reservoir) is built on which river?",
+      "questionHi": "भाखड़ा नांगल बाँध (गोविंद सागर जलाशय) किस नदी पर बना है?",
+      "optionsEn": [
+        "Beas",
+        "Sutlej",
+        "Ravi",
+        "Chenab"
+      ],
+      "optionsHi": [
+        "ब्यास",
+        "सतलुज (Sutlej)",
+        "रावी",
+        "चिनाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Sutlej river (Bhakra = Himachal Pradesh; Nangal = Punjab — highest straight gravity dam)."
+    },
+    {
+      "id": "sgk_rdt_040",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Sardar Sarovar Dam (Gujarat) is built on which river?",
+      "questionHi": "सरदार सरोवर बाँध (गुजरात) किस नदी पर बना है?",
       "optionsEn": [
         "Tapi",
         "Narmada",
@@ -150,70 +843,1267 @@
         "साबरमती"
       ],
       "correctIndex": 1,
-      "trick": "Narmada river (Gujarat) — Statue of Unity yahin ke paas Kevadia mein hai."
+      "trick": "Narmada river (Kevadia, Gujarat — MP, MH, Gujarat, Rajasthan 4 states benefit)."
     },
     {
-      "id": "sgk_rdt_008",
+      "id": "sgk_rdt_041",
       "ruleId": 0,
-      "topic": "Lakes",
-      "questionEn": "Wular Lake, India's largest freshwater lake, is located in:",
-      "questionHi": "भारत की सबसे बड़ी मीठे पानी की झील 'वुलर झील' कहाँ स्थित है?",
-      "optionsEn": [
-        "Himachal Pradesh",
-        "Uttarakhand",
-        "Jammu & Kashmir",
-        "Manipur"
-      ],
-      "optionsHi": [
-        "हिमाचल प्रदेश",
-        "उत्तराखंड",
-        "जम्मू और कश्मीर",
-        "मणिपुर"
-      ],
-      "correctIndex": 2,
-      "trick": "Jammu & Kashmir (Jhelum river se feed hoti hai)."
-    },
-    {
-      "id": "sgk_rdt_009",
-      "ruleId": 0,
-      "topic": "Temples",
-      "questionEn": "Khajuraho Group of Monuments (Madhya Pradesh) were built by which dynasty?",
-      "questionHi": "खजुराहो स्मारक समूह (मध्य प्रदेश) किस राजवंश ने बनवाया था?",
-      "optionsEn": [
-        "Gupta",
-        "Chandela",
-        "Rashtrakuta",
-        "Pallava"
-      ],
-      "optionsHi": [
-        "गुप्त",
-        "चंदेल",
-        "राष्ट्रकूट",
-        "पल्लव"
-      ],
-      "correctIndex": 1,
-      "trick": "Chandela Dynasty (950–1050 AD) — Nagara style architecture."
-    },
-    {
-      "id": "sgk_rdt_010",
-      "ruleId": 0,
-      "topic": "Rivers",
-      "questionEn": "Which river flows westward into the Arabian Sea through a rift valley?",
-      "questionHi": "कौन-सी नदी भ्रंश घाटी (Rift Valley) से होकर पश्चिम की ओर अरब सागर में गिरती है?",
+      "topic": "Dams",
+      "questionEn": "Nagarjuna Sagar Dam (Telangana / Andhra Pradesh) is built on:",
+      "questionHi": "नागार्जुन सागर बाँध (तेलंगाना / आंध्र प्रदेश) किस नदी पर बना है?",
       "optionsEn": [
         "Godavari",
         "Krishna",
-        "Narmada",
-        "Kaveri"
+        "Kaveri",
+        "Tungabhadra"
       ],
       "optionsHi": [
         "गोदावरी",
         "कृष्णा",
-        "नर्मदा",
+        "कावेरी",
+        "तुंगभद्रा"
+      ],
+      "correctIndex": 1,
+      "trick": "Krishna river (Trick: Arjun ke saath Krishna -> Nagarjuna Sagar = Krishna river!)."
+    },
+    {
+      "id": "sgk_rdt_042",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Srisailam Dam and Almatti Dam (Lal Bahadur Shastri Dam) are built on:",
+      "questionHi": "श्रीशैलम बाँध और अलमट्टी बाँध किस नदी पर बने हैं?",
+      "optionsEn": [
+        "Godavari",
+        "Krishna",
+        "Kaveri",
+        "Mahanadi"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "कृष्णा",
+        "कावेरी",
+        "महानदी"
+      ],
+      "correctIndex": 1,
+      "trick": "Krishna river (Almatti = Karnataka; Srisailam = AP/Telangana)."
+    },
+    {
+      "id": "sgk_rdt_043",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Mettur Dam (Tamil Nadu) and Krishna Raja Sagara (KRS, Karnataka) are on:",
+      "questionHi": "मेट्टूर बाँध (तमिलनाडु) और कृष्ण राजा सागर (कर्नाटक) किस नदी पर हैं?",
+      "optionsEn": [
+        "Krishna",
+        "Kaveri",
+        "Godavari",
+        "Periyar"
+      ],
+      "optionsHi": [
+        "कृष्णा",
+        "कावेरी",
+        "गोदावरी",
+        "पेरियार"
+      ],
+      "correctIndex": 1,
+      "trick": "Kaveri river (Trick: KRS mein 'Krishna' naam hai par river KAVERI hai — exam trap!)."
+    },
+    {
+      "id": "sgk_rdt_044",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Idukki Arch Dam (Asia's first arch dam) in Kerala is built on which river?",
+      "questionHi": "केरल का इडुक्की आर्च बाँध (एशिया का पहला आर्च डैम) किस नदी पर बना है?",
+      "optionsEn": [
+        "Bharathapuzha",
+        "Periyar",
+        "Pamba",
+        "Kaveri"
+      ],
+      "optionsHi": [
+        "भरतपुझा",
+        "पेरियार",
+        "पंपा",
         "कावेरी"
       ],
-      "correctIndex": 2,
-      "trick": "West-flowing rift valley rivers: Narmada aur Tapi (delta nahi, estuary banati hain)."
+      "correctIndex": 1,
+      "trick": "Periyar river, Kerala (Mullaperiyar Dam bhi Periyar river par hai)."
+    },
+    {
+      "id": "sgk_rdt_045",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Indira Sagar Dam and Omkareshwar Dam (Madhya Pradesh) are on:",
+      "questionHi": "इंदिरा सागर बाँध और ओंकारेश्वर बाँध (मध्य प्रदेश) किस नदी पर हैं?",
+      "optionsEn": [
+        "Chambal",
+        "Narmada",
+        "Betwa",
+        "Son"
+      ],
+      "optionsHi": [
+        "चंबल",
+        "नर्मदा",
+        "बेतवा",
+        "सोन"
+      ],
+      "correctIndex": 1,
+      "trick": "Narmada river (Indira Sagar India ka largest water storage reservoir hai)."
+    },
+    {
+      "id": "sgk_rdt_046",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Gandhi Sagar, Rana Pratap Sagar, and Jawahar Sagar Dams are on:",
+      "questionHi": "गांधी सागर, राणा प्रताप सागर और जवाहर सागर बाँध किस नदी पर हैं?",
+      "optionsEn": [
+        "Narmada",
+        "Chambal",
+        "Mahi",
+        "Banas"
+      ],
+      "optionsHi": [
+        "नर्मदा",
+        "चंबल",
+        "माही",
+        "बनास"
+      ],
+      "correctIndex": 1,
+      "trick": "Chambal river (Gandhi Sagar = MP; Rana Pratap & Jawahar Sagar = Rajasthan)."
+    },
+    {
+      "id": "sgk_rdt_047",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Rihand Dam (Govind Ballabh Pant Sagar — largest artificial lake in India) is in:",
+      "questionHi": "रिहंद बाँध (गोविंद बल्लभ पंत सागर — भारत की सबसे बड़ी कृत्रिम झील) किस राज्य में है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Uttar Pradesh (Sonbhadra)",
+        "Bihar",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "मध्य प्रदेश",
+        "उत्तर प्रदेश (सोनभद्र)",
+        "बिहार",
+        "झारखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Sonbhadra, UP (Rihand river, Son ki tributary)."
+    },
+    {
+      "id": "sgk_rdt_048",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Salal, Baglihar, and Dul Hasti hydroelectric projects (J&K) are built on:",
+      "questionHi": "सलाल, बगलिहार और दुलहस्ती जलविद्युत परियोजनाएँ (J&K) किस नदी पर हैं?",
+      "optionsEn": [
+        "Jhelum",
+        "Chenab",
+        "Indus",
+        "Ravi"
+      ],
+      "optionsHi": [
+        "झेलम",
+        "चिनाब (Chenab)",
+        "सिंधु",
+        "रावी"
+      ],
+      "correctIndex": 1,
+      "trick": "Chenab river, J&K (Uri & Tulbul = Jhelum; Kishanganga = Kishanganga/Jhelum)."
+    },
+    {
+      "id": "sgk_rdt_049",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Ranjit Sagar Dam (Thein Dam) on Punjab–J&K border is built on:",
+      "questionHi": "पंजाब-जम्मू कश्मीर सीमा पर स्थित 'रणजीत सागर बाँध' (थीन बाँध) किस नदी पर है?",
+      "optionsEn": [
+        "Beas",
+        "Ravi",
+        "Sutlej",
+        "Chenab"
+      ],
+      "optionsHi": [
+        "ब्यास",
+        "रावी (Ravi)",
+        "सतलुज",
+        "चिनाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Ravi river."
+    },
+    {
+      "id": "sgk_rdt_050",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Pong Dam (Maharana Pratap Sagar, Himachal Pradesh) is built on:",
+      "questionHi": "पोंग बाँध (महाराणा प्रताप सागर, हिमाचल प्रदेश) किस नदी पर बना है?",
+      "optionsEn": [
+        "Sutlej",
+        "Beas",
+        "Ravi",
+        "Chenab"
+      ],
+      "optionsHi": [
+        "सतलुज",
+        "ब्यास (Beas)",
+        "रावी",
+        "चिनाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Beas river (Kangra, HP — Ramsar site bhi hai)."
+    },
+    {
+      "id": "sgk_rdt_051",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Ukai Dam (Vallabh Sagar, Gujarat) is built on which river?",
+      "questionHi": "उकाई बाँध (वल्लभ सागर, गुजरात) किस नदी पर बना है?",
+      "optionsEn": [
+        "Narmada",
+        "Tapi",
+        "Mahi",
+        "Sabarmati"
+      ],
+      "optionsHi": [
+        "नर्मदा",
+        "तापी (Tapi)",
+        "माही",
+        "साबरमती"
+      ],
+      "correctIndex": 1,
+      "trick": "Tapi river (Kakrapar bhi Tapi par hai)."
+    },
+    {
+      "id": "sgk_rdt_052",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Koyna Dam (one of Maharashtra's largest dams) is built on Koyna river, a tributary of:",
+      "questionHi": "कोयना बाँध (महाराष्ट्र) कोयना नदी पर है, जो किस नदी की सहायक नदी है?",
+      "optionsEn": [
+        "Godavari",
+        "Krishna",
+        "Tapi",
+        "Narmada"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "कृष्णा",
+        "तापी",
+        "नर्मदा"
+      ],
+      "correctIndex": 1,
+      "trick": "Krishna river (Satara district, Maharashtra)."
+    },
+    {
+      "id": "sgk_rdt_053",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Polavaram Multipurpose Project (Andhra Pradesh) is being built on:",
+      "questionHi": "पोलावरम बहुउद्देशीय परियोजना (आंध्र प्रदेश) किस नदी पर बनाई जा रही है?",
+      "optionsEn": [
+        "Krishna",
+        "Godavari",
+        "Mahanadi",
+        "Penna"
+      ],
+      "optionsHi": [
+        "कृष्णा",
+        "गोदावरी",
+        "महानदी",
+        "पेन्ना"
+      ],
+      "correctIndex": 1,
+      "trick": "Godavari river (National Project status)."
+    },
+    {
+      "id": "sgk_rdt_054",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Kaleshwaram Lift Irrigation Project (world's largest multi-stage lift project) is on:",
+      "questionHi": "कालेश्वरम लिफ्ट सिंचाई परियोजना (तेलंगाना) किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Krishna",
+        "Godavari",
+        "Tungabhadra",
+        "Musi"
+      ],
+      "optionsHi": [
+        "कृष्णा",
+        "गोदावरी",
+        "तुंगभद्रा",
+        "मूसी"
+      ],
+      "correctIndex": 1,
+      "trick": "Godavari river (Pranahita-Godavari confluence, Telangana)."
+    },
+    {
+      "id": "sgk_rdt_055",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Maithon, Panchet, and Tilaiya Dams (Damodar Valley Corporation) are in:",
+      "questionHi": "मैथन, पंचेत और तिलैया बाँध (दामोदर घाटी निगम) किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "West Bengal",
+        "Jharkhand",
+        "Odisha",
+        "Bihar"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "झारखंड",
+        "ओडिशा",
+        "बिहार"
+      ],
+      "correctIndex": 1,
+      "trick": "Jharkhand (DVC 1948 = Independent India ka pehla multipurpose river valley project)."
+    },
+    {
+      "id": "sgk_rdt_056",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Farakka Barrage (West Bengal) is built across which river?",
+      "questionHi": "फरक्का बैराज (पश्चिम बंगाल) किस नदी पर बनाया गया है?",
+      "optionsEn": [
+        "Damodar",
+        "Ganga",
+        "Teesta",
+        "Brahmaputra"
+      ],
+      "optionsHi": [
+        "दामोदर",
+        "गंगा",
+        "तीस्ता",
+        "ब्रह्मपुत्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Ganga river (Murshidabad, WB — Kolkata port ke liye water divert karne ko)."
+    },
+    {
+      "id": "sgk_rdt_057",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Nathpa Jhakri Hydroelectric Project (Himachal Pradesh) is built on:",
+      "questionHi": "नाथपा झाकड़ी जलविद्युत परियोजना (हिमाचल प्रदेश) किस नदी पर है?",
+      "optionsEn": [
+        "Beas",
+        "Sutlej",
+        "Ravi",
+        "Chenab"
+      ],
+      "optionsHi": [
+        "ब्यास",
+        "सतलुज (Sutlej)",
+        "रावी",
+        "चिनाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Sutlej river, Kinnaur/Shimla (HP)."
+    },
+    {
+      "id": "sgk_rdt_058",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Mata Tila Dam and Rajghat Dam (UP–MP border) are built on:",
+      "questionHi": "माताटीला बाँध और राजघाट बाँध (यूपी-एमपी सीमा) किस नदी पर बने हैं?",
+      "optionsEn": [
+        "Chambal",
+        "Betwa",
+        "Ken",
+        "Son"
+      ],
+      "optionsHi": [
+        "चंबल",
+        "बेतवा (Betwa)",
+        "केन",
+        "सोन"
+      ],
+      "correctIndex": 1,
+      "trick": "Betwa river (Ken-Betwa River Interlinking India ka pehla river-linking project hai)."
+    },
+    {
+      "id": "sgk_rdt_059",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Bansagar Dam (Madhya Pradesh) is built on which river?",
+      "questionHi": "बाणसागर बाँध (मध्य प्रदेश) किस नदी पर बना है?",
+      "optionsEn": [
+        "Narmada",
+        "Son",
+        "Chambal",
+        "Tapi"
+      ],
+      "optionsHi": [
+        "नर्मदा",
+        "सोन (Son)",
+        "चंबल",
+        "तापी"
+      ],
+      "correctIndex": 1,
+      "trick": "Son river, Shahdol district, MP."
+    },
+    {
+      "id": "sgk_rdt_060",
+      "ruleId": 0,
+      "topic": "Dams",
+      "questionEn": "Subansiri Lower Hydroelectric Project is located on the border of Assam and:",
+      "questionHi": "सुबनसिरी लोअर जलविद्युत परियोजना असम और किस राज्य की सीमा पर है?",
+      "optionsEn": [
+        "Nagaland",
+        "Arunachal Pradesh",
+        "Meghalaya",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "नागालैंड",
+        "अरुणाचल प्रदेश",
+        "मेघालय",
+        "मणिपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Arunachal Pradesh & Assam (Subansiri Brahmaputra ki sabse badi tributary hai)."
+    },
+    {
+      "id": "sgk_rdt_061",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Chilika Lake (Asia's largest brackish water lagoon & India's 1st Ramsar site) is in:",
+      "questionHi": "चिल्का झील (एशिया की सबसे बड़ी खारे पानी की झील और भारत की पहली रामसर साइट) कहाँ है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Odisha",
+        "Kerala",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "ओडिशा",
+        "केरल",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha (1981 mein Chilika aur Keoladeo India ki pehli Ramsar sites banin)."
+    },
+    {
+      "id": "sgk_rdt_062",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Wular Lake (India's largest freshwater lake, tectonic origin) is located in:",
+      "questionHi": "भारत की सबसे बड़ी मीठे पानी की झील 'वुलर झील' कहाँ स्थित है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Uttarakhand",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "जम्मू और कश्मीर",
+        "उत्तराखंड",
+        "मणिपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Bandipora, Jammu & Kashmir (Jhelum river se connected)."
+    },
+    {
+      "id": "sgk_rdt_063",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Vembanad Lake (India's longest lake, ~96.5 km) is located in:",
+      "questionHi": "भारत की सबसे लंबी झील 'वेम्बनाड झील' किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Odisha",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "ओडिशा",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Kerala (Ashtamudi aur Sasthamkotta bhi Kerala ki Ramsar lakes hain)."
+    },
+    {
+      "id": "sgk_rdt_064",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Sambhar Lake (India's largest inland saltwater lake) is located in:",
+      "questionHi": "भारत की सबसे बड़ी अंतःस्थलीय खारे पानी की झील 'सांभर झील' कहाँ स्थित है?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Maharashtra",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "महाराष्ट्र",
+        "लद्दाख"
+      ],
+      "correctIndex": 1,
+      "trick": "Jaipur/Ajmer/Nagaur, Rajasthan (India ka ~9% salt yahin se aata hai)."
+    },
+    {
+      "id": "sgk_rdt_065",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Lonar Lake (a unique meteoric crater lake) is located in which state?",
+      "questionHi": "लोनार झील (उल्कापिंड से बनी क्रेटर झील) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "मध्य प्रदेश",
+        "कर्नाटक"
+      ],
+      "correctIndex": 1,
+      "trick": "Buldhana district, Maharashtra (Ramsar site)."
+    },
+    {
+      "id": "sgk_rdt_066",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Pulicat Lake (second largest brackish water lagoon in India, near Sriharikota) lies on border of:",
+      "questionHi": "पुलिकट झील (श्रीहरिकोटा के पास) किन दो राज्यों की सीमा पर स्थित है?",
+      "optionsEn": [
+        "Odisha & AP",
+        "Andhra Pradesh & Tamil Nadu",
+        "Kerala & TN",
+        "Karnataka & Goa"
+      ],
+      "optionsHi": [
+        "ओडिशा और आंध्र प्रदेश",
+        "आंध्र प्रदेश और तमिलनाडु",
+        "केरल और तमिलनाडु",
+        "कर्नाटक और गोवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Andhra Pradesh (~96%) & Tamil Nadu (~4%) — ISRO Satish Dhawan Space Centre yahin hai."
+    },
+    {
+      "id": "sgk_rdt_067",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Kolleru Lake (freshwater lake between Godavari and Krishna deltas) is in:",
+      "questionHi": "गोदावरी और कृष्णा डेल्टा के बीच स्थित 'कोलेरू झील' किस राज्य में है?",
+      "optionsEn": [
+        "Telangana",
+        "Andhra Pradesh",
+        "Odisha",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "तेलंगाना",
+        "आंध्र प्रदेश",
+        "ओडिशा",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 1,
+      "trick": "Andhra Pradesh (Ramsar Site)."
+    },
+    {
+      "id": "sgk_rdt_068",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Pangong Tso and Tso Moriri (high-altitude brackish lakes) are located in:",
+      "questionHi": "पैंगोंग त्सो और त्सो मोरीरी (उच्च ऊँचाई वाली झीलें) कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Sikkim",
+        "Ladakh",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "सिक्किम",
+        "लद्दाख",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "Ladakh (Tso Moriri aur Tso Kar Ramsar sites hain)."
+    },
+    {
+      "id": "sgk_rdt_069",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Cholamu Lake (Tso Lhamo — highest lake in India at ~5,330 m) is located in:",
+      "questionHi": "भारत की सबसे ऊँची झील 'चोलामू झील' (त्सो ल्हामो) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Ladakh",
+        "Sikkim",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "लद्दाख",
+        "सिक्किम",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड"
+      ],
+      "correctIndex": 1,
+      "trick": "North Sikkim (Teesta river ka origin area; Gurudongmar Lake bhi Sikkim mein hai)."
+    },
+    {
+      "id": "sgk_rdt_070",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Renuka Wetland (India's SMALLEST Ramsar site) is located in:",
+      "questionHi": "भारत की सबसे छोटी रामसर साइट 'रेणुका वेटलैंड' किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Haryana",
+        "Punjab"
+      ],
+      "optionsHi": [
+        "उत्तराखंड",
+        "हिमाचल प्रदेश",
+        "हरियाणा",
+        "पंजाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Sirmaur district, Himachal Pradesh (Largest Ramsar site = Sundarbans, WB)."
+    },
+    {
+      "id": "sgk_rdt_071",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Which Indian state has the HIGHEST number of Ramsar Wetland Sites?",
+      "questionHi": "भारत के किस राज्य में सर्वाधिक रामसर वेटलैंड साइट्स हैं?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Tamil Nadu",
+        "Odisha",
+        "Punjab"
+      ],
+      "optionsHi": [
+        "उत्तर प्रदेश",
+        "तमिलनाडु",
+        "ओडिशा",
+        "पंजाब"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu #1 hai, uske baad Uttar Pradesh #2."
+    },
+    {
+      "id": "sgk_rdt_072",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "World Wetlands Day is celebrated every year on 2 February to mark the 1971 Ramsar Convention held in:",
+      "questionHi": "2 फ़रवरी को विश्व आर्द्रभूमि दिवस (1971 रामसर कन्वेंशन) किस देश के शहर के नाम पर मनाया जाता है?",
+      "optionsEn": [
+        "Iraq",
+        "Iran",
+        "Egypt",
+        "Turkey"
+      ],
+      "optionsHi": [
+        "इराक",
+        "ईरान",
+        "मिस्र",
+        "तुर्की"
+      ],
+      "correctIndex": 1,
+      "trick": "Ramsar city, Iran (2 February 1971)."
+    },
+    {
+      "id": "sgk_rdt_073",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Deepor Beel (the only Ramsar site in Assam) is located near:",
+      "questionHi": "दीपोर बील (असम की एकमात्र रामसर साइट) किस शहर के पास स्थित है?",
+      "optionsEn": [
+        "Dibrugarh",
+        "Guwahati",
+        "Silchar",
+        "Jorhat"
+      ],
+      "optionsHi": [
+        "डिब्रूगढ़",
+        "गुवाहाटी",
+        "सिलचर",
+        "जोरहाट"
+      ],
+      "correctIndex": 1,
+      "trick": "Guwahati, Assam."
+    },
+    {
+      "id": "sgk_rdt_074",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Umiam Lake (Barapani) is a famous scenic reservoir lake in:",
+      "questionHi": "उमियम झील (बारापानी) किस राज्य की प्रसिद्ध झील है?",
+      "optionsEn": [
+        "Assam",
+        "Meghalaya",
+        "Manipur",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "असम",
+        "मेघालय",
+        "मणिपुर",
+        "मिज़ोरम"
+      ],
+      "correctIndex": 1,
+      "trick": "Near Shillong, Meghalaya."
+    },
+    {
+      "id": "sgk_rdt_075",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Rudrasagar Lake (where Neermahal Water Palace stands) is a Ramsar site in:",
+      "questionHi": "रुद्रसागर झील (जहाँ नीरमहल जल महल स्थित है) किस राज्य की रामसर साइट है?",
+      "optionsEn": [
+        "Assam",
+        "Tripura",
+        "Manipur",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "असम",
+        "त्रिपुरा",
+        "मणिपुर",
+        "पश्चिम बंगाल"
+      ],
+      "correctIndex": 1,
+      "trick": "Tripura."
+    },
+    {
+      "id": "sgk_rdt_076",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Bhoj Wetland (Upper Lake / Bhojtal) is located in which city?",
+      "questionHi": "भोज वेटलैंड (भोजताल) किस शहर में स्थित है?",
+      "optionsEn": [
+        "Indore",
+        "Bhopal",
+        "Ujjain",
+        "Gwalior"
+      ],
+      "optionsHi": [
+        "इंदौर",
+        "भोपाल",
+        "उज्जैन",
+        "ग्वालियर"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhopal, Madhya Pradesh (Raja Bhoj ne 11th century mein banwaya tha)."
+    },
+    {
+      "id": "sgk_rdt_077",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Harike Wetland (confluence of Beas & Sutlej) is a famous Ramsar site in:",
+      "questionHi": "हरिके वेटलैंड (ब्यास और सतलुज का संगम) किस राज्य की प्रसिद्ध रामसर साइट है?",
+      "optionsEn": [
+        "Haryana",
+        "Punjab",
+        "Himachal Pradesh",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "हरियाणा",
+        "पंजाब",
+        "हिमाचल प्रदेश",
+        "राजस्थान"
+      ],
+      "correctIndex": 1,
+      "trick": "Punjab (Indira Gandhi Canal yahin Harike Barrage se nikalti hai!)."
+    },
+    {
+      "id": "sgk_rdt_078",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Roopkund Lake ('Skeleton Lake') and Bhimtal are located in:",
+      "questionHi": "रूपकुंड झील ('कंकाल झील') और भीमताल किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Sikkim",
+        "Jammu & Kashmir"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "सिक्किम",
+        "जम्मू और कश्मीर"
+      ],
+      "correctIndex": 1,
+      "trick": "Uttarakhand (Trick: Jiske end mein 'Taal' ho — Nainital, Bhimtal, Sattal -> 95% Uttarakhand!)."
+    },
+    {
+      "id": "sgk_rdt_079",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Pichola, Fateh Sagar, and Pushkar Lakes are located in:",
+      "questionHi": "पिछोला, फतेह सागर और पुष्कर झीलें किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajasthan (Udaipur ko 'City of Lakes' kehte hain)."
+    },
+    {
+      "id": "sgk_rdt_080",
+      "ruleId": 0,
+      "topic": "Lakes & Ramsar",
+      "questionEn": "Hussain Sagar Lake (connecting twin cities Hyderabad & Secunderabad) is in:",
+      "questionHi": "हुसैन सागर झील (हैदराबाद और सिकंदराबाद को जोड़ने वाली) किस राज्य में है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "तेलंगाना",
+        "कर्नाटक",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 1,
+      "trick": "Telangana (1563 mein Ibrahim Quli Qutb Shah ke samay bani)."
+    },
+    {
+      "id": "sgk_rdt_081",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Konark Sun Temple ('Black Pagoda', Odisha) was built by:",
+      "questionHi": "कोणार्क सूर्य मंदिर ('ब्लैक पैगोडा', ओडिशा) किसने बनवाया था?",
+      "optionsEn": [
+        "Raja Raja Chola I",
+        "Narasimhadeva I",
+        "Anantavarman Chodaganga",
+        "Ashoka"
+      ],
+      "optionsHi": [
+        "राजाराज चोल प्रथम",
+        "नरसिंहदेव प्रथम",
+        "अनंतवर्मन चोडगंगा",
+        "अशोक"
+      ],
+      "correctIndex": 1,
+      "trick": "King Narasimhadeva I (Eastern Ganga Dynasty, 13th century — ₹10 note par bhi chhapa hai!)."
+    },
+    {
+      "id": "sgk_rdt_082",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Jagannath Temple of Puri ('White Pagoda', Odisha) was built by:",
+      "questionHi": "पुरी का जगन्नाथ मंदिर ('व्हाइट पैगोडा', ओडिशा) किसने बनवाया था?",
+      "optionsEn": [
+        "Narasimhadeva I",
+        "Anantavarman Chodaganga Deva",
+        "Kharavela",
+        "Harshavardhana"
+      ],
+      "optionsHi": [
+        "नरसिंहदेव प्रथम",
+        "अनंतवर्मन चोडगंगा देव",
+        "खारवेल",
+        "हर्षवर्धन"
+      ],
+      "correctIndex": 1,
+      "trick": "Anantavarman Chodaganga Deva (Eastern Ganga Dynasty)."
+    },
+    {
+      "id": "sgk_rdt_083",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Brihadeeswarar Temple (Thanjavur, Tamil Nadu — UNESCO) was built by:",
+      "questionHi": "बृहदीश्वर मंदिर (तंजावुर, तमिलनाडु) किस चोल शासक ने बनवाया था?",
+      "optionsEn": [
+        "Raja Raja Chola I",
+        "Rajendra Chola I",
+        "Karikala Chola",
+        "Kulottunga I"
+      ],
+      "optionsHi": [
+        "राजाराज चोल प्रथम",
+        "राजेंद्र चोल प्रथम",
+        "करिकाल चोल",
+        "कुलोत्तुंग प्रथम"
+      ],
+      "correctIndex": 0,
+      "trick": "Raja Raja Chola I (1010 AD — Dravidian style; Gangaikonda Cholapuram = Rajendra Chola I)."
+    },
+    {
+      "id": "sgk_rdt_084",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Khajuraho Group of Monuments (Madhya Pradesh — UNESCO) were built by:",
+      "questionHi": "खजुराहो के मंदिर (मध्य प्रदेश) किस राजवंश के शासकों ने बनवाए थे?",
+      "optionsEn": [
+        "Gupta",
+        "Chandela",
+        "Parmara",
+        "Pratihara"
+      ],
+      "optionsHi": [
+        "गुप्त",
+        "चंदेल",
+        "परमार",
+        "प्रतिहार"
+      ],
+      "correctIndex": 1,
+      "trick": "Chandela Dynasty (Kandariya Mahadeva Temple sabse famous hai — Nagara style)."
+    },
+    {
+      "id": "sgk_rdt_085",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Kailasa Temple (Cave 16, Ellora, Maharashtra — largest monolithic rock-cut temple) was built by:",
+      "questionHi": "एलोरा का कैलाश मंदिर (गुफा 16, सबसे बड़ा एकाश्म मंदिर) किसने बनवाया था?",
+      "optionsEn": [
+        "Pulakeshin II",
+        "Krishna I (Rashtrakuta)",
+        "Narasimhavarman I",
+        "Raja Raja Chola"
+      ],
+      "optionsHi": [
+        "पुलकेशिन द्वितीय",
+        "कृष्ण प्रथम (राष्ट्रकूट)",
+        "नरसिंहवर्मन प्रथम",
+        "राजाराज चोल"
+      ],
+      "correctIndex": 1,
+      "trick": "Rashtrakuta King Krishna I (8th century — upar se neeche ek hi chattan kaat kar banaya gaya)."
+    },
+    {
+      "id": "sgk_rdt_086",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Shore Temple & Pancha Rathas of Mahabalipuram (Tamil Nadu — UNESCO) were built by:",
+      "questionHi": "महाबलीपुरम का शोर मंदिर और पंच रथ (तमिलनाडु) किस वंश ने बनवाए थे?",
+      "optionsEn": [
+        "Chola",
+        "Pallava",
+        "Pandya",
+        "Chera"
+      ],
+      "optionsHi": [
+        "चोल",
+        "पल्लव",
+        "पांड्य",
+        "चेर"
+      ],
+      "correctIndex": 1,
+      "trick": "Pallava Dynasty (Narasimhavarman I & II)."
+    },
+    {
+      "id": "sgk_rdt_087",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Meenakshi Amman Temple (famous for towering Gopurams) is located in:",
+      "questionHi": "मीनाक्षी अम्मन मंदिर (भव्य गोपुरम के लिए प्रसिद्ध) किस शहर में स्थित है?",
+      "optionsEn": [
+        "Thanjavur",
+        "Madurai (Tamil Nadu)",
+        "Kanchipuram",
+        "Rameswaram"
+      ],
+      "optionsHi": [
+        "तंजावुर",
+        "मदुरै (तमिलनाडु)",
+        "कांचीपुरम",
+        "रामेश्वरम"
+      ],
+      "correctIndex": 1,
+      "trick": "Madurai, Tamil Nadu (Vaigai river ke kinare — Pandya rulers)."
+    },
+    {
+      "id": "sgk_rdt_088",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Virupaksha Temple and Vittala Temple (Stone Chariot — ₹50 note) are located at:",
+      "questionHi": "विरुपाक्ष मंदिर और विट्ठल मंदिर (पत्थर का रथ — ₹50 के नोट पर) कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Badami",
+        "Hampi (Karnataka)",
+        "Pattadakal",
+        "Belur"
+      ],
+      "optionsHi": [
+        "बादामी",
+        "हम्पी (कर्नाटक)",
+        "पट्टदकल",
+        "बेलूर"
+      ],
+      "correctIndex": 1,
+      "trick": "Hampi, Karnataka (Vijayanagara Empire, Tungabhadra river — UNESCO site)."
+    },
+    {
+      "id": "sgk_rdt_089",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Hoysaleswara Temple (Halebidu) & Chennakesava Temple (Belur — UNESCO 2023) are in:",
+      "questionHi": "होयसलेश्वर मंदिर (हलेबिदु) और चेन्नाकेशव मंदिर (बेलूर — यूनेस्को 2023) किस राज्य में हैं?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "कर्नाटक",
+        "आंध्र प्रदेश",
+        "केरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Karnataka (Sacred Ensembles of the Hoysalas — 42nd UNESCO site of India!)."
+    },
+    {
+      "id": "sgk_rdt_090",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Ramappa Temple (Kakatiya Rudreshwara — UNESCO 2021, built with floating bricks) is in:",
+      "questionHi": "रामप्पा मंदिर (काकतीय रुद्रेश्वर — तैरती ईंटों से बना, यूनेस्को 2021) किस राज्य में है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "तेलंगाना",
+        "कर्नाटक",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Mulugu district, Telangana (sculptor Ramappa ke naam par rakha gaya ekmatra mandir)."
+    },
+    {
+      "id": "sgk_rdt_091",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Dilwara Jain Temples (world-famous white marble carvings) are located at:",
+      "questionHi": "दिलवाड़ा जैन मंदिर (सफ़ेद संगमरमर की नक्काशी के लिए प्रसिद्ध) कहाँ स्थित हैं?",
+      "optionsEn": [
+        "Udaipur",
+        "Mount Abu (Rajasthan)",
+        "Jaipur",
+        "Jaisalmer"
+      ],
+      "optionsHi": [
+        "उदयपुर",
+        "माउंट आबू (राजस्थान)",
+        "जयपुर",
+        "जैसलमेर"
+      ],
+      "correctIndex": 1,
+      "trick": "Mount Abu, Rajasthan (Vimal Shah — Solanki/Chalukya period)."
+    },
+    {
+      "id": "sgk_rdt_092",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Modhera Sun Temple (Gujarat) was built by King Bhima I of which dynasty?",
+      "questionHi": "मोढेरा सूर्य मंदिर (गुजरात) किस वंश के राजा भीम प्रथम ने बनवाया था?",
+      "optionsEn": [
+        "Gupta",
+        "Solanki (Chalukya)",
+        "Rashtrakuta",
+        "Maurya"
+      ],
+      "optionsHi": [
+        "गुप्त",
+        "सोलंकी (चालुक्य)",
+        "राष्ट्रकूट",
+        "मौर्य"
+      ],
+      "correctIndex": 1,
+      "trick": "Solanki Dynasty (1026 AD, Pushpavati river ke kinare)."
+    },
+    {
+      "id": "sgk_rdt_093",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Martand Sun Temple (built by Lalitaditya Muktapida) is located in:",
+      "questionHi": "मार्तंड सूर्य मंदिर (ललितादित्य मुक्तापीड द्वारा निर्मित) कहाँ स्थित है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Jammu & Kashmir (Anantnag)",
+        "Uttarakhand",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "जम्मू और कश्मीर (अनंतनाग)",
+        "उत्तराखंड",
+        "लद्दाख"
+      ],
+      "correctIndex": 1,
+      "trick": "Anantnag, Jammu & Kashmir (Karkota Dynasty)."
+    },
+    {
+      "id": "sgk_rdt_094",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Kamakhya Temple (one of the 51 Shakti Peethas, site of Ambubachi Mela) is in:",
+      "questionHi": "कामाख्या मंदिर (51 शक्तिपीठों में से एक) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "West Bengal",
+        "Assam (Guwahati)",
+        "Odisha",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "असम (गुवाहाटी)",
+        "ओडिशा",
+        "त्रिपुरा"
+      ],
+      "correctIndex": 1,
+      "trick": "Nilachal Hills, Guwahati, Assam."
+    },
+    {
+      "id": "sgk_rdt_095",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Sabarimala Temple (dedicated to Lord Ayyappa) is located inside Periyar Tiger Reserve in:",
+      "questionHi": "भगवान अयप्पा को समर्पित 'सबरीमाला मंदिर' किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "कर्नाटक",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Pathanamthitta district, Kerala."
+    },
+    {
+      "id": "sgk_rdt_096",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Padmanabhaswamy Temple (known for its immense vault treasures) is in:",
+      "questionHi": "पद्मनाभस्वामी मंदिर किस शहर में स्थित है?",
+      "optionsEn": [
+        "Kochi",
+        "Thiruvananthapuram (Kerala)",
+        "Madurai",
+        "Mysuru"
+      ],
+      "optionsHi": [
+        "कोच्चि",
+        "तिरुवनंतपुरम (केरल)",
+        "मदुरै",
+        "मैसूरु"
+      ],
+      "correctIndex": 1,
+      "trick": "Thiruvananthapuram, Kerala (Lord Vishnu Anantha Shayana posture)."
+    },
+    {
+      "id": "sgk_rdt_097",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Somnath Temple (first of the 12 Jyotirlingas) is located on the western coast of:",
+      "questionHi": "सोमनाथ मंदिर (12 ज्योतिर्लिंगों में प्रथम) किस राज्य के पश्चिमी तट पर स्थित है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Gujarat",
+        "Rajasthan",
+        "Goa"
+      ],
+      "optionsHi": [
+        "महाराष्ट्र",
+        "गुजरात",
+        "राजस्थान",
+        "गोवा"
+      ],
+      "correctIndex": 1,
+      "trick": "Prabhas Patan (Veraval), Gir Somnath district, Gujarat."
+    },
+    {
+      "id": "sgk_rdt_098",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Lingaraja Temple (Kalinga architecture) is located in which city of Odisha?",
+      "questionHi": "लिंगराज मंदिर (कलिंग वास्तुकला) ओडिशा के किस शहर में स्थित है?",
+      "optionsEn": [
+        "Puri",
+        "Bhubaneswar",
+        "Cuttack",
+        "Konark"
+      ],
+      "optionsHi": [
+        "पुरी",
+        "भुवनेश्वर",
+        "कटक",
+        "कोणार्क"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhubaneswar ('Temple City of India')."
+    },
+    {
+      "id": "sgk_rdt_099",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Gomateshwara (Bahubali) monolithic statue (57 ft tall, Mahamastakabhisheka) is at:",
+      "questionHi": "गोमतेश्वर (बाहुबली) की 57 फीट ऊँची एकाश्म प्रतिमा कहाँ स्थित है?",
+      "optionsEn": [
+        "Hampi",
+        "Shravanabelagola (Karnataka)",
+        "Mount Abu",
+        "Palitana"
+      ],
+      "optionsHi": [
+        "हम्पी",
+        "श्रवणबेलगोला (कर्नाटक)",
+        "माउंट आबू",
+        "पालीताना"
+      ],
+      "correctIndex": 1,
+      "trick": "Shravanabelagola, Hassan district, Karnataka (Chavundaraya ne banwayi thi; har 12 saal mein Mahamastakabhisheka)."
+    },
+    {
+      "id": "sgk_rdt_100",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Sanchi Stupa (UNESCO site, ₹200 note) in Madhya Pradesh was originally commissioned by:",
+      "questionHi": "साँची स्तूप (मध्य प्रदेश, ₹200 के नोट पर) का मूल निर्माण किसने करवाया था?",
+      "optionsEn": [
+        "Chandragupta Maurya",
+        "Emperor Ashoka",
+        "Kanishka",
+        "Harshavardhana"
+      ],
+      "optionsHi": [
+        "चंद्रगुप्त मौर्य",
+        "सम्राट अशोक",
+        "कनिष्क",
+        "हर्षवर्धन"
+      ],
+      "correctIndex": 1,
+      "trick": "Emperor Ashoka (3rd century BCE, Raisen district, MP)."
     }
   ]
 }

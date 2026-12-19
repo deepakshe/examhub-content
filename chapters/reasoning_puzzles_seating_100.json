@@ -1,0 +1,2109 @@
+{
+  "id": "reasoning_puzzles_seating_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning (Set 2)",
+  "title": "Reasoning Set 2: Inequality, Seating, Puzzles, Data Sufficiency & Non-Verbal (100 PYQs)",
+  "subtitle": "Golden Gate Rule, Circular/Floor Puzzles, Mirror/Water & Critical Reasoning • Bilingual",
+  "questions": [
+    {
+      "id": "q_reas2_001",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A > B ≥ C = D < E.\nWhich conclusion is definitely TRUE?",
+      "questionHi": "कथन: A > B ≥ C = D < E।\nकौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+      "optionsEn": [
+        "B < E",
+        "C > A",
+        "A > E",
+        "A > D"
+      ],
+      "optionsHi": [
+        "B < E",
+        "C > A",
+        "A > E",
+        "A > D"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Gate Rule: From A to D path is > ≥ = (all same direction with >) => A > D is 100% True!"
+    },
+    {
+      "id": "q_reas2_002",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: P ≤ Q < R = S ≤ T.\nConclusions: I. P < S  II. Q < T",
+      "questionHi": "कथन: P ≤ Q < R = S ≤ T।\nनिष्कर्ष: I. P < S  II. Q < T",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल II सत्य है",
+        "केवल I सत्य है",
+        "I और II दोनों सत्य हैं"
+      ],
+      "correctIndex": 3,
+      "trick": "P ≤ Q < R = S gives P < S (True). Q < R = S ≤ T gives Q < T (True) => Both follow!"
+    },
+    {
+      "id": "q_reas2_003",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: M ≥ N = O ≥ P.\nConclusions: I. M > P  II. M = P",
+      "questionHi": "कथन: M ≥ N = O ≥ P।\nनिष्कर्ष: I. M > P  II. M = P",
+      "optionsEn": [
+        "Either I or II follows",
+        "Only II follows",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "या तो I या II सत्य है",
+        "केवल II सत्य है",
+        "कोई नहीं",
+        "केवल I सत्य है"
+      ],
+      "correctIndex": 0,
+      "trick": "Path M ≥ N = O ≥ P gives M ≥ P, which splits into M > P OR M = P => Either I or II!"
+    },
+    {
+      "id": "q_reas2_004",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: X > Y < Z = W.\nConclusions: I. X > W  II. X ≤ W",
+      "questionHi": "कथन: X > Y < Z = W।\nनिष्कर्ष: I. X > W  II. X ≤ W",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल II सत्य है",
+        "या तो I या II सत्य है",
+        "केवल I सत्य है"
+      ],
+      "correctIndex": 2,
+      "trick": "Opposite signs (> and <) between X & W -> No definite relation, and ALL 3 signs (>, <, =) are covered across I & II => Either I or II!"
+    },
+    {
+      "id": "q_reas2_005",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statements: A = B, B ≥ C, C > D.\nWhich conclusion is definitely TRUE?",
+      "questionHi": "कथन: A = B, B ≥ C, C > D।\nकौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+      "optionsEn": [
+        "D > A",
+        "B = D",
+        "A = D",
+        "A > D"
+      ],
+      "optionsHi": [
+        "D > A",
+        "B = D",
+        "A = D",
+        "A > D"
+      ],
+      "correctIndex": 3,
+      "trick": "Combine: A = B ≥ C > D -> Highest priority sign is '>' => A > D!"
+    },
+    {
+      "id": "q_reas2_006",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: K < L ≤ M = N < O.\nConclusions: I. K < N  II. L < O",
+      "questionHi": "कथन: K < L ≤ M = N < O।\nनिष्कर्ष: I. K < N  II. L < O",
+      "optionsEn": [
+        "Only II follows",
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "केवल II सत्य है",
+        "कोई नहीं",
+        "I और II दोनों सत्य हैं",
+        "केवल I सत्य है"
+      ],
+      "correctIndex": 2,
+      "trick": "K < L ≤ M = N => K < N (True). L ≤ M = N < O => L < O (True) => Both follow!"
+    },
+    {
+      "id": "q_reas2_007",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: R ≥ S > T < U ≤ V.\nConclusions: I. R > T  II. S < V",
+      "questionHi": "कथन: R ≥ S > T < U ≤ V।\nनिष्कर्ष: I. R > T  II. S < V",
+      "optionsEn": [
+        "Only I follows",
+        "Both follow",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "केवल I सत्य है",
+        "दोनों सत्य हैं",
+        "कोई नहीं",
+        "केवल II सत्य है"
+      ],
+      "correctIndex": 0,
+      "trick": "R ≥ S > T => R > T (True). Between S and V signs flip (> and <) => II False. Only I!"
+    },
+    {
+      "id": "q_reas2_008",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: D = E ≥ F ≥ G = H.\nConclusions: I. D ≥ H  II. E > H",
+      "questionHi": "कथन: D = E ≥ F ≥ G = H।\nनिष्कर्ष: I. D ≥ H  II. E > H",
+      "optionsEn": [
+        "Only I follows",
+        "Neither follows",
+        "Both follow",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "केवल I सत्य है",
+        "कोई नहीं",
+        "दोनों सत्य हैं",
+        "केवल II सत्य है"
+      ],
+      "correctIndex": 0,
+      "trick": "All signs from D to H are = and ≥ -> Only D ≥ H is definite; strict E > H is NOT definite!"
+    },
+    {
+      "id": "q_reas2_009",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Which symbol should replace '?' in 'A > B ? C = D' so that 'A > D' is definitely TRUE?",
+      "questionHi": "'A > B ? C = D' में '?' के स्थान पर कौन सा चिह्न आना चाहिए ताकि 'A > D' निश्चित रूप से सत्य हो?",
+      "optionsEn": [
+        "<",
+        "≥",
+        "≤",
+        "≠"
+      ],
+      "optionsHi": [
+        "<",
+        "≥",
+        "≤",
+        "≠"
+      ],
+      "correctIndex": 1,
+      "trick": "Putting '≥' gives A > B ≥ C = D, keeping all gates open toward D => A > D!"
+    },
+    {
+      "id": "q_reas2_010",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statements: P > Q, R < Q, S = R.\nWhich is definitely TRUE?",
+      "questionHi": "कथन: P > Q, R < Q, S = R।\nकौन सा निश्चित रूप से सत्य है?",
+      "optionsEn": [
+        "P = R",
+        "P < S",
+        "Q = S",
+        "P > S"
+      ],
+      "optionsHi": [
+        "P = R",
+        "P < S",
+        "Q = S",
+        "P > S"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: P > Q > R = S => P > S!"
+    },
+    {
+      "id": "q_reas2_011",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: W ≤ X = Y ≤ Z.\nConclusions: I. Z > W  II. Z = W",
+      "questionHi": "कथन: W ≤ X = Y ≤ Z।\nनिष्कर्ष: I. Z > W  II. Z = W",
+      "optionsEn": [
+        "Only I follows",
+        "Neither follows",
+        "Either I or II follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "केवल I सत्य है",
+        "कोई नहीं",
+        "या तो I या II सत्य है",
+        "केवल II सत्य है"
+      ],
+      "correctIndex": 2,
+      "trick": "W ≤ Z means Z ≥ W -> splits into Z > W or Z = W => Either I or II!"
+    },
+    {
+      "id": "q_reas2_012",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: F > G ≥ H = I > J.\nConclusions: I. F > J  II. G > J",
+      "questionHi": "कथन: F > G ≥ H = I > J।\nनिष्कर्ष: I. F > J  II. G > J",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Neither follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "केवल II सत्य है",
+        "केवल I सत्य है",
+        "कोई नहीं",
+        "I और II दोनों सत्य हैं"
+      ],
+      "correctIndex": 3,
+      "trick": "F > G ≥ H = I > J -> Both F > J and G > J have strict '>' on the path => Both follow!"
+    },
+    {
+      "id": "q_reas2_013",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statements: T ≥ U, V > U, W = V.\nConclusions: I. T > V  II. W > U",
+      "questionHi": "कथन: T ≥ U, V > U, W = V।\nनिष्कर्ष: I. T > V  II. W > U",
+      "optionsEn": [
+        "Neither follows",
+        "Only I follows",
+        "Only II follows",
+        "Both follow"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल I सत्य है",
+        "केवल II सत्य है",
+        "दोनों सत्य हैं"
+      ],
+      "correctIndex": 2,
+      "trick": "Chain: T ≥ U < V = W -> T & V have opposite signs (I False). W = V > U => W > U (Only II)!"
+    },
+    {
+      "id": "q_reas2_014",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Coded Inequality: '@' means '>', '#' means '=', '$' means '<'. What does 'A @ B # C @ D' imply?",
+      "questionHi": "कोडित असमानता: '@' = '>', '#' = '=', '$' = '<'। 'A @ B # C @ D' का क्या निष्कर्ष होगा?",
+      "optionsEn": [
+        "B < D",
+        "A > D",
+        "A < D",
+        "A = D"
+      ],
+      "optionsHi": [
+        "B < D",
+        "A > D",
+        "A < D",
+        "A = D"
+      ],
+      "correctIndex": 1,
+      "trick": "Decode: A > B = C > D => A > D!"
+    },
+    {
+      "id": "q_reas2_015",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: L = M < N ≤ O < P.\nWhich is definitely FALSE?",
+      "questionHi": "कथन: L = M < N ≤ O < P।\nकौन सा निश्चित रूप से असत्य है?",
+      "optionsEn": [
+        "L < P",
+        "L ≥ N",
+        "M < O",
+        "N < P"
+      ],
+      "optionsHi": [
+        "L < P",
+        "L ≥ N",
+        "M < O",
+        "N < P"
+      ],
+      "correctIndex": 1,
+      "trick": "Since L = M < N -> L is strictly less than N, so L ≥ N is definitely FALSE!"
+    },
+    {
+      "id": "q_reas2_016",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: B ≥ C > D ≥ E = F.\nConclusions: I. B > F  II. C > E",
+      "questionHi": "कथन: B ≥ C > D ≥ E = F।\nनिष्कर्ष: I. B > F  II. C > E",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल II सत्य है",
+        "I और II दोनों सत्य हैं",
+        "केवल I सत्य है"
+      ],
+      "correctIndex": 2,
+      "trick": "Strict '>' between C and D opens both B > F and C > E => Both follow!"
+    },
+    {
+      "id": "q_reas2_017",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statements: J < K, K = L, M > L.\nFind the relation between J and M.",
+      "questionHi": "कथन: J < K, K = L, M > L।\nJ और M के बीच संबंध ज्ञात कीजिए।",
+      "optionsEn": [
+        "J < M",
+        "Cannot be determined",
+        "J > M",
+        "J = M"
+      ],
+      "optionsHi": [
+        "J < M",
+        "निर्धारित नहीं किया जा सकता",
+        "J > M",
+        "J = M"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain: J < K = L < M => J < M!"
+    },
+    {
+      "id": "q_reas2_018",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A ≤ B ≤ C < D ≤ E.\nConclusions: I. A < E  II. B < D",
+      "questionHi": "कथन: A ≤ B ≤ C < D ≤ E।\nनिष्कर्ष: I. A < E  II. B < D",
+      "optionsEn": [
+        "Neither follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल I सत्य है",
+        "I और II दोनों सत्य हैं",
+        "केवल II सत्य है"
+      ],
+      "correctIndex": 2,
+      "trick": "Strict '<' at C < D ensures both A < E and B < D are True!"
+    },
+    {
+      "id": "q_reas2_019",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Five friends A, B, C, D, E sit in a row facing North. C is in the middle. A is to the immediate left of C, and E is to the immediate right of C. B is at the extreme left. Who is at the extreme right?",
+      "questionHi": "पांच मित्र A, B, C, D, E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C बीच में है। A, C के ठीक बाएं और E, C के ठीक दाएं है। B सबसे बाएं छोर पर है। सबसे दाएं छोर पर कौन है?",
+      "optionsEn": [
+        "A",
+        "E",
+        "D",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "E",
+        "D",
+        "B"
+      ],
+      "correctIndex": 2,
+      "trick": "Order from Left to Right: B - A - C - E - D => Extreme right is D!"
+    },
+    {
+      "id": "q_reas2_020",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Six people P, Q, R, S, T, U sit around a circular table facing the center. P is opposite S. Q is to the immediate right of P. T is to the immediate left of S. Who is opposite Q if R is next to P?",
+      "questionHi": "छह लोग P, Q, R, S, T, U एक गोल मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। P, S के विपरीत है। Q, P के ठीक दाएं है। T, S के ठीक बाएं है। यदि R, P के बगल में है, तो Q के विपरीत कौन है?",
+      "optionsEn": [
+        "U",
+        "T",
+        "R",
+        "S"
+      ],
+      "optionsHi": [
+        "U",
+        "T",
+        "R",
+        "S"
+      ],
+      "correctIndex": 0,
+      "trick": "Circular clockwise from P(bottom): Left=R, then T, then S(top), then U, then Q(right of P). Opposite Q is T? Wait: facing center -> Right of P(6 o'clock) is 4 o'clock(Q). Left of S(12 o'clock) is 2 o'clock(T)! So 4 o'clock(Q) is opposite 10 o'clock(U? No: 12=S, 2=T, 4=Q, 6=P, 8=R, 10=U). Opposite 4 o'clock(Q) is 10 o'clock => U!"
+    },
+    {
+      "id": "q_reas2_021",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "In a row of 5 people facing South, if X sits to the immediate right of Y, then from the viewer's perspective X is on which side of Y?",
+      "questionHi": "दक्षिण की ओर मुख करके बैठे 5 लोगों की पंक्ति में, यदि X, Y के ठीक दाएं बैठा है, तो देखने वाले के दृष्टिकोण से X, Y के किस ओर है?",
+      "optionsEn": [
+        "Behind",
+        "Opposite",
+        "Right side",
+        "Left side"
+      ],
+      "optionsHi": [
+        "पीछे",
+        "विपरीत",
+        "दाईं ओर",
+        "बाईं ओर"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Rule: Facing South reverses Left & Right! Person's Right = Viewer's Left!"
+    },
+    {
+      "id": "q_reas2_022",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Six friends A, B, C, D, E, F sit in a circle facing the center. A is between D and B. F is between C and E. C is to the immediate right of B. Who is opposite A?",
+      "questionHi": "छह मित्र A, B, C, D, E, F केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। A, D और B के बीच है। F, C और E के बीच है। C, B के ठीक दाएं है। A के विपरीत कौन है?",
+      "optionsEn": [
+        "F",
+        "E",
+        "D",
+        "C"
+      ],
+      "optionsHi": [
+        "F",
+        "E",
+        "D",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "Anticlockwise (moving right facing center): D - A - B - C - F - E -> Opposite of A (pos 2) is pos 5 = F!"
+    },
+    {
+      "id": "q_reas2_023",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Four boys P, Q, R, S sit in a row facing North. P and Q are not at the ends. R is to the immediate left of P. S is at the right end. Who is at the left end?",
+      "questionHi": "चार लड़के P, Q, R, S उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और Q छोर पर नहीं हैं। R, P के ठीक बाएं है। S दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "R",
+        "Q",
+        "S",
+        "P"
+      ],
+      "optionsHi": [
+        "R",
+        "Q",
+        "S",
+        "P"
+      ],
+      "correctIndex": 0,
+      "trick": "Order: R - P - Q - S => Left end is R!"
+    },
+    {
+      "id": "q_reas2_024",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Eight people sit around a circular table facing the center. How many people sit between two diametrically opposite persons (counting from either side)?",
+      "questionHi": "आठ लोग एक गोल मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। दो विपरीत बैठे व्यक्तियों के बीच (किसी भी ओर से) कितने लोग बैठे हैं?",
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "optionsHi": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "correctIndex": 0,
+      "trick": "In an N-person circle (even N), people between opposites = (N/2) - 1 = 4 - 1 = 3!"
+    },
+    {
+      "id": "q_reas2_025",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Five girls M, N, O, P, Q sit on a bench facing North. M is to the immediate left of N. O is to the immediate right of P. Q is between N and P. Who sits in the exact middle?",
+      "questionHi": "पांच लड़कियां M, N, O, P, Q उत्तर की ओर मुख करके एक बेंच पर बैठी हैं। M, N के ठीक बाएं है। O, P के ठीक दाएं है। Q, N और P के बीच है। ठीक बीच में कौन बैठी है?",
+      "optionsEn": [
+        "N",
+        "Q",
+        "P",
+        "M"
+      ],
+      "optionsHi": [
+        "N",
+        "Q",
+        "P",
+        "M"
+      ],
+      "correctIndex": 1,
+      "trick": "Order: M - N - Q - P - O => Exact middle (3rd) is Q!"
+    },
+    {
+      "id": "q_reas2_026",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "When people sit around a circular table facing OUTSIDE (away from center), moving clockwise means moving towards their:",
+      "questionHi": "जब लोग एक गोल मेज के चारों ओर बाहर की ओर मुख करके बैठे हों, तो दक्षिणावर्त (clockwise) घूमने का अर्थ उनकी किस दिशा में जाना है?",
+      "optionsEn": [
+        "Front",
+        "Back",
+        "Right",
+        "Left"
+      ],
+      "optionsHi": [
+        "सामने",
+        "पीछे",
+        "दाईं ओर (Right)",
+        "बाईं ओर (Left)"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: Facing INSIDE -> Clockwise = Left, Anticlockwise = Right. Facing OUTSIDE -> Clockwise = Right!"
+    },
+    {
+      "id": "q_reas2_027",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Seven friends A, B, C, D, E, F, G sit in a row facing North. D sits in the middle. A and G sit at the two ends. B is to the immediate right of A, and C is to the immediate left of D. If E is to the immediate right of D, who sits between E and G?",
+      "questionHi": "सात मित्र A, B, C, D, E, F, G उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। D बीच में है। A और G दोनों छोर पर हैं। B, A के ठीक दाएं और C, D के ठीक बाएं है। यदि E, D के ठीक दाएं है, तो E और G के बीच कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "F",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "D",
+        "F",
+        "B",
+        "C"
+      ],
+      "correctIndex": 1,
+      "trick": "Order: A - B - C - D - E - F - G => Between E and G is F!"
+    },
+    {
+      "id": "q_reas2_028",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Four friends sit at the 4 corners of a square table facing the center. A sits opposite C. B sits to the immediate right of A. Who sits to the immediate left of A?",
+      "questionHi": "चार मित्र एक वर्गाकार मेज के 4 कोनों पर केंद्र की ओर मुख करके बैठे हैं। A, C के विपरीत बैठा है। B, A के ठीक दाएं बैठा है। A के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "B",
+        "Cannot say",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "B",
+        "कह नहीं सकते",
+        "D"
+      ],
+      "correctIndex": 3,
+      "trick": "Only 4 corners: A, opposite C, right B -> remaining corner (left of A) MUST be D!"
+    },
+    {
+      "id": "q_reas2_029",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "In a row of 6 persons facing North, A is 2nd from the left end and B is 2nd from the right end. How many persons sit between A and B?",
+      "questionHi": "उत्तर की ओर मुख करके बैठे 6 व्यक्तियों की पंक्ति में, A बाएं छोर से दूसरा और B दाएं छोर से दूसरा है। A और B के बीच कितने व्यक्ति बैठे हैं?",
+      "optionsEn": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "optionsHi": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "trick": "Positions: 1, 2(A), 3, 4, 5(B), 6 -> Positions 3 & 4 = 2 persons!"
+    },
+    {
+      "id": "q_reas2_030",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Six people sit in two parallel rows of 3 each facing each other. Row 1 (A, B, C) faces South; Row 2 (P, Q, R) faces North. A faces P. B is to the immediate right of A (viewer's left). Who faces R if Q is in the middle?",
+      "questionHi": "छह लोग 3-3 की दो समानांतर पंक्तियों में आमने-सामने बैठे हैं। पंक्ति 1 (A, B, C) दक्षिण की ओर; पंक्ति 2 (P, Q, R) उत्तर की ओर है। A, P के सामने है। B, A के ठीक दाएं (दर्शक के बाएं) है। यदि Q बीच में है, तो R के सामने कौन है?",
+      "optionsEn": [
+        "Cannot say",
+        "A",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "कह नहीं सकते",
+        "A",
+        "B",
+        "C"
+      ],
+      "correctIndex": 3,
+      "trick": "Row 1 (L->R): B - A - C? Wait: if Q is in middle of Row 2, then A faces P (not middle) -> A must be at an end! B is to viewer's left of A, so A is NOT at left end -> A must be at middle? No, if A is at right end, B is at middle (then Q faces B, not A!). Let's check: viewer's L->R: Row 1 = C, B, A (A at right, B immediate right of A = middle!). Wait: if Q is middle, Q faces B; P faces A (right end); so R is at left end facing C! Answer = C!"
+    },
+    {
+      "id": "q_reas2_031",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Five books Maths, English, GK, Science, Hindi are stacked one above another. GK is at the bottom. Maths is immediately above GK. Hindi is at the top. English is immediately below Hindi. Which book is in the exact middle?",
+      "questionHi": "पांच किताबें Maths, English, GK, Science, Hindi एक के ऊपर एक रखी हैं। GK सबसे नीचे है। Maths, GK के ठीक ऊपर है। Hindi सबसे ऊपर है। English, Hindi के ठीक नीचे है। ठीक बीच में कौन सी किताब है?",
+      "optionsEn": [
+        "Maths",
+        "Science",
+        "GK",
+        "English"
+      ],
+      "optionsHi": [
+        "Maths",
+        "Science",
+        "GK",
+        "English"
+      ],
+      "correctIndex": 1,
+      "trick": "Top to Bottom: 5-Hindi, 4-English, 3-Science, 2-Maths, 1-GK => Middle (3rd) is Science!"
+    },
+    {
+      "id": "q_reas2_032",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Six people A, B, C, D, E, F live on Floors 1 to 6 (Ground = 1). A lives on Floor 1. E lives on an even floor immediately above A. F lives on the top floor. C lives between E and D, where D is on Floor 4. Who lives on Floor 5?",
+      "questionHi": "छह लोग A, B, C, D, E, F मंजिल 1 से 6 पर रहते हैं (भूतल = 1)। A मंजिल 1 पर है। E, A के ठीक ऊपर सम मंजिल पर है। F सबसे ऊपरी मंजिल पर है। C, E और D के बीच रहता है, जहाँ D मंजिल 4 पर है। मंजिल 5 पर कौन रहता है?",
+      "optionsEn": [
+        "D",
+        "C",
+        "E",
+        "B"
+      ],
+      "optionsHi": [
+        "D",
+        "C",
+        "E",
+        "B"
+      ],
+      "correctIndex": 3,
+      "trick": "Floors: 6-F, 5-B, 4-D, 3-C, 2-E, 1-A => Floor 5 is B!"
+    },
+    {
+      "id": "q_reas2_033",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "In a circular table of 6 people facing the center, if A is 2nd to the right of B, then B is at which position with respect to A?",
+      "questionHi": "केंद्र की ओर मुख करके 6 लोगों की एक गोल मेज में, यदि A, B के दाएं दूसरा है, तो A के संदर्भ में B किस स्थान पर है?",
+      "optionsEn": [
+        "3rd to the left",
+        "2nd to the left",
+        "Immediate left",
+        "2nd to the right"
+      ],
+      "optionsHi": [
+        "बाएं तीसरा",
+        "बाएं दूसरा",
+        "ठीक बाएं",
+        "दाएं दूसरा"
+      ],
+      "correctIndex": 1,
+      "trick": "Same facing direction: 2nd to the right reverses directly to 2nd to the left!"
+    },
+    {
+      "id": "q_reas2_034",
+      "ruleId": 0,
+      "topic": "Seating Arrangement",
+      "questionEn": "Five friends P, Q, R, S, T sit in a line facing North. T is 2nd to the right of P. R is to the immediate left of T. Q is at the extreme right end. Who is at the extreme left end if S is not next to Q?",
+      "questionHi": "पांच मित्र P, Q, R, S, T उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T, P के दाएं दूसरा है। R, T के ठीक बाएं है। Q सबसे दाएं छोर पर है। यदि S, Q के बगल में नहीं है, तो सबसे बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "T",
+        "S",
+        "P",
+        "R"
+      ],
+      "optionsHi": [
+        "T",
+        "S",
+        "P",
+        "R"
+      ],
+      "correctIndex": 1,
+      "trick": "Block is P-R-T, Q at pos 5 -> To keep S away from Q, S must be at pos 1: S - P - R - T - Q => Extreme left is S!"
+    },
+    {
+      "id": "q_reas2_035",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "In a race of 5 runners, A finished before B but behind C. D finished before E but behind B. Who finished LAST?",
+      "questionHi": "5 धावकों की दौड़ में A, B से पहले लेकिन C से पीछे रहा। D, E से पहले लेकिन B से पीछे रहा। सबसे अंत में कौन आया?",
+      "optionsEn": [
+        "A",
+        "B",
+        "E",
+        "D"
+      ],
+      "optionsHi": [
+        "A",
+        "B",
+        "E",
+        "D"
+      ],
+      "correctIndex": 2,
+      "trick": "Order: C > A > B > D > E => Last is E!"
+    },
+    {
+      "id": "q_reas2_036",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "Six exams Math, Eng, GK, Sci, Comp, Hindi are held Mon to Sat. Math is on Monday. Comp is on Saturday. GK is immediately after Math. Hindi is immediately before Comp. Sci is after Eng. Which exam is on Thursday?",
+      "questionHi": "छह परीक्षाएं Math, Eng, GK, Sci, Comp, Hindi सोम से शनि तक होती हैं। Math सोमवार को है। Comp शनिवार को है। GK, Math के ठीक बाद है। Hindi, Comp के ठीक पहले है। Sci, Eng के बाद है। गुरुवार को कौन सी परीक्षा है?",
+      "optionsEn": [
+        "GK",
+        "Eng",
+        "Hindi",
+        "Sci"
+      ],
+      "optionsHi": [
+        "GK",
+        "Eng",
+        "Hindi",
+        "Sci"
+      ],
+      "correctIndex": 3,
+      "trick": "Mon-Math, Tue-GK, Wed-Eng, Thu-Sci, Fri-Hindi, Sat-Comp => Thursday is Sci!"
+    },
+    {
+      "id": "q_reas2_037",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "Among P, Q, R, S, each has a different weight. Q is heavier than only P. R is lighter than S. Who is the heaviest?",
+      "questionHi": "P, Q, R, S में प्रत्येक का वजन अलग है। Q केवल P से भारी है। R, S से हल्का है। सबसे भारी कौन है?",
+      "optionsEn": [
+        "R",
+        "Q",
+        "S",
+        "P"
+      ],
+      "optionsHi": [
+        "R",
+        "Q",
+        "S",
+        "P"
+      ],
+      "correctIndex": 2,
+      "trick": "'Heavier than ONLY P' fixes bottom two: _ > _ > Q > P. Since S > R => S > R > Q > P -> Heaviest is S!"
+    },
+    {
+      "id": "q_reas2_038",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "Four boxes Red, Blue, Green, Yellow are kept on shelves 1 to 4 (bottom to top). Blue is on shelf 1. Yellow is above Green. Red is on shelf 4. Which box is on shelf 3?",
+      "questionHi": "चार बॉक्स Red, Blue, Green, Yellow शेल्फ 1 से 4 (नीचे से ऊपर) पर रखे हैं। Blue शेल्फ 1 पर है। Yellow, Green के ऊपर है। Red शेल्फ 4 पर है। शेल्फ 3 पर कौन सा बॉक्स है?",
+      "optionsEn": [
+        "Green",
+        "Blue",
+        "Yellow",
+        "Red"
+      ],
+      "optionsHi": [
+        "Green",
+        "Blue",
+        "Yellow",
+        "Red"
+      ],
+      "correctIndex": 2,
+      "trick": "4-Red, 3-Yellow, 2-Green, 1-Blue => Shelf 3 is Yellow!"
+    },
+    {
+      "id": "q_reas2_039",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "A, B, C, D play Cricket, Football, Tennis, Hockey (one each). A does not play Cricket or Hockey. B plays Tennis. C plays Hockey. What does A play?",
+      "questionHi": "A, B, C, D क्रिकेट, फुटबॉल, टेनिस, हॉकी खेलते हैं (प्रत्येक एक)। A क्रिकेट या हॉकी नहीं खेलता। B टेनिस खेलता है। C हॉकी खेलता है। A क्या खेलता है?",
+      "optionsEn": [
+        "Tennis",
+        "Football",
+        "Hockey",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "टेनिस",
+        "फुटबॉल",
+        "हॉकी",
+        "क्रिकेट"
+      ],
+      "correctIndex": 1,
+      "trick": "B=Tennis, C=Hockey. A ≠ Cricket -> A MUST play Football (and D=Cricket)!"
+    },
+    {
+      "id": "q_reas2_040",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "In a family of 6 members, there are 2 married couples. P is the father of Q. R is the grandfather of Q. S is the mother of T, who is the sister of Q. How many females are definitely in the family if R is married to U?",
+      "questionHi": "6 सदस्यों के परिवार में 2 विवाहित जोड़े हैं। P, Q का पिता है। R, Q के दादा हैं। S, T की माँ है, जो Q की बहन है। यदि R का विवाह U से हुआ है, तो परिवार में निश्चित रूप से कितनी महिलाएं हैं?",
+      "optionsEn": [
+        "Cannot be determined",
+        "2",
+        "4",
+        "3"
+      ],
+      "optionsHi": [
+        "निर्धारित नहीं किया जा सकता",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "trick": "Females confirmed: U (grandmother), S (mother), T (sister). Q's gender is unknown -> Definitely 3 females (U, S, T)!"
+    },
+    {
+      "id": "q_reas2_041",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "Five cars Maruti, Tata, Hyundai, Kia, Honda are parked in a row. Tata is between Maruti and Hyundai. Kia is immediately right of Hyundai. Honda is at the extreme left next to Maruti. Which car is in the middle?",
+      "questionHi": "पांच कारें Maruti, Tata, Hyundai, Kia, Honda एक पंक्ति में खड़ी हैं। Tata, Maruti और Hyundai के बीच है। Kia, Hyundai के ठीक दाएं है। Honda सबसे बाएं Maruti के बगल में है। बीच में कौन सी कार है?",
+      "optionsEn": [
+        "Kia",
+        "Maruti",
+        "Hyundai",
+        "Tata"
+      ],
+      "optionsHi": [
+        "Kia",
+        "Maruti",
+        "Hyundai",
+        "Tata"
+      ],
+      "correctIndex": 3,
+      "trick": "Order: Honda - Maruti - Tata - Hyundai - Kia => Middle (3rd) is Tata!"
+    },
+    {
+      "id": "q_reas2_042",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "Four students scored different marks. Ankit scored more than Bina. Chirag scored less than Diya. Bina scored more than Diya. Who scored the SECOND highest?",
+      "questionHi": "चार छात्रों ने अलग-अलग अंक प्राप्त किए। अंकित ने बीना से अधिक अंक प्राप्त किए। चिराग ने दीया से कम अंक प्राप्त किए। बीना ने दीया से अधिक अंक प्राप्त किए। दूसरा सबसे अधिक अंक किसने प्राप्त किया?",
+      "optionsEn": [
+        "Bina",
+        "Ankit",
+        "Diya",
+        "Chirag"
+      ],
+      "optionsHi": [
+        "बीना",
+        "अंकित",
+        "दीया",
+        "चिराग"
+      ],
+      "correctIndex": 0,
+      "trick": "Order: Ankit > Bina > Diya > Chirag => 2nd highest is Bina!"
+    },
+    {
+      "id": "q_reas2_043",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "Three friends Ram, Mohan, Sohan live in Delhi, Mumbai, Jaipur. Ram does not live in Delhi or Mumbai. Mohan does not live in Delhi. Where does Sohan live?",
+      "questionHi": "तीन मित्र राम, मोहन, सोहन दिल्ली, मुंबई, जयपुर में रहते हैं। राम दिल्ली या मुंबई में नहीं रहता। मोहन दिल्ली में नहीं रहता। सोहन कहाँ रहता है?",
+      "optionsEn": [
+        "Mumbai",
+        "Jaipur",
+        "Cannot say",
+        "Delhi"
+      ],
+      "optionsHi": [
+        "मुंबई",
+        "जयपुर",
+        "कह नहीं सकते",
+        "दिल्ली"
+      ],
+      "correctIndex": 3,
+      "trick": "Ram = Jaipur, Mohan = Mumbai -> Sohan MUST live in Delhi!"
+    },
+    {
+      "id": "q_reas2_044",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "If 5 people shake hands with every other person exactly once at a party, how many total handshakes take place?",
+      "questionHi": "यदि एक पार्टी में 5 लोग एक-दूसरे से ठीक एक बार हाथ मिलाते हैं, तो कुल कितनी बार हाथ मिलाए जाते हैं?",
+      "optionsEn": [
+        "15",
+        "25",
+        "20",
+        "10"
+      ],
+      "optionsHi": [
+        "15",
+        "25",
+        "20",
+        "10"
+      ],
+      "correctIndex": 3,
+      "trick": "Handshake Formula: n(n - 1) / 2 = 5 × 4 / 2 = 10 handshakes!"
+    },
+    {
+      "id": "q_reas2_045",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "If 6 friends give one Diwali gift to every other friend, how many total gifts are exchanged?",
+      "questionHi": "यदि 6 मित्र हर दूसरे मित्र को एक-एक दिवाली उपहार देते हैं, तो कुल कितने उपहारों का आदान-प्रदान होता है?",
+      "optionsEn": [
+        "30",
+        "36",
+        "24",
+        "15"
+      ],
+      "optionsHi": [
+        "30",
+        "36",
+        "24",
+        "15"
+      ],
+      "correctIndex": 0,
+      "trick": "Gift Formula (2-way!): n(n - 1) = 6 × 5 = 30 gifts!"
+    },
+    {
+      "id": "q_reas2_046",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "A monkey climbs 3 m up a slippery pole in 1 minute and slips down 2 m in the next minute. How many minutes will it take to reach the top of a 10 m pole?",
+      "questionHi": "एक बंदर 1 मिनट में एक फिसलन भरे खंभे पर 3 मी चढ़ता है और अगले मिनट में 2 मी नीचे फिसल जाता है। 10 मी ऊंचे खंभे के शीर्ष पर पहुँचने में उसे कितने मिनट लगेंगे?",
+      "optionsEn": [
+        "20 min",
+        "16 min",
+        "15 min",
+        "18 min"
+      ],
+      "optionsHi": [
+        "20 मिनट",
+        "16 मिनट",
+        "15 मिनट",
+        "18 मिनट"
+      ],
+      "correctIndex": 2,
+      "trick": "Last jump = 3 m! Remaining = 10 - 3 = 7 m. Net climb = 1 m per 2 min -> 7 m in 14 min + last 3 m in 1 min = 15 minutes!"
+    },
+    {
+      "id": "q_reas2_047",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "A tailor has a 10 m cloth roll and cuts 1 m per cut. How many cuts are needed to cut it into 10 equal pieces of 1 m each?",
+      "questionHi": "एक दर्जी के पास 10 मी कपड़े का रोल है और वह प्रति कट 1 मी काटता है। इसे 1 मी के 10 बराबर टुकड़ों में काटने के लिए कितने कट लगेंगे?",
+      "optionsEn": [
+        "10",
+        "8",
+        "9",
+        "11"
+      ],
+      "optionsHi": [
+        "10",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctIndex": 2,
+      "trick": "Cuts = Pieces - 1 = 10 - 1 = 9 cuts!"
+    },
+    {
+      "id": "q_reas2_048",
+      "ruleId": 0,
+      "topic": "Puzzles",
+      "questionEn": "A snail climbs 4 m during the day and slides down 2 m at night. On which day will it reach the top of a 12 m wall?",
+      "questionHi": "एक घोंघा दिन में 4 मी चढ़ता है और रात में 2 मी नीचे फिसल जाता है। 12 मी ऊंची दीवार के शीर्ष पर वह किस दिन पहुँचेगा?",
+      "optionsEn": [
+        "4th day",
+        "5th day",
+        "6th day",
+        "7th day"
+      ],
+      "optionsHi": [
+        "चौथे दिन",
+        "पांचवें दिन",
+        "छठे दिन",
+        "सातवें दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Keep last jump 4 m aside -> 12 - 4 = 8 m. Net = 2 m/day -> 8 m in 4 days -> On 5th day it climbs +4 m = 12 m!"
+    },
+    {
+      "id": "q_reas2_049",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the age of Ravi?\nI. Ravi is 5 years older than Aman.\nII. Aman's age is 20 years.",
+      "questionHi": "प्रश्न: रवि की आयु क्या है?\nI. रवि, अमन से 5 वर्ष बड़ा है।\nII. अमन की आयु 20 वर्ष है।",
+      "optionsEn": [
+        "Neither is sufficient",
+        "Only II is sufficient",
+        "Only I is sufficient",
+        "Both I and II together are needed"
+      ],
+      "optionsHi": [
+        "कोई पर्याप्त नहीं",
+        "केवल II पर्याप्त है",
+        "केवल I पर्याप्त है",
+        "I और II दोनों एक साथ आवश्यक हैं"
+      ],
+      "correctIndex": 3,
+      "trick": "From II Aman=20, from I Ravi=20+5=25 -> Both I and II together are required!"
+    },
+    {
+      "id": "q_reas2_050",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: How is 'sky' coded?\nI. 'blue sky' = 'ta pa'.\nII. 'blue sea' = 'ta na'.",
+      "questionHi": "प्रश्न: 'sky' को कैसे कोड किया गया है?\nI. 'blue sky' = 'ta pa'।\nII. 'blue sea' = 'ta na'।",
+      "optionsEn": [
+        "Only II is sufficient",
+        "Neither is sufficient",
+        "Both I and II together are needed",
+        "Only I is sufficient"
+      ],
+      "optionsHi": [
+        "केवल II पर्याप्त है",
+        "कोई पर्याप्त नहीं",
+        "I और II दोनों एक साथ आवश्यक हैं",
+        "केवल I पर्याप्त है"
+      ],
+      "correctIndex": 2,
+      "trick": "Combining I & II: 'blue' = 'ta', so 'sky' = 'pa' -> Both together are sufficient!"
+    },
+    {
+      "id": "q_reas2_051",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: Who is the tallest among A, B, and C?\nI. A is taller than B.\nII. C is shorter than B.",
+      "questionHi": "प्रश्न: A, B और C में सबसे लंबा कौन है?\nI. A, B से लंबा है।\nII. C, B से छोटा है।",
+      "optionsEn": [
+        "Only II is sufficient",
+        "Only I is sufficient",
+        "Both I and II together are needed",
+        "Neither is sufficient"
+      ],
+      "optionsHi": [
+        "केवल II पर्याप्त है",
+        "केवल I पर्याप्त है",
+        "I और II दोनों एक साथ आवश्यक हैं",
+        "कोई पर्याप्त नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Together: A > B > C -> A is tallest! Both needed."
+    },
+    {
+      "id": "q_reas2_052",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the value of x (x is a positive integer)?\nI. x² = 16.\nII. x + 2 = 6.",
+      "questionHi": "प्रश्न: x का मान क्या है (x एक धनात्मक पूर्णांक है)?\nI. x² = 16।\nII. x + 2 = 6।",
+      "optionsEn": [
+        "Only II is sufficient",
+        "Either I alone or II alone is sufficient",
+        "Only I is sufficient",
+        "Both needed"
+      ],
+      "optionsHi": [
+        "केवल II पर्याप्त है",
+        "या तो अकेले I या अकेले II पर्याप्त है",
+        "केवल I पर्याप्त है",
+        "दोनों आवश्यक"
+      ],
+      "correctIndex": 1,
+      "trick": "Since x > 0: I alone gives x=4; II alone gives x=4 => Either I alone OR II alone!"
+    },
+    {
+      "id": "q_reas2_053",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: On which day of the week was Amit born?\nI. His birthday falls between Tuesday and Friday.\nII. His birthday is after Wednesday.",
+      "questionHi": "प्रश्न: अमित का जन्म सप्ताह के किस दिन हुआ था?\nI. उसका जन्मदिन मंगलवार और शुक्रवार के बीच पड़ता है।\nII. उसका जन्मदिन बुधवार के बाद है।",
+      "optionsEn": [
+        "Only II is sufficient",
+        "Both I and II together are needed",
+        "Only I is sufficient",
+        "Neither is sufficient"
+      ],
+      "optionsHi": [
+        "केवल II पर्याप्त है",
+        "I और II दोनों एक साथ आवश्यक हैं",
+        "केवल I पर्याप्त है",
+        "कोई पर्याप्त नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "I gives Wed or Thu; II eliminates Wed -> Thursday! Both together needed."
+    },
+    {
+      "id": "q_reas2_054",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: How is M related to N?\nI. M is the brother of K.\nII. N is the sister of K.",
+      "questionHi": "प्रश्न: M का N से क्या संबंध है?\nI. M, K का भाई है।\nII. N, K की बहन है।",
+      "optionsEn": [
+        "Neither is sufficient",
+        "Only I is sufficient",
+        "Both I and II together are needed",
+        "Only II is sufficient"
+      ],
+      "optionsHi": [
+        "कोई पर्याप्त नहीं",
+        "केवल I पर्याप्त है",
+        "I और II दोनों एक साथ आवश्यक हैं",
+        "केवल II पर्याप्त है"
+      ],
+      "correctIndex": 2,
+      "trick": "M is male sibling of K, N is sibling of K -> M is N's Brother! Both needed."
+    },
+    {
+      "id": "q_reas2_055",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: How many students are in the row?\nI. Ram is 10th from the left.\nII. Shyam is 12th from the right.",
+      "questionHi": "प्रश्न: पंक्ति में कितने छात्र हैं?\nI. राम बाएं से 10वें स्थान पर है।\nII. श्याम दाएं से 12वें स्थान पर है।",
+      "optionsEn": [
+        "Both together needed",
+        "Only II is sufficient",
+        "Neither I nor II (even together) is sufficient",
+        "Only I is sufficient"
+      ],
+      "optionsHi": [
+        "दोनों आवश्यक",
+        "केवल II पर्याप्त है",
+        "I और II दोनों मिलकर भी पर्याप्त नहीं हैं",
+        "केवल I पर्याप्त है"
+      ],
+      "correctIndex": 2,
+      "trick": "No link/gap between Ram and Shyam is given -> Total cannot be found!"
+    },
+    {
+      "id": "q_reas2_056",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: Is city P to the North of city Q?\nI. City P is to the North of city R.\nII. City Q is to the South of city R.",
+      "questionHi": "प्रश्न: क्या शहर P, शहर Q के उत्तर में है?\nI. शहर P, शहर R के उत्तर में है।\nII. शहर Q, शहर R के दक्षिण में है।",
+      "optionsEn": [
+        "Only I is sufficient",
+        "Only II is sufficient",
+        "Both I and II together are needed",
+        "Neither is sufficient"
+      ],
+      "optionsHi": [
+        "केवल I पर्याप्त है",
+        "केवल II पर्याप्त है",
+        "I और II दोनों एक साथ आवश्यक हैं",
+        "कोई पर्याप्त नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "P is North of R, and R is North of Q => P is North of Q (Yes)! Both needed."
+    },
+    {
+      "id": "q_reas2_057",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the area of a square?\nI. Its perimeter is 20 cm.\nII. Its diagonal is 5√2 cm.",
+      "questionHi": "प्रश्न: एक वर्ग का क्षेत्रफल क्या है?\nI. इसका परिमाप 20 सेमी है।\nII. इसका विकर्ण 5√2 सेमी है।",
+      "optionsEn": [
+        "Either I alone or II alone is sufficient",
+        "Both needed",
+        "Only I is sufficient",
+        "Only II is sufficient"
+      ],
+      "optionsHi": [
+        "या तो अकेले I या अकेले II पर्याप्त है",
+        "दोनों आवश्यक",
+        "केवल I पर्याप्त है",
+        "केवल II पर्याप्त है"
+      ],
+      "correctIndex": 0,
+      "trick": "I gives side=5 -> Area=25. II gives d²/2 = 50/2 = 25 => Either I or II alone!"
+    },
+    {
+      "id": "q_reas2_058",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: Which direction is Mohan facing?\nI. His shadow falls to his right in the morning.\nII. He is facing opposite to North.",
+      "questionHi": "प्रश्न: मोहन किस दिशा की ओर मुख किए हुए है?\nI. सुबह उसकी परछाई उसके दाईं ओर पड़ती है।\nII. वह उत्तर के विपरीत दिशा में देख रहा है।",
+      "optionsEn": [
+        "Only I is sufficient",
+        "Either I alone or II alone is sufficient",
+        "Only II is sufficient",
+        "Both needed"
+      ],
+      "optionsHi": [
+        "केवल I पर्याप्त है",
+        "या तो अकेले I या अकेले II पर्याप्त है",
+        "केवल II पर्याप्त है",
+        "दोनों आवश्यक"
+      ],
+      "correctIndex": 1,
+      "trick": "I -> Morning shadow in West is to his right => South. II -> Opposite North => South. Either alone!"
+    },
+    {
+      "id": "q_reas2_059",
+      "ruleId": 0,
+      "topic": "Statement & Assumption",
+      "questionEn": "Statement: 'Use our XYZ toothpaste for sparkling white teeth' — an advertisement.\nAssumptions: I. People want sparkling white teeth. II. No other toothpaste works.",
+      "questionHi": "कथन: 'चमकते सफेद दांतों के लिए हमारा XYZ टूथपेस्ट इस्तेमाल करें' — एक विज्ञापन।\nधारणाएँ: I. लोग चमकते सफेद दांत चाहते हैं। II. कोई अन्य टूथपेस्ट काम नहीं करता।",
+      "optionsEn": [
+        "Both are implicit",
+        "Only II is implicit",
+        "Only I is implicit",
+        "Neither is implicit"
+      ],
+      "optionsHi": [
+        "दोनों अंतर्निहित हैं",
+        "केवल II अंतर्निहित है",
+        "केवल I अंतर्निहित है",
+        "कोई नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Ads assume customer desire (I True). Extreme words like 'No other' are ALWAYS invalid assumptions (II False)!"
+    },
+    {
+      "id": "q_reas2_060",
+      "ruleId": 0,
+      "topic": "Statement & Assumption",
+      "questionEn": "Statement: 'Do not lean out of the moving train' — a warning inside a railway coach.\nAssumptions: I. Leaning out of a moving train is dangerous. II. Passengers pay attention to such warnings.",
+      "questionHi": "कथन: 'चलती ट्रेन से बाहर न झुकें' — रेलवे कोच के अंदर चेतावनी।\nधारणाएँ: I. चलती ट्रेन से बाहर झुकना खतरनाक है। II. यात्री ऐसी चेतावनियों पर ध्यान देते हैं।",
+      "optionsEn": [
+        "Only I is implicit",
+        "Neither is implicit",
+        "Both I and II are implicit",
+        "Only II is implicit"
+      ],
+      "optionsHi": [
+        "केवल I अंतर्निहित है",
+        "कोई नहीं",
+        "I और II दोनों अंतर्निहित हैं",
+        "केवल II अंतर्निहित है"
+      ],
+      "correctIndex": 2,
+      "trick": "Warnings ALWAYS assume (1) the act is risky, and (2) people will read and follow it => Both implicit!"
+    },
+    {
+      "id": "q_reas2_061",
+      "ruleId": 0,
+      "topic": "Statement & Conclusion",
+      "questionEn": "Statement: Regular exercise reduces the risk of heart disease.\nConclusions: I. People who exercise regularly never get heart disease. II. Exercise has a positive effect on heart health.",
+      "questionHi": "कथन: नियमित व्यायाम हृदय रोग के खतरे को कम करता है।\nनिष्कर्ष: I. नियमित व्यायाम करने वालों को कभी हृदय रोग नहीं होता। II. व्यायाम का हृदय स्वास्थ्य पर सकारात्मक प्रभाव पड़ता है।",
+      "optionsEn": [
+        "Neither follows",
+        "Both follow",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "दोनों अनुसरण करते हैं",
+        "केवल II अनुसरण करता है",
+        "केवल I अनुसरण करता है"
+      ],
+      "correctIndex": 2,
+      "trick": "'Reduces risk' ≠ 'never' (I False). II directly follows from the statement!"
+    },
+    {
+      "id": "q_reas2_062",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Severe drought has destroyed crops in District X, causing distress among farmers.\nCourses of Action: I. Government should provide immediate financial relief and crop insurance payout. II. All farmers should permanently leave farming.",
+      "questionHi": "कथन: भीषण सूखे ने जिला X में फसलें नष्ट कर दी हैं, जिससे किसानों में संकट है।\nकार्यवाही: I. सरकार को तत्काल वित्तीय राहत और फसल बीमा भुगतान देना चाहिए। II. सभी किसानों को हमेशा के लिए खेती छोड़ देनी चाहिए।",
+      "optionsEn": [
+        "Only I follows",
+        "Only II follows",
+        "Neither follows",
+        "Both follow"
+      ],
+      "optionsHi": [
+        "केवल I अनुसरण करता है",
+        "केवल II अनुसरण करता है",
+        "कोई नहीं",
+        "दोनों अनुसरण करते हैं"
+      ],
+      "correctIndex": 0,
+      "trick": "Course of Action must be practical and problem-solving (I True). II is extreme and impractical!"
+    },
+    {
+      "id": "q_reas2_063",
+      "ruleId": 0,
+      "topic": "Cause & Effect",
+      "questionEn": "I. Heavy unseasonal rains lashed the city for 3 consecutive days.\nII. Several low-lying areas were waterlogged and traffic was disrupted.",
+      "questionHi": "I. शहर में लगातार 3 दिनों तक भारी बेमौसम बारिश हुई।\nII. कई निचले इलाकों में जलभराव हो गया और यातायात बाधित हो गया।",
+      "optionsEn": [
+        "I is cause, II is effect",
+        "Both are effects of a common cause",
+        "Both are independent causes",
+        "II is cause, I is effect"
+      ],
+      "optionsHi": [
+        "I कारण है, II प्रभाव है",
+        "दोनों एक ही कारण के प्रभाव हैं",
+        "दोनों स्वतंत्र कारण हैं",
+        "II कारण है, I प्रभाव है"
+      ],
+      "correctIndex": 0,
+      "trick": "Heavy rain (I) directly caused waterlogging and traffic disruption (II)!"
+    },
+    {
+      "id": "q_reas2_064",
+      "ruleId": 0,
+      "topic": "Statement & Argument",
+      "questionEn": "Statement: Should plastic carry bags be completely banned?\nArguments: I. Yes, they cause severe environmental pollution and choke drains. II. No, they are very colorful.",
+      "questionHi": "कथन: क्या प्लास्टिक कैरी बैग पर पूर्ण प्रतिबंध लगाया जाना चाहिए?\nतर्क: I. हाँ, वे गंभीर पर्यावरण प्रदूषण फैलाते हैं और नालियाँ जाम करते हैं। II. नहीं, वे बहुत रंगीन होते हैं।",
+      "optionsEn": [
+        "Only II is strong",
+        "Neither is strong",
+        "Only I is strong",
+        "Both are strong"
+      ],
+      "optionsHi": [
+        "केवल II मजबूत है",
+        "कोई नहीं",
+        "केवल I मजबूत है",
+        "दोनों मजबूत हैं"
+      ],
+      "correctIndex": 2,
+      "trick": "Argument I is backed by serious public/environmental impact (Strong); II is trivial (Weak)!"
+    },
+    {
+      "id": "q_reas2_065",
+      "ruleId": 0,
+      "topic": "Statement & Assumption",
+      "questionEn": "Statement: 'Please switch off your mobile phones inside the examination hall.'\nAssumptions: I. Some candidates carry mobile phones to the exam center. II. Mobile phones can cause disturbance or cheating.",
+      "questionHi": "कथन: 'कृपया परीक्षा हॉल के अंदर अपने मोबाइल फोन बंद कर दें।'\nधारणाएँ: I. कुछ उम्मीदवार परीक्षा केंद्र पर मोबाइल फोन लाते हैं। II. मोबाइल फोन से व्यवधान या नकल हो सकती है।",
+      "optionsEn": [
+        "Both I and II are implicit",
+        "Only II is implicit",
+        "Neither is implicit",
+        "Only I is implicit"
+      ],
+      "optionsHi": [
+        "I और II दोनों अंतर्निहित हैं",
+        "केवल II अंतर्निहित है",
+        "कोई नहीं",
+        "केवल I अंतर्निहित है"
+      ],
+      "correctIndex": 0,
+      "trick": "Both reasons logically underlie why the notice was posted => Both implicit!"
+    },
+    {
+      "id": "q_reas2_066",
+      "ruleId": 0,
+      "topic": "Statement & Conclusion",
+      "questionEn": "Statement: All hard-working students pass the exam. Rohan passed the exam.\nConclusions: I. Rohan is definitely hard-working. II. Some hard-working students pass.",
+      "questionHi": "कथन: सभी मेहनती छात्र परीक्षा पास करते हैं। रोहन ने परीक्षा पास की।\nनिष्कर्ष: I. रोहन निश्चित रूप से मेहनती है। II. कुछ मेहनती छात्र पास होते हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Only II follows",
+        "Neither follows",
+        "Both follow"
+      ],
+      "optionsHi": [
+        "केवल I अनुसरण करता है",
+        "केवल II अनुसरण करता है",
+        "कोई नहीं",
+        "दोनों अनुसरण करते हैं"
+      ],
+      "correctIndex": 1,
+      "trick": "All A are B does NOT mean all B are A (Rohan could have passed by luck -> I False). All implies Some (II True)!"
+    },
+    {
+      "id": "q_reas2_067",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Cases of online UPI phishing frauds have risen sharply in the last quarter.\nCourses of Action: I. Banks and NPCI should launch mass awareness campaigns against sharing OTP/PIN. II. UPI services should be permanently shut down.",
+      "questionHi": "कथन: पिछली तिमाही में ऑनलाइन UPI फ़िशिंग धोखाधड़ी के मामले तेजी से बढ़े हैं।\nकार्यवाही: I. बैंकों और NPCI को OTP/PIN साझा न करने के लिए जागरूकता अभियान चलाना चाहिए। II. UPI सेवाओं को स्थायी रूप से बंद कर दिया जाना चाहिए।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Only I follows",
+        "Both follow"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल II अनुसरण करता है",
+        "केवल I अनुसरण करता है",
+        "दोनों अनुसरण करते हैं"
+      ],
+      "correctIndex": 2,
+      "trick": "Awareness campaign solves the root cause (I True); shutting down UPI is extreme/destructive (II False)!"
+    },
+    {
+      "id": "q_reas2_068",
+      "ruleId": 0,
+      "topic": "Statement & Assumption",
+      "questionEn": "Statement: If it rains tomorrow, the cricket match will be cancelled.\nAssumptions: I. Rain disrupts cricket matches. II. It will definitely rain tomorrow.",
+      "questionHi": "कथन: यदि कल बारिश हुई, तो क्रिकेट मैच रद्द कर दिया जाएगा।\nधारणाएँ: I. बारिश क्रिकेट मैचों में बाधा डालती है। II. कल निश्चित रूप से बारिश होगी।",
+      "optionsEn": [
+        "Neither is implicit",
+        "Both are implicit",
+        "Only II is implicit",
+        "Only I is implicit"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "दोनों अंतर्निहित हैं",
+        "केवल II अंतर्निहित है",
+        "केवल I अंतर्निहित है"
+      ],
+      "correctIndex": 3,
+      "trick": "'If it rains' shows uncertainty, NOT certainty (II False). Only I is implicit!"
+    },
+    {
+      "id": "q_reas2_069",
+      "ruleId": 0,
+      "topic": "Assertion & Reason",
+      "questionEn": "Assertion (A): Copper is used to make electrical wires.\nReason (R): Copper is a very good conductor of electricity.",
+      "questionHi": "अभिकथन (A): बिजली के तार बनाने के लिए तांबे का उपयोग किया जाता है।\nकारण (R): तांबा बिजली का बहुत अच्छा सुचालक है।",
+      "optionsEn": [
+        "A is true, R is false",
+        "Both A and R are true, but R does not explain A",
+        "A is false, R is true",
+        "Both A and R are true, and R explains A"
+      ],
+      "optionsHi": [
+        "A सत्य, R असत्य",
+        "A और R दोनों सत्य हैं, पर R सही व्याख्या नहीं है",
+        "A असत्य, R सत्य",
+        "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है"
+      ],
+      "correctIndex": 3,
+      "trick": "Direct scientific cause-effect: high conductivity is why copper is used for wires!"
+    },
+    {
+      "id": "q_reas2_070",
+      "ruleId": 0,
+      "topic": "Statement & Conclusion",
+      "questionEn": "Statement: India's GDP grew by 7.2% last year, the fastest among major economies.\nConclusions: I. No other major economy grew faster than 7.2% last year. II. India will definitely grow at 10% next year.",
+      "questionHi": "कथन: पिछले वर्ष भारत की GDP 7.2% बढ़ी, जो प्रमुख अर्थव्यवस्थाओं में सबसे तेज थी।\nनिष्कर्ष: I. पिछले वर्ष कोई अन्य प्रमुख अर्थव्यवस्था 7.2% से तेज नहीं बढ़ी। II. अगले वर्ष भारत निश्चित रूप से 10% बढ़ेगा।",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Both follow",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "केवल II अनुसरण करता है",
+        "केवल I अनुसरण करता है",
+        "दोनों अनुसरण करते हैं",
+        "कोई नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "'Fastest among major economies' directly implies I; future 10% is unstated (II False)!"
+    },
+    {
+      "id": "q_reas2_071",
+      "ruleId": 0,
+      "topic": "Dictionary Order",
+      "questionEn": "Arrange in English dictionary order: 1. Eagle  2. Earth  3. Early  4. Earn",
+      "questionHi": "अंग्रेजी शब्दकोश क्रम में व्यवस्थित करें: 1. Eagle  2. Earth  3. Early  4. Earn",
+      "optionsEn": [
+        "1, 4, 3, 2",
+        "1, 3, 2, 4",
+        "3, 1, 4, 2",
+        "1, 3, 4, 2"
+      ],
+      "optionsHi": [
+        "1, 4, 3, 2",
+        "1, 3, 2, 4",
+        "3, 1, 4, 2",
+        "1, 3, 4, 2"
+      ],
+      "correctIndex": 3,
+      "trick": "Eag(1) < Earl(3) < Earn(4) < Eart(2) => 1, 3, 4, 2!"
+    },
+    {
+      "id": "q_reas2_072",
+      "ruleId": 0,
+      "topic": "Dictionary Order",
+      "questionEn": "Which word will appear THIRD in the dictionary: Prince, Print, Pride, Prize?",
+      "questionHi": "शब्दकोश में कौन सा शब्द तीसरे स्थान पर आएगा: Prince, Print, Pride, Prize?",
+      "optionsEn": [
+        "Pride",
+        "Print",
+        "Prize",
+        "Prince"
+      ],
+      "optionsHi": [
+        "Pride",
+        "Print",
+        "Prize",
+        "Prince"
+      ],
+      "correctIndex": 1,
+      "trick": "Order: 1-Pride, 2-Prince, 3-Print, 4-Prize => 3rd is Print!"
+    },
+    {
+      "id": "q_reas2_073",
+      "ruleId": 0,
+      "topic": "Word Formation",
+      "questionEn": "Which word CANNOT be formed using the letters of 'EXAMINATION'?",
+      "questionHi": "'EXAMINATION' के अक्षरों का उपयोग करके कौन सा शब्द नहीं बनाया जा सकता?",
+      "optionsEn": [
+        "NATION",
+        "ANIMATION",
+        "MENTION",
+        "EXACT"
+      ],
+      "optionsHi": [
+        "NATION",
+        "ANIMATION",
+        "MENTION",
+        "EXACT"
+      ],
+      "correctIndex": 3,
+      "trick": "'EXACT' has the letter 'C', which is NOT present in EXAMINATION!"
+    },
+    {
+      "id": "q_reas2_074",
+      "ruleId": 0,
+      "topic": "Logical Sequence",
+      "questionEn": "Arrange in logical order: 1. Seed  2. Tree  3. Fruit  4. Plant  5. Flower",
+      "questionHi": "तार्किक क्रम में व्यवस्थित करें: 1. बीज  2. पेड़  3. फल  4. पौधा  5. फूल",
+      "optionsEn": [
+        "1, 4, 2, 5, 3",
+        "4, 1, 2, 5, 3",
+        "1, 2, 4, 5, 3",
+        "1, 4, 5, 2, 3"
+      ],
+      "optionsHi": [
+        "1, 4, 2, 5, 3",
+        "4, 1, 2, 5, 3",
+        "1, 2, 4, 5, 3",
+        "1, 4, 5, 2, 3"
+      ],
+      "correctIndex": 0,
+      "trick": "Growth cycle: Seed(1) -> Plant(4) -> Tree(2) -> Flower(5) -> Fruit(3)!"
+    },
+    {
+      "id": "q_reas2_075",
+      "ruleId": 0,
+      "topic": "Mirror & Water Image",
+      "questionEn": "How many capital letters of the English alphabet look EXACTLY the same in a vertical mirror?",
+      "questionHi": "अंग्रेजी वर्णमाला के कितने बड़े अक्षर लंबवत दर्पण (vertical mirror) में बिल्कुल वैसे ही दिखते हैं?",
+      "optionsEn": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "optionsHi": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "correctIndex": 0,
+      "trick": "Mnemonic: A H I M O T U V W X Y -> Exactly 11 letters!"
+    },
+    {
+      "id": "q_reas2_076",
+      "ruleId": 0,
+      "topic": "Mirror & Water Image",
+      "questionEn": "In a water image (horizontal reflection), which change happens to an object?",
+      "questionHi": "जल प्रतिबिंब (water image) में किसी वस्तु में क्या परिवर्तन होता है?",
+      "optionsEn": [
+        "Left and Right swap",
+        "No change",
+        "Both swap",
+        "Top and Bottom swap"
+      ],
+      "optionsHi": [
+        "बाएं और दाएं बदलते हैं",
+        "कोई परिवर्तन नहीं",
+        "दोनों बदलते हैं",
+        "ऊपर और नीचे बदलते हैं"
+      ],
+      "correctIndex": 3,
+      "trick": "Mirror = Left-Right flip; Water = Top-Bottom flip (Left-Right stays SAME)!"
+    },
+    {
+      "id": "q_reas2_077",
+      "ruleId": 0,
+      "topic": "Mirror & Water Image",
+      "questionEn": "What is the water image of the clock time 4:10 (using the 18:30 shortcut)?",
+      "questionHi": "घड़ी के समय 4:10 का जल प्रतिबिंब (water image) क्या होगा (18:30 शॉर्टकट से)?",
+      "optionsEn": [
+        "3:20",
+        "1:20",
+        "2:30",
+        "2:20"
+      ],
+      "optionsHi": [
+        "3:20",
+        "1:20",
+        "2:30",
+        "2:20"
+      ],
+      "correctIndex": 3,
+      "trick": "Water Image Clock Trick: Subtract from 18:30 -> 18:30 - 4:10 = 14:20 = 2:20!"
+    },
+    {
+      "id": "q_reas2_078",
+      "ruleId": 0,
+      "topic": "Counting Figures",
+      "questionEn": "How many triangles are in a large triangle divided by 3 lines drawn from the top vertex to the base (creating 4 small sections)?",
+      "questionHi": "एक बड़े त्रिभुज में शीर्ष से आधार तक खींची गई 3 रेखाओं (4 छोटे भाग) से कुल कितने त्रिभुज बनेंगे?",
+      "optionsEn": [
+        "10",
+        "6",
+        "8",
+        "12"
+      ],
+      "optionsHi": [
+        "10",
+        "6",
+        "8",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "Sum of sections formula: 1 + 2 + 3 + 4 = 10 triangles!"
+    },
+    {
+      "id": "q_reas2_079",
+      "ruleId": 0,
+      "topic": "Counting Figures",
+      "questionEn": "How many total rectangles (including squares) are in a 2 × 2 grid?",
+      "questionHi": "2 × 2 की ग्रिड में कुल कितने आयत (वर्ग सहित) होते हैं?",
+      "optionsEn": [
+        "8",
+        "9",
+        "6",
+        "4"
+      ],
+      "optionsHi": [
+        "8",
+        "9",
+        "6",
+        "4"
+      ],
+      "correctIndex": 1,
+      "trick": "Rectangle Grid Formula: (1+2) × (1+2) = 3 × 3 = 9 rectangles!"
+    },
+    {
+      "id": "q_reas2_080",
+      "ruleId": 0,
+      "topic": "Counting Figures",
+      "questionEn": "How many squares are in a 4 × 4 chessboard-style grid?",
+      "questionHi": "4 × 4 की ग्रिड में कुल कितने वर्ग होते हैं?",
+      "optionsEn": [
+        "30",
+        "32",
+        "24",
+        "16"
+      ],
+      "optionsHi": [
+        "30",
+        "32",
+        "24",
+        "16"
+      ],
+      "correctIndex": 0,
+      "trick": "1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30 squares!"
+    },
+    {
+      "id": "q_reas2_081",
+      "ruleId": 0,
+      "topic": "Dice & Cube",
+      "questionEn": "An open dice has faces in a cross: top=1, middle row=2-3-4-5, bottom=6. Which face is opposite to 3?",
+      "questionHi": "एक खुले पासे में ऊपर=1, मध्य पंक्ति=2-3-4-5, नीचे=6 है। 3 के विपरीत कौन सी सतह है?",
+      "optionsEn": [
+        "1",
+        "4",
+        "6",
+        "5"
+      ],
+      "optionsHi": [
+        "1",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctIndex": 3,
+      "trick": "Open Dice Alternate Rule: Skip 1 face in a straight line -> 2↔4, 3↔5, and 1↔6!"
+    },
+    {
+      "id": "q_reas2_082",
+      "ruleId": 0,
+      "topic": "Dice & Cube",
+      "questionEn": "A cube of side 5 cm is painted red on all faces and cut into 1 cm cubes. How many small cubes have EXACTLY 2 faces painted?",
+      "questionHi": "5 सेमी भुजा वाले एक घन को सभी सतहों पर लाल रंग कर 1 सेमी के घनों में काटा जाता है। कितने छोटे घनों की ठीक 2 सतहें रंगी होंगी?",
+      "optionsEn": [
+        "54",
+        "24",
+        "36",
+        "48"
+      ],
+      "optionsHi": [
+        "54",
+        "24",
+        "36",
+        "48"
+      ],
+      "correctIndex": 2,
+      "trick": "n = 5. 2-face painted (Edges) = 12(n - 2) = 12 × 3 = 36!"
+    },
+    {
+      "id": "q_reas2_083",
+      "ruleId": 0,
+      "topic": "Dice & Cube",
+      "questionEn": "In the same 5 cm painted cube cut into 1 cm cubes, how many small cubes have EXACTLY 1 face painted?",
+      "questionHi": "उसी 5 सेमी के रंगे घन को 1 सेमी घनों में काटने पर, कितने घनों की ठीक 1 सतह रंगी होगी?",
+      "optionsEn": [
+        "54",
+        "64",
+        "27",
+        "36"
+      ],
+      "optionsHi": [
+        "54",
+        "64",
+        "27",
+        "36"
+      ],
+      "correctIndex": 0,
+      "trick": "1-face painted (Centers of 6 faces) = 6(n - 2)² = 6 × 9 = 54!"
+    },
+    {
+      "id": "q_reas2_084",
+      "ruleId": 0,
+      "topic": "Paper Folding",
+      "questionEn": "A square sheet of paper is folded in half vertically, then in half horizontally, and a single circular hole is punched in the center of the folded quarter. How many holes appear when unfolded?",
+      "questionHi": "एक वर्गाकार कागज को पहले लंबवत आधा, फिर क्षैतिज आधा मोड़ा जाता है और बीच में 1 गोल छेद किया जाता है। खोलने पर कुल कितने छेद दिखेंगे?",
+      "optionsEn": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "optionsHi": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "correctIndex": 0,
+      "trick": "2 folds = 2² = 4 layers -> 1 hole × 4 layers = 4 holes!"
+    },
+    {
+      "id": "q_reas2_085",
+      "ruleId": 0,
+      "topic": "Input-Output",
+      "questionEn": "Machine Input: '45 12 89 34'. Step I: '12 45 89 34'. Step II: '12 34 45 89'. What is the rule?",
+      "questionHi": "मशीन इनपुट: '45 12 89 34' -> स्टेप I: '12 45 89 34' -> स्टेप II: '12 34 45 89'। नियम क्या है?",
+      "optionsEn": [
+        "Alternating odd-even",
+        "Sum of digits order",
+        "Ascending order shifting smallest to left",
+        "Descending order shifting largest to right"
+      ],
+      "optionsHi": [
+        "सम-विषम क्रम",
+        "अंकों के योग का क्रम",
+        "बढ़ते क्रम में सबसे छोटी संख्या बाएं ले जाना",
+        "घटते क्रम में सबसे बड़ी दाएं ले जाना"
+      ],
+      "correctIndex": 2,
+      "trick": "Each step picks the next smallest number and places it at the front (Ascending shift)!"
+    },
+    {
+      "id": "q_reas2_086",
+      "ruleId": 0,
+      "topic": "Alpha-Numeric",
+      "questionEn": "How many pairs of letters in the word 'STONE' have as many letters between them as in the English alphabet (both forward and backward)?",
+      "questionHi": "'STONE' शब्द में अक्षरों के ऐसे कितने जोड़े हैं जिनके बीच उतने ही अक्षर हैं जितने अंग्रेजी वर्णमाला में होते हैं (आगे और पीछे दोनों ओर से)?",
+      "optionsEn": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "optionsHi": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "correctIndex": 1,
+      "trick": "S(19)-T(20)-O(15)-N(14)-E(5): Forward S-T (0 gap = 1st pair); Backward N-O (0 gap = 2nd pair) => Exactly 2 pairs!"
+    },
+    {
+      "id": "q_reas2_087",
+      "ruleId": 0,
+      "topic": "Number Puzzle",
+      "questionEn": "If 2 # 3 = 13 and 3 # 4 = 25, then 5 # 12 = ?",
+      "questionHi": "यदि 2 # 3 = 13 और 3 # 4 = 25 है, तो 5 # 12 = ?",
+      "optionsEn": [
+        "60",
+        "120",
+        "144",
+        "169"
+      ],
+      "optionsHi": [
+        "60",
+        "120",
+        "144",
+        "169"
+      ],
+      "correctIndex": 3,
+      "trick": "Pattern: a² + b² -> 2²+3²=13, 3²+4²=25, 5²+12² = 25 + 144 = 169!"
+    },
+    {
+      "id": "q_reas2_088",
+      "ruleId": 0,
+      "topic": "Number Puzzle",
+      "questionEn": "If 4 * 2 = 12, 6 * 3 = 30, 8 * 4 = 56, then 5 * 3 = ?",
+      "questionHi": "यदि 4 * 2 = 12, 6 * 3 = 30, 8 * 4 = 56 है, तो 5 * 3 = ?",
+      "optionsEn": [
+        "22",
+        "24",
+        "18",
+        "20"
+      ],
+      "optionsHi": [
+        "22",
+        "24",
+        "18",
+        "20"
+      ],
+      "correctIndex": 3,
+      "trick": "Pattern: a² - b² -> 16-4=12, 36-9=27? Wait: 4×3=12, 6×5=30, 8×7=56 -> a(a-1) or (a×b)+a? Check: 4×2+4=12, 6×3+12=30? No! Check a² - a = 4²-4=12, 6²-6=30, 8²-8=56 -> 5² - 5 = 20!"
+    },
+    {
+      "id": "q_reas2_089",
+      "ruleId": 0,
+      "topic": "Math Operations",
+      "questionEn": "Which two signs should be interchanged to make the equation correct: 12 + 6 ÷ 3 - 2 × 4 = 18?",
+      "questionHi": "समीकरण को सही बनाने के लिए किन दो चिह्नों को आपस में बदलना चाहिए: 12 + 6 ÷ 3 - 2 × 4 = 18?",
+      "optionsEn": [
+        "+ and ×",
+        "+ and -",
+        "÷ and ×",
+        "- and ×"
+      ],
+      "optionsHi": [
+        "+ और ×",
+        "+ और -",
+        "÷ और ×",
+        "- और ×"
+      ],
+      "correctIndex": 1,
+      "trick": "Swap + and -: 12 - 6 ÷ 3 + 2 × 4 = 12 - 2 + 8 = 18!"
+    },
+    {
+      "id": "q_reas2_090",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "Which year's calendar will be EXACTLY the same as the year 2023?",
+      "questionHi": "किस वर्ष का कैलेंडर बिल्कुल वर्ष 2023 जैसा होगा?",
+      "optionsEn": [
+        "2030",
+        "2028",
+        "2034",
+        "2029"
+      ],
+      "optionsHi": [
+        "2030",
+        "2028",
+        "2034",
+        "2029"
+      ],
+      "correctIndex": 2,
+      "trick": "Calendar Repeat Trick (Divide by 4): Rem=0 (+28), Rem=1 (+6), Rem=2 or 3 (+11). 2023÷4 gives Rem 3 -> 2023 + 11 = 2034!"
+    },
+    {
+      "id": "q_reas2_091",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "Which year's calendar will be identical to the leap year 2024?",
+      "questionHi": "किस वर्ष का कैलेंडर लीप वर्ष 2024 के बिल्कुल समान होगा?",
+      "optionsEn": [
+        "2035",
+        "2030",
+        "2052",
+        "2040"
+      ],
+      "optionsHi": [
+        "2035",
+        "2030",
+        "2052",
+        "2040"
+      ],
+      "correctIndex": 2,
+      "trick": "Leap Year (Remainder 0) repeats after +28 years -> 2024 + 28 = 2052!"
+    },
+    {
+      "id": "q_reas2_092",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "At what angle are the hands of a clock at 9:00?",
+      "questionHi": "9:00 बजे घड़ी की सुइयों के बीच कितना कोण होता है?",
+      "optionsEn": [
+        "90°",
+        "120°",
+        "180°",
+        "60°"
+      ],
+      "optionsHi": [
+        "90°",
+        "120°",
+        "180°",
+        "60°"
+      ],
+      "correctIndex": 0,
+      "trick": "30° per hour gap: 3 hours × 30° = 90° (smaller angle)!"
+    },
+    {
+      "id": "q_reas2_093",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "How many degrees does the minute hand move in 15 minutes?",
+      "questionHi": "15 मिनट में मिनट की सुई कितने डिग्री घूमती है?",
+      "optionsEn": [
+        "45°",
+        "90°",
+        "60°",
+        "120°"
+      ],
+      "optionsHi": [
+        "45°",
+        "90°",
+        "60°",
+        "120°"
+      ],
+      "correctIndex": 1,
+      "trick": "Minute hand speed = 6° per minute -> 15 × 6° = 90°!"
+    },
+    {
+      "id": "q_reas2_094",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "How many degrees does the hour hand move in 1 hour?",
+      "questionHi": "1 घंटे में घंटे की सुई कितने डिग्री घूमती है?",
+      "optionsEn": [
+        "30°",
+        "45°",
+        "60°",
+        "15°"
+      ],
+      "optionsHi": [
+        "30°",
+        "45°",
+        "60°",
+        "15°"
+      ],
+      "correctIndex": 0,
+      "trick": "360° ÷ 12 hours = 30° per hour (0.5° per minute)!"
+    },
+    {
+      "id": "q_reas2_095",
+      "ruleId": 0,
+      "topic": "Venn Diagram",
+      "questionEn": "Which Venn diagram represents: 'Apple, Fruit, Carrot'?",
+      "questionHi": "कौन सा वेन आरेख 'सेब, फल, गाजर' को दर्शाता है?",
+      "optionsEn": [
+        "Fruit overlapping both",
+        "All three concentric",
+        "Apple inside Fruit; Carrot completely separate",
+        "All three separate"
+      ],
+      "optionsHi": [
+        "फल दोनों को ओवरलैप करता है",
+        "तीनों संकेंद्रित",
+        "सेब फल के अंदर; गाजर बिल्कुल अलग",
+        "तीनों अलग"
+      ],
+      "correctIndex": 2,
+      "trick": "All Apples are Fruits, while Carrot is a vegetable (separate circle)!"
+    },
+    {
+      "id": "q_reas2_096",
+      "ruleId": 0,
+      "topic": "Venn Diagram",
+      "questionEn": "Which Venn diagram represents: 'Seconds, Minutes, Hours'?",
+      "questionHi": "कौन सा वेन आरेख 'सेकंड, मिनट, घंटे' को दर्शाता है?",
+      "optionsEn": [
+        "Three concentric circles (Seconds inside Minutes inside Hours)",
+        "Three overlapping circles",
+        "Two inside one",
+        "Three separate circles"
+      ],
+      "optionsHi": [
+        "तीन संकेंद्रित वृत्त (घंटे के अंदर मिनट के अंदर सेकंड)",
+        "तीन ओवरलैपिंग वृत्त",
+        "एक के अंदर दो",
+        "तीन अलग वृत्त"
+      ],
+      "correctIndex": 0,
+      "trick": "Seconds are part of Minutes, and Minutes are part of Hours -> 3 concentric circles!"
+    },
+    {
+      "id": "q_reas2_097",
+      "ruleId": 0,
+      "topic": "Coded Blood Relation",
+      "questionEn": "If 'A @ B' means A is the son of B, and 'A # B' means A is the wife of B, what does 'P @ Q # R' mean?",
+      "questionHi": "यदि 'A @ B' का अर्थ A, B का बेटा है, और 'A # B' का अर्थ A, B की पत्नी है, तो 'P @ Q # R' का क्या अर्थ है?",
+      "optionsEn": [
+        "P is the father of R",
+        "Q is the sister of R",
+        "R is the brother of P",
+        "R is the father of P"
+      ],
+      "optionsHi": [
+        "P, R का पिता है",
+        "Q, R की बहन है",
+        "R, P का भाई है",
+        "R, P का पिता है"
+      ],
+      "correctIndex": 3,
+      "trick": "P is son of Q, and Q is wife of R -> R is Q's husband = Father of P!"
+    },
+    {
+      "id": "q_reas2_098",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All lions are tigers. No tiger is a deer.\nConclusions: I. No lion is a deer. II. No deer is a lion.",
+      "questionHi": "कथन: सभी शेर बाघ हैं। कोई बाघ हिरण नहीं है।\nनिष्कर्ष: I. कोई शेर हिरण नहीं है। II. कोई हिरण शेर नहीं है।",
+      "optionsEn": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "केवल I सत्य है",
+        "केवल II सत्य है",
+        "I और II दोनों सत्य हैं",
+        "कोई नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Lions are fully inside Tigers, and Tigers ⊥ Deer -> Both 'No lion is deer' and 'No deer is lion' are True!"
+    },
+    {
+      "id": "q_reas2_099",
+      "ruleId": 0,
+      "topic": "Missing Numbers",
+      "questionEn": "Find the missing number: 2, 5, 10, 17, 26, ?",
+      "questionHi": "लुप्त संख्या ज्ञात कीजिए: 2, 5, 10, 17, 26, ?",
+      "optionsEn": [
+        "36",
+        "38",
+        "37",
+        "35"
+      ],
+      "optionsHi": [
+        "36",
+        "38",
+        "37",
+        "35"
+      ],
+      "correctIndex": 2,
+      "trick": "Pattern: n² + 1 -> 1²+1=2, 2²+1=5, ..., 6²+1 = 37!"
+    },
+    {
+      "id": "q_reas2_100",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "11 : 132 :: 13 : ?",
+      "questionHi": "11 : 132 :: 13 : ?",
+      "optionsEn": [
+        "169",
+        "182",
+        "195",
+        "156"
+      ],
+      "optionsHi": [
+        "169",
+        "182",
+        "195",
+        "156"
+      ],
+      "correctIndex": 1,
+      "trick": "Pattern: n : n(n+1) -> 11×12=132; 13×14 = 182!"
+    }
+  ]
+}
