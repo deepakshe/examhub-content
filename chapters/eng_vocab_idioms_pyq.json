@@ -1,0 +1,219 @@
+{
+  "id": "eng_vocab_idioms_pyq",
+  "section": "english",
+  "subject": "English Vocab & Idioms",
+  "title": "High-Freq Vocab & Idioms PYQs",
+  "subtitle": "Bilingual Meaning + Desi Mnemonics for Instant Recall",
+  "questions": [
+    {
+      "id": "eng_vi_001",
+      "ruleId": 0,
+      "topic": "Vocab",
+      "questionEn": "Choose the synonym of 'EPHEMERAL':",
+      "questionHi": "'EPHEMERAL' का समानार्थी (Synonym) चुनें:",
+      "optionsEn": [
+        "Permanent",
+        "Short-lived",
+        "Enormous",
+        "Ancient"
+      ],
+      "optionsHi": [
+        "स्थायी",
+        "क्षणिक (थोड़ी देर टिकने वाला)",
+        "विशाल",
+        "प्राचीन"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: FM radio par gaana thodi der chalta hai -> Short-lived."
+    },
+    {
+      "id": "eng_vi_002",
+      "ruleId": 0,
+      "topic": "Vocab",
+      "questionEn": "Choose the synonym of 'PERNICIOUS':",
+      "questionHi": "'PERNICIOUS' का समानार्थी (Synonym) चुनें:",
+      "optionsEn": [
+        "Beneficial",
+        "Harmful",
+        "Cheerful",
+        "Cautious"
+      ],
+      "optionsHi": [
+        "लाभदायक",
+        "हानिकारक / घातक",
+        "प्रसन्न",
+        "सतर्क"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Baasi Paneer pet ke liye Pernicious (harmful) hota hai."
+    },
+    {
+      "id": "eng_vi_003",
+      "ruleId": 0,
+      "topic": "Vocab",
+      "questionEn": "Choose the synonym of 'LOQUACIOUS':",
+      "questionHi": "'LOQUACIOUS' का समानार्थी (Synonym) चुनें:",
+      "optionsEn": [
+        "Silent",
+        "Talkative",
+        "Shy",
+        "Angry"
+      ],
+      "optionsHi": [
+        "शांत",
+        "बातूनी (अधिक बोलने वाला)",
+        "शर्मीला",
+        "क्रोधित"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Lok (logon) se har waqt batiyane wala = Talkative."
+    },
+    {
+      "id": "eng_vi_004",
+      "ruleId": 0,
+      "topic": "Vocab",
+      "questionEn": "Choose the antonym of 'FRUGAL':",
+      "questionHi": "'FRUGAL' का विलोम (Antonym) चुनें:",
+      "optionsEn": [
+        "Economical",
+        "Thrifty",
+        "Extravagant",
+        "Careful"
+      ],
+      "optionsHi": [
+        "किफ़ायती",
+        "मितव्ययी",
+        "फ़िज़ूलख़र्च",
+        "सावधान"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick: Frugal = kifayati; opposite = Extravagant (fizoolkharch)."
+    },
+    {
+      "id": "eng_vi_005",
+      "ruleId": 0,
+      "topic": "Vocab",
+      "questionEn": "Choose the synonym of 'DILIGENT':",
+      "questionHi": "'DILIGENT' का समानार्थी (Synonym) चुनें:",
+      "optionsEn": [
+        "Lazy",
+        "Hardworking",
+        "Careless",
+        "Rude"
+      ],
+      "optionsHi": [
+        "आलसी",
+        "मेहनती",
+        "लापरवाह",
+        "अशिष्ट"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: Delhi ke agent din-raat mehnat karte hain -> Hardworking."
+    },
+    {
+      "id": "eng_vi_006",
+      "ruleId": 0,
+      "topic": "Idioms",
+      "questionEn": "Meaning of the idiom 'Burn the midnight oil':",
+      "questionHi": "मुहावरे 'Burn the midnight oil' का सही अर्थ है:",
+      "optionsEn": [
+        "Waste fuel",
+        "Work or study late into the night",
+        "Start a fire",
+        "Sleep early"
+      ],
+      "optionsHi": [
+        "ईंधन बर्बाद करना",
+        "देर रात तक जागकर कड़ी मेहनत/पढ़ाई करना",
+        "आग लगाना",
+        "जल्दी सोना"
+      ],
+      "correctIndex": 1,
+      "trick": "Der raat tak jaag kar padhai karna."
+    },
+    {
+      "id": "eng_vi_007",
+      "ruleId": 0,
+      "topic": "Idioms",
+      "questionEn": "Meaning of 'Spill the beans':",
+      "questionHi": "'Spill the beans' का सही अर्थ क्या है?",
+      "optionsEn": [
+        "Cook dinner",
+        "Reveal a secret",
+        "Drop groceries",
+        "Stay quiet"
+      ],
+      "optionsHi": [
+        "खाना पकाना",
+        "कोई राज़ खोल देना",
+        "सामान गिराना",
+        "चुप रहना"
+      ],
+      "correctIndex": 1,
+      "trick": "Galti ya jaan-bujh kar koi secret bata dena."
+    },
+    {
+      "id": "eng_vi_008",
+      "ruleId": 0,
+      "topic": "Idioms",
+      "questionEn": "Meaning of 'Once in a blue moon':",
+      "questionHi": "'Once in a blue moon' का अर्थ है:",
+      "optionsEn": [
+        "Every night",
+        "Very rarely",
+        "Once a month",
+        "Frequently"
+      ],
+      "optionsHi": [
+        "हर रात",
+        "बहुत ही कम (ईद का चाँद)",
+        "महीने में एक बार",
+        "बार-बार"
+      ],
+      "correctIndex": 1,
+      "trick": "Bahut kam hone wali ghatna."
+    },
+    {
+      "id": "eng_vi_009",
+      "ruleId": 0,
+      "topic": "Idioms",
+      "questionEn": "Meaning of 'Break the ice':",
+      "questionHi": "'Break the ice' का सही अर्थ है:",
+      "optionsEn": [
+        "Melt snow",
+        "Start a conversation to ease awkwardness",
+        "End a friendship",
+        "Make noise"
+      ],
+      "optionsHi": [
+        "बर्फ़ पिघलाना",
+        "चुप्पी तोड़कर बातचीत शुरू करना",
+        "दोस्ती तोड़ना",
+        "शोर मचाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Ajnabiyon ke beech chuppi tod kar baat shuru karna."
+    },
+    {
+      "id": "eng_vi_010",
+      "ruleId": 0,
+      "topic": "Idioms",
+      "questionEn": "Meaning of 'Throw in the towel':",
+      "questionHi": "'Throw in the towel' का सही अर्थ है:",
+      "optionsEn": [
+        "Clean the room",
+        "Admit defeat and give up",
+        "Start a fight",
+        "Win easily"
+      ],
+      "optionsHi": [
+        "कमरा साफ़ करना",
+        "हार मान लेना",
+        "लड़ाई शुरू करना",
+        "आसानी से जीतना"
+      ],
+      "correctIndex": 1,
+      "trick": "Boxing mein coach towel phenk kar haar maan leta hai."
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "ca_2026_national_space_awards",
+  "section": "ca",
+  "subject": "Current Affairs",
+  "title": "Space, Defence, International & Awards",
+  "subtitle": "ISRO Missions, Global HQs, Defence & National Days",
+  "questions": [
+    {
+      "id": "ca_ns_001",
+      "ruleId": 0,
+      "topic": "Space & ISRO",
+      "questionEn": "Chandrayaan-3's lunar landing site is officially named:",
+      "questionHi": "चंद्रयान-3 के चंद्रमा पर लैंडिंग स्थल का आधिकारिक नाम क्या रखा गया है?",
+      "optionsEn": [
+        "Tiranga Point",
+        "Shiv Shakti Point",
+        "Vikram Point",
+        "Jawahar Point"
+      ],
+      "optionsHi": [
+        "तिरंगा पॉइंट",
+        "शिव शक्ति पॉइंट",
+        "विक्रम पॉइंट",
+        "जवाहर पॉइंट"
+      ],
+      "correctIndex": 1,
+      "trick": "Shiv Shakti Point — 23 August ko National Space Day manaya jata hai."
+    },
+    {
+      "id": "ca_ns_002",
+      "ruleId": 0,
+      "topic": "Space & ISRO",
+      "questionEn": "India's Aditya-L1 solar mission orbits around which Lagrange point?",
+      "questionHi": "भारत का आदित्य-L1 सूर्य मिशन किस लैग्रेंज बिंदु के चारों ओर स्थित है?",
+      "optionsEn": [
+        "L1 Point",
+        "L2 Point",
+        "L3 Point",
+        "L4 Point"
+      ],
+      "optionsHi": [
+        "L1 बिंदु",
+        "L2 बिंदु",
+        "L3 बिंदु",
+        "L4 बिंदु"
+      ],
+      "correctIndex": 0,
+      "trick": "Sun-Earth L1 point (~15 lakh km from Earth)."
+    },
+    {
+      "id": "ca_ns_003",
+      "ruleId": 0,
+      "topic": "International",
+      "questionEn": "Where is the headquarters of the International Solar Alliance (ISA)?",
+      "questionHi": "अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New Delhi",
+        "Gurugram",
+        "Geneva",
+        "Paris"
+      ],
+      "optionsHi": [
+        "नई दिल्ली",
+        "गुरुग्राम",
+        "जिनेवा",
+        "पेरिस"
+      ],
+      "correctIndex": 1,
+      "trick": "Gurugram, Haryana — India mein headquartered pehli treaty-based international org."
+    },
+    {
+      "id": "ca_ns_004",
+      "ruleId": 0,
+      "topic": "International",
+      "questionEn": "Where is the headquarters of the New Development Bank (BRICS Bank)?",
+      "questionHi": "न्यू डेवलपमेंट बैंक (BRICS बैंक) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Beijing",
+        "Shanghai",
+        "New Delhi",
+        "Johannesburg"
+      ],
+      "optionsHi": [
+        "बीजिंग",
+        "शंघाई",
+        "नई दिल्ली",
+        "जोहान्सबर्ग"
+      ],
+      "correctIndex": 1,
+      "trick": "NDB = Shanghai; AIIB = Beijing (exam mein sabse zyada confuse karta hai!)."
+    },
+    {
+      "id": "ca_ns_005",
+      "ruleId": 0,
+      "topic": "International",
+      "questionEn": "Which regional bloc became a permanent member of the G20 during India's Presidency?",
+      "questionHi": "भारत की अध्यक्षता के दौरान कौन-सा क्षेत्रीय समूह G20 का स्थायी सदस्य बना?",
+      "optionsEn": [
+        "ECOWAS",
+        "African Union",
+        "SADC",
+        "COMESA"
+      ],
+      "optionsHi": [
+        "इकोवास",
+        "अफ़्रीकी संघ (African Union)",
+        "SADC",
+        "COMESA"
+      ],
+      "correctIndex": 1,
+      "trick": "African Union (55 countries) joined at New Delhi G20 Summit."
+    },
+    {
+      "id": "ca_ns_006",
+      "ruleId": 0,
+      "topic": "Defence",
+      "questionEn": "Which is India's first indigenously built aircraft carrier?",
+      "questionHi": "भारत का पहला स्वदेशी रूप से निर्मित विमानवाहक पोत (Aircraft Carrier) कौन-सा है?",
+      "optionsEn": [
+        "INS Vikramaditya",
+        "INS Vikrant",
+        "INS Arihant",
+        "INS Visakhapatnam"
+      ],
+      "optionsHi": [
+        "INS विक्रमादित्य",
+        "INS विक्रांत",
+        "INS अरिहंत",
+        "INS विशाखापत्तनम"
+      ],
+      "correctIndex": 1,
+      "trick": "INS Vikrant (IAC-1), built by Cochin Shipyard Limited."
+    },
+    {
+      "id": "ca_ns_007",
+      "ruleId": 0,
+      "topic": "Awards",
+      "questionEn": "Dadasaheb Phalke Award is India's highest honour in which field?",
+      "questionHi": "दादासाहेब फाल्के पुरस्कार किस क्षेत्र में भारत का सर्वोच्च सम्मान है?",
+      "optionsEn": [
+        "Literature",
+        "Cinema",
+        "Sports",
+        "Classical Music"
+      ],
+      "optionsHi": [
+        "साहित्य",
+        "सिनेमा",
+        "खेल",
+        "शास्त्रीय संगीत"
+      ],
+      "correctIndex": 1,
+      "trick": "Cinema (1969 mein shuru; pehli winner: Devika Rani)."
+    },
+    {
+      "id": "ca_ns_008",
+      "ruleId": 0,
+      "topic": "Days",
+      "questionEn": "National Voters' Day is celebrated every year on:",
+      "questionHi": "राष्ट्रीय मतदाता दिवस हर साल कब मनाया जाता है?",
+      "optionsEn": [
+        "12 January",
+        "25 January",
+        "26 January",
+        "30 January"
+      ],
+      "optionsHi": [
+        "12 जनवरी",
+        "25 जनवरी",
+        "26 जनवरी",
+        "30 जनवरी"
+      ],
+      "correctIndex": 1,
+      "trick": "25 January (Election Commission of India ki sthapna 25 Jan 1950 ko hui thi)."
+    },
+    {
+      "id": "ca_ns_009",
+      "ruleId": 0,
+      "topic": "Days",
+      "questionEn": "National Science Day (28 February) commemorates:",
+      "questionHi": "राष्ट्रीय विज्ञान दिवस (28 फ़रवरी) किसकी याद में मनाया जाता है?",
+      "optionsEn": [
+        "ISRO Foundation",
+        "Discovery of Raman Effect",
+        "Pokhran Test",
+        "Dr. Kalam's Birthday"
+      ],
+      "optionsHi": [
+        "इसरो स्थापना",
+        "रमन प्रभाव की खोज",
+        "पोखरण परीक्षण",
+        "डॉ. कलाम जयंती"
+      ],
+      "correctIndex": 1,
+      "trick": "Sir C.V. Raman ne 28 Feb 1928 ko Raman Effect khoja (1930 Physics Nobel)."
+    },
+    {
+      "id": "ca_ns_010",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Thomas Cup and Uber Cup are associated with which sport?",
+      "questionHi": "थॉमस कप और उबेर कप किस खेल से संबंधित हैं?",
+      "optionsEn": [
+        "Tennis",
+        "Badminton",
+        "Hockey",
+        "Table Tennis"
+      ],
+      "optionsHi": [
+        "टेनिस",
+        "बैडमिंटन",
+        "हॉकी",
+        "टेबल टेनिस"
+      ],
+      "correctIndex": 1,
+      "trick": "Badminton (Thomas Cup = Men; Uber Cup = Women)."
+    }
+  ]
+}

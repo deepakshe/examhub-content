@@ -1,0 +1,219 @@
+{
+  "id": "gs_science_core",
+  "section": "gs",
+  "subject": "Science (GS)",
+  "title": "General Science Core PYQs",
+  "subtitle": "Physics Units, Chemistry Formulas & Biology Vitamins/Organs",
+  "questions": [
+    {
+      "id": "gs_sci_001",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vitamin is essential for blood clotting?",
+      "questionHi": "रक्त का थक्का जमने (Blood Clotting) के लिए कौन-सा विटामिन आवश्यक है?",
+      "optionsEn": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "optionsHi": [
+        "विटामिन A",
+        "विटामिन C",
+        "विटामिन D",
+        "विटामिन K"
+      ],
+      "correctIndex": 3,
+      "trick": "Vitamin K (Phylloquinone) — Fat-soluble vitamins: A, D, E, K."
+    },
+    {
+      "id": "gs_sci_002",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of Electric Resistance?",
+      "questionHi": "विद्युत प्रतिरोध (Electric Resistance) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "optionsHi": [
+        "वोल्ट",
+        "एम्पीयर",
+        "ओम",
+        "वाट"
+      ],
+      "correctIndex": 2,
+      "trick": "Resistance = Ohm (Ω); Current = Ampere; Potential = Volt; Power = Watt."
+    },
+    {
+      "id": "gs_sci_003",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas leaked during the Bhopal Gas Tragedy (1984)?",
+      "questionHi": "भोपाल गैस त्रासदी (1984) में कौन-सी गैस का रिसाव हुआ था?",
+      "optionsEn": [
+        "Carbon Monoxide",
+        "Methyl Isocyanate (MIC)",
+        "Sulphur Dioxide",
+        "Chlorine"
+      ],
+      "optionsHi": [
+        "कार्बन मोनोऑक्साइड",
+        "मिथाइल आइसोसाइनेट (MIC)",
+        "सल्फर डाइऑक्साइड",
+        "क्लोरीन"
+      ],
+      "correctIndex": 1,
+      "trick": "2–3 December 1984, Union Carbide plant — Methyl Isocyanate (CH3NCO)."
+    },
+    {
+      "id": "gs_sci_004",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which organelle is called the 'Powerhouse of the Cell'?",
+      "questionHi": "किस कोशिकांग को 'कोशिका का पावरहाउस' कहा जाता है?",
+      "optionsEn": [
+        "Ribosome",
+        "Mitochondria",
+        "Lysosome",
+        "Golgi Body"
+      ],
+      "optionsHi": [
+        "राइबोसोम",
+        "माइटोकॉन्ड्रिया",
+        "लाइसोसोम",
+        "गॉल्जी बॉडी"
+      ],
+      "correctIndex": 1,
+      "trick": "Mitochondria = Powerhouse (ATP); Lysosome = Suicidal Bag; Ribosome = Protein Factory."
+    },
+    {
+      "id": "gs_sci_005",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical formula of Washing Soda?",
+      "questionHi": "धोने के सोडे (Washing Soda) का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "NaHCO3",
+        "Na2CO3·10H2O",
+        "CaOCl2",
+        "CaSO4·2H2O"
+      ],
+      "optionsHi": [
+        "NaHCO3",
+        "Na2CO3·10H2O",
+        "CaOCl2",
+        "CaSO4·2H2O"
+      ],
+      "correctIndex": 1,
+      "trick": "Baking Soda = NaHCO3 (H = khane wala); Washing Soda = Na2CO3·10H2O."
+    },
+    {
+      "id": "gs_sci_006",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which mirror is used as a rear-view mirror in vehicles?",
+      "questionHi": "वाहनों में पीछे देखने (Rear-View) के लिए किस दर्पण का उपयोग होता है?",
+      "optionsEn": [
+        "Concave Mirror",
+        "Convex Mirror",
+        "Plane Mirror",
+        "Cylindrical Mirror"
+      ],
+      "optionsHi": [
+        "अवतल दर्पण",
+        "उत्तल दर्पण",
+        "समतल दर्पण",
+        "बेलनाकार दर्पण"
+      ],
+      "correctIndex": 1,
+      "trick": "Convex Mirror (wider field of view + erect image); Headlight/Dentist = Concave."
+    },
+    {
+      "id": "gs_sci_007",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which blood group is known as the 'Universal Donor'?",
+      "questionHi": "किस रक्त समूह को 'सार्वभौमिक दाता' (Universal Donor) कहा जाता है?",
+      "optionsEn": [
+        "AB+",
+        "O-",
+        "A+",
+        "B-"
+      ],
+      "optionsHi": [
+        "AB+",
+        "O-",
+        "A+",
+        "B-"
+      ],
+      "correctIndex": 1,
+      "trick": "Universal Donor = O- (no A/B/Rh antigens); Universal Recipient = AB+."
+    },
+    {
+      "id": "gs_sci_008",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is found in human stomach gastric juice?",
+      "questionHi": "मानव आमाशय के जठर रस (Gastric Juice) में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Sulphuric Acid",
+        "Hydrochloric Acid (HCl)",
+        "Nitric Acid",
+        "Acetic Acid"
+      ],
+      "optionsHi": [
+        "सल्फ्यूरिक अम्ल",
+        "हाइड्रोक्लोरिक अम्ल (HCl)",
+        "नाइट्रिक अम्ल",
+        "एसिटिक अम्ल"
+      ],
+      "correctIndex": 1,
+      "trick": "HCl (pH ~1.5–2.0) bacteria maarta hai aur pepsin activate karta hai."
+    },
+    {
+      "id": "gs_sci_009",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Sound waves CANNOT travel through:",
+      "questionHi": "ध्वनि तरंगें (Sound Waves) किसमें से होकर नहीं गुजर सकतीं?",
+      "optionsEn": [
+        "Solids",
+        "Liquids",
+        "Gases",
+        "Vacuum"
+      ],
+      "optionsHi": [
+        "ठोस",
+        "द्रव",
+        "गैस",
+        "निर्वात (Vacuum)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sound mechanical longitudinal wave hai — fastest in solids, zero in vacuum."
+    },
+    {
+      "id": "gs_sci_010",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of Vitamin D in children causes:",
+      "questionHi": "बच्चों में विटामिन D की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Scurvy",
+        "Rickets",
+        "Beriberi",
+        "Night Blindness"
+      ],
+      "optionsHi": [
+        "स्कर्वी",
+        "रिकेट्स",
+        "बेरीबेरी",
+        "रतौंधी"
+      ],
+      "correctIndex": 1,
+      "trick": "A=Night Blindness, B1=Beriberi, C=Scurvy, D=Rickets."
+    }
+  ]
+}

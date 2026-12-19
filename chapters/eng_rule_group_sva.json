@@ -1,0 +1,177 @@
+{
+  "id": "eng_rule_group_sva",
+  "section": "english",
+  "subject": "English Grammar",
+  "title": "Subject-Verb Agreement PYQs (Rules 1–20)",
+  "subtitle": "Linked to 120 Golden Rules #1–20 • SSC & Banking Errors",
+  "questions": [
+    {
+      "id": "eng_sva_001",
+      "ruleId": 3,
+      "topic": "Rule 3: Along with",
+      "questionEn": "Spot the error: 'The captain along with his players were awarded.'",
+      "questionHi": "त्रुटि पहचानें: 'The captain along with his players were awarded.'",
+      "optionsEn": [
+        "The captain",
+        "along with",
+        "were awarded",
+        "No error"
+      ],
+      "optionsHi": [
+        "The captain",
+        "along with",
+        "were awarded",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 3: 'along with / as well as' mein verb FIRST subject ('The captain') ke hisaab se 'was awarded' hoga."
+    },
+    {
+      "id": "eng_sva_002",
+      "ruleId": 5,
+      "topic": "Rule 5: One of",
+      "questionEn": "Spot the error: 'One of my friend lives in Chandigarh.'",
+      "questionHi": "त्रुटि पहचानें: 'One of my friend lives in Chandigarh.'",
+      "optionsEn": [
+        "One of",
+        "my friend",
+        "lives in",
+        "No error"
+      ],
+      "optionsHi": [
+        "One of",
+        "my friend",
+        "lives in",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 5: Formula = One of + PLURAL Noun ('friends') + Singular Verb ('lives')."
+    },
+    {
+      "id": "eng_sva_003",
+      "ruleId": 7,
+      "topic": "Rule 7: The number of",
+      "questionEn": "Spot the error: 'The number of applicants are rising every year.'",
+      "questionHi": "त्रुटि पहचानें: 'The number of applicants are rising every year.'",
+      "optionsEn": [
+        "The number of",
+        "applicants",
+        "are rising",
+        "No error"
+      ],
+      "optionsHi": [
+        "The number of",
+        "applicants",
+        "are rising",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 7: 'The number of' = singular verb ('is rising'); 'A number of' = plural verb."
+    },
+    {
+      "id": "eng_sva_004",
+      "ruleId": 8,
+      "topic": "Rule 8: Many a",
+      "questionEn": "Spot the error: 'Many a student have failed this mock test.'",
+      "questionHi": "त्रुटि पहचानें: 'Many a student have failed this mock test.'",
+      "optionsEn": [
+        "Many a",
+        "student",
+        "have failed",
+        "No error"
+      ],
+      "optionsHi": [
+        "Many a",
+        "student",
+        "have failed",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 8: 'Many a' ke baad hamesha SINGULAR noun + SINGULAR verb ('has failed')."
+    },
+    {
+      "id": "eng_sva_005",
+      "ruleId": 14,
+      "topic": "Rule 14: Plural Nouns",
+      "questionEn": "Spot the error: 'My spectacles is missing from the study table.'",
+      "questionHi": "त्रुटि पहचानें: 'My spectacles is missing from the study table.'",
+      "optionsEn": [
+        "My spectacles",
+        "is missing",
+        "from the study table",
+        "No error"
+      ],
+      "optionsHi": [
+        "My spectacles",
+        "is missing",
+        "from the study table",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 14: Spectacles, scissors, trousers hamesha PLURAL verb ('are missing') lete hain."
+    },
+    {
+      "id": "eng_sva_006",
+      "ruleId": 16,
+      "topic": "Rule 16: Uncountable",
+      "questionEn": "Spot the error: 'All the furnitures in the library were new.'",
+      "questionHi": "त्रुटि पहचानें: 'All the furnitures in the library were new.'",
+      "optionsEn": [
+        "All the furnitures",
+        "in the library",
+        "were new",
+        "No error"
+      ],
+      "optionsHi": [
+        "All the furnitures",
+        "in the library",
+        "were new",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 16: Furniture, luggage, advice uncountable hain — kabhi 's' nahi lagta ('furniture was')."
+    },
+    {
+      "id": "eng_sva_007",
+      "ruleId": 4,
+      "topic": "Rule 4: Neither...nor",
+      "questionEn": "Spot the error: 'Neither the mentor nor the students was late.'",
+      "questionHi": "त्रुटि पहचानें: 'Neither the mentor nor the students was late.'",
+      "optionsEn": [
+        "Neither the mentor",
+        "nor the students",
+        "was late",
+        "No error"
+      ],
+      "optionsHi": [
+        "Neither the mentor",
+        "nor the students",
+        "was late",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 4: Neither...nor mein verb NEAREST subject ('students' -> 'were late') follow karta hai."
+    },
+    {
+      "id": "eng_sva_008",
+      "ruleId": 1,
+      "topic": "Rule 1: Bread & Butter",
+      "questionEn": "Choose the correct verb: 'Bread and butter ___ my daily breakfast.'",
+      "questionHi": "सही क्रिया चुनें: 'Bread and butter ___ my daily breakfast.'",
+      "optionsEn": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "optionsHi": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 1: Ek single dish/idea dikhaye toh singular verb ('is') lagta hai."
+    }
+  ]
+}

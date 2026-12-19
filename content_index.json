@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
+  "sections": [
+    {
+      "id": "static_gk",
+      "title": "Static GK",
+      "subtitle": "Topic-wise Bilingual PYQs + Mixed Marathon",
+      "chapters": [
+        {
+          "id": "static_national_parks",
+          "subject": "Static GK",
+          "title": "National Parks & Wildlife",
+          "subtitle": "India's Top Exam-Repeated National Parks & Sanctuaries",
+          "questionCount": 10,
+          "assetPath": "chapters/static_national_parks.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_national_parks.json"
+        },
+        {
+          "id": "static_dances_festivals",
+          "subject": "Static GK",
+          "title": "Classical & Folk Dances + Festivals",
+          "subtitle": "8 Classical Dances, State Folk Dances & Harvest Festivals",
+          "questionCount": 10,
+          "assetPath": "chapters/static_dances_festivals.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_dances_festivals.json"
+        },
+        {
+          "id": "static_rivers_dams_temples",
+          "subject": "Static GK",
+          "title": "Rivers, Dams, Lakes & Temples",
+          "subtitle": "Major Indian Dams, Lakes, Ramsar Sites & UNESCO Temples",
+          "questionCount": 10,
+          "assetPath": "chapters/static_rivers_dams_temples.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_rivers_dams_temples.json"
+        }
+      ]
+    },
+    {
+      "id": "gs",
+      "title": "General Studies (GS)",
+      "subtitle": "Polity, History, Science — Chapter-wise + Mixed",
+      "chapters": [
+        {
+          "id": "gs_polity_articles",
+          "subject": "Polity (GS)",
+          "title": "Constitutional Articles & Amendments",
+          "subtitle": "Fundamental Rights, DPSP, President, Parliament & Commissions",
+          "questionCount": 10,
+          "assetPath": "chapters/gs_polity_articles.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_polity_articles.json"
+        },
+        {
+          "id": "gs_history_modern",
+          "subject": "History (GS)",
+          "title": "Modern Indian History PYQs",
+          "subtitle": "1757 to 1947 — Freedom Struggle, Movements & Sessions",
+          "questionCount": 10,
+          "assetPath": "chapters/gs_history_modern.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_history_modern.json"
+        },
+        {
+          "id": "gs_science_core",
+          "subject": "Science (GS)",
+          "title": "General Science Core PYQs",
+          "subtitle": "Physics Units, Chemistry Formulas & Biology Vitamins/Organs",
+          "questionCount": 10,
+          "assetPath": "chapters/gs_science_core.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_science_core.json"
+        }
+      ]
+    },
+    {
+      "id": "ca",
+      "title": "Current Affairs",
+      "subtitle": "Schemes, RBI, Space, Defence & Awards",
+      "chapters": [
+        {
+          "id": "ca_2026_schemes_rbi",
+          "subject": "Current Affairs",
+          "title": "Govt Schemes, RBI & Banking Awareness",
+          "subtitle": "High-Yield Schemes, UPI/NPCI, DICGC & Economy PYQs",
+          "questionCount": 10,
+          "assetPath": "chapters/ca_2026_schemes_rbi.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_schemes_rbi.json"
+        },
+        {
+          "id": "ca_2026_national_space_awards",
+          "subject": "Current Affairs",
+          "title": "Space, Defence, International & Awards",
+          "subtitle": "ISRO Missions, Global HQs, Defence & National Days",
+          "questionCount": 10,
+          "assetPath": "chapters/ca_2026_national_space_awards.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_national_space_awards.json"
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "title": "English Mastery",
+      "subtitle": "Rule-wise Grammar PYQs + Vocab & Idioms",
+      "chapters": [
+        {
+          "id": "eng_rule_group_sva",
+          "subject": "English Grammar",
+          "title": "Subject-Verb Agreement PYQs (Rules 1–20)",
+          "subtitle": "Linked to 120 Golden Rules #1–20 • SSC & Banking Errors",
+          "questionCount": 8,
+          "assetPath": "chapters/eng_rule_group_sva.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_rule_group_sva.json",
+          "ruleRange": [
+            1,
+            20
+          ]
+        },
+        {
+          "id": "eng_rule_group_tenses_cond",
+          "subject": "English Grammar",
+          "title": "Tenses & Conditionals PYQs (Rules 21–38)",
+          "subtitle": "Linked to 120 Golden Rules #21–38 • SSC & Banking Errors",
+          "questionCount": 8,
+          "assetPath": "chapters/eng_rule_group_tenses_cond.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_rule_group_tenses_cond.json",
+          "ruleRange": [
+            21,
+            38
+          ]
+        },
+        {
+          "id": "eng_rule_group_prep_conj",
+          "subject": "English Grammar",
+          "title": "Prepositions & Conjunctions PYQs (Rules 71–102)",
+          "subtitle": "Linked to 120 Golden Rules #71–102 • Guaranteed Exam Errors",
+          "questionCount": 8,
+          "assetPath": "chapters/eng_rule_group_prep_conj.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_rule_group_prep_conj.json",
+          "ruleRange": [
+            71,
+            102
+          ]
+        },
+        {
+          "id": "eng_vocab_idioms_pyq",
+          "subject": "English Vocab & Idioms",
+          "title": "High-Freq Vocab & Idioms PYQs",
+          "subtitle": "Bilingual Meaning + Desi Mnemonics for Instant Recall",
+          "questionCount": 10,
+          "assetPath": "chapters/eng_vocab_idioms_pyq.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_idioms_pyq.json"
+        }
+      ]
+    }
+  ]
+}

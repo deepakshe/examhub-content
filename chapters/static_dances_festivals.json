@@ -1,0 +1,219 @@
+{
+  "id": "static_dances_festivals",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "Classical & Folk Dances + Festivals",
+  "subtitle": "8 Classical Dances, State Folk Dances & Harvest Festivals",
+  "questions": [
+    {
+      "id": "sgk_df_001",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Sattriya is the classical dance form of which Indian state?",
+      "questionHi": "सत्त्रिया किस भारतीय राज्य का शास्त्रीय नृत्य है?",
+      "optionsEn": [
+        "Manipur",
+        "Assam",
+        "Odisha",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "असम",
+        "ओडिशा",
+        "केरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Assam — Srimanta Sankardev ne 15th century mein shuru kiya (2000 mein classical status)."
+    },
+    {
+      "id": "sgk_df_002",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Kuchipudi classical dance originated in which state?",
+      "questionHi": "कुचिपुड़ी शास्त्रीय नृत्य की उत्पत्ति किस राज्य में हुई?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "आंध्र प्रदेश",
+        "कर्नाटक",
+        "केरल"
+      ],
+      "correctIndex": 1,
+      "trick": "Desi Trick: Andhere mein Kaccha Pudi -> Andhra Pradesh = Kuchipudi."
+    },
+    {
+      "id": "sgk_df_003",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Hornbill Festival ('Festival of Festivals') is celebrated every December in:",
+      "questionHi": "हॉर्नबिल महोत्सव ('त्योहारों का त्योहार') हर दिसंबर में कहाँ मनाया जाता है?",
+      "optionsEn": [
+        "Manipur",
+        "Nagaland",
+        "Mizoram",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "मणिपुर",
+        "नागालैंड",
+        "मिज़ोरम",
+        "त्रिपुरा"
+      ],
+      "correctIndex": 1,
+      "trick": "Kisama Heritage Village, Nagaland (1–10 December)."
+    },
+    {
+      "id": "sgk_df_004",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Mohiniyattam and Kathakali are classical dances of:",
+      "questionHi": "मोहिनीअट्टम और कथकली किस राज्य के शास्त्रीय नृत्य हैं?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Telangana"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "केरल",
+        "कर्नाटक",
+        "तेलंगाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Kerala akela state hai jiske 2 classical dances hain: Kathakali & Mohiniyattam."
+    },
+    {
+      "id": "sgk_df_005",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Kalbeliya folk dance (UNESCO Intangible Heritage) belongs to:",
+      "questionHi": "कालबेलिया लोक नृत्य (यूनेस्को अमूर्त विरासत) किस राज्य से संबंधित है?",
+      "optionsEn": [
+        "Gujarat",
+        "Rajasthan",
+        "Haryana",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "राजस्थान",
+        "हरियाणा",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajasthan — saath mein Ghoomar aur Bhavai bhi Rajasthan ke hain."
+    },
+    {
+      "id": "sgk_df_006",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Yakshagana is a famous traditional theatre/dance form of:",
+      "questionHi": "यक्षगान किस राज्य का प्रसिद्ध पारंपरिक लोक नृत्य-नाट्य है?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "आंध्र प्रदेश",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Desi Trick: Kaan (Karnataka) mein Gaan (Yakshagana)!"
+    },
+    {
+      "id": "sgk_df_007",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Lavani and Tamasha are famous folk dance forms of:",
+      "questionHi": "लावणी और तमाशा किस राज्य के प्रसिद्ध लोक नृत्य हैं?",
+      "optionsEn": [
+        "Gujarat",
+        "Maharashtra",
+        "Goa",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "महाराष्ट्र",
+        "गोवा",
+        "राजस्थान"
+      ],
+      "correctIndex": 1,
+      "trick": "Maharashtra = Lavani + Tamasha; Gujarat = Garba + Dandiya."
+    },
+    {
+      "id": "sgk_df_008",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Bihu is the famous harvest festival and folk dance of:",
+      "questionHi": "बिहू किस राज्य का प्रसिद्ध फसल उत्सव और लोक नृत्य है?",
+      "optionsEn": [
+        "West Bengal",
+        "Assam",
+        "Bihar",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "असम",
+        "बिहार",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Assam — 3 Bihus: Bohag (Rongali), Kongali (Kati), Bhogali (Magh)."
+    },
+    {
+      "id": "sgk_df_009",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Losar festival is predominantly celebrated in:",
+      "questionHi": "लोसार महोत्सव मुख्य रूप से कहाँ मनाया जाता है?",
+      "optionsEn": [
+        "Ladakh & Arunachal Pradesh",
+        "Kerala",
+        "Gujarat",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "लद्दाख और अरुणाचल प्रदेश",
+        "केरल",
+        "गुजरात",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 0,
+      "trick": "Losar = Tibetan New Year (Ladakh, Sikkim, Arunachal Pradesh)."
+    },
+    {
+      "id": "sgk_df_010",
+      "ruleId": 0,
+      "topic": "Dance & Culture",
+      "questionEn": "Pongal is a four-day harvest festival celebrated in:",
+      "questionHi": "पोंगल चार दिवसीय फसल उत्सव किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "केरल",
+        "तमिलनाडु",
+        "कर्नाटक",
+        "ओडिशा"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu = Pongal (Jan); Kerala = Onam (Aug-Sep)."
+    }
+  ]
+}

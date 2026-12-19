@@ -1,0 +1,149 @@
+{
+  "version": 2,
+  "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
+  "dailyCaHero": {
+    "dateLabel": "Daily 20-Min Current Affairs",
+    "title": "Daily CA Audio + YouTube Marathon Hub",
+    "subtitle": "New 20-min daily episode auto-updates from Jan 1 • Tap Audio or Watch Video",
+    "seriesId": "series_daily_ca",
+    "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+    "featuredTrackId": "gk_pack_1"
+  },
+  "series": [
+    {
+      "id": "series_daily_ca",
+      "title": "Daily 20-Min CA",
+      "subtitle": "Daily & Weekly CA Audio + Video Links",
+      "category": "Current Affairs",
+      "accentHex": "#1E3A8A",
+      "episodes": [
+        {
+          "id": "ca_starter_1",
+          "packNumber": 1,
+          "title": "Pack 1: Top 15 Constitutional Articles (Polity Revision)",
+          "durationSec": 96.6,
+          "rawResName": "audio_static_gk_pack1",
+          "streamUrl": "",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "High-yield Polity articles asked across SSC, Banking & Railway."
+        }
+      ]
+    },
+    {
+      "id": "series_vocab_1000",
+      "title": "1000 Vocab Tricks",
+      "subtitle": "High-Freq SSC & Banking Words + Desi Mnemonics",
+      "category": "English",
+      "accentHex": "#0F766E",
+      "episodes": [
+        {
+          "id": "vocab_pack_1",
+          "packNumber": 1,
+          "title": "Pack 1: Ephemeral to Ubiquitous (10 Words)",
+          "durationSec": 124.6,
+          "rawResName": "audio_vocab_mnemonics_pack1",
+          "streamUrl": "",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ephemeral, Pernicious, Loquacious, Frugal, Mitigate, Abscond, Capricious, Alacrity, Obsolete, Ubiquitous."
+        },
+        {
+          "id": "vocab_pack_2",
+          "packNumber": 2,
+          "title": "Pack 2: Lucid to Pragmatic (10 New Words)",
+          "durationSec": 114.8,
+          "rawResName": "audio_vocab_mnemonics_pack2",
+          "streamUrl": "",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Lucid, Obstinate, Laconic, Copious, Diligent, Enigma, Benevolent, Candid, Phlegmatic, Pragmatic."
+        }
+      ]
+    },
+    {
+      "id": "series_idioms",
+      "title": "Complete Idioms",
+      "subtitle": "Most Repeated SSC CGL & Banking Idioms",
+      "category": "English",
+      "accentHex": "#7C3AED",
+      "episodes": [
+        {
+          "id": "idioms_pack_1",
+          "packNumber": 1,
+          "title": "Pack 1: Burn the Midnight Oil to Throw in the Towel",
+          "durationSec": 78.5,
+          "rawResName": "audio_idioms_pack1",
+          "streamUrl": "",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "10 must-know SSC & Banking idioms with Hindi meaning."
+        }
+      ]
+    },
+    {
+      "id": "series_static_gk",
+      "title": "Static GK Audio",
+      "subtitle": "Articles, National Parks, Dances & Temples",
+      "category": "Static GK",
+      "accentHex": "#B45309",
+      "episodes": [
+        {
+          "id": "gk_pack_1",
+          "packNumber": 1,
+          "title": "Pack 1: Top 15 Constitutional Articles",
+          "durationSec": 96.6,
+          "rawResName": "audio_static_gk_pack1",
+          "streamUrl": "",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Articles 14, 17, 19, 21, 21A, 32, 40, 44, 51A, 61, 72, 110, 112, 280, 324."
+        },
+        {
+          "id": "gk_pack_2",
+          "packNumber": 2,
+          "title": "Pack 2: Top 15 National Parks & States",
+          "durationSec": 89.5,
+          "rawResName": "audio_static_gk_pack2",
+          "streamUrl": "",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Jim Corbett, Kaziranga, Gir, Kuno, Hemis, Keibul Lamjao, Simlipal, Dachigam, Namdapha & more."
+        }
+      ]
+    },
+    {
+      "id": "series_maths_speed",
+      "title": "Maths Formulas",
+      "subtitle": "Squares, Cubes & Fraction-to-% Drill",
+      "category": "Speed Maths",
+      "accentHex": "#0369A1",
+      "episodes": [
+        {
+          "id": "maths_pack_1",
+          "packNumber": 1,
+          "title": "Pack 1: Exam Squares (11 to 30)",
+          "durationSec": 84.0,
+          "rawResName": "audio_maths_squares",
+          "streamUrl": "",
+          "youtubeUrl": "",
+          "description": "Rhythmic walking drill for squares 11² to 30²."
+        },
+        {
+          "id": "maths_pack_2",
+          "packNumber": 2,
+          "title": "Pack 2: Exam Cubes (1 to 20)",
+          "durationSec": 77.2,
+          "rawResName": "audio_maths_cubes",
+          "streamUrl": "",
+          "youtubeUrl": "",
+          "description": "Direct cube recall for Simplification & Number Series."
+        },
+        {
+          "id": "maths_pack_3",
+          "packNumber": 3,
+          "title": "Pack 3: Top 21 Fractions to Percentage",
+          "durationSec": 96.5,
+          "rawResName": "audio_maths_fractions",
+          "streamUrl": "",
+          "youtubeUrl": "",
+          "description": "1/2 to 1/20 + 3/8, 5/8, 7/8, 5/6 instant recall."
+        }
+      ]
+    }
+  ]
+}

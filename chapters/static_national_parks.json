@@ -1,0 +1,219 @@
+{
+  "id": "static_national_parks",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "National Parks & Wildlife",
+  "subtitle": "India's Top Exam-Repeated National Parks & Sanctuaries",
+  "questions": [
+    {
+      "id": "sgk_np_001",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "India's ONLY floating National Park, Keibul Lamjao, is located in which state?",
+      "questionHi": "भारत का एकमात्र तैरता हुआ राष्ट्रीय उद्यान 'केबुल लामजाओ' किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Assam",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "असम",
+        "मणिपुर",
+        "मेघालय",
+        "मिज़ोरम"
+      ],
+      "correctIndex": 1,
+      "trick": "Loktak Lake (Manipur) par sthit hai — Sangai (dancing deer) ka ghar."
+    },
+    {
+      "id": "sgk_np_002",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Which is the largest National Park in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राष्ट्रीय उद्यान कौन-सा है?",
+      "optionsEn": [
+        "Jim Corbett",
+        "Kaziranga",
+        "Hemis",
+        "Desert NP"
+      ],
+      "optionsHi": [
+        "जिम कॉर्बेट",
+        "काज़ीरंगा",
+        "हेमिस",
+        "डेज़र्ट नेशनल पार्क"
+      ],
+      "correctIndex": 2,
+      "trick": "Hemis National Park (Ladakh) — Snow Leopard ke liye famous."
+    },
+    {
+      "id": "sgk_np_003",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Dachigam National Park, famous for Hangul (Kashmir Stag), is located in:",
+      "questionHi": "हंगुल (कश्मीरी हिरण) के लिए प्रसिद्ध 'दचीगाम राष्ट्रीय उद्यान' कहाँ स्थित है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Jammu & Kashmir",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "जम्मू और कश्मीर",
+        "लद्दाख"
+      ],
+      "correctIndex": 2,
+      "trick": "Dachigam = Srinagar, Jammu & Kashmir."
+    },
+    {
+      "id": "sgk_np_004",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Simlipal and Bhitarkanika National Parks are located in:",
+      "questionHi": "सिमलीपाल और भीतरकनिका राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "West Bengal",
+        "Odisha",
+        "Jharkhand",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "पश्चिम बंगाल",
+        "ओडिशा",
+        "झारखंड",
+        "छत्तीसगढ़"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha — Bhitarkanika saltwater crocodiles aur Olive Ridley turtles ke liye famous hai."
+    },
+    {
+      "id": "sgk_np_005",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Which was India's FIRST National Park (established in 1936 as Hailey National Park)?",
+      "questionHi": "भारत का पहला राष्ट्रीय उद्यान (1936 में हैली नेशनल पार्क के रूप में स्थापित) कौन-सा था?",
+      "optionsEn": [
+        "Kanha",
+        "Jim Corbett",
+        "Gir",
+        "Bandipur"
+      ],
+      "optionsHi": [
+        "कान्हा",
+        "जिम कॉर्बेट",
+        "गिर",
+        "बांदीपुर"
+      ],
+      "correctIndex": 1,
+      "trick": "Jim Corbett (Uttarakhand) — 1973 mein Project Tiger yahin se shuru hua."
+    },
+    {
+      "id": "sgk_np_006",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Gir National Park in Gujarat is the only natural habitat of:",
+      "questionHi": "गुजरात का गिर राष्ट्रीय उद्यान किसका एकमात्र प्राकृतिक आवास है?",
+      "optionsEn": [
+        "Royal Bengal Tiger",
+        "Asiatic Lion",
+        "One-horned Rhino",
+        "Snow Leopard"
+      ],
+      "optionsHi": [
+        "रॉयल बंगाल टाइगर",
+        "एशियाई शेर",
+        "एक सींग वाला गैंडा",
+        "हिम तेंदुआ"
+      ],
+      "correctIndex": 1,
+      "trick": "Gir (Gujarat) = Asiatic Lions; Kaziranga (Assam) = One-horned Rhino."
+    },
+    {
+      "id": "sgk_np_007",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Kuno National Park, where African cheetahs were reintroduced, is in:",
+      "questionHi": "कुनो राष्ट्रीय उद्यान, जहाँ अफ्रीकी चीते लाए गए थे, किस राज्य में है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Gujarat",
+        "Madhya Pradesh",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "राजस्थान",
+        "गुजरात",
+        "मध्य प्रदेश",
+        "महाराष्ट्र"
+      ],
+      "correctIndex": 2,
+      "trick": "Madhya Pradesh (Tiger State — sabse zyada National Parks MP mein hain)."
+    },
+    {
+      "id": "sgk_np_008",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Namdapha National Park is located in which northeastern state?",
+      "questionHi": "नामदफा राष्ट्रीय उद्यान किस पूर्वोत्तर राज्य में स्थित है?",
+      "optionsEn": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Nagaland",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "असम",
+        "अरुणाचल प्रदेश",
+        "नागालैंड",
+        "सिक्किम"
+      ],
+      "correctIndex": 1,
+      "trick": "Namdapha = Arunachal Pradesh (India ka easternmost tiger reserve)."
+    },
+    {
+      "id": "sgk_np_009",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Silent Valley and Periyar National Parks are located in:",
+      "questionHi": "साइलेंट वैली और पेरियार राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "तमिलनाडु",
+        "कर्नाटक",
+        "केरल",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 2,
+      "trick": "Kerala — Silent Valley (Lion-tailed macaque) aur Periyar (elephants)."
+    },
+    {
+      "id": "sgk_np_010",
+      "ruleId": 0,
+      "topic": "National Parks",
+      "questionEn": "Bandipur and Nagarhole National Parks are in which state?",
+      "questionHi": "बांदीपुर और नागरहोल राष्ट्रीय उद्यान किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Telangana"
+      ],
+      "optionsHi": [
+        "केरल",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "तेलंगाना"
+      ],
+      "correctIndex": 1,
+      "trick": "Karnataka — saath mein Bannerghatta aur Kudremukh bhi yaad rakho."
+    }
+  ]
+}

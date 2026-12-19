@@ -1,0 +1,219 @@
+{
+  "id": "static_rivers_dams_temples",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "Rivers, Dams, Lakes & Temples",
+  "subtitle": "Major Indian Dams, Lakes, Ramsar Sites & UNESCO Temples",
+  "questions": [
+    {
+      "id": "sgk_rdt_001",
+      "ruleId": 0,
+      "topic": "Dams & Rivers",
+      "questionEn": "Hirakud Dam, the longest earthen dam in the world, is built on which river?",
+      "questionHi": "विश्व का सबसे लंबा मिट्टी का बाँध 'हीराकुंड बाँध' किस नदी पर बना है?",
+      "optionsEn": [
+        "Godavari",
+        "Mahanadi",
+        "Narmada",
+        "Sutlej"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "महानदी",
+        "नर्मदा",
+        "सतलुज"
+      ],
+      "correctIndex": 1,
+      "trick": "Mahanadi river, Sambalpur (Odisha)."
+    },
+    {
+      "id": "sgk_rdt_002",
+      "ruleId": 0,
+      "topic": "Dams & Rivers",
+      "questionEn": "Tehri Dam, the highest dam in India, is located on which river?",
+      "questionHi": "भारत का सबसे ऊँचा बाँध 'टिहरी बाँध' किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Alaknanda",
+        "Bhagirathi",
+        "Yamuna",
+        "Ganga"
+      ],
+      "optionsHi": [
+        "अलकनंदा",
+        "भागीरथी",
+        "यमुना",
+        "गंगा"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhagirathi river, Uttarakhand (height ~260.5 m)."
+    },
+    {
+      "id": "sgk_rdt_003",
+      "ruleId": 0,
+      "topic": "Lakes",
+      "questionEn": "Chilika Lake, Asia's largest brackish water lagoon and India's first Ramsar site, is in:",
+      "questionHi": "एशिया की सबसे बड़ी खारे पानी की झील 'चिल्का झील' (भारत की पहली रामसर साइट) कहाँ है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Odisha",
+        "Kerala",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "आंध्र प्रदेश",
+        "ओडिशा",
+        "केरल",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha — 1981 mein Chilika aur Keoladeo India ki pehli Ramsar sites bani."
+    },
+    {
+      "id": "sgk_rdt_004",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Konark Sun Temple (Black Pagoda) in Odisha was built by:",
+      "questionHi": "ओडिशा का कोणार्क सूर्य मंदिर (ब्लैक पैगोडा) किसने बनवाया था?",
+      "optionsEn": [
+        "Raja Raja Chola I",
+        "Narasimhadeva I",
+        "Krishnadevaraya",
+        "Ashoka"
+      ],
+      "optionsHi": [
+        "राजाराज चोल प्रथम",
+        "नरसिंहदेव प्रथम",
+        "कृष्णदेवराय",
+        "अशोक"
+      ],
+      "correctIndex": 1,
+      "trick": "Eastern Ganga dynasty ke King Narasimhadeva I (13th century)."
+    },
+    {
+      "id": "sgk_rdt_005",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Brihadeeswarar Temple (Thanjavur, Tamil Nadu) was built by:",
+      "questionHi": "बृहदीश्वर मंदिर (तंजावुर, तमिलनाडु) किसने बनवाया था?",
+      "optionsEn": [
+        "Raja Raja Chola I",
+        "Rajendra Chola I",
+        "Narasimhavarman",
+        "Pulakeshin II"
+      ],
+      "optionsHi": [
+        "राजाराज चोल प्रथम",
+        "राजेंद्र चोल प्रथम",
+        "नरसिंहवर्मन",
+        "पुलकेशिन द्वितीय"
+      ],
+      "correctIndex": 0,
+      "trick": "Raja Raja Chola I (1010 AD) — UNESCO Great Living Chola Temples."
+    },
+    {
+      "id": "sgk_rdt_006",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which river is known as 'Dakshin Ganga' (Ganga of the South)?",
+      "questionHi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?",
+      "optionsEn": [
+        "Krishna",
+        "Kaveri",
+        "Godavari",
+        "Mahanadi"
+      ],
+      "optionsHi": [
+        "कृष्णा",
+        "कावेरी",
+        "गोदावरी",
+        "महानदी"
+      ],
+      "correctIndex": 2,
+      "trick": "Godavari — sabse lambi peninsular river (Origin: Trimbakeshwar, Nashik)."
+    },
+    {
+      "id": "sgk_rdt_007",
+      "ruleId": 0,
+      "topic": "Dams & Rivers",
+      "questionEn": "Sardar Sarovar Dam is built on which river?",
+      "questionHi": "सरदार सरोवर बाँध किस नदी पर बना है?",
+      "optionsEn": [
+        "Tapi",
+        "Narmada",
+        "Mahi",
+        "Sabarmati"
+      ],
+      "optionsHi": [
+        "तापी",
+        "नर्मदा",
+        "माही",
+        "साबरमती"
+      ],
+      "correctIndex": 1,
+      "trick": "Narmada river (Gujarat) — Statue of Unity yahin ke paas Kevadia mein hai."
+    },
+    {
+      "id": "sgk_rdt_008",
+      "ruleId": 0,
+      "topic": "Lakes",
+      "questionEn": "Wular Lake, India's largest freshwater lake, is located in:",
+      "questionHi": "भारत की सबसे बड़ी मीठे पानी की झील 'वुलर झील' कहाँ स्थित है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Jammu & Kashmir",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "जम्मू और कश्मीर",
+        "मणिपुर"
+      ],
+      "correctIndex": 2,
+      "trick": "Jammu & Kashmir (Jhelum river se feed hoti hai)."
+    },
+    {
+      "id": "sgk_rdt_009",
+      "ruleId": 0,
+      "topic": "Temples",
+      "questionEn": "Khajuraho Group of Monuments (Madhya Pradesh) were built by which dynasty?",
+      "questionHi": "खजुराहो स्मारक समूह (मध्य प्रदेश) किस राजवंश ने बनवाया था?",
+      "optionsEn": [
+        "Gupta",
+        "Chandela",
+        "Rashtrakuta",
+        "Pallava"
+      ],
+      "optionsHi": [
+        "गुप्त",
+        "चंदेल",
+        "राष्ट्रकूट",
+        "पल्लव"
+      ],
+      "correctIndex": 1,
+      "trick": "Chandela Dynasty (950–1050 AD) — Nagara style architecture."
+    },
+    {
+      "id": "sgk_rdt_010",
+      "ruleId": 0,
+      "topic": "Rivers",
+      "questionEn": "Which river flows westward into the Arabian Sea through a rift valley?",
+      "questionHi": "कौन-सी नदी भ्रंश घाटी (Rift Valley) से होकर पश्चिम की ओर अरब सागर में गिरती है?",
+      "optionsEn": [
+        "Godavari",
+        "Krishna",
+        "Narmada",
+        "Kaveri"
+      ],
+      "optionsHi": [
+        "गोदावरी",
+        "कृष्णा",
+        "नर्मदा",
+        "कावेरी"
+      ],
+      "correctIndex": 2,
+      "trick": "West-flowing rift valley rivers: Narmada aur Tapi (delta nahi, estuary banati hain)."
+    }
+  ]
+}

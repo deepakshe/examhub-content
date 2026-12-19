@@ -1,0 +1,177 @@
+{
+  "id": "eng_rule_group_tenses_cond",
+  "section": "english",
+  "subject": "English Grammar",
+  "title": "Tenses & Conditionals PYQs (Rules 21–38)",
+  "subtitle": "Linked to 120 Golden Rules #21–38 • SSC & Banking Errors",
+  "questions": [
+    {
+      "id": "eng_tc_001",
+      "ruleId": 22,
+      "topic": "Rule 22: Past Marker",
+      "questionEn": "Spot the error: 'I have met my friend yesterday at the station.'",
+      "questionHi": "त्रुटि पहचानें: 'I have met my friend yesterday at the station.'",
+      "optionsEn": [
+        "I have met",
+        "my friend",
+        "yesterday",
+        "No error"
+      ],
+      "optionsHi": [
+        "I have met",
+        "my friend",
+        "yesterday",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 22: 'yesterday / ago / last' ke saath hamesha Simple Past ('I met') aata hai."
+    },
+    {
+      "id": "eng_tc_002",
+      "ruleId": 26,
+      "topic": "Rule 26: It is high time",
+      "questionEn": "Choose the correct verb: 'It is high time you ___ revising daily.'",
+      "questionHi": "सही क्रिया चुनें: 'It is high time you ___ revising daily.'",
+      "optionsEn": [
+        "start",
+        "started",
+        "will start",
+        "have started"
+      ],
+      "optionsHi": [
+        "start",
+        "started",
+        "will start",
+        "have started"
+      ],
+      "correctIndex": 1,
+      "trick": "Rule 26: 'It is high time + subject' ke baad hamesha V2 ('started') aata hai."
+    },
+    {
+      "id": "eng_tc_003",
+      "ruleId": 31,
+      "topic": "Rule 31: Type 2 Conditional",
+      "questionEn": "Spot the error: 'If I was a bird, I would fly to the Himalayas.'",
+      "questionHi": "त्रुटि पहचानें: 'If I was a bird, I would fly to the Himalayas.'",
+      "optionsEn": [
+        "If I was",
+        "a bird",
+        "I would fly",
+        "No error"
+      ],
+      "optionsHi": [
+        "If I was",
+        "a bird",
+        "I would fly",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 31: Imaginary condition mein har subject ke saath 'were' ('If I were') lagta hai."
+    },
+    {
+      "id": "eng_tc_004",
+      "ruleId": 33,
+      "topic": "Rule 33: Type 3 Conditional",
+      "questionEn": "Spot the error: 'If you would have informed me, I would have helped.'",
+      "questionHi": "त्रुटि पहचानें: 'If you would have informed me, I would have helped.'",
+      "optionsEn": [
+        "If you would have",
+        "informed me",
+        "I would have helped",
+        "No error"
+      ],
+      "optionsHi": [
+        "If you would have",
+        "informed me",
+        "I would have helped",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 33: 'If' clause mein 'would have' kabhi nahi aata -> 'If you had informed me'."
+    },
+    {
+      "id": "eng_tc_005",
+      "ruleId": 37,
+      "topic": "Rule 37: No sooner",
+      "questionEn": "Spot the error: 'No sooner had I reached the station when the train left.'",
+      "questionHi": "त्रुटि पहचानें: 'No sooner had I reached the station when the train left.'",
+      "optionsEn": [
+        "No sooner",
+        "had I reached",
+        "when the train left",
+        "No error"
+      ],
+      "optionsHi": [
+        "No sooner",
+        "had I reached",
+        "when the train left",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 37: Pair lock karo: No sooner... THAN (never 'when')."
+    },
+    {
+      "id": "eng_tc_006",
+      "ruleId": 38,
+      "topic": "Rule 38: Hardly...when",
+      "questionEn": "Spot the error: 'Hardly had he opened the book than the lights went out.'",
+      "questionHi": "त्रुटि पहचानें: 'Hardly had he opened the book than the lights went out.'",
+      "optionsEn": [
+        "Hardly had he",
+        "opened the book",
+        "than the lights",
+        "No error"
+      ],
+      "optionsHi": [
+        "Hardly had he",
+        "opened the book",
+        "than the lights",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 38: Hardly / Scarcely hamesha 'WHEN' leta hai ('than' nahi)."
+    },
+    {
+      "id": "eng_tc_007",
+      "ruleId": 36,
+      "topic": "Rule 36: Lest...should",
+      "questionEn": "Choose the correct word: 'Walk carefully lest you ___ fall.'",
+      "questionHi": "सही शब्द चुनें: 'Walk carefully lest you ___ fall.'",
+      "optionsEn": [
+        "will",
+        "may",
+        "should",
+        "should not"
+      ],
+      "optionsHi": [
+        "will",
+        "may",
+        "should",
+        "should not"
+      ],
+      "correctIndex": 2,
+      "trick": "Rule 36: 'Lest' ke saath hamesha 'should' (bina 'not' ke) aata hai."
+    },
+    {
+      "id": "eng_tc_008",
+      "ruleId": 29,
+      "topic": "Rule 29: Future Condition",
+      "questionEn": "Spot the error: 'If it will rain tomorrow, we will cancel the match.'",
+      "questionHi": "त्रुटि पहचानें: 'If it will rain tomorrow, we will cancel the match.'",
+      "optionsEn": [
+        "If it will rain",
+        "tomorrow",
+        "we will cancel",
+        "No error"
+      ],
+      "optionsHi": [
+        "If it will rain",
+        "tomorrow",
+        "we will cancel",
+        "कोई त्रुटि नहीं"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule 29: If-clause mein 'will' nahi lagta -> 'If it rains tomorrow'."
+    }
+  ]
+}

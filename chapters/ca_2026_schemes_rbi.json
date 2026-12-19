@@ -1,0 +1,219 @@
+{
+  "id": "ca_2026_schemes_rbi",
+  "section": "ca",
+  "subject": "Current Affairs",
+  "title": "Govt Schemes, RBI & Banking Awareness",
+  "subtitle": "High-Yield Schemes, UPI/NPCI, DICGC & Economy PYQs",
+  "questions": [
+    {
+      "id": "ca_sr_001",
+      "ruleId": 0,
+      "topic": "Banking & RBI",
+      "questionEn": "Which institution operates the Unified Payments Interface (UPI) in India?",
+      "questionHi": "भारत में यूनिफाइड पेमेंट्स इंटरफ़ेस (UPI) का संचालन कौन-सी संस्था करती है?",
+      "optionsEn": [
+        "SEBI",
+        "NPCI",
+        "SIDBI",
+        "IRDAI"
+      ],
+      "optionsHi": [
+        "सेबी (SEBI)",
+        "एनपीसीआई (NPCI)",
+        "सिडबी (SIDBI)",
+        "इरडाई (IRDAI)"
+      ],
+      "correctIndex": 1,
+      "trick": "NPCI (HQ: Mumbai) UPI, RuPay, IMPS aur FASTag operate karti hai."
+    },
+    {
+      "id": "ca_sr_002",
+      "ruleId": 0,
+      "topic": "Banking & RBI",
+      "questionEn": "What is the maximum deposit insurance cover per depositor per bank under DICGC?",
+      "questionHi": "DICGC के तहत प्रति जमाकर्ता प्रति बैंक अधिकतम जमा बीमा कवर कितना है?",
+      "optionsEn": [
+        "Rs. 1 Lakh",
+        "Rs. 2 Lakh",
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh"
+      ],
+      "optionsHi": [
+        "₹1 लाख",
+        "₹2 लाख",
+        "₹5 लाख",
+        "₹10 लाख"
+      ],
+      "correctIndex": 2,
+      "trick": "DICGC (RBI subsidiary) Rs. 5 Lakh (principal + interest) tak cover deti hai."
+    },
+    {
+      "id": "ca_sr_003",
+      "ruleId": 0,
+      "topic": "Govt Schemes",
+      "questionEn": "PM-KISAN Samman Nidhi provides how much annual support to eligible farmer families?",
+      "questionHi": "पीएम-किसान सम्मान निधि के तहत पात्र किसान परिवारों को सालाना कितनी सहायता मिलती है?",
+      "optionsEn": [
+        "Rs. 4,000",
+        "Rs. 6,000",
+        "Rs. 8,000",
+        "Rs. 12,000"
+      ],
+      "optionsHi": [
+        "₹4,000",
+        "₹6,000",
+        "₹8,000",
+        "₹12,000"
+      ],
+      "correctIndex": 1,
+      "trick": "Rs. 6,000/year — 3 installments of Rs. 2,000 each via DBT."
+    },
+    {
+      "id": "ca_sr_004",
+      "ruleId": 0,
+      "topic": "Govt Schemes",
+      "questionEn": "PM Surya Ghar: Muft Bijli Yojana provides up to how many free electricity units per month?",
+      "questionHi": "पीएम सूर्य घर: मुफ़्त बिजली योजना के तहत प्रति माह कितनी यूनिट मुफ़्त बिजली का लक्ष्य है?",
+      "optionsEn": [
+        "100 units",
+        "200 units",
+        "300 units",
+        "500 units"
+      ],
+      "optionsHi": [
+        "100 यूनिट",
+        "200 यूनिट",
+        "300 यूनिट",
+        "500 यूनिट"
+      ],
+      "correctIndex": 2,
+      "trick": "Up to 300 units/month free rooftop solar electricity for 1 crore households."
+    },
+    {
+      "id": "ca_sr_005",
+      "ruleId": 0,
+      "topic": "Govt Schemes",
+      "questionEn": "PM Vishwakarma Yojana covers traditional artisans across how many trades?",
+      "questionHi": "पीएम विश्वकर्मा योजना कितने पारंपरिक व्यवसायों (Trades) के कारीगरों को कवर करती है?",
+      "optionsEn": [
+        "12 trades",
+        "15 trades",
+        "18 trades",
+        "24 trades"
+      ],
+      "optionsHi": [
+        "12 व्यवसाय",
+        "15 व्यवसाय",
+        "18 व्यवसाय",
+        "24 व्यवसाय"
+      ],
+      "correctIndex": 2,
+      "trick": "18 traditional trades — Rs. 15,000 toolkit incentive + collateral-free loan."
+    },
+    {
+      "id": "ca_sr_006",
+      "ruleId": 0,
+      "topic": "Govt Schemes",
+      "questionEn": "Under Ayushman Bharat PM-JAY, health cover per family per year is:",
+      "questionHi": "आयुष्मान भारत PM-JAY के तहत प्रति परिवार प्रति वर्ष स्वास्थ्य बीमा कवर कितना है?",
+      "optionsEn": [
+        "Rs. 2 Lakh",
+        "Rs. 3 Lakh",
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh"
+      ],
+      "optionsHi": [
+        "₹2 लाख",
+        "₹3 लाख",
+        "₹5 लाख",
+        "₹10 लाख"
+      ],
+      "correctIndex": 2,
+      "trick": "Rs. 5 Lakh/year cashless hospitalization (70+ senior citizens bhi covered)."
+    },
+    {
+      "id": "ca_sr_007",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Goods and Services Tax (GST) was introduced by which Constitutional Amendment?",
+      "questionHi": "वस्तु एवं सेवा कर (GST) किस संविधान संशोधन द्वारा लागू किया गया था?",
+      "optionsEn": [
+        "99th Amendment",
+        "100th Amendment",
+        "101st Amendment",
+        "102nd Amendment"
+      ],
+      "optionsHi": [
+        "99वाँ संशोधन",
+        "100वाँ संशोधन",
+        "101वाँ संशोधन",
+        "102वाँ संशोधन"
+      ],
+      "correctIndex": 2,
+      "trick": "101st Amendment (1 July 2017); GST Council = Article 279A."
+    },
+    {
+      "id": "ca_sr_008",
+      "ruleId": 0,
+      "topic": "Banking & RBI",
+      "questionEn": "What does 'M' stand for in RBI's 'MPC' (which sets the Repo Rate)?",
+      "questionHi": "RBI की 'MPC' (जो रेपो रेट तय करती है) में 'M' का क्या अर्थ है?",
+      "optionsEn": [
+        "Market",
+        "Monetary",
+        "Micro",
+        "Macro"
+      ],
+      "optionsHi": [
+        "मार्केट",
+        "मॉनेटरी (मौद्रिक)",
+        "माइक्रो",
+        "मैक्रो"
+      ],
+      "correctIndex": 1,
+      "trick": "Monetary Policy Committee — 6 members (3 RBI + 3 Govt), headed by RBI Governor."
+    },
+    {
+      "id": "ca_sr_009",
+      "ruleId": 0,
+      "topic": "Govt Schemes",
+      "questionEn": "Atal Pension Yojana (APY) is open to Indian citizens in which age group?",
+      "questionHi": "अटल पेंशन योजना (APY) किस आयु वर्ग के भारतीय नागरिकों के लिए खुली है?",
+      "optionsEn": [
+        "18 to 40 years",
+        "18 to 50 years",
+        "21 to 45 years",
+        "18 to 60 years"
+      ],
+      "optionsHi": [
+        "18 से 40 वर्ष",
+        "18 से 50 वर्ष",
+        "21 से 45 वर्ष",
+        "18 से 60 वर्ष"
+      ],
+      "correctIndex": 0,
+      "trick": "Entry age 18–40; 60 saal ke baad Rs. 1,000 se Rs. 5,000 guaranteed pension."
+    },
+    {
+      "id": "ca_sr_010",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "NITI Aayog replaced the Planning Commission on:",
+      "questionHi": "नीति आयोग ने योजना आयोग का स्थान कब लिया?",
+      "optionsEn": [
+        "1 January 2014",
+        "1 January 2015",
+        "15 August 2015",
+        "1 April 2016"
+      ],
+      "optionsHi": [
+        "1 जनवरी 2014",
+        "1 जनवरी 2015",
+        "15 अगस्त 2015",
+        "1 अप्रैल 2016"
+      ],
+      "correctIndex": 1,
+      "trick": "1 January 2015; Ex-officio Chairperson = Prime Minister of India."
+    }
+  ]
+}

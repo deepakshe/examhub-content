@@ -1,0 +1,219 @@
+{
+  "id": "gs_polity_articles",
+  "section": "gs",
+  "subject": "Polity (GS)",
+  "title": "Constitutional Articles & Amendments",
+  "subtitle": "Fundamental Rights, DPSP, President, Parliament & Commissions",
+  "questions": [
+    {
+      "id": "gs_pol_001",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Which Article of the Indian Constitution abolishes Untouchability?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता (छुआछूत) का अंत करता है?",
+      "optionsEn": [
+        "Article 14",
+        "Article 17",
+        "Article 19",
+        "Article 21"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 14",
+        "अनुच्छेद 17",
+        "अनुच्छेद 19",
+        "अनुच्छेद 21"
+      ],
+      "correctIndex": 1,
+      "trick": "Article 17 = Abolition of Untouchability (Absolute Fundamental Right)."
+    },
+    {
+      "id": "gs_pol_002",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Which Article did Dr. B.R. Ambedkar call the 'Heart and Soul of the Constitution'?",
+      "questionHi": "डॉ. बी.आर. आंबेडकर ने किस अनुच्छेद को 'संविधान का हृदय और आत्मा' कहा था?",
+      "optionsEn": [
+        "Article 19",
+        "Article 21A",
+        "Article 32",
+        "Article 44"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 19",
+        "अनुच्छेद 21A",
+        "अनुच्छेद 32",
+        "अनुच्छेद 44"
+      ],
+      "correctIndex": 2,
+      "trick": "Article 32 = Right to Constitutional Remedies (Supreme Court 5 Writs)."
+    },
+    {
+      "id": "gs_pol_003",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Uniform Civil Code (UCC) is mentioned under which Article?",
+      "questionHi": "समान नागरिक संहिता (UCC) का उल्लेख किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 40",
+        "Article 44",
+        "Article 48",
+        "Article 51"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 40",
+        "अनुच्छेद 44",
+        "अनुच्छेद 48",
+        "अनुच्छेद 51"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick: 4 aur 4 dono equal digits -> Uniform (Equal) Civil Code!"
+    },
+    {
+      "id": "gs_pol_004",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Fundamental Duties (Article 51A) were added by which Amendment?",
+      "questionHi": "मौलिक कर्तव्य (अनुच्छेद 51A) किस संविधान संशोधन द्वारा जोड़े गए थे?",
+      "optionsEn": [
+        "42nd Amendment (1976)",
+        "44th Amendment (1978)",
+        "61st Amendment (1988)",
+        "86th Amendment (2002)"
+      ],
+      "optionsHi": [
+        "42वाँ संशोधन (1976)",
+        "44वाँ संशोधन (1978)",
+        "61वाँ संशोधन (1988)",
+        "86वाँ संशोधन (2002)"
+      ],
+      "correctIndex": 0,
+      "trick": "42nd Amendment (Mini Constitution) — Swaran Singh Committee."
+    },
+    {
+      "id": "gs_pol_005",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Which Article defines a Money Bill in the Indian Parliament?",
+      "questionHi": "भारतीय संसद में 'धन विधेयक' (Money Bill) की परिभाषा किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 108",
+        "Article 110",
+        "Article 112",
+        "Article 123"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 108",
+        "अनुच्छेद 110",
+        "अनुच्छेद 112",
+        "अनुच्छेद 123"
+      ],
+      "correctIndex": 1,
+      "trick": "108 = Joint Sitting, 110 = Money Bill, 112 = Budget, 123 = President Ordinance."
+    },
+    {
+      "id": "gs_pol_006",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Finance Commission of India is constituted under which Article?",
+      "questionHi": "भारत के वित्त आयोग (Finance Commission) का गठन किस अनुच्छेद के तहत होता है?",
+      "optionsEn": [
+        "Article 263",
+        "Article 280",
+        "Article 315",
+        "Article 324"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 263",
+        "अनुच्छेद 280",
+        "अनुच्छेद 315",
+        "अनुच्छेद 324"
+      ],
+      "correctIndex": 1,
+      "trick": "280 = Finance Commission; 315 = UPSC; 324 = Election Commission."
+    },
+    {
+      "id": "gs_pol_007",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Impeachment of the President of India is described in which Article?",
+      "questionHi": "भारत के राष्ट्रपति पर महाभियोग (Impeachment) की प्रक्रिया किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 52",
+        "Article 61",
+        "Article 72",
+        "Article 76"
+      ],
+      "optionsHi": [
+        "अनुच्छेद 52",
+        "अनुच्छेद 61",
+        "अनुच्छेद 72",
+        "अनुच्छेद 76"
+      ],
+      "correctIndex": 1,
+      "trick": "Article 61 = Impeachment; Article 72 = Pardoning Power; 76 = Attorney General."
+    },
+    {
+      "id": "gs_pol_008",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Which Constitutional Amendment reduced the voting age from 21 to 18 years?",
+      "questionHi": "किस संविधान संशोधन ने मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष कर दी?",
+      "optionsEn": [
+        "42nd Amendment",
+        "44th Amendment",
+        "61st Amendment (1988)",
+        "73rd Amendment"
+      ],
+      "optionsHi": [
+        "42वाँ संशोधन",
+        "44वाँ संशोधन",
+        "61वाँ संशोधन (1988)",
+        "73वाँ संशोधन"
+      ],
+      "correctIndex": 2,
+      "trick": "61st Amendment Act 1988 (effective 1989) — Article 326."
+    },
+    {
+      "id": "gs_pol_009",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Panchayati Raj Institutions got constitutional status under which Amendment?",
+      "questionHi": "पंचायती राज संस्थाओं को किस संविधान संशोधन द्वारा संवैधानिक दर्जा मिला?",
+      "optionsEn": [
+        "72nd Amendment",
+        "73rd Amendment (1992)",
+        "74th Amendment (1992)",
+        "86th Amendment"
+      ],
+      "optionsHi": [
+        "72वाँ संशोधन",
+        "73वाँ संशोधन (1992)",
+        "74वाँ संशोधन (1992)",
+        "86वाँ संशोधन"
+      ],
+      "correctIndex": 1,
+      "trick": "73rd = Panchayats (11th Schedule, 29 subjects); 74th = Municipalities (12th Schedule)."
+    },
+    {
+      "id": "gs_pol_010",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Article 21A (Right to Free & Compulsory Education for age 6–14) was added by:",
+      "questionHi": "अनुच्छेद 21A (6–14 वर्ष के बच्चों को मुफ़्त और अनिवार्य शिक्षा) किस संशोधन से जुड़ा?",
+      "optionsEn": [
+        "42nd Amendment",
+        "73rd Amendment",
+        "86th Amendment (2002)",
+        "91st Amendment"
+      ],
+      "optionsHi": [
+        "42वाँ संशोधन",
+        "73वाँ संशोधन",
+        "86वाँ संशोधन (2002)",
+        "91वाँ संशोधन"
+      ],
+      "correctIndex": 2,
+      "trick": "86th Amendment 2002 ne 11th Fundamental Duty bhi add ki thi."
+    }
+  ]
+}
