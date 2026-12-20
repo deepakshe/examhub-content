@@ -1,0 +1,2605 @@
+{
+  "id": "mains_ssc_quant_adv_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "SSC Tier-2: Advanced Quant & Stats (100 Qs)",
+  "subtitle": "Algebra, Trigo, Coord Geo, Probability & Statistics",
+  "tier": "mains",
+  "exams": [
+    "ssc"
+  ],
+  "questions": [
+    {
+      "id": "mains_ssc_quant_adv_100_q001",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 3, find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 3 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "9",
+        "7",
+        "11",
+        "5"
+      ],
+      "optionsHi": [
+        "9",
+        "7",
+        "11",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha k² - 2 lagao! Plus se plus jao toh 2 ghatao!",
+      "solutionSteps": [
+        "Square both sides: (x + 1/x)² = 3²",
+        "x² + 1/x² + 2 = 9",
+        "x² + 1/x² = 7"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q002",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 4 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "14",
+        "18",
+        "16",
+        "12"
+      ],
+      "optionsHi": [
+        "14",
+        "18",
+        "16",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "Seedha k² - 2 lagao! Plus se plus jao toh 2 ghatao!",
+      "solutionSteps": [
+        "Square both sides: (x + 1/x)² = 4²",
+        "x² + 1/x² + 2 = 16",
+        "x² + 1/x² = 14"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q003",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 5, find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 5 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "27",
+        "25",
+        "23",
+        "21"
+      ],
+      "optionsHi": [
+        "27",
+        "25",
+        "23",
+        "21"
+      ],
+      "correctIndex": 2,
+      "trick": "Seedha k² - 2 lagao! Plus se plus jao toh 2 ghatao!",
+      "solutionSteps": [
+        "Square both sides: (x + 1/x)² = 5²",
+        "x² + 1/x² + 2 = 25",
+        "x² + 1/x² = 23"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q004",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 6, find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 6 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "optionsHi": [
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha k² - 2 lagao! Plus se plus jao toh 2 ghatao!",
+      "solutionSteps": [
+        "Square both sides: (x + 1/x)² = 6²",
+        "x² + 1/x² + 2 = 36",
+        "x² + 1/x² = 34"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q005",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 7, find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 7 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "51",
+        "49",
+        "47",
+        "45"
+      ],
+      "optionsHi": [
+        "51",
+        "49",
+        "47",
+        "45"
+      ],
+      "correctIndex": 2,
+      "trick": "Seedha k² - 2 lagao! Plus se plus jao toh 2 ghatao!",
+      "solutionSteps": [
+        "Square both sides: (x + 1/x)² = 7²",
+        "x² + 1/x² + 2 = 49",
+        "x² + 1/x² = 47"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q006",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 3, find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 3 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "13",
+        "9",
+        "7",
+        "11"
+      ],
+      "optionsHi": [
+        "13",
+        "9",
+        "7",
+        "11"
+      ],
+      "correctIndex": 3,
+      "trick": "Minus se plus jao toh seedha k² + 2 lagao!",
+      "solutionSteps": [
+        "Square both sides: (x - 1/x)² = 3²",
+        "x² + 1/x² - 2 = 9",
+        "x² + 1/x² = 11"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q007",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 4, find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 4 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "20",
+        "18",
+        "16",
+        "14"
+      ],
+      "optionsHi": [
+        "20",
+        "18",
+        "16",
+        "14"
+      ],
+      "correctIndex": 1,
+      "trick": "Minus se plus jao toh seedha k² + 2 lagao!",
+      "solutionSteps": [
+        "Square both sides: (x - 1/x)² = 4²",
+        "x² + 1/x² - 2 = 16",
+        "x² + 1/x² = 18"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q008",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 5, find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 5 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "23",
+        "25",
+        "29",
+        "27"
+      ],
+      "optionsHi": [
+        "23",
+        "25",
+        "29",
+        "27"
+      ],
+      "correctIndex": 3,
+      "trick": "Minus se plus jao toh seedha k² + 2 lagao!",
+      "solutionSteps": [
+        "Square both sides: (x - 1/x)² = 5²",
+        "x² + 1/x² - 2 = 25",
+        "x² + 1/x² = 27"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q009",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 6, find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 6 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "36",
+        "40",
+        "38",
+        "34"
+      ],
+      "optionsHi": [
+        "36",
+        "40",
+        "38",
+        "34"
+      ],
+      "correctIndex": 2,
+      "trick": "Minus se plus jao toh seedha k² + 2 lagao!",
+      "solutionSteps": [
+        "Square both sides: (x - 1/x)² = 6²",
+        "x² + 1/x² - 2 = 36",
+        "x² + 1/x² = 38"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q010",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 3, find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 3 है, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "24",
+        "15",
+        "36",
+        "18"
+      ],
+      "optionsHi": [
+        "24",
+        "15",
+        "36",
+        "18"
+      ],
+      "correctIndex": 3,
+      "trick": "Cube formula ka king: k³ - 3k! Cube karo aur 3 guna ghata do!",
+      "solutionSteps": [
+        "x³ + 1/x³ = k³ - 3k",
+        "3³ - 3(3) = 27 - 9",
+        "18"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q011",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 4 है, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "76",
+        "60",
+        "49",
+        "52"
+      ],
+      "optionsHi": [
+        "76",
+        "60",
+        "49",
+        "52"
+      ],
+      "correctIndex": 3,
+      "trick": "Cube formula ka king: k³ - 3k! Cube karo aur 3 guna ghata do!",
+      "solutionSteps": [
+        "x³ + 1/x³ = k³ - 3k",
+        "4³ - 3(4) = 64 - 12",
+        "52"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q012",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 5, find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 5 है, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "107",
+        "110",
+        "120",
+        "140"
+      ],
+      "optionsHi": [
+        "107",
+        "110",
+        "120",
+        "140"
+      ],
+      "correctIndex": 1,
+      "trick": "Cube formula ka king: k³ - 3k! Cube karo aur 3 guna ghata do!",
+      "solutionSteps": [
+        "x³ + 1/x³ = k³ - 3k",
+        "5³ - 3(5) = 125 - 15",
+        "110"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q013",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 6, find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 6 है, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "234",
+        "210",
+        "195",
+        "198"
+      ],
+      "optionsHi": [
+        "234",
+        "210",
+        "195",
+        "198"
+      ],
+      "correctIndex": 3,
+      "trick": "Cube formula ka king: k³ - 3k! Cube karo aur 3 guna ghata do!",
+      "solutionSteps": [
+        "x³ + 1/x³ = k³ - 3k",
+        "6³ - 3(6) = 216 - 18",
+        "198"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q014",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 2, find the value of x³ - 1/x³.",
+      "questionHi": "यदि x - 1/x = 2 है, तो x³ - 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "2",
+        "14",
+        "17",
+        "10"
+      ],
+      "optionsHi": [
+        "2",
+        "14",
+        "17",
+        "10"
+      ],
+      "correctIndex": 1,
+      "trick": "Minus se minus cube: k³ + 3k! Plus lagana mat bhoolna!",
+      "solutionSteps": [
+        "x³ - 1/x³ = k³ + 3k",
+        "2³ + 3(2) = 8 + 6",
+        "14"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q015",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 3, find the value of x³ - 1/x³.",
+      "questionHi": "यदि x - 1/x = 3 है, तो x³ - 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "36",
+        "39",
+        "18",
+        "30"
+      ],
+      "optionsHi": [
+        "36",
+        "39",
+        "18",
+        "30"
+      ],
+      "correctIndex": 0,
+      "trick": "Minus se minus cube: k³ + 3k! Plus lagana mat bhoolna!",
+      "solutionSteps": [
+        "x³ - 1/x³ = k³ + 3k",
+        "3³ + 3(3) = 27 + 9",
+        "36"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q016",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 4, find the value of x³ - 1/x³.",
+      "questionHi": "यदि x - 1/x = 4 है, तो x³ - 1/x³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "79",
+        "76",
+        "68",
+        "52"
+      ],
+      "optionsHi": [
+        "79",
+        "76",
+        "68",
+        "52"
+      ],
+      "correctIndex": 1,
+      "trick": "Minus se minus cube: k³ + 3k! Plus lagana mat bhoolna!",
+      "solutionSteps": [
+        "x³ - 1/x³ = k³ + 3k",
+        "4³ + 3(4) = 64 + 12",
+        "76"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q017",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 3, find the value of x⁴ + 1/x⁴.",
+      "questionHi": "यदि x + 1/x = 3 है, तो x⁴ + 1/x⁴ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "47",
+        "45",
+        "51",
+        "49"
+      ],
+      "optionsHi": [
+        "47",
+        "45",
+        "51",
+        "49"
+      ],
+      "correctIndex": 0,
+      "trick": "Do baar (k² - 2) machine mein daalo: k → k²-2 → (k²-2)² - 2!",
+      "solutionSteps": [
+        "x² + 1/x² = 3² - 2 = 7",
+        "x⁴ + 1/x⁴ = 7² - 2 = 49 - 2",
+        "47"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q018",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, find the value of x⁴ + 1/x⁴.",
+      "questionHi": "यदि x + 1/x = 4 है, तो x⁴ + 1/x⁴ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "198",
+        "194",
+        "196",
+        "192"
+      ],
+      "optionsHi": [
+        "198",
+        "194",
+        "196",
+        "192"
+      ],
+      "correctIndex": 1,
+      "trick": "Do baar (k² - 2) machine mein daalo: k → k²-2 → (k²-2)² - 2!",
+      "solutionSteps": [
+        "x² + 1/x² = 4² - 2 = 14",
+        "x⁴ + 1/x⁴ = 14² - 2 = 196 - 2",
+        "194"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q019",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 2, find the value of x⁹⁹ + 1/x⁹⁹.",
+      "questionHi": "यदि x + 1/x = 2 है, तो x⁹⁹ + 1/x⁹⁹ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1",
+        "2",
+        "-2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "2",
+        "-2",
+        "0"
+      ],
+      "correctIndex": 1,
+      "trick": "Jab bhi x + 1/x = 2 dikhe, aankh band karke x = 1 rakh do!",
+      "solutionSteps": [
+        "x + 1/x = 2 implies x = 1",
+        "1⁹⁹ + 1/1⁹⁹ = 1 + 1",
+        "2"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q020",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = -2, find the value of x¹⁰¹ + 1/x¹⁰⁰.",
+      "questionHi": "यदि x + 1/x = -2 है, तो x¹⁰¹ + 1/x¹⁰⁰ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1",
+        "0",
+        "2",
+        "-2"
+      ],
+      "optionsHi": [
+        "1",
+        "0",
+        "2",
+        "-2"
+      ],
+      "correctIndex": 1,
+      "trick": "x + 1/x = -2 matlab x = -1! Odd power = -1, even power = +1!",
+      "solutionSteps": [
+        "x + 1/x = -2 implies x = -1",
+        "(-1)¹⁰¹ + 1/(-1)¹⁰⁰ = -1 + 1",
+        "0"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q021",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a = 25, b = -15, and c = -10, find the value of a³ + b³ + c³.",
+      "questionHi": "यदि a = 25, b = -15 और c = -10 है, तो a³ + b³ + c³ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "12500",
+        "11250",
+        "11200",
+        "-11250"
+      ],
+      "optionsHi": [
+        "12500",
+        "11250",
+        "11200",
+        "-11250"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle check karo a + b + c = 0 hai kya? Haan! Toh seedha 3abc!",
+      "solutionSteps": [
+        "a + b + c = 25 - 15 - 10 = 0",
+        "a³ + b³ + c³ = 3abc = 3(25)(-15)(-10)",
+        "11250"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q022",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "Find the sum of the reciprocals of the roots (1/α + 1/β) of the equation 3x² - 7x + 5 = 0.",
+      "questionHi": "समीकरण 3x² - 7x + 5 = 0 के मूलों के व्युत्क्रमों का योग (1/α + 1/β) ज्ञात कीजिए।",
+      "optionsEn": [
+        "7/5",
+        "-7/5",
+        "7/3",
+        "5/7"
+      ],
+      "optionsHi": [
+        "7/5",
+        "-7/5",
+        "7/3",
+        "5/7"
+      ],
+      "correctIndex": 0,
+      "trick": "1/α + 1/β = -b/c — 'a' ko kaat do aur seedha (-b)/c likho!",
+      "solutionSteps": [
+        "α + β = 7/3, αβ = 5/3",
+        "1/α + 1/β = (α + β)/(αβ) = (7/3)/(5/3)",
+        "7/5"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q023",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "For what positive value of k does the equation x² - kx + 16 = 0 have equal roots?",
+      "questionHi": "k के किस धनात्मक मान के लिए समीकरण x² - kx + 16 = 0 के मूल समान होंगे?",
+      "optionsEn": [
+        "16",
+        "8",
+        "6",
+        "4"
+      ],
+      "optionsHi": [
+        "16",
+        "8",
+        "6",
+        "4"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal roots matlab perfect square! (x - 4)² = x² - 8x + 16 → k = 8!",
+      "solutionSteps": [
+        "D = b² - 4ac = 0",
+        "(-k)² - 4(1)(16) = 0",
+        "k² = 64 ⇒ k = 8"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q024",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 12 and ab = 35, find the value of a² + b².",
+      "questionHi": "यदि a + b = 12 और ab = 35 है, तो a² + b² का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "74",
+        "109",
+        "78",
+        "214"
+      ],
+      "optionsHi": [
+        "74",
+        "109",
+        "78",
+        "214"
+      ],
+      "correctIndex": 0,
+      "trick": "Value putting: a = 7, b = 5 seedha hit ho raha hai (7+5=12, 7×5=35)!",
+      "solutionSteps": [
+        "a² + b² = (a + b)² - 2ab",
+        "12² - 2(35) = 144 - 70",
+        "74"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q025",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x, y, z are real numbers such that x² + y² + z² = xy + yz + zx, find the value of (3x + 2y) / (5z).",
+      "questionHi": "यदि x, y, z वास्तविक संख्याएं हैं और x² + y² + z² = xy + yz + zx है, तो (3x + 2y) / (5z) का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "5/3",
+        "0",
+        "1",
+        "2"
+      ],
+      "optionsHi": [
+        "5/3",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Yeh famous condition matlab x = y = z = 1! Seedha 1 put kar do!",
+      "solutionSteps": [
+        "Condition implies x = y = z",
+        "Put x = y = z = 1",
+        "(3+2)/5 = 1"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q026",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sec θ + tan θ = 5, find the value of sec θ.",
+      "questionHi": "यदि sec θ + tan θ = 5 है, तो sec θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "24/10",
+        "12/13",
+        "13/5",
+        "26/5"
+      ],
+      "optionsHi": [
+        "24/10",
+        "12/13",
+        "13/5",
+        "26/5"
+      ],
+      "correctIndex": 2,
+      "trick": "sec θ + tan θ = k toh sec θ - tan θ = 1/k! Dono ko jod ke aadha karo → sec θ!",
+      "solutionSteps": [
+        "sec θ - tan θ = 1/5",
+        "2sec θ = 5 + 1/5 = 26/5",
+        "sec θ = 13/5"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q027",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sec θ + tan θ = 3, find the value of sec θ.",
+      "questionHi": "यदि sec θ + tan θ = 3 है, तो sec θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "4/5",
+        "5/3",
+        "8/6",
+        "10/3"
+      ],
+      "optionsHi": [
+        "4/5",
+        "5/3",
+        "8/6",
+        "10/3"
+      ],
+      "correctIndex": 1,
+      "trick": "sec θ + tan θ = k toh sec θ - tan θ = 1/k! Dono ko jod ke aadha karo → sec θ!",
+      "solutionSteps": [
+        "sec θ - tan θ = 1/3",
+        "2sec θ = 3 + 1/3 = 10/3",
+        "sec θ = 5/3"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q028",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sec θ + tan θ = 4, find the value of sec θ.",
+      "questionHi": "यदि sec θ + tan θ = 4 है, तो sec θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "17/4",
+        "15/8",
+        "17/8",
+        "15/17"
+      ],
+      "optionsHi": [
+        "17/4",
+        "15/8",
+        "17/8",
+        "15/17"
+      ],
+      "correctIndex": 2,
+      "trick": "sec θ + tan θ = k toh sec θ - tan θ = 1/k! Dono ko jod ke aadha karo → sec θ!",
+      "solutionSteps": [
+        "sec θ - tan θ = 1/4",
+        "2sec θ = 4 + 1/4 = 17/4",
+        "sec θ = 17/8"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q029",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If cosec θ + cot θ = 2, find the value of sin θ.",
+      "questionHi": "यदि cosec θ + cot θ = 2 है, तो sin θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1/2",
+        "4/5",
+        "5/4",
+        "3/5"
+      ],
+      "optionsHi": [
+        "1/2",
+        "4/5",
+        "5/4",
+        "3/5"
+      ],
+      "correctIndex": 1,
+      "trick": "cosec θ = (k²+1)/(2k) nikalo aur uska ulta (reciprocal) kar do = sin θ!",
+      "solutionSteps": [
+        "cosec θ - cot θ = 1/2",
+        "cosec θ = (k²+1)/(2k) = 5/4",
+        "sin θ = 4/5"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q030",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If cosec θ + cot θ = 3, find the value of sin θ.",
+      "questionHi": "यदि cosec θ + cot θ = 3 है, तो sin θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "8/10",
+        "3/5",
+        "1/3",
+        "10/6"
+      ],
+      "optionsHi": [
+        "8/10",
+        "3/5",
+        "1/3",
+        "10/6"
+      ],
+      "correctIndex": 1,
+      "trick": "cosec θ = (k²+1)/(2k) nikalo aur uska ulta (reciprocal) kar do = sin θ!",
+      "solutionSteps": [
+        "cosec θ - cot θ = 1/3",
+        "cosec θ = (k²+1)/(2k) = 10/6",
+        "sin θ = 3/5"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q031",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If cosec θ + cot θ = 5, find the value of sin θ.",
+      "questionHi": "यदि cosec θ + cot θ = 5 है, तो sin θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "5/13",
+        "24/26",
+        "26/10",
+        "1/5"
+      ],
+      "optionsHi": [
+        "5/13",
+        "24/26",
+        "26/10",
+        "1/5"
+      ],
+      "correctIndex": 0,
+      "trick": "cosec θ = (k²+1)/(2k) nikalo aur uska ulta (reciprocal) kar do = sin θ!",
+      "solutionSteps": [
+        "cosec θ - cot θ = 1/5",
+        "cosec θ = (k²+1)/(2k) = 26/10",
+        "sin θ = 5/13"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q032",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the maximum value of 3 sin θ + 4 cos θ.",
+      "questionHi": "3 sin θ + 4 cos θ का अधिकतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ],
+      "optionsHi": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "trick": "a sin θ + b cos θ ka max hamesha √(a² + b²) = triplet (3, 4, 5) ka hypotenuse!",
+      "solutionSteps": [
+        "Max = √(a² + b²)",
+        "√(3² + 4²) = √25",
+        "Max = 5"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q033",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the maximum value of 5 sin θ + 12 cos θ.",
+      "questionHi": "5 sin θ + 12 cos θ का अधिकतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "13",
+        "12",
+        "17",
+        "14"
+      ],
+      "optionsHi": [
+        "13",
+        "12",
+        "17",
+        "14"
+      ],
+      "correctIndex": 0,
+      "trick": "a sin θ + b cos θ ka max hamesha √(a² + b²) = triplet (5, 12, 13) ka hypotenuse!",
+      "solutionSteps": [
+        "Max = √(a² + b²)",
+        "√(5² + 12²) = √169",
+        "Max = 13"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q034",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the maximum value of 8 sin θ + 15 cos θ.",
+      "questionHi": "8 sin θ + 15 cos θ का अधिकतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "16",
+        "23",
+        "18",
+        "17"
+      ],
+      "optionsHi": [
+        "16",
+        "23",
+        "18",
+        "17"
+      ],
+      "correctIndex": 3,
+      "trick": "a sin θ + b cos θ ka max hamesha √(a² + b²) = triplet (8, 15, 17) ka hypotenuse!",
+      "solutionSteps": [
+        "Max = √(a² + b²)",
+        "√(8² + 15²) = √289",
+        "Max = 17"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q035",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the maximum value of 7 sin θ + 24 cos θ.",
+      "questionHi": "7 sin θ + 24 cos θ का अधिकतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "24",
+        "25",
+        "26",
+        "31"
+      ],
+      "optionsHi": [
+        "24",
+        "25",
+        "26",
+        "31"
+      ],
+      "correctIndex": 1,
+      "trick": "a sin θ + b cos θ ka max hamesha √(a² + b²) = triplet (7, 24, 25) ka hypotenuse!",
+      "solutionSteps": [
+        "Max = √(a² + b²)",
+        "√(7² + 24²) = √625",
+        "Max = 25"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q036",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 7 sin²θ + 13 cos²θ.",
+      "questionHi": "7 sin²θ + 13 cos²θ का न्यूनतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "13",
+        "7",
+        "0",
+        "20"
+      ],
+      "optionsHi": [
+        "13",
+        "7",
+        "0",
+        "20"
+      ],
+      "correctIndex": 1,
+      "trick": "a sin²θ + b cos²θ mein hamesha chhota = minimum, bada = maximum!",
+      "solutionSteps": [
+        "Since 0 ≤ sin²θ ≤ 1, value lies between min(a,b) and max(a,b)",
+        "Minimum = 7"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q037",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 11 sin²θ + 5 cos²θ.",
+      "questionHi": "11 sin²θ + 5 cos²θ का न्यूनतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "5",
+        "16",
+        "11",
+        "0"
+      ],
+      "optionsHi": [
+        "5",
+        "16",
+        "11",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "a sin²θ + b cos²θ mein hamesha chhota = minimum, bada = maximum!",
+      "solutionSteps": [
+        "Since 0 ≤ sin²θ ≤ 1, value lies between min(a,b) and max(a,b)",
+        "Minimum = 5"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q038",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 4 tan²θ + 9 cot²θ (for 0° < θ < 90°).",
+      "questionHi": "4 tan²θ + 9 cot²θ का न्यूनतम मान ज्ञात कीजिए (0° < θ < 90° के लिए)।",
+      "optionsEn": [
+        "12",
+        "13",
+        "14",
+        "6"
+      ],
+      "optionsHi": [
+        "12",
+        "13",
+        "14",
+        "6"
+      ],
+      "correctIndex": 0,
+      "trick": "AM ≥ GM se: tan aur cot ka minimum hamesha 2√(ab) hota hai!",
+      "solutionSteps": [
+        "Min = 2√(ab)",
+        "2√(4 × 9) = 2 × 6",
+        "Min = 12"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q039",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 9 tan²θ + 16 cot²θ (for 0° < θ < 90°).",
+      "questionHi": "9 tan²θ + 16 cot²θ का न्यूनतम मान ज्ञात कीजिए (0° < θ < 90° के लिए)।",
+      "optionsEn": [
+        "24",
+        "26",
+        "12",
+        "25"
+      ],
+      "optionsHi": [
+        "24",
+        "26",
+        "12",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "AM ≥ GM se: tan aur cot ka minimum hamesha 2√(ab) hota hai!",
+      "solutionSteps": [
+        "Min = 2√(ab)",
+        "2√(9 × 16) = 2 × 12",
+        "Min = 24"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q040",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 16 tan²θ + 25 cot²θ (for 0° < θ < 90°).",
+      "questionHi": "16 tan²θ + 25 cot²θ का न्यूनतम मान ज्ञात कीजिए (0° < θ < 90° के लिए)।",
+      "optionsEn": [
+        "41",
+        "42",
+        "20",
+        "40"
+      ],
+      "optionsHi": [
+        "41",
+        "42",
+        "20",
+        "40"
+      ],
+      "correctIndex": 3,
+      "trick": "AM ≥ GM se: tan aur cot ka minimum hamesha 2√(ab) hota hai!",
+      "solutionSteps": [
+        "Min = 2√(ab)",
+        "2√(16 × 25) = 2 × 20",
+        "Min = 40"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q041",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 1 tan²θ + 9 cot²θ (for 0° < θ < 90°).",
+      "questionHi": "1 tan²θ + 9 cot²θ का न्यूनतम मान ज्ञात कीजिए (0° < θ < 90° के लिए)।",
+      "optionsEn": [
+        "6",
+        "10",
+        "8",
+        "3"
+      ],
+      "optionsHi": [
+        "6",
+        "10",
+        "8",
+        "3"
+      ],
+      "correctIndex": 0,
+      "trick": "AM ≥ GM se: tan aur cot ka minimum hamesha 2√(ab) hota hai!",
+      "solutionSteps": [
+        "Min = 2√(ab)",
+        "2√(1 × 9) = 2 × 3",
+        "Min = 6"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q042",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 4 sec²θ + 9 cosec²θ.",
+      "questionHi": "4 sec²θ + 9 cosec²θ का न्यूनतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "25",
+        "24",
+        "13",
+        "12"
+      ],
+      "optionsHi": [
+        "25",
+        "24",
+        "13",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "sec²+cosec² ka famous shortcut: (√a + √b)²!",
+      "solutionSteps": [
+        "Min = (√a + √b)²",
+        "(√4 + √9)² = (2+3)²",
+        "Min = 25"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q043",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 9 sec²θ + 16 cosec²θ.",
+      "questionHi": "9 sec²θ + 16 cosec²θ का न्यूनतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "25",
+        "48",
+        "49",
+        "24"
+      ],
+      "optionsHi": [
+        "25",
+        "48",
+        "49",
+        "24"
+      ],
+      "correctIndex": 2,
+      "trick": "sec²+cosec² ka famous shortcut: (√a + √b)²!",
+      "solutionSteps": [
+        "Min = (√a + √b)²",
+        "(√9 + √16)² = (3+4)²",
+        "Min = 49"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q044",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the minimum value of 1 sec²θ + 4 cosec²θ.",
+      "questionHi": "1 sec²θ + 4 cosec²θ का न्यूनतम मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "8",
+        "4",
+        "9",
+        "5"
+      ],
+      "optionsHi": [
+        "8",
+        "4",
+        "9",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "sec²+cosec² ka famous shortcut: (√a + √b)²!",
+      "solutionSteps": [
+        "Min = (√a + √b)²",
+        "(√1 + √4)² = (1+2)²",
+        "Min = 9"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q045",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the value of tan 1° · tan 2° · tan 3° · ... · tan 89°.",
+      "questionHi": "tan 1° · tan 2° · tan 3° · ... · tan 89° का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1/2",
+        "1",
+        "0",
+        "√3"
+      ],
+      "optionsHi": [
+        "1/2",
+        "1",
+        "0",
+        "√3"
+      ],
+      "correctIndex": 1,
+      "trick": "Jo angles milke 90° banayein unka tan product = 1, beech mein tan 45° = 1!",
+      "solutionSteps": [
+        "Pair tan θ · tan(90°-θ) = 1",
+        "Middle term tan 45° = 1",
+        "Final product = 1"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q046",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the value of cos 1° · cos 2° · cos 3° · ... · cos 179°.",
+      "questionHi": "cos 1° · cos 2° · cos 3° · ... · cos 179° का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "1",
+        "0",
+        "1/2",
+        "-1"
+      ],
+      "optionsHi": [
+        "1",
+        "0",
+        "1/2",
+        "-1"
+      ],
+      "correctIndex": 1,
+      "trick": "Beech mein cos 90° baitha hai jo poori series ko ZERO bana deta hai!",
+      "solutionSteps": [
+        "Series contains cos 90°",
+        "cos 90° = 0",
+        "Entire product = 0"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q047",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "Find the value of sin²10° + sin²20° + sin²70° + sin²80°.",
+      "questionHi": "sin²10° + sin²20° + sin²70° + sin²80° का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "4",
+        "1",
+        "2",
+        "0"
+      ],
+      "optionsHi": [
+        "4",
+        "1",
+        "2",
+        "0"
+      ],
+      "correctIndex": 2,
+      "trick": "Har jodi jiska sum 90° ho → sin²A + sin²B = 1! Do jodi = 2!",
+      "solutionSteps": [
+        "sin²10° + sin²80° = 1",
+        "sin²20° + sin²70° = 1",
+        "1 + 1 = 2"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q048",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sin(3θ - 20°) = cos(2θ + 10°), where angles are acute, find the value of θ.",
+      "questionHi": "यदि sin(3θ - 20°) = cos(2θ + 10°) है (सभी कोण न्यूनकोण हैं), तो θ का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "20°",
+        "30°",
+        "25°",
+        "18°"
+      ],
+      "optionsHi": [
+        "20°",
+        "30°",
+        "25°",
+        "18°"
+      ],
+      "correctIndex": 0,
+      "trick": "sin = cos tabhi hota hai jab dono angles ka sum 90° ho!",
+      "solutionSteps": [
+        "(3θ - 20°) + (2θ + 10°) = 90°",
+        "5θ - 10° = 90° ⇒ 5θ = 100°",
+        "θ = 20°"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q049",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If tan A = 3/4 (A is acute), find the value of (sin A + cos A) / (sin A - cos A).",
+      "questionHi": "यदि tan A = 3/4 (A न्यूनकोण है), तो (sin A + cos A) / (sin A - cos A) का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "-1/7",
+        "1/7",
+        "-7",
+        "7"
+      ],
+      "optionsHi": [
+        "-1/7",
+        "1/7",
+        "-7",
+        "7"
+      ],
+      "correctIndex": 2,
+      "trick": "Seedha sin A = 3, cos A = 4 rakh do! H ko kaatne ki zaroorat nahi!",
+      "solutionSteps": [
+        "Put sin A = 3, cos A = 4",
+        "(3 + 4) / (3 - 4) = 7 / (-1)",
+        "-7"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q050",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "A vertical tower casts a shadow of 20√3 m when the angle of elevation of the sun is 30°. Find the height of the tower.",
+      "questionHi": "सूर्य का उन्नयन कोण 30° होने पर एक ऊर्ध्वाधर मीनार की छाया 20√3 मी होती है। मीनार की ऊंचाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "60 m",
+        "20√3 m",
+        "40 m",
+        "20 m"
+      ],
+      "optionsHi": [
+        "60 m",
+        "20√3 m",
+        "40 m",
+        "20 m"
+      ],
+      "correctIndex": 3,
+      "trick": "30°-60°-90° ratio yaad rakho: 1 : √3 : 2! Base √3 unit = 20√3, toh height 1 unit = 20 m!",
+      "solutionSteps": [
+        "tan 30° = h / (20√3)",
+        "1/√3 = h / (20√3)",
+        "h = 20 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q051",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "The angle of elevation of the top of a tower from a point 15 m away from its base is 60°. Find the height of the tower.",
+      "questionHi": "एक मीनार के आधार से 15 मी दूर स्थित एक बिंदु से इसके शीर्ष का उन्नयन कोण 60° है। मीनार की ऊंचाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "5√3 m",
+        "30 m",
+        "15√3 m",
+        "15 m"
+      ],
+      "optionsHi": [
+        "5√3 m",
+        "30 m",
+        "15√3 m",
+        "15 m"
+      ],
+      "correctIndex": 2,
+      "trick": "60° ke saamne √3 unit aur base 1 unit! 1 unit = 15 toh height = 15√3!",
+      "solutionSteps": [
+        "tan 60° = h / 15",
+        "√3 = h / 15",
+        "h = 15√3 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q052",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "A 12 m long ladder leans against a wall making an angle of 30° with the ground. Find the height where it touches the wall.",
+      "questionHi": "12 मी लंबी एक सीढ़ी एक दीवार के सहारे जमीन से 30° का कोण बनाते हुए खड़ी है। यह दीवार को किस ऊंचाई पर छूती है?",
+      "optionsEn": [
+        "6 m",
+        "4 m",
+        "12√3 m",
+        "6√3 m"
+      ],
+      "optionsHi": [
+        "6 m",
+        "4 m",
+        "12√3 m",
+        "6√3 m"
+      ],
+      "correctIndex": 0,
+      "trick": "30° triangle mein hypotenuse (2 unit) = 12 toh saamne ki wall (1 unit) = seedha aadha = 6 m!",
+      "solutionSteps": [
+        "sin 30° = h / 12",
+        "1/2 = h / 12",
+        "h = 6 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q053",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "If the height of a pole equals the length of its shadow, what is the angle of elevation of the sun?",
+      "questionHi": "यदि एक खंभे की ऊंचाई उसकी छाया की लंबाई के बराबर है, तो सूर्य का उन्नयन कोण क्या होगा?",
+      "optionsEn": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "optionsHi": [
+        "90°",
+        "45°",
+        "30°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "trick": "Height = Shadow matlab 1:1 ratio — aankh band karke 45°!",
+      "solutionSteps": [
+        "tan θ = h / h = 1",
+        "tan 45° = 1",
+        "θ = 45°"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q054",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "From the top of a 50 m high building, the angle of depression of a car on the ground is 45°. Find the distance of the car from the building.",
+      "questionHi": "50 मी ऊंची इमारत के शीर्ष से जमीन पर खड़ी एक कार का अवनमन कोण 45° है। इमारत से कार की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "100 m",
+        "25 m",
+        "50√3 m",
+        "50 m"
+      ],
+      "optionsHi": [
+        "100 m",
+        "25 m",
+        "50√3 m",
+        "50 m"
+      ],
+      "correctIndex": 3,
+      "trick": "45° mein Height = Base hota hai — zero calculation!",
+      "solutionSteps": [
+        "tan 45° = 50 / d",
+        "1 = 50 / d",
+        "d = 50 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q055",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "The angle of elevation of a tower changes from 30° to 60° as a man walks 40 m towards it. Find the height of the tower.",
+      "questionHi": "एक व्यक्ति मीनार की ओर 40 मी चलता है तो उन्नयन कोण 30° से 60° हो जाता है। मीनार की ऊंचाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "20 m",
+        "20√3 m",
+        "40√3 m",
+        "10√3 m"
+      ],
+      "optionsHi": [
+        "20 m",
+        "20√3 m",
+        "40√3 m",
+        "10√3 m"
+      ],
+      "correctIndex": 1,
+      "trick": "30°→60° mein chali gayi doori (2 unit) = 40 m! Height √3 unit = 20√3 m!",
+      "solutionSteps": [
+        "d = h(cot 30° - cot 60°) = h(√3 - 1/√3) = 2h/√3",
+        "40 = 2h/√3",
+        "h = 20√3 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q056",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "The shadow of a tower becomes 20 m longer when the sun's altitude drops from 45° to 30°. Find the height of the tower.",
+      "questionHi": "सूर्य का उन्नयन कोण 45° से 30° होने पर एक मीनार की छाया 20 मी लंबी हो जाती है। मीनार की ऊंचाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "20(√3 - 1) m",
+        "10(√3 - 1) m",
+        "20(√3 + 1) m",
+        "10(√3 + 1) m"
+      ],
+      "optionsHi": [
+        "20(√3 - 1) m",
+        "10(√3 - 1) m",
+        "20(√3 + 1) m",
+        "10(√3 + 1) m"
+      ],
+      "correctIndex": 3,
+      "trick": "45°→30° mein formula: d = h(√3 - 1) ⇒ h = d(√3 + 1)/2!",
+      "solutionSteps": [
+        "20 = h(cot 30° - cot 45°) = h(√3 - 1)",
+        "h = 20/(√3 - 1)",
+        "h = 10(√3 + 1) m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q057",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "A tree breaks due to storm and its top touches the ground at 30° angle, 8√3 m away from its base. Find the original height of the tree.",
+      "questionHi": "आंधी से एक पेड़ टूटकर जमीन को आधार से 8√3 मी दूर 30° के कोण पर छूता है। पेड़ की मूल ऊंचाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "16√3 m",
+        "8 m",
+        "24 m",
+        "16 m"
+      ],
+      "optionsHi": [
+        "16√3 m",
+        "8 m",
+        "24 m",
+        "16 m"
+      ],
+      "correctIndex": 2,
+      "trick": "30° ratio (1 : √3 : 2) → Base √3 = 8√3, toh poora tree = 1 + 2 = 3 units = 24 m!",
+      "solutionSteps": [
+        "Standing part h = 8√3 × tan 30° = 8 m",
+        "Broken part l = 8√3 / cos 30° = 16 m",
+        "Total = 8 + 16 = 24 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q058",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "A kite is flying at a height of 60 m attached to a taut string inclined at 60° to the ground. Find the length of the string.",
+      "questionHi": "एक पतंग जमीन से 60 मी की ऊंचाई पर उड़ रही है और उसकी डोरी जमीन से 60° का कोण बनाती है। डोरी की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "30√3 m",
+        "120 m",
+        "60√3 m",
+        "40√3 m"
+      ],
+      "optionsHi": [
+        "30√3 m",
+        "120 m",
+        "60√3 m",
+        "40√3 m"
+      ],
+      "correctIndex": 3,
+      "trick": "60° ke saamne √3 unit = 60 ⇒ 1 unit = 20√3 ⇒ hypotenuse 2 unit = 40√3 m!",
+      "solutionSteps": [
+        "sin 60° = 60 / L",
+        "√3/2 = 60 / L",
+        "L = 120/√3 = 40√3 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q059",
+      "ruleId": 0,
+      "topic": "Heights & Distances",
+      "questionEn": "Two poles of heights 10 m and 16 m stand 8 m apart on flat ground. Find the distance between their tops.",
+      "questionHi": "10 मी और 16 मी ऊंचाई के दो खंभे समतल जमीन पर 8 मी की दूरी पर खड़े हैं। उनके शीर्षों के बीच की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "14 m",
+        "12 m",
+        "10 m",
+        "8 m"
+      ],
+      "optionsHi": [
+        "14 m",
+        "12 m",
+        "10 m",
+        "8 m"
+      ],
+      "correctIndex": 2,
+      "trick": "Height difference = 6, base = 8 → seedha triplet (6, 8, 10)!",
+      "solutionSteps": [
+        "Vertical diff = 16 - 10 = 6 m",
+        "Distance = √(6² + 8²) = √(36 + 64)",
+        "10 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q060",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the distance between the points (1, 2) and (4, 6).",
+      "questionHi": "बिंदुओं (1, 2) और (4, 6) के बीच की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "7 units",
+        "4 units",
+        "5 units",
+        "6 units"
+      ],
+      "optionsHi": [
+        "7 units",
+        "4 units",
+        "5 units",
+        "6 units"
+      ],
+      "correctIndex": 2,
+      "trick": "Δx = 3, Δy = 4 — seedha triplet (3, 4, 5)!",
+      "solutionSteps": [
+        "d = √((4-(1))² + (6-2)²)",
+        "√(9 + 16) = √25",
+        "5 units"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q061",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the distance between the points (-1, 3) and (4, 15).",
+      "questionHi": "बिंदुओं (-1, 3) और (4, 15) के बीच की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "17 units",
+        "12 units",
+        "14 units",
+        "13 units"
+      ],
+      "optionsHi": [
+        "17 units",
+        "12 units",
+        "14 units",
+        "13 units"
+      ],
+      "correctIndex": 3,
+      "trick": "Δx = 5, Δy = 12 — seedha triplet (5, 12, 13)!",
+      "solutionSteps": [
+        "d = √((4-(-1))² + (15-3)²)",
+        "√(25 + 144) = √169",
+        "13 units"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q062",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the distance between the points (2, 1) and (10, 16).",
+      "questionHi": "बिंदुओं (2, 1) और (10, 16) के बीच की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "17 units",
+        "18 units",
+        "23 units",
+        "16 units"
+      ],
+      "optionsHi": [
+        "17 units",
+        "18 units",
+        "23 units",
+        "16 units"
+      ],
+      "correctIndex": 0,
+      "trick": "Δx = 8, Δy = 15 — seedha triplet (8, 15, 17)!",
+      "solutionSteps": [
+        "d = √((10-(2))² + (16-1)²)",
+        "√(64 + 225) = √289",
+        "17 units"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q063",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the midpoint of the line segment joining (2, 4) and (8, 10).",
+      "questionHi": "बिंदुओं (2, 4) और (8, 10) को मिलाने वाले रेखाखंड का मध्य बिंदु ज्ञात कीजिए।",
+      "optionsEn": [
+        "(7, 5)",
+        "(6, 7)",
+        "(5, 8)",
+        "(5, 7)"
+      ],
+      "optionsHi": [
+        "(7, 5)",
+        "(6, 7)",
+        "(5, 8)",
+        "(5, 7)"
+      ],
+      "correctIndex": 3,
+      "trick": "Dono x ka average aur dono y ka average — bas!",
+      "solutionSteps": [
+        "Midpoint = ((2+8)/2, (4+10)/2)",
+        "(10/2, 14/2)",
+        "(5, 7)"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q064",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the midpoint of the line segment joining (-4, 6) and (10, -2).",
+      "questionHi": "बिंदुओं (-4, 6) और (10, -2) को मिलाने वाले रेखाखंड का मध्य बिंदु ज्ञात कीजिए।",
+      "optionsEn": [
+        "(4, 2)",
+        "(3, 2)",
+        "(3, 3)",
+        "(2, 3)"
+      ],
+      "optionsHi": [
+        "(4, 2)",
+        "(3, 2)",
+        "(3, 3)",
+        "(2, 3)"
+      ],
+      "correctIndex": 1,
+      "trick": "Dono x ka average aur dono y ka average — bas!",
+      "solutionSteps": [
+        "Midpoint = ((-4+10)/2, (6+-2)/2)",
+        "(6/2, 4/2)",
+        "(3, 2)"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q065",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the centroid of the triangle with vertices (2, 3), (5, 7), and (8, 2).",
+      "questionHi": "शीर्षों (2, 3), (5, 7) और (8, 2) वाले त्रिभुज का केंद्रक (centroid) ज्ञात कीजिए।",
+      "optionsEn": [
+        "(5, 4)",
+        "(6, 4)",
+        "(5, 3)",
+        "(4, 5)"
+      ],
+      "optionsHi": [
+        "(5, 4)",
+        "(6, 4)",
+        "(5, 3)",
+        "(4, 5)"
+      ],
+      "correctIndex": 0,
+      "trick": "Teeno x jodo ÷ 3, teeno y jodo ÷ 3!",
+      "solutionSteps": [
+        "x = (2+5+8)/3 = 15/3 = 5",
+        "y = (3+7+2)/3 = 12/3 = 4",
+        "Centroid = (5, 4)"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q066",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the slope of the line 3x - 4y + 12 = 0.",
+      "questionHi": "रेखा 3x - 4y + 12 = 0 की प्रवणता (slope) ज्ञात कीजिए।",
+      "optionsEn": [
+        "3/4",
+        "-3/4",
+        "-4/3",
+        "4/3"
+      ],
+      "optionsHi": [
+        "3/4",
+        "-3/4",
+        "-4/3",
+        "4/3"
+      ],
+      "correctIndex": 0,
+      "trick": "ax + by + c = 0 ka slope hamesha -a/b hota hai!",
+      "solutionSteps": [
+        "Compare with ax + by + c = 0: a = 3, b = -4",
+        "m = -a/b = -3/(-4)",
+        "3/4"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q067",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the slope of the line passing through (2, 5) and (6, 13).",
+      "questionHi": "बिंदुओं (2, 5) और (6, 13) से होकर जाने वाली रेखा की प्रवणता ज्ञात कीजिए।",
+      "optionsEn": [
+        "4",
+        "2",
+        "-2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "4",
+        "2",
+        "-2",
+        "1/2"
+      ],
+      "correctIndex": 1,
+      "trick": "y ka antar ÷ x ka antar = (13-5)/(6-2) = 8/4 = 2!",
+      "solutionSteps": [
+        "m = (y2 - y1)/(x2 - x1)",
+        "(13 - 5)/(6 - 2) = 8/4",
+        "m = 2"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q068",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "What is the slope of a line perpendicular to the line y = -2x + 7?",
+      "questionHi": "रेखा y = -2x + 7 के लंबवत रेखा की प्रवणता क्या होगी?",
+      "optionsEn": [
+        "2",
+        "-2",
+        "-1/2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "2",
+        "-2",
+        "-1/2",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "trick": "Perpendicular slope = ulta karke sign badlo (-1/m)!",
+      "solutionSteps": [
+        "Given slope m1 = -2",
+        "m1 × m2 = -1",
+        "m2 = -1/(-2) = 1/2"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q069",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the reflection of the point (4, -7) in the x-axis.",
+      "questionHi": "x-अक्ष में बिंदु (4, -7) का प्रतिबिंब ज्ञात कीजिए।",
+      "optionsEn": [
+        "(4, 7)",
+        "(7, -4)",
+        "(-4, -7)",
+        "(-4, 7)"
+      ],
+      "optionsHi": [
+        "(4, 7)",
+        "(7, -4)",
+        "(-4, -7)",
+        "(-4, 7)"
+      ],
+      "correctIndex": 0,
+      "trick": "x-axis mirror mein x same rehta hai, bas y ka sign palat jaata hai!",
+      "solutionSteps": [
+        "Reflection in x-axis: (x, y) → (x, -y)",
+        "(4, -7) → (4, 7)"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q070",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the reflection of the point (-3, 5) in the y-axis.",
+      "questionHi": "y-अक्ष में बिंदु (-3, 5) का प्रतिबिंब ज्ञात कीजिए।",
+      "optionsEn": [
+        "(5, -3)",
+        "(3, 5)",
+        "(3, -5)",
+        "(-3, -5)"
+      ],
+      "optionsHi": [
+        "(5, -3)",
+        "(3, 5)",
+        "(3, -5)",
+        "(-3, -5)"
+      ],
+      "correctIndex": 1,
+      "trick": "y-axis mirror mein y same rehta hai, bas x ka sign palat jaata hai!",
+      "solutionSteps": [
+        "Reflection in y-axis: (x, y) → (-x, y)",
+        "(-3, 5) → (3, 5)"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q071",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the reflection of the point (3, -8) in the origin (0, 0).",
+      "questionHi": "मूल बिंदु (0, 0) में बिंदु (3, -8) का प्रतिबिंब ज्ञात कीजिए।",
+      "optionsEn": [
+        "(3, 8)",
+        "(-3, 8)",
+        "(-8, 3)",
+        "(-3, -8)"
+      ],
+      "optionsHi": [
+        "(3, 8)",
+        "(-3, 8)",
+        "(-8, 3)",
+        "(-3, -8)"
+      ],
+      "correctIndex": 1,
+      "trick": "Origin mirror mein dono (x aur y) ke sign palat do!",
+      "solutionSteps": [
+        "Reflection in origin: (x, y) → (-x, -y)",
+        "(3, -8) → (-3, 8)"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q072",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the area of the triangle formed by the line 2x + 3y = 12 and the coordinate axes.",
+      "questionHi": "रेखा 2x + 3y = 12 और निर्देशांक अक्षों से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "12 sq. units",
+        "10 sq. units",
+        "24 sq. units",
+        "6 sq. units"
+      ],
+      "optionsHi": [
+        "12 sq. units",
+        "10 sq. units",
+        "24 sq. units",
+        "6 sq. units"
+      ],
+      "correctIndex": 0,
+      "trick": "Shortcut: Area = c² / (2·abs(ab)) = 144 / (2×2×3) = 12!",
+      "solutionSteps": [
+        "x-intercept = 6, y-intercept = 4",
+        "Area = 1/2 × 6 × 4",
+        "12 sq. units"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q073",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the perpendicular distance of the point (2, 1) from the line 3x + 4y - 25 = 0.",
+      "questionHi": "रेखा 3x + 4y - 25 = 0 से बिंदु (2, 1) की लंबवत दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "4 units",
+        "2 units",
+        "5 units",
+        "3 units"
+      ],
+      "optionsHi": [
+        "4 units",
+        "2 units",
+        "5 units",
+        "3 units"
+      ],
+      "correctIndex": 3,
+      "trick": "Point line mein daalo (abs(6+4-25)=15) aur √(3²+4²)=5 se bhaag do!",
+      "solutionSteps": [
+        "d = abs(3(2) + 4(1) - 25) / √(3² + 4²)",
+        "abs(10 - 25) / 5 = 15 / 5",
+        "3 units"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q074",
+      "ruleId": 0,
+      "topic": "Coordinate Geometry",
+      "questionEn": "Find the area of the triangle with vertices (0, 0), (6, 0), and (0, 8).",
+      "questionHi": "शीर्षों (0, 0), (6, 0) और (0, 8) वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "24 sq. units",
+        "12 sq. units",
+        "48 sq. units",
+        "14 sq. units"
+      ],
+      "optionsHi": [
+        "24 sq. units",
+        "12 sq. units",
+        "48 sq. units",
+        "14 sq. units"
+      ],
+      "correctIndex": 0,
+      "trick": "Right triangle hai axes pe — seedha 1/2 × base × height = 1/2 × 6 × 8!",
+      "solutionSteps": [
+        "Base = 6, Height = 8",
+        "Area = (1/2) × 6 × 8",
+        "24 sq. units"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q075",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "When two fair dice are thrown simultaneously, what is the probability of getting a sum of 8?",
+      "questionHi": "दो निष्पक्ष पासों को एक साथ फेंकने पर योग 8 आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "7/36",
+        "1/9",
+        "1/6",
+        "5/36"
+      ],
+      "optionsHi": [
+        "7/36",
+        "1/9",
+        "1/6",
+        "5/36"
+      ],
+      "correctIndex": 3,
+      "trick": "Sum 8 ke favorable pairs: (2,6),(3,5),(4,4),(5,3),(6,2) = 5 out of 36!",
+      "solutionSteps": [
+        "Total outcomes = 6×6 = 36",
+        "Sum 8: 5 outcomes",
+        "P = 5/36"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q076",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "Two fair dice are rolled together. Find the probability of getting a doublet (both dice showing the same number).",
+      "questionHi": "दो पासों को एक साथ उछालने पर दोनों पर समान अंक (doublet) आने की प्रायिकता ज्ञात कीजिए।",
+      "optionsEn": [
+        "1/12",
+        "5/36",
+        "1/36",
+        "1/6"
+      ],
+      "optionsHi": [
+        "1/12",
+        "5/36",
+        "1/36",
+        "1/6"
+      ],
+      "correctIndex": 3,
+      "trick": "Doublets sirf 6 hote hain: (1,1)...(6,6) → 6/36 = 1/6!",
+      "solutionSteps": [
+        "Favorable = 6, Total = 36",
+        "P = 6/36",
+        "1/6"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q077",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "Three fair coins are tossed simultaneously. What is the probability of getting at least 2 heads?",
+      "questionHi": "तीन निष्पक्ष सिक्कों को एक साथ उछालने पर कम से कम 2 चित (heads) आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/4",
+        "1/2",
+        "5/8",
+        "3/8"
+      ],
+      "optionsHi": [
+        "1/4",
+        "1/2",
+        "5/8",
+        "3/8"
+      ],
+      "correctIndex": 1,
+      "trick": "3 coins = 8 cases; 2H(3) + 3H(1) = 4 cases → 4/8 = 1/2!",
+      "solutionSteps": [
+        "Total = 2³ = 8",
+        "At least 2 heads: HHT, HTH, THH, HHH (4)",
+        "P = 4/8 = 1/2"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q078",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "One card is drawn at random from a standard deck of 52 cards. What is the probability of getting a king or a heart?",
+      "questionHi": "52 पत्तों की एक गड्डी से यादृच्छिक रूप से एक पत्ता निकाला जाता है। उसके बादशाह (king) या पान (heart) होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/13",
+        "4/13",
+        "1/4",
+        "17/52"
+      ],
+      "optionsHi": [
+        "1/13",
+        "4/13",
+        "1/4",
+        "17/52"
+      ],
+      "correctIndex": 1,
+      "trick": "13 hearts + 4 kings - 1 heart-king (double count) = 16/52 = 4/13!",
+      "solutionSteps": [
+        "P = (4 + 13 - 1) / 52",
+        "16 / 52",
+        "4/13"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q079",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A bag contains 4 red, 5 blue, and 3 green balls. If one ball is drawn at random, find the probability that it is not blue.",
+      "questionHi": "एक थैले में 4 लाल, 5 नीली और 3 हरी गेंदें हैं। एक गेंद यादृच्छिक रूप से निकालने पर उसके नीली न होने की प्रायिकता ज्ञात कीजिए।",
+      "optionsEn": [
+        "7/12",
+        "5/12",
+        "1/3",
+        "1/4"
+      ],
+      "optionsHi": [
+        "7/12",
+        "5/12",
+        "1/3",
+        "1/4"
+      ],
+      "correctIndex": 0,
+      "trick": "Total = 12; Blue nahi chahiye toh 4 + 3 = 7 → 7/12!",
+      "solutionSteps": [
+        "Total balls = 4 + 5 + 3 = 12",
+        "Non-blue = 4 + 3 = 7",
+        "P = 7/12"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q080",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A bag contains 3 red and 5 black balls. Two balls are drawn at random without replacement. Find the probability that both are red.",
+      "questionHi": "एक थैले में 3 लाल और 5 काली गेंदें हैं। बिना प्रतिस्थापन के दो गेंदें निकाली जाती हैं। दोनों के लाल होने की प्रायिकता ज्ञात कीजिए।",
+      "optionsEn": [
+        "1/14",
+        "9/64",
+        "3/28",
+        "5/28"
+      ],
+      "optionsHi": [
+        "1/14",
+        "9/64",
+        "3/28",
+        "5/28"
+      ],
+      "correctIndex": 2,
+      "trick": "Bina replacement: (3/8) × (2/7) = 6/56 = 3/28!",
+      "solutionSteps": [
+        "P = (3/8) × (2/7)",
+        "6 / 56",
+        "3/28"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q081",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A card is drawn from a well-shuffled pack of 52 cards. What is the probability of drawing a face card (J, Q, or K)?",
+      "questionHi": "52 पत्तों की अच्छी तरह फेंटी गई गड्डी से एक पत्ता निकाला जाता है। चित्र वाला पत्ता (J, Q, या K) आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/13",
+        "3/13",
+        "1/4",
+        "4/13"
+      ],
+      "optionsHi": [
+        "1/13",
+        "3/13",
+        "1/4",
+        "4/13"
+      ],
+      "correctIndex": 1,
+      "trick": "4 suits × 3 face cards = 12/52 = 3/13!",
+      "solutionSteps": [
+        "Face cards = 12, Total = 52",
+        "P = 12/52",
+        "3/13"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q082",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A fair die is thrown once. What is the probability of getting a prime number?",
+      "questionHi": "एक निष्पक्ष पासा एक बार फेंका जाता है। एक अभाज्य संख्या (prime number) आने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/3",
+        "2/3",
+        "1/6",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1/3",
+        "2/3",
+        "1/6",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "trick": "Prime on die: 2, 3, 5 (yaad rakho 1 prime nahi hota!) → 3/6 = 1/2!",
+      "solutionSteps": [
+        "Prime outcomes = {2, 3, 5} (3)",
+        "Total = 6",
+        "P = 3/6 = 1/2"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q083",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "The probability that A solves a problem is 1/3 and that B solves it is 1/4. What is the probability that the problem is solved (independently)?",
+      "questionHi": "A द्वारा एक प्रश्न हल करने की प्रायिकता 1/3 और B द्वारा 1/4 है। स्वतंत्र रूप से प्रश्न हल हो जाने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "1/12",
+        "5/12",
+        "7/12",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1/12",
+        "5/12",
+        "7/12",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "trick": "Solved = 1 - P(dono se nahi hua) = 1 - (2/3 × 3/4) = 1 - 1/2 = 1/2!",
+      "solutionSteps": [
+        "P(neither solves) = (1 - 1/3)(1 - 1/4) = (2/3)(3/4) = 1/2",
+        "P(solved) = 1 - 1/2 = 1/2"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q084",
+      "ruleId": 0,
+      "topic": "Probability",
+      "questionEn": "A leap year is selected at random. What is the probability that it contains 53 Sundays?",
+      "questionHi": "एक लीप वर्ष (leap year) को यादृच्छिक रूप से चुना जाता है। इसमें 53 रविवार होने की प्रायिकता क्या है?",
+      "optionsEn": [
+        "3/7",
+        "5/7",
+        "1/7",
+        "2/7"
+      ],
+      "optionsHi": [
+        "3/7",
+        "5/7",
+        "1/7",
+        "2/7"
+      ],
+      "correctIndex": 3,
+      "trick": "Leap year = 52 weeks + 2 extra days! Toh 53 Sundays ki chance = 2/7!",
+      "solutionSteps": [
+        "366 days = 52 weeks + 2 odd days",
+        "2 out of 7 pairs include Sunday",
+        "P = 2/7"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q085",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the arithmetic mean of the observations: 12, 15, 18, 21, 24.",
+      "questionHi": "प्रेक्षणों 12, 15, 18, 21, 24 का समांतर माध्य (mean) ज्ञात कीजिए।",
+      "optionsEn": [
+        "19",
+        "18",
+        "20",
+        "17"
+      ],
+      "optionsHi": [
+        "19",
+        "18",
+        "20",
+        "17"
+      ],
+      "correctIndex": 1,
+      "trick": "AP series mein beech wala number hi seedha average (mean) hota hai!",
+      "solutionSteps": [
+        "Sum = 12+15+18+21+24 = 90",
+        "Count = 5",
+        "Mean = 90/5 = 18"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q086",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the median of the data: 14, 7, 22, 9, 18, 31, 11.",
+      "questionHi": "आँकड़ों 14, 7, 22, 9, 18, 31, 11 की माध्यिका (median) ज्ञात कीजिए।",
+      "optionsEn": [
+        "9",
+        "14",
+        "11",
+        "18"
+      ],
+      "optionsHi": [
+        "9",
+        "14",
+        "11",
+        "18"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle ascending order mein lagao (7,9,11,14,18,22,31), phir beech wala!",
+      "solutionSteps": [
+        "Sorted: 7, 9, 11, 14, 18, 22, 31",
+        "4th value (middle) = 14"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q087",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the median of the observations: 4, 12, 8, 20, 16, 10.",
+      "questionHi": "प्रेक्षणों 4, 12, 8, 20, 16, 10 की माध्यिका ज्ञात कीजिए।",
+      "optionsEn": [
+        "13",
+        "12",
+        "10",
+        "11"
+      ],
+      "optionsHi": [
+        "13",
+        "12",
+        "10",
+        "11"
+      ],
+      "correctIndex": 3,
+      "trick": "6 values hain toh sort karke 3rd aur 4th (10 aur 12) ka average = 11!",
+      "solutionSteps": [
+        "Sorted: 4, 8, 10, 12, 16, 20",
+        "Median = (10 + 12)/2 = 11"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q088",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the mode of the data: 5, 8, 12, 8, 7, 8, 12, 5, 8.",
+      "questionHi": "आँकड़ों 5, 8, 12, 8, 7, 8, 12, 5, 8 का बहुलक (mode) ज्ञात कीजिए।",
+      "optionsEn": [
+        "12",
+        "5",
+        "8",
+        "7"
+      ],
+      "optionsHi": [
+        "12",
+        "5",
+        "8",
+        "7"
+      ],
+      "correctIndex": 2,
+      "trick": "Mode = Jo sabse zyada baar aaye (most frequent)! 8 chaar baar aaya hai!",
+      "solutionSteps": [
+        "Frequency: 8→4, 5→2, 12→2, 7→1",
+        "Highest frequency is 8",
+        "Mode = 8"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q089",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "In a moderately skewed distribution, if Mean = 20 and Median = 22, find the Mode using the empirical relation.",
+      "questionHi": "एक मध्यम विषम बंटन में यदि माध्य = 20 और माध्यिका = 22 है, तो अनुभवजन्य संबंध से बहुलक ज्ञात कीजिए।",
+      "optionsEn": [
+        "24",
+        "28",
+        "26",
+        "30"
+      ],
+      "optionsHi": [
+        "24",
+        "28",
+        "26",
+        "30"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden formula: Mode = 3 Median - 2 Mean ('3M - 2M' rule)!",
+      "solutionSteps": [
+        "Mode = 3(Median) - 2(Mean)",
+        "3(22) - 2(20) = 66 - 40",
+        "Mode = 26"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q090",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "In a moderately skewed distribution, if Mean = 30 and Median = 32, find the Mode using the empirical relation.",
+      "questionHi": "एक मध्यम विषम बंटन में यदि माध्य = 30 और माध्यिका = 32 है, तो अनुभवजन्य संबंध से बहुलक ज्ञात कीजिए।",
+      "optionsEn": [
+        "40",
+        "38",
+        "36",
+        "34"
+      ],
+      "optionsHi": [
+        "40",
+        "38",
+        "36",
+        "34"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden formula: Mode = 3 Median - 2 Mean ('3M - 2M' rule)!",
+      "solutionSteps": [
+        "Mode = 3(Median) - 2(Mean)",
+        "3(32) - 2(30) = 96 - 60",
+        "Mode = 36"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q091",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "In a moderately skewed distribution, if Mean = 15 and Median = 18, find the Mode using the empirical relation.",
+      "questionHi": "एक मध्यम विषम बंटन में यदि माध्य = 15 और माध्यिका = 18 है, तो अनुभवजन्य संबंध से बहुलक ज्ञात कीजिए।",
+      "optionsEn": [
+        "24",
+        "26",
+        "22",
+        "28"
+      ],
+      "optionsHi": [
+        "24",
+        "26",
+        "22",
+        "28"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden formula: Mode = 3 Median - 2 Mean ('3M - 2M' rule)!",
+      "solutionSteps": [
+        "Mode = 3(Median) - 2(Mean)",
+        "3(18) - 2(15) = 54 - 30",
+        "Mode = 24"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q092",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the Mode is 29 and the Mean is 20, find the Median using the empirical formula.",
+      "questionHi": "यदि बहुलक 29 और माध्य 20 है, तो अनुभवजन्य सूत्र से माध्यिका ज्ञात कीजिए।",
+      "optionsEn": [
+        "23",
+        "22",
+        "25",
+        "24"
+      ],
+      "optionsHi": [
+        "23",
+        "22",
+        "25",
+        "24"
+      ],
+      "correctIndex": 0,
+      "trick": "3 Median = Mode + 2 Mean → (29 + 40) / 3 = 23!",
+      "solutionSteps": [
+        "3(Median) = Mode + 2(Mean)",
+        "3(Median) = 29 + 40 = 69",
+        "Median = 23"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q093",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the range of the data set: 18, 45, 12, 37, 29, 64, 21.",
+      "questionHi": "आँकड़ा समुच्चय 18, 45, 12, 37, 29, 64, 21 का परिसर (range) ज्ञात कीजिए।",
+      "optionsEn": [
+        "46",
+        "12",
+        "64",
+        "52"
+      ],
+      "optionsHi": [
+        "46",
+        "12",
+        "64",
+        "52"
+      ],
+      "correctIndex": 3,
+      "trick": "Range = Sabse bada - Sabse chhota = 64 - 12 = 52!",
+      "solutionSteps": [
+        "Max = 64, Min = 12",
+        "Range = Max - Min = 64 - 12",
+        "52"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q094",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the standard deviation (SD) of a data set is 6, what is its variance?",
+      "questionHi": "यदि किसी आँकड़ा समुच्चय का मानक विचलन (SD) 6 है, तो इसका प्रसरण (variance) क्या होगा?",
+      "optionsEn": [
+        "42",
+        "36",
+        "12",
+        "30"
+      ],
+      "optionsHi": [
+        "42",
+        "36",
+        "12",
+        "30"
+      ],
+      "correctIndex": 1,
+      "trick": "Variance = (SD)² — seedha square kar do!",
+      "solutionSteps": [
+        "Variance = σ²",
+        "6²",
+        "Variance = 36"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q095",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the standard deviation (SD) of a data set is 9, what is its variance?",
+      "questionHi": "यदि किसी आँकड़ा समुच्चय का मानक विचलन (SD) 9 है, तो इसका प्रसरण (variance) क्या होगा?",
+      "optionsEn": [
+        "72",
+        "81",
+        "90",
+        "18"
+      ],
+      "optionsHi": [
+        "72",
+        "81",
+        "90",
+        "18"
+      ],
+      "correctIndex": 1,
+      "trick": "Variance = (SD)² — seedha square kar do!",
+      "solutionSteps": [
+        "Variance = σ²",
+        "9²",
+        "Variance = 81"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q096",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the variance of a distribution is 144, find its standard deviation (SD).",
+      "questionHi": "यदि किसी बंटन का प्रसरण (variance) 144 है, तो इसका मानक विचलन (SD) ज्ञात कीजिए।",
+      "optionsEn": [
+        "14",
+        "72",
+        "12",
+        "16"
+      ],
+      "optionsHi": [
+        "14",
+        "72",
+        "12",
+        "16"
+      ],
+      "correctIndex": 2,
+      "trick": "SD = √Variance = √144 = 12!",
+      "solutionSteps": [
+        "SD = √Variance",
+        "√144",
+        "SD = 12"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q097",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "Find the population variance of the observations: 2, 4, 6, 8, 10.",
+      "questionHi": "प्रेक्षणों 2, 4, 6, 8, 10 का समष्टि प्रसरण (population variance) ज्ञात कीजिए।",
+      "optionsEn": [
+        "6",
+        "4",
+        "8",
+        "10"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "8",
+        "10"
+      ],
+      "correctIndex": 2,
+      "trick": "Mean = 6; deviations (-4,-2,0,2,4) ke squares (16+4+0+4+16=40) ÷ 5 = 8!",
+      "solutionSteps": [
+        "Mean = 6",
+        "Σ(x-6)² = 16+4+0+4+16 = 40",
+        "Variance = 40/5 = 8"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q098",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the standard deviation of a dataset is 5 and every observation is increased by 10, what is the new standard deviation?",
+      "questionHi": "यदि किसी आँकड़ा समुच्चय का मानक विचलन 5 है और प्रत्येक प्रेक्षण में 10 जोड़ा जाता है, तो नया मानक विचलन क्या होगा?",
+      "optionsEn": [
+        "50",
+        "15",
+        "10",
+        "5"
+      ],
+      "optionsHi": [
+        "50",
+        "15",
+        "10",
+        "5"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabmein same number jodne/ghatane se SD par KOI ASAR nahi padta (shift invariant)!",
+      "solutionSteps": [
+        "Adding a constant shifts all values equally",
+        "Spread does not change",
+        "New SD = 5"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q099",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the standard deviation of a dataset is 4 and every observation is multiplied by 3, what is the new standard deviation?",
+      "questionHi": "यदि किसी आँकड़ा समुच्चय का मानक विचलन 4 है और प्रत्येक प्रेक्षण को 3 से गुणा किया जाता है, तो नया मानक विचलन क्या होगा?",
+      "optionsEn": [
+        "7",
+        "12",
+        "4",
+        "36"
+      ],
+      "optionsHi": [
+        "7",
+        "12",
+        "4",
+        "36"
+      ],
+      "correctIndex": 1,
+      "trick": "Multiply karne se SD utne hi guna (3×4 = 12) ho jaata hai, Variance k² guna!",
+      "solutionSteps": [
+        "New SD = abs(k) × Old SD",
+        "3 × 4",
+        "New SD = 12"
+      ]
+    },
+    {
+      "id": "mains_ssc_quant_adv_100_q100",
+      "ruleId": 0,
+      "topic": "Statistics",
+      "questionEn": "If the mean of a dataset is 50 and its standard deviation is 10, find the coefficient of variation (CV).",
+      "questionHi": "यदि किसी आँकड़ा समुच्चय का माध्य 50 और मानक विचलन 10 है, तो विचरण गुणांक (CV) ज्ञात कीजिए।",
+      "optionsEn": [
+        "20%",
+        "10%",
+        "5%",
+        "25%"
+      ],
+      "optionsHi": [
+        "20%",
+        "10%",
+        "5%",
+        "25%"
+      ],
+      "correctIndex": 0,
+      "trick": "CV = (SD / Mean) × 100 = (10 / 50) × 100 = 20%!",
+      "solutionSteps": [
+        "CV = (σ / μ) × 100",
+        "(10 / 50) × 100",
+        "CV = 20%"
+      ]
+    }
+  ]
+}

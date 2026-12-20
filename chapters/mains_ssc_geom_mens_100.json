@@ -1,0 +1,2683 @@
+{
+  "id": "mains_ssc_geom_mens_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "SSC Tier-2: Geometry & Mensuration 2D/3D (100 Qs)",
+  "subtitle": "Circles, tangents, frustum & dark-mode PNG diagrams",
+  "tier": "mains",
+  "exams": [
+    "ssc"
+  ],
+  "questions": [
+    {
+      "id": "mains_ssc_geom_mens_100_q001",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "A chord of length 24 cm is drawn in a circle of radius 13 cm. What is its perpendicular distance from the center?",
+      "questionHi": "13 सेमी त्रिज्या वाले एक वृत्त में 24 सेमी लंबी एक जीवा खींची गई है। केंद्र से इसकी लंबवत दूरी कितनी है?",
+      "optionsEn": [
+        "7 cm",
+        "6 cm",
+        "4 cm",
+        "5 cm"
+      ],
+      "optionsHi": [
+        "7 cm",
+        "6 cm",
+        "4 cm",
+        "5 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Seedha Pythagorean triplet lagao: (5, 12, 13) — half chord aur radius dekhte hi answer mil jayega!",
+      "solutionSteps": [
+        "Half chord = 24/2 = 12 cm",
+        "d = √(13² - 12²) = √(169 - 144)",
+        "d = √25 = 5 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q002",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "A chord of length 16 cm is drawn in a circle of radius 17 cm. What is its perpendicular distance from the center?",
+      "questionHi": "17 सेमी त्रिज्या वाले एक वृत्त में 16 सेमी लंबी एक जीवा खींची गई है। केंद्र से इसकी लंबवत दूरी कितनी है?",
+      "optionsEn": [
+        "17 cm",
+        "16 cm",
+        "14 cm",
+        "15 cm"
+      ],
+      "optionsHi": [
+        "17 cm",
+        "16 cm",
+        "14 cm",
+        "15 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Seedha Pythagorean triplet lagao: (15, 8, 17) — half chord aur radius dekhte hi answer mil jayega!",
+      "solutionSteps": [
+        "Half chord = 16/2 = 8 cm",
+        "d = √(17² - 8²) = √(289 - 64)",
+        "d = √225 = 15 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q003",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "A chord of length 48 cm is drawn in a circle of radius 25 cm. What is its perpendicular distance from the center?",
+      "questionHi": "25 सेमी त्रिज्या वाले एक वृत्त में 48 सेमी लंबी एक जीवा खींची गई है। केंद्र से इसकी लंबवत दूरी कितनी है?",
+      "optionsEn": [
+        "9 cm",
+        "7 cm",
+        "8 cm",
+        "6 cm"
+      ],
+      "optionsHi": [
+        "9 cm",
+        "7 cm",
+        "8 cm",
+        "6 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha Pythagorean triplet lagao: (7, 24, 25) — half chord aur radius dekhte hi answer mil jayega!",
+      "solutionSteps": [
+        "Half chord = 48/2 = 24 cm",
+        "d = √(25² - 24²) = √(625 - 576)",
+        "d = √49 = 7 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q004",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "A chord of length 12 cm is drawn in a circle of radius 10 cm. What is its perpendicular distance from the center?",
+      "questionHi": "10 सेमी त्रिज्या वाले एक वृत्त में 12 सेमी लंबी एक जीवा खींची गई है। केंद्र से इसकी लंबवत दूरी कितनी है?",
+      "optionsEn": [
+        "8 cm",
+        "7 cm",
+        "10 cm",
+        "9 cm"
+      ],
+      "optionsHi": [
+        "8 cm",
+        "7 cm",
+        "10 cm",
+        "9 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Seedha Pythagorean triplet lagao: (8, 6, 10) — half chord aur radius dekhte hi answer mil jayega!",
+      "solutionSteps": [
+        "Half chord = 12/2 = 6 cm",
+        "d = √(10² - 6²) = √(100 - 36)",
+        "d = √64 = 8 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q005",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "In a circle of radius 26 cm, a chord is at a distance of 24 cm from the center. Find the length of the chord.",
+      "questionHi": "26 सेमी त्रिज्या वाले वृत्त में एक जीवा केंद्र से 24 सेमी की दूरी पर है। जीवा की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "18 cm",
+        "22 cm",
+        "20 cm",
+        "10 cm"
+      ],
+      "optionsHi": [
+        "18 cm",
+        "22 cm",
+        "20 cm",
+        "10 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Triplet (24, 10, 26) yaad rakho aur half-chord ko 2 se guna (double) karna mat bhoolna!",
+      "solutionSteps": [
+        "Half chord = √(26² - 24²) = √100 = 10 cm",
+        "Full chord = 2 × 10",
+        "Chord = 20 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q006",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "In a circle of radius 29 cm, a chord is at a distance of 21 cm from the center. Find the length of the chord.",
+      "questionHi": "29 सेमी त्रिज्या वाले वृत्त में एक जीवा केंद्र से 21 सेमी की दूरी पर है। जीवा की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "38 cm",
+        "20 cm",
+        "42 cm",
+        "40 cm"
+      ],
+      "optionsHi": [
+        "38 cm",
+        "20 cm",
+        "42 cm",
+        "40 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Triplet (21, 20, 29) yaad rakho aur half-chord ko 2 se guna (double) karna mat bhoolna!",
+      "solutionSteps": [
+        "Half chord = √(29² - 21²) = √400 = 20 cm",
+        "Full chord = 2 × 20",
+        "Chord = 40 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q007",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "In a circle of radius 15 cm, a chord is at a distance of 12 cm from the center. Find the length of the chord.",
+      "questionHi": "15 सेमी त्रिज्या वाले वृत्त में एक जीवा केंद्र से 12 सेमी की दूरी पर है। जीवा की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "18 cm",
+        "16 cm",
+        "20 cm",
+        "9 cm"
+      ],
+      "optionsHi": [
+        "18 cm",
+        "16 cm",
+        "20 cm",
+        "9 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Triplet (12, 9, 15) yaad rakho aur half-chord ko 2 se guna (double) karna mat bhoolna!",
+      "solutionSteps": [
+        "Half chord = √(15² - 12²) = √81 = 9 cm",
+        "Full chord = 2 × 9",
+        "Chord = 18 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q008",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "In a circle of radius 20 cm, a chord is at a distance of 12 cm from the center. Find the length of the chord.",
+      "questionHi": "20 सेमी त्रिज्या वाले वृत्त में एक जीवा केंद्र से 12 सेमी की दूरी पर है। जीवा की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "34 cm",
+        "30 cm",
+        "32 cm",
+        "16 cm"
+      ],
+      "optionsHi": [
+        "34 cm",
+        "30 cm",
+        "32 cm",
+        "16 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Triplet (12, 16, 20) yaad rakho aur half-chord ko 2 se guna (double) karna mat bhoolna!",
+      "solutionSteps": [
+        "Half chord = √(20² - 12²) = √256 = 16 cm",
+        "Full chord = 2 × 16",
+        "Chord = 32 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q009",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "Two parallel chords of lengths 24 cm and 10 cm lie on opposite sides of the center of a circle of radius 13 cm. Find the distance between them.",
+      "questionHi": "13 सेमी त्रिज्या वाले वृत्त के केंद्र के विपरीत दिशाओं में स्थित 24 सेमी और 10 सेमी लंबी दो समांतर जीवाओं के बीच की दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "7 cm",
+        "17 cm",
+        "19 cm",
+        "13 cm"
+      ],
+      "optionsHi": [
+        "7 cm",
+        "17 cm",
+        "19 cm",
+        "13 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite sides matlab center se dono distances ko ADD kar do (5 + 12 = 17); same side hota toh subtract karte!",
+      "solutionSteps": [
+        "d1 = √(13² - 12²) = 5 cm",
+        "d2 = √(13² - 5²) = 12 cm",
+        "Opposite sides: d1 + d2 = 5 + 12 = 17 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q010",
+      "ruleId": 0,
+      "topic": "Circle & Chord",
+      "questionEn": "Two chords AB and CD intersect internally at point P. If AP = 6 cm, PB = 8 cm, and CP = 4 cm, find PD.",
+      "questionHi": "दो जीवाएं AB और CD एक-दूसरे को बिंदु P पर अंतः प्रतिच्छेद करती हैं। यदि AP = 6 सेमी, PB = 8 सेमी और CP = 4 सेमी है, तो PD ज्ञात कीजिए।",
+      "optionsEn": [
+        "10 cm",
+        "12 cm",
+        "14 cm",
+        "16 cm"
+      ],
+      "optionsHi": [
+        "10 cm",
+        "12 cm",
+        "14 cm",
+        "16 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Chords andar kaatein toh seedha 'part × part = part × part' yaani AP×PB = CP×PD!",
+      "solutionSteps": [
+        "AP × PB = CP × PD",
+        "6 × 8 = 4 × PD",
+        "PD = 48/4 = 12 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q011",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "From a point P at a distance of 13 cm from the center O of a circle of radius 5 cm, a tangent PT is drawn. Find the length of PT.",
+      "questionHi": "5 सेमी त्रिज्या वाले वृत्त के केंद्र O से 13 सेमी दूर स्थित बिंदु P से एक स्पर्श रेखा PT खींची गई है। PT की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "12 cm",
+        "11 cm",
+        "8 cm",
+        "13 cm"
+      ],
+      "optionsHi": [
+        "12 cm",
+        "11 cm",
+        "8 cm",
+        "13 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Tangent radius ke saath 90° banata hai, so seedha triplet (5, 12, 13)!",
+      "solutionSteps": [
+        "∠OTP = 90°",
+        "PT = √(OP² - r²) = √(13² - 5²)",
+        "PT = √144 = 12 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q012",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "From a point P at a distance of 25 cm from the center O of a circle of radius 7 cm, a tangent PT is drawn. Find the length of PT.",
+      "questionHi": "7 सेमी त्रिज्या वाले वृत्त के केंद्र O से 25 सेमी दूर स्थित बिंदु P से एक स्पर्श रेखा PT खींची गई है। PT की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "23 cm",
+        "18 cm",
+        "24 cm",
+        "25 cm"
+      ],
+      "optionsHi": [
+        "23 cm",
+        "18 cm",
+        "24 cm",
+        "25 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Tangent radius ke saath 90° banata hai, so seedha triplet (7, 24, 25)!",
+      "solutionSteps": [
+        "∠OTP = 90°",
+        "PT = √(OP² - r²) = √(25² - 7²)",
+        "PT = √576 = 24 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q013",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "From a point P at a distance of 17 cm from the center O of a circle of radius 8 cm, a tangent PT is drawn. Find the length of PT.",
+      "questionHi": "8 सेमी त्रिज्या वाले वृत्त के केंद्र O से 17 सेमी दूर स्थित बिंदु P से एक स्पर्श रेखा PT खींची गई है। PT की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "9 cm",
+        "16 cm",
+        "15 cm",
+        "14 cm"
+      ],
+      "optionsHi": [
+        "9 cm",
+        "16 cm",
+        "15 cm",
+        "14 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Tangent radius ke saath 90° banata hai, so seedha triplet (8, 15, 17)!",
+      "solutionSteps": [
+        "∠OTP = 90°",
+        "PT = √(OP² - r²) = √(17² - 8²)",
+        "PT = √225 = 15 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q014",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "Two circles of radii 8 cm and 3 cm have their centers 13 cm apart. Find the length of the direct common tangent (DCT).",
+      "questionHi": "8 सेमी और 3 सेमी त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी 13 सेमी है। उनकी उभयनिष्ठ अनुस्पर्श रेखा (DCT) की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "13 cm",
+        "12 cm",
+        "8 cm",
+        "11 cm"
+      ],
+      "optionsHi": [
+        "13 cm",
+        "12 cm",
+        "8 cm",
+        "11 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "DCT mein radii ka DIFFERENCE lo (Direct = Difference), aur TCT mein SUM lo (Transverse = Total)!",
+      "solutionSteps": [
+        "DCT = √(d² - (R - r)²)",
+        "√(13² - (8-3)²) = √(169 - 25)",
+        "DCT = 12 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q015",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "Two circles of radii 12 cm and 5 cm have their centers 25 cm apart. Find the length of the direct common tangent (DCT).",
+      "questionHi": "12 सेमी और 5 सेमी त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी 25 सेमी है। उनकी उभयनिष्ठ अनुस्पर्श रेखा (DCT) की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "23 cm",
+        "18 cm",
+        "24 cm",
+        "25 cm"
+      ],
+      "optionsHi": [
+        "23 cm",
+        "18 cm",
+        "24 cm",
+        "25 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "DCT mein radii ka DIFFERENCE lo (Direct = Difference), aur TCT mein SUM lo (Transverse = Total)!",
+      "solutionSteps": [
+        "DCT = √(d² - (R - r)²)",
+        "√(25² - (12-5)²) = √(625 - 49)",
+        "DCT = 24 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q016",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "Two circles of radii 10 cm and 2 cm have their centers 17 cm apart. Find the length of the direct common tangent (DCT).",
+      "questionHi": "10 सेमी और 2 सेमी त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी 17 सेमी है। उनकी उभयनिष्ठ अनुस्पर्श रेखा (DCT) की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "14 cm",
+        "9 cm",
+        "15 cm",
+        "16 cm"
+      ],
+      "optionsHi": [
+        "14 cm",
+        "9 cm",
+        "15 cm",
+        "16 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "DCT mein radii ka DIFFERENCE lo (Direct = Difference), aur TCT mein SUM lo (Transverse = Total)!",
+      "solutionSteps": [
+        "DCT = √(d² - (R - r)²)",
+        "√(17² - (10-2)²) = √(289 - 64)",
+        "DCT = 15 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q017",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "Two circles of radii 3 cm and 2 cm have their centers 13 cm apart. Find the length of the transverse common tangent (TCT).",
+      "questionHi": "3 सेमी और 2 सेमी त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी 13 सेमी है। उनकी तिर्यक उभयनिष्ठ रेखा (TCT) की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "12 cm",
+        "8 cm",
+        "13 cm",
+        "11 cm"
+      ],
+      "optionsHi": [
+        "12 cm",
+        "8 cm",
+        "13 cm",
+        "11 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "TCT mein 'T' se 'Total' yaad rakho — dono radii ko jod kar d² se ghatao!",
+      "solutionSteps": [
+        "TCT = √(d² - (R + r)²)",
+        "√(13² - (3+2)²) = √(169 - 25)",
+        "TCT = 12 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q018",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "Two circles of radii 4 cm and 3 cm have their centers 25 cm apart. Find the length of the transverse common tangent (TCT).",
+      "questionHi": "4 सेमी और 3 सेमी त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी 25 सेमी है। उनकी तिर्यक उभयनिष्ठ रेखा (TCT) की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "24 cm",
+        "23 cm",
+        "18 cm",
+        "25 cm"
+      ],
+      "optionsHi": [
+        "24 cm",
+        "23 cm",
+        "18 cm",
+        "25 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "TCT mein 'T' se 'Total' yaad rakho — dono radii ko jod kar d² se ghatao!",
+      "solutionSteps": [
+        "TCT = √(d² - (R + r)²)",
+        "√(25² - (4+3)²) = √(625 - 49)",
+        "TCT = 24 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q019",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "A tangent PT and a secant PAB are drawn from an external point P to a circle. If PA = 4 cm and AB = 5 cm, find the length of tangent PT.",
+      "questionHi": "एक बाहरी बिंदु P से वृत्त पर एक स्पर्श रेखा PT और एक छेदक रेखा PAB खींची गई है। यदि PA = 4 सेमी और AB = 5 सेमी है, तो PT की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "6 cm",
+        "7 cm",
+        "5 cm",
+        "9 cm"
+      ],
+      "optionsHi": [
+        "6 cm",
+        "7 cm",
+        "5 cm",
+        "9 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "PB = PA + AB lena mat bhoolna! PT² = chhota bahari × poora = 4 × 9 = 36.",
+      "solutionSteps": [
+        "PB = PA + AB = 4 + 5 = 9 cm",
+        "PT² = PA × PB = 4 × 9 = 36",
+        "PT = √36 = 6 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q020",
+      "ruleId": 0,
+      "topic": "Tangent & Secant",
+      "questionEn": "Two circles of radii 9 cm and 4 cm touch each other externally. Find the length of their direct common tangent.",
+      "questionHi": "9 सेमी और 4 सेमी त्रिज्या वाले दो वृत्त एक-दूसरे को बाह्य रूप से स्पर्श करते हैं। उनकी उभयनिष्ठ अनुस्पर्श रेखा की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "12 cm",
+        "13 cm",
+        "6 cm",
+        "14 cm"
+      ],
+      "optionsHi": [
+        "12 cm",
+        "13 cm",
+        "6 cm",
+        "14 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Jab do circles bahar se chipkein (externally touch), DCT = seedha 2√(Rr)!",
+      "solutionSteps": [
+        "DCT = 2√(R × r)",
+        "2√(9 × 4) = 2√36",
+        "DCT = 2 × 6 = 12 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_tangent_secant.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q021",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "Find the inradius of a right-angled triangle with sides 6 cm, 8 cm, and 10 cm.",
+      "questionHi": "6 सेमी, 8 सेमी और 10 सेमी भुजाओं वाले एक समकोण त्रिभुज की अंतःत्रिज्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "5 cm",
+        "3 cm",
+        "4 cm",
+        "2 cm"
+      ],
+      "optionsHi": [
+        "5 cm",
+        "3 cm",
+        "4 cm",
+        "2 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Right triangle ka inradius = (P + B - H) / 2 — seedha jodo aur hypotenuse ghata ke aadha!",
+      "solutionSteps": [
+        "r = (a + b - c) / 2",
+        "(6 + 8 - 10) / 2 = 4/2",
+        "r = 2 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q022",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "Find the inradius of a right-angled triangle with sides 9 cm, 12 cm, and 15 cm.",
+      "questionHi": "9 सेमी, 12 सेमी और 15 सेमी भुजाओं वाले एक समकोण त्रिभुज की अंतःत्रिज्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "5 cm",
+        "7.5 cm",
+        "3 cm",
+        "4 cm"
+      ],
+      "optionsHi": [
+        "5 cm",
+        "7.5 cm",
+        "3 cm",
+        "4 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Right triangle ka inradius = (P + B - H) / 2 — seedha jodo aur hypotenuse ghata ke aadha!",
+      "solutionSteps": [
+        "r = (a + b - c) / 2",
+        "(9 + 12 - 15) / 2 = 6/2",
+        "r = 3 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q023",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "Find the inradius of a right-angled triangle with sides 5 cm, 12 cm, and 13 cm.",
+      "questionHi": "5 सेमी, 12 सेमी और 13 सेमी भुजाओं वाले एक समकोण त्रिभुज की अंतःत्रिज्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "3 cm",
+        "6.5 cm",
+        "2 cm",
+        "4 cm"
+      ],
+      "optionsHi": [
+        "3 cm",
+        "6.5 cm",
+        "2 cm",
+        "4 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Right triangle ka inradius = (P + B - H) / 2 — seedha jodo aur hypotenuse ghata ke aadha!",
+      "solutionSteps": [
+        "r = (a + b - c) / 2",
+        "(5 + 12 - 13) / 2 = 4/2",
+        "r = 2 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q024",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "The hypotenuse of a right-angled triangle is 10 cm. What is the length of its circumradius?",
+      "questionHi": "एक समकोण त्रिभुज का कर्ण 10 सेमी है। इसकी परित्रिज्या की लंबाई क्या है?",
+      "optionsEn": [
+        "5 cm",
+        "7 cm",
+        "4 cm",
+        "10 cm"
+      ],
+      "optionsHi": [
+        "5 cm",
+        "7 cm",
+        "4 cm",
+        "10 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Right triangle ka circumradius hamesha hypotenuse ka aadha (H/2) hota hai!",
+      "solutionSteps": [
+        "In a right triangle, circumcenter is midpoint of hypotenuse",
+        "R = H / 2 = 10 / 2",
+        "R = 5 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q025",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "The hypotenuse of a right-angled triangle is 26 cm. What is the length of its circumradius?",
+      "questionHi": "एक समकोण त्रिभुज का कर्ण 26 सेमी है। इसकी परित्रिज्या की लंबाई क्या है?",
+      "optionsEn": [
+        "13 cm",
+        "15 cm",
+        "12 cm",
+        "26 cm"
+      ],
+      "optionsHi": [
+        "13 cm",
+        "15 cm",
+        "12 cm",
+        "26 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Right triangle ka circumradius hamesha hypotenuse ka aadha (H/2) hota hai!",
+      "solutionSteps": [
+        "In a right triangle, circumcenter is midpoint of hypotenuse",
+        "R = H / 2 = 26 / 2",
+        "R = 13 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q026",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "In triangle ABC, I is the incenter and ∠A = 50°. Find the measure of ∠BIC.",
+      "questionHi": "त्रिभुज ABC में I अंतःकेंद्र है और ∠A = 50° है। ∠BIC का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "65°",
+        "115°",
+        "130°",
+        "100°"
+      ],
+      "optionsHi": [
+        "65°",
+        "115°",
+        "130°",
+        "100°"
+      ],
+      "correctIndex": 1,
+      "trick": "Incenter angle = 90° + A/2; Orthocenter = 180° - A; Circumcenter = 2A — teenon yaad rakho!",
+      "solutionSteps": [
+        "∠BIC = 90° + ∠A/2",
+        "90° + 50°/2 = 90° + 25°",
+        "∠BIC = 115°"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q027",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "In triangle ABC, I is the incenter and ∠A = 68°. Find the measure of ∠BIC.",
+      "questionHi": "त्रिभुज ABC में I अंतःकेंद्र है और ∠A = 68° है। ∠BIC का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "136°",
+        "124°",
+        "112°",
+        "56°"
+      ],
+      "optionsHi": [
+        "136°",
+        "124°",
+        "112°",
+        "56°"
+      ],
+      "correctIndex": 1,
+      "trick": "Incenter angle = 90° + A/2; Orthocenter = 180° - A; Circumcenter = 2A — teenon yaad rakho!",
+      "solutionSteps": [
+        "∠BIC = 90° + ∠A/2",
+        "90° + 68°/2 = 90° + 34°",
+        "∠BIC = 124°"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q028",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "In an acute triangle ABC, H is the orthocenter and ∠A = 64°. Find ∠BHC.",
+      "questionHi": "एक न्यूनकोण त्रिभुज ABC में H लंबकेंद्र है और ∠A = 64° है। ∠BHC का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "122°",
+        "116°",
+        "128°",
+        "106°"
+      ],
+      "optionsHi": [
+        "122°",
+        "116°",
+        "128°",
+        "106°"
+      ],
+      "correctIndex": 1,
+      "trick": "Orthocenter ke paas angle aur vertex angle milke 180° banate hain!",
+      "solutionSteps": [
+        "∠BHC = 180° - ∠A",
+        "180° - 64°",
+        "∠BHC = 116°"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q029",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "In triangle ABC, O is the circumcenter and ∠BAC = 55°. Find ∠BOC.",
+      "questionHi": "त्रिभुज ABC में O परिकेंद्र है और ∠BAC = 55° है। ∠BOC का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "117°",
+        "110°",
+        "55°",
+        "125°"
+      ],
+      "optionsHi": [
+        "117°",
+        "110°",
+        "55°",
+        "125°"
+      ],
+      "correctIndex": 1,
+      "trick": "Center pe angle circumference ke angle ka DOUBLE hota hai!",
+      "solutionSteps": [
+        "∠BOC = 2 × ∠BAC",
+        "2 × 55°",
+        "∠BOC = 110°"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q030",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "In triangle ABC, AD is a median of length 18 cm and G is the centroid. Find the length of AG.",
+      "questionHi": "त्रिभुज ABC में AD एक 18 सेमी लंबी माध्यिका है और G केंद्रक (centroid) है। AG की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "15 cm",
+        "9 cm",
+        "12 cm",
+        "6 cm"
+      ],
+      "optionsHi": [
+        "15 cm",
+        "9 cm",
+        "12 cm",
+        "6 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Centroid median ko 2:1 mein baantta hai — vertex ki taraf bada hissa (2/3)!",
+      "solutionSteps": [
+        "Centroid G divides AD in 2:1 (AG:GD)",
+        "AG = (2/3) × 18",
+        "AG = 12 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q031",
+      "ruleId": 0,
+      "topic": "Triangles",
+      "questionEn": "In triangle ABC, AD is the internal angle bisector of ∠A meeting BC at D. If AB = 12 cm, AC = 15 cm, and BC = 18 cm, find BD.",
+      "questionHi": "त्रिभुज ABC में AD, ∠A का आंतरिक कोण समद्विभाजक है जो BC से D पर मिलता है। यदि AB = 12 सेमी, AC = 15 सेमी और BC = 18 सेमी है, तो BD ज्ञात कीजिए।",
+      "optionsEn": [
+        "10 cm",
+        "9 cm",
+        "8 cm",
+        "6 cm"
+      ],
+      "optionsHi": [
+        "10 cm",
+        "9 cm",
+        "8 cm",
+        "6 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Angle bisector BC ko usi ratio mein kaatta hai jo upar ki sides ka hai: 12:15 = 4:5!",
+      "solutionSteps": [
+        "BD/DC = AB/AC = 12/15 = 4/5",
+        "Total ratio = 4+5 = 9 units = 18 cm",
+        "BD = 4 × 2 = 8 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q032",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Triangles ABC and DEF are similar with AB : DE = 2 : 3. If Area(△ABC) = 20 cm², find Area(△DEF).",
+      "questionHi": "त्रिभुज ABC और DEF समरूप हैं तथा AB : DE = 2 : 3 है। यदि क्षेत्रफल(△ABC) = 20 सेमी² है, तो क्षेत्रफल(△DEF) ज्ञात कीजिए।",
+      "optionsEn": [
+        "47 cm²",
+        "45 cm²",
+        "30 cm²",
+        "42 cm²"
+      ],
+      "optionsHi": [
+        "47 cm²",
+        "45 cm²",
+        "30 cm²",
+        "42 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area hamesha side ke SQUARE ke ratio mein hota hai — sidha square karke scale karo!",
+      "solutionSteps": [
+        "Area(ABC)/Area(DEF) = (2/3)² = 4/9",
+        "20/Area(DEF) = 4/9",
+        "Area(DEF) = 45 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q033",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Triangles ABC and DEF are similar with AB : DE = 3 : 5. If Area(△ABC) = 36 cm², find Area(△DEF).",
+      "questionHi": "त्रिभुज ABC और DEF समरूप हैं तथा AB : DE = 3 : 5 है। यदि क्षेत्रफल(△ABC) = 36 सेमी² है, तो क्षेत्रफल(△DEF) ज्ञात कीजिए।",
+      "optionsEn": [
+        "103 cm²",
+        "60 cm²",
+        "100 cm²",
+        "95 cm²"
+      ],
+      "optionsHi": [
+        "103 cm²",
+        "60 cm²",
+        "100 cm²",
+        "95 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Area hamesha side ke SQUARE ke ratio mein hota hai — sidha square karke scale karo!",
+      "solutionSteps": [
+        "Area(ABC)/Area(DEF) = (3/5)² = 9/25",
+        "36/Area(DEF) = 9/25",
+        "Area(DEF) = 100 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q034",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Triangles ABC and DEF are similar with AB : DE = 4 : 7. If Area(△ABC) = 48 cm², find Area(△DEF).",
+      "questionHi": "त्रिभुज ABC और DEF समरूप हैं तथा AB : DE = 4 : 7 है। यदि क्षेत्रफल(△ABC) = 48 सेमी² है, तो क्षेत्रफल(△DEF) ज्ञात कीजिए।",
+      "optionsEn": [
+        "151 cm²",
+        "147 cm²",
+        "140 cm²",
+        "84 cm²"
+      ],
+      "optionsHi": [
+        "151 cm²",
+        "147 cm²",
+        "140 cm²",
+        "84 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area hamesha side ke SQUARE ke ratio mein hota hai — sidha square karke scale karo!",
+      "solutionSteps": [
+        "Area(ABC)/Area(DEF) = (4/7)² = 16/49",
+        "48/Area(DEF) = 16/49",
+        "Area(DEF) = 147 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q035",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Triangles ABC and DEF are similar with AB : DE = 5 : 8. If Area(△ABC) = 75 cm², find Area(△DEF).",
+      "questionHi": "त्रिभुज ABC और DEF समरूप हैं तथा AB : DE = 5 : 8 है। यदि क्षेत्रफल(△ABC) = 75 सेमी² है, तो क्षेत्रफल(△DEF) ज्ञात कीजिए।",
+      "optionsEn": [
+        "184 cm²",
+        "197 cm²",
+        "120 cm²",
+        "192 cm²"
+      ],
+      "optionsHi": [
+        "184 cm²",
+        "197 cm²",
+        "120 cm²",
+        "192 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area hamesha side ke SQUARE ke ratio mein hota hai — sidha square karke scale karo!",
+      "solutionSteps": [
+        "Area(ABC)/Area(DEF) = (5/8)² = 25/64",
+        "75/Area(DEF) = 25/64",
+        "Area(DEF) = 192 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q036",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Triangles ABC and DEF are similar with AB : DE = 3 : 4. If Area(△ABC) = 27 cm², find Area(△DEF).",
+      "questionHi": "त्रिभुज ABC और DEF समरूप हैं तथा AB : DE = 3 : 4 है। यदि क्षेत्रफल(△ABC) = 27 सेमी² है, तो क्षेत्रफल(△DEF) ज्ञात कीजिए।",
+      "optionsEn": [
+        "36 cm²",
+        "44 cm²",
+        "51 cm²",
+        "48 cm²"
+      ],
+      "optionsHi": [
+        "36 cm²",
+        "44 cm²",
+        "51 cm²",
+        "48 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area hamesha side ke SQUARE ke ratio mein hota hai — sidha square karke scale karo!",
+      "solutionSteps": [
+        "Area(ABC)/Area(DEF) = (3/4)² = 9/16",
+        "27/Area(DEF) = 9/16",
+        "Area(DEF) = 48 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q037",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Two similar triangles have areas 4 cm² and 9 cm². If the perimeter of the smaller triangle is 24 cm, find the perimeter of the larger triangle.",
+      "questionHi": "दो समरूप त्रिभुजों के क्षेत्रफल 4 सेमी² और 9 सेमी² हैं। यदि छोटे त्रिभुज का परिमाप 24 सेमी है, तो बड़े त्रिभुज का परिमाप ज्ञात कीजिए।",
+      "optionsEn": [
+        "34 cm",
+        "36 cm",
+        "39 cm",
+        "54 cm"
+      ],
+      "optionsHi": [
+        "34 cm",
+        "36 cm",
+        "39 cm",
+        "54 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Area se perimeter ya side pe aane ke liye seedha SQUARE ROOT le lo!",
+      "solutionSteps": [
+        "P1/P2 = √(A1/A2) = √(4/9) = 2/3",
+        "24/P2 = 2/3",
+        "P2 = 36 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q038",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Two similar triangles have areas 16 cm² and 25 cm². If the perimeter of the smaller triangle is 32 cm, find the perimeter of the larger triangle.",
+      "questionHi": "दो समरूप त्रिभुजों के क्षेत्रफल 16 सेमी² और 25 सेमी² हैं। यदि छोटे त्रिभुज का परिमाप 32 सेमी है, तो बड़े त्रिभुज का परिमाप ज्ञात कीजिए।",
+      "optionsEn": [
+        "50 cm",
+        "45 cm",
+        "36 cm",
+        "40 cm"
+      ],
+      "optionsHi": [
+        "50 cm",
+        "45 cm",
+        "36 cm",
+        "40 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Area se perimeter ya side pe aane ke liye seedha SQUARE ROOT le lo!",
+      "solutionSteps": [
+        "P1/P2 = √(A1/A2) = √(16/25) = 4/5",
+        "32/P2 = 4/5",
+        "P2 = 40 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q039",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "Two similar triangles have areas 9 cm² and 49 cm². If the perimeter of the smaller triangle is 27 cm, find the perimeter of the larger triangle.",
+      "questionHi": "दो समरूप त्रिभुजों के क्षेत्रफल 9 सेमी² और 49 सेमी² हैं। यदि छोटे त्रिभुज का परिमाप 27 सेमी है, तो बड़े त्रिभुज का परिमाप ज्ञात कीजिए।",
+      "optionsEn": [
+        "147 cm",
+        "60 cm",
+        "63 cm",
+        "70 cm"
+      ],
+      "optionsHi": [
+        "147 cm",
+        "60 cm",
+        "63 cm",
+        "70 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Area se perimeter ya side pe aane ke liye seedha SQUARE ROOT le lo!",
+      "solutionSteps": [
+        "P1/P2 = √(A1/A2) = √(9/49) = 3/7",
+        "27/P2 = 3/7",
+        "P2 = 63 cm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q040",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 3 cm, DB = 2 cm, and BC = 15 cm, find DE.",
+      "questionHi": "△ABC में DE ∥ BC है जहाँ D, AB पर और E, AC पर है। यदि AD = 3 सेमी, DB = 2 सेमी और BC = 15 सेमी है, तो DE ज्ञात कीजिए।",
+      "optionsEn": [
+        "7.5 cm",
+        "6 cm",
+        "10 cm",
+        "9 cm"
+      ],
+      "optionsHi": [
+        "7.5 cm",
+        "6 cm",
+        "10 cm",
+        "9 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "BPT mein DB nahi, poora AB = AD + DB lena hota hai! Chhota/Bada = 3/5.",
+      "solutionSteps": [
+        "AB = AD + DB = 3 + 2 = 5 cm",
+        "DE/BC = AD/AB = 3/5",
+        "DE = (3/5) × 15 = 9 cm"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q041",
+      "ruleId": 0,
+      "topic": "Similarity",
+      "questionEn": "In △ABC, line DE ∥ BC divides the triangle into two parts of equal area (D on AB, E on AC). Find the ratio AD : AB.",
+      "questionHi": "△ABC में रेखा DE ∥ BC त्रिभुज को समान क्षेत्रफल वाले दो भागों में बाँटती है (D, AB पर और E, AC पर है)। अनुपात AD : AB ज्ञात कीजिए।",
+      "optionsEn": [
+        "1 : √2",
+        "√2 : 1",
+        "1 : 2",
+        "1 : 4"
+      ],
+      "optionsHi": [
+        "1 : √2",
+        "√2 : 1",
+        "1 : 2",
+        "1 : 4"
+      ],
+      "correctIndex": 0,
+      "trick": "Area aadha (1:2) karne ke liye side ko √2 se divide karna padta hai!",
+      "solutionSteps": [
+        "Area(ADE)/Area(ABC) = 1/2",
+        "(AD/AB)² = 1/2",
+        "AD/AB = 1/√2 = 1 : √2"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q042",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "Find the measure of each interior angle of a regular polygon with 6 sides.",
+      "questionHi": "6 भुजाओं वाले एक सम बहुभुज के प्रत्येक आंतरिक कोण का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "125°",
+        "120°",
+        "110°",
+        "60°"
+      ],
+      "optionsHi": [
+        "125°",
+        "120°",
+        "110°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula bhool jao! Bas exterior = 360/n nikalo aur 180 se ghata do!",
+      "solutionSteps": [
+        "Exterior angle = 360°/6 = 60°",
+        "Interior angle = 180° - 60°",
+        "Interior = 120°"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q043",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "Find the measure of each interior angle of a regular polygon with 8 sides.",
+      "questionHi": "8 भुजाओं वाले एक सम बहुभुज के प्रत्येक आंतरिक कोण का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "140°",
+        "125°",
+        "45°",
+        "135°"
+      ],
+      "optionsHi": [
+        "140°",
+        "125°",
+        "45°",
+        "135°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula bhool jao! Bas exterior = 360/n nikalo aur 180 se ghata do!",
+      "solutionSteps": [
+        "Exterior angle = 360°/8 = 45°",
+        "Interior angle = 180° - 45°",
+        "Interior = 135°"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q044",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "Find the measure of each interior angle of a regular polygon with 9 sides.",
+      "questionHi": "9 भुजाओं वाले एक सम बहुभुज के प्रत्येक आंतरिक कोण का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "40°",
+        "145°",
+        "130°",
+        "140°"
+      ],
+      "optionsHi": [
+        "40°",
+        "145°",
+        "130°",
+        "140°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula bhool jao! Bas exterior = 360/n nikalo aur 180 se ghata do!",
+      "solutionSteps": [
+        "Exterior angle = 360°/9 = 40°",
+        "Interior angle = 180° - 40°",
+        "Interior = 140°"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q045",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "Find the measure of each interior angle of a regular polygon with 12 sides.",
+      "questionHi": "12 भुजाओं वाले एक सम बहुभुज के प्रत्येक आंतरिक कोण का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "150°",
+        "155°",
+        "30°",
+        "140°"
+      ],
+      "optionsHi": [
+        "150°",
+        "155°",
+        "30°",
+        "140°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula bhool jao! Bas exterior = 360/n nikalo aur 180 se ghata do!",
+      "solutionSteps": [
+        "Exterior angle = 360°/12 = 30°",
+        "Interior angle = 180° - 30°",
+        "Interior = 150°"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q046",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "How many diagonals does a regular polygon of 8 sides have?",
+      "questionHi": "8 भुजाओं वाले एक सम बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "16",
+        "28",
+        "20",
+        "24"
+      ],
+      "optionsHi": [
+        "16",
+        "28",
+        "20",
+        "24"
+      ],
+      "correctIndex": 2,
+      "trick": "n(n-3)/2 mein dimaag nahi lagana — har vertex khud aur 2 padosiyon ko chhod kar baaki sab se judta hai!",
+      "solutionSteps": [
+        "Diagonals = n(n - 3)/2",
+        "8 × (8 - 3)/2 = 8 × 5/2",
+        "Diagonals = 20"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q047",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "How many diagonals does a regular polygon of 10 sides have?",
+      "questionHi": "10 भुजाओं वाले एक सम बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "35",
+        "45",
+        "30",
+        "40"
+      ],
+      "optionsHi": [
+        "35",
+        "45",
+        "30",
+        "40"
+      ],
+      "correctIndex": 0,
+      "trick": "n(n-3)/2 mein dimaag nahi lagana — har vertex khud aur 2 padosiyon ko chhod kar baaki sab se judta hai!",
+      "solutionSteps": [
+        "Diagonals = n(n - 3)/2",
+        "10 × (10 - 3)/2 = 10 × 7/2",
+        "Diagonals = 35"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q048",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "How many diagonals does a regular polygon of 12 sides have?",
+      "questionHi": "12 भुजाओं वाले एक सम बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "48",
+        "66",
+        "54",
+        "60"
+      ],
+      "optionsHi": [
+        "48",
+        "66",
+        "54",
+        "60"
+      ],
+      "correctIndex": 2,
+      "trick": "n(n-3)/2 mein dimaag nahi lagana — har vertex khud aur 2 padosiyon ko chhod kar baaki sab se judta hai!",
+      "solutionSteps": [
+        "Diagonals = n(n - 3)/2",
+        "12 × (12 - 3)/2 = 12 × 9/2",
+        "Diagonals = 54"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q049",
+      "ruleId": 0,
+      "topic": "Polygons",
+      "questionEn": "In a cyclic quadrilateral ABCD, ∠A = 74° and ∠B = 108°. Find the value of ∠C + ∠D.",
+      "questionHi": "एक चक्रीय चतुर्भुज ABCD में ∠A = 74° और ∠B = 108° है। ∠C + ∠D का मान ज्ञात कीजिए।",
+      "optionsEn": [
+        "182°",
+        "178°",
+        "174°",
+        "180°"
+      ],
+      "optionsHi": [
+        "182°",
+        "178°",
+        "174°",
+        "180°"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite angles 180° hote hain: ∠C = 180-74, ∠D = 180-108, ya seedha 360 - (74+108)!",
+      "solutionSteps": [
+        "∠A + ∠B + ∠C + ∠D = 360°",
+        "∠C + ∠D = 360° - (74° + 108°) = 360° - 182°",
+        "178°"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q050",
+      "ruleId": 0,
+      "topic": "Quadrilaterals",
+      "questionEn": "The diagonals of a rhombus are 12 cm and 16 cm. Find its perimeter.",
+      "questionHi": "एक समचतुर्भुज के विकर्ण 12 सेमी और 16 सेमी हैं। इसका परिमाप ज्ञात कीजिए।",
+      "optionsEn": [
+        "40 cm",
+        "44 cm",
+        "20 cm",
+        "28 cm"
+      ],
+      "optionsHi": [
+        "40 cm",
+        "44 cm",
+        "20 cm",
+        "28 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Diagonals ko aadha karke triplet lagao: (6, 8, 10) aur 4 se guna kar do!",
+      "solutionSteps": [
+        "Half diagonals = 6 cm and 8 cm",
+        "Side = √(6² + 8²) = 10 cm",
+        "Perimeter = 4 × 10 = 40 cm"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q051",
+      "ruleId": 0,
+      "topic": "Quadrilaterals",
+      "questionEn": "The diagonals of a rhombus are 10 cm and 24 cm. Find its perimeter.",
+      "questionHi": "एक समचतुर्भुज के विकर्ण 10 सेमी और 24 सेमी हैं। इसका परिमाप ज्ञात कीजिए।",
+      "optionsEn": [
+        "56 cm",
+        "26 cm",
+        "52 cm",
+        "34 cm"
+      ],
+      "optionsHi": [
+        "56 cm",
+        "26 cm",
+        "52 cm",
+        "34 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Diagonals ko aadha karke triplet lagao: (5, 12, 13) aur 4 se guna kar do!",
+      "solutionSteps": [
+        "Half diagonals = 5 cm and 12 cm",
+        "Side = √(5² + 12²) = 13 cm",
+        "Perimeter = 4 × 13 = 52 cm"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q052",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of an equilateral triangle of side 8 cm.",
+      "questionHi": "8 सेमी भुजा वाले एक समबाहु त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "8√3 cm²",
+        "64√3 cm²",
+        "16√3 cm²",
+        "32√3 cm²"
+      ],
+      "optionsHi": [
+        "8√3 cm²",
+        "64√3 cm²",
+        "16√3 cm²",
+        "32√3 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Area = (√3/4)a² — side ko aadha karke square karo aur √3 chipka do!",
+      "solutionSteps": [
+        "Area = (√3/4) × 8²",
+        "(√3/4) × 64",
+        "Area = 16√3 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q053",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of an equilateral triangle of side 12 cm.",
+      "questionHi": "12 सेमी भुजा वाले एक समबाहु त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "18√3 cm²",
+        "72√3 cm²",
+        "36√3 cm²",
+        "144√3 cm²"
+      ],
+      "optionsHi": [
+        "18√3 cm²",
+        "72√3 cm²",
+        "36√3 cm²",
+        "144√3 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Area = (√3/4)a² — side ko aadha karke square karo aur √3 chipka do!",
+      "solutionSteps": [
+        "Area = (√3/4) × 12²",
+        "(√3/4) × 144",
+        "Area = 36√3 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q054",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of a circle of radius 14 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 का प्रयोग करें)",
+      "optionsEn": [
+        "88 cm²",
+        "616 cm²",
+        "462 cm²",
+        "770 cm²"
+      ],
+      "optionsHi": [
+        "88 cm²",
+        "616 cm²",
+        "462 cm²",
+        "770 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "7-44-154 rule! Radius k guna ho toh Area k² × 154 hota hai!",
+      "solutionSteps": [
+        "k = 14/7 = 2",
+        "Area = k² × 154 = 4 × 154",
+        "Area = 616 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q055",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of a circle of radius 21 cm. (Use π = 22/7)",
+      "questionHi": "21 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 का प्रयोग करें)",
+      "optionsEn": [
+        "1232 cm²",
+        "1386 cm²",
+        "132 cm²",
+        "1540 cm²"
+      ],
+      "optionsHi": [
+        "1232 cm²",
+        "1386 cm²",
+        "132 cm²",
+        "1540 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "7-44-154 rule! Radius k guna ho toh Area k² × 154 hota hai!",
+      "solutionSteps": [
+        "k = 21/7 = 3",
+        "Area = k² × 154 = 9 × 154",
+        "Area = 1386 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q056",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of a sector of radius 14 cm and central angle 90°. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या और 90° केंद्रीय कोण वाले एक त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "154 cm²",
+        "140 cm²",
+        "308 cm²",
+        "176 cm²"
+      ],
+      "optionsHi": [
+        "154 cm²",
+        "140 cm²",
+        "308 cm²",
+        "176 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "90° matlab poore circle ka seedha 1/4 hissa!",
+      "solutionSteps": [
+        "Sector area = (θ/360°) × πr²",
+        "(90/360) × (22/7) × 14² = (1/4) × 616",
+        "Area = 154 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q057",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "The parallel sides of a trapezium are 14 cm and 22 cm, and the distance between them is 9 cm. Find its area.",
+      "questionHi": "एक समलंब चतुर्भुज की समांतर भुजाएं 14 सेमी और 22 सेमी हैं, और उनके बीच की दूरी 9 सेमी है। इसका क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "144 cm²",
+        "324 cm²",
+        "180 cm²",
+        "162 cm²"
+      ],
+      "optionsHi": [
+        "144 cm²",
+        "324 cm²",
+        "180 cm²",
+        "162 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Average of parallel sides × height = 18 × 9 = 162!",
+      "solutionSteps": [
+        "Area = 1/2 × (sum of parallel sides) × h",
+        "1/2 × (14 + 22) × 9 = 18 × 9",
+        "Area = 162 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q058",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of a rhombus whose diagonals measure 18 cm and 14 cm.",
+      "questionHi": "उस समचतुर्भुज का क्षेत्रफल ज्ञात कीजिए जिसके विकर्ण 18 सेमी और 14 सेमी हैं।",
+      "optionsEn": [
+        "112 cm²",
+        "140 cm²",
+        "252 cm²",
+        "126 cm²"
+      ],
+      "optionsHi": [
+        "112 cm²",
+        "140 cm²",
+        "252 cm²",
+        "126 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek diagonal ko aadha kar do aur doosre se guna — seedha area!",
+      "solutionSteps": [
+        "Area = 1/2 × d1 × d2",
+        "1/2 × 18 × 14 = 9 × 14",
+        "Area = 126 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q059",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "A rectangular garden is 20 m long and 15 m wide. A path 2 m wide runs around the outside of it. Find the area of the path.",
+      "questionHi": "एक आयताकार बगीचा 20 मी लंबा और 15 मी चौड़ा है। इसके बाहर चारों ओर 2 मी चौड़ा एक रास्ता है। रास्ते का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "156 m²",
+        "140 m²",
+        "172 m²",
+        "124 m²"
+      ],
+      "optionsHi": [
+        "156 m²",
+        "140 m²",
+        "172 m²",
+        "124 m²"
+      ],
+      "correctIndex": 0,
+      "trick": "Bahar path ka shortcut: 2w(L + B + 2w) — andar path ho toh bas -2w lagao!",
+      "solutionSteps": [
+        "Path area = 2w(L + B + 2w)",
+        "2(2)(20 + 15 + 4) = 4 × 39",
+        "Area = 156 m²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q060",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of a circular ring whose outer and inner radii are 14 cm and 7 cm respectively. (Use π = 22/7)",
+      "questionHi": "एक वृत्ताकार वलय का क्षेत्रफल ज्ञात कीजिए जिसकी बाहरी और आंतरिक त्रिज्याएँ क्रमशः 14 सेमी और 7 सेमी हैं। (π = 22/7 लें)",
+      "optionsEn": [
+        "308 cm²",
+        "616 cm²",
+        "462 cm²",
+        "154 cm²"
+      ],
+      "optionsHi": [
+        "308 cm²",
+        "616 cm²",
+        "462 cm²",
+        "154 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "7-44-154 se: R=14 ka 4×154, r=7 ka 1×154, ghatao toh 3×154 = 462!",
+      "solutionSteps": [
+        "Area = π(R² - r²) = (22/7)(R+r)(R-r)",
+        "(22/7) × 21 × 7 = 22 × 21",
+        "Area = 462 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q061",
+      "ruleId": 0,
+      "topic": "2D Mensuration",
+      "questionEn": "Find the area of the largest square that can be inscribed in a circle of radius 10 cm.",
+      "questionHi": "10 सेमी त्रिज्या वाले वृत्त के अंदर बनाए जा सकने वाले सबसे बड़े वर्ग का क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "400 cm²",
+        "150 cm²",
+        "200 cm²",
+        "100 cm²"
+      ],
+      "optionsHi": [
+        "400 cm²",
+        "150 cm²",
+        "200 cm²",
+        "100 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Square ka diagonal = Circle ka diameter (2r), toh Area = d²/2 = 2r²!",
+      "solutionSteps": [
+        "Diagonal d = 2r = 20 cm",
+        "Area of square = d²/2 = 20²/2",
+        "Area = 200 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_circle_center.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q062",
+      "ruleId": 0,
+      "topic": "Prism",
+      "questionEn": "The base area of a right prism is 24 cm² and its height is 15 cm. Find the volume of the prism.",
+      "questionHi": "एक लंब प्रिज्म का आधार क्षेत्रफल 24 सेमी² है और इसकी ऊंचाई 15 सेमी है। प्रिज्म का आयतन ज्ञात कीजिए।",
+      "optionsEn": [
+        "360 cm³",
+        "384 cm³",
+        "336 cm³",
+        "120 cm³"
+      ],
+      "optionsHi": [
+        "360 cm³",
+        "384 cm³",
+        "336 cm³",
+        "120 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Prism ka volume hamesha Base Area × Height hota hai (no 1/3 — 1/3 sirf Pyramid/Cone mein)!",
+      "solutionSteps": [
+        "Volume = Base Area × Height",
+        "24 × 15",
+        "Volume = 360 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q063",
+      "ruleId": 0,
+      "topic": "Prism",
+      "questionEn": "The base area of a right prism is 36 cm² and its height is 12 cm. Find the volume of the prism.",
+      "questionHi": "एक लंब प्रिज्म का आधार क्षेत्रफल 36 सेमी² है और इसकी ऊंचाई 12 सेमी है। प्रिज्म का आयतन ज्ञात कीजिए।",
+      "optionsEn": [
+        "144 cm³",
+        "468 cm³",
+        "396 cm³",
+        "432 cm³"
+      ],
+      "optionsHi": [
+        "144 cm³",
+        "468 cm³",
+        "396 cm³",
+        "432 cm³"
+      ],
+      "correctIndex": 3,
+      "trick": "Prism ka volume hamesha Base Area × Height hota hai (no 1/3 — 1/3 sirf Pyramid/Cone mein)!",
+      "solutionSteps": [
+        "Volume = Base Area × Height",
+        "36 × 12",
+        "Volume = 432 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q064",
+      "ruleId": 0,
+      "topic": "Prism",
+      "questionEn": "The perimeter of the base of a right prism is 30 cm and its height is 14 cm. Find its lateral surface area (LSA).",
+      "questionHi": "एक लंब प्रिज्म के आधार का परिमाप 30 सेमी है और ऊंचाई 14 सेमी है। इसका पार्श्व पृष्ठीय क्षेत्रफल (LSA) ज्ञात कीजिए।",
+      "optionsEn": [
+        "390 cm²",
+        "450 cm²",
+        "420 cm²",
+        "210 cm²"
+      ],
+      "optionsHi": [
+        "390 cm²",
+        "450 cm²",
+        "420 cm²",
+        "210 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Prism ka LSA = Base Perimeter × Height — seedha multiply!",
+      "solutionSteps": [
+        "LSA = Base Perimeter × Height",
+        "30 × 14",
+        "LSA = 420 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q065",
+      "ruleId": 0,
+      "topic": "Cylinder",
+      "questionEn": "Find the volume of a right circular cylinder of radius 7 cm and height 10 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 10 सेमी ऊंचाई वाले एक लंब वृत्तीय बेलन का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "1386 cm³",
+        "1540 cm³",
+        "513 cm³",
+        "1694 cm³"
+      ],
+      "optionsHi": [
+        "1386 cm³",
+        "1540 cm³",
+        "513 cm³",
+        "1694 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Cylinder Volume = Base Area × h; r=7 ke liye Base Area 154 aur r=14 ke liye 616 yaad rakho!",
+      "solutionSteps": [
+        "V = πr²h = (22/7) × 7² × 10",
+        "154 × 10",
+        "V = 1540 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q066",
+      "ruleId": 0,
+      "topic": "Cylinder",
+      "questionEn": "Find the volume of a right circular cylinder of radius 14 cm and height 15 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या और 15 सेमी ऊंचाई वाले एक लंब वृत्तीय बेलन का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "9086 cm³",
+        "9394 cm³",
+        "9240 cm³",
+        "3080 cm³"
+      ],
+      "optionsHi": [
+        "9086 cm³",
+        "9394 cm³",
+        "9240 cm³",
+        "3080 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Cylinder Volume = Base Area × h; r=7 ke liye Base Area 154 aur r=14 ke liye 616 yaad rakho!",
+      "solutionSteps": [
+        "V = πr²h = (22/7) × 14² × 15",
+        "616 × 15",
+        "V = 9240 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q067",
+      "ruleId": 0,
+      "topic": "Cylinder",
+      "questionEn": "Find the volume of a right circular cylinder of radius 7 cm and height 25 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 25 सेमी ऊंचाई वाले एक लंब वृत्तीय बेलन का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "4004 cm³",
+        "1283 cm³",
+        "3850 cm³",
+        "3696 cm³"
+      ],
+      "optionsHi": [
+        "4004 cm³",
+        "1283 cm³",
+        "3850 cm³",
+        "3696 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Cylinder Volume = Base Area × h; r=7 ke liye Base Area 154 aur r=14 ke liye 616 yaad rakho!",
+      "solutionSteps": [
+        "V = πr²h = (22/7) × 7² × 25",
+        "154 × 25",
+        "V = 3850 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q068",
+      "ruleId": 0,
+      "topic": "Cylinder",
+      "questionEn": "Find the curved surface area (CSA) of a cylinder with radius 7 cm and height 12 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 12 सेमी ऊंचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "484 cm²",
+        "264 cm²",
+        "528 cm²",
+        "572 cm²"
+      ],
+      "optionsHi": [
+        "484 cm²",
+        "264 cm²",
+        "528 cm²",
+        "572 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "r=7 ke liye circumference 44 hota hai — seedha 44 × k × h lagao!",
+      "solutionSteps": [
+        "CSA = 2πrh = 2 × (22/7) × 7 × 12",
+        "44 × 12",
+        "CSA = 528 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q069",
+      "ruleId": 0,
+      "topic": "Cylinder",
+      "questionEn": "Find the curved surface area (CSA) of a cylinder with radius 14 cm and height 10 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या और 10 सेमी ऊंचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "880 cm²",
+        "836 cm²",
+        "924 cm²",
+        "440 cm²"
+      ],
+      "optionsHi": [
+        "880 cm²",
+        "836 cm²",
+        "924 cm²",
+        "440 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "r=7 ke liye circumference 44 hota hai — seedha 44 × k × h lagao!",
+      "solutionSteps": [
+        "CSA = 2πrh = 2 × (22/7) × 14 × 10",
+        "88 × 10",
+        "CSA = 880 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q070",
+      "ruleId": 0,
+      "topic": "Cylinder",
+      "questionEn": "Find the total surface area (TSA) of a closed cylinder of radius 7 cm and height 13 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 13 सेमी ऊंचाई वाले एक बंद बेलन का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "1034 cm²",
+        "726 cm²",
+        "572 cm²",
+        "880 cm²"
+      ],
+      "optionsHi": [
+        "1034 cm²",
+        "726 cm²",
+        "572 cm²",
+        "880 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "r=7 pe 2πr = 44 hota hai, toh TSA = 44 × (r + h) = 44 × 20 = 880!",
+      "solutionSteps": [
+        "TSA = 2πr(r + h) = 2 × (22/7) × 7 × (7 + 13)",
+        "44 × 20",
+        "TSA = 880 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q071",
+      "ruleId": 0,
+      "topic": "Prism",
+      "questionEn": "Find the length of the longest rod that can fit in a room measuring 12 m × 9 m × 8 m.",
+      "questionHi": "12 मी × 9 मी × 8 मी माप वाले कमरे में रखी जा सकने वाली सबसे लंबी छड़ की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "29 m",
+        "16 m",
+        "17 m",
+        "18 m"
+      ],
+      "optionsHi": [
+        "29 m",
+        "16 m",
+        "17 m",
+        "18 m"
+      ],
+      "correctIndex": 2,
+      "trick": "Longest rod = 3D diagonal! Pehle (12, 9) ka 15 nikalo, phir (15, 8) ka 17!",
+      "solutionSteps": [
+        "d = √(l² + b² + h²) = √(12² + 9² + 8²)",
+        "√(144 + 81 + 64) = √289",
+        "d = 17 m"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q072",
+      "ruleId": 0,
+      "topic": "Pyramid",
+      "questionEn": "A right square pyramid has a base side of 6 cm and height 10 cm. Find its volume.",
+      "questionHi": "एक लंब वर्गाकार पिरामिड के आधार की भुजा 6 सेमी और ऊंचाई 10 सेमी है। इसका आयतन ज्ञात कीजिए।",
+      "optionsEn": [
+        "120 cm³",
+        "114 cm³",
+        "360 cm³",
+        "156 cm³"
+      ],
+      "optionsHi": [
+        "120 cm³",
+        "114 cm³",
+        "360 cm³",
+        "156 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Pyramid ke upar nok (tip) hoti hai — bas 1/3 × Base Area × h lagao!",
+      "solutionSteps": [
+        "Base Area = 6² = 36 cm²",
+        "V = (1/3) × 36 × 10",
+        "V = 120 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q073",
+      "ruleId": 0,
+      "topic": "Pyramid",
+      "questionEn": "A right square pyramid has a base side of 9 cm and height 12 cm. Find its volume.",
+      "questionHi": "एक लंब वर्गाकार पिरामिड के आधार की भुजा 9 सेमी और ऊंचाई 12 सेमी है। इसका आयतन ज्ञात कीजिए।",
+      "optionsEn": [
+        "315 cm³",
+        "972 cm³",
+        "324 cm³",
+        "405 cm³"
+      ],
+      "optionsHi": [
+        "315 cm³",
+        "972 cm³",
+        "324 cm³",
+        "405 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Pyramid ke upar nok (tip) hoti hai — bas 1/3 × Base Area × h lagao!",
+      "solutionSteps": [
+        "Base Area = 9² = 81 cm²",
+        "V = (1/3) × 81 × 12",
+        "V = 324 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q074",
+      "ruleId": 0,
+      "topic": "Pyramid",
+      "questionEn": "A right square pyramid has base side 6 cm and vertical height 4 cm. Find its lateral surface area (LSA).",
+      "questionHi": "एक लंब वर्गाकार पिरामिड की आधार भुजा 6 सेमी और ऊर्ध्वाधर ऊंचाई 4 सेमी है। इसका पार्श्व पृष्ठीय क्षेत्रफल (LSA) ज्ञात कीजिए।",
+      "optionsEn": [
+        "60 cm²",
+        "96 cm²",
+        "48 cm²",
+        "30 cm²"
+      ],
+      "optionsHi": [
+        "60 cm²",
+        "96 cm²",
+        "48 cm²",
+        "30 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Slant height l = √(h² + (a/2)²) triplet (4, 3, 5) se nikalo, phir 1/2 × Perimeter × l!",
+      "solutionSteps": [
+        "Slant height l = √(4² + 3²) = 5 cm",
+        "LSA = (1/2) × (4×6) × 5",
+        "LSA = 60 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q075",
+      "ruleId": 0,
+      "topic": "Pyramid",
+      "questionEn": "A right square pyramid has base side 10 cm and vertical height 12 cm. Find its lateral surface area (LSA).",
+      "questionHi": "एक लंब वर्गाकार पिरामिड की आधार भुजा 10 सेमी और ऊर्ध्वाधर ऊंचाई 12 सेमी है। इसका पार्श्व पृष्ठीय क्षेत्रफल (LSA) ज्ञात कीजिए।",
+      "optionsEn": [
+        "360 cm²",
+        "240 cm²",
+        "130 cm²",
+        "260 cm²"
+      ],
+      "optionsHi": [
+        "360 cm²",
+        "240 cm²",
+        "130 cm²",
+        "260 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Slant height l = √(h² + (a/2)²) triplet (12, 5, 13) se nikalo, phir 1/2 × Perimeter × l!",
+      "solutionSteps": [
+        "Slant height l = √(12² + 5²) = 13 cm",
+        "LSA = (1/2) × (4×10) × 13",
+        "LSA = 260 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_geom_right_tri.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q076",
+      "ruleId": 0,
+      "topic": "Cone",
+      "questionEn": "Find the volume of a right circular cone of radius 7 cm and height 12 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 12 सेमी ऊंचाई वाले एक लंब वृत्तीय शंकु का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "462 cm³",
+        "616 cm³",
+        "1848 cm³",
+        "770 cm³"
+      ],
+      "optionsHi": [
+        "462 cm³",
+        "616 cm³",
+        "1848 cm³",
+        "770 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Cone = Cylinder ka 1/3! Height ko pehle hi 3 se kaat do phir Base Area (154/616) se guna karo!",
+      "solutionSteps": [
+        "V = (1/3)πr²h = (1/3) × 154 × 12",
+        "154 × 4",
+        "V = 616 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q077",
+      "ruleId": 0,
+      "topic": "Cone",
+      "questionEn": "Find the volume of a right circular cone of radius 7 cm and height 18 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 18 सेमी ऊंचाई वाले एक लंब वृत्तीय शंकु का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "1078 cm³",
+        "770 cm³",
+        "2772 cm³",
+        "924 cm³"
+      ],
+      "optionsHi": [
+        "1078 cm³",
+        "770 cm³",
+        "2772 cm³",
+        "924 cm³"
+      ],
+      "correctIndex": 3,
+      "trick": "Cone = Cylinder ka 1/3! Height ko pehle hi 3 se kaat do phir Base Area (154/616) se guna karo!",
+      "solutionSteps": [
+        "V = (1/3)πr²h = (1/3) × 154 × 18",
+        "154 × 6",
+        "V = 924 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q078",
+      "ruleId": 0,
+      "topic": "Cone",
+      "questionEn": "Find the volume of a right circular cone of radius 14 cm and height 9 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या और 9 सेमी ऊंचाई वाले एक लंब वृत्तीय शंकु का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "5544 cm³",
+        "1694 cm³",
+        "1848 cm³",
+        "2002 cm³"
+      ],
+      "optionsHi": [
+        "5544 cm³",
+        "1694 cm³",
+        "1848 cm³",
+        "2002 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Cone = Cylinder ka 1/3! Height ko pehle hi 3 se kaat do phir Base Area (154/616) se guna karo!",
+      "solutionSteps": [
+        "V = (1/3)πr²h = (1/3) × 616 × 9",
+        "616 × 3",
+        "V = 1848 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q079",
+      "ruleId": 0,
+      "topic": "Cone",
+      "questionEn": "A right circular cone has radius 7 cm and height 24 cm. Find its curved surface area (CSA). (Use π = 22/7)",
+      "questionHi": "एक लंब वृत्तीय शंकु की त्रिज्या 7 सेमी और ऊंचाई 24 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "550 cm²",
+        "396 cm²",
+        "704 cm²",
+        "528 cm²"
+      ],
+      "optionsHi": [
+        "550 cm²",
+        "396 cm²",
+        "704 cm²",
+        "528 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Triplet (7, 24, 25) se seedha l = 25 cm nikalo, aur πrl laga do!",
+      "solutionSteps": [
+        "Slant height l = √(7² + 24²) = 25 cm",
+        "CSA = πrl = (22/7) × 7 × 25",
+        "CSA = 550 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q080",
+      "ruleId": 0,
+      "topic": "Cone",
+      "questionEn": "A right circular cone has radius 14 cm and height 48 cm. Find its curved surface area (CSA). (Use π = 22/7)",
+      "questionHi": "एक लंब वृत्तीय शंकु की त्रिज्या 14 सेमी और ऊंचाई 48 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "2112 cm²",
+        "2200 cm²",
+        "2046 cm²",
+        "2354 cm²"
+      ],
+      "optionsHi": [
+        "2112 cm²",
+        "2200 cm²",
+        "2046 cm²",
+        "2354 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Triplet (14, 48, 50) se seedha l = 50 cm nikalo, aur πrl laga do!",
+      "solutionSteps": [
+        "Slant height l = √(14² + 48²) = 50 cm",
+        "CSA = πrl = (22/7) × 14 × 50",
+        "CSA = 2200 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q081",
+      "ruleId": 0,
+      "topic": "Cone",
+      "questionEn": "Find the total surface area (TSA) of a cone of radius 7 cm and vertical height 24 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 24 सेमी ऊंचाई वाले एक शंकु का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "704 cm²",
+        "550 cm²",
+        "627 cm²",
+        "858 cm²"
+      ],
+      "optionsHi": [
+        "704 cm²",
+        "550 cm²",
+        "627 cm²",
+        "858 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "r=7 pe πr = 22 hota hai, toh TSA = 22 × (r + l) = 22 × 32 = 704!",
+      "solutionSteps": [
+        "l = √(7² + 24²) = 25 cm",
+        "TSA = πr(r + l) = 22 × (7 + 25)",
+        "TSA = 704 cm²"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q082",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "A frustum of a cone has radii 14 cm and 7 cm and height 9 cm. Find its volume. (Use π = 22/7)",
+      "questionHi": "एक शंकु के छिन्नक (frustum) की त्रिज्याएँ 14 सेमी और 7 सेमी तथा ऊंचाई 9 सेमी है। इसका आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "3080 cm³",
+        "3542 cm³",
+        "3388 cm³",
+        "3234 cm³"
+      ],
+      "optionsHi": [
+        "3080 cm³",
+        "3542 cm³",
+        "3388 cm³",
+        "3234 cm³"
+      ],
+      "correctIndex": 3,
+      "trick": "Frustum V = (1/3)πh(R²+r²+Rr). Common factor nikaal ke calculate karo — calculation 10× aasaan!",
+      "solutionSteps": [
+        "R²+r²+Rr = 196+49+98 = 343",
+        "V = (1/3)×(22/7)×9×343",
+        "V = 3234 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q083",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "A frustum of a cone has radii 14 cm and 7 cm and height 15 cm. Find its volume. (Use π = 22/7)",
+      "questionHi": "एक शंकु के छिन्नक (frustum) की त्रिज्याएँ 14 सेमी और 7 सेमी तथा ऊंचाई 15 सेमी है। इसका आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "5698 cm³",
+        "5236 cm³",
+        "5390 cm³",
+        "5544 cm³"
+      ],
+      "optionsHi": [
+        "5698 cm³",
+        "5236 cm³",
+        "5390 cm³",
+        "5544 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Frustum V = (1/3)πh(R²+r²+Rr). Common factor nikaal ke calculate karo — calculation 10× aasaan!",
+      "solutionSteps": [
+        "R²+r²+Rr = 196+49+98 = 343",
+        "V = (1/3)×(22/7)×15×343",
+        "V = 5390 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q084",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "A frustum of a cone has radii 14 cm and 7 cm and height 12 cm. Find its volume. (Use π = 22/7)",
+      "questionHi": "एक शंकु के छिन्नक (frustum) की त्रिज्याएँ 14 सेमी और 7 सेमी तथा ऊंचाई 12 सेमी है। इसका आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "4620 cm³",
+        "4312 cm³",
+        "4158 cm³",
+        "4466 cm³"
+      ],
+      "optionsHi": [
+        "4620 cm³",
+        "4312 cm³",
+        "4158 cm³",
+        "4466 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Frustum V = (1/3)πh(R²+r²+Rr). Common factor nikaal ke calculate karo — calculation 10× aasaan!",
+      "solutionSteps": [
+        "R²+r²+Rr = 196+49+98 = 343",
+        "V = (1/3)×(22/7)×12×343",
+        "V = 4312 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q085",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "A frustum of a cone has radii 21 cm and 7 cm and height 6 cm. Find its volume. (Use π = 22/7)",
+      "questionHi": "एक शंकु के छिन्नक (frustum) की त्रिज्याएँ 21 सेमी और 7 सेमी तथा ऊंचाई 6 सेमी है। इसका आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "4004 cm³",
+        "4158 cm³",
+        "4312 cm³",
+        "3850 cm³"
+      ],
+      "optionsHi": [
+        "4004 cm³",
+        "4158 cm³",
+        "4312 cm³",
+        "3850 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Frustum V = (1/3)πh(R²+r²+Rr). Common factor nikaal ke calculate karo — calculation 10× aasaan!",
+      "solutionSteps": [
+        "R²+r²+Rr = 441+49+147 = 637",
+        "V = (1/3)×(22/7)×6×637",
+        "V = 4004 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q086",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "A frustum of a cone has radii 21 cm and 14 cm and height 3 cm. Find its volume. (Use π = 22/7)",
+      "questionHi": "एक शंकु के छिन्नक (frustum) की त्रिज्याएँ 21 सेमी और 14 सेमी तथा ऊंचाई 3 सेमी है। इसका आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "3234 cm³",
+        "2926 cm³",
+        "2772 cm³",
+        "3080 cm³"
+      ],
+      "optionsHi": [
+        "3234 cm³",
+        "2926 cm³",
+        "2772 cm³",
+        "3080 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Frustum V = (1/3)πh(R²+r²+Rr). Common factor nikaal ke calculate karo — calculation 10× aasaan!",
+      "solutionSteps": [
+        "R²+r²+Rr = 441+196+294 = 931",
+        "V = (1/3)×(22/7)×3×931",
+        "V = 2926 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q087",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "A frustum of a cone has radii 21 cm and 7 cm and height 9 cm. Find its volume. (Use π = 22/7)",
+      "questionHi": "एक शंकु के छिन्नक (frustum) की त्रिज्याएँ 21 सेमी और 7 सेमी तथा ऊंचाई 9 सेमी है। इसका आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "6314 cm³",
+        "5852 cm³",
+        "6006 cm³",
+        "6160 cm³"
+      ],
+      "optionsHi": [
+        "6314 cm³",
+        "5852 cm³",
+        "6006 cm³",
+        "6160 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Frustum V = (1/3)πh(R²+r²+Rr). Common factor nikaal ke calculate karo — calculation 10× aasaan!",
+      "solutionSteps": [
+        "R²+r²+Rr = 441+49+147 = 637",
+        "V = (1/3)×(22/7)×9×637",
+        "V = 6006 cm³"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/ssc_mens_cone_cyl.png"
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q088",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "Find the curved surface area (in terms of π) of a frustum with radii 10 cm and 4 cm and height 8 cm.",
+      "questionHi": "10 सेमी और 4 सेमी त्रिज्याओं तथा 8 सेमी ऊंचाई वाले छिन्नक का वक्र पृष्ठीय क्षेत्रफल (π के पदों में) ज्ञात कीजिए।",
+      "optionsEn": [
+        "60π cm²",
+        "140π cm²",
+        "150π cm²",
+        "112π cm²"
+      ],
+      "optionsHi": [
+        "60π cm²",
+        "140π cm²",
+        "150π cm²",
+        "112π cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle (R-r, h, l) triplet (6, 8, 10) se l nikalo, phir seedha π(R+r)l!",
+      "solutionSteps": [
+        "l = √((10-4)² + 8²) = 10 cm",
+        "CSA = π(R + r)l = π(10+4)(10)",
+        "CSA = 140π cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q089",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "Find the curved surface area (in terms of π) of a frustum with radii 14 cm and 7 cm and height 24 cm.",
+      "questionHi": "14 सेमी और 7 सेमी त्रिज्याओं तथा 24 सेमी ऊंचाई वाले छिन्नक का वक्र पृष्ठीय क्षेत्रफल (π के पदों में) ज्ञात कीजिए।",
+      "optionsEn": [
+        "504π cm²",
+        "175π cm²",
+        "535π cm²",
+        "525π cm²"
+      ],
+      "optionsHi": [
+        "504π cm²",
+        "175π cm²",
+        "535π cm²",
+        "525π cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle (R-r, h, l) triplet (7, 24, 25) se l nikalo, phir seedha π(R+r)l!",
+      "solutionSteps": [
+        "l = √((14-7)² + 24²) = 25 cm",
+        "CSA = π(R + r)l = π(14+7)(25)",
+        "CSA = 525π cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q090",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "Find the curved surface area (in terms of π) of a frustum with radii 13 cm and 5 cm and height 6 cm.",
+      "questionHi": "13 सेमी और 5 सेमी त्रिज्याओं तथा 6 सेमी ऊंचाई वाले छिन्नक का वक्र पृष्ठीय क्षेत्रफल (π के पदों में) ज्ञात कीजिए।",
+      "optionsEn": [
+        "180π cm²",
+        "108π cm²",
+        "190π cm²",
+        "80π cm²"
+      ],
+      "optionsHi": [
+        "180π cm²",
+        "108π cm²",
+        "190π cm²",
+        "80π cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle (R-r, h, l) triplet (8, 6, 10) se l nikalo, phir seedha π(R+r)l!",
+      "solutionSteps": [
+        "l = √((13-5)² + 6²) = 10 cm",
+        "CSA = π(R + r)l = π(13+5)(10)",
+        "CSA = 180π cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q091",
+      "ruleId": 0,
+      "topic": "Frustum",
+      "questionEn": "Find the curved surface area (in terms of π) of a frustum with radii 18 cm and 6 cm and height 9 cm.",
+      "questionHi": "18 सेमी और 6 सेमी त्रिज्याओं तथा 9 सेमी ऊंचाई वाले छिन्नक का वक्र पृष्ठीय क्षेत्रफल (π के पदों में) ज्ञात कीजिए।",
+      "optionsEn": [
+        "360π cm²",
+        "216π cm²",
+        "180π cm²",
+        "370π cm²"
+      ],
+      "optionsHi": [
+        "360π cm²",
+        "216π cm²",
+        "180π cm²",
+        "370π cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle (R-r, h, l) triplet (12, 9, 15) se l nikalo, phir seedha π(R+r)l!",
+      "solutionSteps": [
+        "l = √((18-6)² + 9²) = 15 cm",
+        "CSA = π(R + r)l = π(18+6)(15)",
+        "CSA = 360π cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q092",
+      "ruleId": 0,
+      "topic": "Sphere",
+      "questionEn": "Find the surface area of a solid sphere of radius 7 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या वाले एक ठोस गोले का पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "770 cm²",
+        "462 cm²",
+        "616 cm²",
+        "308 cm²"
+      ],
+      "optionsHi": [
+        "770 cm²",
+        "462 cm²",
+        "616 cm²",
+        "308 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "r=7 pe 4 circles = 4 × 154 = 616 cm² — bas yaad rakho!",
+      "solutionSteps": [
+        "SA = 4πr² = 4 × (22/7) × 7²",
+        "4 × 154",
+        "SA = 616 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q093",
+      "ruleId": 0,
+      "topic": "Sphere",
+      "questionEn": "Find the volume of a solid sphere of radius 21 cm. (Use π = 22/7)",
+      "questionHi": "21 सेमी त्रिज्या वाले एक ठोस गोले का आयतन ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "39116 cm³",
+        "38500 cm³",
+        "38808 cm³",
+        "19404 cm³"
+      ],
+      "optionsHi": [
+        "39116 cm³",
+        "38500 cm³",
+        "38808 cm³",
+        "19404 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Sphere V = (4/3)πr³ — options mein 11 ka multiple check karke bhi jaldi eliminate kar sakte ho!",
+      "solutionSteps": [
+        "V = (4/3) × (22/7) × 21³",
+        "V = (4/3) × 22 × 1323",
+        "V = 38808 cm³"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q094",
+      "ruleId": 0,
+      "topic": "Sphere",
+      "questionEn": "Find the surface area of a sphere of radius 14 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या वाले गोले का पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "1232 cm²",
+        "2464 cm²",
+        "2310 cm²",
+        "2618 cm²"
+      ],
+      "optionsHi": [
+        "1232 cm²",
+        "2464 cm²",
+        "2310 cm²",
+        "2618 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "r double hua (7→14) toh SA 4 guna ho jayega: 4 × 616 = 2464!",
+      "solutionSteps": [
+        "SA = 4πr² = 4 × (22/7) × 14²",
+        "4 × 616",
+        "SA = 2464 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q095",
+      "ruleId": 0,
+      "topic": "Hemisphere",
+      "questionEn": "Find the total surface area (TSA) of a solid hemisphere of radius 7 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या वाले एक ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "539 cm²",
+        "616 cm²",
+        "462 cm²",
+        "308 cm²"
+      ],
+      "optionsHi": [
+        "539 cm²",
+        "616 cm²",
+        "462 cm²",
+        "308 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Solid hemisphere TSA = 3πr² (2πr² curved + 1πr² flat top circle) = 3 × circle area!",
+      "solutionSteps": [
+        "TSA = 3πr² = 3 × (22/7) × 7²",
+        "3 × 154",
+        "TSA = 462 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q096",
+      "ruleId": 0,
+      "topic": "Hemisphere",
+      "questionEn": "Find the total surface area (TSA) of a solid hemisphere of radius 14 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या वाले एक ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "1848 cm²",
+        "1232 cm²",
+        "1925 cm²",
+        "2464 cm²"
+      ],
+      "optionsHi": [
+        "1848 cm²",
+        "1232 cm²",
+        "1925 cm²",
+        "2464 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Solid hemisphere TSA = 3πr² (2πr² curved + 1πr² flat top circle) = 3 × circle area!",
+      "solutionSteps": [
+        "TSA = 3πr² = 3 × (22/7) × 14²",
+        "3 × 616",
+        "TSA = 1848 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q097",
+      "ruleId": 0,
+      "topic": "Hemisphere",
+      "questionEn": "Find the curved surface area (CSA) of a hemisphere of radius 21 cm. (Use π = 22/7)",
+      "questionHi": "21 सेमी त्रिज्या वाले एक अर्धगोले का वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए। (π = 22/7 लें)",
+      "optionsEn": [
+        "4158 cm²",
+        "2926 cm²",
+        "2618 cm²",
+        "2772 cm²"
+      ],
+      "optionsHi": [
+        "4158 cm²",
+        "2926 cm²",
+        "2618 cm²",
+        "2772 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Hemisphere CSA = 2πr² = 2 × (k² × 154) where k = 21/7 = 3!",
+      "solutionSteps": [
+        "CSA = 2πr² = 2 × (22/7) × 21²",
+        "2 × 1386",
+        "CSA = 2772 cm²"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q098",
+      "ruleId": 0,
+      "topic": "Recasting 3D",
+      "questionEn": "Three metallic spheres of radii 3 cm, 4 cm, and 5 cm are melted to form a single solid sphere. Find the radius of the new sphere.",
+      "questionHi": "3 सेमी, 4 सेमी और 5 सेमी त्रिज्या वाले तीन धातु के गोलों को पिघलाकर एक बड़ा ठोस गोला बनाया जाता है। नए गोले की त्रिज्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "7 cm",
+        "8 cm",
+        "12 cm",
+        "6 cm"
+      ],
+      "optionsHi": [
+        "7 cm",
+        "8 cm",
+        "12 cm",
+        "6 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Famous cube identity yaad rakho: 3³ + 4³ + 5³ = 6³ (27 + 64 + 125 = 216)!",
+      "solutionSteps": [
+        "R³ = r1³ + r2³ + r3³",
+        "R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216",
+        "R = ³√216 = 6 cm"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q099",
+      "ruleId": 0,
+      "topic": "Recasting 3D",
+      "questionEn": "How many solid spheres of radius 2 cm can be made by melting a solid sphere of radius 6 cm?",
+      "questionHi": "6 सेमी त्रिज्या वाले एक ठोस गोले को पिघलाकर 2 सेमी त्रिज्या के कितने ठोस गोले बनाए जा सकते हैं?",
+      "optionsEn": [
+        "27",
+        "30",
+        "24",
+        "9"
+      ],
+      "optionsHi": [
+        "27",
+        "30",
+        "24",
+        "9"
+      ],
+      "correctIndex": 0,
+      "trick": "Number of spheres = (R/r)³ — π aur 4/3 ko katne ka wait mat karo!",
+      "solutionSteps": [
+        "n = (R/r)³",
+        "(6/2)³ = 3³",
+        "n = 27"
+      ]
+    },
+    {
+      "id": "mains_ssc_geom_mens_100_q100",
+      "ruleId": 0,
+      "topic": "Recasting 3D",
+      "questionEn": "How many solid spheres of radius 2 cm can be made by melting a solid sphere of radius 10 cm?",
+      "questionHi": "10 सेमी त्रिज्या वाले एक ठोस गोले को पिघलाकर 2 सेमी त्रिज्या के कितने ठोस गोले बनाए जा सकते हैं?",
+      "optionsEn": [
+        "130",
+        "25",
+        "120",
+        "125"
+      ],
+      "optionsHi": [
+        "130",
+        "25",
+        "120",
+        "125"
+      ],
+      "correctIndex": 3,
+      "trick": "Number of spheres = (R/r)³ — π aur 4/3 ko katne ka wait mat karo!",
+      "solutionSteps": [
+        "n = (R/r)³",
+        "(10/2)³ = 5³",
+        "n = 125"
+      ]
+    }
+  ]
+}

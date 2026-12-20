@@ -1,0 +1,3403 @@
+{
+  "id": "mains_bank_puzzles_seating_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Banking Mains: Puzzles & Seating (100 Qs)",
+  "subtitle": "Floor, Box, Month-Date & Circular vertical clue puzzles",
+  "tier": "mains",
+  "exams": [
+    "banking"
+  ],
+  "questions": [
+    {
+      "id": "mains_bank_puzzles_seating_100_q001",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - 8 Floors",
+      "questionEn": "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:\n1. H lives on the topmost floor (8) and works in SBI.\n2. E works in RBI and lives on floor 5.\n3. G lives immediately below H and works in PNB.\n4. Three persons live between F (BOB) and B (BOI), with F above B.\n5. D (IOB) lives immediately below E and immediately above C (UCO).\n6. A (CBI) lives on the ground floor.\nWho is at the topmost position?",
+      "questionHi": "8 व्यक्ति (A-H) मंजिल 1 (निचली) से 8 (ऊपरी) तक रहते हैं, प्रत्येक अलग बैंक में काम करता है:\n1. H सबसे ऊपरी मंजिल (8) पर रहता है और SBI में काम करता है।\n2. E, RBI में काम करता है और मंजिल 5 पर रहता है।\n3. G, H के ठीक नीचे रहता है और PNB में काम करता है।\n4. F (BOB) और B (BOI) के बीच 3 व्यक्ति रहते हैं, F ऊपर है।\n5. D (IOB), E के ठीक नीचे और C (UCO) के ठीक ऊपर रहता है।\n6. A (CBI) सबसे निचली मंजिल पर रहता है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "optionsHi": [
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "correctIndex": 3,
+      "trick": "Fixed floors (8, 5, 1) pehle bharo, phir 'gap of 3' se F-B lock ho jayega.",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 8:H(SBI) > 7:G(PNB) > 6:F(BOB) > 5:E(RBI) > 4:D(IOB) > 3:C(UCO) > 2:B(BOI) > 1:A(CBI)",
+        "Topmost = H"
+      ],
+      "passageLines": [
+        "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:",
+        "1. H lives on the topmost floor (8) and works in SBI.",
+        "2. E works in RBI and lives on floor 5.",
+        "3. G lives immediately below H and works in PNB.",
+        "4. Three persons live between F (BOB) and B (BOI), with F above B.",
+        "5. D (IOB) lives immediately below E and immediately above C (UCO).",
+        "6. A (CBI) lives on the ground floor.",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q002",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - 8 Floors",
+      "questionEn": "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:\n1. H lives on the topmost floor (8) and works in SBI.\n2. E works in RBI and lives on floor 5.\n3. G lives immediately below H and works in PNB.\n4. Three persons live between F (BOB) and B (BOI), with F above B.\n5. D (IOB) lives immediately below E and immediately above C (UCO).\n6. A (CBI) lives on the ground floor.\nWhich bank is associated with D?",
+      "questionHi": "8 व्यक्ति (A-H) मंजिल 1 (निचली) से 8 (ऊपरी) तक रहते हैं, प्रत्येक अलग बैंक में काम करता है:\n1. H सबसे ऊपरी मंजिल (8) पर रहता है और SBI में काम करता है।\n2. E, RBI में काम करता है और मंजिल 5 पर रहता है।\n3. G, H के ठीक नीचे रहता है और PNB में काम करता है।\n4. F (BOB) और B (BOI) के बीच 3 व्यक्ति रहते हैं, F ऊपर है।\n5. D (IOB), E के ठीक नीचे और C (UCO) के ठीक ऊपर रहता है।\n6. A (CBI) सबसे निचली मंजिल पर रहता है।\nD किस बैंक से संबंधित है?",
+      "optionsEn": [
+        "BOB",
+        "SBI",
+        "IOB",
+        "PNB"
+      ],
+      "optionsHi": [
+        "BOB",
+        "SBI",
+        "IOB",
+        "PNB"
+      ],
+      "correctIndex": 2,
+      "trick": "Fixed floors (8, 5, 1) pehle bharo, phir 'gap of 3' se F-B lock ho jayega.",
+      "solutionSteps": [
+        "Locate D at position 4",
+        "Pair D with bank",
+        "Answer = IOB"
+      ],
+      "passageLines": [
+        "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:",
+        "1. H lives on the topmost floor (8) and works in SBI.",
+        "2. E works in RBI and lives on floor 5.",
+        "3. G lives immediately below H and works in PNB.",
+        "4. Three persons live between F (BOB) and B (BOI), with F above B.",
+        "5. D (IOB) lives immediately below E and immediately above C (UCO).",
+        "6. A (CBI) lives on the ground floor.",
+        "Which bank is associated with D?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q003",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - 8 Floors",
+      "questionEn": "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:\n1. H lives on the topmost floor (8) and works in SBI.\n2. E works in RBI and lives on floor 5.\n3. G lives immediately below H and works in PNB.\n4. Three persons live between F (BOB) and B (BOI), with F above B.\n5. D (IOB) lives immediately below E and immediately above C (UCO).\n6. A (CBI) lives on the ground floor.\nHow many positions are between G and B?",
+      "questionHi": "8 व्यक्ति (A-H) मंजिल 1 (निचली) से 8 (ऊपरी) तक रहते हैं, प्रत्येक अलग बैंक में काम करता है:\n1. H सबसे ऊपरी मंजिल (8) पर रहता है और SBI में काम करता है।\n2. E, RBI में काम करता है और मंजिल 5 पर रहता है।\n3. G, H के ठीक नीचे रहता है और PNB में काम करता है।\n4. F (BOB) और B (BOI) के बीच 3 व्यक्ति रहते हैं, F ऊपर है।\n5. D (IOB), E के ठीक नीचे और C (UCO) के ठीक ऊपर रहता है।\n6. A (CBI) सबसे निचली मंजिल पर रहता है।\nG और B के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "optionsHi": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "G is at 7, B is at 2",
+        "Count between = abs(7-2)-1",
+        "Answer = 4"
+      ],
+      "passageLines": [
+        "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:",
+        "1. H lives on the topmost floor (8) and works in SBI.",
+        "2. E works in RBI and lives on floor 5.",
+        "3. G lives immediately below H and works in PNB.",
+        "4. Three persons live between F (BOB) and B (BOI), with F above B.",
+        "5. D (IOB) lives immediately below E and immediately above C (UCO).",
+        "6. A (CBI) lives on the ground floor.",
+        "How many positions are between G and B?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q004",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - 8 Floors",
+      "questionEn": "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:\n1. H lives on the topmost floor (8) and works in SBI.\n2. E works in RBI and lives on floor 5.\n3. G lives immediately below H and works in PNB.\n4. Three persons live between F (BOB) and B (BOI), with F above B.\n5. D (IOB) lives immediately below E and immediately above C (UCO).\n6. A (CBI) lives on the ground floor.\nWho is immediately above E?",
+      "questionHi": "8 व्यक्ति (A-H) मंजिल 1 (निचली) से 8 (ऊपरी) तक रहते हैं, प्रत्येक अलग बैंक में काम करता है:\n1. H सबसे ऊपरी मंजिल (8) पर रहता है और SBI में काम करता है।\n2. E, RBI में काम करता है और मंजिल 5 पर रहता है।\n3. G, H के ठीक नीचे रहता है और PNB में काम करता है।\n4. F (BOB) और B (BOI) के बीच 3 व्यक्ति रहते हैं, F ऊपर है।\n5. D (IOB), E के ठीक नीचे और C (UCO) के ठीक ऊपर रहता है।\n6. A (CBI) सबसे निचली मंजिल पर रहता है।\nE के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "E",
+        "G",
+        "F",
+        "H"
+      ],
+      "optionsHi": [
+        "E",
+        "G",
+        "F",
+        "H"
+      ],
+      "correctIndex": 2,
+      "trick": "Fixed floors (8, 5, 1) pehle bharo, phir 'gap of 3' se F-B lock ho jayega.",
+      "solutionSteps": [
+        "E sits at 5",
+        "Position 6 holds F",
+        "Answer = F"
+      ],
+      "passageLines": [
+        "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:",
+        "1. H lives on the topmost floor (8) and works in SBI.",
+        "2. E works in RBI and lives on floor 5.",
+        "3. G lives immediately below H and works in PNB.",
+        "4. Three persons live between F (BOB) and B (BOI), with F above B.",
+        "5. D (IOB) lives immediately below E and immediately above C (UCO).",
+        "6. A (CBI) lives on the ground floor.",
+        "Who is immediately above E?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q005",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - 8 Floors",
+      "questionEn": "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:\n1. H lives on the topmost floor (8) and works in SBI.\n2. E works in RBI and lives on floor 5.\n3. G lives immediately below H and works in PNB.\n4. Three persons live between F (BOB) and B (BOI), with F above B.\n5. D (IOB) lives immediately below E and immediately above C (UCO).\n6. A (CBI) lives on the ground floor.\nWhich bank is at the bottommost position?",
+      "questionHi": "8 व्यक्ति (A-H) मंजिल 1 (निचली) से 8 (ऊपरी) तक रहते हैं, प्रत्येक अलग बैंक में काम करता है:\n1. H सबसे ऊपरी मंजिल (8) पर रहता है और SBI में काम करता है।\n2. E, RBI में काम करता है और मंजिल 5 पर रहता है।\n3. G, H के ठीक नीचे रहता है और PNB में काम करता है।\n4. F (BOB) और B (BOI) के बीच 3 व्यक्ति रहते हैं, F ऊपर है।\n5. D (IOB), E के ठीक नीचे और C (UCO) के ठीक ऊपर रहता है।\n6. A (CBI) सबसे निचली मंजिल पर रहता है।\nसबसे निचले स्थान पर कौन-सा बैंक है?",
+      "optionsEn": [
+        "BOB",
+        "CBI",
+        "SBI",
+        "PNB"
+      ],
+      "optionsHi": [
+        "BOB",
+        "CBI",
+        "SBI",
+        "PNB"
+      ],
+      "correctIndex": 1,
+      "trick": "Fixed floors (8, 5, 1) pehle bharo, phir 'gap of 3' se F-B lock ho jayega.",
+      "solutionSteps": [
+        "Final order (top-down): 8:H(SBI) > 7:G(PNB) > 6:F(BOB) > 5:E(RBI) > 4:D(IOB) > 3:C(UCO) > 2:B(BOI) > 1:A(CBI)",
+        "Bottom position 1 = A(CBI)",
+        "Answer = CBI"
+      ],
+      "passageLines": [
+        "8 persons (A-H) live on floors 1 (bottom) to 8 (top), each working in a different bank:",
+        "1. H lives on the topmost floor (8) and works in SBI.",
+        "2. E works in RBI and lives on floor 5.",
+        "3. G lives immediately below H and works in PNB.",
+        "4. Three persons live between F (BOB) and B (BOI), with F above B.",
+        "5. D (IOB) lives immediately below E and immediately above C (UCO).",
+        "6. A (CBI) lives on the ground floor.",
+        "Which bank is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q006",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Cities",
+      "questionEn": "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:\n1. W is from Bhopal and lives on floor 1.\n2. V (Kochi) lives on an odd floor immediately above U (Surat).\n3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.\n4. R (Pune) lives on the top floor, immediately above Q.\n5. P (Noida) lives immediately above V.\n6. S (Agra) lives immediately above W.\nWho is at the topmost position?",
+      "questionHi": "8 अधिकारी (P-W) मंजिल 1 से 8 तक रहते हैं, प्रत्येक अलग शहर से है:\n1. W भोपाल से है और मंजिल 1 पर रहता है।\n2. V (कोच्चि) विषम मंजिल पर U (सूरत) के ठीक ऊपर रहता है।\n3. Q (दिल्ली) और T (पटना) के बीच 3 मंजिल हैं, Q ऊपर है।\n4. R (पुणे) सबसे ऊपरी मंजिल पर Q के ठीक ऊपर रहता है।\n5. P (नोएडा), V के ठीक ऊपर रहता है।\n6. S (आगरा), W के ठीक ऊपर रहता है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "V",
+        "R",
+        "P",
+        "Q"
+      ],
+      "optionsHi": [
+        "V",
+        "R",
+        "P",
+        "Q"
+      ],
+      "correctIndex": 1,
+      "trick": "Top (R-Q) aur Bottom (S-W) pehle bharo — beech me P-V-U-T seedha fit hoga.",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 8:R(Pune) > 7:Q(Delhi) > 6:P(Noida) > 5:V(Kochi) > 4:U(Surat) > 3:T(Patna) > 2:S(Agra) > 1:W(Bhopal)",
+        "Topmost = R"
+      ],
+      "passageLines": [
+        "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:",
+        "1. W is from Bhopal and lives on floor 1.",
+        "2. V (Kochi) lives on an odd floor immediately above U (Surat).",
+        "3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.",
+        "4. R (Pune) lives on the top floor, immediately above Q.",
+        "5. P (Noida) lives immediately above V.",
+        "6. S (Agra) lives immediately above W.",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q007",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Cities",
+      "questionEn": "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:\n1. W is from Bhopal and lives on floor 1.\n2. V (Kochi) lives on an odd floor immediately above U (Surat).\n3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.\n4. R (Pune) lives on the top floor, immediately above Q.\n5. P (Noida) lives immediately above V.\n6. S (Agra) lives immediately above W.\nWhich city is associated with U?",
+      "questionHi": "8 अधिकारी (P-W) मंजिल 1 से 8 तक रहते हैं, प्रत्येक अलग शहर से है:\n1. W भोपाल से है और मंजिल 1 पर रहता है।\n2. V (कोच्चि) विषम मंजिल पर U (सूरत) के ठीक ऊपर रहता है।\n3. Q (दिल्ली) और T (पटना) के बीच 3 मंजिल हैं, Q ऊपर है।\n4. R (पुणे) सबसे ऊपरी मंजिल पर Q के ठीक ऊपर रहता है।\n5. P (नोएडा), V के ठीक ऊपर रहता है।\n6. S (आगरा), W के ठीक ऊपर रहता है।\nU किस शहर से संबंधित है?",
+      "optionsEn": [
+        "Delhi",
+        "Surat",
+        "Pune",
+        "Noida"
+      ],
+      "optionsHi": [
+        "Delhi",
+        "Surat",
+        "Pune",
+        "Noida"
+      ],
+      "correctIndex": 1,
+      "trick": "Top (R-Q) aur Bottom (S-W) pehle bharo — beech me P-V-U-T seedha fit hoga.",
+      "solutionSteps": [
+        "Locate U at position 4",
+        "Pair U with city",
+        "Answer = Surat"
+      ],
+      "passageLines": [
+        "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:",
+        "1. W is from Bhopal and lives on floor 1.",
+        "2. V (Kochi) lives on an odd floor immediately above U (Surat).",
+        "3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.",
+        "4. R (Pune) lives on the top floor, immediately above Q.",
+        "5. P (Noida) lives immediately above V.",
+        "6. S (Agra) lives immediately above W.",
+        "Which city is associated with U?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q008",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Cities",
+      "questionEn": "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:\n1. W is from Bhopal and lives on floor 1.\n2. V (Kochi) lives on an odd floor immediately above U (Surat).\n3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.\n4. R (Pune) lives on the top floor, immediately above Q.\n5. P (Noida) lives immediately above V.\n6. S (Agra) lives immediately above W.\nHow many positions are between Q and S?",
+      "questionHi": "8 अधिकारी (P-W) मंजिल 1 से 8 तक रहते हैं, प्रत्येक अलग शहर से है:\n1. W भोपाल से है और मंजिल 1 पर रहता है।\n2. V (कोच्चि) विषम मंजिल पर U (सूरत) के ठीक ऊपर रहता है।\n3. Q (दिल्ली) और T (पटना) के बीच 3 मंजिल हैं, Q ऊपर है।\n4. R (पुणे) सबसे ऊपरी मंजिल पर Q के ठीक ऊपर रहता है।\n5. P (नोएडा), V के ठीक ऊपर रहता है।\n6. S (आगरा), W के ठीक ऊपर रहता है।\nQ और S के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "Q is at 7, S is at 2",
+        "Count between = abs(7-2)-1",
+        "Answer = 4"
+      ],
+      "passageLines": [
+        "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:",
+        "1. W is from Bhopal and lives on floor 1.",
+        "2. V (Kochi) lives on an odd floor immediately above U (Surat).",
+        "3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.",
+        "4. R (Pune) lives on the top floor, immediately above Q.",
+        "5. P (Noida) lives immediately above V.",
+        "6. S (Agra) lives immediately above W.",
+        "How many positions are between Q and S?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q009",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Cities",
+      "questionEn": "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:\n1. W is from Bhopal and lives on floor 1.\n2. V (Kochi) lives on an odd floor immediately above U (Surat).\n3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.\n4. R (Pune) lives on the top floor, immediately above Q.\n5. P (Noida) lives immediately above V.\n6. S (Agra) lives immediately above W.\nWho is immediately above V?",
+      "questionHi": "8 अधिकारी (P-W) मंजिल 1 से 8 तक रहते हैं, प्रत्येक अलग शहर से है:\n1. W भोपाल से है और मंजिल 1 पर रहता है।\n2. V (कोच्चि) विषम मंजिल पर U (सूरत) के ठीक ऊपर रहता है।\n3. Q (दिल्ली) और T (पटना) के बीच 3 मंजिल हैं, Q ऊपर है।\n4. R (पुणे) सबसे ऊपरी मंजिल पर Q के ठीक ऊपर रहता है।\n5. P (नोएडा), V के ठीक ऊपर रहता है।\n6. S (आगरा), W के ठीक ऊपर रहता है।\nV के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "Q",
+        "P",
+        "V",
+        "R"
+      ],
+      "optionsHi": [
+        "Q",
+        "P",
+        "V",
+        "R"
+      ],
+      "correctIndex": 1,
+      "trick": "Top (R-Q) aur Bottom (S-W) pehle bharo — beech me P-V-U-T seedha fit hoga.",
+      "solutionSteps": [
+        "V sits at 5",
+        "Position 6 holds P",
+        "Answer = P"
+      ],
+      "passageLines": [
+        "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:",
+        "1. W is from Bhopal and lives on floor 1.",
+        "2. V (Kochi) lives on an odd floor immediately above U (Surat).",
+        "3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.",
+        "4. R (Pune) lives on the top floor, immediately above Q.",
+        "5. P (Noida) lives immediately above V.",
+        "6. S (Agra) lives immediately above W.",
+        "Who is immediately above V?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q010",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Cities",
+      "questionEn": "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:\n1. W is from Bhopal and lives on floor 1.\n2. V (Kochi) lives on an odd floor immediately above U (Surat).\n3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.\n4. R (Pune) lives on the top floor, immediately above Q.\n5. P (Noida) lives immediately above V.\n6. S (Agra) lives immediately above W.\nWhich city is at the bottommost position?",
+      "questionHi": "8 अधिकारी (P-W) मंजिल 1 से 8 तक रहते हैं, प्रत्येक अलग शहर से है:\n1. W भोपाल से है और मंजिल 1 पर रहता है।\n2. V (कोच्चि) विषम मंजिल पर U (सूरत) के ठीक ऊपर रहता है।\n3. Q (दिल्ली) और T (पटना) के बीच 3 मंजिल हैं, Q ऊपर है।\n4. R (पुणे) सबसे ऊपरी मंजिल पर Q के ठीक ऊपर रहता है।\n5. P (नोएडा), V के ठीक ऊपर रहता है।\n6. S (आगरा), W के ठीक ऊपर रहता है।\nसबसे निचले स्थान पर कौन-सा शहर है?",
+      "optionsEn": [
+        "Delhi",
+        "Noida",
+        "Bhopal",
+        "Pune"
+      ],
+      "optionsHi": [
+        "Delhi",
+        "Noida",
+        "Bhopal",
+        "Pune"
+      ],
+      "correctIndex": 2,
+      "trick": "Top (R-Q) aur Bottom (S-W) pehle bharo — beech me P-V-U-T seedha fit hoga.",
+      "solutionSteps": [
+        "Final order (top-down): 8:R(Pune) > 7:Q(Delhi) > 6:P(Noida) > 5:V(Kochi) > 4:U(Surat) > 3:T(Patna) > 2:S(Agra) > 1:W(Bhopal)",
+        "Bottom position 1 = W(Bhopal)",
+        "Answer = Bhopal"
+      ],
+      "passageLines": [
+        "8 officers (P-W) live on floors 1 (bottom) to 8 (top), each from a different city:",
+        "1. W is from Bhopal and lives on floor 1.",
+        "2. V (Kochi) lives on an odd floor immediately above U (Surat).",
+        "3. Three floors gap exists between Q (Delhi) and T (Patna), with Q above T.",
+        "4. R (Pune) lives on the top floor, immediately above Q.",
+        "5. P (Noida) lives immediately above V.",
+        "6. S (Agra) lives immediately above W.",
+        "Which city is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q011",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Colors",
+      "questionEn": "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:\n1. K (Gold) lives on the exact middle floor (4).\n2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.\n3. L (Pink) lives immediately above K.\n4. J (Teal) lives immediately below K and two floors above H (Lime).\n5. I (Grey) lives on the remaining even floor.\nWho is at the topmost position?",
+      "questionHi": "7 बैंकर (H-N) मंजिल 1 से 7 तक रहते हैं, प्रत्येक को अलग रंग पसंद है:\n1. K (गोल्ड) ठीक मध्य मंजिल (4) पर रहता है।\n2. N (लाल) मंजिल 7 पर है और M (नीला) N के ठीक नीचे है।\n3. L (गुलाबी), K के ठीक ऊपर रहता है।\n4. J (टील), K के ठीक नीचे और H (लाइम) से 2 मंजिल ऊपर है।\n5. I (ग्रे) शेष सम मंजिल पर रहता है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "M",
+        "L",
+        "N",
+        "K"
+      ],
+      "optionsHi": [
+        "M",
+        "L",
+        "N",
+        "K"
+      ],
+      "correctIndex": 2,
+      "trick": "Middle floor (4) anchor banao; L upar, J neeche, turant stack complete.",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 7:N(Red) > 6:M(Blue) > 5:L(Pink) > 4:K(Gold) > 3:J(Teal) > 2:I(Grey) > 1:H(Lime)",
+        "Topmost = N"
+      ],
+      "passageLines": [
+        "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:",
+        "1. K (Gold) lives on the exact middle floor (4).",
+        "2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.",
+        "3. L (Pink) lives immediately above K.",
+        "4. J (Teal) lives immediately below K and two floors above H (Lime).",
+        "5. I (Grey) lives on the remaining even floor.",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q012",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Colors",
+      "questionEn": "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:\n1. K (Gold) lives on the exact middle floor (4).\n2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.\n3. L (Pink) lives immediately above K.\n4. J (Teal) lives immediately below K and two floors above H (Lime).\n5. I (Grey) lives on the remaining even floor.\nWhich color is associated with K?",
+      "questionHi": "7 बैंकर (H-N) मंजिल 1 से 7 तक रहते हैं, प्रत्येक को अलग रंग पसंद है:\n1. K (गोल्ड) ठीक मध्य मंजिल (4) पर रहता है।\n2. N (लाल) मंजिल 7 पर है और M (नीला) N के ठीक नीचे है।\n3. L (गुलाबी), K के ठीक ऊपर रहता है।\n4. J (टील), K के ठीक नीचे और H (लाइम) से 2 मंजिल ऊपर है।\n5. I (ग्रे) शेष सम मंजिल पर रहता है।\nK किस रंग से संबंधित है?",
+      "optionsEn": [
+        "Red",
+        "Blue",
+        "Pink",
+        "Gold"
+      ],
+      "optionsHi": [
+        "Red",
+        "Blue",
+        "Pink",
+        "Gold"
+      ],
+      "correctIndex": 3,
+      "trick": "Middle floor (4) anchor banao; L upar, J neeche, turant stack complete.",
+      "solutionSteps": [
+        "Locate K at position 4",
+        "Pair K with color",
+        "Answer = Gold"
+      ],
+      "passageLines": [
+        "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:",
+        "1. K (Gold) lives on the exact middle floor (4).",
+        "2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.",
+        "3. L (Pink) lives immediately above K.",
+        "4. J (Teal) lives immediately below K and two floors above H (Lime).",
+        "5. I (Grey) lives on the remaining even floor.",
+        "Which color is associated with K?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q013",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Colors",
+      "questionEn": "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:\n1. K (Gold) lives on the exact middle floor (4).\n2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.\n3. L (Pink) lives immediately above K.\n4. J (Teal) lives immediately below K and two floors above H (Lime).\n5. I (Grey) lives on the remaining even floor.\nHow many positions are between M and I?",
+      "questionHi": "7 बैंकर (H-N) मंजिल 1 से 7 तक रहते हैं, प्रत्येक को अलग रंग पसंद है:\n1. K (गोल्ड) ठीक मध्य मंजिल (4) पर रहता है।\n2. N (लाल) मंजिल 7 पर है और M (नीला) N के ठीक नीचे है।\n3. L (गुलाबी), K के ठीक ऊपर रहता है।\n4. J (टील), K के ठीक नीचे और H (लाइम) से 2 मंजिल ऊपर है।\n5. I (ग्रे) शेष सम मंजिल पर रहता है।\nM और I के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "M is at 6, I is at 2",
+        "Count between = abs(6-2)-1",
+        "Answer = 3"
+      ],
+      "passageLines": [
+        "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:",
+        "1. K (Gold) lives on the exact middle floor (4).",
+        "2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.",
+        "3. L (Pink) lives immediately above K.",
+        "4. J (Teal) lives immediately below K and two floors above H (Lime).",
+        "5. I (Grey) lives on the remaining even floor.",
+        "How many positions are between M and I?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q014",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Colors",
+      "questionEn": "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:\n1. K (Gold) lives on the exact middle floor (4).\n2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.\n3. L (Pink) lives immediately above K.\n4. J (Teal) lives immediately below K and two floors above H (Lime).\n5. I (Grey) lives on the remaining even floor.\nWho is immediately above K?",
+      "questionHi": "7 बैंकर (H-N) मंजिल 1 से 7 तक रहते हैं, प्रत्येक को अलग रंग पसंद है:\n1. K (गोल्ड) ठीक मध्य मंजिल (4) पर रहता है।\n2. N (लाल) मंजिल 7 पर है और M (नीला) N के ठीक नीचे है।\n3. L (गुलाबी), K के ठीक ऊपर रहता है।\n4. J (टील), K के ठीक नीचे और H (लाइम) से 2 मंजिल ऊपर है।\n5. I (ग्रे) शेष सम मंजिल पर रहता है।\nK के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "L",
+        "K",
+        "N",
+        "M"
+      ],
+      "optionsHi": [
+        "L",
+        "K",
+        "N",
+        "M"
+      ],
+      "correctIndex": 0,
+      "trick": "Middle floor (4) anchor banao; L upar, J neeche, turant stack complete.",
+      "solutionSteps": [
+        "K sits at 4",
+        "Position 5 holds L",
+        "Answer = L"
+      ],
+      "passageLines": [
+        "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:",
+        "1. K (Gold) lives on the exact middle floor (4).",
+        "2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.",
+        "3. L (Pink) lives immediately above K.",
+        "4. J (Teal) lives immediately below K and two floors above H (Lime).",
+        "5. I (Grey) lives on the remaining even floor.",
+        "Who is immediately above K?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q015",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Colors",
+      "questionEn": "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:\n1. K (Gold) lives on the exact middle floor (4).\n2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.\n3. L (Pink) lives immediately above K.\n4. J (Teal) lives immediately below K and two floors above H (Lime).\n5. I (Grey) lives on the remaining even floor.\nWhich color is at the bottommost position?",
+      "questionHi": "7 बैंकर (H-N) मंजिल 1 से 7 तक रहते हैं, प्रत्येक को अलग रंग पसंद है:\n1. K (गोल्ड) ठीक मध्य मंजिल (4) पर रहता है।\n2. N (लाल) मंजिल 7 पर है और M (नीला) N के ठीक नीचे है।\n3. L (गुलाबी), K के ठीक ऊपर रहता है।\n4. J (टील), K के ठीक नीचे और H (लाइम) से 2 मंजिल ऊपर है।\n5. I (ग्रे) शेष सम मंजिल पर रहता है।\nसबसे निचले स्थान पर कौन-सा रंग है?",
+      "optionsEn": [
+        "Blue",
+        "Red",
+        "Pink",
+        "Lime"
+      ],
+      "optionsHi": [
+        "Blue",
+        "Red",
+        "Pink",
+        "Lime"
+      ],
+      "correctIndex": 3,
+      "trick": "Middle floor (4) anchor banao; L upar, J neeche, turant stack complete.",
+      "solutionSteps": [
+        "Final order (top-down): 7:N(Red) > 6:M(Blue) > 5:L(Pink) > 4:K(Gold) > 3:J(Teal) > 2:I(Grey) > 1:H(Lime)",
+        "Bottom position 1 = H(Lime)",
+        "Answer = Lime"
+      ],
+      "passageLines": [
+        "7 bankers (H-N) live on floors 1 (bottom) to 7 (top), each liking a different color:",
+        "1. K (Gold) lives on the exact middle floor (4).",
+        "2. N (Red) lives on floor 7 and M (Blue) lives immediately below N.",
+        "3. L (Pink) lives immediately above K.",
+        "4. J (Teal) lives immediately below K and two floors above H (Lime).",
+        "5. I (Grey) lives on the remaining even floor.",
+        "Which color is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q016",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Subjects",
+      "questionEn": "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:\n1. W (Civics) lives on floor 4.\n2. Z (Quant) lives on floor 7 and two floors above X (Hindi).\n3. Y (Logic) lives between Z and X.\n4. T (Law) lives on the ground floor.\n5. V (Maths) lives immediately above U (Stat).\nWho is at the topmost position?",
+      "questionHi": "7 उम्मीदवार (T-Z) मंजिल 1 से 7 तक रहते हैं, प्रत्येक का विषय अलग है:\n1. W (सिविक्स) मंजिल 4 पर रहता है।\n2. Z (क्वांट) मंजिल 7 पर और X (हिंदी) से 2 मंजिल ऊपर है।\n3. Y (लॉजिक), Z और X के बीच रहता है।\n4. T (लॉ) भूतल (मंजिल 1) पर रहता है।\n5. V (मैथ्स), U (स्टैट) के ठीक ऊपर रहता है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "X",
+        "Z",
+        "W",
+        "Y"
+      ],
+      "optionsHi": [
+        "X",
+        "Z",
+        "W",
+        "Y"
+      ],
+      "correctIndex": 1,
+      "trick": "Two floors above ka matlab beech me 1 floor ka gap hota hai (7-5).",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 7:Z(Quant) > 6:Y(Logic) > 5:X(Hindi) > 4:W(Civics) > 3:V(Maths) > 2:U(Stat) > 1:T(Law)",
+        "Topmost = Z"
+      ],
+      "passageLines": [
+        "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:",
+        "1. W (Civics) lives on floor 4.",
+        "2. Z (Quant) lives on floor 7 and two floors above X (Hindi).",
+        "3. Y (Logic) lives between Z and X.",
+        "4. T (Law) lives on the ground floor.",
+        "5. V (Maths) lives immediately above U (Stat).",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q017",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Subjects",
+      "questionEn": "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:\n1. W (Civics) lives on floor 4.\n2. Z (Quant) lives on floor 7 and two floors above X (Hindi).\n3. Y (Logic) lives between Z and X.\n4. T (Law) lives on the ground floor.\n5. V (Maths) lives immediately above U (Stat).\nWhich subject is associated with W?",
+      "questionHi": "7 उम्मीदवार (T-Z) मंजिल 1 से 7 तक रहते हैं, प्रत्येक का विषय अलग है:\n1. W (सिविक्स) मंजिल 4 पर रहता है।\n2. Z (क्वांट) मंजिल 7 पर और X (हिंदी) से 2 मंजिल ऊपर है।\n3. Y (लॉजिक), Z और X के बीच रहता है।\n4. T (लॉ) भूतल (मंजिल 1) पर रहता है।\n5. V (मैथ्स), U (स्टैट) के ठीक ऊपर रहता है।\nW किस विषय से संबंधित है?",
+      "optionsEn": [
+        "Logic",
+        "Civics",
+        "Quant",
+        "Hindi"
+      ],
+      "optionsHi": [
+        "Logic",
+        "Civics",
+        "Quant",
+        "Hindi"
+      ],
+      "correctIndex": 1,
+      "trick": "Two floors above ka matlab beech me 1 floor ka gap hota hai (7-5).",
+      "solutionSteps": [
+        "Locate W at position 4",
+        "Pair W with subject",
+        "Answer = Civics"
+      ],
+      "passageLines": [
+        "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:",
+        "1. W (Civics) lives on floor 4.",
+        "2. Z (Quant) lives on floor 7 and two floors above X (Hindi).",
+        "3. Y (Logic) lives between Z and X.",
+        "4. T (Law) lives on the ground floor.",
+        "5. V (Maths) lives immediately above U (Stat).",
+        "Which subject is associated with W?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q018",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Subjects",
+      "questionEn": "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:\n1. W (Civics) lives on floor 4.\n2. Z (Quant) lives on floor 7 and two floors above X (Hindi).\n3. Y (Logic) lives between Z and X.\n4. T (Law) lives on the ground floor.\n5. V (Maths) lives immediately above U (Stat).\nHow many positions are between Y and U?",
+      "questionHi": "7 उम्मीदवार (T-Z) मंजिल 1 से 7 तक रहते हैं, प्रत्येक का विषय अलग है:\n1. W (सिविक्स) मंजिल 4 पर रहता है।\n2. Z (क्वांट) मंजिल 7 पर और X (हिंदी) से 2 मंजिल ऊपर है।\n3. Y (लॉजिक), Z और X के बीच रहता है।\n4. T (लॉ) भूतल (मंजिल 1) पर रहता है।\n5. V (मैथ्स), U (स्टैट) के ठीक ऊपर रहता है।\nY और U के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "optionsHi": [
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctIndex": 3,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "Y is at 6, U is at 2",
+        "Count between = abs(6-2)-1",
+        "Answer = 3"
+      ],
+      "passageLines": [
+        "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:",
+        "1. W (Civics) lives on floor 4.",
+        "2. Z (Quant) lives on floor 7 and two floors above X (Hindi).",
+        "3. Y (Logic) lives between Z and X.",
+        "4. T (Law) lives on the ground floor.",
+        "5. V (Maths) lives immediately above U (Stat).",
+        "How many positions are between Y and U?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q019",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Subjects",
+      "questionEn": "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:\n1. W (Civics) lives on floor 4.\n2. Z (Quant) lives on floor 7 and two floors above X (Hindi).\n3. Y (Logic) lives between Z and X.\n4. T (Law) lives on the ground floor.\n5. V (Maths) lives immediately above U (Stat).\nWho is immediately above W?",
+      "questionHi": "7 उम्मीदवार (T-Z) मंजिल 1 से 7 तक रहते हैं, प्रत्येक का विषय अलग है:\n1. W (सिविक्स) मंजिल 4 पर रहता है।\n2. Z (क्वांट) मंजिल 7 पर और X (हिंदी) से 2 मंजिल ऊपर है।\n3. Y (लॉजिक), Z और X के बीच रहता है।\n4. T (लॉ) भूतल (मंजिल 1) पर रहता है।\n5. V (मैथ्स), U (स्टैट) के ठीक ऊपर रहता है।\nW के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "W",
+        "Y",
+        "Z",
+        "X"
+      ],
+      "optionsHi": [
+        "W",
+        "Y",
+        "Z",
+        "X"
+      ],
+      "correctIndex": 3,
+      "trick": "Two floors above ka matlab beech me 1 floor ka gap hota hai (7-5).",
+      "solutionSteps": [
+        "W sits at 4",
+        "Position 5 holds X",
+        "Answer = X"
+      ],
+      "passageLines": [
+        "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:",
+        "1. W (Civics) lives on floor 4.",
+        "2. Z (Quant) lives on floor 7 and two floors above X (Hindi).",
+        "3. Y (Logic) lives between Z and X.",
+        "4. T (Law) lives on the ground floor.",
+        "5. V (Maths) lives immediately above U (Stat).",
+        "Who is immediately above W?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q020",
+      "ruleId": 0,
+      "topic": "Floor Puzzle - Subjects",
+      "questionEn": "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:\n1. W (Civics) lives on floor 4.\n2. Z (Quant) lives on floor 7 and two floors above X (Hindi).\n3. Y (Logic) lives between Z and X.\n4. T (Law) lives on the ground floor.\n5. V (Maths) lives immediately above U (Stat).\nWhich subject is at the bottommost position?",
+      "questionHi": "7 उम्मीदवार (T-Z) मंजिल 1 से 7 तक रहते हैं, प्रत्येक का विषय अलग है:\n1. W (सिविक्स) मंजिल 4 पर रहता है।\n2. Z (क्वांट) मंजिल 7 पर और X (हिंदी) से 2 मंजिल ऊपर है।\n3. Y (लॉजिक), Z और X के बीच रहता है।\n4. T (लॉ) भूतल (मंजिल 1) पर रहता है।\n5. V (मैथ्स), U (स्टैट) के ठीक ऊपर रहता है।\nसबसे निचले स्थान पर कौन-सा विषय है?",
+      "optionsEn": [
+        "Law",
+        "Logic",
+        "Quant",
+        "Hindi"
+      ],
+      "optionsHi": [
+        "Law",
+        "Logic",
+        "Quant",
+        "Hindi"
+      ],
+      "correctIndex": 0,
+      "trick": "Two floors above ka matlab beech me 1 floor ka gap hota hai (7-5).",
+      "solutionSteps": [
+        "Final order (top-down): 7:Z(Quant) > 6:Y(Logic) > 5:X(Hindi) > 4:W(Civics) > 3:V(Maths) > 2:U(Stat) > 1:T(Law)",
+        "Bottom position 1 = T(Law)",
+        "Answer = Law"
+      ],
+      "passageLines": [
+        "7 candidates (T-Z) live on floors 1 (bottom) to 7 (top), each majoring in a different subject:",
+        "1. W (Civics) lives on floor 4.",
+        "2. Z (Quant) lives on floor 7 and two floors above X (Hindi).",
+        "3. Y (Logic) lives between Z and X.",
+        "4. T (Law) lives on the ground floor.",
+        "5. V (Maths) lives immediately above U (Stat).",
+        "Which subject is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q021",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Items",
+      "questionEn": "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:\n1. Box-D (File) is at the exact middle position.\n2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.\n3. Box-E (Cup) is immediately above Box-D.\n4. Box-C (Lamp) is immediately below Box-D.\n5. Box-B (Tray) is immediately above Box-A (Coin).\nWho is at the topmost position?",
+      "questionHi": "7 डिब्बे (Box-A से Box-G) 1 (निचला) से 7 (ऊपरी) तक रखे हैं, प्रत्येक में एक वस्तु है:\n1. Box-D (फ़ाइल) ठीक मध्य स्थान पर है।\n2. Box-G (पेन) सबसे ऊपर है और Box-F (बुक) इसके ठीक नीचे है।\n3. Box-E (कप), Box-D के ठीक ऊपर है।\n4. Box-C (लैम्प), Box-D के ठीक नीचे है।\n5. Box-B (ट्रे), Box-A (सिक्का) के ठीक ऊपर है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "Box-G",
+        "Box-D",
+        "Box-F",
+        "Box-E"
+      ],
+      "optionsHi": [
+        "Box-G",
+        "Box-D",
+        "Box-F",
+        "Box-E"
+      ],
+      "correctIndex": 0,
+      "trick": "Middle box ko anchor karke upar-neeche relative clues fit karo.",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 7:Box-G(Pen) > 6:Box-F(Book) > 5:Box-E(Cup) > 4:Box-D(File) > 3:Box-C(Lamp) > 2:Box-B(Tray) > 1:Box-A(Coin)",
+        "Topmost = Box-G"
+      ],
+      "passageLines": [
+        "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:",
+        "1. Box-D (File) is at the exact middle position.",
+        "2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.",
+        "3. Box-E (Cup) is immediately above Box-D.",
+        "4. Box-C (Lamp) is immediately below Box-D.",
+        "5. Box-B (Tray) is immediately above Box-A (Coin).",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q022",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Items",
+      "questionEn": "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:\n1. Box-D (File) is at the exact middle position.\n2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.\n3. Box-E (Cup) is immediately above Box-D.\n4. Box-C (Lamp) is immediately below Box-D.\n5. Box-B (Tray) is immediately above Box-A (Coin).\nWhich item is associated with Box-D?",
+      "questionHi": "7 डिब्बे (Box-A से Box-G) 1 (निचला) से 7 (ऊपरी) तक रखे हैं, प्रत्येक में एक वस्तु है:\n1. Box-D (फ़ाइल) ठीक मध्य स्थान पर है।\n2. Box-G (पेन) सबसे ऊपर है और Box-F (बुक) इसके ठीक नीचे है।\n3. Box-E (कप), Box-D के ठीक ऊपर है।\n4. Box-C (लैम्प), Box-D के ठीक नीचे है।\n5. Box-B (ट्रे), Box-A (सिक्का) के ठीक ऊपर है।\nBox-D किस वस्तु से संबंधित है?",
+      "optionsEn": [
+        "Book",
+        "Cup",
+        "File",
+        "Pen"
+      ],
+      "optionsHi": [
+        "Book",
+        "Cup",
+        "File",
+        "Pen"
+      ],
+      "correctIndex": 2,
+      "trick": "Middle box ko anchor karke upar-neeche relative clues fit karo.",
+      "solutionSteps": [
+        "Locate Box-D at position 4",
+        "Pair Box-D with item",
+        "Answer = File"
+      ],
+      "passageLines": [
+        "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:",
+        "1. Box-D (File) is at the exact middle position.",
+        "2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.",
+        "3. Box-E (Cup) is immediately above Box-D.",
+        "4. Box-C (Lamp) is immediately below Box-D.",
+        "5. Box-B (Tray) is immediately above Box-A (Coin).",
+        "Which item is associated with Box-D?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q023",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Items",
+      "questionEn": "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:\n1. Box-D (File) is at the exact middle position.\n2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.\n3. Box-E (Cup) is immediately above Box-D.\n4. Box-C (Lamp) is immediately below Box-D.\n5. Box-B (Tray) is immediately above Box-A (Coin).\nHow many positions are between Box-F and Box-B?",
+      "questionHi": "7 डिब्बे (Box-A से Box-G) 1 (निचला) से 7 (ऊपरी) तक रखे हैं, प्रत्येक में एक वस्तु है:\n1. Box-D (फ़ाइल) ठीक मध्य स्थान पर है।\n2. Box-G (पेन) सबसे ऊपर है और Box-F (बुक) इसके ठीक नीचे है।\n3. Box-E (कप), Box-D के ठीक ऊपर है।\n4. Box-C (लैम्प), Box-D के ठीक नीचे है।\n5. Box-B (ट्रे), Box-A (सिक्का) के ठीक ऊपर है।\nBox-F और Box-B के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "optionsHi": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctIndex": 3,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "Box-F is at 6, Box-B is at 2",
+        "Count between = abs(6-2)-1",
+        "Answer = 3"
+      ],
+      "passageLines": [
+        "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:",
+        "1. Box-D (File) is at the exact middle position.",
+        "2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.",
+        "3. Box-E (Cup) is immediately above Box-D.",
+        "4. Box-C (Lamp) is immediately below Box-D.",
+        "5. Box-B (Tray) is immediately above Box-A (Coin).",
+        "How many positions are between Box-F and Box-B?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q024",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Items",
+      "questionEn": "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:\n1. Box-D (File) is at the exact middle position.\n2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.\n3. Box-E (Cup) is immediately above Box-D.\n4. Box-C (Lamp) is immediately below Box-D.\n5. Box-B (Tray) is immediately above Box-A (Coin).\nWho is immediately above Box-D?",
+      "questionHi": "7 डिब्बे (Box-A से Box-G) 1 (निचला) से 7 (ऊपरी) तक रखे हैं, प्रत्येक में एक वस्तु है:\n1. Box-D (फ़ाइल) ठीक मध्य स्थान पर है।\n2. Box-G (पेन) सबसे ऊपर है और Box-F (बुक) इसके ठीक नीचे है।\n3. Box-E (कप), Box-D के ठीक ऊपर है।\n4. Box-C (लैम्प), Box-D के ठीक नीचे है।\n5. Box-B (ट्रे), Box-A (सिक्का) के ठीक ऊपर है।\nBox-D के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "Box-F",
+        "Box-D",
+        "Box-E",
+        "Box-G"
+      ],
+      "optionsHi": [
+        "Box-F",
+        "Box-D",
+        "Box-E",
+        "Box-G"
+      ],
+      "correctIndex": 2,
+      "trick": "Middle box ko anchor karke upar-neeche relative clues fit karo.",
+      "solutionSteps": [
+        "Box-D sits at 4",
+        "Position 5 holds Box-E",
+        "Answer = Box-E"
+      ],
+      "passageLines": [
+        "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:",
+        "1. Box-D (File) is at the exact middle position.",
+        "2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.",
+        "3. Box-E (Cup) is immediately above Box-D.",
+        "4. Box-C (Lamp) is immediately below Box-D.",
+        "5. Box-B (Tray) is immediately above Box-A (Coin).",
+        "Who is immediately above Box-D?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q025",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Items",
+      "questionEn": "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:\n1. Box-D (File) is at the exact middle position.\n2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.\n3. Box-E (Cup) is immediately above Box-D.\n4. Box-C (Lamp) is immediately below Box-D.\n5. Box-B (Tray) is immediately above Box-A (Coin).\nWhich item is at the bottommost position?",
+      "questionHi": "7 डिब्बे (Box-A से Box-G) 1 (निचला) से 7 (ऊपरी) तक रखे हैं, प्रत्येक में एक वस्तु है:\n1. Box-D (फ़ाइल) ठीक मध्य स्थान पर है।\n2. Box-G (पेन) सबसे ऊपर है और Box-F (बुक) इसके ठीक नीचे है।\n3. Box-E (कप), Box-D के ठीक ऊपर है।\n4. Box-C (लैम्प), Box-D के ठीक नीचे है।\n5. Box-B (ट्रे), Box-A (सिक्का) के ठीक ऊपर है।\nसबसे निचले स्थान पर कौन-सा वस्तु है?",
+      "optionsEn": [
+        "Pen",
+        "Cup",
+        "Coin",
+        "Book"
+      ],
+      "optionsHi": [
+        "Pen",
+        "Cup",
+        "Coin",
+        "Book"
+      ],
+      "correctIndex": 2,
+      "trick": "Middle box ko anchor karke upar-neeche relative clues fit karo.",
+      "solutionSteps": [
+        "Final order (top-down): 7:Box-G(Pen) > 6:Box-F(Book) > 5:Box-E(Cup) > 4:Box-D(File) > 3:Box-C(Lamp) > 2:Box-B(Tray) > 1:Box-A(Coin)",
+        "Bottom position 1 = Box-A(Coin)",
+        "Answer = Coin"
+      ],
+      "passageLines": [
+        "7 boxes (Box-A to Box-G) are stacked 1 (bottom) to 7 (top), each containing one item:",
+        "1. Box-D (File) is at the exact middle position.",
+        "2. Box-G (Pen) is at the top and Box-F (Book) is immediately below it.",
+        "3. Box-E (Cup) is immediately above Box-D.",
+        "4. Box-C (Lamp) is immediately below Box-D.",
+        "5. Box-B (Tray) is immediately above Box-A (Coin).",
+        "Which item is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q026",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fruits",
+      "questionEn": "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):\n1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.\n2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.\n3. B7 is immediately below B8.\n4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.\n5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).\nWho is at the topmost position?",
+      "questionHi": "8 फलों के डिब्बे (B1-B8) 1 (निचला) से 8 (ऊपरी) तक रखे हैं:\n1. B8 (सेब) सबसे ऊपर और B1 (आलूबुखारा) सबसे नीचे है।\n2. B7 (आम) और B4 (कीवी) के बीच ठीक 2 डिब्बे हैं, B7 ऊपर है।\n3. B7, B8 के ठीक नीचे है।\n4. B6 (अमरूद) और B5 (अंगूर) सटे हुए हैं, B6 ऊपर है।\n5. B3 (आड़ू), B4 के ठीक नीचे और B2 (बेरी) के ठीक ऊपर है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "B8",
+        "B5",
+        "B6",
+        "B7"
+      ],
+      "optionsHi": [
+        "B8",
+        "B5",
+        "B6",
+        "B7"
+      ],
+      "correctIndex": 0,
+      "trick": "Top-2 (B8-B7) se gap-2 lagao => B4=4 fix, baaki domino jaisa girta hai.",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 8:B8(Apple) > 7:B7(Mango) > 6:B6(Guava) > 5:B5(Grape) > 4:B4(Kiwi) > 3:B3(Peach) > 2:B2(Berry) > 1:B1(Plum)",
+        "Topmost = B8"
+      ],
+      "passageLines": [
+        "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):",
+        "1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.",
+        "2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.",
+        "3. B7 is immediately below B8.",
+        "4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.",
+        "5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q027",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fruits",
+      "questionEn": "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):\n1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.\n2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.\n3. B7 is immediately below B8.\n4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.\n5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).\nWhich fruit is associated with B4?",
+      "questionHi": "8 फलों के डिब्बे (B1-B8) 1 (निचला) से 8 (ऊपरी) तक रखे हैं:\n1. B8 (सेब) सबसे ऊपर और B1 (आलूबुखारा) सबसे नीचे है।\n2. B7 (आम) और B4 (कीवी) के बीच ठीक 2 डिब्बे हैं, B7 ऊपर है।\n3. B7, B8 के ठीक नीचे है।\n4. B6 (अमरूद) और B5 (अंगूर) सटे हुए हैं, B6 ऊपर है।\n5. B3 (आड़ू), B4 के ठीक नीचे और B2 (बेरी) के ठीक ऊपर है।\nB4 किस फल से संबंधित है?",
+      "optionsEn": [
+        "Apple",
+        "Mango",
+        "Guava",
+        "Kiwi"
+      ],
+      "optionsHi": [
+        "Apple",
+        "Mango",
+        "Guava",
+        "Kiwi"
+      ],
+      "correctIndex": 3,
+      "trick": "Top-2 (B8-B7) se gap-2 lagao => B4=4 fix, baaki domino jaisa girta hai.",
+      "solutionSteps": [
+        "Locate B4 at position 4",
+        "Pair B4 with fruit",
+        "Answer = Kiwi"
+      ],
+      "passageLines": [
+        "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):",
+        "1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.",
+        "2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.",
+        "3. B7 is immediately below B8.",
+        "4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.",
+        "5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).",
+        "Which fruit is associated with B4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q028",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fruits",
+      "questionEn": "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):\n1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.\n2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.\n3. B7 is immediately below B8.\n4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.\n5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).\nHow many positions are between B7 and B2?",
+      "questionHi": "8 फलों के डिब्बे (B1-B8) 1 (निचला) से 8 (ऊपरी) तक रखे हैं:\n1. B8 (सेब) सबसे ऊपर और B1 (आलूबुखारा) सबसे नीचे है।\n2. B7 (आम) और B4 (कीवी) के बीच ठीक 2 डिब्बे हैं, B7 ऊपर है।\n3. B7, B8 के ठीक नीचे है।\n4. B6 (अमरूद) और B5 (अंगूर) सटे हुए हैं, B6 ऊपर है।\n5. B3 (आड़ू), B4 के ठीक नीचे और B2 (बेरी) के ठीक ऊपर है।\nB7 और B2 के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "optionsHi": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "B7 is at 7, B2 is at 2",
+        "Count between = abs(7-2)-1",
+        "Answer = 4"
+      ],
+      "passageLines": [
+        "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):",
+        "1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.",
+        "2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.",
+        "3. B7 is immediately below B8.",
+        "4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.",
+        "5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).",
+        "How many positions are between B7 and B2?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q029",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fruits",
+      "questionEn": "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):\n1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.\n2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.\n3. B7 is immediately below B8.\n4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.\n5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).\nWho is immediately above B5?",
+      "questionHi": "8 फलों के डिब्बे (B1-B8) 1 (निचला) से 8 (ऊपरी) तक रखे हैं:\n1. B8 (सेब) सबसे ऊपर और B1 (आलूबुखारा) सबसे नीचे है।\n2. B7 (आम) और B4 (कीवी) के बीच ठीक 2 डिब्बे हैं, B7 ऊपर है।\n3. B7, B8 के ठीक नीचे है।\n4. B6 (अमरूद) और B5 (अंगूर) सटे हुए हैं, B6 ऊपर है।\n5. B3 (आड़ू), B4 के ठीक नीचे और B2 (बेरी) के ठीक ऊपर है।\nB5 के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "B5",
+        "B8",
+        "B7",
+        "B6"
+      ],
+      "optionsHi": [
+        "B5",
+        "B8",
+        "B7",
+        "B6"
+      ],
+      "correctIndex": 3,
+      "trick": "Top-2 (B8-B7) se gap-2 lagao => B4=4 fix, baaki domino jaisa girta hai.",
+      "solutionSteps": [
+        "B5 sits at 5",
+        "Position 6 holds B6",
+        "Answer = B6"
+      ],
+      "passageLines": [
+        "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):",
+        "1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.",
+        "2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.",
+        "3. B7 is immediately below B8.",
+        "4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.",
+        "5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).",
+        "Who is immediately above B5?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q030",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fruits",
+      "questionEn": "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):\n1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.\n2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.\n3. B7 is immediately below B8.\n4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.\n5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).\nWhich fruit is at the bottommost position?",
+      "questionHi": "8 फलों के डिब्बे (B1-B8) 1 (निचला) से 8 (ऊपरी) तक रखे हैं:\n1. B8 (सेब) सबसे ऊपर और B1 (आलूबुखारा) सबसे नीचे है।\n2. B7 (आम) और B4 (कीवी) के बीच ठीक 2 डिब्बे हैं, B7 ऊपर है।\n3. B7, B8 के ठीक नीचे है।\n4. B6 (अमरूद) और B5 (अंगूर) सटे हुए हैं, B6 ऊपर है।\n5. B3 (आड़ू), B4 के ठीक नीचे और B2 (बेरी) के ठीक ऊपर है।\nसबसे निचले स्थान पर कौन-सा फल है?",
+      "optionsEn": [
+        "Mango",
+        "Plum",
+        "Guava",
+        "Apple"
+      ],
+      "optionsHi": [
+        "Mango",
+        "Plum",
+        "Guava",
+        "Apple"
+      ],
+      "correctIndex": 1,
+      "trick": "Top-2 (B8-B7) se gap-2 lagao => B4=4 fix, baaki domino jaisa girta hai.",
+      "solutionSteps": [
+        "Final order (top-down): 8:B8(Apple) > 7:B7(Mango) > 6:B6(Guava) > 5:B5(Grape) > 4:B4(Kiwi) > 3:B3(Peach) > 2:B2(Berry) > 1:B1(Plum)",
+        "Bottom position 1 = B1(Plum)",
+        "Answer = Plum"
+      ],
+      "passageLines": [
+        "8 fruit boxes (B1-B8) are stacked 1 (bottom) to 8 (top):",
+        "1. B8 (Apple) is at the topmost position and B1 (Plum) is at the bottom.",
+        "2. Exactly 2 boxes are between B7 (Mango) and B4 (Kiwi), with B7 above B4.",
+        "3. B7 is immediately below B8.",
+        "4. B6 (Guava) and B5 (Grape) are adjacent, with B6 above B5.",
+        "5. B3 (Peach) is immediately below B4 and immediately above B2 (Berry).",
+        "Which fruit is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q031",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fabrics",
+      "questionEn": "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):\n1. P4 (Linen) is at position 4.\n2. P7 (Silk) is at the top, immediately above P6 (Wool).\n3. P5 (Jute) is between P6 and P4.\n4. P1 (Nylon) is at the bottom.\n5. P3 (Denim) is immediately above P2 (Satin).\nWho is at the topmost position?",
+      "questionHi": "7 कपड़े के पार्सल (P1-P7) 1 (निचला) से 7 (ऊपरी) तक रखे हैं:\n1. P4 (लिनन) स्थान 4 पर है।\n2. P7 (सिल्क) सबसे ऊपर, P6 (वूल) के ठीक ऊपर है।\n3. P5 (जूट), P6 और P4 के बीच है।\n4. P1 (नायलॉन) सबसे नीचे है।\n5. P3 (डेनिम), P2 (साटन) के ठीक ऊपर है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "P7",
+        "P4",
+        "P6",
+        "P5"
+      ],
+      "optionsHi": [
+        "P7",
+        "P4",
+        "P6",
+        "P5"
+      ],
+      "correctIndex": 0,
+      "trick": "Top/Middle/Bottom fixed hain, sirf 2 slots fill karne hain.",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 7:P7(Silk) > 6:P6(Wool) > 5:P5(Jute) > 4:P4(Linen) > 3:P3(Denim) > 2:P2(Satin) > 1:P1(Nylon)",
+        "Topmost = P7"
+      ],
+      "passageLines": [
+        "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):",
+        "1. P4 (Linen) is at position 4.",
+        "2. P7 (Silk) is at the top, immediately above P6 (Wool).",
+        "3. P5 (Jute) is between P6 and P4.",
+        "4. P1 (Nylon) is at the bottom.",
+        "5. P3 (Denim) is immediately above P2 (Satin).",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q032",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fabrics",
+      "questionEn": "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):\n1. P4 (Linen) is at position 4.\n2. P7 (Silk) is at the top, immediately above P6 (Wool).\n3. P5 (Jute) is between P6 and P4.\n4. P1 (Nylon) is at the bottom.\n5. P3 (Denim) is immediately above P2 (Satin).\nWhich fabric is associated with P4?",
+      "questionHi": "7 कपड़े के पार्सल (P1-P7) 1 (निचला) से 7 (ऊपरी) तक रखे हैं:\n1. P4 (लिनन) स्थान 4 पर है।\n2. P7 (सिल्क) सबसे ऊपर, P6 (वूल) के ठीक ऊपर है।\n3. P5 (जूट), P6 और P4 के बीच है।\n4. P1 (नायलॉन) सबसे नीचे है।\n5. P3 (डेनिम), P2 (साटन) के ठीक ऊपर है।\nP4 किस कपड़ा से संबंधित है?",
+      "optionsEn": [
+        "Linen",
+        "Silk",
+        "Wool",
+        "Jute"
+      ],
+      "optionsHi": [
+        "Linen",
+        "Silk",
+        "Wool",
+        "Jute"
+      ],
+      "correctIndex": 0,
+      "trick": "Top/Middle/Bottom fixed hain, sirf 2 slots fill karne hain.",
+      "solutionSteps": [
+        "Locate P4 at position 4",
+        "Pair P4 with fabric",
+        "Answer = Linen"
+      ],
+      "passageLines": [
+        "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):",
+        "1. P4 (Linen) is at position 4.",
+        "2. P7 (Silk) is at the top, immediately above P6 (Wool).",
+        "3. P5 (Jute) is between P6 and P4.",
+        "4. P1 (Nylon) is at the bottom.",
+        "5. P3 (Denim) is immediately above P2 (Satin).",
+        "Which fabric is associated with P4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q033",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fabrics",
+      "questionEn": "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):\n1. P4 (Linen) is at position 4.\n2. P7 (Silk) is at the top, immediately above P6 (Wool).\n3. P5 (Jute) is between P6 and P4.\n4. P1 (Nylon) is at the bottom.\n5. P3 (Denim) is immediately above P2 (Satin).\nHow many positions are between P6 and P2?",
+      "questionHi": "7 कपड़े के पार्सल (P1-P7) 1 (निचला) से 7 (ऊपरी) तक रखे हैं:\n1. P4 (लिनन) स्थान 4 पर है।\n2. P7 (सिल्क) सबसे ऊपर, P6 (वूल) के ठीक ऊपर है।\n3. P5 (जूट), P6 और P4 के बीच है।\n4. P1 (नायलॉन) सबसे नीचे है।\n5. P3 (डेनिम), P2 (साटन) के ठीक ऊपर है।\nP6 और P2 के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "optionsHi": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "correctIndex": 0,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "P6 is at 6, P2 is at 2",
+        "Count between = abs(6-2)-1",
+        "Answer = 3"
+      ],
+      "passageLines": [
+        "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):",
+        "1. P4 (Linen) is at position 4.",
+        "2. P7 (Silk) is at the top, immediately above P6 (Wool).",
+        "3. P5 (Jute) is between P6 and P4.",
+        "4. P1 (Nylon) is at the bottom.",
+        "5. P3 (Denim) is immediately above P2 (Satin).",
+        "How many positions are between P6 and P2?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q034",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fabrics",
+      "questionEn": "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):\n1. P4 (Linen) is at position 4.\n2. P7 (Silk) is at the top, immediately above P6 (Wool).\n3. P5 (Jute) is between P6 and P4.\n4. P1 (Nylon) is at the bottom.\n5. P3 (Denim) is immediately above P2 (Satin).\nWho is immediately above P4?",
+      "questionHi": "7 कपड़े के पार्सल (P1-P7) 1 (निचला) से 7 (ऊपरी) तक रखे हैं:\n1. P4 (लिनन) स्थान 4 पर है।\n2. P7 (सिल्क) सबसे ऊपर, P6 (वूल) के ठीक ऊपर है।\n3. P5 (जूट), P6 और P4 के बीच है।\n4. P1 (नायलॉन) सबसे नीचे है।\n5. P3 (डेनिम), P2 (साटन) के ठीक ऊपर है।\nP4 के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "P6",
+        "P4",
+        "P5",
+        "P7"
+      ],
+      "optionsHi": [
+        "P6",
+        "P4",
+        "P5",
+        "P7"
+      ],
+      "correctIndex": 2,
+      "trick": "Top/Middle/Bottom fixed hain, sirf 2 slots fill karne hain.",
+      "solutionSteps": [
+        "P4 sits at 4",
+        "Position 5 holds P5",
+        "Answer = P5"
+      ],
+      "passageLines": [
+        "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):",
+        "1. P4 (Linen) is at position 4.",
+        "2. P7 (Silk) is at the top, immediately above P6 (Wool).",
+        "3. P5 (Jute) is between P6 and P4.",
+        "4. P1 (Nylon) is at the bottom.",
+        "5. P3 (Denim) is immediately above P2 (Satin).",
+        "Who is immediately above P4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q035",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Fabrics",
+      "questionEn": "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):\n1. P4 (Linen) is at position 4.\n2. P7 (Silk) is at the top, immediately above P6 (Wool).\n3. P5 (Jute) is between P6 and P4.\n4. P1 (Nylon) is at the bottom.\n5. P3 (Denim) is immediately above P2 (Satin).\nWhich fabric is at the bottommost position?",
+      "questionHi": "7 कपड़े के पार्सल (P1-P7) 1 (निचला) से 7 (ऊपरी) तक रखे हैं:\n1. P4 (लिनन) स्थान 4 पर है।\n2. P7 (सिल्क) सबसे ऊपर, P6 (वूल) के ठीक ऊपर है।\n3. P5 (जूट), P6 और P4 के बीच है।\n4. P1 (नायलॉन) सबसे नीचे है।\n5. P3 (डेनिम), P2 (साटन) के ठीक ऊपर है।\nसबसे निचले स्थान पर कौन-सा कपड़ा है?",
+      "optionsEn": [
+        "Nylon",
+        "Jute",
+        "Silk",
+        "Wool"
+      ],
+      "optionsHi": [
+        "Nylon",
+        "Jute",
+        "Silk",
+        "Wool"
+      ],
+      "correctIndex": 0,
+      "trick": "Top/Middle/Bottom fixed hain, sirf 2 slots fill karne hain.",
+      "solutionSteps": [
+        "Final order (top-down): 7:P7(Silk) > 6:P6(Wool) > 5:P5(Jute) > 4:P4(Linen) > 3:P3(Denim) > 2:P2(Satin) > 1:P1(Nylon)",
+        "Bottom position 1 = P1(Nylon)",
+        "Answer = Nylon"
+      ],
+      "passageLines": [
+        "7 fabric parcels (P1-P7) are stacked 1 (bottom) to 7 (top):",
+        "1. P4 (Linen) is at position 4.",
+        "2. P7 (Silk) is at the top, immediately above P6 (Wool).",
+        "3. P5 (Jute) is between P6 and P4.",
+        "4. P1 (Nylon) is at the bottom.",
+        "5. P3 (Denim) is immediately above P2 (Satin).",
+        "Which fabric is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q036",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Forex",
+      "questionEn": "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:\n1. K4 (INR) is kept in the exact middle.\n2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.\n3. K5 (GBP) is immediately above K4.\n4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).\n5. K1 (CAD) is at the bottommost position.\nWho is at the topmost position?",
+      "questionHi": "एक बैंक वॉल्ट में 7 मुद्रा पेटियाँ (K1-K7) 1 (निचला) से 7 (ऊपरी) तक रखी हैं:\n1. K4 (INR) ठीक मध्य में रखी है।\n2. K7 (USD) सबसे ऊपर है; K6 (EUR) उसके ठीक नीचे है।\n3. K5 (GBP), K4 के ठीक ऊपर है।\n4. K3 (JPY), K4 के ठीक नीचे और K2 (AUD) के ठीक ऊपर है।\n5. K1 (CAD) सबसे निचले स्थान पर है।\nसबसे ऊपरी स्थान पर कौन है?",
+      "optionsEn": [
+        "K7",
+        "K6",
+        "K5",
+        "K4"
+      ],
+      "optionsHi": [
+        "K7",
+        "K6",
+        "K5",
+        "K4"
+      ],
+      "correctIndex": 0,
+      "trick": "Banking vault puzzle me currency codes ko short letters se likh kar stack banao.",
+      "solutionSteps": [
+        "Solve fixed positions first",
+        "Final order (top-down): 7:K7(USD) > 6:K6(EUR) > 5:K5(GBP) > 4:K4(INR) > 3:K3(JPY) > 2:K2(AUD) > 1:K1(CAD)",
+        "Topmost = K7"
+      ],
+      "passageLines": [
+        "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:",
+        "1. K4 (INR) is kept in the exact middle.",
+        "2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.",
+        "3. K5 (GBP) is immediately above K4.",
+        "4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).",
+        "5. K1 (CAD) is at the bottommost position.",
+        "Who is at the topmost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q037",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Forex",
+      "questionEn": "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:\n1. K4 (INR) is kept in the exact middle.\n2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.\n3. K5 (GBP) is immediately above K4.\n4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).\n5. K1 (CAD) is at the bottommost position.\nWhich currency is associated with K4?",
+      "questionHi": "एक बैंक वॉल्ट में 7 मुद्रा पेटियाँ (K1-K7) 1 (निचला) से 7 (ऊपरी) तक रखी हैं:\n1. K4 (INR) ठीक मध्य में रखी है।\n2. K7 (USD) सबसे ऊपर है; K6 (EUR) उसके ठीक नीचे है।\n3. K5 (GBP), K4 के ठीक ऊपर है।\n4. K3 (JPY), K4 के ठीक नीचे और K2 (AUD) के ठीक ऊपर है।\n5. K1 (CAD) सबसे निचले स्थान पर है।\nK4 किस मुद्रा से संबंधित है?",
+      "optionsEn": [
+        "USD",
+        "INR",
+        "GBP",
+        "EUR"
+      ],
+      "optionsHi": [
+        "USD",
+        "INR",
+        "GBP",
+        "EUR"
+      ],
+      "correctIndex": 1,
+      "trick": "Banking vault puzzle me currency codes ko short letters se likh kar stack banao.",
+      "solutionSteps": [
+        "Locate K4 at position 4",
+        "Pair K4 with currency",
+        "Answer = INR"
+      ],
+      "passageLines": [
+        "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:",
+        "1. K4 (INR) is kept in the exact middle.",
+        "2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.",
+        "3. K5 (GBP) is immediately above K4.",
+        "4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).",
+        "5. K1 (CAD) is at the bottommost position.",
+        "Which currency is associated with K4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q038",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Forex",
+      "questionEn": "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:\n1. K4 (INR) is kept in the exact middle.\n2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.\n3. K5 (GBP) is immediately above K4.\n4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).\n5. K1 (CAD) is at the bottommost position.\nHow many positions are between K6 and K2?",
+      "questionHi": "एक बैंक वॉल्ट में 7 मुद्रा पेटियाँ (K1-K7) 1 (निचला) से 7 (ऊपरी) तक रखी हैं:\n1. K4 (INR) ठीक मध्य में रखी है।\n2. K7 (USD) सबसे ऊपर है; K6 (EUR) उसके ठीक नीचे है।\n3. K5 (GBP), K4 के ठीक ऊपर है।\n4. K3 (JPY), K4 के ठीक नीचे और K2 (AUD) के ठीक ऊपर है।\n5. K1 (CAD) सबसे निचले स्थान पर है।\nK6 और K2 के बीच कितने स्थान हैं?",
+      "optionsEn": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionsHi": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "trick": "Between count = abs(pos1 - pos2) - 1! Off-by-one mistake se bacho.",
+      "solutionSteps": [
+        "K6 is at 6, K2 is at 2",
+        "Count between = abs(6-2)-1",
+        "Answer = 3"
+      ],
+      "passageLines": [
+        "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:",
+        "1. K4 (INR) is kept in the exact middle.",
+        "2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.",
+        "3. K5 (GBP) is immediately above K4.",
+        "4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).",
+        "5. K1 (CAD) is at the bottommost position.",
+        "How many positions are between K6 and K2?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q039",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Forex",
+      "questionEn": "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:\n1. K4 (INR) is kept in the exact middle.\n2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.\n3. K5 (GBP) is immediately above K4.\n4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).\n5. K1 (CAD) is at the bottommost position.\nWho is immediately above K4?",
+      "questionHi": "एक बैंक वॉल्ट में 7 मुद्रा पेटियाँ (K1-K7) 1 (निचला) से 7 (ऊपरी) तक रखी हैं:\n1. K4 (INR) ठीक मध्य में रखी है।\n2. K7 (USD) सबसे ऊपर है; K6 (EUR) उसके ठीक नीचे है।\n3. K5 (GBP), K4 के ठीक ऊपर है।\n4. K3 (JPY), K4 के ठीक नीचे और K2 (AUD) के ठीक ऊपर है।\n5. K1 (CAD) सबसे निचले स्थान पर है।\nK4 के ठीक ऊपर कौन है?",
+      "optionsEn": [
+        "K5",
+        "K4",
+        "K6",
+        "K7"
+      ],
+      "optionsHi": [
+        "K5",
+        "K4",
+        "K6",
+        "K7"
+      ],
+      "correctIndex": 0,
+      "trick": "Banking vault puzzle me currency codes ko short letters se likh kar stack banao.",
+      "solutionSteps": [
+        "K4 sits at 4",
+        "Position 5 holds K5",
+        "Answer = K5"
+      ],
+      "passageLines": [
+        "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:",
+        "1. K4 (INR) is kept in the exact middle.",
+        "2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.",
+        "3. K5 (GBP) is immediately above K4.",
+        "4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).",
+        "5. K1 (CAD) is at the bottommost position.",
+        "Who is immediately above K4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q040",
+      "ruleId": 0,
+      "topic": "Box Puzzle - Forex",
+      "questionEn": "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:\n1. K4 (INR) is kept in the exact middle.\n2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.\n3. K5 (GBP) is immediately above K4.\n4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).\n5. K1 (CAD) is at the bottommost position.\nWhich currency is at the bottommost position?",
+      "questionHi": "एक बैंक वॉल्ट में 7 मुद्रा पेटियाँ (K1-K7) 1 (निचला) से 7 (ऊपरी) तक रखी हैं:\n1. K4 (INR) ठीक मध्य में रखी है।\n2. K7 (USD) सबसे ऊपर है; K6 (EUR) उसके ठीक नीचे है।\n3. K5 (GBP), K4 के ठीक ऊपर है।\n4. K3 (JPY), K4 के ठीक नीचे और K2 (AUD) के ठीक ऊपर है।\n5. K1 (CAD) सबसे निचले स्थान पर है।\nसबसे निचले स्थान पर कौन-सा मुद्रा है?",
+      "optionsEn": [
+        "EUR",
+        "USD",
+        "GBP",
+        "CAD"
+      ],
+      "optionsHi": [
+        "EUR",
+        "USD",
+        "GBP",
+        "CAD"
+      ],
+      "correctIndex": 3,
+      "trick": "Banking vault puzzle me currency codes ko short letters se likh kar stack banao.",
+      "solutionSteps": [
+        "Final order (top-down): 7:K7(USD) > 6:K6(EUR) > 5:K5(GBP) > 4:K4(INR) > 3:K3(JPY) > 2:K2(AUD) > 1:K1(CAD)",
+        "Bottom position 1 = K1(CAD)",
+        "Answer = CAD"
+      ],
+      "passageLines": [
+        "7 currency chests (K1-K7) are stacked 1 (bottom) to 7 (top) in a bank vault:",
+        "1. K4 (INR) is kept in the exact middle.",
+        "2. K7 (USD) is at the top; K6 (EUR) is immediately below K7.",
+        "3. K5 (GBP) is immediately above K4.",
+        "4. K3 (JPY) is immediately below K4 and immediately above K2 (AUD).",
+        "5. K1 (CAD) is at the bottommost position.",
+        "Which currency is at the bottommost position?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q041",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 1",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. A lives on Floor 4 in Flat A (West), immediately west of B.\n2. C lives immediately below A and immediately west of D.\n3. E lives immediately below C and in the same flat as G (Floor 1).\n4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).\nWho lives in Flat B on Floor 4?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. A मंजिल 4 के फ्लैट A (पश्चिम) में B के ठीक पश्चिम में रहता है।\n2. C, A के ठीक नीचे और D के ठीक पश्चिम में रहता है।\n3. E, C के ठीक नीचे और G (मंजिल 1) के समान फ्लैट में रहता है।\n4. F, E के ठीक पूर्व में और H मंजिल 1 के फ्लैट B (पूर्व) में रहता है।\nमंजिल 4 के फ्लैट B में कौन रहता है?",
+      "optionsEn": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ],
+      "optionsHi": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ],
+      "correctIndex": 2,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:A, F4-B:B, F3-A:C, F3-B:D, F2-A:E, F2-B:F, F1-A:G, F1-B:H",
+        "F4-Flat B = B"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. A lives on Floor 4 in Flat A (West), immediately west of B.",
+        "2. C lives immediately below A and immediately west of D.",
+        "3. E lives immediately below C and in the same flat as G (Floor 1).",
+        "4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).",
+        "Who lives in Flat B on Floor 4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q042",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 1",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. A lives on Floor 4 in Flat A (West), immediately west of B.\n2. C lives immediately below A and immediately west of D.\n3. E lives immediately below C and in the same flat as G (Floor 1).\n4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).\nWho lives immediately east of E?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. A मंजिल 4 के फ्लैट A (पश्चिम) में B के ठीक पश्चिम में रहता है।\n2. C, A के ठीक नीचे और D के ठीक पश्चिम में रहता है।\n3. E, C के ठीक नीचे और G (मंजिल 1) के समान फ्लैट में रहता है।\n4. F, E के ठीक पूर्व में और H मंजिल 1 के फ्लैट B (पूर्व) में रहता है।\nE के ठीक पूर्व में कौन रहता है?",
+      "optionsEn": [
+        "A",
+        "B",
+        "F",
+        "C"
+      ],
+      "optionsHi": [
+        "A",
+        "B",
+        "F",
+        "C"
+      ],
+      "correctIndex": 2,
+      "trick": "Flat A (West) ke east me hamesha same floor ka Flat B hota hai!",
+      "solutionSteps": [
+        "E is in F2-Flat A",
+        "Same floor Flat B = F"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. A lives on Floor 4 in Flat A (West), immediately west of B.",
+        "2. C lives immediately below A and immediately west of D.",
+        "3. E lives immediately below C and in the same flat as G (Floor 1).",
+        "4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).",
+        "Who lives immediately east of E?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q043",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 1",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. A lives on Floor 4 in Flat A (West), immediately west of B.\n2. C lives immediately below A and immediately west of D.\n3. E lives immediately below C and in the same flat as G (Floor 1).\n4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).\nOn which floor and flat does C live?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. A मंजिल 4 के फ्लैट A (पश्चिम) में B के ठीक पश्चिम में रहता है।\n2. C, A के ठीक नीचे और D के ठीक पश्चिम में रहता है।\n3. E, C के ठीक नीचे और G (मंजिल 1) के समान फ्लैट में रहता है।\n4. F, E के ठीक पूर्व में और H मंजिल 1 के फ्लैट B (पूर्व) में रहता है।\nC किस मंजिल और फ्लैट में रहता है?",
+      "optionsEn": [
+        "Floor 2, Flat A",
+        "Floor 3, Flat A",
+        "Floor 3, Flat B",
+        "Floor 4, Flat A"
+      ],
+      "optionsHi": [
+        "Floor 2, Flat A",
+        "Floor 3, Flat A",
+        "Floor 3, Flat B",
+        "Floor 4, Flat A"
+      ],
+      "correctIndex": 1,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:A, F4-B:B, F3-A:C, F3-B:D, F2-A:E, F2-B:F, F1-A:G, F1-B:H",
+        "C = Floor 3, Flat A"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. A lives on Floor 4 in Flat A (West), immediately west of B.",
+        "2. C lives immediately below A and immediately west of D.",
+        "3. E lives immediately below C and in the same flat as G (Floor 1).",
+        "4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).",
+        "On which floor and flat does C live?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q044",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 1",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. A lives on Floor 4 in Flat A (West), immediately west of B.\n2. C lives immediately below A and immediately west of D.\n3. E lives immediately below C and in the same flat as G (Floor 1).\n4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).\nWho lives immediately below D in the same flat?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. A मंजिल 4 के फ्लैट A (पश्चिम) में B के ठीक पश्चिम में रहता है।\n2. C, A के ठीक नीचे और D के ठीक पश्चिम में रहता है।\n3. E, C के ठीक नीचे और G (मंजिल 1) के समान फ्लैट में रहता है।\n4. F, E के ठीक पूर्व में और H मंजिल 1 के फ्लैट B (पूर्व) में रहता है।\nउसी फ्लैट में D के ठीक नीचे कौन रहता है?",
+      "optionsEn": [
+        "B",
+        "F",
+        "C",
+        "A"
+      ],
+      "optionsHi": [
+        "B",
+        "F",
+        "C",
+        "A"
+      ],
+      "correctIndex": 1,
+      "trick": "Same flat below = floor - 1, same column (Flat B).",
+      "solutionSteps": [
+        "D is F3-Flat B",
+        "F2-Flat B = F"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. A lives on Floor 4 in Flat A (West), immediately west of B.",
+        "2. C lives immediately below A and immediately west of D.",
+        "3. E lives immediately below C and in the same flat as G (Floor 1).",
+        "4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).",
+        "Who lives immediately below D in the same flat?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q045",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 1",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. A lives on Floor 4 in Flat A (West), immediately west of B.\n2. C lives immediately below A and immediately west of D.\n3. E lives immediately below C and in the same flat as G (Floor 1).\n4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).\nWho lives in Flat A on the ground floor (Floor 1)?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. A मंजिल 4 के फ्लैट A (पश्चिम) में B के ठीक पश्चिम में रहता है।\n2. C, A के ठीक नीचे और D के ठीक पश्चिम में रहता है।\n3. E, C के ठीक नीचे और G (मंजिल 1) के समान फ्लैट में रहता है।\n4. F, E के ठीक पूर्व में और H मंजिल 1 के फ्लैट B (पूर्व) में रहता है।\nभूतल (मंजिल 1) के फ्लैट A में कौन रहता है?",
+      "optionsEn": [
+        "G",
+        "A",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "G",
+        "A",
+        "B",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:A, F4-B:B, F3-A:C, F3-B:D, F2-A:E, F2-B:F, F1-A:G, F1-B:H",
+        "F1-Flat A = G"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. A lives on Floor 4 in Flat A (West), immediately west of B.",
+        "2. C lives immediately below A and immediately west of D.",
+        "3. E lives immediately below C and in the same flat as G (Floor 1).",
+        "4. F lives immediately east of E; H lives on Floor 1 in Flat B (East).",
+        "Who lives in Flat A on the ground floor (Floor 1)?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q046",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 2",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. Q lives in Flat B on the top floor (4), immediately east of P.\n2. R lives on Floor 3 in Flat A; S lives immediately below Q.\n3. T lives immediately below R and west of U.\n4. V lives on Floor 1 in Flat A; W lives immediately east of V.\nWho lives in Flat B on Floor 4?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. Q सबसे ऊपरी मंजिल (4) के फ्लैट B में P के ठीक पूर्व में रहता है।\n2. R मंजिल 3 के फ्लैट A में और S, Q के ठीक नीचे रहता है।\n3. T, R के ठीक नीचे और U के पश्चिम में रहता है।\n4. V मंजिल 1 के फ्लैट A में और W, V के ठीक पूर्व में रहता है।\nमंजिल 4 के फ्लैट B में कौन रहता है?",
+      "optionsEn": [
+        "P",
+        "R",
+        "S",
+        "Q"
+      ],
+      "optionsHi": [
+        "P",
+        "R",
+        "S",
+        "Q"
+      ],
+      "correctIndex": 3,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:P, F4-B:Q, F3-A:R, F3-B:S, F2-A:T, F2-B:U, F1-A:V, F1-B:W",
+        "F4-Flat B = Q"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. Q lives in Flat B on the top floor (4), immediately east of P.",
+        "2. R lives on Floor 3 in Flat A; S lives immediately below Q.",
+        "3. T lives immediately below R and west of U.",
+        "4. V lives on Floor 1 in Flat A; W lives immediately east of V.",
+        "Who lives in Flat B on Floor 4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q047",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 2",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. Q lives in Flat B on the top floor (4), immediately east of P.\n2. R lives on Floor 3 in Flat A; S lives immediately below Q.\n3. T lives immediately below R and west of U.\n4. V lives on Floor 1 in Flat A; W lives immediately east of V.\nWho lives immediately east of T?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. Q सबसे ऊपरी मंजिल (4) के फ्लैट B में P के ठीक पूर्व में रहता है।\n2. R मंजिल 3 के फ्लैट A में और S, Q के ठीक नीचे रहता है।\n3. T, R के ठीक नीचे और U के पश्चिम में रहता है।\n4. V मंजिल 1 के फ्लैट A में और W, V के ठीक पूर्व में रहता है।\nT के ठीक पूर्व में कौन रहता है?",
+      "optionsEn": [
+        "P",
+        "Q",
+        "U",
+        "R"
+      ],
+      "optionsHi": [
+        "P",
+        "Q",
+        "U",
+        "R"
+      ],
+      "correctIndex": 2,
+      "trick": "Flat A (West) ke east me hamesha same floor ka Flat B hota hai!",
+      "solutionSteps": [
+        "T is in F2-Flat A",
+        "Same floor Flat B = U"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. Q lives in Flat B on the top floor (4), immediately east of P.",
+        "2. R lives on Floor 3 in Flat A; S lives immediately below Q.",
+        "3. T lives immediately below R and west of U.",
+        "4. V lives on Floor 1 in Flat A; W lives immediately east of V.",
+        "Who lives immediately east of T?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q048",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 2",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. Q lives in Flat B on the top floor (4), immediately east of P.\n2. R lives on Floor 3 in Flat A; S lives immediately below Q.\n3. T lives immediately below R and west of U.\n4. V lives on Floor 1 in Flat A; W lives immediately east of V.\nOn which floor and flat does R live?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. Q सबसे ऊपरी मंजिल (4) के फ्लैट B में P के ठीक पूर्व में रहता है।\n2. R मंजिल 3 के फ्लैट A में और S, Q के ठीक नीचे रहता है।\n3. T, R के ठीक नीचे और U के पश्चिम में रहता है।\n4. V मंजिल 1 के फ्लैट A में और W, V के ठीक पूर्व में रहता है।\nR किस मंजिल और फ्लैट में रहता है?",
+      "optionsEn": [
+        "Floor 2, Flat A",
+        "Floor 3, Flat A",
+        "Floor 3, Flat B",
+        "Floor 4, Flat A"
+      ],
+      "optionsHi": [
+        "Floor 2, Flat A",
+        "Floor 3, Flat A",
+        "Floor 3, Flat B",
+        "Floor 4, Flat A"
+      ],
+      "correctIndex": 1,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:P, F4-B:Q, F3-A:R, F3-B:S, F2-A:T, F2-B:U, F1-A:V, F1-B:W",
+        "R = Floor 3, Flat A"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. Q lives in Flat B on the top floor (4), immediately east of P.",
+        "2. R lives on Floor 3 in Flat A; S lives immediately below Q.",
+        "3. T lives immediately below R and west of U.",
+        "4. V lives on Floor 1 in Flat A; W lives immediately east of V.",
+        "On which floor and flat does R live?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q049",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 2",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. Q lives in Flat B on the top floor (4), immediately east of P.\n2. R lives on Floor 3 in Flat A; S lives immediately below Q.\n3. T lives immediately below R and west of U.\n4. V lives on Floor 1 in Flat A; W lives immediately east of V.\nWho lives immediately below S in the same flat?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. Q सबसे ऊपरी मंजिल (4) के फ्लैट B में P के ठीक पूर्व में रहता है।\n2. R मंजिल 3 के फ्लैट A में और S, Q के ठीक नीचे रहता है।\n3. T, R के ठीक नीचे और U के पश्चिम में रहता है।\n4. V मंजिल 1 के फ्लैट A में और W, V के ठीक पूर्व में रहता है।\nउसी फ्लैट में S के ठीक नीचे कौन रहता है?",
+      "optionsEn": [
+        "Q",
+        "R",
+        "P",
+        "U"
+      ],
+      "optionsHi": [
+        "Q",
+        "R",
+        "P",
+        "U"
+      ],
+      "correctIndex": 3,
+      "trick": "Same flat below = floor - 1, same column (Flat B).",
+      "solutionSteps": [
+        "S is F3-Flat B",
+        "F2-Flat B = U"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. Q lives in Flat B on the top floor (4), immediately east of P.",
+        "2. R lives on Floor 3 in Flat A; S lives immediately below Q.",
+        "3. T lives immediately below R and west of U.",
+        "4. V lives on Floor 1 in Flat A; W lives immediately east of V.",
+        "Who lives immediately below S in the same flat?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q050",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 2",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. Q lives in Flat B on the top floor (4), immediately east of P.\n2. R lives on Floor 3 in Flat A; S lives immediately below Q.\n3. T lives immediately below R and west of U.\n4. V lives on Floor 1 in Flat A; W lives immediately east of V.\nWho lives in Flat A on the ground floor (Floor 1)?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. Q सबसे ऊपरी मंजिल (4) के फ्लैट B में P के ठीक पूर्व में रहता है।\n2. R मंजिल 3 के फ्लैट A में और S, Q के ठीक नीचे रहता है।\n3. T, R के ठीक नीचे और U के पश्चिम में रहता है।\n4. V मंजिल 1 के फ्लैट A में और W, V के ठीक पूर्व में रहता है।\nभूतल (मंजिल 1) के फ्लैट A में कौन रहता है?",
+      "optionsEn": [
+        "V",
+        "R",
+        "Q",
+        "P"
+      ],
+      "optionsHi": [
+        "V",
+        "R",
+        "Q",
+        "P"
+      ],
+      "correctIndex": 0,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:P, F4-B:Q, F3-A:R, F3-B:S, F2-A:T, F2-B:U, F1-A:V, F1-B:W",
+        "F1-Flat A = V"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. Q lives in Flat B on the top floor (4), immediately east of P.",
+        "2. R lives on Floor 3 in Flat A; S lives immediately below Q.",
+        "3. T lives immediately below R and west of U.",
+        "4. V lives on Floor 1 in Flat A; W lives immediately east of V.",
+        "Who lives in Flat A on the ground floor (Floor 1)?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q051",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 3",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. M lives on Floor 4 Flat A, north of O and west of N.\n2. P lives immediately south of N on Floor 3 Flat B.\n3. Q lives on Floor 2 Flat A, immediately west of R.\n4. S lives on Floor 1 Flat A; T lives immediately below R.\nWho lives in Flat B on Floor 4?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. M मंजिल 4 फ्लैट A में, O के उत्तर और N के पश्चिम में रहता है।\n2. P, N के ठीक दक्षिण में मंजिल 3 फ्लैट B में रहता है।\n3. Q मंजिल 2 फ्लैट A में, R के ठीक पश्चिम में रहता है।\n4. S मंजिल 1 फ्लैट A में और T, R के ठीक नीचे रहता है।\nमंजिल 4 के फ्लैट B में कौन रहता है?",
+      "optionsEn": [
+        "P",
+        "N",
+        "M",
+        "O"
+      ],
+      "optionsHi": [
+        "P",
+        "N",
+        "M",
+        "O"
+      ],
+      "correctIndex": 1,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:M, F4-B:N, F3-A:O, F3-B:P, F2-A:Q, F2-B:R, F1-A:S, F1-B:T",
+        "F4-Flat B = N"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. M lives on Floor 4 Flat A, north of O and west of N.",
+        "2. P lives immediately south of N on Floor 3 Flat B.",
+        "3. Q lives on Floor 2 Flat A, immediately west of R.",
+        "4. S lives on Floor 1 Flat A; T lives immediately below R.",
+        "Who lives in Flat B on Floor 4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q052",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 3",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. M lives on Floor 4 Flat A, north of O and west of N.\n2. P lives immediately south of N on Floor 3 Flat B.\n3. Q lives on Floor 2 Flat A, immediately west of R.\n4. S lives on Floor 1 Flat A; T lives immediately below R.\nWho lives immediately east of Q?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. M मंजिल 4 फ्लैट A में, O के उत्तर और N के पश्चिम में रहता है।\n2. P, N के ठीक दक्षिण में मंजिल 3 फ्लैट B में रहता है।\n3. Q मंजिल 2 फ्लैट A में, R के ठीक पश्चिम में रहता है।\n4. S मंजिल 1 फ्लैट A में और T, R के ठीक नीचे रहता है।\nQ के ठीक पूर्व में कौन रहता है?",
+      "optionsEn": [
+        "O",
+        "M",
+        "R",
+        "N"
+      ],
+      "optionsHi": [
+        "O",
+        "M",
+        "R",
+        "N"
+      ],
+      "correctIndex": 2,
+      "trick": "Flat A (West) ke east me hamesha same floor ka Flat B hota hai!",
+      "solutionSteps": [
+        "Q is in F2-Flat A",
+        "Same floor Flat B = R"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. M lives on Floor 4 Flat A, north of O and west of N.",
+        "2. P lives immediately south of N on Floor 3 Flat B.",
+        "3. Q lives on Floor 2 Flat A, immediately west of R.",
+        "4. S lives on Floor 1 Flat A; T lives immediately below R.",
+        "Who lives immediately east of Q?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q053",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 3",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. M lives on Floor 4 Flat A, north of O and west of N.\n2. P lives immediately south of N on Floor 3 Flat B.\n3. Q lives on Floor 2 Flat A, immediately west of R.\n4. S lives on Floor 1 Flat A; T lives immediately below R.\nOn which floor and flat does O live?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. M मंजिल 4 फ्लैट A में, O के उत्तर और N के पश्चिम में रहता है।\n2. P, N के ठीक दक्षिण में मंजिल 3 फ्लैट B में रहता है।\n3. Q मंजिल 2 फ्लैट A में, R के ठीक पश्चिम में रहता है।\n4. S मंजिल 1 फ्लैट A में और T, R के ठीक नीचे रहता है।\nO किस मंजिल और फ्लैट में रहता है?",
+      "optionsEn": [
+        "Floor 3, Flat A",
+        "Floor 2, Flat A",
+        "Floor 4, Flat A",
+        "Floor 3, Flat B"
+      ],
+      "optionsHi": [
+        "Floor 3, Flat A",
+        "Floor 2, Flat A",
+        "Floor 4, Flat A",
+        "Floor 3, Flat B"
+      ],
+      "correctIndex": 0,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:M, F4-B:N, F3-A:O, F3-B:P, F2-A:Q, F2-B:R, F1-A:S, F1-B:T",
+        "O = Floor 3, Flat A"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. M lives on Floor 4 Flat A, north of O and west of N.",
+        "2. P lives immediately south of N on Floor 3 Flat B.",
+        "3. Q lives on Floor 2 Flat A, immediately west of R.",
+        "4. S lives on Floor 1 Flat A; T lives immediately below R.",
+        "On which floor and flat does O live?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q054",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 3",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. M lives on Floor 4 Flat A, north of O and west of N.\n2. P lives immediately south of N on Floor 3 Flat B.\n3. Q lives on Floor 2 Flat A, immediately west of R.\n4. S lives on Floor 1 Flat A; T lives immediately below R.\nWho lives immediately below P in the same flat?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. M मंजिल 4 फ्लैट A में, O के उत्तर और N के पश्चिम में रहता है।\n2. P, N के ठीक दक्षिण में मंजिल 3 फ्लैट B में रहता है।\n3. Q मंजिल 2 फ्लैट A में, R के ठीक पश्चिम में रहता है।\n4. S मंजिल 1 फ्लैट A में और T, R के ठीक नीचे रहता है।\nउसी फ्लैट में P के ठीक नीचे कौन रहता है?",
+      "optionsEn": [
+        "R",
+        "O",
+        "N",
+        "M"
+      ],
+      "optionsHi": [
+        "R",
+        "O",
+        "N",
+        "M"
+      ],
+      "correctIndex": 0,
+      "trick": "Same flat below = floor - 1, same column (Flat B).",
+      "solutionSteps": [
+        "P is F3-Flat B",
+        "F2-Flat B = R"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. M lives on Floor 4 Flat A, north of O and west of N.",
+        "2. P lives immediately south of N on Floor 3 Flat B.",
+        "3. Q lives on Floor 2 Flat A, immediately west of R.",
+        "4. S lives on Floor 1 Flat A; T lives immediately below R.",
+        "Who lives immediately below P in the same flat?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q055",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 3",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. M lives on Floor 4 Flat A, north of O and west of N.\n2. P lives immediately south of N on Floor 3 Flat B.\n3. Q lives on Floor 2 Flat A, immediately west of R.\n4. S lives on Floor 1 Flat A; T lives immediately below R.\nWho lives in Flat A on the ground floor (Floor 1)?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. M मंजिल 4 फ्लैट A में, O के उत्तर और N के पश्चिम में रहता है।\n2. P, N के ठीक दक्षिण में मंजिल 3 फ्लैट B में रहता है।\n3. Q मंजिल 2 फ्लैट A में, R के ठीक पश्चिम में रहता है।\n4. S मंजिल 1 फ्लैट A में और T, R के ठीक नीचे रहता है।\nभूतल (मंजिल 1) के फ्लैट A में कौन रहता है?",
+      "optionsEn": [
+        "M",
+        "S",
+        "N",
+        "O"
+      ],
+      "optionsHi": [
+        "M",
+        "S",
+        "N",
+        "O"
+      ],
+      "correctIndex": 1,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:M, F4-B:N, F3-A:O, F3-B:P, F2-A:Q, F2-B:R, F1-A:S, F1-B:T",
+        "F1-Flat A = S"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. M lives on Floor 4 Flat A, north of O and west of N.",
+        "2. P lives immediately south of N on Floor 3 Flat B.",
+        "3. Q lives on Floor 2 Flat A, immediately west of R.",
+        "4. S lives on Floor 1 Flat A; T lives immediately below R.",
+        "Who lives in Flat A on the ground floor (Floor 1)?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q056",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 4",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. L lives in the topmost east flat (F4-B), immediately east of K.\n2. M lives on Floor 3 Flat A, west of N.\n3. O lives immediately below M and west of P.\n4. Q lives in the bottommost west flat (F1-A), west of R.\nWho lives in Flat B on Floor 4?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. L सबसे ऊपरी पूर्वी फ्लैट (F4-B) में K के ठीक पूर्व में रहता है।\n2. M मंजिल 3 फ्लैट A में N के पश्चिम में रहता है।\n3. O, M के ठीक नीचे और P के पश्चिम में रहता है।\n4. Q सबसे निचले पश्चिमी फ्लैट (F1-A) में R के पश्चिम में रहता है।\nमंजिल 4 के फ्लैट B में कौन रहता है?",
+      "optionsEn": [
+        "K",
+        "L",
+        "N",
+        "M"
+      ],
+      "optionsHi": [
+        "K",
+        "L",
+        "N",
+        "M"
+      ],
+      "correctIndex": 1,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:K, F4-B:L, F3-A:M, F3-B:N, F2-A:O, F2-B:P, F1-A:Q, F1-B:R",
+        "F4-Flat B = L"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. L lives in the topmost east flat (F4-B), immediately east of K.",
+        "2. M lives on Floor 3 Flat A, west of N.",
+        "3. O lives immediately below M and west of P.",
+        "4. Q lives in the bottommost west flat (F1-A), west of R.",
+        "Who lives in Flat B on Floor 4?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q057",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 4",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. L lives in the topmost east flat (F4-B), immediately east of K.\n2. M lives on Floor 3 Flat A, west of N.\n3. O lives immediately below M and west of P.\n4. Q lives in the bottommost west flat (F1-A), west of R.\nWho lives immediately east of O?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. L सबसे ऊपरी पूर्वी फ्लैट (F4-B) में K के ठीक पूर्व में रहता है।\n2. M मंजिल 3 फ्लैट A में N के पश्चिम में रहता है।\n3. O, M के ठीक नीचे और P के पश्चिम में रहता है।\n4. Q सबसे निचले पश्चिमी फ्लैट (F1-A) में R के पश्चिम में रहता है।\nO के ठीक पूर्व में कौन रहता है?",
+      "optionsEn": [
+        "L",
+        "K",
+        "P",
+        "M"
+      ],
+      "optionsHi": [
+        "L",
+        "K",
+        "P",
+        "M"
+      ],
+      "correctIndex": 2,
+      "trick": "Flat A (West) ke east me hamesha same floor ka Flat B hota hai!",
+      "solutionSteps": [
+        "O is in F2-Flat A",
+        "Same floor Flat B = P"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. L lives in the topmost east flat (F4-B), immediately east of K.",
+        "2. M lives on Floor 3 Flat A, west of N.",
+        "3. O lives immediately below M and west of P.",
+        "4. Q lives in the bottommost west flat (F1-A), west of R.",
+        "Who lives immediately east of O?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q058",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 4",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. L lives in the topmost east flat (F4-B), immediately east of K.\n2. M lives on Floor 3 Flat A, west of N.\n3. O lives immediately below M and west of P.\n4. Q lives in the bottommost west flat (F1-A), west of R.\nOn which floor and flat does M live?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. L सबसे ऊपरी पूर्वी फ्लैट (F4-B) में K के ठीक पूर्व में रहता है।\n2. M मंजिल 3 फ्लैट A में N के पश्चिम में रहता है।\n3. O, M के ठीक नीचे और P के पश्चिम में रहता है।\n4. Q सबसे निचले पश्चिमी फ्लैट (F1-A) में R के पश्चिम में रहता है।\nM किस मंजिल और फ्लैट में रहता है?",
+      "optionsEn": [
+        "Floor 3, Flat B",
+        "Floor 3, Flat A",
+        "Floor 4, Flat A",
+        "Floor 2, Flat A"
+      ],
+      "optionsHi": [
+        "Floor 3, Flat B",
+        "Floor 3, Flat A",
+        "Floor 4, Flat A",
+        "Floor 2, Flat A"
+      ],
+      "correctIndex": 1,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:K, F4-B:L, F3-A:M, F3-B:N, F2-A:O, F2-B:P, F1-A:Q, F1-B:R",
+        "M = Floor 3, Flat A"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. L lives in the topmost east flat (F4-B), immediately east of K.",
+        "2. M lives on Floor 3 Flat A, west of N.",
+        "3. O lives immediately below M and west of P.",
+        "4. Q lives in the bottommost west flat (F1-A), west of R.",
+        "On which floor and flat does M live?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q059",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 4",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. L lives in the topmost east flat (F4-B), immediately east of K.\n2. M lives on Floor 3 Flat A, west of N.\n3. O lives immediately below M and west of P.\n4. Q lives in the bottommost west flat (F1-A), west of R.\nWho lives immediately below N in the same flat?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. L सबसे ऊपरी पूर्वी फ्लैट (F4-B) में K के ठीक पूर्व में रहता है।\n2. M मंजिल 3 फ्लैट A में N के पश्चिम में रहता है।\n3. O, M के ठीक नीचे और P के पश्चिम में रहता है।\n4. Q सबसे निचले पश्चिमी फ्लैट (F1-A) में R के पश्चिम में रहता है।\nउसी फ्लैट में N के ठीक नीचे कौन रहता है?",
+      "optionsEn": [
+        "K",
+        "P",
+        "L",
+        "M"
+      ],
+      "optionsHi": [
+        "K",
+        "P",
+        "L",
+        "M"
+      ],
+      "correctIndex": 1,
+      "trick": "Same flat below = floor - 1, same column (Flat B).",
+      "solutionSteps": [
+        "N is F3-Flat B",
+        "F2-Flat B = P"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. L lives in the topmost east flat (F4-B), immediately east of K.",
+        "2. M lives on Floor 3 Flat A, west of N.",
+        "3. O lives immediately below M and west of P.",
+        "4. Q lives in the bottommost west flat (F1-A), west of R.",
+        "Who lives immediately below N in the same flat?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q060",
+      "ruleId": 0,
+      "topic": "Floor-Flat Puzzle - 4",
+      "questionEn": "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:\n1. L lives in the topmost east flat (F4-B), immediately east of K.\n2. M lives on Floor 3 Flat A, west of N.\n3. O lives immediately below M and west of P.\n4. Q lives in the bottommost west flat (F1-A), west of R.\nWho lives in Flat A on the ground floor (Floor 1)?",
+      "questionHi": "8 व्यक्ति 4 मंजिला इमारत (मंजिल 1-4 नीचे से ऊपर) में रहते हैं, प्रत्येक मंजिल पर फ्लैट A (पश्चिम) और फ्लैट B (पूर्व) हैं:\n1. L सबसे ऊपरी पूर्वी फ्लैट (F4-B) में K के ठीक पूर्व में रहता है।\n2. M मंजिल 3 फ्लैट A में N के पश्चिम में रहता है।\n3. O, M के ठीक नीचे और P के पश्चिम में रहता है।\n4. Q सबसे निचले पश्चिमी फ्लैट (F1-A) में R के पश्चिम में रहता है।\nभूतल (मंजिल 1) के फ्लैट A में कौन रहता है?",
+      "optionsEn": [
+        "M",
+        "L",
+        "K",
+        "Q"
+      ],
+      "optionsHi": [
+        "M",
+        "L",
+        "K",
+        "Q"
+      ],
+      "correctIndex": 3,
+      "trick": "4x2 table draw karo: columns Flat A (W) / Flat B (E), rows 4 down to 1.",
+      "solutionSteps": [
+        "Final grid: F4-A:K, F4-B:L, F3-A:M, F3-B:N, F2-A:O, F2-B:P, F1-A:Q, F1-B:R",
+        "F1-Flat A = Q"
+      ],
+      "passageLines": [
+        "8 persons live in a 4-floor building (Floors 1-4 bottom-to-top) with Flat A (West) and Flat B (East) on each floor:",
+        "1. L lives in the topmost east flat (F4-B), immediately east of K.",
+        "2. M lives on Floor 3 Flat A, west of N.",
+        "3. O lives immediately below M and west of P.",
+        "4. Q lives in the bottommost west flat (F1-A), west of R.",
+        "Who lives in Flat A on the ground floor (Floor 1)?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q061",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Exams",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. A appears on Jan 10; B immediately after A in the same month.\n2. C appears on Feb 10, followed by D in the same month.\n3. E appears on Mar 10; F immediately after E.\n4. G appears in April before H.\nWho has their schedule first?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. A 10 जनवरी को शामिल होता है; B उसी माह में A के ठीक बाद।\n2. C 10 फरवरी को और उसके बाद उसी माह में D।\n3. E 10 मार्च को; F, E के ठीक बाद।\n4. G अप्रैल में H से पहले शामिल होता है।\nसबसे पहले किसका कार्यक्रम है?",
+      "optionsEn": [
+        "D",
+        "C",
+        "A",
+        "B"
+      ],
+      "optionsHi": [
+        "D",
+        "C",
+        "A",
+        "B"
+      ],
+      "correctIndex": 2,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Chronological order: Jan 10:A -> Jan 25:B -> Feb 10:C -> Feb 25:D -> Mar 10:E -> Mar 25:F -> Apr 10:G -> Apr 25:H",
+        "First = A"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. A appears on Jan 10; B immediately after A in the same month.",
+        "2. C appears on Feb 10, followed by D in the same month.",
+        "3. E appears on Mar 10; F immediately after E.",
+        "4. G appears in April before H.",
+        "Who has their schedule first?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q062",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Exams",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. A appears on Jan 10; B immediately after A in the same month.\n2. C appears on Feb 10, followed by D in the same month.\n3. E appears on Mar 10; F immediately after E.\n4. G appears in April before H.\nWho has their schedule immediately after D?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. A 10 जनवरी को शामिल होता है; B उसी माह में A के ठीक बाद।\n2. C 10 फरवरी को और उसके बाद उसी माह में D।\n3. E 10 मार्च को; F, E के ठीक बाद।\n4. G अप्रैल में H से पहले शामिल होता है।\nD के ठीक बाद किसका कार्यक्रम है?",
+      "optionsEn": [
+        "A",
+        "E",
+        "C",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "E",
+        "C",
+        "B"
+      ],
+      "correctIndex": 1,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "D is slot 4",
+        "Next slot 5 = E"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. A appears on Jan 10; B immediately after A in the same month.",
+        "2. C appears on Feb 10, followed by D in the same month.",
+        "3. E appears on Mar 10; F immediately after E.",
+        "4. G appears in April before H.",
+        "Who has their schedule immediately after D?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q063",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Exams",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. A appears on Jan 10; B immediately after A in the same month.\n2. C appears on Feb 10, followed by D in the same month.\n3. E appears on Mar 10; F immediately after E.\n4. G appears in April before H.\nOn which date is F scheduled?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. A 10 जनवरी को शामिल होता है; B उसी माह में A के ठीक बाद।\n2. C 10 फरवरी को और उसके बाद उसी माह में D।\n3. E 10 मार्च को; F, E के ठीक बाद।\n4. G अप्रैल में H से पहले शामिल होता है।\nF का कार्यक्रम किस तारीख को है?",
+      "optionsEn": [
+        "Mar 25",
+        "Jan 25",
+        "Jan 10",
+        "Feb 10"
+      ],
+      "optionsHi": [
+        "Mar 25",
+        "Jan 25",
+        "Jan 10",
+        "Feb 10"
+      ],
+      "correctIndex": 0,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: Jan 10:A -> Jan 25:B -> Feb 10:C -> Feb 25:D -> Mar 10:E -> Mar 25:F -> Apr 10:G -> Apr 25:H",
+        "F = Mar 25"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. A appears on Jan 10; B immediately after A in the same month.",
+        "2. C appears on Feb 10, followed by D in the same month.",
+        "3. E appears on Mar 10; F immediately after E.",
+        "4. G appears in April before H.",
+        "On which date is F scheduled?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q064",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Exams",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. A appears on Jan 10; B immediately after A in the same month.\n2. C appears on Feb 10, followed by D in the same month.\n3. E appears on Mar 10; F immediately after E.\n4. G appears in April before H.\nHow many persons are scheduled between B and G?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. A 10 जनवरी को शामिल होता है; B उसी माह में A के ठीक बाद।\n2. C 10 फरवरी को और उसके बाद उसी माह में D।\n3. E 10 मार्च को; F, E के ठीक बाद।\n4. G अप्रैल में H से पहले शामिल होता है।\nB और G के बीच कितने व्यक्तियों का कार्यक्रम है?",
+      "optionsEn": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "optionsHi": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctIndex": 3,
+      "trick": "Positions 2 aur 7 ke beech = 7 - 2 - 1 = 4!",
+      "solutionSteps": [
+        "Slots 2 and 7",
+        "Count between = 4"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. A appears on Jan 10; B immediately after A in the same month.",
+        "2. C appears on Feb 10, followed by D in the same month.",
+        "3. E appears on Mar 10; F immediately after E.",
+        "4. G appears in April before H.",
+        "How many persons are scheduled between B and G?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q065",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Exams",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. A appears on Jan 10; B immediately after A in the same month.\n2. C appears on Feb 10, followed by D in the same month.\n3. E appears on Mar 10; F immediately after E.\n4. G appears in April before H.\nWho is scheduled last?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. A 10 जनवरी को शामिल होता है; B उसी माह में A के ठीक बाद।\n2. C 10 फरवरी को और उसके बाद उसी माह में D।\n3. E 10 मार्च को; F, E के ठीक बाद।\n4. G अप्रैल में H से पहले शामिल होता है।\nसबसे अंत में किसका कार्यक्रम है?",
+      "optionsEn": [
+        "H",
+        "C",
+        "B",
+        "A"
+      ],
+      "optionsHi": [
+        "H",
+        "C",
+        "B",
+        "A"
+      ],
+      "correctIndex": 0,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: Jan 10:A -> Jan 25:B -> Feb 10:C -> Feb 25:D -> Mar 10:E -> Mar 25:F -> Apr 10:G -> Apr 25:H",
+        "Last = H"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. A appears on Jan 10; B immediately after A in the same month.",
+        "2. C appears on Feb 10, followed by D in the same month.",
+        "3. E appears on Mar 10; F immediately after E.",
+        "4. G appears in April before H.",
+        "Who is scheduled last?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q066",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Audits",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. P's audit is on May 10; Q is on May 25.\n2. R's audit is in a 30-day month (Jun 10), immediately before S.\n3. T is scheduled immediately after S, on Jul 10.\n4. U is immediately before V; W is last on Aug 25.\nWho has their schedule first?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. P का ऑडिट 10 मई को है; Q 25 मई को है।\n2. R का ऑडिट 30 दिन वाले माह (10 जून) में S के ठीक पहले है।\n3. T, S के ठीक बाद 10 जुलाई को है।\n4. U, V के ठीक पहले है; W अंत में 25 अगस्त को है।\nसबसे पहले किसका कार्यक्रम है?",
+      "optionsEn": [
+        "Q",
+        "R",
+        "S",
+        "P"
+      ],
+      "optionsHi": [
+        "Q",
+        "R",
+        "S",
+        "P"
+      ],
+      "correctIndex": 3,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Chronological order: May 10:P -> May 25:Q -> Jun 10:R -> Jun 25:S -> Jul 10:T -> Jul 25:U -> Aug 10:V -> Aug 25:W",
+        "First = P"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. P's audit is on May 10; Q is on May 25.",
+        "2. R's audit is in a 30-day month (Jun 10), immediately before S.",
+        "3. T is scheduled immediately after S, on Jul 10.",
+        "4. U is immediately before V; W is last on Aug 25.",
+        "Who has their schedule first?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q067",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Audits",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. P's audit is on May 10; Q is on May 25.\n2. R's audit is in a 30-day month (Jun 10), immediately before S.\n3. T is scheduled immediately after S, on Jul 10.\n4. U is immediately before V; W is last on Aug 25.\nWho has their schedule immediately after S?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. P का ऑडिट 10 मई को है; Q 25 मई को है।\n2. R का ऑडिट 30 दिन वाले माह (10 जून) में S के ठीक पहले है।\n3. T, S के ठीक बाद 10 जुलाई को है।\n4. U, V के ठीक पहले है; W अंत में 25 अगस्त को है।\nS के ठीक बाद किसका कार्यक्रम है?",
+      "optionsEn": [
+        "T",
+        "R",
+        "Q",
+        "P"
+      ],
+      "optionsHi": [
+        "T",
+        "R",
+        "Q",
+        "P"
+      ],
+      "correctIndex": 0,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "S is slot 4",
+        "Next slot 5 = T"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. P's audit is on May 10; Q is on May 25.",
+        "2. R's audit is in a 30-day month (Jun 10), immediately before S.",
+        "3. T is scheduled immediately after S, on Jul 10.",
+        "4. U is immediately before V; W is last on Aug 25.",
+        "Who has their schedule immediately after S?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q068",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Audits",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. P's audit is on May 10; Q is on May 25.\n2. R's audit is in a 30-day month (Jun 10), immediately before S.\n3. T is scheduled immediately after S, on Jul 10.\n4. U is immediately before V; W is last on Aug 25.\nOn which date is U scheduled?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. P का ऑडिट 10 मई को है; Q 25 मई को है।\n2. R का ऑडिट 30 दिन वाले माह (10 जून) में S के ठीक पहले है।\n3. T, S के ठीक बाद 10 जुलाई को है।\n4. U, V के ठीक पहले है; W अंत में 25 अगस्त को है।\nU का कार्यक्रम किस तारीख को है?",
+      "optionsEn": [
+        "May 25",
+        "Jun 10",
+        "Jul 25",
+        "May 10"
+      ],
+      "optionsHi": [
+        "May 25",
+        "Jun 10",
+        "Jul 25",
+        "May 10"
+      ],
+      "correctIndex": 2,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: May 10:P -> May 25:Q -> Jun 10:R -> Jun 25:S -> Jul 10:T -> Jul 25:U -> Aug 10:V -> Aug 25:W",
+        "U = Jul 25"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. P's audit is on May 10; Q is on May 25.",
+        "2. R's audit is in a 30-day month (Jun 10), immediately before S.",
+        "3. T is scheduled immediately after S, on Jul 10.",
+        "4. U is immediately before V; W is last on Aug 25.",
+        "On which date is U scheduled?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q069",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Audits",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. P's audit is on May 10; Q is on May 25.\n2. R's audit is in a 30-day month (Jun 10), immediately before S.\n3. T is scheduled immediately after S, on Jul 10.\n4. U is immediately before V; W is last on Aug 25.\nHow many persons are scheduled between Q and V?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. P का ऑडिट 10 मई को है; Q 25 मई को है।\n2. R का ऑडिट 30 दिन वाले माह (10 जून) में S के ठीक पहले है।\n3. T, S के ठीक बाद 10 जुलाई को है।\n4. U, V के ठीक पहले है; W अंत में 25 अगस्त को है।\nQ और V के बीच कितने व्यक्तियों का कार्यक्रम है?",
+      "optionsEn": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "optionsHi": [
+        "2",
+        "3",
+        "5",
+        "4"
+      ],
+      "correctIndex": 3,
+      "trick": "Positions 2 aur 7 ke beech = 7 - 2 - 1 = 4!",
+      "solutionSteps": [
+        "Slots 2 and 7",
+        "Count between = 4"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. P's audit is on May 10; Q is on May 25.",
+        "2. R's audit is in a 30-day month (Jun 10), immediately before S.",
+        "3. T is scheduled immediately after S, on Jul 10.",
+        "4. U is immediately before V; W is last on Aug 25.",
+        "How many persons are scheduled between Q and V?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q070",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Audits",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. P's audit is on May 10; Q is on May 25.\n2. R's audit is in a 30-day month (Jun 10), immediately before S.\n3. T is scheduled immediately after S, on Jul 10.\n4. U is immediately before V; W is last on Aug 25.\nWho is scheduled last?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. P का ऑडिट 10 मई को है; Q 25 मई को है।\n2. R का ऑडिट 30 दिन वाले माह (10 जून) में S के ठीक पहले है।\n3. T, S के ठीक बाद 10 जुलाई को है।\n4. U, V के ठीक पहले है; W अंत में 25 अगस्त को है।\nसबसे अंत में किसका कार्यक्रम है?",
+      "optionsEn": [
+        "R",
+        "W",
+        "P",
+        "Q"
+      ],
+      "optionsHi": [
+        "R",
+        "W",
+        "P",
+        "Q"
+      ],
+      "correctIndex": 1,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: May 10:P -> May 25:Q -> Jun 10:R -> Jun 25:S -> Jul 10:T -> Jul 25:U -> Aug 10:V -> Aug 25:W",
+        "Last = W"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. P's audit is on May 10; Q is on May 25.",
+        "2. R's audit is in a 30-day month (Jun 10), immediately before S.",
+        "3. T is scheduled immediately after S, on Jul 10.",
+        "4. U is immediately before V; W is last on Aug 25.",
+        "Who is scheduled last?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q071",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Launches",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. K launches on Sep 10, followed by L on Sep 25.\n2. M launches on Oct 10; N is immediately after M.\n3. O and P launch in November, with O before P.\n4. Q launches on Dec 10 and R launches last.\nWho has their schedule first?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. K 10 सितंबर को, उसके बाद L 25 सितंबर को लॉन्च होता है।\n2. M 10 अक्टूबर को; N उसके ठीक बाद।\n3. O और P नवंबर में लॉन्च होते हैं, O पहले।\n4. Q 10 दिसंबर को और R सबसे अंत में।\nसबसे पहले किसका कार्यक्रम है?",
+      "optionsEn": [
+        "L",
+        "M",
+        "K",
+        "N"
+      ],
+      "optionsHi": [
+        "L",
+        "M",
+        "K",
+        "N"
+      ],
+      "correctIndex": 2,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Chronological order: Sep 10:K -> Sep 25:L -> Oct 10:M -> Oct 25:N -> Nov 10:O -> Nov 25:P -> Dec 10:Q -> Dec 25:R",
+        "First = K"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. K launches on Sep 10, followed by L on Sep 25.",
+        "2. M launches on Oct 10; N is immediately after M.",
+        "3. O and P launch in November, with O before P.",
+        "4. Q launches on Dec 10 and R launches last.",
+        "Who has their schedule first?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q072",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Launches",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. K launches on Sep 10, followed by L on Sep 25.\n2. M launches on Oct 10; N is immediately after M.\n3. O and P launch in November, with O before P.\n4. Q launches on Dec 10 and R launches last.\nWho has their schedule immediately after N?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. K 10 सितंबर को, उसके बाद L 25 सितंबर को लॉन्च होता है।\n2. M 10 अक्टूबर को; N उसके ठीक बाद।\n3. O और P नवंबर में लॉन्च होते हैं, O पहले।\n4. Q 10 दिसंबर को और R सबसे अंत में।\nN के ठीक बाद किसका कार्यक्रम है?",
+      "optionsEn": [
+        "O",
+        "M",
+        "K",
+        "L"
+      ],
+      "optionsHi": [
+        "O",
+        "M",
+        "K",
+        "L"
+      ],
+      "correctIndex": 0,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "N is slot 4",
+        "Next slot 5 = O"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. K launches on Sep 10, followed by L on Sep 25.",
+        "2. M launches on Oct 10; N is immediately after M.",
+        "3. O and P launch in November, with O before P.",
+        "4. Q launches on Dec 10 and R launches last.",
+        "Who has their schedule immediately after N?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q073",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Launches",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. K launches on Sep 10, followed by L on Sep 25.\n2. M launches on Oct 10; N is immediately after M.\n3. O and P launch in November, with O before P.\n4. Q launches on Dec 10 and R launches last.\nOn which date is P scheduled?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. K 10 सितंबर को, उसके बाद L 25 सितंबर को लॉन्च होता है।\n2. M 10 अक्टूबर को; N उसके ठीक बाद।\n3. O और P नवंबर में लॉन्च होते हैं, O पहले।\n4. Q 10 दिसंबर को और R सबसे अंत में।\nP का कार्यक्रम किस तारीख को है?",
+      "optionsEn": [
+        "Sep 10",
+        "Oct 10",
+        "Sep 25",
+        "Nov 25"
+      ],
+      "optionsHi": [
+        "Sep 10",
+        "Oct 10",
+        "Sep 25",
+        "Nov 25"
+      ],
+      "correctIndex": 3,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: Sep 10:K -> Sep 25:L -> Oct 10:M -> Oct 25:N -> Nov 10:O -> Nov 25:P -> Dec 10:Q -> Dec 25:R",
+        "P = Nov 25"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. K launches on Sep 10, followed by L on Sep 25.",
+        "2. M launches on Oct 10; N is immediately after M.",
+        "3. O and P launch in November, with O before P.",
+        "4. Q launches on Dec 10 and R launches last.",
+        "On which date is P scheduled?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q074",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Launches",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. K launches on Sep 10, followed by L on Sep 25.\n2. M launches on Oct 10; N is immediately after M.\n3. O and P launch in November, with O before P.\n4. Q launches on Dec 10 and R launches last.\nHow many persons are scheduled between L and Q?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. K 10 सितंबर को, उसके बाद L 25 सितंबर को लॉन्च होता है।\n2. M 10 अक्टूबर को; N उसके ठीक बाद।\n3. O और P नवंबर में लॉन्च होते हैं, O पहले।\n4. Q 10 दिसंबर को और R सबसे अंत में।\nL और Q के बीच कितने व्यक्तियों का कार्यक्रम है?",
+      "optionsEn": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "optionsHi": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Positions 2 aur 7 ke beech = 7 - 2 - 1 = 4!",
+      "solutionSteps": [
+        "Slots 2 and 7",
+        "Count between = 4"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. K launches on Sep 10, followed by L on Sep 25.",
+        "2. M launches on Oct 10; N is immediately after M.",
+        "3. O and P launch in November, with O before P.",
+        "4. Q launches on Dec 10 and R launches last.",
+        "How many persons are scheduled between L and Q?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q075",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Launches",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. K launches on Sep 10, followed by L on Sep 25.\n2. M launches on Oct 10; N is immediately after M.\n3. O and P launch in November, with O before P.\n4. Q launches on Dec 10 and R launches last.\nWho is scheduled last?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. K 10 सितंबर को, उसके बाद L 25 सितंबर को लॉन्च होता है।\n2. M 10 अक्टूबर को; N उसके ठीक बाद।\n3. O और P नवंबर में लॉन्च होते हैं, O पहले।\n4. Q 10 दिसंबर को और R सबसे अंत में।\nसबसे अंत में किसका कार्यक्रम है?",
+      "optionsEn": [
+        "M",
+        "R",
+        "L",
+        "K"
+      ],
+      "optionsHi": [
+        "M",
+        "R",
+        "L",
+        "K"
+      ],
+      "correctIndex": 1,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: Sep 10:K -> Sep 25:L -> Oct 10:M -> Oct 25:N -> Nov 10:O -> Nov 25:P -> Dec 10:Q -> Dec 25:R",
+        "Last = R"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. K launches on Sep 10, followed by L on Sep 25.",
+        "2. M launches on Oct 10; N is immediately after M.",
+        "3. O and P launch in November, with O before P.",
+        "4. Q launches on Dec 10 and R launches last.",
+        "Who is scheduled last?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q076",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Meetings",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. D meets on Jan 12; E meets later in January.\n2. F meets on Mar 12, immediately before G.\n3. H and I meet in April, with H on the 12th.\n4. J meets on Jun 12; K meets last on Jun 24.\nWho has their schedule first?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. D की बैठक 12 जनवरी को और E की जनवरी में बाद में है।\n2. F की बैठक 12 मार्च को G के ठीक पहले है।\n3. H और I की बैठक अप्रैल में है, H 12 तारीख को।\n4. J की 12 जून को और K की अंत में 24 जून को।\nसबसे पहले किसका कार्यक्रम है?",
+      "optionsEn": [
+        "G",
+        "D",
+        "E",
+        "F"
+      ],
+      "optionsHi": [
+        "G",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctIndex": 1,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Chronological order: Jan 12:D -> Jan 24:E -> Mar 12:F -> Mar 24:G -> Apr 12:H -> Apr 24:I -> Jun 12:J -> Jun 24:K",
+        "First = D"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. D meets on Jan 12; E meets later in January.",
+        "2. F meets on Mar 12, immediately before G.",
+        "3. H and I meet in April, with H on the 12th.",
+        "4. J meets on Jun 12; K meets last on Jun 24.",
+        "Who has their schedule first?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q077",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Meetings",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. D meets on Jan 12; E meets later in January.\n2. F meets on Mar 12, immediately before G.\n3. H and I meet in April, with H on the 12th.\n4. J meets on Jun 12; K meets last on Jun 24.\nWho has their schedule immediately after G?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. D की बैठक 12 जनवरी को और E की जनवरी में बाद में है।\n2. F की बैठक 12 मार्च को G के ठीक पहले है।\n3. H और I की बैठक अप्रैल में है, H 12 तारीख को।\n4. J की 12 जून को और K की अंत में 24 जून को।\nG के ठीक बाद किसका कार्यक्रम है?",
+      "optionsEn": [
+        "F",
+        "D",
+        "E",
+        "H"
+      ],
+      "optionsHi": [
+        "F",
+        "D",
+        "E",
+        "H"
+      ],
+      "correctIndex": 3,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "G is slot 4",
+        "Next slot 5 = H"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. D meets on Jan 12; E meets later in January.",
+        "2. F meets on Mar 12, immediately before G.",
+        "3. H and I meet in April, with H on the 12th.",
+        "4. J meets on Jun 12; K meets last on Jun 24.",
+        "Who has their schedule immediately after G?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q078",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Meetings",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. D meets on Jan 12; E meets later in January.\n2. F meets on Mar 12, immediately before G.\n3. H and I meet in April, with H on the 12th.\n4. J meets on Jun 12; K meets last on Jun 24.\nOn which date is I scheduled?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. D की बैठक 12 जनवरी को और E की जनवरी में बाद में है।\n2. F की बैठक 12 मार्च को G के ठीक पहले है।\n3. H और I की बैठक अप्रैल में है, H 12 तारीख को।\n4. J की 12 जून को और K की अंत में 24 जून को।\nI का कार्यक्रम किस तारीख को है?",
+      "optionsEn": [
+        "Jan 24",
+        "Jan 12",
+        "Mar 12",
+        "Apr 24"
+      ],
+      "optionsHi": [
+        "Jan 24",
+        "Jan 12",
+        "Mar 12",
+        "Apr 24"
+      ],
+      "correctIndex": 3,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: Jan 12:D -> Jan 24:E -> Mar 12:F -> Mar 24:G -> Apr 12:H -> Apr 24:I -> Jun 12:J -> Jun 24:K",
+        "I = Apr 24"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. D meets on Jan 12; E meets later in January.",
+        "2. F meets on Mar 12, immediately before G.",
+        "3. H and I meet in April, with H on the 12th.",
+        "4. J meets on Jun 12; K meets last on Jun 24.",
+        "On which date is I scheduled?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q079",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Meetings",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. D meets on Jan 12; E meets later in January.\n2. F meets on Mar 12, immediately before G.\n3. H and I meet in April, with H on the 12th.\n4. J meets on Jun 12; K meets last on Jun 24.\nHow many persons are scheduled between E and J?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. D की बैठक 12 जनवरी को और E की जनवरी में बाद में है।\n2. F की बैठक 12 मार्च को G के ठीक पहले है।\n3. H और I की बैठक अप्रैल में है, H 12 तारीख को।\n4. J की 12 जून को और K की अंत में 24 जून को।\nE और J के बीच कितने व्यक्तियों का कार्यक्रम है?",
+      "optionsEn": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "optionsHi": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "correctIndex": 2,
+      "trick": "Positions 2 aur 7 ke beech = 7 - 2 - 1 = 4!",
+      "solutionSteps": [
+        "Slots 2 and 7",
+        "Count between = 4"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. D meets on Jan 12; E meets later in January.",
+        "2. F meets on Mar 12, immediately before G.",
+        "3. H and I meet in April, with H on the 12th.",
+        "4. J meets on Jun 12; K meets last on Jun 24.",
+        "How many persons are scheduled between E and J?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q080",
+      "ruleId": 0,
+      "topic": "Month-Date Puzzle - Meetings",
+      "questionEn": "8 events are scheduled across 4 months with 2 dates each (chronological order):\n1. D meets on Jan 12; E meets later in January.\n2. F meets on Mar 12, immediately before G.\n3. H and I meet in April, with H on the 12th.\n4. J meets on Jun 12; K meets last on Jun 24.\nWho is scheduled last?",
+      "questionHi": "8 कार्यक्रम 4 महीनों में प्रत्येक की 2 तारीखों पर निर्धारित हैं (कालानुक्रमिक क्रम):\n1. D की बैठक 12 जनवरी को और E की जनवरी में बाद में है।\n2. F की बैठक 12 मार्च को G के ठीक पहले है।\n3. H और I की बैठक अप्रैल में है, H 12 तारीख को।\n4. J की 12 जून को और K की अंत में 24 जून को।\nसबसे अंत में किसका कार्यक्रम है?",
+      "optionsEn": [
+        "E",
+        "F",
+        "D",
+        "K"
+      ],
+      "optionsHi": [
+        "E",
+        "F",
+        "D",
+        "K"
+      ],
+      "correctIndex": 3,
+      "trick": "Months ko hamesha days count (30/31) ke saath vertical table me likho!",
+      "solutionSteps": [
+        "Order: Jan 12:D -> Jan 24:E -> Mar 12:F -> Mar 24:G -> Apr 12:H -> Apr 24:I -> Jun 12:J -> Jun 24:K",
+        "Last = K"
+      ],
+      "passageLines": [
+        "8 events are scheduled across 4 months with 2 dates each (chronological order):",
+        "1. D meets on Jan 12; E meets later in January.",
+        "2. F meets on Mar 12, immediately before G.",
+        "3. H and I meet in April, with H on the 12th.",
+        "4. J meets on Jun 12; K meets last on Jun 24.",
+        "Who is scheduled last?"
+      ]
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q081",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 1",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.\n2. Alternate persons face Inside (center) and Outside (away from center).\n3. A faces Inside (towards the center).\nWho sits opposite to A?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. 8 सीटों वाले वृत्त में दक्षिणावर्त क्रम A, B, C, D, E, F, G, H है।\n2. एकांतर व्यक्ति अंदर (केंद्र की ओर) और बाहर मुँह किए हुए हैं।\n3. A अंदर (केंद्र की ओर) मुँह किए हुए है।\nA के ठीक विपरीत कौन बैठा है?",
+      "optionsEn": [
+        "A",
+        "B",
+        "E",
+        "C"
+      ],
+      "optionsHi": [
+        "A",
+        "B",
+        "E",
+        "C"
+      ],
+      "correctIndex": 2,
+      "trick": "8 logo ke circle me opposite = index + 4!",
+      "solutionSteps": [
+        "Clockwise order: 0:A(IN) -> 1:B(OUT) -> 2:C(IN) -> 3:D(OUT) -> 4:E(IN) -> 5:F(OUT) -> 6:G(IN) -> 7:H(OUT)",
+        "Opposite A (0) is seat 4 = E"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.",
+        "2. Alternate persons face Inside (center) and Outside (away from center).",
+        "3. A faces Inside (towards the center).",
+        "Who sits opposite to A?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q082",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 1",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.\n2. Alternate persons face Inside (center) and Outside (away from center).\n3. A faces Inside (towards the center).\nWho sits 2nd to the right of B?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. 8 सीटों वाले वृत्त में दक्षिणावर्त क्रम A, B, C, D, E, F, G, H है।\n2. एकांतर व्यक्ति अंदर (केंद्र की ओर) और बाहर मुँह किए हुए हैं।\n3. A अंदर (केंद्र की ओर) मुँह किए हुए है।\nB के दाएँ से दूसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "B",
+        "A",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "B",
+        "A",
+        "D"
+      ],
+      "correctIndex": 3,
+      "trick": "IN face => Right anti-clockwise; OUT face => Right clockwise!",
+      "solutionSteps": [
+        "B faces OUT",
+        "2nd right = seat 3 = D"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.",
+        "2. Alternate persons face Inside (center) and Outside (away from center).",
+        "3. A faces Inside (towards the center).",
+        "Who sits 2nd to the right of B?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q083",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 1",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.\n2. Alternate persons face Inside (center) and Outside (away from center).\n3. A faces Inside (towards the center).\nWho sits 3rd to the left of C?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. 8 सीटों वाले वृत्त में दक्षिणावर्त क्रम A, B, C, D, E, F, G, H है।\n2. एकांतर व्यक्ति अंदर (केंद्र की ओर) और बाहर मुँह किए हुए हैं।\n3. A अंदर (केंद्र की ओर) मुँह किए हुए है।\nC के बाएँ से तीसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "F",
+        "A",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "F",
+        "A",
+        "B",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "IN face => Left clockwise; OUT face => Left anti-clockwise!",
+      "solutionSteps": [
+        "C faces IN",
+        "3rd left = seat 5 = F"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.",
+        "2. Alternate persons face Inside (center) and Outside (away from center).",
+        "3. A faces Inside (towards the center).",
+        "Who sits 3rd to the left of C?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q084",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 1",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.\n2. Alternate persons face Inside (center) and Outside (away from center).\n3. A faces Inside (towards the center).\nHow many persons are facing INSIDE (towards the center)?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. 8 सीटों वाले वृत्त में दक्षिणावर्त क्रम A, B, C, D, E, F, G, H है।\n2. एकांतर व्यक्ति अंदर (केंद्र की ओर) और बाहर मुँह किए हुए हैं।\n3. A अंदर (केंद्र की ओर) मुँह किए हुए है।\nकितने व्यक्ति केंद्र की ओर (अंदर) मुँह किए हुए हैं?",
+      "optionsEn": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "optionsHi": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 1,
+      "trick": "Arrows lagao (IN arrow center ki taraf, OUT bahar) — counting kabhi galat nahi hogi!",
+      "solutionSteps": [
+        "Order & facing: 0:A(IN) -> 1:B(OUT) -> 2:C(IN) -> 3:D(OUT) -> 4:E(IN) -> 5:F(OUT) -> 6:G(IN) -> 7:H(OUT)",
+        "Total IN = 4"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.",
+        "2. Alternate persons face Inside (center) and Outside (away from center).",
+        "3. A faces Inside (towards the center).",
+        "How many persons are facing INSIDE (towards the center)?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q085",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 1",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.\n2. Alternate persons face Inside (center) and Outside (away from center).\n3. A faces Inside (towards the center).\nWho are the immediate neighbors of D?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. 8 सीटों वाले वृत्त में दक्षिणावर्त क्रम A, B, C, D, E, F, G, H है।\n2. एकांतर व्यक्ति अंदर (केंद्र की ओर) और बाहर मुँह किए हुए हैं।\n3. A अंदर (केंद्र की ओर) मुँह किए हुए है।\nD के निकटतम पड़ोसी कौन हैं?",
+      "optionsEn": [
+        "G and E",
+        "C and E",
+        "B and F",
+        "A and C"
+      ],
+      "optionsHi": [
+        "G and E",
+        "C and E",
+        "B and F",
+        "A and C"
+      ],
+      "correctIndex": 1,
+      "trick": "Clock face imagine karo (12, 1:30, 3, 4:30...) aur arrow direction fix rakho!",
+      "solutionSteps": [
+        "Seat 3 (D) neighbors are seat 2 and seat 4",
+        "C and E"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around an 8-seat circle is A, B, C, D, E, F, G, H.",
+        "2. Alternate persons face Inside (center) and Outside (away from center).",
+        "3. A faces Inside (towards the center).",
+        "Who are the immediate neighbors of D?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q086",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 2",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is P, Q, R, S, T, U, V, W.\n2. P, S, T, W face Outside (away from center).\n3. Q, R, U, V face Inside (towards center).\nWho sits opposite to P?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम P, Q, R, S, T, U, V, W है।\n2. P, S, T, W बाहर (केंद्र से दूर) मुँह किए हुए हैं।\n3. Q, R, U, V अंदर (केंद्र की ओर) मुँह किए हुए हैं।\nP के ठीक विपरीत कौन बैठा है?",
+      "optionsEn": [
+        "P",
+        "R",
+        "Q",
+        "T"
+      ],
+      "optionsHi": [
+        "P",
+        "R",
+        "Q",
+        "T"
+      ],
+      "correctIndex": 3,
+      "trick": "8 logo ke circle me opposite = index + 4!",
+      "solutionSteps": [
+        "Clockwise order: 0:P(OUT) -> 1:Q(IN) -> 2:R(IN) -> 3:S(OUT) -> 4:T(OUT) -> 5:U(IN) -> 6:V(IN) -> 7:W(OUT)",
+        "Opposite P (0) is seat 4 = T"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is P, Q, R, S, T, U, V, W.",
+        "2. P, S, T, W face Outside (away from center).",
+        "3. Q, R, U, V face Inside (towards center).",
+        "Who sits opposite to P?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q087",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 2",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is P, Q, R, S, T, U, V, W.\n2. P, S, T, W face Outside (away from center).\n3. Q, R, U, V face Inside (towards center).\nWho sits 2nd to the right of Q?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम P, Q, R, S, T, U, V, W है।\n2. P, S, T, W बाहर (केंद्र से दूर) मुँह किए हुए हैं।\n3. Q, R, U, V अंदर (केंद्र की ओर) मुँह किए हुए हैं।\nQ के दाएँ से दूसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "P",
+        "R",
+        "W",
+        "Q"
+      ],
+      "optionsHi": [
+        "P",
+        "R",
+        "W",
+        "Q"
+      ],
+      "correctIndex": 2,
+      "trick": "IN face => Right anti-clockwise; OUT face => Right clockwise!",
+      "solutionSteps": [
+        "Q faces IN",
+        "2nd right = seat 7 = W"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is P, Q, R, S, T, U, V, W.",
+        "2. P, S, T, W face Outside (away from center).",
+        "3. Q, R, U, V face Inside (towards center).",
+        "Who sits 2nd to the right of Q?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q088",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 2",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is P, Q, R, S, T, U, V, W.\n2. P, S, T, W face Outside (away from center).\n3. Q, R, U, V face Inside (towards center).\nWho sits 3rd to the left of R?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम P, Q, R, S, T, U, V, W है।\n2. P, S, T, W बाहर (केंद्र से दूर) मुँह किए हुए हैं।\n3. Q, R, U, V अंदर (केंद्र की ओर) मुँह किए हुए हैं।\nR के बाएँ से तीसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "R",
+        "P",
+        "Q",
+        "U"
+      ],
+      "optionsHi": [
+        "R",
+        "P",
+        "Q",
+        "U"
+      ],
+      "correctIndex": 3,
+      "trick": "IN face => Left clockwise; OUT face => Left anti-clockwise!",
+      "solutionSteps": [
+        "R faces IN",
+        "3rd left = seat 5 = U"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is P, Q, R, S, T, U, V, W.",
+        "2. P, S, T, W face Outside (away from center).",
+        "3. Q, R, U, V face Inside (towards center).",
+        "Who sits 3rd to the left of R?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q089",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 2",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is P, Q, R, S, T, U, V, W.\n2. P, S, T, W face Outside (away from center).\n3. Q, R, U, V face Inside (towards center).\nHow many persons are facing INSIDE (towards the center)?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम P, Q, R, S, T, U, V, W है।\n2. P, S, T, W बाहर (केंद्र से दूर) मुँह किए हुए हैं।\n3. Q, R, U, V अंदर (केंद्र की ओर) मुँह किए हुए हैं।\nकितने व्यक्ति केंद्र की ओर (अंदर) मुँह किए हुए हैं?",
+      "optionsEn": [
+        "6",
+        "5",
+        "3",
+        "4"
+      ],
+      "optionsHi": [
+        "6",
+        "5",
+        "3",
+        "4"
+      ],
+      "correctIndex": 3,
+      "trick": "Arrows lagao (IN arrow center ki taraf, OUT bahar) — counting kabhi galat nahi hogi!",
+      "solutionSteps": [
+        "Order & facing: 0:P(OUT) -> 1:Q(IN) -> 2:R(IN) -> 3:S(OUT) -> 4:T(OUT) -> 5:U(IN) -> 6:V(IN) -> 7:W(OUT)",
+        "Total IN = 4"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is P, Q, R, S, T, U, V, W.",
+        "2. P, S, T, W face Outside (away from center).",
+        "3. Q, R, U, V face Inside (towards center).",
+        "How many persons are facing INSIDE (towards the center)?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q090",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 2",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is P, Q, R, S, T, U, V, W.\n2. P, S, T, W face Outside (away from center).\n3. Q, R, U, V face Inside (towards center).\nWho are the immediate neighbors of S?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम P, Q, R, S, T, U, V, W है।\n2. P, S, T, W बाहर (केंद्र से दूर) मुँह किए हुए हैं।\n3. Q, R, U, V अंदर (केंद्र की ओर) मुँह किए हुए हैं।\nS के निकटतम पड़ोसी कौन हैं?",
+      "optionsEn": [
+        "P and R",
+        "Q and U",
+        "V and T",
+        "R and T"
+      ],
+      "optionsHi": [
+        "P and R",
+        "Q and U",
+        "V and T",
+        "R and T"
+      ],
+      "correctIndex": 3,
+      "trick": "Clock face imagine karo (12, 1:30, 3, 4:30...) aur arrow direction fix rakho!",
+      "solutionSteps": [
+        "Seat 3 (S) neighbors are seat 2 and seat 4",
+        "R and T"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is P, Q, R, S, T, U, V, W.",
+        "2. P, S, T, W face Outside (away from center).",
+        "3. Q, R, U, V face Inside (towards center).",
+        "Who are the immediate neighbors of S?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q091",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 3",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.\n2. K, L, N, Q face Inside (center).\n3. M, O, P, R face Outside (away from center).\nWho sits opposite to K?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. वृत्ताकार मेज़ के चारों ओर दक्षिणावर्त क्रम K, L, M, N, O, P, Q, R है।\n2. K, L, N, Q अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. M, O, P, R बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nK के ठीक विपरीत कौन बैठा है?",
+      "optionsEn": [
+        "O",
+        "K",
+        "M",
+        "L"
+      ],
+      "optionsHi": [
+        "O",
+        "K",
+        "M",
+        "L"
+      ],
+      "correctIndex": 0,
+      "trick": "8 logo ke circle me opposite = index + 4!",
+      "solutionSteps": [
+        "Clockwise order: 0:K(IN) -> 1:L(IN) -> 2:M(OUT) -> 3:N(IN) -> 4:O(OUT) -> 5:P(OUT) -> 6:Q(IN) -> 7:R(OUT)",
+        "Opposite K (0) is seat 4 = O"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.",
+        "2. K, L, N, Q face Inside (center).",
+        "3. M, O, P, R face Outside (away from center).",
+        "Who sits opposite to K?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q092",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 3",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.\n2. K, L, N, Q face Inside (center).\n3. M, O, P, R face Outside (away from center).\nWho sits 2nd to the right of L?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. वृत्ताकार मेज़ के चारों ओर दक्षिणावर्त क्रम K, L, M, N, O, P, Q, R है।\n2. K, L, N, Q अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. M, O, P, R बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nL के दाएँ से दूसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "L",
+        "M",
+        "K",
+        "R"
+      ],
+      "optionsHi": [
+        "L",
+        "M",
+        "K",
+        "R"
+      ],
+      "correctIndex": 3,
+      "trick": "IN face => Right anti-clockwise; OUT face => Right clockwise!",
+      "solutionSteps": [
+        "L faces IN",
+        "2nd right = seat 7 = R"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.",
+        "2. K, L, N, Q face Inside (center).",
+        "3. M, O, P, R face Outside (away from center).",
+        "Who sits 2nd to the right of L?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q093",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 3",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.\n2. K, L, N, Q face Inside (center).\n3. M, O, P, R face Outside (away from center).\nWho sits 3rd to the left of M?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. वृत्ताकार मेज़ के चारों ओर दक्षिणावर्त क्रम K, L, M, N, O, P, Q, R है।\n2. K, L, N, Q अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. M, O, P, R बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nM के बाएँ से तीसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "K",
+        "M",
+        "L",
+        "R"
+      ],
+      "optionsHi": [
+        "K",
+        "M",
+        "L",
+        "R"
+      ],
+      "correctIndex": 3,
+      "trick": "IN face => Left clockwise; OUT face => Left anti-clockwise!",
+      "solutionSteps": [
+        "M faces OUT",
+        "3rd left = seat 7 = R"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.",
+        "2. K, L, N, Q face Inside (center).",
+        "3. M, O, P, R face Outside (away from center).",
+        "Who sits 3rd to the left of M?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q094",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 3",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.\n2. K, L, N, Q face Inside (center).\n3. M, O, P, R face Outside (away from center).\nHow many persons are facing INSIDE (towards the center)?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. वृत्ताकार मेज़ के चारों ओर दक्षिणावर्त क्रम K, L, M, N, O, P, Q, R है।\n2. K, L, N, Q अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. M, O, P, R बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nकितने व्यक्ति केंद्र की ओर (अंदर) मुँह किए हुए हैं?",
+      "optionsEn": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "Arrows lagao (IN arrow center ki taraf, OUT bahar) — counting kabhi galat nahi hogi!",
+      "solutionSteps": [
+        "Order & facing: 0:K(IN) -> 1:L(IN) -> 2:M(OUT) -> 3:N(IN) -> 4:O(OUT) -> 5:P(OUT) -> 6:Q(IN) -> 7:R(OUT)",
+        "Total IN = 4"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.",
+        "2. K, L, N, Q face Inside (center).",
+        "3. M, O, P, R face Outside (away from center).",
+        "How many persons are facing INSIDE (towards the center)?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q095",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 3",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.\n2. K, L, N, Q face Inside (center).\n3. M, O, P, R face Outside (away from center).\nWho are the immediate neighbors of N?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. वृत्ताकार मेज़ के चारों ओर दक्षिणावर्त क्रम K, L, M, N, O, P, Q, R है।\n2. K, L, N, Q अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. M, O, P, R बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nN के निकटतम पड़ोसी कौन हैं?",
+      "optionsEn": [
+        "K and M",
+        "L and P",
+        "O and M",
+        "Q and O"
+      ],
+      "optionsHi": [
+        "K and M",
+        "L and P",
+        "O and M",
+        "Q and O"
+      ],
+      "correctIndex": 2,
+      "trick": "Clock face imagine karo (12, 1:30, 3, 4:30...) aur arrow direction fix rakho!",
+      "solutionSteps": [
+        "Seat 3 (N) neighbors are seat 4 and seat 2",
+        "O and M"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order around the circular table is K, L, M, N, O, P, Q, R.",
+        "2. K, L, N, Q face Inside (center).",
+        "3. M, O, P, R face Outside (away from center).",
+        "Who are the immediate neighbors of N?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q096",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 4",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.\n2. S3, S4, S6, S7 face Inside (center).\n3. S1, S2, S5, S8 face Outside (away from center).\nWho sits opposite to S1?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम S1, S2, S3, S4, S5, S6, S7, S8 है।\n2. S3, S4, S6, S7 अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. S1, S2, S5, S8 बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nS1 के ठीक विपरीत कौन बैठा है?",
+      "optionsEn": [
+        "S2",
+        "S3",
+        "S5",
+        "S1"
+      ],
+      "optionsHi": [
+        "S2",
+        "S3",
+        "S5",
+        "S1"
+      ],
+      "correctIndex": 2,
+      "trick": "8 logo ke circle me opposite = index + 4!",
+      "solutionSteps": [
+        "Clockwise order: 0:S1(OUT) -> 1:S2(OUT) -> 2:S3(IN) -> 3:S4(IN) -> 4:S5(OUT) -> 5:S6(IN) -> 6:S7(IN) -> 7:S8(OUT)",
+        "Opposite S1 (0) is seat 4 = S5"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.",
+        "2. S3, S4, S6, S7 face Inside (center).",
+        "3. S1, S2, S5, S8 face Outside (away from center).",
+        "Who sits opposite to S1?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q097",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 4",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.\n2. S3, S4, S6, S7 face Inside (center).\n3. S1, S2, S5, S8 face Outside (away from center).\nWho sits 2nd to the right of S2?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम S1, S2, S3, S4, S5, S6, S7, S8 है।\n2. S3, S4, S6, S7 अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. S1, S2, S5, S8 बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nS2 के दाएँ से दूसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "S2",
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "optionsHi": [
+        "S2",
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "correctIndex": 3,
+      "trick": "IN face => Right anti-clockwise; OUT face => Right clockwise!",
+      "solutionSteps": [
+        "S2 faces OUT",
+        "2nd right = seat 3 = S4"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.",
+        "2. S3, S4, S6, S7 face Inside (center).",
+        "3. S1, S2, S5, S8 face Outside (away from center).",
+        "Who sits 2nd to the right of S2?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q098",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 4",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.\n2. S3, S4, S6, S7 face Inside (center).\n3. S1, S2, S5, S8 face Outside (away from center).\nWho sits 3rd to the left of S3?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम S1, S2, S3, S4, S5, S6, S7, S8 है।\n2. S3, S4, S6, S7 अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. S1, S2, S5, S8 बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nS3 के बाएँ से तीसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "S1",
+        "S6",
+        "S2",
+        "S3"
+      ],
+      "optionsHi": [
+        "S1",
+        "S6",
+        "S2",
+        "S3"
+      ],
+      "correctIndex": 1,
+      "trick": "IN face => Left clockwise; OUT face => Left anti-clockwise!",
+      "solutionSteps": [
+        "S3 faces IN",
+        "3rd left = seat 5 = S6"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.",
+        "2. S3, S4, S6, S7 face Inside (center).",
+        "3. S1, S2, S5, S8 face Outside (away from center).",
+        "Who sits 3rd to the left of S3?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q099",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 4",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.\n2. S3, S4, S6, S7 face Inside (center).\n3. S1, S2, S5, S8 face Outside (away from center).\nHow many persons are facing INSIDE (towards the center)?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम S1, S2, S3, S4, S5, S6, S7, S8 है।\n2. S3, S4, S6, S7 अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. S1, S2, S5, S8 बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nकितने व्यक्ति केंद्र की ओर (अंदर) मुँह किए हुए हैं?",
+      "optionsEn": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "optionsHi": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Arrows lagao (IN arrow center ki taraf, OUT bahar) — counting kabhi galat nahi hogi!",
+      "solutionSteps": [
+        "Order & facing: 0:S1(OUT) -> 1:S2(OUT) -> 2:S3(IN) -> 3:S4(IN) -> 4:S5(OUT) -> 5:S6(IN) -> 6:S7(IN) -> 7:S8(OUT)",
+        "Total IN = 4"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.",
+        "2. S3, S4, S6, S7 face Inside (center).",
+        "3. S1, S2, S5, S8 face Outside (away from center).",
+        "How many persons are facing INSIDE (towards the center)?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    },
+    {
+      "id": "mains_bank_puzzles_seating_100_q100",
+      "ruleId": 0,
+      "topic": "Circular Seating - In/Out 4",
+      "questionEn": "8 persons sit around a circular table facing either Inside or Outside:\n1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.\n2. S3, S4, S6, S7 face Inside (center).\n3. S1, S2, S5, S8 face Outside (away from center).\nWho are the immediate neighbors of S4?",
+      "questionHi": "8 व्यक्ति एक वृत्ताकार मेज़ के चारों ओर अंदर या बाहर मुँह करके बैठे हैं:\n1. दक्षिणावर्त क्रम S1, S2, S3, S4, S5, S6, S7, S8 है।\n2. S3, S4, S6, S7 अंदर (केंद्र की ओर) मुँह किए हुए हैं।\n3. S1, S2, S5, S8 बाहर (केंद्र से दूर) मुँह किए हुए हैं।\nS4 के निकटतम पड़ोसी कौन हैं?",
+      "optionsEn": [
+        "S7 and S5",
+        "S5 and S3",
+        "S2 and S6",
+        "S1 and S3"
+      ],
+      "optionsHi": [
+        "S7 and S5",
+        "S5 and S3",
+        "S2 and S6",
+        "S1 and S3"
+      ],
+      "correctIndex": 1,
+      "trick": "Clock face imagine karo (12, 1:30, 3, 4:30...) aur arrow direction fix rakho!",
+      "solutionSteps": [
+        "Seat 3 (S4) neighbors are seat 4 and seat 2",
+        "S5 and S3"
+      ],
+      "passageLines": [
+        "8 persons sit around a circular table facing either Inside or Outside:",
+        "1. Clockwise order is S1, S2, S3, S4, S5, S6, S7, S8.",
+        "2. S3, S4, S6, S7 face Inside (center).",
+        "3. S1, S2, S5, S8 face Outside (away from center).",
+        "Who are the immediate neighbors of S4?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/reas_circular_seating.png"
+    }
+  ]
+}

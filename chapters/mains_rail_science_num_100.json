@@ -1,0 +1,2627 @@
+{
+  "id": "mains_rail_science_num_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "Railway CBT-2: Physics & Chem Numericals (100 Qs)",
+  "subtitle": "Motion, Electricity, Optics, Mole & circuit diagrams",
+  "tier": "mains",
+  "exams": [
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "mains_rail_science_num_100_q001",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A body starts with initial velocity 5 m/s and accelerates uniformly at 3 m/s^2 for 4 s. What is its final velocity?",
+      "questionHi": "एक वस्तु 5 m/s के प्रारंभिक वेग से चलना शुरू करती है और 4 s तक 3 m/s^2 के एकसमान त्वरण से त्वरित होती है। इसका अंतिम वेग क्या है?",
+      "optionsEn": [
+        "23 m/s",
+        "17 m/s",
+        "20 m/s",
+        "15 m/s"
+      ],
+      "optionsHi": [
+        "23 m/s",
+        "17 m/s",
+        "20 m/s",
+        "15 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha formula v = u + at lagao, dimaag mein multiply karke jodo!",
+      "solutionSteps": [
+        "Given: u = 5 m/s, a = 3 m/s^2, t = 4 s",
+        "Use v = u + at = 5 + (3 x 4)",
+        "Final velocity v = 17 m/s"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q002",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A body starts with initial velocity 0 m/s and accelerates uniformly at 2 m/s^2 for 10 s. What is its final velocity?",
+      "questionHi": "एक वस्तु 0 m/s के प्रारंभिक वेग से चलना शुरू करती है और 10 s तक 2 m/s^2 के एकसमान त्वरण से त्वरित होती है। इसका अंतिम वेग क्या है?",
+      "optionsEn": [
+        "18 m/s",
+        "20 m/s",
+        "22 m/s",
+        "2 m/s"
+      ],
+      "optionsHi": [
+        "18 m/s",
+        "20 m/s",
+        "22 m/s",
+        "2 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha formula v = u + at lagao, dimaag mein multiply karke jodo!",
+      "solutionSteps": [
+        "Given: u = 0 m/s, a = 2 m/s^2, t = 10 s",
+        "Use v = u + at = 0 + (2 x 10)",
+        "Final velocity v = 20 m/s"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q003",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A body starts with initial velocity 10 m/s and accelerates uniformly at 4 m/s^2 for 5 s. What is its final velocity?",
+      "questionHi": "एक वस्तु 10 m/s के प्रारंभिक वेग से चलना शुरू करती है और 5 s तक 4 m/s^2 के एकसमान त्वरण से त्वरित होती है। इसका अंतिम वेग क्या है?",
+      "optionsEn": [
+        "34 m/s",
+        "54 m/s",
+        "30 m/s",
+        "28 m/s"
+      ],
+      "optionsHi": [
+        "34 m/s",
+        "54 m/s",
+        "30 m/s",
+        "28 m/s"
+      ],
+      "correctIndex": 2,
+      "trick": "Seedha formula v = u + at lagao, dimaag mein multiply karke jodo!",
+      "solutionSteps": [
+        "Given: u = 10 m/s, a = 4 m/s^2, t = 5 s",
+        "Use v = u + at = 10 + (4 x 5)",
+        "Final velocity v = 30 m/s"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q004",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A car with initial velocity 0 m/s moves with uniform acceleration 4 m/s^2 for 5 s. Find the distance covered.",
+      "questionHi": "एक कार 0 m/s के प्रारंभिक वेग से 5 s तक 4 m/s^2 के एकसमान त्वरण से चलती है। तय की गई दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "42 m",
+        "60 m",
+        "100 m",
+        "50 m"
+      ],
+      "optionsHi": [
+        "42 m",
+        "60 m",
+        "100 m",
+        "50 m"
+      ],
+      "correctIndex": 3,
+      "trick": "Distance ke liye 2nd equation: s = ut + half a t-square. 1/2 bhoolna mat!",
+      "solutionSteps": [
+        "Given: u = 0 m/s, a = 4 m/s^2, t = 5 s",
+        "s = ut + 0.5at^2 = 0 + 0.5x4x25",
+        "s = 50 m"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q005",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A car with initial velocity 6 m/s moves with uniform acceleration 2 m/s^2 for 4 s. Find the distance covered.",
+      "questionHi": "एक कार 6 m/s के प्रारंभिक वेग से 4 s तक 2 m/s^2 के एकसमान त्वरण से चलती है। तय की गई दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "50 m",
+        "40 m",
+        "56 m",
+        "32 m"
+      ],
+      "optionsHi": [
+        "50 m",
+        "40 m",
+        "56 m",
+        "32 m"
+      ],
+      "correctIndex": 1,
+      "trick": "Distance ke liye 2nd equation: s = ut + half a t-square. 1/2 bhoolna mat!",
+      "solutionSteps": [
+        "Given: u = 6 m/s, a = 2 m/s^2, t = 4 s",
+        "s = ut + 0.5at^2 = 24 + 0.5x2x16",
+        "s = 40 m"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q006",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A car with initial velocity 10 m/s moves with uniform acceleration 2 m/s^2 for 6 s. Find the distance covered.",
+      "questionHi": "एक कार 10 m/s के प्रारंभिक वेग से 6 s तक 2 m/s^2 के एकसमान त्वरण से चलती है। तय की गई दूरी ज्ञात कीजिए।",
+      "optionsEn": [
+        "106 m",
+        "96 m",
+        "132 m",
+        "88 m"
+      ],
+      "optionsHi": [
+        "106 m",
+        "96 m",
+        "132 m",
+        "88 m"
+      ],
+      "correctIndex": 1,
+      "trick": "Distance ke liye 2nd equation: s = ut + half a t-square. 1/2 bhoolna mat!",
+      "solutionSteps": [
+        "Given: u = 10 m/s, a = 2 m/s^2, t = 6 s",
+        "s = ut + 0.5at^2 = 60 + 0.5x2x36",
+        "s = 96 m"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q007",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A train moving at 20 m/s applies brakes producing a uniform retardation of 4 m/s^2. How far does it travel before stopping?",
+      "questionHi": "20 m/s की चाल से चलती एक ट्रेन ब्रेक लगाने पर 4 m/s^2 का एकसमान मंदन उत्पन्न करती है। रुकने से पहले वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "60 m",
+        "40 m",
+        "50 m",
+        "100 m"
+      ],
+      "optionsHi": [
+        "60 m",
+        "40 m",
+        "50 m",
+        "100 m"
+      ],
+      "correctIndex": 2,
+      "trick": "Rukne ki doori = u^2 / (2a). Seedha square karke 2a se divide maro!",
+      "solutionSteps": [
+        "Here v = 0, u = 20 m/s, a = -4 m/s^2",
+        "0 = u^2 - 2as => s = 400/8",
+        "Stopping distance s = 50 m"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q008",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A train moving at 30 m/s applies brakes producing a uniform retardation of 5 m/s^2. How far does it travel before stopping?",
+      "questionHi": "30 m/s की चाल से चलती एक ट्रेन ब्रेक लगाने पर 5 m/s^2 का एकसमान मंदन उत्पन्न करती है। रुकने से पहले वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "80 m",
+        "100 m",
+        "90 m",
+        "180 m"
+      ],
+      "optionsHi": [
+        "80 m",
+        "100 m",
+        "90 m",
+        "180 m"
+      ],
+      "correctIndex": 2,
+      "trick": "Rukne ki doori = u^2 / (2a). Seedha square karke 2a se divide maro!",
+      "solutionSteps": [
+        "Here v = 0, u = 30 m/s, a = -5 m/s^2",
+        "0 = u^2 - 2as => s = 900/10",
+        "Stopping distance s = 90 m"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q009",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A ball is thrown vertically upwards with velocity 20 m/s. Taking g = 10 m/s^2, what is the maximum height reached?",
+      "questionHi": "एक गेंद को 20 m/s के वेग से ऊर्ध्वाधर ऊपर फेंका जाता है। g = 10 m/s^2 मानकर अधिकतम ऊंचाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "40 m",
+        "10 m",
+        "20 m",
+        "35 m"
+      ],
+      "optionsHi": [
+        "40 m",
+        "10 m",
+        "20 m",
+        "35 m"
+      ],
+      "correctIndex": 2,
+      "trick": "Upar fekne par max height = u^2 / 20 (jab g=10 ho). Time = u/10!",
+      "solutionSteps": [
+        "At max height v = 0, g = 10 m/s^2",
+        "H = u^2/(2g) = 400/20",
+        "Maximum height = 20 m (time to peak = 2 s)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q010",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A ball is thrown vertically upwards with velocity 40 m/s. Taking g = 10 m/s^2, what is the maximum height reached?",
+      "questionHi": "एक गेंद को 40 m/s के वेग से ऊर्ध्वाधर ऊपर फेंका जाता है। g = 10 m/s^2 मानकर अधिकतम ऊंचाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "80 m",
+        "95 m",
+        "160 m",
+        "40 m"
+      ],
+      "optionsHi": [
+        "80 m",
+        "95 m",
+        "160 m",
+        "40 m"
+      ],
+      "correctIndex": 0,
+      "trick": "Upar fekne par max height = u^2 / 20 (jab g=10 ho). Time = u/10!",
+      "solutionSteps": [
+        "At max height v = 0, g = 10 m/s^2",
+        "H = u^2/(2g) = 1600/20",
+        "Maximum height = 80 m (time to peak = 4 s)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q011",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "An object is dropped from rest from a height of 20 m (g = 10 m/s^2). With what speed does it hit the ground?",
+      "questionHi": "एक वस्तु को 20 m की ऊंचाई से विराम अवस्था से गिराया जाता है (g = 10 m/s^2)। यह जमीन से किस चाल से टकराएगी?",
+      "optionsEn": [
+        "40 m/s",
+        "25 m/s",
+        "16 m/s",
+        "20 m/s"
+      ],
+      "optionsHi": [
+        "40 m/s",
+        "25 m/s",
+        "16 m/s",
+        "20 m/s"
+      ],
+      "correctIndex": 3,
+      "trick": "Giraane par speed = root(2gh). 20*h ka root nikal lo!",
+      "solutionSteps": [
+        "Initial speed u = 0, h = 20 m, g = 10 m/s^2",
+        "v = sqrt(2gh) = sqrt(400)",
+        "Impact speed v = 20 m/s"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q012",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "An object is dropped from rest from a height of 45 m (g = 10 m/s^2). With what speed does it hit the ground?",
+      "questionHi": "एक वस्तु को 45 m की ऊंचाई से विराम अवस्था से गिराया जाता है (g = 10 m/s^2)। यह जमीन से किस चाल से टकराएगी?",
+      "optionsEn": [
+        "60 m/s",
+        "26 m/s",
+        "30 m/s",
+        "35 m/s"
+      ],
+      "optionsHi": [
+        "60 m/s",
+        "26 m/s",
+        "30 m/s",
+        "35 m/s"
+      ],
+      "correctIndex": 2,
+      "trick": "Giraane par speed = root(2gh). 20*h ka root nikal lo!",
+      "solutionSteps": [
+        "Initial speed u = 0, h = 45 m, g = 10 m/s^2",
+        "v = sqrt(2gh) = sqrt(900)",
+        "Impact speed v = 30 m/s"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q013",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A train travels from A to B at 40 km/h and returns from B to A at 60 km/h. What is its average speed for the round trip?",
+      "questionHi": "एक ट्रेन A से B तक 40 km/h की चाल से जाती है और B से A तक 60 km/h की चाल से लौटती है। पूरी यात्रा की औसत चाल क्या है?",
+      "optionsEn": [
+        "44 km/h",
+        "50 km/h",
+        "52 km/h",
+        "48 km/h"
+      ],
+      "optionsHi": [
+        "44 km/h",
+        "50 km/h",
+        "52 km/h",
+        "48 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Barabar doori ke liye average speed = 2xy/(x+y), sidha average (x+y)/2 mat lena!",
+      "solutionSteps": [
+        "Equal distance both ways",
+        "Avg speed = 2 x 40 x 60 / (40+60) = 4800/100",
+        "Average speed = 48 km/h"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q014",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "What is the linear momentum of a body of mass 12 kg moving with a velocity of 15 m/s?",
+      "questionHi": "12 kg द्रव्यमान की एक वस्तु 15 m/s के वेग से गतिमान है। इसका रेखीय संवेग कितना होगा?",
+      "optionsEn": [
+        "27 kg m/s",
+        "180 kg m/s",
+        "90 kg m/s",
+        "200 kg m/s"
+      ],
+      "optionsHi": [
+        "27 kg m/s",
+        "180 kg m/s",
+        "90 kg m/s",
+        "200 kg m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "Momentum p = m x v. Units yaad rakho: kg m/s!",
+      "solutionSteps": [
+        "Mass m = 12 kg, velocity v = 15 m/s",
+        "p = m x v = 12 x 15",
+        "Linear momentum p = 180 kg m/s"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q015",
+      "ruleId": 0,
+      "topic": "Motion",
+      "questionEn": "A constant force acts on a 5 kg object for 4 s, increasing its velocity from 4 m/s to 24 m/s. Find the magnitude of the force.",
+      "questionHi": "5 kg की एक वस्तु पर 4 s के लिए एक नियत बल लगता है, जिससे उसका वेग 4 m/s से बढ़कर 24 m/s हो जाता है। बल का परिमाण ज्ञात कीजिए।",
+      "optionsEn": [
+        "120 N",
+        "20 N",
+        "30 N",
+        "25 N"
+      ],
+      "optionsHi": [
+        "120 N",
+        "20 N",
+        "30 N",
+        "25 N"
+      ],
+      "correctIndex": 3,
+      "trick": "Force = change in momentum / time = m(v-u)/t. Direct hit!",
+      "solutionSteps": [
+        "a = (v - u)/t = (24-4)/4 = 5 m/s^2",
+        "F = m x a = 5 x 5",
+        "Force F = 25 N"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q016",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "Calculate the kinetic energy of a body of mass 4 kg moving at a speed of 10 m/s.",
+      "questionHi": "10 m/s की चाल से चल रही 4 kg द्रव्यमान की वस्तु की गतिज ऊर्जा ज्ञात कीजिए।",
+      "optionsEn": [
+        "400 J",
+        "225 J",
+        "40 J",
+        "200 J"
+      ],
+      "optionsHi": [
+        "400 J",
+        "225 J",
+        "40 J",
+        "200 J"
+      ],
+      "correctIndex": 3,
+      "trick": "KE = half mv^2. Speed double hone par KE 4 guna hoti hai!",
+      "solutionSteps": [
+        "Given: m = 4 kg, v = 10 m/s",
+        "KE = 0.5 x 4 x 10^2 = 0.5 x 400",
+        "KE = 200 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q017",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "Calculate the kinetic energy of a body of mass 10 kg moving at a speed of 6 m/s.",
+      "questionHi": "6 m/s की चाल से चल रही 10 kg द्रव्यमान की वस्तु की गतिज ऊर्जा ज्ञात कीजिए।",
+      "optionsEn": [
+        "205 J",
+        "180 J",
+        "60 J",
+        "360 J"
+      ],
+      "optionsHi": [
+        "205 J",
+        "180 J",
+        "60 J",
+        "360 J"
+      ],
+      "correctIndex": 1,
+      "trick": "KE = half mv^2. Speed double hone par KE 4 guna hoti hai!",
+      "solutionSteps": [
+        "Given: m = 10 kg, v = 6 m/s",
+        "KE = 0.5 x 10 x 6^2 = 0.5 x 360",
+        "KE = 180 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q018",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "Calculate the kinetic energy of a body of mass 2 kg moving at a speed of 15 m/s.",
+      "questionHi": "15 m/s की चाल से चल रही 2 kg द्रव्यमान की वस्तु की गतिज ऊर्जा ज्ञात कीजिए।",
+      "optionsEn": [
+        "250 J",
+        "450 J",
+        "30 J",
+        "225 J"
+      ],
+      "optionsHi": [
+        "250 J",
+        "450 J",
+        "30 J",
+        "225 J"
+      ],
+      "correctIndex": 3,
+      "trick": "KE = half mv^2. Speed double hone par KE 4 guna hoti hai!",
+      "solutionSteps": [
+        "Given: m = 2 kg, v = 15 m/s",
+        "KE = 0.5 x 2 x 15^2 = 0.5 x 450",
+        "KE = 225 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q019",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "Find the gravitational potential energy of a 8 kg block kept at a height of 15 m above the ground (g = 10 m/s^2).",
+      "questionHi": "जमीन से 15 m की ऊंचाई पर रखे 8 kg के ब्लॉक की गुरुत्वीय स्थितिज ऊर्जा ज्ञात कीजिए (g = 10 m/s^2)।",
+      "optionsEn": [
+        "120 J",
+        "600 J",
+        "1400 J",
+        "1200 J"
+      ],
+      "optionsHi": [
+        "120 J",
+        "600 J",
+        "1400 J",
+        "1200 J"
+      ],
+      "correctIndex": 3,
+      "trick": "PE = mgh. g = 10 ho toh bass m x h ke aage ek zero chipkao!",
+      "solutionSteps": [
+        "Given: m = 8 kg, g = 10 m/s^2, h = 15 m",
+        "PE = m x g x h = 8 x 10 x 15",
+        "PE = 1200 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q020",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "Find the gravitational potential energy of a 25 kg block kept at a height of 12 m above the ground (g = 10 m/s^2).",
+      "questionHi": "जमीन से 12 m की ऊंचाई पर रखे 25 kg के ब्लॉक की गुरुत्वीय स्थितिज ऊर्जा ज्ञात कीजिए (g = 10 m/s^2)।",
+      "optionsEn": [
+        "3200 J",
+        "3000 J",
+        "300 J",
+        "1500 J"
+      ],
+      "optionsHi": [
+        "3200 J",
+        "3000 J",
+        "300 J",
+        "1500 J"
+      ],
+      "correctIndex": 1,
+      "trick": "PE = mgh. g = 10 ho toh bass m x h ke aage ek zero chipkao!",
+      "solutionSteps": [
+        "Given: m = 25 kg, g = 10 m/s^2, h = 12 m",
+        "PE = m x g x h = 25 x 10 x 12",
+        "PE = 3000 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q021",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "A force of 40 N pulls a crate through 10 m at an angle of 60 degrees to the horizontal. What is the work done?",
+      "questionHi": "40 N का एक बल क्षैतिज से 60 डिग्री के कोण पर एक क्रेट को 10 m तक खींचता है। किया गया कार्य कितना है?",
+      "optionsEn": [
+        "400 J",
+        "200 J",
+        "100 J",
+        "250 J"
+      ],
+      "optionsHi": [
+        "400 J",
+        "200 J",
+        "100 J",
+        "250 J"
+      ],
+      "correctIndex": 1,
+      "trick": "cos 60° = 1/2 hota hai, seedha F x d ko aadha kar do!",
+      "solutionSteps": [
+        "W = F x d x cos(theta)",
+        "W = 40 x 10 x cos(60°) = 400 x 0.5",
+        "Work done W = 200 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q022",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "A force of 50 N pulls a crate through 8 m at an angle of 60 degrees to the horizontal. What is the work done?",
+      "questionHi": "50 N का एक बल क्षैतिज से 60 डिग्री के कोण पर एक क्रेट को 8 m तक खींचता है। किया गया कार्य कितना है?",
+      "optionsEn": [
+        "200 J",
+        "100 J",
+        "400 J",
+        "250 J"
+      ],
+      "optionsHi": [
+        "200 J",
+        "100 J",
+        "400 J",
+        "250 J"
+      ],
+      "correctIndex": 0,
+      "trick": "cos 60° = 1/2 hota hai, seedha F x d ko aadha kar do!",
+      "solutionSteps": [
+        "W = F x d x cos(theta)",
+        "W = 50 x 8 x cos(60°) = 400 x 0.5",
+        "Work done W = 200 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q023",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "A person of mass 60 kg climbs a staircase of height 10 m in 20 s (g = 10 m/s^2). What is the power developed?",
+      "questionHi": "60 kg द्रव्यमान का एक व्यक्ति 20 s में 10 m ऊंची सीढ़ी चढ़ता है (g = 10 m/s^2)। उत्पन्न शक्ति ज्ञात कीजिए।",
+      "optionsEn": [
+        "300 W",
+        "400 W",
+        "150 W",
+        "600 W"
+      ],
+      "optionsHi": [
+        "300 W",
+        "400 W",
+        "150 W",
+        "600 W"
+      ],
+      "correctIndex": 0,
+      "trick": "Power = mgh / t. Time se divide karna mat bhoolna!",
+      "solutionSteps": [
+        "Work W = mgh = 60 x 10 x 10 = 6000 J",
+        "Power P = W/t = 6000/20",
+        "Power P = 300 W"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q024",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "A person of mass 50 kg climbs a staircase of height 20 m in 10 s (g = 10 m/s^2). What is the power developed?",
+      "questionHi": "50 kg द्रव्यमान का एक व्यक्ति 10 s में 20 m ऊंची सीढ़ी चढ़ता है (g = 10 m/s^2)। उत्पन्न शक्ति ज्ञात कीजिए।",
+      "optionsEn": [
+        "500 W",
+        "1100 W",
+        "2000 W",
+        "1000 W"
+      ],
+      "optionsHi": [
+        "500 W",
+        "1100 W",
+        "2000 W",
+        "1000 W"
+      ],
+      "correctIndex": 3,
+      "trick": "Power = mgh / t. Time se divide karna mat bhoolna!",
+      "solutionSteps": [
+        "Work W = mgh = 50 x 10 x 20 = 10000 J",
+        "Power P = W/t = 10000/10",
+        "Power P = 1000 W"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q025",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "A body of mass 4 kg has a linear momentum of 20 kg m/s. What is its kinetic energy?",
+      "questionHi": "4 kg द्रव्यमान की एक वस्तु का रेखीय संवेग 20 kg m/s है। इसकी गतिज ऊर्जा क्या है?",
+      "optionsEn": [
+        "100 J",
+        "50 J",
+        "80 J",
+        "70 J"
+      ],
+      "optionsHi": [
+        "100 J",
+        "50 J",
+        "80 J",
+        "70 J"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden CBT-2 shortcut: KE = p^2 / (2m). Har shift mein aata hai!",
+      "solutionSteps": [
+        "Formula: KE = p^2 / (2m)",
+        "KE = (20^2) / (2 x 4) = 400/8",
+        "KE = 50 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q026",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "If the linear momentum of a body is increased by 50%, by what percentage does its kinetic energy increase?",
+      "questionHi": "यदि किसी वस्तु के रेखीय संवेग में 50% की वृद्धि कर दी जाए, तो उसकी गतिज ऊर्जा में कितने प्रतिशत की वृद्धि होगी?",
+      "optionsEn": [
+        "225%",
+        "50%",
+        "125%",
+        "100%"
+      ],
+      "optionsHi": [
+        "225%",
+        "50%",
+        "125%",
+        "100%"
+      ],
+      "correctIndex": 2,
+      "trick": "Successive % trick: x + y + xy/100 = 50 + 50 + 25 = 125% seedha!",
+      "solutionSteps": [
+        "KE is proportional to p^2",
+        "New p = 1.5p so new KE = (1.5)^2 KE = 2.25 KE",
+        "% increase = (2.25 - 1) x 100 = 125%"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q027",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "How many Joules are equal to 2 kWh (units) of electrical energy?",
+      "questionHi": "विद्युत ऊर्जा की 2 kWh (यूनिट) कितने जूल के बराबर होती है?",
+      "optionsEn": [
+        "7.2 x 10^6 J",
+        "3.6 x 10^5 J",
+        "3.6 x 10^6 J",
+        "7.2 x 10^5 J"
+      ],
+      "optionsHi": [
+        "7.2 x 10^6 J",
+        "3.6 x 10^5 J",
+        "3.6 x 10^6 J",
+        "7.2 x 10^5 J"
+      ],
+      "correctIndex": 0,
+      "trick": "1 kWh = 3.6 x 10^6 J rat lo! 2 kWh matlab seedha double 7.2 x 10^6 J.",
+      "solutionSteps": [
+        "1 kWh = 3.6 x 10^6 J",
+        "Multiply by 2 for 2 kWh",
+        "2 x 3.6 x 10^6 J = 7.2 x 10^6 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q028",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "A force increases the speed of a 2 kg mass from 5 m/s to 10 m/s. Calculate the net work done by the force.",
+      "questionHi": "एक बल 2 kg द्रव्यमान की चाल को 5 m/s से बढ़ाकर 10 m/s कर देता है। बल द्वारा किया गया कुल कार्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "25 J",
+        "100 J",
+        "75 J",
+        "10 J"
+      ],
+      "optionsHi": [
+        "25 J",
+        "100 J",
+        "75 J",
+        "10 J"
+      ],
+      "correctIndex": 2,
+      "trick": "Work = change in KE = half m (v^2 - u^2). Force nikalne ki zarurat nahi!",
+      "solutionSteps": [
+        "KE_initial = 0.5x2x5^2 = 25 J",
+        "KE_final = 0.5x2x10^2 = 100 J",
+        "Net Work = 100 - 25 = 75 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q029",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "In which case is the work done by a force on an object strictly zero?",
+      "questionHi": "किस स्थिति में किसी वस्तु पर बल द्वारा किया गया कार्य बिल्कुल शून्य होता है?",
+      "optionsEn": [
+        "When force is opposite to displacement",
+        "When force acts at 60 degrees to displacement",
+        "When force is parallel to displacement",
+        "When force is perpendicular to displacement"
+      ],
+      "optionsHi": [
+        "When force is opposite to displacement",
+        "When force acts at 60 degrees to displacement",
+        "When force is parallel to displacement",
+        "When force is perpendicular to displacement"
+      ],
+      "correctIndex": 3,
+      "trick": "cos 90° = 0! Kuli sir pe saman rakh ke chale ya satellite ghoome, W = 0!",
+      "solutionSteps": [
+        "Work W = F d cos(theta)",
+        "If theta = 90°, cos 90° = 0",
+        "Therefore work done W = 0 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q030",
+      "ruleId": 0,
+      "topic": "Work-Energy",
+      "questionEn": "A 1000 W electric heater runs for 5 hours daily for 30 days. At Rs 6 per unit (kWh), what is the total electricity bill?",
+      "questionHi": "एक 1000 W का इलेक्ट्रिक हीटर 30 दिनों तक प्रतिदिन 5 घंटे चलता है। 6 रुपये प्रति यूनिट (kWh) की दर से कुल बिजली का बिल क्या होगा?",
+      "optionsEn": [
+        "Rs 1200",
+        "Rs 450",
+        "Rs 1500",
+        "Rs 900"
+      ],
+      "optionsHi": [
+        "Rs 1200",
+        "Rs 450",
+        "Rs 1500",
+        "Rs 900"
+      ],
+      "correctIndex": 3,
+      "trick": "Units = (Watt x Hours x Days) / 1000. Phir rate se multiply kar do!",
+      "solutionSteps": [
+        "Units = (1000 x 5 x 30) / 1000 = 150 kWh",
+        "Cost = 150 x 6",
+        "Total bill = Rs 900"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q031",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "Three resistors of 4 ohm, 6 ohm, and 10 ohm are connected in series. What is their equivalent resistance?",
+      "questionHi": "4 ओम, 6 ओम और 10 ओम के तीन प्रतिरोधक श्रेणीक्रम में जुड़े हैं। उनका तुल्य प्रतिरोध क्या है?",
+      "optionsEn": [
+        "15 ohm",
+        "20 ohm",
+        "30 ohm",
+        "1.9 ohm"
+      ],
+      "optionsHi": [
+        "15 ohm",
+        "20 ohm",
+        "30 ohm",
+        "1.9 ohm"
+      ],
+      "correctIndex": 1,
+      "trick": "Series mein seedha jod do: R_eq = R1 + R2 + R3!",
+      "solutionSteps": [
+        "In series, current is same and resistance adds",
+        "R_eq = 4 + 6 + 10",
+        "R_eq = 20 ohm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q032",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "Three resistors of 15 ohm, 25 ohm, and 40 ohm are connected in series. What is their equivalent resistance?",
+      "questionHi": "15 ओम, 25 ओम और 40 ओम के तीन प्रतिरोधक श्रेणीक्रम में जुड़े हैं। उनका तुल्य प्रतिरोध क्या है?",
+      "optionsEn": [
+        "7.6 ohm",
+        "80 ohm",
+        "90 ohm",
+        "75 ohm"
+      ],
+      "optionsHi": [
+        "7.6 ohm",
+        "80 ohm",
+        "90 ohm",
+        "75 ohm"
+      ],
+      "correctIndex": 1,
+      "trick": "Series mein seedha jod do: R_eq = R1 + R2 + R3!",
+      "solutionSteps": [
+        "In series, current is same and resistance adds",
+        "R_eq = 15 + 25 + 40",
+        "R_eq = 80 ohm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q033",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "Two resistors of 6 ohm and 12 ohm are connected in parallel. Find the equivalent resistance.",
+      "questionHi": "6 ओम और 12 ओम के दो प्रतिरोधक समांतरक्रम में जुड़े हैं। तुल्य प्रतिरोध ज्ञात कीजिए।",
+      "optionsEn": [
+        "3 ohm",
+        "18 ohm",
+        "6 ohm",
+        "4 ohm"
+      ],
+      "optionsHi": [
+        "3 ohm",
+        "18 ohm",
+        "6 ohm",
+        "4 ohm"
+      ],
+      "correctIndex": 3,
+      "trick": "Do resistor parallel shortcut: Product / Sum = (R1 x R2) / (R1 + R2)!",
+      "solutionSteps": [
+        "R_eq = (6 x 12) / (6 + 12)",
+        "R_eq = 72 / 18",
+        "Equivalent resistance = 4 ohm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q034",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "Two resistors of 20 ohm and 30 ohm are connected in parallel. Find the equivalent resistance.",
+      "questionHi": "20 ओम और 30 ओम के दो प्रतिरोधक समांतरक्रम में जुड़े हैं। तुल्य प्रतिरोध ज्ञात कीजिए।",
+      "optionsEn": [
+        "12 ohm",
+        "14 ohm",
+        "11 ohm",
+        "50 ohm"
+      ],
+      "optionsHi": [
+        "12 ohm",
+        "14 ohm",
+        "11 ohm",
+        "50 ohm"
+      ],
+      "correctIndex": 0,
+      "trick": "Do resistor parallel shortcut: Product / Sum = (R1 x R2) / (R1 + R2)!",
+      "solutionSteps": [
+        "R_eq = (20 x 30) / (20 + 30)",
+        "R_eq = 600 / 50",
+        "Equivalent resistance = 12 ohm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q035",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "Two resistors of 10 ohm and 15 ohm are connected in parallel. Find the equivalent resistance.",
+      "questionHi": "10 ओम और 15 ओम के दो प्रतिरोधक समांतरक्रम में जुड़े हैं। तुल्य प्रतिरोध ज्ञात कीजिए।",
+      "optionsEn": [
+        "8 ohm",
+        "5 ohm",
+        "6 ohm",
+        "25 ohm"
+      ],
+      "optionsHi": [
+        "8 ohm",
+        "5 ohm",
+        "6 ohm",
+        "25 ohm"
+      ],
+      "correctIndex": 2,
+      "trick": "Do resistor parallel shortcut: Product / Sum = (R1 x R2) / (R1 + R2)!",
+      "solutionSteps": [
+        "R_eq = (10 x 15) / (10 + 15)",
+        "R_eq = 150 / 25",
+        "Equivalent resistance = 6 ohm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q036",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "A potential difference of 24 V is applied across a resistor of 8 ohm. What is the current flowing through it?",
+      "questionHi": "8 ओम के प्रतिरोधक के सिरों पर 24 V का विभवांतर लगाया गया है। इसमें प्रवाहित धारा कितनी है?",
+      "optionsEn": [
+        "192 A",
+        "3 A",
+        "5 A",
+        "7 A"
+      ],
+      "optionsHi": [
+        "192 A",
+        "3 A",
+        "5 A",
+        "7 A"
+      ],
+      "correctIndex": 1,
+      "trick": "Ohm's triangle yaad rakho: I = V / R!",
+      "solutionSteps": [
+        "Given: V = 24 V, R = 8 ohm",
+        "By Ohm's law, I = V / R = 24 / 8",
+        "Current I = 3 A"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q037",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "A potential difference of 120 V is applied across a resistor of 15 ohm. What is the current flowing through it?",
+      "questionHi": "15 ओम के प्रतिरोधक के सिरों पर 120 V का विभवांतर लगाया गया है। इसमें प्रवाहित धारा कितनी है?",
+      "optionsEn": [
+        "12 A",
+        "10 A",
+        "1800 A",
+        "8 A"
+      ],
+      "optionsHi": [
+        "12 A",
+        "10 A",
+        "1800 A",
+        "8 A"
+      ],
+      "correctIndex": 3,
+      "trick": "Ohm's triangle yaad rakho: I = V / R!",
+      "solutionSteps": [
+        "Given: V = 120 V, R = 15 ohm",
+        "By Ohm's law, I = V / R = 120 / 15",
+        "Current I = 8 A"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q038",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "A current of 2 A flows through a 5 ohm resistor for 10 s. Calculate the heat produced.",
+      "questionHi": "5 ओम के प्रतिरोधक से 10 s तक 2 A की धारा प्रवाहित होती है। उत्पन्न ऊष्मा की गणना कीजिए।",
+      "optionsEn": [
+        "100 J",
+        "250 J",
+        "200 J",
+        "400 J"
+      ],
+      "optionsHi": [
+        "100 J",
+        "250 J",
+        "200 J",
+        "400 J"
+      ],
+      "correctIndex": 2,
+      "trick": "Joule's law: H = I-square R t. Current ka square karna mat bhoolna!",
+      "solutionSteps": [
+        "Given: I = 2 A, R = 5 ohm, t = 10 s",
+        "H = I^2 x R x t = 4 x 5 x 10",
+        "Heat H = 200 J"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q039",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "A current of 3 A flows through a 4 ohm resistor for 5 s. Calculate the heat produced.",
+      "questionHi": "4 ओम के प्रतिरोधक से 5 s तक 3 A की धारा प्रवाहित होती है। उत्पन्न ऊष्मा की गणना कीजिए।",
+      "optionsEn": [
+        "230 J",
+        "360 J",
+        "180 J",
+        "60 J"
+      ],
+      "optionsHi": [
+        "230 J",
+        "360 J",
+        "180 J",
+        "60 J"
+      ],
+      "correctIndex": 2,
+      "trick": "Joule's law: H = I-square R t. Current ka square karna mat bhoolna!",
+      "solutionSteps": [
+        "Given: I = 3 A, R = 4 ohm, t = 5 s",
+        "H = I^2 x R x t = 9 x 4 x 5",
+        "Heat H = 180 J"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q040",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "An electric appliance of resistance 100 ohm is connected to a 200 V supply. What power does it consume?",
+      "questionHi": "100 ओम प्रतिरोध का एक विद्युत उपकरण 200 V की सप्लाई से जुड़ा है। यह कितनी शक्ति की खपत करता है?",
+      "optionsEn": [
+        "400 W",
+        "20000 W",
+        "500 W",
+        "200 W"
+      ],
+      "optionsHi": [
+        "400 W",
+        "20000 W",
+        "500 W",
+        "200 W"
+      ],
+      "correctIndex": 0,
+      "trick": "Voltage aur Resistance diya ho toh P = V^2 / R lagao!",
+      "solutionSteps": [
+        "Formula: P = V^2 / R",
+        "P = (200 x 200) / 100 = 40000 / 100",
+        "Power P = 400 W"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q041",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "An electric appliance of resistance 110 ohm is connected to a 220 V supply. What power does it consume?",
+      "questionHi": "110 ओम प्रतिरोध का एक विद्युत उपकरण 220 V की सप्लाई से जुड़ा है। यह कितनी शक्ति की खपत करता है?",
+      "optionsEn": [
+        "220 W",
+        "440 W",
+        "540 W",
+        "24200 W"
+      ],
+      "optionsHi": [
+        "220 W",
+        "440 W",
+        "540 W",
+        "24200 W"
+      ],
+      "correctIndex": 1,
+      "trick": "Voltage aur Resistance diya ho toh P = V^2 / R lagao!",
+      "solutionSteps": [
+        "Formula: P = V^2 / R",
+        "P = (220 x 220) / 110 = 48400 / 110",
+        "Power P = 440 W"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q042",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "A uniform wire of resistance 5 ohm is stretched to double its original length (keeping volume constant). What is its new resistance?",
+      "questionHi": "5 ओम प्रतिरोध के एकसमान तार को खींचकर उसकी मूल लंबाई का दोगुना कर दिया जाता है (आयतन समान रखते हुए)। नया प्रतिरोध क्या होगा?",
+      "optionsEn": [
+        "10 ohm",
+        "20 ohm",
+        "2.5 ohm",
+        "40 ohm"
+      ],
+      "optionsHi": [
+        "10 ohm",
+        "20 ohm",
+        "2.5 ohm",
+        "40 ohm"
+      ],
+      "correctIndex": 1,
+      "trick": "Kheench kar n guna lamba karne par R_new = n^2 x R! Yahan 2^2 x 5 = 20.",
+      "solutionSteps": [
+        "Stretching keeps volume constant, so R is proportional to L^2",
+        "Length becomes 2L => R_new = 2^2 x R",
+        "R_new = 4 x 5 = 20 ohm"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q043",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "How much electric charge passes through a cross-section of a wire in 30 s if a steady current of 4 A flows through it?",
+      "questionHi": "यदि किसी तार में 4 A की स्थिर धारा प्रवाहित होती है, तो 30 s में उसके अनुप्रस्थ काट से कितना विद्युत आवेश गुजरेगा?",
+      "optionsEn": [
+        "60 C",
+        "120 C",
+        "150 C",
+        "34 C"
+      ],
+      "optionsHi": [
+        "60 C",
+        "120 C",
+        "150 C",
+        "34 C"
+      ],
+      "correctIndex": 1,
+      "trick": "Q = I x t (Quit yaad rakho!). Unit: Coulomb (C).",
+      "solutionSteps": [
+        "Given: I = 4 A, t = 30 s",
+        "Q = I x t = 4 x 30",
+        "Charge Q = 120 C"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q044",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "Approximately how many electrons constitute 1 Coulomb of electric charge?",
+      "questionHi": "लगभग कितने इलेक्ट्रॉन मिलकर 1 कूलॉम विद्युत आवेश बनाते हैं?",
+      "optionsEn": [
+        "1.6 x 10^18",
+        "1.6 x 10^19",
+        "6.25 x 10^18",
+        "6.25 x 10^19"
+      ],
+      "optionsHi": [
+        "1.6 x 10^18",
+        "1.6 x 10^19",
+        "6.25 x 10^18",
+        "6.25 x 10^19"
+      ],
+      "correctIndex": 2,
+      "trick": "1 C = 6.25 x 10^18 electrons — railway exam ka evergreen question!",
+      "solutionSteps": [
+        "Charge on 1 electron e = 1.6 x 10^-19 C",
+        "n = Q / e = 1 / (1.6 x 10^-19)",
+        "n = 6.25 x 10^18 electrons"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q045",
+      "ruleId": 0,
+      "topic": "Ohm's Law",
+      "questionEn": "How much work is done in moving a charge of 5 C across two points having a potential difference of 12 V?",
+      "questionHi": "12 V के विभवांतर वाले दो बिंदुओं के बीच 5 C के आवेश को ले जाने में कितना कार्य किया जाता है?",
+      "optionsEn": [
+        "80 J",
+        "30 J",
+        "17 J",
+        "60 J"
+      ],
+      "optionsHi": [
+        "80 J",
+        "30 J",
+        "17 J",
+        "60 J"
+      ],
+      "correctIndex": 3,
+      "trick": "W = V x Q (Voltage x Charge). Direct multiply!",
+      "solutionSteps": [
+        "Potential diff V = W / Q",
+        "W = V x Q = 12 x 5",
+        "Work done W = 60 J"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_phys_parallel_circuit.png"
+    },
+    {
+      "id": "mains_rail_science_num_100_q046",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "The radius of curvature of a concave mirror is 30 cm. What is its focal length (magnitude)?",
+      "questionHi": "एक अवतल दर्पण की वक्रता त्रिज्या 30 cm है। इसकी फोकस दूरी (परिमाण) क्या है?",
+      "optionsEn": [
+        "60 cm",
+        "15 cm",
+        "20 cm",
+        "12 cm"
+      ],
+      "optionsHi": [
+        "60 cm",
+        "15 cm",
+        "20 cm",
+        "12 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "f = R / 2 — seedha aadha kar do!",
+      "solutionSteps": [
+        "Relation: f = R / 2",
+        "f = 30 / 2",
+        "Focal length = 15 cm (sign is negative for concave mirror)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q047",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "The radius of curvature of a concave mirror is 44 cm. What is its focal length (magnitude)?",
+      "questionHi": "एक अवतल दर्पण की वक्रता त्रिज्या 44 cm है। इसकी फोकस दूरी (परिमाण) क्या है?",
+      "optionsEn": [
+        "27 cm",
+        "88 cm",
+        "19 cm",
+        "22 cm"
+      ],
+      "optionsHi": [
+        "27 cm",
+        "88 cm",
+        "19 cm",
+        "22 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "f = R / 2 — seedha aadha kar do!",
+      "solutionSteps": [
+        "Relation: f = R / 2",
+        "f = 44 / 2",
+        "Focal length = 22 cm (sign is negative for concave mirror)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q048",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "What is the power of a convex lens of focal length 50 cm?",
+      "questionHi": "50 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (पावर) क्या है?",
+      "optionsEn": [
+        "-2 D",
+        "+2 D",
+        "+4 D",
+        "+1.0 D"
+      ],
+      "optionsHi": [
+        "-2 D",
+        "+2 D",
+        "+4 D",
+        "+1.0 D"
+      ],
+      "correctIndex": 1,
+      "trick": "cm diya ho toh P = 100 / f lagao! Convex = +, Concave = -.",
+      "solutionSteps": [
+        "Convert f to m: f = 0.5 m",
+        "P = 1 / f = 100 / (50)",
+        "Power P = +2 D"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q049",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "What is the power of a concave lens of focal length -25 cm?",
+      "questionHi": "-25 cm फोकस दूरी वाले अवतल लेंस की क्षमता (पावर) क्या है?",
+      "optionsEn": [
+        "-8 D",
+        "-2.0 D",
+        "-4 D",
+        "+4 D"
+      ],
+      "optionsHi": [
+        "-8 D",
+        "-2.0 D",
+        "-4 D",
+        "+4 D"
+      ],
+      "correctIndex": 2,
+      "trick": "cm diya ho toh P = 100 / f lagao! Convex = +, Concave = -.",
+      "solutionSteps": [
+        "Convert f to m: f = -0.25 m",
+        "P = 1 / f = 100 / (-25)",
+        "Power P = -4 D"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q050",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "What is the power of a convex lens of focal length 20 cm?",
+      "questionHi": "20 cm फोकस दूरी वाले उत्तल लेंस की क्षमता (पावर) क्या है?",
+      "optionsEn": [
+        "+10 D",
+        "-5 D",
+        "+5 D",
+        "+2.5 D"
+      ],
+      "optionsHi": [
+        "+10 D",
+        "-5 D",
+        "+5 D",
+        "+2.5 D"
+      ],
+      "correctIndex": 2,
+      "trick": "cm diya ho toh P = 100 / f lagao! Convex = +, Concave = -.",
+      "solutionSteps": [
+        "Convert f to m: f = 0.2 m",
+        "P = 1 / f = 100 / (20)",
+        "Power P = +5 D"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q051",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "An object is placed 20 cm in front of a concave mirror of focal length 10 cm. Where is the image formed?",
+      "questionHi": "एक वस्तु 10 cm फोकस दूरी वाले अवतल दर्पण के सामने 20 cm की दूरी पर रखी है। प्रतिबिंब कहाँ बनेगा?",
+      "optionsEn": [
+        "-20 cm",
+        "20 cm",
+        "-30 cm",
+        "-10 cm"
+      ],
+      "optionsHi": [
+        "-20 cm",
+        "20 cm",
+        "-30 cm",
+        "-10 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Object C (2f) par ho toh image bhi C (2f) par hi banti hai!",
+      "solutionSteps": [
+        "u = -20 cm, f = -10 cm",
+        "1/v = 1/f - 1/u = 1/-10 - 1/-20",
+        "Image distance v = -20 cm (real, inverted, same size)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q052",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "An object is placed 30 cm in front of a concave mirror of focal length 15 cm. Where is the image formed?",
+      "questionHi": "एक वस्तु 15 cm फोकस दूरी वाले अवतल दर्पण के सामने 30 cm की दूरी पर रखी है। प्रतिबिंब कहाँ बनेगा?",
+      "optionsEn": [
+        "30 cm",
+        "-30 cm",
+        "-40 cm",
+        "-15 cm"
+      ],
+      "optionsHi": [
+        "30 cm",
+        "-30 cm",
+        "-40 cm",
+        "-15 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Object C (2f) par ho toh image bhi C (2f) par hi banti hai!",
+      "solutionSteps": [
+        "u = -30 cm, f = -15 cm",
+        "1/v = 1/f - 1/u = 1/-15 - 1/-30",
+        "Image distance v = -30 cm (real, inverted, same size)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q053",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "An object is placed at 20 cm in front of a convex lens of focal length 10 cm. Find the image distance v.",
+      "questionHi": "एक वस्तु 10 cm फोकस दूरी वाले उत्तल लेंस के सामने 20 cm पर रखी है। प्रतिबिंब दूरी v ज्ञात कीजिए।",
+      "optionsEn": [
+        "+10 cm",
+        "+30 cm",
+        "+20 cm",
+        "-20 cm"
+      ],
+      "optionsHi": [
+        "+10 cm",
+        "+30 cm",
+        "+20 cm",
+        "-20 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Lens formula: 1/v - 1/u = 1/f (plus/minus dhyan se — lens mein minus hota hai!).",
+      "solutionSteps": [
+        "f = +10 cm, u = -20 cm",
+        "1/v = 1/10 + 1/(-20) = -10/-200",
+        "Image distance v = +20 cm"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q054",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "An object is placed at 60 cm in front of a convex lens of focal length 20 cm. Find the image distance v.",
+      "questionHi": "एक वस्तु 20 cm फोकस दूरी वाले उत्तल लेंस के सामने 60 cm पर रखी है। प्रतिबिंब दूरी v ज्ञात कीजिए।",
+      "optionsEn": [
+        "+40 cm",
+        "+15 cm",
+        "+30 cm",
+        "-30 cm"
+      ],
+      "optionsHi": [
+        "+40 cm",
+        "+15 cm",
+        "+30 cm",
+        "-30 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Lens formula: 1/v - 1/u = 1/f (plus/minus dhyan se — lens mein minus hota hai!).",
+      "solutionSteps": [
+        "f = +20 cm, u = -60 cm",
+        "1/v = 1/20 + 1/(-60) = -40/-1200",
+        "Image distance v = +30 cm"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q055",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "The speed of light in glass is 2 x 10^8 m/s. Taking speed of light in vacuum as 3 x 10^8 m/s, what is the refractive index of glass?",
+      "questionHi": "कांच में प्रकाश की चाल 2 x 10^8 m/s है। निर्वात में प्रकाश की चाल 3 x 10^8 m/s मानते हुए कांच का अपवर्तनांक क्या है?",
+      "optionsEn": [
+        "0.67",
+        "1.5",
+        "1.33",
+        "2.0"
+      ],
+      "optionsHi": [
+        "0.67",
+        "1.5",
+        "1.33",
+        "2.0"
+      ],
+      "correctIndex": 1,
+      "trick": "n = c / v = 3 / 2 = 1.5. Apvartanank hamesha 1 se bada hota hai!",
+      "solutionSteps": [
+        "n = c / v",
+        "n = (3 x 10^8) / (2 x 10^8)",
+        "Refractive index n = 1.5"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q056",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "Two thin lenses of powers +4.5 D and -2.5 D are kept in contact. What is the focal length of the combination?",
+      "questionHi": "+4.5 D और -2.5 D क्षमता के दो पतले लेंस संपर्क में रखे गए हैं। इस संयोजन की फोकस दूरी क्या है?",
+      "optionsEn": [
+        "-50 cm",
+        "+50 cm",
+        "+25 cm",
+        "+100 cm"
+      ],
+      "optionsHi": [
+        "-50 cm",
+        "+50 cm",
+        "+25 cm",
+        "+100 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle P_net = P1 + P2 jodo, phir f = 100 / P_net cm mein nikalo!",
+      "solutionSteps": [
+        "P_net = 4.5 + (-2.5) = +2.0 D",
+        "f = 100 / 2.0",
+        "Focal length = +50 cm"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q057",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "Which type of mirror is used by dentists to obtain an enlarged, erect image of teeth?",
+      "questionHi": "दांतों का बड़ा और सीधा प्रतिबिंब देखने के लिए दंत चिकित्सक किस दर्पण का उपयोग करते हैं?",
+      "optionsEn": [
+        "Convex mirror",
+        "Concave mirror",
+        "Plane mirror",
+        "Cylindrical mirror"
+      ],
+      "optionsHi": [
+        "Convex mirror",
+        "Concave mirror",
+        "Plane mirror",
+        "Cylindrical mirror"
+      ],
+      "correctIndex": 1,
+      "trick": "Bada + seedha = Concave (object P aur F ke beech). Shaving/ENT/Dentist sab concave!",
+      "solutionSteps": [
+        "Object placed between Pole (P) and Focus (F) of concave mirror",
+        "Forms virtual, erect, and magnified image",
+        "Hence concave mirror is used"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q058",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "Which type of mirror is preferred as a rear-view mirror in vehicles?",
+      "questionHi": "वाहनों में पीछे का दृश्य देखने वाले दर्पण (रियर-व्यू मिरर) के रूप में किस दर्पण का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Parabolic mirror",
+        "Convex mirror",
+        "Concave mirror",
+        "Plane mirror"
+      ],
+      "optionsHi": [
+        "Parabolic mirror",
+        "Convex mirror",
+        "Concave mirror",
+        "Plane mirror"
+      ],
+      "correctIndex": 1,
+      "trick": "Rear-view mein hamesha Convex — seedha, chhota aur wide field of view!",
+      "solutionSteps": [
+        "Convex mirror always forms virtual, erect, diminished images",
+        "Provides a wider field of view of traffic behind",
+        "Ideal for rear-view mirrors"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q059",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "Which lens is used to correct Myopia (nearsightedness)?",
+      "questionHi": "निकट दृष्टि दोष (मायोपिया) को ठीक करने के लिए किस लेंस का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Convex lens",
+        "Concave lens",
+        "Cylindrical lens",
+        "Bifocal lens"
+      ],
+      "optionsHi": [
+        "Convex lens",
+        "Concave lens",
+        "Cylindrical lens",
+        "Bifocal lens"
+      ],
+      "correctIndex": 1,
+      "trick": "Nikat (Myopia) = Avatal (Concave)! Door (Hypermetropia) = Uttal (Convex)!",
+      "solutionSteps": [
+        "In Myopia, distant image forms in front of retina",
+        "Concave (diverging) lens pushes focus back onto retina",
+        "Corrected using concave lens"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q060",
+      "ruleId": 0,
+      "topic": "Mirrors & Lenses",
+      "questionEn": "What is the SI unit of the power of a lens?",
+      "questionHi": "लेंस की क्षमता (पावर) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Watt",
+        "Candela",
+        "Dioptre",
+        "Tesla"
+      ],
+      "optionsHi": [
+        "Watt",
+        "Candela",
+        "Dioptre",
+        "Tesla"
+      ],
+      "correctIndex": 2,
+      "trick": "Power of lens = 1/f(m), unit Dioptre (D = m^-1).",
+      "solutionSteps": [
+        "P = 1 / f where f is in metres",
+        "SI unit is m^-1",
+        "Named Dioptre (D)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q061",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "Convert 37°C into degrees Fahrenheit.",
+      "questionHi": "37°C को डिग्री फ़ारेनहाइट में बदलिए।",
+      "optionsEn": [
+        "98.6°F",
+        "88.6°F",
+        "69°F",
+        "108.6°F"
+      ],
+      "optionsHi": [
+        "98.6°F",
+        "88.6°F",
+        "69°F",
+        "108.6°F"
+      ],
+      "correctIndex": 0,
+      "trick": "F = 1.8 C + 32! 37°C body temp = 98.6°F direct yaad rakho.",
+      "solutionSteps": [
+        "Formula: F = (9/5)C + 32",
+        "F = (9/5)x37 + 32 = 66.6 + 32",
+        "98.6°F"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q062",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "Convert 100°C into degrees Fahrenheit.",
+      "questionHi": "100°C को डिग्री फ़ारेनहाइट में बदलिए।",
+      "optionsEn": [
+        "222.0°F",
+        "202.0°F",
+        "132°F",
+        "212°F"
+      ],
+      "optionsHi": [
+        "222.0°F",
+        "202.0°F",
+        "132°F",
+        "212°F"
+      ],
+      "correctIndex": 3,
+      "trick": "F = 1.8 C + 32! 37°C body temp = 98.6°F direct yaad rakho.",
+      "solutionSteps": [
+        "Formula: F = (9/5)C + 32",
+        "F = (9/5)x100 + 32 = 180.0 + 32",
+        "212°F"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q063",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "At what temperature do the Celsius and Fahrenheit scales show the exact same reading?",
+      "questionHi": "किस तापमान पर सेल्सियस और फ़ारेनहाइट पैमाने बिल्कुल समान मान दर्शाते हैं?",
+      "optionsEn": [
+        "0°",
+        "-273°",
+        "-40°",
+        "32°"
+      ],
+      "optionsHi": [
+        "0°",
+        "-273°",
+        "-40°",
+        "32°"
+      ],
+      "correctIndex": 2,
+      "trick": "Universal GK fact: -40°C = -40°F!",
+      "solutionSteps": [
+        "Set C = F in C/5 = (F-32)/9",
+        "9C = 5C - 160 => 4C = -160",
+        "C = F = -40°"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q064",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "Convert 27°C to the Kelvin scale (taking 0°C = 273 K).",
+      "questionHi": "27°C को केल्विन पैमाने में बदलिए (0°C = 273 K मानते हुए)।",
+      "optionsEn": [
+        "246 K",
+        "400 K",
+        "200 K",
+        "300 K"
+      ],
+      "optionsHi": [
+        "246 K",
+        "400 K",
+        "200 K",
+        "300 K"
+      ],
+      "correctIndex": 3,
+      "trick": "Kelvin = Celsius + 273. Seedha jod do!",
+      "solutionSteps": [
+        "Formula: K = C + 273",
+        "K = 27 + 273",
+        "Temperature = 300 K"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q065",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "Convert 127°C to the Kelvin scale (taking 0°C = 273 K).",
+      "questionHi": "127°C को केल्विन पैमाने में बदलिए (0°C = 273 K मानते हुए)।",
+      "optionsEn": [
+        "500 K",
+        "300 K",
+        "400 K",
+        "146 K"
+      ],
+      "optionsHi": [
+        "500 K",
+        "300 K",
+        "400 K",
+        "146 K"
+      ],
+      "correctIndex": 2,
+      "trick": "Kelvin = Celsius + 273. Seedha jod do!",
+      "solutionSteps": [
+        "Formula: K = C + 273",
+        "K = 127 + 273",
+        "Temperature = 400 K"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q066",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "How much heat is required to raise the temperature of 2 kg of a substance (specific heat 4200 J/kg·K) by 10°C?",
+      "questionHi": "2 kg पदार्थ (विशिष्ट ऊष्मा 4200 J/kg·K) का तापमान 10°C बढ़ाने के लिए कितनी ऊष्मा आवश्यक होगी?",
+      "optionsEn": [
+        "84000 J",
+        "42000 J",
+        "8400 J",
+        "168000 J"
+      ],
+      "optionsHi": [
+        "84000 J",
+        "42000 J",
+        "8400 J",
+        "168000 J"
+      ],
+      "correctIndex": 0,
+      "trick": "Q = m c delta-T. Teeno ko seedha multiply maaro!",
+      "solutionSteps": [
+        "Given: m = 2 kg, c = 4200 J/kg·K, dT = 10 K",
+        "Q = 2 x 4200 x 10",
+        "Heat Q = 84000 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q067",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "How much heat is required to raise the temperature of 5 kg of a substance (specific heat 420 J/kg·K) by 20°C?",
+      "questionHi": "5 kg पदार्थ (विशिष्ट ऊष्मा 420 J/kg·K) का तापमान 20°C बढ़ाने के लिए कितनी ऊष्मा आवश्यक होगी?",
+      "optionsEn": [
+        "84000 J",
+        "21000 J",
+        "42000 J",
+        "2100 J"
+      ],
+      "optionsHi": [
+        "84000 J",
+        "21000 J",
+        "42000 J",
+        "2100 J"
+      ],
+      "correctIndex": 2,
+      "trick": "Q = m c delta-T. Teeno ko seedha multiply maaro!",
+      "solutionSteps": [
+        "Given: m = 5 kg, c = 420 J/kg·K, dT = 20 K",
+        "Q = 5 x 420 x 20",
+        "Heat Q = 42000 J"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q068",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "How much heat is required to melt 2 kg of ice at 0°C into water at 0°C? (Latent heat of fusion = 336 kJ/kg)",
+      "questionHi": "0°C पर 2 kg बर्फ को 0°C के पानी में पिघलाने के लिए कितनी ऊष्मा चाहिए? (गलन की गुप्त ऊष्मा = 336 kJ/kg)",
+      "optionsEn": [
+        "336 kJ",
+        "672 kJ",
+        "572 kJ",
+        "1344 kJ"
+      ],
+      "optionsHi": [
+        "336 kJ",
+        "672 kJ",
+        "572 kJ",
+        "1344 kJ"
+      ],
+      "correctIndex": 1,
+      "trick": "Phase change mein temperature constant: Q = m x L!",
+      "solutionSteps": [
+        "Formula: Q = m x L",
+        "Q = 2 x 336",
+        "Heat required = 672 kJ"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q069",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "Which mode of heat transfer does NOT require any material medium?",
+      "questionHi": "ऊष्मा संचरण की किस विधि के लिए किसी भौतिक माध्यम की आवश्यकता नहीं होती?",
+      "optionsEn": [
+        "Convection",
+        "Conduction",
+        "Radiation",
+        "Both conduction and convection"
+      ],
+      "optionsHi": [
+        "Convection",
+        "Conduction",
+        "Radiation",
+        "Both conduction and convection"
+      ],
+      "correctIndex": 2,
+      "trick": "Sooraj ki garmi vacuum se aati hai = Radiation (Vikiran)!",
+      "solutionSteps": [
+        "Conduction needs solids, convection needs fluids",
+        "Radiation transfers heat via electromagnetic waves",
+        "No medium required"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q070",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "At what temperature does pure water have its maximum density?",
+      "questionHi": "शुद्ध जल का घनत्व किस तापमान पर अधिकतम होता है?",
+      "optionsEn": [
+        "100°C",
+        "-4°C",
+        "0°C",
+        "4°C"
+      ],
+      "optionsHi": [
+        "100°C",
+        "-4°C",
+        "0°C",
+        "4°C"
+      ],
+      "correctIndex": 3,
+      "trick": "Paani ka anomalous expansion: 4°C par maximum density, minimum volume!",
+      "solutionSteps": [
+        "On heating ice-water from 0°C to 4°C, volume contracts",
+        "Density reaches maximum at 4°C (1 g/cm^3)",
+        "Above 4°C it expands normally"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q071",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "What is the SI unit of specific heat capacity?",
+      "questionHi": "विशिष्ट ऊष्मा धारिता का SI मात्रक क्या है?",
+      "optionsEn": [
+        "W/(m·K)",
+        "J/K",
+        "J/(kg·K)",
+        "cal/g"
+      ],
+      "optionsHi": [
+        "W/(m·K)",
+        "J/K",
+        "J/(kg·K)",
+        "cal/g"
+      ],
+      "correctIndex": 2,
+      "trick": "Q = m c dT se c = Q/(m dT) = J/(kg·K) nikal lo!",
+      "solutionSteps": [
+        "From Q = m c dT => c = Q / (m x dT)",
+        "Substitute SI units: J, kg, K",
+        "SI unit = J/(kg·K)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q072",
+      "ruleId": 0,
+      "topic": "Heat",
+      "questionEn": "What is absolute zero temperature on the Celsius scale?",
+      "questionHi": "सेल्सियस पैमाने पर परम शून्य तापमान क्या होता है?",
+      "optionsEn": [
+        "-40°C",
+        "-273.15°C",
+        "0°C",
+        "-100°C"
+      ],
+      "optionsHi": [
+        "-40°C",
+        "-273.15°C",
+        "0°C",
+        "-100°C"
+      ],
+      "correctIndex": 1,
+      "trick": "0 K = -273.15°C — isse neeche temperature impossible!",
+      "solutionSteps": [
+        "Kelvin scale starts at 0 K (absolute zero)",
+        "C = K - 273.15",
+        "C = 0 - 273.15 = -273.15°C"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q073",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "How many moles are present in 88 g of CO2 (molar mass = 44 g/mol)?",
+      "questionHi": "88 g CO2 में कितने मोल होते हैं (मोलर द्रव्यमान = 44 g/mol)?",
+      "optionsEn": [
+        "1 mol",
+        "2 mol",
+        "4 mol",
+        "3 mol"
+      ],
+      "optionsHi": [
+        "1 mol",
+        "2 mol",
+        "4 mol",
+        "3 mol"
+      ],
+      "correctIndex": 1,
+      "trick": "Moles n = diya gaya mass / molar mass!",
+      "solutionSteps": [
+        "Given mass = 88 g, Molar mass = 44 g/mol",
+        "n = m / M = 88 / 44",
+        "Moles = 2 mol"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q074",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "How many moles are present in 90 g of H2O (molar mass = 18 g/mol)?",
+      "questionHi": "90 g H2O में कितने मोल होते हैं (मोलर द्रव्यमान = 18 g/mol)?",
+      "optionsEn": [
+        "4 mol",
+        "5 mol",
+        "6 mol",
+        "7 mol"
+      ],
+      "optionsHi": [
+        "4 mol",
+        "5 mol",
+        "6 mol",
+        "7 mol"
+      ],
+      "correctIndex": 1,
+      "trick": "Moles n = diya gaya mass / molar mass!",
+      "solutionSteps": [
+        "Given mass = 90 g, Molar mass = 18 g/mol",
+        "n = m / M = 90 / 18",
+        "Moles = 5 mol"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q075",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "How many moles are present in 250 g of CaCO3 (molar mass = 100 g/mol)?",
+      "questionHi": "250 g CaCO3 में कितने मोल होते हैं (मोलर द्रव्यमान = 100 g/mol)?",
+      "optionsEn": [
+        "3 mol",
+        "1 mol",
+        "4 mol",
+        "2 mol"
+      ],
+      "optionsHi": [
+        "3 mol",
+        "1 mol",
+        "4 mol",
+        "2 mol"
+      ],
+      "correctIndex": 3,
+      "trick": "Moles n = diya gaya mass / molar mass!",
+      "solutionSteps": [
+        "Given mass = 250 g, Molar mass = 100 g/mol",
+        "n = m / M = 250 / 100",
+        "Moles = 2 mol"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q076",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "Calculate the molar mass of sulphuric acid (H2SO4). (H=1, C=12, O=16, S=32)",
+      "questionHi": "H2SO4 का मोलर द्रव्यमान ज्ञात कीजिए। (H=1, C=12, O=16, S=32)",
+      "optionsEn": [
+        "86 g/mol",
+        "98 g/mol",
+        "100 g/mol",
+        "114 g/mol"
+      ],
+      "optionsHi": [
+        "86 g/mol",
+        "98 g/mol",
+        "100 g/mol",
+        "114 g/mol"
+      ],
+      "correctIndex": 1,
+      "trick": "Har element ka atomic mass x count karke jod do — H2SO4=98, Glucose=180 rat lo!",
+      "solutionSteps": [
+        "Sum atomic masses in H2SO4",
+        "Total = 98 u",
+        "Molar mass = 98 g/mol"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q077",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "Calculate the molar mass of glucose (C6H12O6). (H=1, C=12, O=16, S=32)",
+      "questionHi": "C6H12O6 का मोलर द्रव्यमान ज्ञात कीजिए। (H=1, C=12, O=16, S=32)",
+      "optionsEn": [
+        "168 g/mol",
+        "182 g/mol",
+        "180 g/mol",
+        "196 g/mol"
+      ],
+      "optionsHi": [
+        "168 g/mol",
+        "182 g/mol",
+        "180 g/mol",
+        "196 g/mol"
+      ],
+      "correctIndex": 2,
+      "trick": "Har element ka atomic mass x count karke jod do — H2SO4=98, Glucose=180 rat lo!",
+      "solutionSteps": [
+        "Sum atomic masses in C6H12O6",
+        "Total = 180 u",
+        "Molar mass = 180 g/mol"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q078",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "What is the mass of 3 moles of NaCl (Na = 23, Cl = 35.5)?",
+      "questionHi": "NaCl के 3 मोल का द्रव्यमान कितना होगा (Na = 23, Cl = 35.5)?",
+      "optionsEn": [
+        "175.5 g",
+        "58.5 g",
+        "117.0 g",
+        "150.5 g"
+      ],
+      "optionsHi": [
+        "175.5 g",
+        "58.5 g",
+        "117.0 g",
+        "150.5 g"
+      ],
+      "correctIndex": 0,
+      "trick": "NaCl = 58.5 g/mol. 3 x 58.5 = 175.5 g!",
+      "solutionSteps": [
+        "Molar mass of NaCl = 23 + 35.5 = 58.5 g/mol",
+        "Mass = n x M = 3 x 58.5",
+        "Mass = 175.5 g"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q079",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "What volume is occupied by 2 moles of an ideal gas at STP (molar volume = 22.4 L/mol)?",
+      "questionHi": "STP पर 2 मोल आदर्श गैस कितना आयतन घेरती है (मोलर आयतन = 22.4 L/mol)?",
+      "optionsEn": [
+        "22.4 L",
+        "44.8 L",
+        "67.2 L",
+        "11.2 L"
+      ],
+      "optionsHi": [
+        "22.4 L",
+        "44.8 L",
+        "67.2 L",
+        "11.2 L"
+      ],
+      "correctIndex": 1,
+      "trick": "1 mole gas STP par = 22.4 L! 2 mole = 44.8 L.",
+      "solutionSteps": [
+        "At STP, 1 mol gas occupies 22.4 L",
+        "Volume = 2 x 22.4",
+        "Volume = 44.8 L"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q080",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "What is the value of Avogadro's constant (N_A)?",
+      "questionHi": "आवोगाद्रो स्थिरांक (N_A) का मान कितना होता है?",
+      "optionsEn": [
+        "3.0 x 10^8 mol^-1",
+        "6.022 x 10^22 mol^-1",
+        "6.022 x 10^23 mol^-1",
+        "1.602 x 10^19 mol^-1"
+      ],
+      "optionsHi": [
+        "3.0 x 10^8 mol^-1",
+        "6.022 x 10^22 mol^-1",
+        "6.022 x 10^23 mol^-1",
+        "1.602 x 10^19 mol^-1"
+      ],
+      "correctIndex": 2,
+      "trick": "6.022 x 10^23 = 1 mole particles — chemistry ka base number!",
+      "solutionSteps": [
+        "1 mole contains exactly Avogadro's number of entities",
+        "N_A = 6.022 x 10^23 mol^-1"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q081",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "What is the percentage by mass of Carbon in methane (CH4)? (C=12, H=1)",
+      "questionHi": "मीथेन (CH4) में द्रव्यमान के अनुसार कार्बन का प्रतिशत कितना है? (C=12, H=1)",
+      "optionsEn": [
+        "25%",
+        "60%",
+        "50%",
+        "75%"
+      ],
+      "optionsHi": [
+        "25%",
+        "60%",
+        "50%",
+        "75%"
+      ],
+      "correctIndex": 3,
+      "trick": "% = (element mass / total molar mass) x 100 = 12/16 x 100 = 75%!",
+      "solutionSteps": [
+        "Molar mass of CH4 = 12 + 4 = 16 g/mol",
+        "% C = (12/16) x 100",
+        "% Carbon = 75%"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q082",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "How many molecules are present in 0.5 mole of O2 gas?",
+      "questionHi": "O2 गैस के 0.5 मोल में कितने अणु उपस्थित होते हैं?",
+      "optionsEn": [
+        "1.505 x 10^23",
+        "6.022 x 10^23",
+        "1.204 x 10^24",
+        "3.011 x 10^23"
+      ],
+      "optionsHi": [
+        "1.505 x 10^23",
+        "6.022 x 10^23",
+        "1.204 x 10^24",
+        "3.011 x 10^23"
+      ],
+      "correctIndex": 3,
+      "trick": "0.5 mole = N_A ko aadha kar do: 3.011 x 10^23!",
+      "solutionSteps": [
+        "Molecules = n x N_A",
+        "0.5 x 6.022 x 10^23",
+        "3.011 x 10^23 molecules"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q083",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "What is the empirical formula of glucose (C6H12O6)?",
+      "questionHi": "ग्लूकोज (C6H12O6) का मूलानुपाती सूत्र क्या है?",
+      "optionsEn": [
+        "C2H4O2",
+        "CHO",
+        "C3H6O3",
+        "CH2O"
+      ],
+      "optionsHi": [
+        "C2H4O2",
+        "CHO",
+        "C3H6O3",
+        "CH2O"
+      ],
+      "correctIndex": 3,
+      "trick": "Subscripts ka GCD (6) se divide kar do: C6H12O6 -> CH2O!",
+      "solutionSteps": [
+        "Ratio C:H:O = 6:12:6",
+        "Divide by 6 to get simplest ratio 1:2:1",
+        "Empirical formula = CH2O"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q084",
+      "ruleId": 0,
+      "topic": "Mole Concept",
+      "questionEn": "Calculate the molarity of a solution containing 2 moles of solute dissolved in 4 L of solution.",
+      "questionHi": "4 L विलयन में 2 मोल विलेय घुला है। विलयन की मोलरता ज्ञात कीजिए।",
+      "optionsEn": [
+        "1.0 M",
+        "8.0 M",
+        "2.0 M",
+        "0.5 M"
+      ],
+      "optionsHi": [
+        "1.0 M",
+        "8.0 M",
+        "2.0 M",
+        "0.5 M"
+      ],
+      "correctIndex": 3,
+      "trick": "Molarity M = moles / Litres = 2 / 4 = 0.5 M!",
+      "solutionSteps": [
+        "Formula: M = n / V(L)",
+        "M = 2 / 4",
+        "Molarity = 0.5 M"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q085",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "In the balanced equation a Fe + b H2O -> c Fe3O4 + d H2, what are the values of (a, b, c, d)?",
+      "questionHi": "संतुलित समीकरण a Fe + b H2O -> c Fe3O4 + d H2 में (a, b, c, d) के मान क्या हैं?",
+      "optionsEn": [
+        "1, 4, 1, 4",
+        "3, 4, 1, 4",
+        "2, 3, 1, 3",
+        "3, 2, 1, 2"
+      ],
+      "optionsHi": [
+        "1, 4, 1, 4",
+        "3, 4, 1, 4",
+        "2, 3, 1, 3",
+        "3, 2, 1, 2"
+      ],
+      "correctIndex": 1,
+      "trick": "NCERT Class 10 classic: 3Fe + 4H2O -> Fe3O4 + 4H2 (3-4-1-4 rat lo!)",
+      "solutionSteps": [
+        "Balance Fe: 3 on LHS gives Fe3O4 on RHS",
+        "Balance O: 4 H2O gives 4 O",
+        "Balance H: 4 H2 => (3, 4, 1, 4)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q086",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "What is the coefficient of O2 when the equation C3H8 + x O2 -> 3 CO2 + 4 H2O is balanced?",
+      "questionHi": "जब समीकरण C3H8 + x O2 -> 3 CO2 + 4 H2O को संतुलित किया जाता है, तो O2 का गुणांक क्या होता है?",
+      "optionsEn": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "optionsHi": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "correctIndex": 1,
+      "trick": "RHS par total O gin lo: 3x2 + 4x1 = 10, aadha = 5 O2!",
+      "solutionSteps": [
+        "Total O atoms on RHS = (3x2) + (4x1) = 10",
+        "Divide by 2 for O2 molecules",
+        "Coefficient x = 5"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q087",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "Which law is directly satisfied when a chemical equation is balanced?",
+      "questionHi": "रासायनिक समीकरण को संतुलित करते समय किस नियम का सीधा पालन होता है?",
+      "optionsEn": [
+        "Law of conservation of mass",
+        "Avogadro's law",
+        "Law of multiple proportions",
+        "Boyle's law"
+      ],
+      "optionsHi": [
+        "Law of conservation of mass",
+        "Avogadro's law",
+        "Law of multiple proportions",
+        "Boyle's law"
+      ],
+      "correctIndex": 0,
+      "trick": "Balance matlab mass same: Na atom create hoga na destroy!",
+      "solutionSteps": [
+        "Atoms cannot be created or destroyed in a chemical reaction",
+        "Total reactant mass equals total product mass",
+        "Law of conservation of mass"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q088",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "In the balanced reaction N2 + 3 H2 -> 2 NH3 (Haber process), how many moles of NH3 are formed from 6 moles of H2 (with excess N2)?",
+      "questionHi": "संतुलित अभिक्रिया N2 + 3 H2 -> 2 NH3 (हैबर प्रक्रम) में अधिक N2 के साथ 6 मोल H2 से NH3 के कितने मोल बनेंगे?",
+      "optionsEn": [
+        "2 mol",
+        "4 mol",
+        "3 mol",
+        "6 mol"
+      ],
+      "optionsHi": [
+        "2 mol",
+        "4 mol",
+        "3 mol",
+        "6 mol"
+      ],
+      "correctIndex": 1,
+      "trick": "Ratio H2 : NH3 = 3 : 2! 3 se 2 banta hai toh 6 se 4 banega!",
+      "solutionSteps": [
+        "Stoichiometry: 3 mol H2 yields 2 mol NH3",
+        "For 6 mol H2 (double)",
+        "2 x 2 = 4 mol NH3"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q089",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "Which type of reaction is CaCO3 -> CaO + CO2 (on heating)?",
+      "questionHi": "CaCO3 -> CaO + CO2 (गर्म करने पर) किस प्रकार की अभिक्रिया है?",
+      "optionsEn": [
+        "Neutralization",
+        "Thermal decomposition",
+        "Combination",
+        "Displacement"
+      ],
+      "optionsHi": [
+        "Neutralization",
+        "Thermal decomposition",
+        "Combination",
+        "Displacement"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek cheez toot kar do bane (heat se) = Thermal Decomposition!",
+      "solutionSteps": [
+        "Single reactant CaCO3 breaks into two products",
+        "Heat is supplied for breakdown",
+        "Thermal decomposition reaction"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q090",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "What is the coefficient of H2 when Al + HCl -> AlCl3 + H2 is balanced in smallest whole numbers?",
+      "questionHi": "जब Al + HCl -> AlCl3 + H2 को सबसे छोटे पूर्णांकों में संतुलित किया जाता है, तो H2 का गुणांक क्या होगा?",
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "optionsHi": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correctIndex": 2,
+      "trick": "2Al + 6HCl -> 2AlCl3 + 3H2! So H2 ka coefficient = 3.",
+      "solutionSteps": [
+        "Balanced: 2 Al + 6 HCl -> 2 AlCl3 + 3 H2",
+        "Check: 2 Al, 6 H, 6 Cl each side",
+        "Coefficient of H2 = 3"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q091",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "In a redox reaction, oxidation corresponds to:",
+      "questionHi": "रेडॉक्स अभिक्रिया में ऑक्सीकरण का अर्थ क्या होता है?",
+      "optionsEn": [
+        "Gain of hydrogen",
+        "Loss of electrons",
+        "Gain of electrons",
+        "Loss of oxygen"
+      ],
+      "optionsHi": [
+        "Gain of hydrogen",
+        "Loss of electrons",
+        "Gain of electrons",
+        "Loss of oxygen"
+      ],
+      "correctIndex": 1,
+      "trick": "OIL RIG yaad rakho: Oxidation Is Loss, Reduction Is Gain (of electrons)!",
+      "solutionSteps": [
+        "Electronic concept: Oxidation = loss of electrons",
+        "Increases oxidation state",
+        "Reduction = gain of electrons"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q092",
+      "ruleId": 0,
+      "topic": "Chemical Balancing",
+      "questionEn": "What is the pH of a neutral aqueous solution at 25°C?",
+      "questionHi": "25°C पर उदासीन जलीय विलयन का pH मान क्या होता है?",
+      "optionsEn": [
+        "14",
+        "7",
+        "0",
+        "5"
+      ],
+      "optionsHi": [
+        "14",
+        "7",
+        "0",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "pH scale: 7 neutral, <7 acid, >7 base!",
+      "solutionSteps": [
+        "At 25°C, [H+] = 10^-7 M",
+        "pH = -log[H+] = -log(10^-7)",
+        "pH = 7"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q093",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "How does atomic radius generally change as we move left to right across a period in the periodic table?",
+      "questionHi": "आवर्त सारणी में एक आवर्त में बाएं से दाएं जाने पर परमाणु त्रिज्या सामान्यतः कैसे बदलती है?",
+      "optionsEn": [
+        "Decreases",
+        "Increases",
+        "Remains constant",
+        "First increases then decreases"
+      ],
+      "optionsHi": [
+        "Decreases",
+        "Increases",
+        "Remains constant",
+        "First increases then decreases"
+      ],
+      "correctIndex": 0,
+      "trick": "Left to right nuclear pull badhta hai -> atom chhota hota hai (Decreases)!",
+      "solutionSteps": [
+        "Same shell, increasing nuclear charge",
+        "Stronger pull on valence electrons",
+        "Atomic radius decreases left to right"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q094",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "Which element has the highest electronegativity on the Pauling scale?",
+      "questionHi": "पॉलिंग पैमाने पर किस तत्व की विद्युत ऋणात्मकता सबसे अधिक होती है?",
+      "optionsEn": [
+        "Chlorine",
+        "Oxygen",
+        "Nitrogen",
+        "Fluorine"
+      ],
+      "optionsHi": [
+        "Chlorine",
+        "Oxygen",
+        "Nitrogen",
+        "Fluorine"
+      ],
+      "correctIndex": 3,
+      "trick": "FON yaad rakho: Fluorine (4.0) sabse upar, phir Oxygen (3.5), phir Nitrogen!",
+      "solutionSteps": [
+        "Smallest size + highest nuclear attraction among halogens",
+        "Fluorine has Pauling value ~3.98 (4.0)",
+        "Highest electronegativity"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q095",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "Which element has the highest electron affinity (electron gain enthalpy) among halogens?",
+      "questionHi": "हैलोजन में किस तत्व की इलेक्ट्रॉन बंधुता (इलेक्ट्रॉन लब्धि एन्थैल्पी) सबसे अधिक होती है?",
+      "optionsEn": [
+        "Bromine",
+        "Chlorine",
+        "Fluorine",
+        "Iodine"
+      ],
+      "optionsHi": [
+        "Bromine",
+        "Chlorine",
+        "Fluorine",
+        "Iodine"
+      ],
+      "correctIndex": 1,
+      "trick": "Classic CBT-2 trap! Electronegativity = F, Electron Affinity = Cl!",
+      "solutionSteps": [
+        "Fluorine is very small causing inter-electronic repulsion",
+        "Incoming electron adds more easily to Chlorine",
+        "Cl has highest electron affinity"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q096",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "How does ionization energy generally vary down a group in the periodic table?",
+      "questionHi": "आवर्त सारणी में एक वर्ग (समूह) में ऊपर से नीचे जाने पर आयनन ऊर्जा सामान्यतः कैसे बदलती है?",
+      "optionsEn": [
+        "Doubles every period",
+        "Increases",
+        "Decreases",
+        "Remains constant"
+      ],
+      "optionsHi": [
+        "Doubles every period",
+        "Increases",
+        "Decreases",
+        "Remains constant"
+      ],
+      "correctIndex": 2,
+      "trick": "Neeche jaane par size bada, pull kam -> electron nikalna aasaan -> IE decreases!",
+      "solutionSteps": [
+        "New electron shells are added down a group",
+        "Distance and shielding increase",
+        "Less energy needed to remove electron (IE decreases)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q097",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "How does metallic character change as we move from left to right across a period?",
+      "questionHi": "आवर्त में बाएं से दाएं जाने पर धात्विक गुण कैसे बदलता है?",
+      "optionsEn": [
+        "Increases",
+        "Decreases",
+        "Becomes zero at group 14",
+        "Remains unchanged"
+      ],
+      "optionsHi": [
+        "Increases",
+        "Decreases",
+        "Becomes zero at group 14",
+        "Remains unchanged"
+      ],
+      "correctIndex": 1,
+      "trick": "Left = metals (Na, Mg), Right = non-metals (Cl, O) -> metallic character decreases!",
+      "solutionSteps": [
+        "Metals lose electrons easily",
+        "Left to right, electron-losing tendency falls",
+        "Metallic character decreases"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q098",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "Which modern periodic table group contains the noble (inert) gases?",
+      "questionHi": "आधुनिक आवर्त सारणी के किस वर्ग में अक्रिय (उत्कृष्ट) गैसें स्थित हैं?",
+      "optionsEn": [
+        "Group 16",
+        "Group 1",
+        "Group 17",
+        "Group 18"
+      ],
+      "optionsHi": [
+        "Group 16",
+        "Group 1",
+        "Group 17",
+        "Group 18"
+      ],
+      "correctIndex": 3,
+      "trick": "Last column Group 18 = Zero group = He, Ne, Ar, Kr, Xe, Rn!",
+      "solutionSteps": [
+        "Noble gases have complete valence octet (except He doublet)",
+        "Placed at the far right",
+        "Group 18"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q099",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "Which element is known to have the largest atomic radius in Period 2 (excluding noble gases)?",
+      "questionHi": "द्वितीय आवर्त में (उत्कृष्ट गैसों को छोड़कर) किस तत्व की परमाणु त्रिज्या सबसे बड़ी है?",
+      "optionsEn": [
+        "Neon",
+        "Carbon",
+        "Fluorine",
+        "Lithium"
+      ],
+      "optionsHi": [
+        "Neon",
+        "Carbon",
+        "Fluorine",
+        "Lithium"
+      ],
+      "correctIndex": 3,
+      "trick": "Leftmost element sabse bada hota hai: Period 2 mein Lithium (Li)!",
+      "solutionSteps": [
+        "Radius decreases left to right across Period 2",
+        "Group 1 element is largest",
+        "Lithium (Li)"
+      ]
+    },
+    {
+      "id": "mains_rail_science_num_100_q100",
+      "ruleId": 0,
+      "topic": "Periodic Trends",
+      "questionEn": "Who proposed the Modern Periodic Law stating that properties of elements are a periodic function of their atomic numbers?",
+      "questionHi": "आधुनिक आवर्त नियम किसने दिया जिसके अनुसार तत्वों के गुण उनके परमाणु क्रमांक के आवर्त फलन होते हैं?",
+      "optionsEn": [
+        "Johann Dobereiner",
+        "Dmitri Mendeleev",
+        "Henry Moseley",
+        "John Newlands"
+      ],
+      "optionsHi": [
+        "Johann Dobereiner",
+        "Dmitri Mendeleev",
+        "Henry Moseley",
+        "John Newlands"
+      ],
+      "correctIndex": 2,
+      "trick": "Mendeleev = Atomic Mass; Moseley = Atomic Number (Modern)!",
+      "solutionSteps": [
+        "1913 X-ray experiments by Henry Moseley",
+        "Proved atomic number (Z) is more fundamental than mass",
+        "Modern Periodic Law"
+      ]
+    }
+  ]
+}

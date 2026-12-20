@@ -1,0 +1,2613 @@
+{
+  "id": "mains_rail_gk_ca_100",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "Railway CBT-2: Railway Zones, GK & Tech (100 Qs)",
+  "subtitle": "Zones, DFCs, Bridges, ISRO, Polity & Static GK",
+  "tier": "mains",
+  "exams": [
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "mains_rail_gk_ca_100_q001",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of Northern Railway (NR) located?",
+      "questionHi": "उत्तर रेलवे (NR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Chandigarh",
+        "New Delhi",
+        "Lucknow",
+        "Jaipur"
+      ],
+      "optionsHi": [
+        "Chandigarh",
+        "New Delhi",
+        "Lucknow",
+        "Jaipur"
+      ],
+      "correctIndex": 1,
+      "trick": "North ka sabse bada zone = New Delhi!",
+      "solutionSteps": [
+        "Zone: Northern Railway (NR)",
+        "Official headquarters location",
+        "New Delhi"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q002",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of Southern Railway (SR) located?",
+      "questionHi": "दक्षिण रेलवे (SR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Bengaluru",
+        "Hubballi",
+        "Secunderabad",
+        "Chennai"
+      ],
+      "optionsHi": [
+        "Bengaluru",
+        "Hubballi",
+        "Secunderabad",
+        "Chennai"
+      ],
+      "correctIndex": 3,
+      "trick": "South tip = Chennai (1951 mein bana pehla zone!).",
+      "solutionSteps": [
+        "Zone: Southern Railway (SR)",
+        "Official headquarters location",
+        "Chennai"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q003",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of Eastern Railway (ER) located?",
+      "questionHi": "पूर्व रेलवे (ER) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Patna",
+        "Bhubaneswar",
+        "Kolkata",
+        "Howrah"
+      ],
+      "optionsHi": [
+        "Patna",
+        "Bhubaneswar",
+        "Kolkata",
+        "Howrah"
+      ],
+      "correctIndex": 2,
+      "trick": "Kolkata mein 3 HQ hain: ER, SER aur Metro Railway!",
+      "solutionSteps": [
+        "Zone: Eastern Railway (ER)",
+        "Official headquarters location",
+        "Kolkata"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q004",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of Western Railway (WR) located?",
+      "questionHi": "पश्चिम रेलवे (WR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Vadodara",
+        "Surat",
+        "Ahmedabad",
+        "Mumbai (Churchgate)"
+      ],
+      "optionsHi": [
+        "Vadodara",
+        "Surat",
+        "Ahmedabad",
+        "Mumbai (Churchgate)"
+      ],
+      "correctIndex": 3,
+      "trick": "CR = Mumbai CSMT, WR = Mumbai Churchgate!",
+      "solutionSteps": [
+        "Zone: Western Railway (WR)",
+        "Official headquarters location",
+        "Mumbai (Churchgate)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q005",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of Central Railway (CR) located?",
+      "questionHi": "मध्य रेलवे (CR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai (CSMT)",
+        "Bhopal",
+        "Pune",
+        "Nagpur"
+      ],
+      "optionsHi": [
+        "Mumbai (CSMT)",
+        "Bhopal",
+        "Pune",
+        "Nagpur"
+      ],
+      "correctIndex": 0,
+      "trick": "CR ka HQ = CSMT Mumbai!",
+      "solutionSteps": [
+        "Zone: Central Railway (CR)",
+        "Official headquarters location",
+        "Mumbai (CSMT)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q006",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of North Central Railway (NCR) located?",
+      "questionHi": "उत्तर मध्य रेलवे (NCR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Kanpur",
+        "Jhansi",
+        "Prayagraj",
+        "Agra"
+      ],
+      "optionsHi": [
+        "Kanpur",
+        "Jhansi",
+        "Prayagraj",
+        "Agra"
+      ],
+      "correctIndex": 2,
+      "trick": "NCR = Sangam nagari Prayagraj!",
+      "solutionSteps": [
+        "Zone: North Central Railway (NCR)",
+        "Official headquarters location",
+        "Prayagraj"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q007",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of East Central Railway (ECR) located?",
+      "questionHi": "पूर्व मध्य रेलवे (ECR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Patna",
+        "Danapur",
+        "Mughalsarai",
+        "Hajipur"
+      ],
+      "optionsHi": [
+        "Patna",
+        "Danapur",
+        "Mughalsarai",
+        "Hajipur"
+      ],
+      "correctIndex": 3,
+      "trick": "ECR Bihar = Hajipur!",
+      "solutionSteps": [
+        "Zone: East Central Railway (ECR)",
+        "Official headquarters location",
+        "Hajipur"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q008",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of West Central Railway (WCR) located?",
+      "questionHi": "पश्चिम मध्य रेलवे (WCR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Jabalpur",
+        "Kota",
+        "Bhopal",
+        "Indore"
+      ],
+      "optionsHi": [
+        "Jabalpur",
+        "Kota",
+        "Bhopal",
+        "Indore"
+      ],
+      "correctIndex": 0,
+      "trick": "WCR MP = Jabalpur!",
+      "solutionSteps": [
+        "Zone: West Central Railway (WCR)",
+        "Official headquarters location",
+        "Jabalpur"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q009",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of South Central Railway (SCR) located?",
+      "questionHi": "दक्षिण मध्य रेलवे (SCR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Hyderabad",
+        "Secunderabad",
+        "Vijayawada",
+        "Guntur"
+      ],
+      "optionsHi": [
+        "Hyderabad",
+        "Secunderabad",
+        "Vijayawada",
+        "Guntur"
+      ],
+      "correctIndex": 1,
+      "trick": "SCR Telangana = Secunderabad!",
+      "solutionSteps": [
+        "Zone: South Central Railway (SCR)",
+        "Official headquarters location",
+        "Secunderabad"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q010",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of South Eastern Railway (SER) located?",
+      "questionHi": "दक्षिण पूर्व रेलवे (SER) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Bilaspur",
+        "Kharagpur",
+        "Ranchi",
+        "Kolkata"
+      ],
+      "optionsHi": [
+        "Bilaspur",
+        "Kharagpur",
+        "Ranchi",
+        "Kolkata"
+      ],
+      "correctIndex": 3,
+      "trick": "SER bhi Kolkata (Garden Reach) mein hai!",
+      "solutionSteps": [
+        "Zone: South Eastern Railway (SER)",
+        "Official headquarters location",
+        "Kolkata"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q011",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of South East Central Railway (SECR) located?",
+      "questionHi": "दक्षिण पूर्व मध्य रेलवे (SECR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Raipur",
+        "Nagpur",
+        "Bilaspur",
+        "Korba"
+      ],
+      "optionsHi": [
+        "Raipur",
+        "Nagpur",
+        "Bilaspur",
+        "Korba"
+      ],
+      "correctIndex": 2,
+      "trick": "SECR Chhattisgarh = Bilaspur!",
+      "solutionSteps": [
+        "Zone: South East Central Railway (SECR)",
+        "Official headquarters location",
+        "Bilaspur"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q012",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of North Western Railway (NWR) located?",
+      "questionHi": "उत्तर पश्चिम रेलवे (NWR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Jodhpur",
+        "Bikaner",
+        "Jaipur",
+        "Ajmer"
+      ],
+      "optionsHi": [
+        "Jodhpur",
+        "Bikaner",
+        "Jaipur",
+        "Ajmer"
+      ],
+      "correctIndex": 2,
+      "trick": "NWR Pink City = Jaipur!",
+      "solutionSteps": [
+        "Zone: North Western Railway (NWR)",
+        "Official headquarters location",
+        "Jaipur"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q013",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of North Eastern Railway (NER) located?",
+      "questionHi": "पूर्वोत्तर रेलवे (NER) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Gorakhpur",
+        "Izzatnagar",
+        "Varanasi",
+        "Lucknow"
+      ],
+      "optionsHi": [
+        "Gorakhpur",
+        "Izzatnagar",
+        "Varanasi",
+        "Lucknow"
+      ],
+      "correctIndex": 0,
+      "trick": "NER UP = Gorakhpur!",
+      "solutionSteps": [
+        "Zone: North Eastern Railway (NER)",
+        "Official headquarters location",
+        "Gorakhpur"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q014",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of Northeast Frontier Railway (NFR) located?",
+      "questionHi": "पूर्वोत्तर सीमांत रेलवे (NFR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Guwahati (Maligaon)",
+        "Siliguri",
+        "Dibrugarh",
+        "Shillong"
+      ],
+      "optionsHi": [
+        "Guwahati (Maligaon)",
+        "Siliguri",
+        "Dibrugarh",
+        "Shillong"
+      ],
+      "correctIndex": 0,
+      "trick": "Seven Sisters ka gateway = Maligaon, Guwahati!",
+      "solutionSteps": [
+        "Zone: Northeast Frontier Railway (NFR)",
+        "Official headquarters location",
+        "Guwahati (Maligaon)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q015",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of South Western Railway (SWR) located?",
+      "questionHi": "दक्षिण पश्चिम रेलवे (SWR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Hubballi",
+        "Bengaluru",
+        "Belagavi",
+        "Mysuru"
+      ],
+      "optionsHi": [
+        "Hubballi",
+        "Bengaluru",
+        "Belagavi",
+        "Mysuru"
+      ],
+      "correctIndex": 0,
+      "trick": "SWR Karnataka = Hubballi (duniya ka sabse lamba platform!).",
+      "solutionSteps": [
+        "Zone: South Western Railway (SWR)",
+        "Official headquarters location",
+        "Hubballi"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q016",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of East Coast Railway (ECoR) located?",
+      "questionHi": "पूर्वी तट रेलवे (ECoR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Bhubaneswar",
+        "Visakhapatnam",
+        "Puri",
+        "Cuttack"
+      ],
+      "optionsHi": [
+        "Bhubaneswar",
+        "Visakhapatnam",
+        "Puri",
+        "Cuttack"
+      ],
+      "correctIndex": 0,
+      "trick": "East Coast Odisha = Bhubaneswar!",
+      "solutionSteps": [
+        "Zone: East Coast Railway (ECoR)",
+        "Official headquarters location",
+        "Bhubaneswar"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q017",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of Konkan Railway (KR) located?",
+      "questionHi": "कोंकण रेलवे (KR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Panaji",
+        "Navi Mumbai (Belapur)",
+        "Ratnagiri",
+        "Mangaluru"
+      ],
+      "optionsHi": [
+        "Panaji",
+        "Navi Mumbai (Belapur)",
+        "Ratnagiri",
+        "Mangaluru"
+      ],
+      "correctIndex": 1,
+      "trick": "Konkan coast = CBD Belapur, Navi Mumbai!",
+      "solutionSteps": [
+        "Zone: Konkan Railway (KR)",
+        "Official headquarters location",
+        "Navi Mumbai (Belapur)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q018",
+      "ruleId": 0,
+      "topic": "Railway Zones",
+      "questionEn": "Where is the headquarters of South Coast Railway (SCoR) located?",
+      "questionHi": "दक्षिण तट रेलवे (SCoR) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Guntur",
+        "Visakhapatnam",
+        "Tirupati",
+        "Vijayawada"
+      ],
+      "optionsHi": [
+        "Guntur",
+        "Visakhapatnam",
+        "Tirupati",
+        "Vijayawada"
+      ],
+      "correctIndex": 1,
+      "trick": "India ka newest (18th operational) railway zone = Visakhapatnam!",
+      "solutionSteps": [
+        "Zone: South Coast Railway (SCoR)",
+        "Official headquarters location",
+        "Visakhapatnam"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q019",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Which public sector undertaking is responsible for constructing and operating India's Dedicated Freight Corridors (DFCs)?",
+      "questionHi": "भारत के डेडिकेटेड फ्रेट कॉरिडोर (DFC) के निर्माण और संचालन के लिए कौन-सा सार्वजनिक उपक्रम जिम्मेदार है?",
+      "optionsEn": [
+        "DFCCIL",
+        "IRCON",
+        "RVNL",
+        "RITES"
+      ],
+      "optionsHi": [
+        "DFCCIL",
+        "IRCON",
+        "RVNL",
+        "RITES"
+      ],
+      "correctIndex": 0,
+      "trick": "DFC chalane wali company = DFCCIL (Dedicated Freight Corridor Corporation of India Ltd)!",
+      "solutionSteps": [
+        "Ministry of Railways created a special purpose vehicle in 2006",
+        "Named DFCCIL",
+        "Manages EDFC and WDFC"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q020",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "The Eastern Dedicated Freight Corridor (EDFC) connects Ludhiana (Punjab) to which terminus in West Bengal?",
+      "questionHi": "पूर्वी डेडिकेटेड फ्रेट कॉरिडोर (EDFC) लुधियाना (पंजाब) को पश्चिम बंगाल के किस टर्मिनस से जोड़ता है?",
+      "optionsEn": [
+        "Dankuni",
+        "Howrah",
+        "Haldia",
+        "Asansol"
+      ],
+      "optionsHi": [
+        "Dankuni",
+        "Howrah",
+        "Haldia",
+        "Asansol"
+      ],
+      "correctIndex": 0,
+      "trick": "EDFC = Ludhiana to Dankuni (West Bengal)!",
+      "solutionSteps": [
+        "Eastern DFC route spans North to East India",
+        "Starts at Sahnewal (Ludhiana)",
+        "Ends at Dankuni (West Bengal)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q021",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "The Western Dedicated Freight Corridor (WDFC) runs between Dadri (UP) and which port in Maharashtra?",
+      "questionHi": "पश्चिमी डेडिकेटेड फ्रेट कॉरिडोर (WDFC) दादरी (यूपी) और महाराष्ट्र के किस बंदरगाह के बीच चलता है?",
+      "optionsEn": [
+        "Mumbai Port",
+        "Jawaharlal Nehru Port (JNPT)",
+        "Mormugao Port",
+        "Kandla Port"
+      ],
+      "optionsHi": [
+        "Mumbai Port",
+        "Jawaharlal Nehru Port (JNPT)",
+        "Mormugao Port",
+        "Kandla Port"
+      ],
+      "correctIndex": 1,
+      "trick": "WDFC = Dadri (UP) to JNPT (Navi Mumbai)!",
+      "solutionSteps": [
+        "Western DFC connects NCR industrial hub to Arabian Sea",
+        "Northern end: Dadri (UP)",
+        "Southern end: JNPT (Maharashtra)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q022",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Which state has the longest stretch of the Western Dedicated Freight Corridor (WDFC)?",
+      "questionHi": "पश्चिमी डेडिकेटेड फ्रेट कॉरिडोर (WDFC) का सबसे लंबा हिस्सा किस राज्य में है?",
+      "optionsEn": [
+        "Haryana",
+        "Maharashtra",
+        "Rajasthan",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "Haryana",
+        "Maharashtra",
+        "Rajasthan",
+        "Gujarat"
+      ],
+      "correctIndex": 2,
+      "trick": "WDFC ka ~567 km (sabse bada share) Rajasthan aur phir Gujarat mein hai!",
+      "solutionSteps": [
+        "WDFC total length ~1,506 km",
+        "Passes through UP, Haryana, Rajasthan, Gujarat, Maharashtra",
+        "Longest stretch in Rajasthan (~567 km)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q023",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Which is the standard track gauge used on India's Broad Gauge railway network?",
+      "questionHi": "भारतीय रेलवे के ब्रॉड गेज नेटवर्क पर उपयोग की जाने वाली मानक ट्रैक चौड़ाई कितनी है?",
+      "optionsEn": [
+        "1676 mm",
+        "762 mm",
+        "1435 mm",
+        "1000 mm"
+      ],
+      "optionsHi": [
+        "1676 mm",
+        "762 mm",
+        "1435 mm",
+        "1000 mm"
+      ],
+      "correctIndex": 0,
+      "trick": "Broad Gauge = 1676 mm (5 ft 6 in), Metro Standard = 1435 mm!",
+      "solutionSteps": [
+        "Indian Broad Gauge width = 5 ft 6 in",
+        "Converted to millimetres",
+        "1676 mm"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q024",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Which track gauge is commonly used by most Indian Metro Rail systems (like Delhi Metro)?",
+      "questionHi": "भारत की अधिकांश मेट्रो रेल प्रणालियों (जैसे दिल्ली मेट्रो) में सामान्यतः किस ट्रैक गेज का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Broad Gauge (1676 mm)",
+        "Standard Gauge (1435 mm)",
+        "Narrow Gauge (762 mm)",
+        "Meter Gauge (1000 mm)"
+      ],
+      "optionsHi": [
+        "Broad Gauge (1676 mm)",
+        "Standard Gauge (1435 mm)",
+        "Narrow Gauge (762 mm)",
+        "Meter Gauge (1000 mm)"
+      ],
+      "correctIndex": 1,
+      "trick": "Modern Metro = Standard Gauge 1435 mm!",
+      "solutionSteps": [
+        "Standard Gauge allows tighter curves in urban corridors",
+        "Width = 1435 mm",
+        "Adopted across modern Indian metros"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q025",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Where is the headquarters of DFCCIL located?",
+      "questionHi": "DFCCIL का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New Delhi",
+        "Prayagraj",
+        "Ahmedabad",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "New Delhi",
+        "Prayagraj",
+        "Ahmedabad",
+        "Mumbai"
+      ],
+      "correctIndex": 0,
+      "trick": "DFCCIL aur Railway Board dono ka HQ = New Delhi!",
+      "solutionSteps": [
+        "Corporate headquarters of DFCCIL",
+        "Established under Ministry of Railways",
+        "New Delhi"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q026",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Which is the indigenously developed Automatic Train Protection (ATP) system of Indian Railways?",
+      "questionHi": "भारतीय रेलवे की स्वदेशी रूप से विकसित ऑटोमैटिक ट्रेन प्रोटेक्शन (ATP) प्रणाली कौन-सी है?",
+      "optionsEn": [
+        "Trinetra",
+        "Raksha",
+        "Kavach",
+        "Suraksha"
+      ],
+      "optionsHi": [
+        "Trinetra",
+        "Raksha",
+        "Kavach",
+        "Suraksha"
+      ],
+      "correctIndex": 2,
+      "trick": "Anti-collision shield = KAVACH (SIL-4 certified)!",
+      "solutionSteps": [
+        "Developed by RDSO Lucknow",
+        "Prevents SPAD and head-on collisions",
+        "Named Kavach"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q027",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Where is the Research Designs and Standards Organisation (RDSO) of Indian Railways located?",
+      "questionHi": "भारतीय रेलवे का अनुसंधान अभिकल्प एवं मानक संगठन (RDSO) कहाँ स्थित है?",
+      "optionsEn": [
+        "Perambur",
+        "Varanasi",
+        "Lucknow",
+        "Kapurthala"
+      ],
+      "optionsHi": [
+        "Perambur",
+        "Varanasi",
+        "Lucknow",
+        "Kapurthala"
+      ],
+      "correctIndex": 2,
+      "trick": "R&D wing RDSO = Nawabo ka shehar Lucknow!",
+      "solutionSteps": [
+        "Technical advisor & R&D body of Indian Railways",
+        "Located in Uttar Pradesh",
+        "Lucknow"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q028",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Where is the Integral Coach Factory (ICF) that manufactures Vande Bharat trainsets located?",
+      "questionHi": "वंदे भारत ट्रेनसेट बनाने वाली इंटीग्रल कोच फैक्ट्री (ICF) कहाँ स्थित है?",
+      "optionsEn": [
+        "Chennai (Perambur)",
+        "Kapurthala",
+        "Raebareli",
+        "Chittaranjan"
+      ],
+      "optionsHi": [
+        "Chennai (Perambur)",
+        "Kapurthala",
+        "Raebareli",
+        "Chittaranjan"
+      ],
+      "correctIndex": 0,
+      "trick": "ICF = Chennai (Vande Bharat ka janamsthan)!",
+      "solutionSteps": [
+        "Established in 1955 in Tamil Nadu",
+        "Manufactures LHB and Vande Bharat coaches",
+        "Chennai (Perambur)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q029",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Which is the primary manufacturing unit for electric locomotives located in West Bengal?",
+      "questionHi": "पश्चिम बंगाल में स्थित इलेक्ट्रिक लोकोमोटिव की प्रमुख निर्माण इकाई कौन-सी है?",
+      "optionsEn": [
+        "Chittaranjan Locomotive Works (CLW)",
+        "Banaras Locomotive Works (BLW)",
+        "Patiala Locomotive Works",
+        "Rail Wheel Factory"
+      ],
+      "optionsHi": [
+        "Chittaranjan Locomotive Works (CLW)",
+        "Banaras Locomotive Works (BLW)",
+        "Patiala Locomotive Works",
+        "Rail Wheel Factory"
+      ],
+      "correctIndex": 0,
+      "trick": "CLW = Chittaranjan (WB) Electric Loco; BLW = Varanasi!",
+      "solutionSteps": [
+        "CLW is one of the largest electric locomotive makers globally",
+        "Situated in West Bengal",
+        "Chittaranjan Locomotive Works"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q030",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "In which year was the first passenger train run in India between Bori Bunder (Mumbai) and Thane?",
+      "questionHi": "भारत में बोरी बंदर (मुंबई) और ठाणे के बीच पहली यात्री ट्रेन किस वर्ष चली थी?",
+      "optionsEn": [
+        "1853",
+        "1848",
+        "1862",
+        "1857"
+      ],
+      "optionsHi": [
+        "1853",
+        "1848",
+        "1862",
+        "1857"
+      ],
+      "correctIndex": 0,
+      "trick": "16 April 1853 = Mumbai to Thane (34 km, Lord Dalhousie)!",
+      "solutionSteps": [
+        "Date: 16 April 1853",
+        "Route: Bori Bunder to Thane (34 km)",
+        "First passenger train in India"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q031",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Which railway station in India currently holds the Guinness World Record for the world's longest railway platform?",
+      "questionHi": "वर्तमान में भारत के किस रेलवे स्टेशन के पास विश्व के सबसे लंबे रेलवे प्लेटफॉर्म का गिनीज वर्ल्ड रिकॉर्ड है?",
+      "optionsEn": [
+        "Gorakhpur Junction",
+        "Kharagpur Junction",
+        "Kollam Junction",
+        "Shri Siddharoodha Swamiji Hubballi Junction"
+      ],
+      "optionsHi": [
+        "Gorakhpur Junction",
+        "Kharagpur Junction",
+        "Kollam Junction",
+        "Shri Siddharoodha Swamiji Hubballi Junction"
+      ],
+      "correctIndex": 3,
+      "trick": "Gorakhpur (1366 m) ko peeche chhod kar Hubballi (1507 m) #1 bana!",
+      "solutionSteps": [
+        "Located in Karnataka (SWR)",
+        "Platform length: 1,507 metres",
+        "World's longest railway platform"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q032",
+      "ruleId": 0,
+      "topic": "DFC & Rail Infra",
+      "questionEn": "Where is the National Academy of Indian Railways (NAIR), the apex training institute for Railway officers, located?",
+      "questionHi": "रेलवे अधिकारियों के सर्वोच्च प्रशिक्षण संस्थान, राष्ट्रीय भारतीय रेल अकादमी (NAIR) कहाँ स्थित है?",
+      "optionsEn": [
+        "Jamalpur",
+        "Vadodara",
+        "Secunderabad",
+        "Pune"
+      ],
+      "optionsHi": [
+        "Jamalpur",
+        "Vadodara",
+        "Secunderabad",
+        "Pune"
+      ],
+      "correctIndex": 1,
+      "trick": "NAIR = Pratap Vilas Palace, Vadodara (Gujarat)!",
+      "solutionSteps": [
+        "Apex training institute for IRMS/Group A railway officers",
+        "Housed in Pratap Vilas Palace",
+        "Vadodara, Gujarat"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q033",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "The Chenab Rail Bridge, the world's highest railway arch bridge, is located in which UT/State?",
+      "questionHi": "विश्व का सबसे ऊंचा रेलवे आर्च ब्रिज 'चिनाब रेल ब्रिज' किस केंद्र शासित प्रदेश/राज्य में स्थित है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Ladakh"
+      ],
+      "correctIndex": 2,
+      "trick": "Chenab Bridge = Reasi, J&K (359 m river bed se upar — Eiffel Tower se bhi uncha!)!",
+      "solutionSteps": [
+        "Part of Udhampur-Srinagar-Baramulla Rail Link (USBRL)",
+        "359 m above Chenab river",
+        "Jammu & Kashmir"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q034",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "What is the approximate height of the Chenab Rail Bridge deck above the river bed?",
+      "questionHi": "नदी तल से चिनाब रेल ब्रिज के डेक की अनुमानित ऊंचाई कितनी है?",
+      "optionsEn": [
+        "410 m",
+        "272 m",
+        "324 m",
+        "359 m"
+      ],
+      "optionsHi": [
+        "410 m",
+        "272 m",
+        "324 m",
+        "359 m"
+      ],
+      "correctIndex": 3,
+      "trick": "359 m yaad rakho (Eiffel Tower 324 m se 35 m uncha)!",
+      "solutionSteps": [
+        "Official structural height above Chenab riverbed",
+        "359 metres",
+        "World's highest rail bridge"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q035",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "Which is India's first cable-stayed railway bridge, built across the Anji River in J&K?",
+      "questionHi": "जम्मू-कश्मीर में अंजी नदी पर बना भारत का पहला केबल-स्टेड रेलवे ब्रिज कौन-सा है?",
+      "optionsEn": [
+        "Bogibeel Bridge",
+        "Pamban Bridge",
+        "Anji Khad Bridge",
+        "Chenab Bridge"
+      ],
+      "optionsHi": [
+        "Bogibeel Bridge",
+        "Pamban Bridge",
+        "Anji Khad Bridge",
+        "Chenab Bridge"
+      ],
+      "correctIndex": 2,
+      "trick": "Cable-stayed = Anji Khad! Arch = Chenab!",
+      "solutionSteps": [
+        "Part of USBRL in Reasi district, J&K",
+        "Single-pylon cable-stayed rail bridge",
+        "Anji Khad Bridge"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q036",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "What is the approximate length of the Atal Tunnel (Rohtang), the world's longest highway tunnel above 10,000 feet?",
+      "questionHi": "10,000 फीट से अधिक ऊंचाई पर स्थित विश्व की सबसे लंबी राजमार्ग सुरंग अटल सुरंग (रोहतांग) की लंबाई लगभग कितनी है?",
+      "optionsEn": [
+        "11.2 km",
+        "6.5 km",
+        "9.02 km",
+        "14.1 km"
+      ],
+      "optionsHi": [
+        "11.2 km",
+        "6.5 km",
+        "9.02 km",
+        "14.1 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Atal Tunnel = 9.02 km (Manali to Leh, Pir Panjal range)!",
+      "solutionSteps": [
+        "Built by BRO beneath Rohtang Pass in Himachal Pradesh",
+        "Length: 9.02 km",
+        "Cuts Manali-Leh distance by 46 km"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q037",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "Which is India's longest operational railway tunnel (12.77 km) on the USBRL project in J&K?",
+      "questionHi": "जम्मू-कश्मीर में USBRL परियोजना पर भारत की सबसे लंबी परिचालन रेलवे सुरंग (12.77 km) कौन-सी है?",
+      "optionsEn": [
+        "Natwadi Tunnel",
+        "T-50 (Sumer/Khari-Sumber)",
+        "Karbude Tunnel",
+        "Pir Panjal (T-80)"
+      ],
+      "optionsHi": [
+        "Natwadi Tunnel",
+        "T-50 (Sumer/Khari-Sumber)",
+        "Karbude Tunnel",
+        "Pir Panjal (T-80)"
+      ],
+      "correctIndex": 1,
+      "trick": "Purani #1 Pir Panjal (11.215 km) thi, nayi #1 T-50 (12.77 km) hai!",
+      "solutionSteps": [
+        "Located on Banihal-Khari-Sumber-Sangaldan section",
+        "Length: 12.77 km",
+        "Surpassed Pir Panjal T-80 (11.215 km)"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q038",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "Which is the longest rail-cum-road bridge in India (4.94 km) across the Brahmaputra River in Assam?",
+      "questionHi": "असम में ब्रह्मपुत्र नदी पर भारत का सबसे लंबा रेल-सह-सड़क पुल (4.94 km) कौन-सा है?",
+      "optionsEn": [
+        "Vikramshila Setu",
+        "Dhola-Sadiya Bridge",
+        "Bogibeel Bridge",
+        "Saraighat Bridge"
+      ],
+      "optionsHi": [
+        "Vikramshila Setu",
+        "Dhola-Sadiya Bridge",
+        "Bogibeel Bridge",
+        "Saraighat Bridge"
+      ],
+      "correctIndex": 2,
+      "trick": "Rail+Road longest = Bogibeel (4.94 km, Dibrugarh, Assam)!",
+      "solutionSteps": [
+        "Connects Dibrugarh and Dhemaji districts in Assam",
+        "Combined double-deck rail & road",
+        "Length 4.94 km"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q039",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "Which is India's longest sea bridge (21.8 km) connecting Mumbai (Sewri) to Navi Mumbai (Nhava Sheva)?",
+      "questionHi": "मुंबई (सेवरी) को नवी मुंबई (न्हावा शेवा) से जोड़ने वाला भारत का सबसे लंबा समुद्री पुल (21.8 km) कौन-सा है?",
+      "optionsEn": [
+        "Dhola-Sadiya Bridge",
+        "Pamban Bridge",
+        "Atal Setu (MTHL)",
+        "Bandra-Worli Sea Link"
+      ],
+      "optionsHi": [
+        "Dhola-Sadiya Bridge",
+        "Pamban Bridge",
+        "Atal Setu (MTHL)",
+        "Bandra-Worli Sea Link"
+      ],
+      "correctIndex": 2,
+      "trick": "MTHL = Atal Setu (21.8 km, 16.5 km sea ke upar)!",
+      "solutionSteps": [
+        "Mumbai Trans Harbour Link officially named Atal Setu",
+        "Connects Sewri to Chirle",
+        "Total length 21.8 km"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q040",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "The New Pamban Bridge, India's first vertical-lift railway sea bridge, connects mainland Tamil Nadu to which island?",
+      "questionHi": "भारत का पहला वर्टिकल-लिफ्ट रेलवे समुद्री पुल 'न्यू पंबन ब्रिज' मुख्य भूमि तमिलनाडु को किस द्वीप से जोड़ता है?",
+      "optionsEn": [
+        "Kavaratti",
+        "Rameswaram (Pamban Island)",
+        "Diu",
+        "Sriharikota"
+      ],
+      "optionsHi": [
+        "Kavaratti",
+        "Rameswaram (Pamban Island)",
+        "Diu",
+        "Sriharikota"
+      ],
+      "correctIndex": 1,
+      "trick": "New Pamban Bridge = Mandapam to Rameswaram!",
+      "solutionSteps": [
+        "Replaces the century-old Pamban cantilever bridge",
+        "Features vertical lift span for ships",
+        "Connects Rameswaram Island"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q041",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "The Dr. Bhupen Hazarika Setu (Dhola-Sadiya Bridge) is built over which river?",
+      "questionHi": "डॉ. भूपेन हजारिका सेतु (ढोला-सादिया पुल) किस नदी पर बना है?",
+      "optionsEn": [
+        "Lohit River",
+        "Ganga River",
+        "Godavari River",
+        "Yamuna River"
+      ],
+      "optionsHi": [
+        "Lohit River",
+        "Ganga River",
+        "Godavari River",
+        "Yamuna River"
+      ],
+      "correctIndex": 0,
+      "trick": "Dhola-Sadiya = 9.15 km on Lohit (tributary of Brahmaputra)!",
+      "solutionSteps": [
+        "Connects Assam and Arunachal Pradesh",
+        "Built across Lohit River",
+        "Length 9.15 km"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q042",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "India's first underwater Metro tunnel operates beneath which river in Kolkata?",
+      "questionHi": "भारत की पहली अंडरवाटर मेट्रो सुरंग कोलकाता में किस नदी के नीचे संचालित होती है?",
+      "optionsEn": [
+        "Brahmaputra River",
+        "Hooghly River",
+        "Teesta River",
+        "Damodar River"
+      ],
+      "optionsHi": [
+        "Brahmaputra River",
+        "Hooghly River",
+        "Teesta River",
+        "Damodar River"
+      ],
+      "correctIndex": 1,
+      "trick": "Kolkata Metro East-West = Hooghly nadi ke neeche!",
+      "solutionSteps": [
+        "Connects Howrah Maidan and Esplanade",
+        "Crosses beneath Hooghly River",
+        "First underwater metro in India"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q043",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "The Dr. Syama Prasad Mookerjee Tunnel (Chenani-Nashri) is located on which National Highway in J&K?",
+      "questionHi": "डॉ. श्यामा प्रसाद मुखर्जी सुरंग (चेनानी-नाशरी) जम्मू-कश्मीर में किस राष्ट्रीय राजमार्ग पर स्थित है?",
+      "optionsEn": [
+        "NH-1",
+        "NH-27",
+        "NH-16",
+        "NH-44"
+      ],
+      "optionsHi": [
+        "NH-1",
+        "NH-27",
+        "NH-16",
+        "NH-44"
+      ],
+      "correctIndex": 3,
+      "trick": "Chenani-Nashri = 9.28 km on NH-44 (Srinagar-Jammu)!",
+      "solutionSteps": [
+        "India's longest highway tunnel in J&K (9.28 km)",
+        "Located on NH-44",
+        "Connects Udhampur and Ramban"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q044",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "Which upcoming tunnel will provide all-weather road connectivity between Srinagar and Leh across Zoji La pass?",
+      "questionHi": "जोजिला दर्रे के पार श्रीनगर और लेह के बीच सभी मौसम में सड़क संपर्क प्रदान करने वाली आगामी सुरंग कौन-सी है?",
+      "optionsEn": [
+        "Banihal Tunnel",
+        "Atal Tunnel",
+        "Zoji La Tunnel",
+        "Sela Tunnel"
+      ],
+      "optionsHi": [
+        "Banihal Tunnel",
+        "Atal Tunnel",
+        "Zoji La Tunnel",
+        "Sela Tunnel"
+      ],
+      "correctIndex": 2,
+      "trick": "Srinagar-Leh all-weather = Zoji La Tunnel (~14.15 km)!",
+      "solutionSteps": [
+        "Connects Sonamarg (J&K) to Drass/Kargil (Ladakh)",
+        "High-altitude strategic tunnel",
+        "Zoji La Tunnel"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q045",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "The Sela Tunnel, providing all-weather connectivity to Tawang in Arunachal Pradesh, is located in which mountain range?",
+      "questionHi": "अरुणाचल प्रदेश में तवांग को सभी मौसम में संपर्क प्रदान करने वाली सेला सुरंग किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Western Ghats",
+        "Vindhya Range",
+        "Eastern Himalayas (Arunachal Pradesh)",
+        "Aravalli Range"
+      ],
+      "optionsHi": [
+        "Western Ghats",
+        "Vindhya Range",
+        "Eastern Himalayas (Arunachal Pradesh)",
+        "Aravalli Range"
+      ],
+      "correctIndex": 2,
+      "trick": "Sela Tunnel = Tawang, Arunachal Pradesh (13,000+ ft)!",
+      "solutionSteps": [
+        "Twin-tube tunnel built by BRO at ~13,700 ft",
+        "Ensures all-weather route to Tawang",
+        "Arunachal Pradesh"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q046",
+      "ruleId": 0,
+      "topic": "Bridges & Tunnels",
+      "questionEn": "Which river is spanned by the world-famous Bogibeel and Saraighat railway bridges?",
+      "questionHi": "विश्व प्रसिद्ध बोगीबील और सरायघाट रेलवे पुल किस नदी पर बने हैं?",
+      "optionsEn": [
+        "Mahanadi",
+        "Narmada",
+        "Ganga",
+        "Brahmaputra"
+      ],
+      "optionsHi": [
+        "Mahanadi",
+        "Narmada",
+        "Ganga",
+        "Brahmaputra"
+      ],
+      "correctIndex": 3,
+      "trick": "Assam ke dono famous rail-road bridges = Brahmaputra!",
+      "solutionSteps": [
+        "Both bridges are vital lifelines in Assam",
+        "Cross the mighty Brahmaputra River",
+        "Key Northeast connectivity"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q047",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which is the largest freshwater lake in India?",
+      "questionHi": "भारत की सबसे बड़ी मीठे पानी की झील कौन-सी है?",
+      "optionsEn": [
+        "Wular Lake",
+        "Sambhar Lake",
+        "Loktak Lake",
+        "Chilika Lake"
+      ],
+      "optionsHi": [
+        "Wular Lake",
+        "Sambhar Lake",
+        "Loktak Lake",
+        "Chilika Lake"
+      ],
+      "correctIndex": 0,
+      "trick": "Freshwater = Wular (J&K); Brackish/Saline lagoon = Chilika (Odisha)!",
+      "solutionSteps": [
+        "Located in Bandipora district, J&K",
+        "Fed by Jhelum River",
+        "Wular Lake"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q048",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which is the highest waterfall in India (total drop ~455 m)?",
+      "questionHi": "भारत का सबसे ऊंचा जलप्रपात कौन-सा है (कुल ऊंचाई ~455 m)?",
+      "optionsEn": [
+        "Shivanasamudra Falls",
+        "Dudhsagar Falls",
+        "Jog Falls",
+        "Kunchikal Falls"
+      ],
+      "optionsHi": [
+        "Shivanasamudra Falls",
+        "Dudhsagar Falls",
+        "Jog Falls",
+        "Kunchikal Falls"
+      ],
+      "correctIndex": 3,
+      "trick": "Kunchikal (Varahi river, Karnataka) = 455 m (India ka #1)!",
+      "solutionSteps": [
+        "Formed by Varahi River in Shimoga, Karnataka",
+        "Total tiered height ~455 m",
+        "Kunchikal Falls"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q049",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which classical dance form originates from Andhra Pradesh?",
+      "questionHi": "कौन-सा शास्त्रीय नृत्य रूप आंध्र प्रदेश से संबंधित है?",
+      "optionsEn": [
+        "Kuchipudi",
+        "Odissi",
+        "Kathakali",
+        "Sattriya"
+      ],
+      "optionsHi": [
+        "Kuchipudi",
+        "Odissi",
+        "Kathakali",
+        "Sattriya"
+      ],
+      "correctIndex": 0,
+      "trick": "Kuchipudi = Andhra, Kathakali/Mohiniyattam = Kerala, Sattriya = Assam!",
+      "solutionSteps": [
+        "Named after village Kuchipudi in Krishna district",
+        "Classical dance of Andhra Pradesh",
+        "Kuchipudi"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q050",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "In which state is the Kaziranga National Park, famous for the one-horned rhinoceros, located?",
+      "questionHi": "एक सींग वाले गैंडे के लिए प्रसिद्ध काजीरंगा राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Odisha",
+        "Manipur",
+        "West Bengal",
+        "Assam"
+      ],
+      "optionsHi": [
+        "Odisha",
+        "Manipur",
+        "West Bengal",
+        "Assam"
+      ],
+      "correctIndex": 3,
+      "trick": "Kaziranga + Manas + Orang = Assam!",
+      "solutionSteps": [
+        "UNESCO World Heritage Site on floodplains of Brahmaputra",
+        "Hosts two-thirds of world's one-horned rhinos",
+        "Assam"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q051",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which is the longest river in peninsular India?",
+      "questionHi": "प्रायद्वीपीय भारत की सबसे लंबी नदी कौन-सी है?",
+      "optionsEn": [
+        "Godavari",
+        "Narmada",
+        "Krishna",
+        "Kaveri"
+      ],
+      "optionsHi": [
+        "Godavari",
+        "Narmada",
+        "Krishna",
+        "Kaveri"
+      ],
+      "correctIndex": 0,
+      "trick": "Godavari = Dakshin Ganga (1,465 km)!",
+      "solutionSteps": [
+        "Originates at Trimbakeshwar (Maharashtra)",
+        "Flows east into Bay of Bengal",
+        "Length ~1,465 km"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q052",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Where is the headquarters of the International Court of Justice (ICJ) located?",
+      "questionHi": "अंतर्राष्ट्रीय न्यायालय (ICJ) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Vienna",
+        "New York",
+        "Geneva",
+        "The Hague"
+      ],
+      "optionsHi": [
+        "Vienna",
+        "New York",
+        "Geneva",
+        "The Hague"
+      ],
+      "correctIndex": 3,
+      "trick": "UN ke 6 principal organs mein se 5 NY mein hain, sirf ICJ The Hague mein!",
+      "solutionSteps": [
+        "Located at Peace Palace in Netherlands",
+        "Primary judicial branch of the UN",
+        "The Hague"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q053",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Who wrote the famous book 'Discovery of India'?",
+      "questionHi": "प्रसिद्ध पुस्तक 'डिस्कवरी ऑफ इंडिया' किसने लिखी?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Subhas Chandra Bose",
+        "B. R. Ambedkar"
+      ],
+      "optionsHi": [
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Subhas Chandra Bose",
+        "B. R. Ambedkar"
+      ],
+      "correctIndex": 0,
+      "trick": "Written in Ahmednagar Fort jail (1942-46) by Nehru ji!",
+      "solutionSteps": [
+        "Authored during imprisonment in Quit India movement",
+        "Published in 1946",
+        "Jawaharlal Nehru"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q054",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which vitamin is essential for blood clotting?",
+      "questionHi": "रक्त का थक्का जमने के लिए कौन-सा विटामिन आवश्यक है?",
+      "optionsEn": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12",
+        "Vitamin K"
+      ],
+      "optionsHi": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12",
+        "Vitamin K"
+      ],
+      "correctIndex": 3,
+      "trick": "K for Klotting (Clotting)! Yaad rakhne ka best jugaad!",
+      "solutionSteps": [
+        "Required for synthesis of prothrombin & clotting factors",
+        "Fat-soluble vitamin",
+        "Vitamin K"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q055",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which planet is known as the 'Morning Star' and 'Evening Star'?",
+      "questionHi": "किस ग्रह को 'भोर का तारा' और 'सांझ का तारा' कहा जाता है?",
+      "optionsEn": [
+        "Jupiter",
+        "Mercury",
+        "Mars",
+        "Venus"
+      ],
+      "optionsHi": [
+        "Jupiter",
+        "Mercury",
+        "Mars",
+        "Venus"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse chamkeela + sabse garam planet = Venus (Shukra)!",
+      "solutionSteps": [
+        "Thick CO2 atmosphere reflects sunlight strongly",
+        "Visible near sunrise/sunset",
+        "Venus"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q056",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which strait separates India and Sri Lanka?",
+      "questionHi": "कौन-सी जलसंधि भारत और श्रीलंका को अलग करती है?",
+      "optionsEn": [
+        "Malacca Strait",
+        "Hormuz Strait",
+        "Bering Strait",
+        "Palk Strait"
+      ],
+      "optionsHi": [
+        "Malacca Strait",
+        "Hormuz Strait",
+        "Bering Strait",
+        "Palk Strait"
+      ],
+      "correctIndex": 3,
+      "trick": "India-Sri Lanka = Palk Strait + Gulf of Mannar!",
+      "solutionSteps": [
+        "Connects Bay of Bengal with Palk Bay",
+        "Lies between Tamil Nadu and Sri Lanka",
+        "Palk Strait"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q057",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which is the highest peak in the Western Ghats (and South India)?",
+      "questionHi": "पश्चिमी घाट (और दक्षिण भारत) की सबसे ऊंची चोटी कौन-सी है?",
+      "optionsEn": [
+        "Doddabetta",
+        "Mahendragiri",
+        "Kalsubai",
+        "Anamudi"
+      ],
+      "optionsHi": [
+        "Doddabetta",
+        "Mahendragiri",
+        "Kalsubai",
+        "Anamudi"
+      ],
+      "correctIndex": 3,
+      "trick": "South India #1 = Anamudi (2695 m, Kerala); Nilgiri #1 = Doddabetta!",
+      "solutionSteps": [
+        "Located in Eravikulam National Park, Kerala",
+        "Elevation 2,695 m",
+        "Anamudi"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q058",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which Nobel Prize-winning Indian scientist discovered the scattering of light known as the 'Raman Effect'?",
+      "questionHi": "नोबेल पुरस्कार विजेता किस भारतीय वैज्ञानिक ने 'रमन प्रभाव' की खोज की थी?",
+      "optionsEn": [
+        "H. J. Bhabha",
+        "C. V. Raman",
+        "Meghnad Saha",
+        "S. Chandrasekhar"
+      ],
+      "optionsHi": [
+        "H. J. Bhabha",
+        "C. V. Raman",
+        "Meghnad Saha",
+        "S. Chandrasekhar"
+      ],
+      "correctIndex": 1,
+      "trick": "28 Feb 1928 discovery -> 28 Feb = National Science Day!",
+      "solutionSteps": [
+        "Awarded 1930 Nobel Prize in Physics",
+        "First Asian scientist to win Nobel in Science",
+        "C. V. Raman"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q059",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which city is known as the 'Silicon Valley of India'?",
+      "questionHi": "किस शहर को 'भारत की सिलिकॉन वैली' कहा जाता है?",
+      "optionsEn": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune"
+      ],
+      "optionsHi": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune"
+      ],
+      "correctIndex": 0,
+      "trick": "IT capital = Bengaluru!",
+      "solutionSteps": [
+        "Major hub for software exports, startups, and R&D",
+        "Capital of Karnataka",
+        "Bengaluru"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q060",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "What is the currency of Japan?",
+      "questionHi": "जापान की मुद्रा क्या है?",
+      "optionsEn": [
+        "Won",
+        "Yen",
+        "Baht",
+        "Yuan"
+      ],
+      "optionsHi": [
+        "Won",
+        "Yen",
+        "Baht",
+        "Yuan"
+      ],
+      "correctIndex": 1,
+      "trick": "Japan = Yen, South Korea = Won, China = Yuan!",
+      "solutionSteps": [
+        "Official currency code JPY",
+        "Central bank: Bank of Japan",
+        "Yen"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q061",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Which national park in Madhya Pradesh is famous for being the habitat for Project Cheetah reintroduction?",
+      "questionHi": "मध्य प्रदेश का कौन-सा राष्ट्रीय उद्यान 'प्रोजेक्ट चीता' पुनर्विकास के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Kuno National Park",
+        "Bandhavgarh National Park",
+        "Kanha National Park",
+        "Pench National Park"
+      ],
+      "optionsHi": [
+        "Kuno National Park",
+        "Bandhavgarh National Park",
+        "Kanha National Park",
+        "Pench National Park"
+      ],
+      "correctIndex": 0,
+      "trick": "Cheetah from Namibia & South Africa -> Kuno National Park (Sheopur, MP)!",
+      "solutionSteps": [
+        "Located in Sheopur district, MP",
+        "Reintroduced cheetahs starting Sept 2022",
+        "Kuno National Park"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q062",
+      "ruleId": 0,
+      "topic": "Static GK",
+      "questionEn": "Who is known as the 'Missile Man of India'?",
+      "questionHi": "किसे 'भारत का मिसाइल मैन' कहा जाता है?",
+      "optionsEn": [
+        "Dr. K. Sivan",
+        "Dr. Vikram Sarabhai",
+        "Dr. A. P. J. Abdul Kalam",
+        "Dr. Homi Bhabha"
+      ],
+      "optionsHi": [
+        "Dr. K. Sivan",
+        "Dr. Vikram Sarabhai",
+        "Dr. A. P. J. Abdul Kalam",
+        "Dr. Homi Bhabha"
+      ],
+      "correctIndex": 2,
+      "trick": "Agni, Prithvi missiles -> Dr. APJ Abdul Kalam!",
+      "solutionSteps": [
+        "Led India's Integrated Guided Missile Development Programme (IGMDP)",
+        "11th President of India",
+        "Dr. A. P. J. Abdul Kalam"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q063",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article of the Indian Constitution deals with the 'Equality before Law'?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद 'विधि के समक्ष समता' से संबंधित है?",
+      "optionsEn": [
+        "Article 17",
+        "Article 19",
+        "Article 21",
+        "Article 14"
+      ],
+      "optionsHi": [
+        "Article 17",
+        "Article 19",
+        "Article 21",
+        "Article 14"
+      ],
+      "correctIndex": 3,
+      "trick": "Art 14 = Equality before law; 15 = no discrimination; 17 = untouchability!",
+      "solutionSteps": [
+        "Part III Fundamental Rights",
+        "Article 14 guarantees equality before law and equal protection",
+        "Article 14"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q064",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article abolishes 'Untouchability' in India?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता' का उन्मूलन करता है?",
+      "optionsEn": [
+        "Article 23",
+        "Article 17",
+        "Article 16",
+        "Article 18"
+      ],
+      "optionsHi": [
+        "Article 23",
+        "Article 17",
+        "Article 16",
+        "Article 18"
+      ],
+      "correctIndex": 1,
+      "trick": "17 = Chhua-chhoot khatam (Abolition of Untouchability)!",
+      "solutionSteps": [
+        "Article 17 forbids untouchability in any form",
+        "Enforced via Protection of Civil Rights Act",
+        "Article 17"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q065",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article empowers the Supreme Court to issue writs for enforcing Fundamental Rights?",
+      "questionHi": "कौन-सा अनुच्छेद सर्वोच्च न्यायालय को मौलिक अधिकारों को लागू करने के लिए रिट जारी करने की शक्ति देता है?",
+      "optionsEn": [
+        "Article 124",
+        "Article 143",
+        "Article 32",
+        "Article 226"
+      ],
+      "optionsHi": [
+        "Article 124",
+        "Article 143",
+        "Article 32",
+        "Article 226"
+      ],
+      "correctIndex": 2,
+      "trick": "SC writ = Art 32 (Heart & Soul of Constitution); HC writ = Art 226!",
+      "solutionSteps": [
+        "Called 'Heart and Soul' by Dr. B. R. Ambedkar",
+        "Grants Right to Constitutional Remedies",
+        "Article 32"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q066",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Constitutional Amendment Act is famously known as the 'Mini-Constitution'?",
+      "questionHi": "किस संविधान संशोधन अधिनियम को 'मिनी-संविधान' कहा जाता है?",
+      "optionsEn": [
+        "73rd Amendment (1992)",
+        "86th Amendment (2002)",
+        "42nd Amendment (1976)",
+        "44th Amendment (1978)"
+      ],
+      "optionsHi": [
+        "73rd Amendment (1992)",
+        "86th Amendment (2002)",
+        "42nd Amendment (1976)",
+        "44th Amendment (1978)"
+      ],
+      "correctIndex": 2,
+      "trick": "42nd (1976) = Socialist, Secular, Integrity + Fundamental Duties added!",
+      "solutionSteps": [
+        "Enacted during Emergency in 1976",
+        "Added Fundamental Duties (Part IV-A) and 3 words to Preamble",
+        "42nd Amendment"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q067",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Constitutional Amendment gave constitutional status to Panchayati Raj Institutions?",
+      "questionHi": "किस संविधान संशोधन ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया?",
+      "optionsEn": [
+        "61st Amendment (1988)",
+        "52nd Amendment (1985)",
+        "73rd Amendment (1992)",
+        "74th Amendment (1992)"
+      ],
+      "optionsHi": [
+        "61st Amendment (1988)",
+        "52nd Amendment (1985)",
+        "73rd Amendment (1992)",
+        "74th Amendment (1992)"
+      ],
+      "correctIndex": 2,
+      "trick": "73rd = Panchayat (11th Schedule); 74th = Municipality (12th Schedule)!",
+      "solutionSteps": [
+        "Added Part IX and 11th Schedule (29 subjects)",
+        "Enacted in 1992",
+        "73rd Amendment Act"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q068",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article of the Indian Constitution deals with the Finance Commission?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद वित्त आयोग से संबंधित है?",
+      "optionsEn": [
+        "Article 148",
+        "Article 280",
+        "Article 324",
+        "Article 315"
+      ],
+      "optionsHi": [
+        "Article 148",
+        "Article 280",
+        "Article 324",
+        "Article 315"
+      ],
+      "correctIndex": 1,
+      "trick": "280 = Finance, 324 = Election, 315 = UPSC, 148 = CAG!",
+      "solutionSteps": [
+        "Constituted by the President every 5 years",
+        "Recommends Centre-State tax sharing",
+        "Article 280"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q069",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article establishes the Election Commission of India?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद भारत निर्वाचन आयोग की स्थापना करता है?",
+      "optionsEn": [
+        "Article 324",
+        "Article 280",
+        "Article 352",
+        "Article 368"
+      ],
+      "optionsHi": [
+        "Article 324",
+        "Article 280",
+        "Article 352",
+        "Article 368"
+      ],
+      "correctIndex": 0,
+      "trick": "Art 324 = Free & fair elections!",
+      "solutionSteps": [
+        "Part XV deals with Elections",
+        "Vests superintendence in ECI",
+        "Article 324"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q070",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "What is the minimum age required to become a member of the Rajya Sabha?",
+      "questionHi": "राज्यसभा का सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+      "optionsEn": [
+        "25 years",
+        "35 years",
+        "21 years",
+        "30 years"
+      ],
+      "optionsHi": [
+        "25 years",
+        "35 years",
+        "21 years",
+        "30 years"
+      ],
+      "correctIndex": 3,
+      "trick": "Panchayat=21, LS/Vidhan Sabha=25, RS/Vidhan Parishad=30, President/Gov=35!",
+      "solutionSteps": [
+        "Article 84 sets qualification",
+        "Rajya Sabha minimum age = 30 years",
+        "Lok Sabha = 25 years"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q071",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article deals with the 'Money Bill' in Parliament?",
+      "questionHi": "संसद में 'धन विधेयक' से कौन-सा अनुच्छेद संबंधित है?",
+      "optionsEn": [
+        "Article 112",
+        "Article 110",
+        "Article 117",
+        "Article 108"
+      ],
+      "optionsHi": [
+        "Article 112",
+        "Article 110",
+        "Article 117",
+        "Article 108"
+      ],
+      "correctIndex": 1,
+      "trick": "108 = Joint sitting, 110 = Money Bill, 112 = Budget (AFS)!",
+      "solutionSteps": [
+        "Introduced only in Lok Sabha with President's prior recommendation",
+        "Speaker certifies",
+        "Article 110"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q072",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Who presides over a joint sitting of both Houses of Parliament under Article 108?",
+      "questionHi": "अनुच्छेद 108 के तहत संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+      "optionsEn": [
+        "President of India",
+        "Chief Justice of India",
+        "Speaker of Lok Sabha",
+        "Vice President of India"
+      ],
+      "optionsHi": [
+        "President of India",
+        "Chief Justice of India",
+        "Speaker of Lok Sabha",
+        "Vice President of India"
+      ],
+      "correctIndex": 2,
+      "trick": "Bulata hai = President, Chair karta hai = Lok Sabha Speaker!",
+      "solutionSteps": [
+        "President summons joint sitting (Art 108)",
+        "Speaker of Lok Sabha presides (Art 118)",
+        "In absence, Deputy Speaker"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q073",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Fundamental Right is guaranteed under Article 21A (added by 86th Amendment, 2002)?",
+      "questionHi": "अनुच्छेद 21A (86वें संशोधन, 2002 द्वारा जोड़ा गया) के तहत कौन-सा मौलिक अधिकार है?",
+      "optionsEn": [
+        "Right to Vote",
+        "Right to Privacy",
+        "Right to Property",
+        "Right to Education (ages 6-14)"
+      ],
+      "optionsHi": [
+        "Right to Vote",
+        "Right to Privacy",
+        "Right to Property",
+        "Right to Education (ages 6-14)"
+      ],
+      "correctIndex": 3,
+      "trick": "21A = 6 se 14 saal ke bacchon ko free & compulsory education!",
+      "solutionSteps": [
+        "86th Constitutional Amendment 2002",
+        "Free elementary education for ages 6–14",
+        "Article 21A"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q074",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Schedule of the Indian Constitution contains the Anti-Defection Law?",
+      "questionHi": "भारतीय संविधान की किस अनुसूची में दलबदल विरोधी कानून शामिल है?",
+      "optionsEn": [
+        "11th Schedule",
+        "9th Schedule",
+        "10th Schedule",
+        "8th Schedule"
+      ],
+      "optionsHi": [
+        "11th Schedule",
+        "9th Schedule",
+        "10th Schedule",
+        "8th Schedule"
+      ],
+      "correctIndex": 2,
+      "trick": "10th Schedule = Anti-Defection (52nd Amendment, 1985)!",
+      "solutionSteps": [
+        "Added by 52nd Amendment Act 1985",
+        "Disqualifies members for defection",
+        "10th Schedule"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q075",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "How many official languages are currently listed in the 8th Schedule of the Indian Constitution?",
+      "questionHi": "वर्तमान में भारतीय संविधान की 8वीं अनुसूची में कितनी भाषाएं सूचीबद्ध हैं?",
+      "optionsEn": [
+        "18",
+        "22",
+        "14",
+        "24"
+      ],
+      "optionsHi": [
+        "18",
+        "22",
+        "14",
+        "24"
+      ],
+      "correctIndex": 1,
+      "trick": "Originally 14 -> ab total 22 languages in 8th Schedule!",
+      "solutionSteps": [
+        "Started with 14 languages",
+        "Added Sindhi, Konkani, Manipuri, Nepali, Bodo, Dogri, Maithili, Santhali",
+        "Total 22"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q076",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article grants the President of India the power to promulgate Ordinances?",
+      "questionHi": "कौन-सा अनुच्छेद भारत के राष्ट्रपति को अध्यादेश जारी करने की शक्ति देता है?",
+      "optionsEn": [
+        "Article 123",
+        "Article 72",
+        "Article 143",
+        "Article 213"
+      ],
+      "optionsHi": [
+        "Article 123",
+        "Article 72",
+        "Article 143",
+        "Article 213"
+      ],
+      "correctIndex": 0,
+      "trick": "President ordinance = 123, Governor ordinance = 213 (digits swap!)!",
+      "solutionSteps": [
+        "Issued when either House is not in session",
+        "Must be approved within 6 weeks of reassembly",
+        "Article 123"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q077",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article of the Constitution deals with the procedure for Constitutional Amendment?",
+      "questionHi": "संविधान संशोधन की प्रक्रिया से कौन-सा अनुच्छेद संबंधित है?",
+      "optionsEn": [
+        "Article 368",
+        "Article 360",
+        "Article 352",
+        "Article 356"
+      ],
+      "optionsHi": [
+        "Article 368",
+        "Article 360",
+        "Article 352",
+        "Article 356"
+      ],
+      "correctIndex": 0,
+      "trick": "Art 368 (Part XX) = South Africa se liya gaya!",
+      "solutionSteps": [
+        "Part XX empowers Parliament to amend Constitution",
+        "Three types of majorities",
+        "Article 368"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q078",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article relates to the Comptroller and Auditor General (CAG) of India?",
+      "questionHi": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) से कौन-सा अनुच्छेद संबंधित है?",
+      "optionsEn": [
+        "Article 76",
+        "Article 153",
+        "Article 148",
+        "Article 165"
+      ],
+      "optionsHi": [
+        "Article 76",
+        "Article 153",
+        "Article 148",
+        "Article 165"
+      ],
+      "correctIndex": 2,
+      "trick": "CAG = Art 148; Attorney General = Art 76!",
+      "solutionSteps": [
+        "Guardian of public purse",
+        "Appointed by President",
+        "Article 148"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q079",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "From which country's constitution did India borrow the 'Directive Principles of State Policy (DPSP)'?",
+      "questionHi": "भारत ने 'राज्य के नीति निदेशक तत्व (DPSP)' किस देश के संविधान से लिए हैं?",
+      "optionsEn": [
+        "USA",
+        "Ireland",
+        "UK",
+        "Canada"
+      ],
+      "optionsHi": [
+        "USA",
+        "Ireland",
+        "UK",
+        "Canada"
+      ],
+      "correctIndex": 1,
+      "trick": "DPSP = Ireland (Irish Constitution), Fundamental Rights = USA!",
+      "solutionSteps": [
+        "Part IV (Articles 36–51)",
+        "Inspired by Irish Constitution of 1937",
+        "Ireland"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q080",
+      "ruleId": 0,
+      "topic": "Indian Polity",
+      "questionEn": "Which Article prohibits 'Traffic in human beings and forced labour'?",
+      "questionHi": "कौन-सा अनुच्छेद 'मानव दुर्व्यापार और बलात् श्रम' को प्रतिबंधित करता है?",
+      "optionsEn": [
+        "Article 24",
+        "Article 25",
+        "Article 23",
+        "Article 29"
+      ],
+      "optionsHi": [
+        "Article 24",
+        "Article 25",
+        "Article 23",
+        "Article 29"
+      ],
+      "correctIndex": 2,
+      "trick": "Art 23 = Forced labour ban; Art 24 = Child labour ban (<14 yrs)!",
+      "solutionSteps": [
+        "Right Against Exploitation (Art 23–24)",
+        "Art 23 bans trafficking & begar",
+        "Article 23"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q081",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Where is the headquarters of the Indian Space Research Organisation (ISRO) located?",
+      "questionHi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Bengaluru",
+        "Thiruvananthapuram",
+        "Ahmedabad",
+        "Sriharikota"
+      ],
+      "optionsHi": [
+        "Bengaluru",
+        "Thiruvananthapuram",
+        "Ahmedabad",
+        "Sriharikota"
+      ],
+      "correctIndex": 0,
+      "trick": "ISRO HQ = Bengaluru; Launchpad = Sriharikota (AP)!",
+      "solutionSteps": [
+        "Founded on 15 August 1969",
+        "Corporate headquarters in Karnataka",
+        "Bengaluru"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q082",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "On what date did Chandrayaan-3's Vikram lander successfully soft-land near the lunar South Pole?",
+      "questionHi": "चंद्रयान-3 के विक्रम लैंडर ने चंद्रमा के दक्षिणी ध्रुव के पास सफलतापूर्वक सॉफ्ट-लैंडिंग किस तारीख को की?",
+      "optionsEn": [
+        "14 July 2023",
+        "15 August 2023",
+        "2 September 2023",
+        "23 August 2023"
+      ],
+      "optionsHi": [
+        "14 July 2023",
+        "15 August 2023",
+        "2 September 2023",
+        "23 August 2023"
+      ],
+      "correctIndex": 3,
+      "trick": "23 August = National Space Day! (Launch: 14 July 2023)",
+      "solutionSteps": [
+        "Launched 14 July 2023 via LVM3-M4",
+        "Touched down 23 Aug 2023",
+        "India became 1st nation near lunar South Pole"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q083",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What is the name of the rover deployed by Chandrayaan-3 on the lunar surface?",
+      "questionHi": "चंद्रयान-3 द्वारा चंद्र सतह पर उतारे गए रोवर का नाम क्या है?",
+      "optionsEn": [
+        "Vikram",
+        "Aditya",
+        "Pragyan",
+        "Gaganyaan"
+      ],
+      "optionsHi": [
+        "Vikram",
+        "Aditya",
+        "Pragyan",
+        "Gaganyaan"
+      ],
+      "correctIndex": 2,
+      "trick": "Lander = Vikram, Rover = Pragyan!",
+      "solutionSteps": [
+        "6-wheeled robotic rover weighing ~26 kg",
+        "Carried APXS & LIBS payloads",
+        "Pragyan"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q084",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What was the name given to the landing spot of Chandrayaan-3's Vikram lander on the Moon?",
+      "questionHi": "चंद्रमा पर चंद्रयान-3 के विक्रम लैंडर के लैंडिंग स्थल को क्या नाम दिया गया?",
+      "optionsEn": [
+        "Tiranga Point",
+        "Aryabhata Point",
+        "Jawahar Point",
+        "Shiv Shakti Point"
+      ],
+      "optionsHi": [
+        "Tiranga Point",
+        "Aryabhata Point",
+        "Jawahar Point",
+        "Shiv Shakti Point"
+      ],
+      "correctIndex": 3,
+      "trick": "Chandrayaan-3 spot = Shiv Shakti Point; Chandrayaan-2 crash spot = Tiranga Point!",
+      "solutionSteps": [
+        "Officially designated after Aug 2023 landing",
+        "Recognized by IAU",
+        "Shiv Shakti Point"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q085",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Which launch vehicle placed India's first solar observatory, Aditya-L1, into orbit?",
+      "questionHi": "किस प्रक्षेपण यान ने भारत की पहली सौर वेधशाला आदित्य-L1 को कक्षा में स्थापित किया?",
+      "optionsEn": [
+        "PSLV-C57",
+        "LVM3-M4",
+        "SSLV-D2",
+        "GSLV-F12"
+      ],
+      "optionsHi": [
+        "PSLV-C57",
+        "LVM3-M4",
+        "SSLV-D2",
+        "GSLV-F12"
+      ],
+      "correctIndex": 0,
+      "trick": "Aditya-L1 = PSLV-C57 (Sept 2023, L1 point ~1.5 million km from Earth)!",
+      "solutionSteps": [
+        "Launched on 2 Sept 2023 from Sriharikota",
+        "Placed in halo orbit around Sun-Earth L1",
+        "PSLV-C57"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q086",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What is the distance of the Sun-Earth Lagrange Point L1 from Earth (approx)?",
+      "questionHi": "पृथ्वी से सूर्य-पृथ्वी लैग्रेंज बिंदु L1 की लगभग दूरी कितनी है?",
+      "optionsEn": [
+        "150 million km",
+        "1.5 million km",
+        "36,000 km",
+        "3.84 lakh km"
+      ],
+      "optionsHi": [
+        "150 million km",
+        "1.5 million km",
+        "36,000 km",
+        "3.84 lakh km"
+      ],
+      "correctIndex": 1,
+      "trick": "Moon = 3.84 lakh km, L1 = ~15 lakh km (1.5 million km)!",
+      "solutionSteps": [
+        "L1 is ~1% of Earth-Sun distance (150 million km)",
+        "Continuous unobstructed view of Sun",
+        "~1.5 million km"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q087",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Which heavy-lift rocket of ISRO is nicknamed 'Bahubali' and launched Chandrayaan-3?",
+      "questionHi": "ISRO के किस भारी प्रक्षेपण रॉकेट को 'बाहुबली' कहा जाता है और जिसने चंद्रयान-3 लॉन्च किया?",
+      "optionsEn": [
+        "SSLV",
+        "SLV-3",
+        "PSLV-XL",
+        "LVM3 (GSLV Mk III)"
+      ],
+      "optionsHi": [
+        "SSLV",
+        "SLV-3",
+        "PSLV-XL",
+        "LVM3 (GSLV Mk III)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse powerful rocket = LVM3 (4-ton to GTO capacity)!",
+      "solutionSteps": [
+        "Three-stage vehicle with CE-20 cryogenic upper stage",
+        "Formerly GSLV Mk III",
+        "LVM3"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q088",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What is the name of India's first human spaceflight mission?",
+      "questionHi": "भारत के पहले मानव अंतरिक्ष उड़ान मिशन का नाम क्या है?",
+      "optionsEn": [
+        "Samudrayaan",
+        "Vyomyaan",
+        "Gaganyaan",
+        "Shukrayaan"
+      ],
+      "optionsHi": [
+        "Samudrayaan",
+        "Vyomyaan",
+        "Gaganyaan",
+        "Shukrayaan"
+      ],
+      "correctIndex": 2,
+      "trick": "Human spaceflight = Gaganyaan; Deep ocean = Samudrayaan!",
+      "solutionSteps": [
+        "Aims to send 3 astronauts to ~400 km Low Earth Orbit for 3 days",
+        "Uses HLVM3",
+        "Gaganyaan"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q089",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What is the name of the female humanoid robot developed by ISRO for uncrewed Gaganyaan flights?",
+      "questionHi": "गगनयान की मानवरहित उड़ानों के लिए ISRO द्वारा विकसित महिला ह्यूमनॉइड रोबोट का नाम क्या है?",
+      "optionsEn": [
+        "Shakti",
+        "Vyommitra",
+        "Mitra",
+        "Pragyan"
+      ],
+      "optionsHi": [
+        "Shakti",
+        "Vyommitra",
+        "Mitra",
+        "Pragyan"
+      ],
+      "correctIndex": 1,
+      "trick": "Vyom (Space) + Mitra (Friend) = Vyommitra!",
+      "solutionSteps": [
+        "Half-humanoid designed to simulate human functions & monitor life support",
+        "Flies ahead of crewed mission",
+        "Vyommitra"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q090",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What is the full form of PSLV, widely known as ISRO's 'workhorse' launch vehicle?",
+      "questionHi": "ISRO के 'वर्कहॉर्स' कहे जाने वाले प्रक्षेपण यान PSLV का पूरा नाम क्या है?",
+      "optionsEn": [
+        "Propulsion System Launch Vehicle",
+        "Polar Satellite Launch Vehicle",
+        "Primary Satellite Lift Vehicle",
+        "Planetary Space Launch Vehicle"
+      ],
+      "optionsHi": [
+        "Propulsion System Launch Vehicle",
+        "Polar Satellite Launch Vehicle",
+        "Primary Satellite Lift Vehicle",
+        "Planetary Space Launch Vehicle"
+      ],
+      "correctIndex": 1,
+      "trick": "PSLV = Polar Satellite Launch Vehicle (4 stages: Solid-Liquid-Solid-Liquid)!",
+      "solutionSteps": [
+        "Places Earth observation satellites into Sun-synchronous polar orbits",
+        "Over 55+ launches",
+        "Polar Satellite Launch Vehicle"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q091",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Where is the Satish Dhawan Space Centre (SDSC), India's primary spaceport, located?",
+      "questionHi": "भारत का प्रमुख अंतरिक्ष प्रक्षेपण केंद्र सतीश धवन अंतरिक्ष केंद्र (SDSC) कहाँ स्थित है?",
+      "optionsEn": [
+        "Thumba (Kerala)",
+        "Sriharikota (Andhra Pradesh)",
+        "Hassan (Karnataka)",
+        "Chandipur (Odisha)"
+      ],
+      "optionsHi": [
+        "Thumba (Kerala)",
+        "Sriharikota (Andhra Pradesh)",
+        "Hassan (Karnataka)",
+        "Chandipur (Odisha)"
+      ],
+      "correctIndex": 1,
+      "trick": "SDSC = Sriharikota, Pulicat lake ke paas (Andhra Pradesh)!",
+      "solutionSteps": [
+        "Located on barrier island off AP coast",
+        "Houses First and Second Launch Pads",
+        "Sriharikota"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q092",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What is the name of India's regional satellite navigation system (7-satellite constellation)?",
+      "questionHi": "भारत की क्षेत्रीय उपग्रह नेविगेशन प्रणाली (7 उपग्रहों का समूह) का नाम क्या है?",
+      "optionsEn": [
+        "NavIC (IRNSS)",
+        "Sagar",
+        "GAGAN",
+        "Bhuvan"
+      ],
+      "optionsHi": [
+        "NavIC (IRNSS)",
+        "Sagar",
+        "GAGAN",
+        "Bhuvan"
+      ],
+      "correctIndex": 0,
+      "trick": "India ka GPS = NavIC (Navigation with Indian Constellation)!",
+      "solutionSteps": [
+        "Provides accurate positioning across India and 1,500 km around borders",
+        "7 operational satellites",
+        "NavIC"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q093",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Which satellite launched by ISRO in 2024 is a dedicated X-ray polarimetry mission studying black holes and neutron stars?",
+      "questionHi": "ISRO द्वारा 2024 में लॉन्च किया गया कौन-सा उपग्रह ब्लैक होल और न्यूट्रॉन तारों का अध्ययन करने वाला एक्स-रे पोलरीमेट्री मिशन है?",
+      "optionsEn": [
+        "EOS-08",
+        "AstroSat",
+        "XPoSat",
+        "INSAT-3DS"
+      ],
+      "optionsHi": [
+        "EOS-08",
+        "AstroSat",
+        "XPoSat",
+        "INSAT-3DS"
+      ],
+      "correctIndex": 2,
+      "trick": "X-ray Polarimeter Satellite = XPoSat (PSLV-C58, 1 Jan 2024)!",
+      "solutionSteps": [
+        "World's 2nd X-ray polarimetry mission after NASA's IXPE",
+        "Launched Jan 1, 2024",
+        "XPoSat"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q094",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What is the name of the joint Earth-observation radar satellite mission between ISRO and NASA?",
+      "questionHi": "ISRO और NASA के बीच संयुक्त पृथ्वी-अवलोकन रडार उपग्रह मिशन का नाम क्या है?",
+      "optionsEn": [
+        "MAITRI",
+        "TRISHNA",
+        "CHANDRAYAAN",
+        "NISAR"
+      ],
+      "optionsHi": [
+        "MAITRI",
+        "TRISHNA",
+        "CHANDRAYAAN",
+        "NISAR"
+      ],
+      "correctIndex": 3,
+      "trick": "NASA-ISRO Synthetic Aperture Radar = NISAR!",
+      "solutionSteps": [
+        "Dual-frequency L-band and S-band SAR satellite",
+        "Tracks Earth surface changes, ice sheets, disasters",
+        "NISAR"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q095",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "What was the name of India's first artificial satellite launched in 1975?",
+      "questionHi": "1975 में लॉन्च किए गए भारत के पहले कृत्रिम उपग्रह का नाम क्या था?",
+      "optionsEn": [
+        "Rohini",
+        "Aryabhata",
+        "Bhaskara-I",
+        "INSAT-1A"
+      ],
+      "optionsHi": [
+        "Rohini",
+        "Aryabhata",
+        "Bhaskara-I",
+        "INSAT-1A"
+      ],
+      "correctIndex": 1,
+      "trick": "19 April 1975 = Aryabhata (Soviet rocket se launch hua)!",
+      "solutionSteps": [
+        "Named after ancient Indian astronomer-mathematician",
+        "Launched on 19 April 1975",
+        "Aryabhata"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q096",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Which propulsion stage in LVM3 uses liquid hydrogen and liquid oxygen at ultra-low temperatures?",
+      "questionHi": "LVM3 में कौन-सा प्रणोदन चरण अत्यधिक कम तापमान पर तरल हाइड्रोजन और तरल ऑक्सीजन का उपयोग करता है?",
+      "optionsEn": [
+        "Solid strap-on (S200)",
+        "Hybrid stage",
+        "Liquid core (L110)",
+        "Cryogenic stage (CE-20)"
+      ],
+      "optionsHi": [
+        "Solid strap-on (S200)",
+        "Hybrid stage",
+        "Liquid core (L110)",
+        "Cryogenic stage (CE-20)"
+      ],
+      "correctIndex": 3,
+      "trick": "Cryo = ultra-cold (-183°C O2 & -253°C H2)!",
+      "solutionSteps": [
+        "CE-20 is India's largest indigenous cryogenic engine",
+        "High specific impulse upper stage",
+        "Cryogenic stage"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q097",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Where is ISRO's Vikram Sarabhai Space Centre (VSSC), the lead centre for launch vehicle development, located?",
+      "questionHi": "प्रक्षेपण यान विकास के लिए प्रमुख केंद्र विक्रम साराभाई अंतरिक्ष केंद्र (VSSC) कहाँ स्थित है?",
+      "optionsEn": [
+        "Hyderabad (Telangana)",
+        "Ahmedabad (Gujarat)",
+        "Thiruvananthapuram (Kerala)",
+        "Bengaluru (Karnataka)"
+      ],
+      "optionsHi": [
+        "Hyderabad (Telangana)",
+        "Ahmedabad (Gujarat)",
+        "Thiruvananthapuram (Kerala)",
+        "Bengaluru (Karnataka)"
+      ],
+      "correctIndex": 2,
+      "trick": "VSSC = Thumba, Thiruvananthapuram (Kerala)!",
+      "solutionSteps": [
+        "Lead centre for PSLV, GSLV, and LVM3 design",
+        "Located in Kerala",
+        "Thiruvananthapuram"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q098",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Which mission made India the first Asian nation to reach Mars orbit on its very first attempt?",
+      "questionHi": "किस मिशन ने भारत को अपने पहले ही प्रयास में मंगल की कक्षा में पहुंचने वाला पहला एशियाई देश बना दिया?",
+      "optionsEn": [
+        "Chandrayaan-1",
+        "AstroSat",
+        "Mars Orbiter Mission (Mangalyaan)",
+        "Aditya-L1"
+      ],
+      "optionsHi": [
+        "Chandrayaan-1",
+        "AstroSat",
+        "Mars Orbiter Mission (Mangalyaan)",
+        "Aditya-L1"
+      ],
+      "correctIndex": 2,
+      "trick": "MOM 2013 launch -> 24 Sept 2014 Mars orbit (sabse sasta mission!)!",
+      "solutionSteps": [
+        "Launched Nov 2013 on PSLV-C25",
+        "Entered Mars orbit on 24 Sept 2014",
+        "Mangalyaan"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q099",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Which government portal/body coordinates deep-sea exploration including the Samudrayaan (Matsya 6000) mission?",
+      "questionHi": "समुद्रयान (मत्स्य 6000) मिशन सहित गहरे समुद्र के अन्वेषण का समन्वय कौन-सी संस्था करती है?",
+      "optionsEn": [
+        "NIOT (under Ministry of Earth Sciences)",
+        "CSIR",
+        "DRDO",
+        "ISRO"
+      ],
+      "optionsHi": [
+        "NIOT (under Ministry of Earth Sciences)",
+        "CSIR",
+        "DRDO",
+        "ISRO"
+      ],
+      "correctIndex": 0,
+      "trick": "Deep ocean submersible Matsya 6000 = NIOT Chennai!",
+      "solutionSteps": [
+        "National Institute of Ocean Technology leads Deep Ocean Mission",
+        "Aims to send 3 crew to 6,000 m depth",
+        "NIOT"
+      ]
+    },
+    {
+      "id": "mains_rail_gk_ca_100_q100",
+      "ruleId": 0,
+      "topic": "Space & Tech",
+      "questionEn": "Which Indian supercomputer series is developed by C-DAC under the National Supercomputing Mission?",
+      "questionHi": "राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत C-DAC द्वारा विकसित भारतीय सुपरकंप्यूटर श्रृंखला का नाम क्या है?",
+      "optionsEn": [
+        "Pratyush",
+        "Shakti",
+        "Aakash",
+        "PARAM"
+      ],
+      "optionsHi": [
+        "Pratyush",
+        "Shakti",
+        "Aakash",
+        "PARAM"
+      ],
+      "correctIndex": 3,
+      "trick": "India ke supercomputers = PARAM series (PARAM Siddhi, PARAM Rudra)!",
+      "solutionSteps": [
+        "C-DAC Pune pioneered India's supercomputing",
+        "Flagship brand name",
+        "PARAM series"
+      ]
+    }
+  ]
+}

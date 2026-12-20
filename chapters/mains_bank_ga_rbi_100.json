@@ -1,0 +1,2582 @@
+{
+  "id": "mains_bank_ga_rbi_100",
+  "section": "ca",
+  "subject": "Current Affairs",
+  "title": "Banking Mains: RBI, Basel & Banking GA (100 Qs)",
+  "subtitle": "Monetary Policy, PSL, NPAs, SEBI, NABARD & Schemes",
+  "tier": "mains",
+  "exams": [
+    "banking"
+  ],
+  "questions": [
+    {
+      "id": "mains_bank_ga_rbi_100_q001",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Under the RBI Act, 1934, how many members constitute the Monetary Policy Committee (MPC)?",
+      "questionHi": "RBI अधिनियम, 1934 के तहत मौद्रिक नीति समिति (MPC) में कितने सदस्य होते हैं?",
+      "optionsEn": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "optionsHi": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "trick": "3 RBI ke + 3 Govt ke = 6! Tie hone par Governor ka casting vote.",
+      "solutionSteps": [
+        "Section 45ZB added in 2016",
+        "3 ex-officio RBI + 3 Govt nominees",
+        "Total = 6 members"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q002",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "What is the statutory CPI inflation target band (with tolerance) set for RBI's MPC?",
+      "questionHi": "RBI की MPC के लिए निर्धारित वैधानिक CPI मुद्रास्फीति लक्ष्य सीमा क्या है?",
+      "optionsEn": [
+        "6% (+/- 2%)",
+        "5% (+/- 2%)",
+        "4% (+/- 2%)",
+        "3% (+/- 1.5%)"
+      ],
+      "optionsHi": [
+        "6% (+/- 2%)",
+        "5% (+/- 2%)",
+        "4% (+/- 2%)",
+        "3% (+/- 1.5%)"
+      ],
+      "correctIndex": 2,
+      "trick": "2% se 6% ke beech = 4 ± 2%! Yaad rakho: chaar plus-minus do.",
+      "solutionSteps": [
+        "Flexible Inflation Targeting (FIT)",
+        "Target 4% CPI",
+        "Tolerance band 2% to 6%"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q003",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Which tool serves as the floor of the Liquidity Adjustment Facility (LAF) corridor introduced by RBI in 2022?",
+      "questionHi": "2022 में RBI द्वारा शुरू किया गया कौन-सा उपकरण तरलता समायोजन सुविधा (LAF) कॉरिडोर की निचली सीमा (floor) है?",
+      "optionsEn": [
+        "Bank Rate",
+        "Standing Deposit Facility (SDF)",
+        "Marginal Standing Facility (MSF)",
+        "Reverse Repo Rate"
+      ],
+      "optionsHi": [
+        "Bank Rate",
+        "Standing Deposit Facility (SDF)",
+        "Marginal Standing Facility (MSF)",
+        "Reverse Repo Rate"
+      ],
+      "correctIndex": 1,
+      "trick": "SDF = floor (no collateral!), MSF = ceiling, Repo = beech me!",
+      "solutionSteps": [
+        "SDF replaced fixed Reverse Repo as LAF floor",
+        "No collateral required",
+        "MSF remains the ceiling"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q004",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "What is the minimum number of times the MPC is statutorily required to meet in a year?",
+      "questionHi": "MPC को एक वर्ष में वैधानिक रूप से कम से कम कितनी बार मिलना अनिवार्य है?",
+      "optionsEn": [
+        "4 times",
+        "6 times",
+        "12 times",
+        "2 times"
+      ],
+      "optionsHi": [
+        "4 times",
+        "6 times",
+        "12 times",
+        "2 times"
+      ],
+      "correctIndex": 0,
+      "trick": "Practice me bi-monthly (6) milte hain, par kaanoon me sirf 4 compulsory!",
+      "solutionSteps": [
+        "RBI Act Section 45ZI",
+        "Statutory minimum = 4 meetings/year",
+        "Held bi-monthly (6/yr) in practice"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q005",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Which rate is defined as the penal rate at which scheduled banks borrow overnight from RBI above LAF limits against SLR securities?",
+      "questionHi": "वह दंडात्मक दर कौन-सी है जिस पर अनुसूचित बैंक SLR प्रतिभूतियों के विरुद्ध LAF सीमा से अधिक RBI से रातोंरात उधार लेते हैं?",
+      "optionsEn": [
+        "Standing Deposit Facility",
+        "Call Money Rate",
+        "Repo Rate",
+        "Marginal Standing Facility (MSF)"
+      ],
+      "optionsHi": [
+        "Standing Deposit Facility",
+        "Call Money Rate",
+        "Repo Rate",
+        "Marginal Standing Facility (MSF)"
+      ],
+      "correctIndex": 3,
+      "trick": "Emergency overnight loan = MSF (Repo + 25 bps usually)!",
+      "solutionSteps": [
+        "MSF introduced in 2011",
+        "Banks dip into SLR quota up to permitted limit",
+        "Forms LAF corridor ceiling"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q006",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Cash Reserve Ratio (CRR) must be maintained by scheduled commercial banks with RBI in which form?",
+      "questionHi": "नकद आरक्षित अनुपात (CRR) अनुसूचित वाणिज्यिक बैंकों को RBI के पास किस रूप में रखना होता है?",
+      "optionsEn": [
+        "Cash, Gold, and G-Secs",
+        "Government securities only",
+        "Cash only (earns no interest)",
+        "Cash with 2% interest"
+      ],
+      "optionsHi": [
+        "Cash, Gold, and G-Secs",
+        "Government securities only",
+        "Cash only (earns no interest)",
+        "Cash with 2% interest"
+      ],
+      "correctIndex": 2,
+      "trick": "CRR = pure Cash, ZERO interest! SLR = Cash+Gold+Approved G-Secs.",
+      "solutionSteps": [
+        "Section 42(1) RBI Act, 1934",
+        "Maintained as cash balance with RBI",
+        "Zero interest earned"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q007",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Statutory Liquidity Ratio (SLR) is mandated under which section of the Banking Regulation Act, 1949?",
+      "questionHi": "वैधानिक तरलता अनुपात (SLR) बैंकिंग विनियमन अधिनियम, 1949 की किस धारा के तहत अनिवार्य है?",
+      "optionsEn": [
+        "Section 35A",
+        "Section 24",
+        "Section 17",
+        "Section 42"
+      ],
+      "optionsHi": [
+        "Section 35A",
+        "Section 24",
+        "Section 17",
+        "Section 42"
+      ],
+      "correctIndex": 1,
+      "trick": "CRR = 42 (RBI Act); SLR = 24 (Banking Reg Act)! Ulta digit trick: 42 vs 24!",
+      "solutionSteps": [
+        "Banking Regulation Act, 1949",
+        "Section 24 covers SLR",
+        "Cash, Gold, or unencumbered approved securities"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q008",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "What does the RBI use Open Market Operations (OMO) primarily to regulate?",
+      "questionHi": "RBI मुख्य रूप से किसे नियंत्रित करने के लिए खुला बाजार परिचालन (OMO) का उपयोग करता है?",
+      "optionsEn": [
+        "Durable systemic liquidity",
+        "Credit card interest caps",
+        "Individual bank NPA levels",
+        "Foreign exchange reserves directly"
+      ],
+      "optionsHi": [
+        "Durable systemic liquidity",
+        "Credit card interest caps",
+        "Individual bank NPA levels",
+        "Foreign exchange reserves directly"
+      ],
+      "correctIndex": 0,
+      "trick": "G-Secs kharidna = paisa market me daalna; bechna = liquidity kheench lena!",
+      "solutionSteps": [
+        "Purchase of G-Secs injects liquidity",
+        "Sale absorbs liquidity",
+        "Manages durable liquidity"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q009",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Which policy tool specifically focuses on long-term liquidity by using foreign exchange swaps (USD/INR)?",
+      "questionHi": "कौन-सा नीतिगत उपकरण मुख्य रूप से विदेशी मुद्रा स्वैप (USD/INR) द्वारा दीर्घकालिक तरलता प्रबंधन करता है?",
+      "optionsEn": [
+        "Variable Rate Repo",
+        "Reverse Repo",
+        "Forex Buy/Sell Swap",
+        "Selective Credit Control"
+      ],
+      "optionsHi": [
+        "Variable Rate Repo",
+        "Reverse Repo",
+        "Forex Buy/Sell Swap",
+        "Selective Credit Control"
+      ],
+      "correctIndex": 2,
+      "trick": "Bank USD dekar INR lete hain (Buy/Sell swap) = system me rupee liquidity badhti hai.",
+      "solutionSteps": [
+        "RBI buys USD spot & sells forward",
+        "Injects durable INR liquidity",
+        "Used alongside OMO"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q010",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "What is the 'Bank Rate' primarily aligned with in modern RBI monetary policy operations?",
+      "questionHi": "आधुनिक RBI मौद्रिक नीति संचालन में 'बैंक दर' मुख्य रूप से किसके साथ संरेखित होती है?",
+      "optionsEn": [
+        "Reverse Repo Rate",
+        "Savings Account Rate",
+        "Fixed Deposit Rate",
+        "Marginal Standing Facility (MSF) Rate"
+      ],
+      "optionsHi": [
+        "Reverse Repo Rate",
+        "Savings Account Rate",
+        "Fixed Deposit Rate",
+        "Marginal Standing Facility (MSF) Rate"
+      ],
+      "correctIndex": 3,
+      "trick": "Bank Rate aur MSF dono hamesha barabar rehte hain (Repo + 25 bps)!",
+      "solutionSteps": [
+        "Section 49 RBI Act",
+        "Penal rate for CRR/SLR shortfalls",
+        "Aligned with MSF rate"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q011",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Which liquidity tool allows banks to bid for funds from RBI via auction for 1 to 14 days (or longer) at market-discovered rates?",
+      "questionHi": "कौन-सा तरलता उपकरण बैंकों को बाजार द्वारा निर्धारित दरों पर नीलामी के माध्यम से RBI से धन उधार लेने देता है?",
+      "optionsEn": [
+        "Bank Rate",
+        "Fixed SDF",
+        "Variable Rate Repo (VRR)",
+        "Term Deposit"
+      ],
+      "optionsHi": [
+        "Bank Rate",
+        "Fixed SDF",
+        "Variable Rate Repo (VRR)",
+        "Term Deposit"
+      ],
+      "correctIndex": 2,
+      "trick": "Fixed repo ke bajaye auction = Variable Rate Repo (VRR); absorbtion ke liye VRRR!",
+      "solutionSteps": [
+        "VRR injects short-term liquidity",
+        "VRRR absorbs surplus liquidity",
+        "Aligns WACR with Repo"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q012",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "WACR stands for which key operating target of RBI's monetary policy?",
+      "questionHi": "RBI की मौद्रिक नीति के प्रमुख परिचालन लक्ष्य WACR का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Weighted Average Call Money Rate",
+        "Weekly Average Credit Ratio",
+        "Weighted Asset Capital Return",
+        "Wholesale Average Cash Rate"
+      ],
+      "optionsHi": [
+        "Weighted Average Call Money Rate",
+        "Weekly Average Credit Ratio",
+        "Weighted Asset Capital Return",
+        "Wholesale Average Cash Rate"
+      ],
+      "correctIndex": 0,
+      "trick": "RBI Repo badalta hai taki WACR (overnight bank-to-bank rate) Repo ke aas-paas rahe!",
+      "solutionSteps": [
+        "Call Money = overnight unsecured interbank borrowing",
+        "WACR is operating target",
+        "Aligned to Repo"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q013",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "When RBI increases Repo Rate, what is the immediate intended effect on bond yields and inflation?",
+      "questionHi": "जब RBI रेपो दर बढ़ाता है, तो बॉन्ड यील्ड और मुद्रास्फीति पर तात्कालिक अपेक्षित प्रभाव क्या होता है?",
+      "optionsEn": [
+        "Both fall sharply",
+        "No effect on bond yields",
+        "Bond yields rise; inflation cools",
+        "Bond yields fall; inflation rises"
+      ],
+      "optionsHi": [
+        "Both fall sharply",
+        "No effect on bond yields",
+        "Bond yields rise; inflation cools",
+        "Bond yields fall; inflation rises"
+      ],
+      "correctIndex": 2,
+      "trick": "Interest ↑ => Bond price ↓ => Yield ↑ (inverse relation) aur demand ghatne se inflation ↓!",
+      "solutionSteps": [
+        "Tightening raises borrowing cost",
+        "Bond prices fall, pushing yields up",
+        "Dampens aggregate demand"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q014",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "Who chairs the Monetary Policy Committee (MPC) of India?",
+      "questionHi": "भारत की मौद्रिक नीति समिति (MPC) की अध्यक्षता कौन करता है?",
+      "optionsEn": [
+        "Chief Economic Adviser",
+        "Union Finance Minister",
+        "Deputy Governor (Banking)",
+        "Governor of RBI"
+      ],
+      "optionsHi": [
+        "Chief Economic Adviser",
+        "Union Finance Minister",
+        "Deputy Governor (Banking)",
+        "Governor of RBI"
+      ],
+      "correctIndex": 3,
+      "trick": "Finance Minister nahi, RBI Governor ex-officio chairperson hote hain!",
+      "solutionSteps": [
+        "Section 45ZB RBI Act",
+        "RBI Governor is ex-officio Chairperson",
+        "Holds casting vote in tie"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q015",
+      "ruleId": 0,
+      "topic": "RBI Monetary Policy",
+      "questionEn": "What is the quorum required for an MPC meeting to be valid?",
+      "questionHi": "MPC की बैठक को वैध मानने के लिए न्यूनतम गणपूर्ति (quorum) कितनी है?",
+      "optionsEn": [
+        "3 members",
+        "6 members",
+        "4 members",
+        "5 members"
+      ],
+      "optionsHi": [
+        "3 members",
+        "6 members",
+        "4 members",
+        "5 members"
+      ],
+      "correctIndex": 2,
+      "trick": "6 total me se 4 present hone zaroori — jisme Governor ya nominated Deputy Governor ho!",
+      "solutionSteps": [
+        "Total MPC members = 6",
+        "Statutory quorum = 4 members",
+        "Must include Governor (or nominated DG)"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q016",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "What is the minimum Capital to Risk-Weighted Assets Ratio (CRAR) required for Indian commercial banks under RBI's Basel III norms (excluding CCB)?",
+      "questionHi": "RBI के बेसल III मानदंडों के तहत भारतीय वाणिज्यिक बैंकों के लिए न्यूनतम CRAR (CCB को छोड़कर) कितना है?",
+      "optionsEn": [
+        "9%",
+        "8%",
+        "11.5%",
+        "10.5%"
+      ],
+      "optionsHi": [
+        "9%",
+        "8%",
+        "11.5%",
+        "10.5%"
+      ],
+      "correctIndex": 0,
+      "trick": "Global Basel III = 8%, par RBI India strict hai = 9% (+2.5% CCB = 11.5%)!",
+      "solutionSteps": [
+        "Global minimum = 8%",
+        "RBI mandates 9% minimum Tier 1+2",
+        "With 2.5% CCB = 11.5% total"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q017",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Including the Capital Conservation Buffer (CCB) of 2.5%, what is the total minimum capital requirement for Indian banks under Basel III?",
+      "questionHi": "2.5% कैपिटल कंजर्वेशन बफर (CCB) सहित भारतीय बैंकों के लिए कुल न्यूनतम पूंजी आवश्यकता कितनी है?",
+      "optionsEn": [
+        "11.5%",
+        "9.5%",
+        "12.5%",
+        "10.5%"
+      ],
+      "optionsHi": [
+        "11.5%",
+        "9.5%",
+        "12.5%",
+        "10.5%"
+      ],
+      "correctIndex": 0,
+      "trick": "9% base + 2.5% CCB = 11.5%! Yaad rakho: 9 aur dhai = sadhe gyarah!",
+      "solutionSteps": [
+        "Minimum Total Capital = 9%",
+        "Add CCB = 2.5%",
+        "Total = 11.5% of RWA"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q018",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Under Basel III in India, what is the minimum Common Equity Tier 1 (CET1) ratio excluding CCB?",
+      "questionHi": "भारत में बेसल III के तहत CCB को छोड़कर न्यूनतम कॉमन इक्विटी टियर 1 (CET1) अनुपात कितना है?",
+      "optionsEn": [
+        "8.0%",
+        "5.5%",
+        "4.5%",
+        "7.0%"
+      ],
+      "optionsHi": [
+        "8.0%",
+        "5.5%",
+        "4.5%",
+        "7.0%"
+      ],
+      "correctIndex": 1,
+      "trick": "Global 4.5% vs India 5.5% (+1% extra buffer RBI ka har jagah!).",
+      "solutionSteps": [
+        "Global CET1 = 4.5%",
+        "India CET1 = 5.5%",
+        "Plus CCB (2.5%) = 8.0% CET1"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q019",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Which Basel III ratio ensures a bank holds enough High-Quality Liquid Assets (HQLA) to survive a 30-day stress scenario?",
+      "questionHi": "कौन-सा बेसल III अनुपात सुनिश्चित करता है कि बैंक के पास 30 दिन की तनाव स्थिति झेलने के लिए पर्याप्त HQLA हो?",
+      "optionsEn": [
+        "Leverage Ratio",
+        "CRAR",
+        "Liquidity Coverage Ratio (LCR)",
+        "Net Stable Funding Ratio (NSFR)"
+      ],
+      "optionsHi": [
+        "Leverage Ratio",
+        "CRAR",
+        "Liquidity Coverage Ratio (LCR)",
+        "Net Stable Funding Ratio (NSFR)"
+      ],
+      "correctIndex": 2,
+      "trick": "LCR = 30 din ka short-term stress! NSFR = 1 saal ka long-term funding!",
+      "solutionSteps": [
+        "LCR = HQLA / Net Cash Outflows over 30 days",
+        "Minimum requirement = 100%"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q020",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Net Stable Funding Ratio (NSFR) requires banks to maintain stable funding relative to required funding over what time horizon?",
+      "questionHi": "नेट स्टेबल फंडिंग रेशियो (NSFR) किस समय-सीमा में स्थिर वित्तपोषण सुनिश्चित करता है?",
+      "optionsEn": [
+        "3 years",
+        "90 days",
+        "30 days",
+        "1 year"
+      ],
+      "optionsHi": [
+        "3 years",
+        "90 days",
+        "30 days",
+        "1 year"
+      ],
+      "correctIndex": 3,
+      "trick": "LCR = 30 din; NSFR = 1 saal! Both minimum = 100%.",
+      "solutionSteps": [
+        "NSFR = ASF / RSF >= 100%",
+        "Time horizon = 1 year",
+        "Prevents excessive short-term funding"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q021",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Under Basel III, what is the minimum Leverage Ratio requirement for Domestic Systemically Important Banks (D-SIBs) in India?",
+      "questionHi": "भारत में घरेलू व्यवस्थित रूप से महत्वपूर्ण बैंकों (D-SIBs) के लिए बेसल III न्यूनतम लीवरेज अनुपात क्या है?",
+      "optionsEn": [
+        "4.5%",
+        "3%",
+        "4%",
+        "3.5%"
+      ],
+      "optionsHi": [
+        "4.5%",
+        "3%",
+        "4%",
+        "3.5%"
+      ],
+      "correctIndex": 2,
+      "trick": "D-SIBs (SBI, HDFC, ICICI) = 4%; baaki sab commercial banks = 3.5%!",
+      "solutionSteps": [
+        "Tier 1 Capital / Exposure Measure",
+        "D-SIBs = 4.0%",
+        "Other banks = 3.5%"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q022",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Which three banks are currently designated as Domestic Systemically Important Banks (D-SIBs) by RBI?",
+      "questionHi": "RBI द्वारा किन तीन बैंकों को घरेलू व्यवस्थित रूप से महत्वपूर्ण बैंक (D-SIBs) नामित किया गया है?",
+      "optionsEn": [
+        "SBI, PNB, Axis Bank",
+        "SBI, HDFC Bank, ICICI Bank",
+        "HDFC, ICICI, Kotak Bank",
+        "SBI, BOB, HDFC Bank"
+      ],
+      "optionsHi": [
+        "SBI, PNB, Axis Bank",
+        "SBI, HDFC Bank, ICICI Bank",
+        "HDFC, ICICI, Kotak Bank",
+        "SBI, BOB, HDFC Bank"
+      ],
+      "correctIndex": 1,
+      "trick": "Top 3 giants = 'Too Big To Fail': SBI, HDFC, ICICI!",
+      "solutionSteps": [
+        "RBI annual D-SIB list",
+        "SBI (highest bucket), HDFC Bank, ICICI Bank",
+        "Higher CET1 surcharge applies"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q023",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Which Pillar of Basel III covers 'Supervisory Review Process'?",
+      "questionHi": "बेसल III का कौन-सा स्तंभ (Pillar) 'पर्यवेक्षी समीक्षा प्रक्रिया' से संबंधित है?",
+      "optionsEn": [
+        "Pillar 4",
+        "Pillar 2",
+        "Pillar 3",
+        "Pillar 1"
+      ],
+      "optionsHi": [
+        "Pillar 4",
+        "Pillar 2",
+        "Pillar 3",
+        "Pillar 1"
+      ],
+      "correctIndex": 1,
+      "trick": "P1 = Min Capital (MCQ math), P2 = Supervision (ICAAP), P3 = Market Discipline (Disclosure)!",
+      "solutionSteps": [
+        "Pillar 1: Minimum Capital",
+        "Pillar 2: Supervisory Review",
+        "Pillar 3: Market Discipline"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q024",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Under Basel III Pillar 1, capital must be held against which three primary risk types?",
+      "questionHi": "बेसल III स्तंभ 1 के तहत किन तीन प्रमुख जोखिमों के लिए पूंजी रखनी होती है?",
+      "optionsEn": [
+        "Market, Sovereign, and Strategic Risk",
+        "Credit, Market, and Operational Risk",
+        "Credit, Liquidity, and Political Risk",
+        "Operational, Legal, and Reputational Risk"
+      ],
+      "optionsHi": [
+        "Market, Sovereign, and Strategic Risk",
+        "Credit, Market, and Operational Risk",
+        "Credit, Liquidity, and Political Risk",
+        "Operational, Legal, and Reputational Risk"
+      ],
+      "correctIndex": 1,
+      "trick": "Shortcut: 'CMO' = Credit, Market, Operational risk!",
+      "solutionSteps": [
+        "Pillar 1 covers Credit Risk",
+        "Market Risk",
+        "Operational Risk (standardized/advanced approaches)"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q025",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "What does CCyB stand for in the Basel III capital framework?",
+      "questionHi": "बेसल III पूंजी ढाँचे में CCyB का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Countercyclical Capital Buffer",
+        "Contingent Cash Yield Bond",
+        "Core Capital Yield Base",
+        "Cumulative Credit Yield Buffer"
+      ],
+      "optionsHi": [
+        "Countercyclical Capital Buffer",
+        "Contingent Cash Yield Bond",
+        "Core Capital Yield Base",
+        "Cumulative Credit Yield Buffer"
+      ],
+      "correctIndex": 0,
+      "trick": "Boom time me extra buffer rakho taki bust/recession me bank na gir sake!",
+      "solutionSteps": [
+        "CCyB range: 0% to 2.5% of RWA",
+        "Activated during excessive credit growth",
+        "Currently 0% in India"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q026",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Additional Tier 1 (AT1) bonds issued by Indian banks under Basel III are characterized by which feature?",
+      "questionHi": "बेसल III के तहत भारतीय बैंकों द्वारा जारी AT1 बॉन्ड की प्रमुख विशेषता क्या है?",
+      "optionsEn": [
+        "Perpetual with loss-absorption clause",
+        "Mandatory equity conversion in 1 year",
+        "Guaranteed principal at 5 years",
+        "Risk-free sovereign backing"
+      ],
+      "optionsHi": [
+        "Perpetual with loss-absorption clause",
+        "Mandatory equity conversion in 1 year",
+        "Guaranteed principal at 5 years",
+        "Risk-free sovereign backing"
+      ],
+      "correctIndex": 0,
+      "trick": "AT1 = no fixed maturity (perpetual) + high yield par write-down risk (Yes Bank case!).",
+      "solutionSteps": [
+        "AT1 bonds are perpetual debt",
+        "Contain Point of Non-Viability (PONV) write-down",
+        "Higher yield & risk"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q027",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "What does ICAAP stand for under Pillar 2 of Basel III?",
+      "questionHi": "बेसल III के स्तंभ 2 के तहत ICAAP का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Indian Capital Allocation & Audit Program",
+        "Interbank Cash Adequacy Policy",
+        "Integrated Credit & Asset Audit Plan",
+        "Internal Capital Adequacy Assessment Process"
+      ],
+      "optionsHi": [
+        "Indian Capital Allocation & Audit Program",
+        "Interbank Cash Adequacy Policy",
+        "Integrated Credit & Asset Audit Plan",
+        "Internal Capital Adequacy Assessment Process"
+      ],
+      "correctIndex": 3,
+      "trick": "Bank khud assess karta hai ki Pillar 1 ke alawa extra risk ke liye kitna capital chahiye!",
+      "solutionSteps": [
+        "Pillar 2 mandates ICAAP by banks",
+        "SREP is RBI's review of ICAAP",
+        "Captures Pillar 2 risks"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q028",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "Under Basel III, what is the maximum Tier 2 capital allowed as a percentage of RWA to meet the 9% Indian minimum?",
+      "questionHi": "बेसल III के तहत 9% भारतीय न्यूनतम पूरा करने में टियर 2 पूंजी RWA का अधिकतम कितने प्रतिशत मान्य है?",
+      "optionsEn": [
+        "1%",
+        "4.5%",
+        "2%",
+        "3.5%"
+      ],
+      "optionsHi": [
+        "1%",
+        "4.5%",
+        "2%",
+        "3.5%"
+      ],
+      "correctIndex": 2,
+      "trick": "Min Tier 1 = 7%, Total min = 9% => maximum Tier 2 count = 2%!",
+      "solutionSteps": [
+        "India min total capital = 9%",
+        "Min Tier 1 (CET1 5.5% + AT1 1.5%) = 7%",
+        "Remaining Tier 2 = 2%"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q029",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "The Basel Committee on Banking Supervision (BCBS) is headquartered at the BIS in which city?",
+      "questionHi": "बेसल कमेटी ऑन बैंकिंग सुपरविजन (BCBS) का मुख्यालय BIS में किस शहर में स्थित है?",
+      "optionsEn": [
+        "Zurich, Switzerland",
+        "Basel, Switzerland",
+        "Frankfurt, Germany",
+        "Geneva, Switzerland"
+      ],
+      "optionsHi": [
+        "Zurich, Switzerland",
+        "Basel, Switzerland",
+        "Frankfurt, Germany",
+        "Geneva, Switzerland"
+      ],
+      "correctIndex": 1,
+      "trick": "Naam me hi city chhupa hai — Basel, Switzerland!",
+      "solutionSteps": [
+        "BCBS housed at Bank for International Settlements (BIS)",
+        "Located in Basel, Switzerland",
+        "Est. 1974"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q030",
+      "ruleId": 0,
+      "topic": "Basel III Norms",
+      "questionEn": "In Basel III, what are the highest quality liquid assets (cash, excess CRR, eligible G-Secs) categorized as?",
+      "questionHi": "बेसल III में उच्चतम गुणवत्ता वाली तरल संपत्तियाँ (नकद, पात्र G-Secs) किस श्रेणी में आती हैं?",
+      "optionsEn": [
+        "Level 1 HQLA",
+        "Tier 3 Assets",
+        "Level 2B HQLA",
+        "Level 2A HQLA"
+      ],
+      "optionsHi": [
+        "Level 1 HQLA",
+        "Tier 3 Assets",
+        "Level 2B HQLA",
+        "Level 2A HQLA"
+      ],
+      "correctIndex": 0,
+      "trick": "Level 1 = zero haircut (cash/G-Secs); Level 2A/2B = 15%/50% haircut!",
+      "solutionSteps": [
+        "Level 1 assets have 0% haircut",
+        "No cap in HQLA pool",
+        "Core of LCR numerator"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q031",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What is the overall Priority Sector Lending (PSL) target for Domestic Commercial Banks (excluding RRBs & SFBs) as a % of ANBC or CEOBE?",
+      "questionHi": "घरेलू वाणिज्यिक बैंकों (RRB और SFB को छोड़कर) के लिए कुल PSL लक्ष्य ANBC/CEOBE का कितना प्रतिशत है?",
+      "optionsEn": [
+        "75%",
+        "50%",
+        "32%",
+        "40%"
+      ],
+      "optionsHi": [
+        "75%",
+        "50%",
+        "32%",
+        "40%"
+      ],
+      "correctIndex": 3,
+      "trick": "Domestic Commercial Banks = 40%! RRBs & SFBs = 75%!",
+      "solutionSteps": [
+        "Domestic scheduled commercial banks = 40%",
+        "Whichever is higher of ANBC or CEOBE",
+        "RBI Master Directions"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q032",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What is the overall PSL target for Regional Rural Banks (RRBs) and Small Finance Banks (SFBs)?",
+      "questionHi": "क्षेत्रीय ग्रामीण बैंकों (RRB) और लघु वित्त बैंकों (SFB) के लिए कुल PSL लक्ष्य कितना है?",
+      "optionsEn": [
+        "75%",
+        "50%",
+        "40%",
+        "60%"
+      ],
+      "optionsHi": [
+        "75%",
+        "50%",
+        "40%",
+        "60%"
+      ],
+      "correctIndex": 0,
+      "trick": "Chhote/rural focused banks par zyada zimmedari = 75%!",
+      "solutionSteps": [
+        "RRBs & SFBs serve rural/underserved segments",
+        "Overall PSL target = 75% of ANBC/CEOBE"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q033",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "Under PSL guidelines, what is the sub-target for the Agriculture sector for Domestic Commercial Banks?",
+      "questionHi": "PSL दिशानिर्देशों के तहत घरेलू वाणिज्यिक बैंकों के लिए कृषि क्षेत्र का उप-लक्ष्य कितना है?",
+      "optionsEn": [
+        "7.5%",
+        "18%",
+        "10%",
+        "12%"
+      ],
+      "optionsHi": [
+        "7.5%",
+        "18%",
+        "10%",
+        "12%"
+      ],
+      "correctIndex": 1,
+      "trick": "Agri = 18%, Weaker Sections = 12%, Small & Marginal Farmers = 10%!",
+      "solutionSteps": [
+        "Total Agriculture sub-target = 18%",
+        "Includes 10% for Small & Marginal Farmers (SMF)"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q034",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What is the PSL sub-target for Small and Marginal Farmers (SMFs) for Domestic Commercial Banks?",
+      "questionHi": "घरेलू वाणिज्यिक बैंकों के लिए लघु और सीमांत किसानों (SMF) का PSL उप-लक्ष्य कितना है?",
+      "optionsEn": [
+        "12%",
+        "8%",
+        "7.5%",
+        "10%"
+      ],
+      "optionsHi": [
+        "12%",
+        "8%",
+        "7.5%",
+        "10%"
+      ],
+      "correctIndex": 3,
+      "trick": "8% se badhakar phased tarike se 10% kar diya gaya hai!",
+      "solutionSteps": [
+        "SMF sub-target raised in phases",
+        "Final target = 10% of ANBC/CEOBE",
+        "Part of 18% Agri target"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q035",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What is the PSL sub-target for Micro Enterprises for Domestic Commercial Banks?",
+      "questionHi": "घरेलू वाणिज्यिक बैंकों के लिए सूक्ष्म उद्यमों (Micro Enterprises) का PSL उप-लक्ष्य कितना है?",
+      "optionsEn": [
+        "7.5%",
+        "10%",
+        "5%",
+        "12%"
+      ],
+      "optionsHi": [
+        "7.5%",
+        "10%",
+        "5%",
+        "12%"
+      ],
+      "correctIndex": 0,
+      "trick": "Micro = 7.5%, SMF = 10%, Weaker = 12%, Agri = 18%!",
+      "solutionSteps": [
+        "Micro Enterprises target = 7.5% of ANBC/CEOBE",
+        "Applies to domestic & foreign banks (>=20 branches)"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q036",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What is the PSL sub-target for Advances to Weaker Sections for Domestic Commercial Banks?",
+      "questionHi": "घरेलू वाणिज्यिक बैंकों के लिए कमजोर वर्गों को ऋण का PSL उप-लक्ष्य कितना है?",
+      "optionsEn": [
+        "15%",
+        "10%",
+        "12%",
+        "8%"
+      ],
+      "optionsHi": [
+        "15%",
+        "10%",
+        "12%",
+        "8%"
+      ],
+      "correctIndex": 2,
+      "trick": "Phased increase: 10% -> 11% -> 11.5% -> 12%!",
+      "solutionSteps": [
+        "Weaker Sections sub-target = 12%",
+        "Includes SC/ST, SHGs, artisans, PMJDY overdrafts"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q037",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "If a scheduled commercial bank fails to meet its PSL target, where must it deposit the shortfall amount?",
+      "questionHi": "यदि कोई बैंक अपना PSL लक्ष्य पूरा करने में विफल रहता है, तो उसे कमी की राशि कहाँ जमा करनी होती है?",
+      "optionsEn": [
+        "DICGC Reserve",
+        "CGTMSE Fund",
+        "RIDF (managed by NABARD)",
+        "SEBI Settlement Fund"
+      ],
+      "optionsHi": [
+        "DICGC Reserve",
+        "CGTMSE Fund",
+        "RIDF (managed by NABARD)",
+        "SEBI Settlement Fund"
+      ],
+      "correctIndex": 2,
+      "trick": "Penalty deposit = Rural Infrastructure Development Fund (RIDF) @ NABARD, kam byaj!",
+      "solutionSteps": [
+        "PSL shortfall allocated to RIDF (NABARD)",
+        "Also NHB, SIDBI, MUDRA funds",
+        "Interest rate inversely linked to shortfall"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q038",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "Which instrument lets banks that exceed PSL targets sell their surplus obligation to banks with a shortfall?",
+      "questionHi": "कौन-सा उपकरण PSL लक्ष्य से अधिक वाले बैंकों को अधिशेष को कमी वाले बैंकों को बेचने की सुविधा देता है?",
+      "optionsEn": [
+        "Treasury Bills",
+        "Priority Sector Lending Certificates (PSLCs)",
+        "Participatory Notes",
+        "Commercial Papers"
+      ],
+      "optionsHi": [
+        "Treasury Bills",
+        "Priority Sector Lending Certificates (PSLCs)",
+        "Participatory Notes",
+        "Commercial Papers"
+      ],
+      "correctIndex": 1,
+      "trick": "Zero loan transfer, sirf certificate trade (e-Kuber platform par)!",
+      "solutionSteps": [
+        "Traded on RBI's e-Kuber platform",
+        "4 categories (Agri, SMF, Micro, General)",
+        "No credit risk transferred"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q039",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What does ANBC stand for in Priority Sector Lending calculations?",
+      "questionHi": "PSL गणनाओं में ANBC का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Average National Bank Capital",
+        "Adjusted Net Bank Credit",
+        "Aggregate Non-Bank Credit",
+        "Annual Net Borrowing Capacity"
+      ],
+      "optionsHi": [
+        "Average National Bank Capital",
+        "Adjusted Net Bank Credit",
+        "Aggregate Non-Bank Credit",
+        "Annual Net Borrowing Capacity"
+      ],
+      "correctIndex": 1,
+      "trick": "Total loan book adjusted with investments = ANBC!",
+      "solutionSteps": [
+        "ANBC = Net Bank Credit + specified non-SLR investments",
+        "Compared with CEOBE; higher one taken"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q040",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What is the maximum PSL target for Foreign Banks with LESS than 20 branches in India?",
+      "questionHi": "भारत में 20 से कम शाखाओं वाले विदेशी बैंकों के लिए PSL लक्ष्य कितना है?",
+      "optionsEn": [
+        "50%",
+        "40% (up to 32% Exports + min 8% other)",
+        "75%",
+        "25%"
+      ],
+      "optionsHi": [
+        "50%",
+        "40% (up to 32% Exports + min 8% other)",
+        "75%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "trick": "20+ branch wale = full domestic rule; <20 branch wale = Export focus (32% tak)!",
+      "solutionSteps": [
+        "Target = 40% of ANBC/CEOBE",
+        "Max 32% via export credit",
+        "Min 8% in any other priority sector"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q041",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "Which of the following is NOT one of the 8 broad categories of Priority Sector Lending?",
+      "questionHi": "निम्नलिखित में से कौन-सी PSL की 8 प्रमुख श्रेणियों में शामिल नहीं है?",
+      "optionsEn": [
+        "Renewable Energy",
+        "Social Infrastructure",
+        "Housing",
+        "Luxury Automobiles"
+      ],
+      "optionsHi": [
+        "Renewable Energy",
+        "Social Infrastructure",
+        "Housing",
+        "Luxury Automobiles"
+      ],
+      "correctIndex": 3,
+      "trick": "Agri, MSME, Export, Education, Housing, Social Infra, Renewable Energy, Others = 8!",
+      "solutionSteps": [
+        "8 PSL categories exclude luxury goods",
+        "Renewable Energy & Social Infra are included"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q042",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "What is the loan limit per borrower for a bank loan to qualify under PSL for Social Infrastructure (schools, healthcare, sanitation)?",
+      "questionHi": "सोशल इन्फ्रास्ट्रक्चर (स्कूल, स्वास्थ्य, स्वच्छता) के लिए PSL के तहत प्रति उधारकर्ता ऋण सीमा क्या है?",
+      "optionsEn": [
+        "Rs. 5 Crore (Rs. 10 Cr for healthcare)",
+        "Rs. 25 Crore",
+        "Rs. 1 Crore",
+        "Rs. 50 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 5 Crore (Rs. 10 Cr for healthcare)",
+        "Rs. 25 Crore",
+        "Rs. 1 Crore",
+        "Rs. 50 Lakh"
+      ],
+      "correctIndex": 0,
+      "trick": "Basic social infra = Rs. 5 Cr; healthcare facilities (Ayushman) = Rs. 10 Cr!",
+      "solutionSteps": [
+        "Social Infrastructure PSL cap = Rs. 5 Cr per borrower",
+        "Healthcare cap = Rs. 10 Cr per borrower"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q043",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "A term loan is classified as a Non-Performing Asset (NPA) when interest and/or principal remains overdue for more than how many days?",
+      "questionHi": "कोई टर्म लोन कितने दिनों से अधिक समय तक अतिदेय (overdue) रहने पर NPA वर्गीकृत किया जाता है?",
+      "optionsEn": [
+        "180 days",
+        "60 days",
+        "120 days",
+        "90 days"
+      ],
+      "optionsHi": [
+        "180 days",
+        "60 days",
+        "120 days",
+        "90 days"
+      ],
+      "correctIndex": 3,
+      "trick": "Standard -> SMA-0 (1-30), SMA-1 (31-60), SMA-2 (61-90), 90+ = NPA!",
+      "solutionSteps": [
+        "Overdue > 90 days triggers NPA status",
+        "Applies to interest/installment on term loans"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q044",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "Under RBI's SMA classification, an account overdue for 31 to 60 days falls under which category?",
+      "questionHi": "RBI के SMA वर्गीकरण के तहत 31 से 60 दिनों तक अतिदेय खाता किस श्रेणी में आता है?",
+      "optionsEn": [
+        "SMA-0",
+        "SMA-2",
+        "Substandard",
+        "SMA-1"
+      ],
+      "optionsHi": [
+        "SMA-0",
+        "SMA-2",
+        "Substandard",
+        "SMA-1"
+      ],
+      "correctIndex": 3,
+      "trick": "0-30 = SMA-0, 31-60 = SMA-1, 61-90 = SMA-2! Ekdam simple 30-day slabs!",
+      "solutionSteps": [
+        "SMA-0: 1-30 days",
+        "SMA-1: 31-60 days",
+        "SMA-2: 61-90 days"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q045",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "For how long does an asset remain in the 'Substandard Asset' category after being classified as NPA?",
+      "questionHi": "NPA घोषित होने के बाद कोई संपत्ति कितनी अवधि तक 'सबस्टैंडर्ड एसेट' श्रेणी में रहती है?",
+      "optionsEn": [
+        "Up to 36 months",
+        "Up to 12 months",
+        "Up to 24 months",
+        "Up to 6 months"
+      ],
+      "optionsHi": [
+        "Up to 36 months",
+        "Up to 12 months",
+        "Up to 24 months",
+        "Up to 6 months"
+      ],
+      "correctIndex": 1,
+      "trick": "12 mahine tak Substandard; uske baad Doubtful-1/2/3!",
+      "solutionSteps": [
+        "NPA <= 12 months = Substandard",
+        ">12 months = Doubtful",
+        "Irrecoverable = Loss asset"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q046",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "What is the minimum default threshold for initiating Corporate Insolvency Resolution Process (CIRP) under IBC, 2016?",
+      "questionHi": "IBC, 2016 के तहत कॉर्पोरेट दिवालियापन समाधान प्रक्रिया (CIRP) शुरू करने की न्यूनतम डिफ़ॉल्ट सीमा क्या है?",
+      "optionsEn": [
+        "Rs. 50 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 1 Crore"
+      ],
+      "optionsHi": [
+        "Rs. 50 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 1 Crore"
+      ],
+      "correctIndex": 3,
+      "trick": "COVID me Rs. 1 Lakh se badhakar Rs. 1 Crore kar diya gaya!",
+      "solutionSteps": [
+        "Amended in March 2020 under IBC Section 4",
+        "Default threshold raised from Rs. 1 lakh to Rs. 1 crore"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q047",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "What is the overall maximum statutory timeline (including litigation/extensions) for completing CIRP under IBC?",
+      "questionHi": "IBC के तहत CIRP पूरा करने की अधिकतम वैधानिक समय-सीमा (मुकदमेबाजी सहित) क्या है?",
+      "optionsEn": [
+        "270 days",
+        "180 days",
+        "330 days",
+        "365 days"
+      ],
+      "optionsHi": [
+        "270 days",
+        "180 days",
+        "330 days",
+        "365 days"
+      ],
+      "correctIndex": 2,
+      "trick": "Normal 180 + 90 extension = 270, par sab milake strict cap = 330 din!",
+      "solutionSteps": [
+        "Original timeline = 180 days",
+        "Extension = 90 days",
+        "Overall hard cap including legal = 330 days"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q048",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "Which legislation empowers banks and financial institutions to auction secured assets of defaulters WITHOUT court intervention?",
+      "questionHi": "कौन-सा कानून बैंकों को अदालत के हस्तक्षेप के बिना डिफ़ॉल्टरों की गिरवी संपत्तियाँ नीलाम करने का अधिकार देता है?",
+      "optionsEn": [
+        "SARFAESI Act, 2002",
+        "NI Act, 1881",
+        "Banking Regulation Act, 1949",
+        "Companies Act, 2013"
+      ],
+      "optionsHi": [
+        "SARFAESI Act, 2002",
+        "NI Act, 1881",
+        "Banking Regulation Act, 1949",
+        "Companies Act, 2013"
+      ],
+      "correctIndex": 0,
+      "trick": "Court bypass power = SARFAESI (60 days notice ke baad seizure)!",
+      "solutionSteps": [
+        "SARFAESI Act, 2002",
+        "Applies to secured loans >= Rs. 1 lakh",
+        "Requires 60-day demand notice"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q049",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "What is the name of the government-backed 'Bad Bank' established to acquire stressed assets of Rs. 500 Cr and above?",
+      "questionHi": "500 करोड़ रु. और उससे अधिक की तनावग्रस्त संपत्तियों के अधिग्रहण हेतु बने सरकार समर्थित 'बैड बैंक' का नाम क्या है?",
+      "optionsEn": [
+        "SIDBI",
+        "EXIM Bank",
+        "ECGC",
+        "NARCL"
+      ],
+      "optionsHi": [
+        "SIDBI",
+        "EXIM Bank",
+        "ECGC",
+        "NARCL"
+      ],
+      "correctIndex": 3,
+      "trick": "NARCL acquires bad loans; IDRCL manages/recovers them (15% cash + 85% govt-backed SRs)!",
+      "solutionSteps": [
+        "National Asset Reconstruction Company Ltd (NARCL)",
+        "Pays 15% cash, 85% Security Receipts",
+        "Backed by sovereign guarantee"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q050",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "Under RBI's Prompt Corrective Action (PCA) framework, which three parameters are primarily monitored for commercial banks?",
+      "questionHi": "RBI के PCA ढाँचे में वाणिज्यिक बैंकों के लिए मुख्य रूप से किन तीन मानकों की निगरानी की जाती है?",
+      "optionsEn": [
+        "Capital, Asset Quality, Leverage",
+        "Profitability, Branch Count, Deposits",
+        "SLR, CRR, Repo Rate",
+        "Digital Volume, KYC, Staff Ratio"
+      ],
+      "optionsHi": [
+        "Capital, Asset Quality, Leverage",
+        "Profitability, Branch Count, Deposits",
+        "SLR, CRR, Repo Rate",
+        "Digital Volume, KYC, Staff Ratio"
+      ],
+      "correctIndex": 0,
+      "trick": "Updated PCA = Capital (CRAR), Asset Quality (NNPA), Leverage Ratio (ROA hataya gaya tha!).",
+      "solutionSteps": [
+        "Revised PCA (2021)",
+        "Monitors CRAR/CET1, Net NPA ratio, and Tier 1 Leverage Ratio"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q051",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "What is the minimum provision coverage for a 'Loss Asset' remaining on a bank's books?",
+      "questionHi": "बैंक की बहीखाते में बची 'लॉस एसेट' के लिए न्यूनतम प्रोविजनिंग कितनी होती है?",
+      "optionsEn": [
+        "40%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "optionsHi": [
+        "40%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "correctIndex": 3,
+      "trick": "Loss = poora doob gaya paisa => 100% provision ya write-off!",
+      "solutionSteps": [
+        "Loss asset identified by bank/auditor/RBI",
+        "Must be written off or 100% provided for"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q052",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "Provision Coverage Ratio (PCR) measures which of the following?",
+      "questionHi": "प्रोविजन कवरेज रेशियो (PCR) निम्नलिखित में से किसे मापता है?",
+      "optionsEn": [
+        "Tier 1 Capital as % of RWA",
+        "Provisions made as % of Gross NPAs",
+        "Deposits as % of Advances",
+        "Net Profit as % of Total Loans"
+      ],
+      "optionsHi": [
+        "Tier 1 Capital as % of RWA",
+        "Provisions made as % of Gross NPAs",
+        "Deposits as % of Advances",
+        "Net Profit as % of Total Loans"
+      ],
+      "correctIndex": 1,
+      "trick": "High PCR (70%+) = bank safe & prepared for bad loans!",
+      "solutionSteps": [
+        "PCR = (Total Provisions / Gross NPAs) * 100",
+        "Higher PCR signals stronger balance sheet buffer"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q053",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "In which year were Debt Recovery Tribunals (DRTs) established under the RDDBFI Act?",
+      "questionHi": "RDDBFI अधिनियम के तहत ऋण वसूली न्यायाधिकरण (DRTs) किस वर्ष स्थापित किए गए थे?",
+      "optionsEn": [
+        "2016",
+        "1991",
+        "2002",
+        "1993"
+      ],
+      "optionsHi": [
+        "2016",
+        "1991",
+        "2002",
+        "1993"
+      ],
+      "correctIndex": 3,
+      "trick": "1993 = RDDBFI Act & DRTs (threshold now Rs. 20 lakh)!",
+      "solutionSteps": [
+        "RDDBFI Act, 1993 created DRTs & DRATs",
+        "Minimum claim threshold raised to Rs. 20 lakh"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q054",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "What is the statutory notice period a bank must give a borrower before taking possession under Section 13(2) of SARFAESI Act?",
+      "questionHi": "SARFAESI अधिनियम की धारा 13(2) के तहत कब्ज़ा लेने से पहले बैंक को उधारकर्ता को कितने दिन का नोटिस देना होता है?",
+      "optionsEn": [
+        "30 days",
+        "90 days",
+        "60 days",
+        "15 days"
+      ],
+      "optionsHi": [
+        "30 days",
+        "90 days",
+        "60 days",
+        "15 days"
+      ],
+      "correctIndex": 2,
+      "trick": "SARFAESI = 60 days demand notice; uske baad 13(4) enforcement!",
+      "solutionSteps": [
+        "Section 13(2) written demand notice",
+        "Borrower gets 60 days to repay",
+        "Failure triggers possession"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q055",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "Short-duration agricultural crops are classified as NPA after how many crop seasons of default?",
+      "questionHi": "अल्पकालिक कृषि फसलों के ऋण कितनी फसल सीज़न के डिफ़ॉल्ट के बाद NPA घोषित होते हैं?",
+      "optionsEn": [
+        "4 crop seasons",
+        "2 crop seasons",
+        "3 crop seasons",
+        "1 crop season"
+      ],
+      "optionsHi": [
+        "4 crop seasons",
+        "2 crop seasons",
+        "3 crop seasons",
+        "1 crop season"
+      ],
+      "correctIndex": 1,
+      "trick": "Short duration = 2 crop seasons; Long duration (sugarcane/coconut) = 1 crop season!",
+      "solutionSteps": [
+        "Short-duration crop loan -> 2 crop seasons overdue",
+        "Long-duration crop loan -> 1 crop season overdue"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q056",
+      "ruleId": 0,
+      "topic": "NPA & Resolution",
+      "questionEn": "Which credit risk metric equals Gross NPAs minus provisions held against those NPAs?",
+      "questionHi": "कौन-सा ऋण जोखिम मीट्रिक ग्रॉस NPA में से प्रोविजन घटाने पर प्राप्त होता है?",
+      "optionsEn": [
+        "Write-Off Ratio",
+        "Slippage Ratio",
+        "Restructured Ratio",
+        "Net NPA"
+      ],
+      "optionsHi": [
+        "Write-Off Ratio",
+        "Slippage Ratio",
+        "Restructured Ratio",
+        "Net NPA"
+      ],
+      "correctIndex": 3,
+      "trick": "Gross - Provision = Net! Hamesha Net NPA kam hota hai Gross se.",
+      "solutionSteps": [
+        "Net NPA = Gross NPA - Provisions",
+        "Reflects actual unprovided bad loan exposure"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q057",
+      "ruleId": 0,
+      "topic": "Money Market",
+      "questionEn": "Treasury Bills (T-Bills) issued by the Government of India currently come in which three tenors?",
+      "questionHi": "भारत सरकार द्वारा जारी ट्रेजरी बिल (T-Bills) वर्तमान में किन तीन अवधियों में उपलब्ध हैं?",
+      "optionsEn": [
+        "91, 182, and 364 days",
+        "30, 60, and 90 days",
+        "90, 180, and 360 days",
+        "14, 91, and 364 days"
+      ],
+      "optionsHi": [
+        "91, 182, and 364 days",
+        "30, 60, and 90 days",
+        "90, 180, and 360 days",
+        "14, 91, and 364 days"
+      ],
+      "correctIndex": 0,
+      "trick": "7 ka pahada yaad rakho: 13*7=91, 26*7=182, 52*7=364!",
+      "solutionSteps": [
+        "Zero-coupon short-term securities",
+        "Issued at discount, redeemed at par",
+        "91, 182, 364 days"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q058",
+      "ruleId": 0,
+      "topic": "Money Market",
+      "questionEn": "What is the minimum denomination of a Commercial Paper (CP) issued by eligible corporates in India?",
+      "questionHi": "भारत में पात्र कंपनियों द्वारा जारी वाणिज्यिक पत्र (CP) का न्यूनतम मूल्यवर्ग क्या है?",
+      "optionsEn": [
+        "Rs. 1 Lakh",
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 25 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 1 Lakh",
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 25 Lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "CP aur CD (Certificate of Deposit) dono ka minimum = Rs. 5 Lakh (and multiples)!",
+      "solutionSteps": [
+        "CP tenor: 7 days to 1 year",
+        "Unsecured promissory note",
+        "Min investment = Rs. 5 lakh"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q059",
+      "ruleId": 0,
+      "topic": "Money Market",
+      "questionEn": "In the interbank money market, 'Notice Money' refers to borrowing/lending for which duration?",
+      "questionHi": "अंतरबैंक मुद्रा बाजार में 'नोटिस मनी' किस अवधि के लिए उधार लेने/देने को कहते हैं?",
+      "optionsEn": [
+        "1 day (overnight)",
+        "More than 1 year",
+        "2 to 14 days",
+        "15 to 364 days"
+      ],
+      "optionsHi": [
+        "1 day (overnight)",
+        "More than 1 year",
+        "2 to 14 days",
+        "15 to 364 days"
+      ],
+      "correctIndex": 2,
+      "trick": "Call = 1 din; Notice = 2 se 14 din; Term = 15 din se upar!",
+      "solutionSteps": [
+        "Call money = 1 day",
+        "Notice money = 2-14 days",
+        "Term money = >14 days up to 1 year"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q060",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "What equity market settlement cycle is standard across major Indian stock exchanges (NSE/BSE)?",
+      "questionHi": "प्रमुख भारतीय शेयर बाजारों (NSE/BSE) में कौन-सा इक्विटी निपटान चक्र मानक है?",
+      "optionsEn": [
+        "T+2",
+        "T+1",
+        "T+3",
+        "T+5"
+      ],
+      "optionsHi": [
+        "T+2",
+        "T+1",
+        "T+3",
+        "T+5"
+      ],
+      "correctIndex": 1,
+      "trick": "India world leaders me hai — T+1 mandatory hai (and optional T+0 beta launched)!",
+      "solutionSteps": [
+        "T+1 settlement implemented fully in Jan 2023",
+        "Trade settles next business day",
+        "Reduces counterparty risk"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q061",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "What does ASBA stand for in IPO applications regulated by SEBI?",
+      "questionHi": "SEBI द्वारा विनियमित IPO आवेदनों में ASBA का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Automated Share Bidding Account",
+        "Allotment System for Bank Accounts",
+        "Applications Supported by Blocked Amount",
+        "Approved Stock Broker Account"
+      ],
+      "optionsHi": [
+        "Automated Share Bidding Account",
+        "Allotment System for Bank Accounts",
+        "Applications Supported by Blocked Amount",
+        "Approved Stock Broker Account"
+      ],
+      "correctIndex": 2,
+      "trick": "Paisa account me hi block rehta hai, jab tak allotment na mile — interest milta rehta hai!",
+      "solutionSteps": [
+        "Mandatory for all IPO applicants",
+        "Money stays in bank account until allotment",
+        "Eliminates refund delays"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q062",
+      "ruleId": 0,
+      "topic": "SEBI & Capital Markets",
+      "questionEn": "In which year was SEBI given statutory powers via the SEBI Act?",
+      "questionHi": "SEBI अधिनियम के माध्यम से SEBI को वैधानिक शक्तियाँ किस वर्ष प्रदान की गईं?",
+      "optionsEn": [
+        "1999",
+        "1992",
+        "1995",
+        "1988"
+      ],
+      "optionsHi": [
+        "1999",
+        "1992",
+        "1995",
+        "1988"
+      ],
+      "correctIndex": 1,
+      "trick": "Est. 1988 (non-statutory); Statutory power = 1992 (Harshad Mehta ke baad)!",
+      "solutionSteps": [
+        "Formed administratively in 1988",
+        "SEBI Act passed in 1992",
+        "HQ in Mumbai"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q063",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "What is the maximum maturity limit of a Certificate of Deposit (CD) issued by Scheduled Commercial Banks?",
+      "questionHi": "अनुसूचित वाणिज्यिक बैंकों द्वारा जारी सर्टिफिकेट ऑफ डिपॉजिट (CD) की अधिकतम परिपक्वता सीमा क्या है?",
+      "optionsEn": [
+        "180 days",
+        "1 year",
+        "3 years",
+        "5 years"
+      ],
+      "optionsHi": [
+        "180 days",
+        "1 year",
+        "3 years",
+        "5 years"
+      ],
+      "correctIndex": 1,
+      "trick": "Banks ke CD = 7 din se 1 saal; Financial Institutions (AIFIs) ke = 1 se 3 saal!",
+      "solutionSteps": [
+        "SCB CDs: 7 days to 1 year",
+        "Minimum amount Rs. 5 lakh",
+        "Negotiable money market instrument"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q064",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "Which sovereign debt instrument has maturity of 1 year or MORE and pays periodic coupon interest?",
+      "questionHi": "कौन-सा सरकारी ऋण उपकरण 1 वर्ष या अधिक की परिपक्वता वाला होता है और नियमित कूपन ब्याज देता है?",
+      "optionsEn": [
+        "Commercial Paper",
+        "Treasury Bill",
+        "Dated Government Security (G-Sec)",
+        "Cash Management Bill (CMB)"
+      ],
+      "optionsHi": [
+        "Commercial Paper",
+        "Treasury Bill",
+        "Dated Government Security (G-Sec)",
+        "Cash Management Bill (CMB)"
+      ],
+      "correctIndex": 2,
+      "trick": "<1 saal = T-Bill/CMB (zero coupon); >=1 saal = Dated G-Sec (coupon bond)!",
+      "solutionSteps": [
+        "Dated G-Secs carry fixed/floating coupon",
+        "Tenors typically 5 to 40 years",
+        "Issued by RBI for GoI"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q065",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "Cash Management Bills (CMBs) issued by Government of India have maturities of less than how many days?",
+      "questionHi": "भारत सरकार द्वारा जारी नकद प्रबंधन बिल (CMB) की परिपक्वता कितने दिनों से कम होती है?",
+      "optionsEn": [
+        "364 days",
+        "182 days",
+        "91 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "364 days",
+        "182 days",
+        "91 days",
+        "14 days"
+      ],
+      "correctIndex": 2,
+      "trick": "Temporary cash mismatch ke liye <91 din ke T-bill jaisa CMB!",
+      "solutionSteps": [
+        "CMBs introduced in 2010",
+        "Generic tenor <91 days",
+        "Non-standard short-term borrowing"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q066",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "What is the minimum public shareholding (MPS) requirement for listed companies in India under SEBI rules?",
+      "questionHi": "SEBI नियमों के तहत भारत में सूचीबद्ध कंपनियों के लिए न्यूनतम सार्वजनिक शेयरधारिता (MPS) आवश्यकता क्या है?",
+      "optionsEn": [
+        "20%",
+        "25%",
+        "10%",
+        "35%"
+      ],
+      "optionsHi": [
+        "20%",
+        "25%",
+        "10%",
+        "35%"
+      ],
+      "correctIndex": 1,
+      "trick": "Promoters max 75%, public minimum 25%!",
+      "solutionSteps": [
+        "SCRR Rule 19A",
+        "Public must hold at least 25% equity",
+        "Ensures market liquidity & price discovery"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q067",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "Which index tracks the top 50 blue-chip companies listed on the National Stock Exchange (NSE)?",
+      "questionHi": "कौन-सा सूचकांक नेशनल स्टॉक एक्सचेंज (NSE) पर सूचीबद्ध शीर्ष 50 कंपनियों को ट्रैक करता है?",
+      "optionsEn": [
+        "NIFTY 50",
+        "India VIX",
+        "BSE 100",
+        "SENSEX 30"
+      ],
+      "optionsHi": [
+        "NIFTY 50",
+        "India VIX",
+        "BSE 100",
+        "SENSEX 30"
+      ],
+      "correctIndex": 0,
+      "trick": "NSE = NIFTY 50 (base 1000, 1995); BSE = SENSEX 30 (base 100, 1978-79)!",
+      "solutionSteps": [
+        "NIFTY 50 launched by NSE",
+        "Free-float market-cap weighted",
+        "Covers major sectors"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q068",
+      "ruleId": 0,
+      "topic": "Capital Markets",
+      "questionEn": "What does 'Sovereign Gold Bond' (SGB) pay as fixed annual interest rate on the initial investment amount?",
+      "questionHi": "सॉवरेन गोल्ड बॉन्ड (SGB) प्रारंभिक निवेश राशि पर कितना निश्चित वार्षिक ब्याज देता है?",
+      "optionsEn": [
+        "4.0% p.a.",
+        "3.0% p.a.",
+        "2.5% p.a.",
+        "1.5% p.a."
+      ],
+      "optionsHi": [
+        "4.0% p.a.",
+        "3.0% p.a.",
+        "2.5% p.a.",
+        "1.5% p.a."
+      ],
+      "correctIndex": 2,
+      "trick": "Gold price appreciation + dhai percent (2.5%) saalana extra — semi-annual payout!",
+      "solutionSteps": [
+        "Tenor = 8 years (exit after 5th year)",
+        "Fixed 2.5% p.a. paid half-yearly",
+        "Issued by RBI for GoI"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q069",
+      "ruleId": 0,
+      "topic": "SEBI & Regulators",
+      "questionEn": "What is the maximum retail investor application limit in a normal mainboard IPO in India?",
+      "questionHi": "भारत में सामान्य मेनबोर्ड IPO में खुदरा निवेशक (Retail) के लिए अधिकतम आवेदन सीमा कितनी है?",
+      "optionsEn": [
+        "Rs. 10 Lakh",
+        "Rs. 2 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 5 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 10 Lakh",
+        "Rs. 2 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 5 Lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "2 Lakh tak = RII (Retail); 2-10 Lakh = sNII; 10L+ = bNII!",
+      "solutionSteps": [
+        "SEBI Retail Individual Investor cap = Rs. 2 lakh",
+        "Above Rs. 2 lakh categorized as HNI/NII"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q070",
+      "ruleId": 0,
+      "topic": "SEBI & Regulators",
+      "questionEn": "Which entity acts as the single unified regulator for financial products, services, and institutions inside GIFT City IFSC?",
+      "questionHi": "GIFT सिटी IFSC के भीतर वित्तीय उत्पादों, सेवाओं और संस्थानों के लिए एकल एकीकृत नियामक कौन है?",
+      "optionsEn": [
+        "IRDAI",
+        "SEBI",
+        "IFSCA",
+        "RBI"
+      ],
+      "optionsHi": [
+        "IRDAI",
+        "SEBI",
+        "IFSCA",
+        "RBI"
+      ],
+      "correctIndex": 2,
+      "trick": "GIFT City (Gandhinagar) = International Financial Services Centres Authority (IFSCA)!",
+      "solutionSteps": [
+        "IFSCA Act 2019",
+        "HQ in GIFT City, Gujarat",
+        "Unifies RBI/SEBI/IRDAI/PFRDA roles inside IFSC"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q071",
+      "ruleId": 0,
+      "topic": "SEBI & Regulators",
+      "questionEn": "What does 'SCORES' stand for in SEBI's investor ecosystem?",
+      "questionHi": "SEBI के निवेशक तंत्र में 'SCORES' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Systemic Credit Order Review Engine",
+        "Securities Clearing & Settlement Registry",
+        "Stock Capital Online Return Entry System",
+        "SEBI Complaints Redress System"
+      ],
+      "optionsHi": [
+        "Systemic Credit Order Review Engine",
+        "Securities Clearing & Settlement Registry",
+        "Stock Capital Online Return Entry System",
+        "SEBI Complaints Redress System"
+      ],
+      "correctIndex": 3,
+      "trick": "Broker/company se complaint ho to direct online portal: SCORES!",
+      "solutionSteps": [
+        "Web-based centralized grievance portal",
+        "Tracks complaint status transparently",
+        "Launched by SEBI"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q072",
+      "ruleId": 0,
+      "topic": "SEBI & Regulators",
+      "questionEn": "What is the current deposit insurance cover per depositor per bank provided by DICGC?",
+      "questionHi": "DICGC द्वारा प्रति जमाकर्ता प्रति बैंक वर्तमान जमा बीमा कवर कितना है?",
+      "optionsEn": [
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 3 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 3 Lakh"
+      ],
+      "correctIndex": 0,
+      "trick": "2020 me Rs. 1 Lakh se 5 guna badhakar Rs. 5 Lakh (principal + interest dono)!",
+      "solutionSteps": [
+        "DICGC is wholly owned RBI subsidiary",
+        "Covers savings, FD, current, RD",
+        "Cap Rs. 5 lakh incl. interest"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q073",
+      "ruleId": 0,
+      "topic": "NABARD & DFIs",
+      "questionEn": "On whose committee recommendation was NABARD established on July 12, 1982?",
+      "questionHi": "किस समिति की सिफारिश पर 12 जुलाई 1982 को NABARD की स्थापना की गई थी?",
+      "optionsEn": [
+        "Rangarajan Committee",
+        "Narasimham Committee",
+        "B. Sivaraman Committee",
+        "Nachiket Mor Committee"
+      ],
+      "optionsHi": [
+        "Rangarajan Committee",
+        "Narasimham Committee",
+        "B. Sivaraman Committee",
+        "Nachiket Mor Committee"
+      ],
+      "correctIndex": 2,
+      "trick": "1982 = Sivaraman (CRAFICARD) Committee -> NABARD (HQ Mumbai)!",
+      "solutionSteps": [
+        "CRAFICARD chaired by B. Sivaraman",
+        "NABARD Act 1981",
+        "Est. 12 July 1982"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q074",
+      "ruleId": 0,
+      "topic": "NABARD & DFIs",
+      "questionEn": "SIDBI, the principal financial institution for MSMEs, has its headquarters in which city?",
+      "questionHi": "MSME के लिए प्रमुख वित्तीय संस्थान SIDBI का मुख्यालय किस शहर में है?",
+      "optionsEn": [
+        "New Delhi",
+        "Lucknow",
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "optionsHi": [
+        "New Delhi",
+        "Lucknow",
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "correctIndex": 1,
+      "trick": "Zyadatar HQ Mumbai hain, par SIDBI = Lucknow (yaad rakhna: exam favourite trap!).",
+      "solutionSteps": [
+        "Small Industries Development Bank of India",
+        "Est. 1990",
+        "HQ in Lucknow, UP"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q075",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the standard daily transaction limit for normal peer-to-peer UPI payments (excluding special categories like hospitals/education)?",
+      "questionHi": "सामान्य पीयर-टू-पीयर UPI भुगतान की मानक दैनिक लेनदेन सीमा (विशेष श्रेणियों को छोड़कर) कितनी है?",
+      "optionsEn": [
+        "Rs. 50,000",
+        "Rs. 2 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 5 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 50,000",
+        "Rs. 2 Lakh",
+        "Rs. 1 Lakh",
+        "Rs. 5 Lakh"
+      ],
+      "correctIndex": 2,
+      "trick": "Normal UPI = 1 Lakh; Capital markets/Tax/Education/Hospital = up to 5 Lakh!",
+      "solutionSteps": [
+        "NPCI standard cap = Rs. 1 lakh/day",
+        "Higher Rs. 5 lakh cap for verified education, healthcare & tax"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q076",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the minimum transaction value required for Real Time Gross Settlement (RTGS) in India?",
+      "questionHi": "भारत में रियल टाइम ग्रॉस सेटलमेंट (RTGS) के लिए न्यूनतम लेनदेन मूल्य कितना है?",
+      "optionsEn": [
+        "Rs. 2 Lakh",
+        "No minimum limit",
+        "Rs. 5 Lakh",
+        "Rs. 1 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 2 Lakh",
+        "No minimum limit",
+        "Rs. 5 Lakh",
+        "Rs. 1 Lakh"
+      ],
+      "correctIndex": 0,
+      "trick": "NEFT = no min/max; RTGS = minimum Rs. 2 Lakh, 24x7 available!",
+      "solutionSteps": [
+        "RTGS has Rs. 2 lakh minimum",
+        "No upper ceiling",
+        "Operates 24x7x365 since Dec 2020"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q077",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What does 'e-RUPI' launched by NPCI primarily function as?",
+      "questionHi": "NPCI द्वारा लॉन्च किया गया 'e-RUPI' मुख्य रूप से किस रूप में कार्य करता है?",
+      "optionsEn": [
+        "Cross-border wire network",
+        "Person & purpose-specific prepaid voucher",
+        "Cryptocurrency mining token",
+        "Equity trading app"
+      ],
+      "optionsHi": [
+        "Cross-border wire network",
+        "Person & purpose-specific prepaid voucher",
+        "Cryptocurrency mining token",
+        "Equity trading app"
+      ],
+      "correctIndex": 1,
+      "trick": "SMS/QR code voucher — jiske liye aur jis kaam ke liye bana, wahi use hoga (no card/app needed!).",
+      "solutionSteps": [
+        "Contactless prepaid e-voucher",
+        "Uses QR/SMS string",
+        "Direct benefit leak-proof delivery"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q078",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "Which Indian entity operates UPI, IMPS, RuPay, FASTag, and AePS?",
+      "questionHi": "कौन-सी भारतीय संस्था UPI, IMPS, RuPay, FASTag और AePS का संचालन करती है?",
+      "optionsEn": [
+        "NPCI",
+        "CDSL",
+        "RBI",
+        "IDRBT"
+      ],
+      "optionsHi": [
+        "NPCI",
+        "CDSL",
+        "RBI",
+        "IDRBT"
+      ],
+      "correctIndex": 0,
+      "trick": "National Payments Corporation of India — under Payment and Settlement Systems Act, 2007!",
+      "solutionSteps": [
+        "NPCI est. 2008 (not-for-profit Sec 8 co.)",
+        "Initiative of RBI & IBA",
+        "Umbrella retail payment body"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q079",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the maximum overdraft facility available to eligible account holders under Pradhan Mantri Jan Dhan Yojana (PMJDY)?",
+      "questionHi": "प्रधानमंत्री जन धन योजना (PMJDY) के तहत पात्र खाताधारकों को अधिकतम कितनी ओवरड्राफ्ट सुविधा मिलती है?",
+      "optionsEn": [
+        "Rs. 20,000",
+        "Rs. 10,000",
+        "Rs. 5,000",
+        "Rs. 25,000"
+      ],
+      "optionsHi": [
+        "Rs. 20,000",
+        "Rs. 10,000",
+        "Rs. 5,000",
+        "Rs. 25,000"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle 5k tha, ab double = Rs. 10,000 (no conditions up to 2,000)!",
+      "solutionSteps": [
+        "PMJDY launched Aug 2014",
+        "OD cap doubled from Rs. 5k to Rs. 10k",
+        "Age limit 18-65 yrs"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q080",
+      "ruleId": 0,
+      "topic": "Government Schemes",
+      "questionEn": "Under PM Mudra Yojana (PMMY), what is the maximum loan limit under the 'Tarun' category?",
+      "questionHi": "पीएम मुद्रा योजना (PMMY) के तहत 'तरुण' श्रेणी में अधिकतम ऋण सीमा कितनी है?",
+      "optionsEn": [
+        "Rs. 50,000",
+        "Rs. 5 Lakh",
+        "Rs. 20 Lakh",
+        "Rs. 10 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 50,000",
+        "Rs. 5 Lakh",
+        "Rs. 20 Lakh",
+        "Rs. 10 Lakh"
+      ],
+      "correctIndex": 3,
+      "trick": "Shishu <=50k, Kishor 50k-5L, Tarun 5L-10L (and Tarun Plus 10L-20L for repeat repayers!).",
+      "solutionSteps": [
+        "Base categories: Shishu (<=50k), Kishor (<=5L), Tarun (<=10L)",
+        "Non-corporate non-farm MSEs"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q081",
+      "ruleId": 0,
+      "topic": "Government Schemes",
+      "questionEn": "What is the annual premium for Pradhan Mantri Suraksha Bima Yojana (PMSBY) offering Rs. 2 Lakh accidental cover?",
+      "questionHi": "रु. 2 लाख के दुर्घटना बीमा वाली पीएम सुरक्षा बीमा योजना (PMSBY) का वार्षिक प्रीमियम कितना है?",
+      "optionsEn": [
+        "Rs. 436",
+        "Rs. 20",
+        "Rs. 330",
+        "Rs. 12"
+      ],
+      "optionsHi": [
+        "Rs. 436",
+        "Rs. 20",
+        "Rs. 330",
+        "Rs. 12"
+      ],
+      "correctIndex": 1,
+      "trick": "2022 revise: PMSBY Rs. 12 -> Rs. 20; PMJJBY Rs. 330 -> Rs. 436!",
+      "solutionSteps": [
+        "PMSBY age 18-70 yrs",
+        "Rs. 20/yr auto-debit",
+        "Rs. 2 lakh accidental death/full disability"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q082",
+      "ruleId": 0,
+      "topic": "Government Schemes",
+      "questionEn": "What is the annual premium for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",
+      "questionHi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY) का वार्षिक प्रीमियम कितना है?",
+      "optionsEn": [
+        "Rs. 20",
+        "Rs. 330",
+        "Rs. 500",
+        "Rs. 436"
+      ],
+      "optionsHi": [
+        "Rs. 20",
+        "Rs. 330",
+        "Rs. 500",
+        "Rs. 436"
+      ],
+      "correctIndex": 3,
+      "trick": "Life cover Rs. 2 Lakh = Rs. 436/year (age 18-50 yrs)!",
+      "solutionSteps": [
+        "Term life insurance cover Rs. 2 lakh",
+        "Revised premium Rs. 436/yr",
+        "Eligibility age 18-50 yrs"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q083",
+      "ruleId": 0,
+      "topic": "Government Schemes",
+      "questionEn": "What is the entry age band for subscribers joining Atal Pension Yojana (APY)?",
+      "questionHi": "अटल पेंशन योजना (APY) से जुड़ने के लिए प्रवेश आयु सीमा क्या है?",
+      "optionsEn": [
+        "21 to 45 years",
+        "18 to 50 years",
+        "18 to 40 years",
+        "18 to 60 years"
+      ],
+      "optionsHi": [
+        "21 to 45 years",
+        "18 to 50 years",
+        "18 to 40 years",
+        "18 to 60 years"
+      ],
+      "correctIndex": 2,
+      "trick": "Entry 18-40, pension milti hai 60 saal ke baad (Rs. 1000 se 5000 monthly)!",
+      "solutionSteps": [
+        "Guaranteed pension Rs. 1k-5k at age 60",
+        "Min 20 yrs contribution",
+        "Non-taxpayers eligible"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q084",
+      "ruleId": 0,
+      "topic": "Government Schemes",
+      "questionEn": "Under Stand-Up India scheme, bank loans between Rs. 10 Lakh and Rs. 1 Crore are targeted at which groups?",
+      "questionHi": "स्टैंड-अप इंडिया योजना के तहत रु. 10 लाख से 1 करोड़ तक के ऋण किन समूहों के लिए लक्षित हैं?",
+      "optionsEn": [
+        "Only Farmers",
+        "SC/ST and Women entrepreneurs",
+        "Only Urban Startups",
+        "NRIs returning to India"
+      ],
+      "optionsHi": [
+        "Only Farmers",
+        "SC/ST and Women entrepreneurs",
+        "Only Urban Startups",
+        "NRIs returning to India"
+      ],
+      "correctIndex": 1,
+      "trick": "Har bank branch se kam se kam 1 SC/ST aur 1 Woman entrepreneur ko greenfield loan!",
+      "solutionSteps": [
+        "Launched 2016",
+        "Greenfield enterprises in manufacturing/services/trading",
+        "10L to 1Cr loan"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q085",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is India's Central Bank Digital Currency (CBDC) launched as a pilot by RBI called?",
+      "questionHi": "RBI द्वारा पायलट के रूप में लॉन्च की गई भारत की सेंट्रल बैंक डिजिटल करेंसी (CBDC) का क्या नाम है?",
+      "optionsEn": [
+        "UPI-Lite",
+        "PayGov Token",
+        "e-Rupee (Digital Rupee)",
+        "Bharat Coin"
+      ],
+      "optionsHi": [
+        "UPI-Lite",
+        "PayGov Token",
+        "e-Rupee (Digital Rupee)",
+        "Bharat Coin"
+      ],
+      "correctIndex": 2,
+      "trick": "Two types: e-Rupee Wholesale (e₹-W) for banks & Retail (e₹-R) for public!",
+      "solutionSteps": [
+        "Legal tender issued by RBI in digital form",
+        "Recorded on RBI's balance sheet",
+        "No interest paid"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q086",
+      "ruleId": 0,
+      "topic": "Digital Payments",
+      "questionEn": "What is the maximum balance allowed per customer at any point in a Payments Bank account (like Airtel/Paytm/IPPB)?",
+      "questionHi": "पेमेंट्स बैंक खाते में किसी भी समय प्रति ग्राहक अधिकतम शेष राशि की सीमा क्या है?",
+      "optionsEn": [
+        "Rs. 2 Lakh",
+        "Rs. 1 Lakh",
+        "No limit",
+        "Rs. 5 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 2 Lakh",
+        "Rs. 1 Lakh",
+        "No limit",
+        "Rs. 5 Lakh"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle 1L tha, 2021 me double karke Rs. 2 Lakh; aur ye loans/credit cards nahi de sakte!",
+      "solutionSteps": [
+        "RBI doubled cap from Rs. 1L to Rs. 2L in Apr 2021",
+        "Cannot issue loans or credit cards"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q087",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "Under the Banking Ombudsman Integrated Scheme (RB-IOS 2021), what is the maximum compensation for financial loss?",
+      "questionHi": "एकीकृत लोकपाल योजना (RB-IOS 2021) के तहत वित्तीय नुकसान का अधिकतम मुआवजा कितना है?",
+      "optionsEn": [
+        "Rs. 1 Crore",
+        "Rs. 20 Lakh",
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 1 Crore",
+        "Rs. 20 Lakh",
+        "Rs. 5 Lakh",
+        "Rs. 10 Lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "20 Lakh financial loss + up to 1 Lakh mental harassment/time loss!",
+      "solutionSteps": [
+        "One Nation One Ombudsman launched Nov 2021",
+        "Covers banks, NBFCs & PSOs",
+        "Rs. 20L cap"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q088",
+      "ruleId": 0,
+      "topic": "RBI & Banking",
+      "questionEn": "What is the minimum paid-up capital required to set up a new Small Finance Bank (SFB) in India?",
+      "questionHi": "भारत में नया लघु वित्त बैंक (SFB) स्थापित करने के लिए न्यूनतम प्रदत्त पूंजी कितनी है?",
+      "optionsEn": [
+        "Rs. 200 Crore",
+        "Rs. 100 Crore",
+        "Rs. 50 Crore",
+        "Rs. 500 Crore"
+      ],
+      "optionsHi": [
+        "Rs. 200 Crore",
+        "Rs. 100 Crore",
+        "Rs. 50 Crore",
+        "Rs. 500 Crore"
+      ],
+      "correctIndex": 0,
+      "trick": "On-tap licensing rules: SFB = Rs. 200 Cr; Universal Bank = Rs. 500 Cr; Payments Bank = Rs. 100 Cr!",
+      "solutionSteps": [
+        "SFB min capital raised to Rs. 200 Cr",
+        "Payments Bank = Rs. 100 Cr",
+        "Universal Bank = Rs. 500 Cr"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q089",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee laid the foundation of India's 1991 & 1998 banking sector reforms (including CRR/SLR reduction & asset classification)?",
+      "questionHi": "किस समिति ने भारत के 1991 व 1998 के बैंकिंग सुधारों (CRR/SLR कटौती व NPA मानक) की नींव रखी?",
+      "optionsEn": [
+        "K.V. Kamath Committee",
+        "Narasimham Committee",
+        "Malegam Committee",
+        "Bimal Jalan Committee"
+      ],
+      "optionsHi": [
+        "K.V. Kamath Committee",
+        "Narasimham Committee",
+        "Malegam Committee",
+        "Bimal Jalan Committee"
+      ],
+      "correctIndex": 1,
+      "trick": "Indian banking reforms ke pitaamah = M. Narasimham (I: 1991, II: 1998)!",
+      "solutionSteps": [
+        "Narasimham I (1991) & II (1998)",
+        "Reduced SLR/CRR, introduced prudential norms & Basel"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q090",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee recommended the creation of Payments Banks and Small Finance Banks?",
+      "questionHi": "किस समिति ने पेमेंट्स बैंक और स्मॉल फाइनेंस बैंक बनाने की सिफारिश की थी?",
+      "optionsEn": [
+        "P.J. Nayak Committee",
+        "Urjit Patel Committee",
+        "Nachiket Mor Committee",
+        "R.V. Gupta Committee"
+      ],
+      "optionsHi": [
+        "P.J. Nayak Committee",
+        "Urjit Patel Committee",
+        "Nachiket Mor Committee",
+        "R.V. Gupta Committee"
+      ],
+      "correctIndex": 2,
+      "trick": "Financial inclusion & differentiated banks = Nachiket Mor (2014)!",
+      "solutionSteps": [
+        "Committee on Comprehensive Financial Services (2014)",
+        "Led to Payments Banks & SFBs"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q091",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee recommended adopting CPI as the nominal anchor and forming the 6-member MPC?",
+      "questionHi": "किस समिति ने CPI को मौद्रिक आधार बनाने और 6-सदस्यीय MPC के गठन की सिफारिश की?",
+      "optionsEn": [
+        "C. Rangarajan Committee",
+        "Raghuram Rajan Committee",
+        "Sivaraman Committee",
+        "Urjit Patel Committee"
+      ],
+      "optionsHi": [
+        "C. Rangarajan Committee",
+        "Raghuram Rajan Committee",
+        "Sivaraman Committee",
+        "Urjit Patel Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "2014 Urjit Patel report => 2016 me Flexible Inflation Targeting (4±2%) & MPC!",
+      "solutionSteps": [
+        "Submitted Jan 2014",
+        "Recommended CPI headline inflation target 4% (+/- 2%)",
+        "Created MPC"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q092",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee focused specifically on governance reforms of boards of Public Sector Banks (and recommended Bank Board Bureau)?",
+      "questionHi": "किस समिति ने सार्वजनिक क्षेत्र के बैंकों के बोर्ड शासन सुधार (और बैंक बोर्ड ब्यूरो) की सिफारिश की?",
+      "optionsEn": [
+        "P.J. Nayak Committee",
+        "B. Sivaraman Committee",
+        "Usha Thorat Committee",
+        "Deepak Parekh Committee"
+      ],
+      "optionsHi": [
+        "P.J. Nayak Committee",
+        "B. Sivaraman Committee",
+        "Usha Thorat Committee",
+        "Deepak Parekh Committee"
+      ],
+      "correctIndex": 0,
+      "trick": "PSB governance + BBB (now FSIB) = P.J. Nayak (2014)!",
+      "solutionSteps": [
+        "Reviewed Governance of Boards of Banks (2014)",
+        "Led to Bank Board Bureau (now FSIB)"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q093",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee examined the Microfinance sector (MFIs) in India after the 2010 Andhra crisis?",
+      "questionHi": "2010 के आंध्र संकट के बाद किस समिति ने भारत में माइक्रोफाइनेंस क्षेत्र (MFI) की समीक्षा की थी?",
+      "optionsEn": [
+        "Damodaran Committee",
+        "Bimal Jalan Committee",
+        "Narasimham Committee",
+        "Y.H. Malegam Committee"
+      ],
+      "optionsHi": [
+        "Damodaran Committee",
+        "Bimal Jalan Committee",
+        "Narasimham Committee",
+        "Y.H. Malegam Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "M for Malegam, M for Microfinance — perfect 1-second hook!",
+      "solutionSteps": [
+        "Sub-committee of RBI Central Board (2010)",
+        "Created NBFC-MFI regulatory category"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q094",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee recommended parameters for COVID-19 related loan restructuring across 26 stressed sectors?",
+      "questionHi": "किस समिति ने 26 तनावग्रस्त क्षेत्रों में COVID-19 ऋण पुनर्गठन के मानकों की सिफारिश की?",
+      "optionsEn": [
+        "S.S. Mundra Committee",
+        "K.V. Kamath Committee",
+        "Raghuram Rajan Committee",
+        "A.P. Hota Committee"
+      ],
+      "optionsHi": [
+        "S.S. Mundra Committee",
+        "K.V. Kamath Committee",
+        "Raghuram Rajan Committee",
+        "A.P. Hota Committee"
+      ],
+      "correctIndex": 1,
+      "trick": "COVID loan restructuring 2020 = K.V. Kamath expert panel!",
+      "solutionSteps": [
+        "RBI appointed 5-member panel in Aug 2020",
+        "Set sector-specific financial ratios for restructuring"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q095",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee reviewed the Economic Capital Framework (ECF) of RBI (surplus transfer to Government)?",
+      "questionHi": "किस समिति ने RBI के आर्थिक पूंजी ढाँचे (सरकार को अधिशेष हस्तांतरण) की समीक्षा की थी?",
+      "optionsEn": [
+        "Bimal Jalan Committee",
+        "C. Rangarajan Committee",
+        "Nachiket Mor Committee",
+        "Urjit Patel Committee"
+      ],
+      "optionsHi": [
+        "Bimal Jalan Committee",
+        "C. Rangarajan Committee",
+        "Nachiket Mor Committee",
+        "Urjit Patel Committee"
+      ],
+      "correctIndex": 0,
+      "trick": "RBI reserves transfer controversy = former Governor Bimal Jalan panel (2019)!",
+      "solutionSteps": [
+        "Reviewed ECF (2019)",
+        "Recommended Contingent Risk Buffer range 5.5%-6.5% of balance sheet"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q096",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee chaired by a former RBI Deputy Governor looked into customer service standards in banks?",
+      "questionHi": "किस समिति ने बैंकों में ग्राहक सेवा मानकों की समीक्षा की थी?",
+      "optionsEn": [
+        "Sivaraman Committee",
+        "P.J. Nayak Committee",
+        "M. Damodaran Committee",
+        "Malegam Committee"
+      ],
+      "optionsHi": [
+        "Sivaraman Committee",
+        "P.J. Nayak Committee",
+        "M. Damodaran Committee",
+        "Malegam Committee"
+      ],
+      "correctIndex": 2,
+      "trick": "Customer service complaints & banking code = Damodaran Committee!",
+      "solutionSteps": [
+        "Submitted report in 2011",
+        "Recommended toll-free numbers & simpler bank disclosures"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q097",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee recommended the 'Lead Bank Scheme' in 1969?",
+      "questionHi": "1969 में 'लीड बैंक योजना' की सिफारिश किस समिति ने की थी?",
+      "optionsEn": [
+        "Narasimham Committee",
+        "B. Sivaraman Committee",
+        "Gadgil Committee",
+        "F.K.F. Nariman Committee"
+      ],
+      "optionsHi": [
+        "Narasimham Committee",
+        "B. Sivaraman Committee",
+        "Gadgil Committee",
+        "F.K.F. Nariman Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "Gadgil study group + Nariman committee => 1969 Lead Bank Scheme!",
+      "solutionSteps": [
+        "Introduced post-nationalization (1969)",
+        "Assigned district-wise coordinating lead bank"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q098",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee chaired the review on doubling agricultural credit and simplifying KCC?",
+      "questionHi": "कृषि ऋण प्रक्रिया को सरल बनाने के लिए किस समिति का गठन किया गया था?",
+      "optionsEn": [
+        "Y.H. Malegam Committee",
+        "Bimal Jalan Committee",
+        "P.J. Nayak Committee",
+        "R.V. Gupta Committee"
+      ],
+      "optionsHi": [
+        "Y.H. Malegam Committee",
+        "Bimal Jalan Committee",
+        "P.J. Nayak Committee",
+        "R.V. Gupta Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "Kisan Credit Card (KCC) 1998 = R.V. Gupta Committee!",
+      "solutionSteps": [
+        "NABARD formulated KCC scheme in 1998",
+        "Based on R.V. Gupta Committee recommendations"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q099",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee recommended the creation of the 'Committee on Digital Payments' and deepening digital payments in India?",
+      "questionHi": "भारत में डिजिटल भुगतान को गहरा करने के लिए किस समिति ने सिफारिशें कीं?",
+      "optionsEn": [
+        "M. Narasimham Committee",
+        "B. Sivaraman Committee",
+        "K.V. Kamath Committee",
+        "Nandan Nilekani Committee"
+      ],
+      "optionsHi": [
+        "M. Narasimham Committee",
+        "B. Sivaraman Committee",
+        "K.V. Kamath Committee",
+        "Nandan Nilekani Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "Aadhaar architect Nandan Nilekani = 2019 Digital Payments Deepening panel!",
+      "solutionSteps": [
+        "High-Level Committee (2019)",
+        "Recommended 24x7 NEFT/RTGS & fee rationalization"
+      ]
+    },
+    {
+      "id": "mains_bank_ga_rbi_100_q100",
+      "ruleId": 0,
+      "topic": "Committees",
+      "questionEn": "Which committee is associated with reviewing the methodology of poverty estimation in India (2014)?",
+      "questionHi": "भारत में गरीबी आकलन की पद्धति की समीक्षा (2014) से कौन-सी समिति जुड़ी है?",
+      "optionsEn": [
+        "Nachiket Mor Committee",
+        "P.J. Nayak Committee",
+        "Usha Thorat Committee",
+        "C. Rangarajan Committee"
+      ],
+      "optionsHi": [
+        "Nachiket Mor Committee",
+        "P.J. Nayak Committee",
+        "Usha Thorat Committee",
+        "C. Rangarajan Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "Tendulkar (2009) ke baad latest official committee = C. Rangarajan (2014)!",
+      "solutionSteps": [
+        "Submitted report in 2014",
+        "Updated rural/urban calorie & expenditure thresholds"
+      ]
+    }
+  ]
+}

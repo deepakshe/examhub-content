@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -136,6 +136,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_def_space_summits_day_pack2.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Crisp daytime mentor revision (Orus) — exercises, Chandrayaan-3 & G20."
+        },
+        {
+          "id": "audio_mains_bank_puzzle_ga_day2",
+          "packNumber": 13,
+          "title": "Mains Day 2: Banking Puzzles + RBI/Basel Tricks (Orus)",
+          "durationSec": 62.2,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_bank_puzzle_ga_day2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Basel pillars, PSL/NPA tricks, puzzle anchors & motivation."
         }
       ]
     },
@@ -554,6 +564,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_geo_hist_day_pack3.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Crisp daytime mentor revision (Orus) — Tropic of Cancer, rivers, Sultanate & Panipat."
+        },
+        {
+          "id": "audio_mains_rail_science_day5",
+          "packNumber": 22,
+          "title": "Mains Day 5: Railway CBT-2 Numericals & Mirror Tricks (Orus)",
+          "durationSec": 59.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_rail_science_day5.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ohm triangle, parallel product/sum & lens power hacks."
         }
       ]
     },
@@ -1051,6 +1071,16 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_dance_books_day_pack3.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Crisp daytime mentor revision (Orus) — 8 classical dances, books, days & monuments."
+        },
+        {
+          "id": "audio_mains_exam_mindset_day6",
+          "packNumber": 17,
+          "title": "Mains Day 6: Exam-Hall Mindset & Anti-Panic Boost (Orus)",
+          "durationSec": 53.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_exam_mindset_day6.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "40-sec rule, zero wild guess & pure exam confidence."
         }
       ]
     },
@@ -1200,6 +1230,36 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_quant_geom_trig_day_pack3.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Crisp daytime mentor revision (Orus) — triplets, volumes & identities."
+        },
+        {
+          "id": "audio_mains_bank_di_trick_day1",
+          "packNumber": 15,
+          "title": "Mains Day 1: Banking DI Tricks + Motivation (Orus)",
+          "durationSec": 60.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_bank_di_trick_day1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Approximation, Pie ratio hacks, Missing DI & Mains mindset."
+        },
+        {
+          "id": "audio_mains_ssc_geom_mens_day3",
+          "packNumber": 16,
+          "title": "Mains Day 3: SSC Tier-2 Geometry & 11-Rule Tricks (Orus)",
+          "durationSec": 55.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_ssc_geom_mens_day3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Tangent-Secant, Cone-Cylinder 1:3 & mensuration shortcuts."
+        },
+        {
+          "id": "audio_mains_ssc_adv_quant_day4",
+          "packNumber": 17,
+          "title": "Mains Day 4: SSC Tier-2 Value-Putting & Stats (Orus)",
+          "durationSec": 54.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_ssc_adv_quant_day4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Algebra/Trigo value put, Mode=3Med-2Mean & smart skip."
         }
       ]
     },
@@ -1488,6 +1548,66 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_summits_night_sleep_pack3.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — 100% PRE seal bedtime finale."
+        },
+        {
+          "id": "audio_mains_bank_di_night_sleep1",
+          "packNumber": 20,
+          "title": "Night Pack 20: Banking DI Calm Revision (Aoede)",
+          "durationSec": 36.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_bank_di_night_sleep1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm soothing bedtime voice — smart selection & DI rules."
+        },
+        {
+          "id": "audio_mains_bank_ga_night_sleep2",
+          "packNumber": 21,
+          "title": "Night Pack 21: Banking GA & Basel Sleep Revision (Aoede)",
+          "durationSec": 38.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_bank_ga_night_sleep2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm soothing bedtime voice — Basel, PSL & NPA."
+        },
+        {
+          "id": "audio_mains_ssc_geom_night_sleep3",
+          "packNumber": 22,
+          "title": "Night Pack 22: SSC Geometry Sleep Revision (Aoede)",
+          "durationSec": 38.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_ssc_geom_night_sleep3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm soothing bedtime voice — golden geometry theorems."
+        },
+        {
+          "id": "audio_mains_ssc_adv_night_sleep4",
+          "packNumber": 23,
+          "title": "Night Pack 23: SSC Tier-2 Quant Sleep Revision (Aoede)",
+          "durationSec": 37.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_ssc_adv_night_sleep4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm soothing bedtime voice — stats & ratios."
+        },
+        {
+          "id": "audio_mains_rail_sci_night_sleep5",
+          "packNumber": 24,
+          "title": "Night Pack 24: Railway Numericals Sleep Revision (Aoede)",
+          "durationSec": 37.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_rail_sci_night_sleep5.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm soothing bedtime voice — Ohm, optics & mirrors."
+        },
+        {
+          "id": "audio_mains_dream_motivation_night_sleep6",
+          "packNumber": 25,
+          "title": "Night Pack 25: Bedtime Dream & Selection Motivation (Aoede)",
+          "durationSec": 43.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_dream_motivation_night_sleep6.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Deeply calming emotional bedtime motivation for every aspirant."
         }
       ]
     }

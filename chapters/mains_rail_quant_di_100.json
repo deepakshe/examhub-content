@@ -1,0 +1,2611 @@
+{
+  "id": "mains_rail_quant_di_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Railway CBT-2: Quant & DI Practice (100 Qs)",
+  "subtitle": "TSD, Trains, Profit-Loss, Mensuration & DI charts",
+  "tier": "mains",
+  "exams": [
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "mains_rail_quant_di_100_q001",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for Rs 800 and sold at a profit of 25%. Find the selling price.",
+      "questionHi": "एक वस्तु 800 रुपये में खरीदी जाती है और 25% के लाभ पर बेची जाती है। विक्रय मूल्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 1000",
+        "Rs 970",
+        "Rs 1040",
+        "Rs 825"
+      ],
+      "optionsHi": [
+        "Rs 1000",
+        "Rs 970",
+        "Rs 1040",
+        "Rs 825"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = CP x (100 + 25)/100! Seedha 25% nikal ke jodo.",
+      "solutionSteps": [
+        "Profit = 25% of 800 = Rs 200",
+        "SP = CP + Profit = 800 + 200",
+        "SP = Rs 1000"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q002",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for Rs 1200 and sold at a profit of 15%. Find the selling price.",
+      "questionHi": "एक वस्तु 1200 रुपये में खरीदी जाती है और 15% के लाभ पर बेची जाती है। विक्रय मूल्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 1350",
+        "Rs 1380",
+        "Rs 1420",
+        "Rs 1215"
+      ],
+      "optionsHi": [
+        "Rs 1350",
+        "Rs 1380",
+        "Rs 1420",
+        "Rs 1215"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = CP x (100 + 15)/100! Seedha 15% nikal ke jodo.",
+      "solutionSteps": [
+        "Profit = 15% of 1200 = Rs 180",
+        "SP = CP + Profit = 1200 + 180",
+        "SP = Rs 1380"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q003",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for Rs 650 and sold at a profit of 20%. Find the selling price.",
+      "questionHi": "एक वस्तु 650 रुपये में खरीदी जाती है और 20% के लाभ पर बेची जाती है। विक्रय मूल्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 780",
+        "Rs 820",
+        "Rs 750",
+        "Rs 670"
+      ],
+      "optionsHi": [
+        "Rs 780",
+        "Rs 820",
+        "Rs 750",
+        "Rs 670"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = CP x (100 + 20)/100! Seedha 20% nikal ke jodo.",
+      "solutionSteps": [
+        "Profit = 20% of 650 = Rs 130",
+        "SP = CP + Profit = 650 + 130",
+        "SP = Rs 780"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q004",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for Rs 1500 and sold at a profit of 12%. Find the selling price.",
+      "questionHi": "एक वस्तु 1500 रुपये में खरीदी जाती है और 12% के लाभ पर बेची जाती है। विक्रय मूल्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 1680",
+        "Rs 1512",
+        "Rs 1720",
+        "Rs 1650"
+      ],
+      "optionsHi": [
+        "Rs 1680",
+        "Rs 1512",
+        "Rs 1720",
+        "Rs 1650"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = CP x (100 + 12)/100! Seedha 12% nikal ke jodo.",
+      "solutionSteps": [
+        "Profit = 12% of 1500 = Rs 180",
+        "SP = CP + Profit = 1500 + 180",
+        "SP = Rs 1680"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q005",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "By selling an article for Rs 720, a shopkeeper makes a profit of 20%. What was its cost price?",
+      "questionHi": "एक वस्तु को 720 रुपये में बेचने पर एक दुकानदार को 20% का लाभ होता है। उसका क्रय मूल्य क्या था?",
+      "optionsEn": [
+        "Rs 560",
+        "Rs 576",
+        "Rs 650",
+        "Rs 600"
+      ],
+      "optionsHi": [
+        "Rs 560",
+        "Rs 576",
+        "Rs 650",
+        "Rs 600"
+      ],
+      "correctIndex": 3,
+      "trick": "CP = SP x 100 / 120! SP ko 120% maan ke 100% nikalo.",
+      "solutionSteps": [
+        "120% of CP = Rs 720",
+        "1% = 6.00",
+        "CP (100%) = Rs 600"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q006",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "By selling an article for Rs 810, a shopkeeper makes a loss of 10%. What was its cost price?",
+      "questionHi": "एक वस्तु को 810 रुपये में बेचने पर एक दुकानदार को 10% का हानि होता है। उसका क्रय मूल्य क्या था?",
+      "optionsEn": [
+        "Rs 860",
+        "Rs 891",
+        "Rs 950",
+        "Rs 900"
+      ],
+      "optionsHi": [
+        "Rs 860",
+        "Rs 891",
+        "Rs 950",
+        "Rs 900"
+      ],
+      "correctIndex": 3,
+      "trick": "CP = SP x 100 / 90! SP ko 90% maan ke 100% nikalo.",
+      "solutionSteps": [
+        "90% of CP = Rs 810",
+        "1% = 9.00",
+        "CP (100%) = Rs 900"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q007",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "By selling an article for Rs 1400, a shopkeeper makes a profit of 12%. What was its cost price?",
+      "questionHi": "एक वस्तु को 1400 रुपये में बेचने पर एक दुकानदार को 12% का लाभ होता है। उसका क्रय मूल्य क्या था?",
+      "optionsEn": [
+        "Rs 1250",
+        "Rs 1210",
+        "Rs 1232",
+        "Rs 1300"
+      ],
+      "optionsHi": [
+        "Rs 1250",
+        "Rs 1210",
+        "Rs 1232",
+        "Rs 1300"
+      ],
+      "correctIndex": 0,
+      "trick": "CP = SP x 100 / 112! SP ko 112% maan ke 100% nikalo.",
+      "solutionSteps": [
+        "112% of CP = Rs 1400",
+        "1% = 12.50",
+        "CP (100%) = Rs 1250"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q008",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "By selling an article for Rs 680, a shopkeeper makes a loss of 15%. What was its cost price?",
+      "questionHi": "एक वस्तु को 680 रुपये में बेचने पर एक दुकानदार को 15% का हानि होता है। उसका क्रय मूल्य क्या था?",
+      "optionsEn": [
+        "Rs 850",
+        "Rs 800",
+        "Rs 760",
+        "Rs 782"
+      ],
+      "optionsHi": [
+        "Rs 850",
+        "Rs 800",
+        "Rs 760",
+        "Rs 782"
+      ],
+      "correctIndex": 1,
+      "trick": "CP = SP x 100 / 85! SP ko 85% maan ke 100% nikalo.",
+      "solutionSteps": [
+        "85% of CP = Rs 680",
+        "1% = 8.00",
+        "CP (100%) = Rs 800"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q009",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 20% and 10%?",
+      "questionHi": "20% और 10% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "31%",
+        "30%",
+        "28%",
+        "26%"
+      ],
+      "optionsHi": [
+        "31%",
+        "30%",
+        "28%",
+        "26%"
+      ],
+      "correctIndex": 2,
+      "trick": "Successive discount formula: d1 + d2 - (d1 x d2)/100!",
+      "solutionSteps": [
+        "Formula: d = 20 + 10 - (20x10)/100",
+        "= 30 - 2",
+        "Single discount = 28%"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q010",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 25% and 20%?",
+      "questionHi": "25% और 20% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "40%",
+        "45%",
+        "38%",
+        "43%"
+      ],
+      "optionsHi": [
+        "40%",
+        "45%",
+        "38%",
+        "43%"
+      ],
+      "correctIndex": 0,
+      "trick": "Successive discount formula: d1 + d2 - (d1 x d2)/100!",
+      "solutionSteps": [
+        "Formula: d = 25 + 20 - (25x20)/100",
+        "= 45 - 5",
+        "Single discount = 40%"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q011",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "The marked price of a bag is Rs 1000. After allowing a discount of 20%, the seller still earns a 25% profit. Find the cost price.",
+      "questionHi": "एक बैग का अंकित मूल्य 1000 रुपये है। 20% की छूट देने के बाद भी विक्रेता को 25% का लाभ होता है। क्रय मूल्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 700",
+        "Rs 640",
+        "Rs 580",
+        "Rs 800"
+      ],
+      "optionsHi": [
+        "Rs 700",
+        "Rs 640",
+        "Rs 580",
+        "Rs 800"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct ratio trick: CP / MP = (100 - D%) / (100 + P%)!",
+      "solutionSteps": [
+        "SP = 1000 x 80/100 = Rs 800",
+        "CP = 800 x 100/125",
+        "Cost price = Rs 640"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q012",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "The marked price of a bag is Rs 1500. After allowing a discount of 10%, the seller still earns a 35% profit. Find the cost price.",
+      "questionHi": "एक बैग का अंकित मूल्य 1500 रुपये है। 10% की छूट देने के बाद भी विक्रेता को 35% का लाभ होता है। क्रय मूल्य ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 940",
+        "Rs 1060",
+        "Rs 1000",
+        "Rs 1350"
+      ],
+      "optionsHi": [
+        "Rs 940",
+        "Rs 1060",
+        "Rs 1000",
+        "Rs 1350"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct ratio trick: CP / MP = (100 - D%) / (100 + P%)!",
+      "solutionSteps": [
+        "SP = 1500 x 90/100 = Rs 1350",
+        "CP = 1350 x 100/135",
+        "Cost price = Rs 1000"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q013",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A man sells two articles at Rs 1200 each, gaining 10% on one and losing 10% on the other. Find his overall profit or loss percentage.",
+      "questionHi": "एक व्यक्ति दो वस्तुओं को 1200 रुपये प्रत्येक की दर से बेचता है, एक पर 10% लाभ और दूसरे पर 10% हानि होती है। उसका कुल लाभ या हानि प्रतिशत क्या है?",
+      "optionsEn": [
+        "2% loss",
+        "No profit, no loss",
+        "1% profit",
+        "1% loss"
+      ],
+      "optionsHi": [
+        "2% loss",
+        "No profit, no loss",
+        "1% profit",
+        "1% loss"
+      ],
+      "correctIndex": 3,
+      "trick": "SP same aur profit% = loss% = x ho toh HAMESHA x^2/100 % LOSS hota hai!",
+      "solutionSteps": [
+        "Equal % gain and loss on same SP always gives net loss",
+        "Loss % = (10^2) / 100",
+        "Net result = 1% loss"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q014",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "A man sells two articles at Rs 1200 each, gaining 20% on one and losing 20% on the other. Find his overall profit or loss percentage.",
+      "questionHi": "एक व्यक्ति दो वस्तुओं को 1200 रुपये प्रत्येक की दर से बेचता है, एक पर 20% लाभ और दूसरे पर 20% हानि होती है। उसका कुल लाभ या हानि प्रतिशत क्या है?",
+      "optionsEn": [
+        "4% loss",
+        "No profit, no loss",
+        "4% profit",
+        "8% loss"
+      ],
+      "optionsHi": [
+        "4% loss",
+        "No profit, no loss",
+        "4% profit",
+        "8% loss"
+      ],
+      "correctIndex": 0,
+      "trick": "SP same aur profit% = loss% = x ho toh HAMESHA x^2/100 % LOSS hota hai!",
+      "solutionSteps": [
+        "Equal % gain and loss on same SP always gives net loss",
+        "Loss % = (20^2) / 100",
+        "Net result = 4% loss"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q015",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the cost price of 25 pens is equal to the selling price of 20 pens, what is the profit percentage?",
+      "questionHi": "यदि 25 पेनों का क्रय मूल्य 20 पेनों के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए।",
+      "optionsEn": [
+        "20%",
+        "25%",
+        "35%",
+        "30%"
+      ],
+      "optionsHi": [
+        "20%",
+        "25%",
+        "35%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "trick": "Profit % = (difference / SP quantity) x 100 = (CP_qty - SP_qty)/SP_qty x 100!",
+      "solutionSteps": [
+        "CP/SP = 20/25",
+        "Profit = 5 on 20",
+        "Profit % = (5/20) x 100 = 25%"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q016",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the cost price of 15 pens is equal to the selling price of 12 pens, what is the profit percentage?",
+      "questionHi": "यदि 15 पेनों का क्रय मूल्य 12 पेनों के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए।",
+      "optionsEn": [
+        "35%",
+        "25%",
+        "30%",
+        "20%"
+      ],
+      "optionsHi": [
+        "35%",
+        "25%",
+        "30%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "trick": "Profit % = (difference / SP quantity) x 100 = (CP_qty - SP_qty)/SP_qty x 100!",
+      "solutionSteps": [
+        "CP/SP = 12/15",
+        "Profit = 3 on 12",
+        "Profit % = (3/12) x 100 = 25%"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q017",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the simple interest on Rs 5000 at 8% per annum for 3 years.",
+      "questionHi": "5000 रुपये पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 1350",
+        "Rs 1080",
+        "Rs 1200",
+        "Rs 2400"
+      ],
+      "optionsHi": [
+        "Rs 1350",
+        "Rs 1080",
+        "Rs 1200",
+        "Rs 2400"
+      ],
+      "correctIndex": 2,
+      "trick": "Effective SI% = R x T! Seedha P ka (R x T)% nikalo.",
+      "solutionSteps": [
+        "SI% = 8 x 3 = 24%",
+        "SI = (5000 x 8 x 3) / 100",
+        "SI = Rs 1200"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q018",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the simple interest on Rs 7500 at 6% per annum for 4 years.",
+      "questionHi": "7500 रुपये पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 1680",
+        "Rs 1950",
+        "Rs 3600",
+        "Rs 1800"
+      ],
+      "optionsHi": [
+        "Rs 1680",
+        "Rs 1950",
+        "Rs 3600",
+        "Rs 1800"
+      ],
+      "correctIndex": 3,
+      "trick": "Effective SI% = R x T! Seedha P ka (R x T)% nikalo.",
+      "solutionSteps": [
+        "SI% = 6 x 4 = 24%",
+        "SI = (7500 x 6 x 4) / 100",
+        "SI = Rs 1800"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q019",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the simple interest on Rs 4000 at 12% per annum for 5 years.",
+      "questionHi": "4000 रुपये पर 12% वार्षिक दर से 5 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 2400",
+        "Rs 2550",
+        "Rs 2280",
+        "Rs 4800"
+      ],
+      "optionsHi": [
+        "Rs 2400",
+        "Rs 2550",
+        "Rs 2280",
+        "Rs 4800"
+      ],
+      "correctIndex": 0,
+      "trick": "Effective SI% = R x T! Seedha P ka (R x T)% nikalo.",
+      "solutionSteps": [
+        "SI% = 12 x 5 = 60%",
+        "SI = (4000 x 12 x 5) / 100",
+        "SI = Rs 2400"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q020",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the simple interest on Rs 6000 at 9% per annum for 2 years.",
+      "questionHi": "6000 रुपये पर 9% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 1230",
+        "Rs 2160",
+        "Rs 960",
+        "Rs 1080"
+      ],
+      "optionsHi": [
+        "Rs 1230",
+        "Rs 2160",
+        "Rs 960",
+        "Rs 1080"
+      ],
+      "correctIndex": 3,
+      "trick": "Effective SI% = R x T! Seedha P ka (R x T)% nikalo.",
+      "solutionSteps": [
+        "SI% = 9 x 2 = 18%",
+        "SI = (6000 x 9 x 2) / 100",
+        "SI = Rs 1080"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q021",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "What is the compound interest on Rs 10000 at 10% per annum compounded annually for 2 years?",
+      "questionHi": "10000 रुपये पर 10% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज कितना होगा?",
+      "optionsEn": [
+        "Rs 2200",
+        "Rs 2100",
+        "Rs 2000",
+        "Rs 2050"
+      ],
+      "optionsHi": [
+        "Rs 2200",
+        "Rs 2100",
+        "Rs 2000",
+        "Rs 2050"
+      ],
+      "correctIndex": 1,
+      "trick": "2 saal CI% = 2R + R^2/100 = 21%! SI se fark = P(R/100)^2.",
+      "solutionSteps": [
+        "A = 10000 x (1 + 10/100)^2 = Rs 12100",
+        "CI = A - P = 12100 - 10000",
+        "CI = Rs 2100"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q022",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "What is the compound interest on Rs 5000 at 20% per annum compounded annually for 2 years?",
+      "questionHi": "5000 रुपये पर 20% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज कितना होगा?",
+      "optionsEn": [
+        "Rs 2150",
+        "Rs 2200",
+        "Rs 2300",
+        "Rs 2000"
+      ],
+      "optionsHi": [
+        "Rs 2150",
+        "Rs 2200",
+        "Rs 2300",
+        "Rs 2000"
+      ],
+      "correctIndex": 1,
+      "trick": "2 saal CI% = 2R + R^2/100 = 44%! SI se fark = P(R/100)^2.",
+      "solutionSteps": [
+        "A = 5000 x (1 + 20/100)^2 = Rs 7200",
+        "CI = A - P = 7200 - 5000",
+        "CI = Rs 2200"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q023",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "What is the compound interest on Rs 8000 at 5% per annum compounded annually for 2 years?",
+      "questionHi": "8000 रुपये पर 5% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज कितना होगा?",
+      "optionsEn": [
+        "Rs 920",
+        "Rs 820",
+        "Rs 770",
+        "Rs 800"
+      ],
+      "optionsHi": [
+        "Rs 920",
+        "Rs 820",
+        "Rs 770",
+        "Rs 800"
+      ],
+      "correctIndex": 1,
+      "trick": "2 saal CI% = 2R + R^2/100 = 10.25%! SI se fark = P(R/100)^2.",
+      "solutionSteps": [
+        "A = 8000 x (1 + 5/100)^2 = Rs 8820",
+        "CI = A - P = 8820 - 8000",
+        "CI = Rs 820"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q024",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "What is the compound interest on Rs 12500 at 8% per annum compounded annually for 2 years?",
+      "questionHi": "12500 रुपये पर 8% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज कितना होगा?",
+      "optionsEn": [
+        "Rs 2180",
+        "Rs 2080",
+        "Rs 2030",
+        "Rs 2000"
+      ],
+      "optionsHi": [
+        "Rs 2180",
+        "Rs 2080",
+        "Rs 2030",
+        "Rs 2000"
+      ],
+      "correctIndex": 1,
+      "trick": "2 saal CI% = 2R + R^2/100 = 16.64%! SI se fark = P(R/100)^2.",
+      "solutionSteps": [
+        "A = 12500 x (1 + 8/100)^2 = Rs 14580",
+        "CI = A - P = 14580 - 12500",
+        "CI = Rs 2080"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q025",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the difference between compound interest (compounded annually) and simple interest on Rs 10000 at 5% per annum for 2 years.",
+      "questionHi": "10000 रुपये पर 5% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 50",
+        "Rs 25",
+        "Rs 45",
+        "Rs 12"
+      ],
+      "optionsHi": [
+        "Rs 50",
+        "Rs 25",
+        "Rs 45",
+        "Rs 12"
+      ],
+      "correctIndex": 1,
+      "trick": "2 saal CI - SI golden formula: D = P x (R/100)^2!",
+      "solutionSteps": [
+        "Formula: D = P x (R/100)^2",
+        "D = 10000 x (5/100)^2",
+        "Difference = Rs 25"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q026",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the difference between compound interest (compounded annually) and simple interest on Rs 20000 at 10% per annum for 2 years.",
+      "questionHi": "20000 रुपये पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 200",
+        "Rs 100",
+        "Rs 400",
+        "Rs 220"
+      ],
+      "optionsHi": [
+        "Rs 200",
+        "Rs 100",
+        "Rs 400",
+        "Rs 220"
+      ],
+      "correctIndex": 0,
+      "trick": "2 saal CI - SI golden formula: D = P x (R/100)^2!",
+      "solutionSteps": [
+        "Formula: D = P x (R/100)^2",
+        "D = 20000 x (10/100)^2",
+        "Difference = Rs 200"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q027",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the difference between compound interest (compounded annually) and simple interest on Rs 16000 at 5% per annum for 2 years.",
+      "questionHi": "16000 रुपये पर 5% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 40",
+        "Rs 60",
+        "Rs 80",
+        "Rs 20"
+      ],
+      "optionsHi": [
+        "Rs 40",
+        "Rs 60",
+        "Rs 80",
+        "Rs 20"
+      ],
+      "correctIndex": 0,
+      "trick": "2 saal CI - SI golden formula: D = P x (R/100)^2!",
+      "solutionSteps": [
+        "Formula: D = P x (R/100)^2",
+        "D = 16000 x (5/100)^2",
+        "Difference = Rs 40"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q028",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the difference between compound interest (compounded annually) and simple interest on Rs 5000 at 10% per annum for 2 years.",
+      "questionHi": "5000 रुपये पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच का अंतर ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 25",
+        "Rs 70",
+        "Rs 100",
+        "Rs 50"
+      ],
+      "optionsHi": [
+        "Rs 25",
+        "Rs 70",
+        "Rs 100",
+        "Rs 50"
+      ],
+      "correctIndex": 3,
+      "trick": "2 saal CI - SI golden formula: D = P x (R/100)^2!",
+      "solutionSteps": [
+        "Formula: D = P x (R/100)^2",
+        "D = 5000 x (10/100)^2",
+        "Difference = Rs 50"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q029",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the compound interest on Rs 1000 at 10% per annum compounded annually for 3 years.",
+      "questionHi": "1000 रुपये पर 10% वार्षिक चक्रवृद्धि दर से 3 वर्षों का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 281",
+        "Rs 300",
+        "Rs 331",
+        "Rs 441"
+      ],
+      "optionsHi": [
+        "Rs 281",
+        "Rs 300",
+        "Rs 331",
+        "Rs 441"
+      ],
+      "correctIndex": 2,
+      "trick": "10% par 3 saal CI = 33.1% seedha yaad rakho!",
+      "solutionSteps": [
+        "Effective CI rate for 3 yrs at 10% = 33.1%",
+        "CI = 33.1% of 1000",
+        "CI = Rs 331"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q030",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "Find the compound interest on Rs 5000 at 10% per annum compounded annually for 3 years.",
+      "questionHi": "5000 रुपये पर 10% वार्षिक चक्रवृद्धि दर से 3 वर्षों का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs 1765",
+        "Rs 1500",
+        "Rs 1655",
+        "Rs 1605"
+      ],
+      "optionsHi": [
+        "Rs 1765",
+        "Rs 1500",
+        "Rs 1655",
+        "Rs 1605"
+      ],
+      "correctIndex": 2,
+      "trick": "10% par 3 saal CI = 33.1% seedha yaad rakho!",
+      "solutionSteps": [
+        "Effective CI rate for 3 yrs at 10% = 33.1%",
+        "CI = 33.1% of 5000",
+        "CI = Rs 1655"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q031",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "In how many years will a sum of money double itself at 10% per annum simple interest?",
+      "questionHi": "10% वार्षिक साधारण ब्याज की दर से कोई धनराशि कितने वर्षों में स्वयं की दोगुनी हो जाएगी?",
+      "optionsEn": [
+        "10 years",
+        "20 years",
+        "12 years",
+        "7.5 years"
+      ],
+      "optionsHi": [
+        "10 years",
+        "20 years",
+        "12 years",
+        "7.5 years"
+      ],
+      "correctIndex": 0,
+      "trick": "SI doubling shortcut: T = 100 / R! (Triple ho toh 200 / R.)",
+      "solutionSteps": [
+        "To double, SI = P",
+        "P = P x 10 x T / 100",
+        "T = 100 / 10 = 10 years"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q032",
+      "ruleId": 0,
+      "topic": "SI & CI",
+      "questionEn": "In how many years will a sum of money double itself at 8% per annum simple interest?",
+      "questionHi": "8% वार्षिक साधारण ब्याज की दर से कोई धनराशि कितने वर्षों में स्वयं की दोगुनी हो जाएगी?",
+      "optionsEn": [
+        "14.5 years",
+        "12.5 years",
+        "10 years",
+        "25 years"
+      ],
+      "optionsHi": [
+        "14.5 years",
+        "12.5 years",
+        "10 years",
+        "25 years"
+      ],
+      "correctIndex": 1,
+      "trick": "SI doubling shortcut: T = 100 / R! (Triple ho toh 200 / R.)",
+      "solutionSteps": [
+        "To double, SI = P",
+        "P = P x 8 x T / 100",
+        "T = 100 / 8 = 12.5 years"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q033",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "Convert a speed of 36 km/h into m/s.",
+      "questionHi": "36 km/h की चाल को m/s में बदलिए।",
+      "optionsEn": [
+        "10 m/s",
+        "7 m/s",
+        "15 m/s",
+        "129 m/s"
+      ],
+      "optionsHi": [
+        "10 m/s",
+        "7 m/s",
+        "15 m/s",
+        "129 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h se m/s = x 5/18! (18 ka table yaad rakho: 18->5, 36->10, 54->15, 72->20, 90->25!)",
+      "solutionSteps": [
+        "Multiply by 5/18",
+        "36 x 5 / 18",
+        "Speed = 10 m/s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q034",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "Convert a speed of 54 km/h into m/s.",
+      "questionHi": "54 km/h की चाल को m/s में बदलिए।",
+      "optionsEn": [
+        "15 m/s",
+        "12 m/s",
+        "20 m/s",
+        "194 m/s"
+      ],
+      "optionsHi": [
+        "15 m/s",
+        "12 m/s",
+        "20 m/s",
+        "194 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h se m/s = x 5/18! (18 ka table yaad rakho: 18->5, 36->10, 54->15, 72->20, 90->25!)",
+      "solutionSteps": [
+        "Multiply by 5/18",
+        "54 x 5 / 18",
+        "Speed = 15 m/s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q035",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "Convert a speed of 90 km/h into m/s.",
+      "questionHi": "90 km/h की चाल को m/s में बदलिए।",
+      "optionsEn": [
+        "25 m/s",
+        "30 m/s",
+        "22 m/s",
+        "324 m/s"
+      ],
+      "optionsHi": [
+        "25 m/s",
+        "30 m/s",
+        "22 m/s",
+        "324 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h se m/s = x 5/18! (18 ka table yaad rakho: 18->5, 36->10, 54->15, 72->20, 90->25!)",
+      "solutionSteps": [
+        "Multiply by 5/18",
+        "90 x 5 / 18",
+        "Speed = 25 m/s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q036",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A train 180 m long is running at 54 km/h. How long will it take to cross a telegraph pole?",
+      "questionHi": "180 m लंबी एक ट्रेन 54 km/h की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "16 s",
+        "12 s",
+        "10 s",
+        "24 s"
+      ],
+      "optionsHi": [
+        "16 s",
+        "12 s",
+        "10 s",
+        "24 s"
+      ],
+      "correctIndex": 1,
+      "trick": "Pole cross = sirf apni length / speed (m/s mein)!",
+      "solutionSteps": [
+        "Speed = 54 x 5/18 = 15 m/s",
+        "Time = Length / Speed = 180 / 15",
+        "Time = 12 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q037",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A train 250 m long is running at 90 km/h. How long will it take to cross a telegraph pole?",
+      "questionHi": "250 m लंबी एक ट्रेन 90 km/h की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "20 s",
+        "8 s",
+        "14 s",
+        "10 s"
+      ],
+      "optionsHi": [
+        "20 s",
+        "8 s",
+        "14 s",
+        "10 s"
+      ],
+      "correctIndex": 3,
+      "trick": "Pole cross = sirf apni length / speed (m/s mein)!",
+      "solutionSteps": [
+        "Speed = 90 x 5/18 = 25 m/s",
+        "Time = Length / Speed = 250 / 25",
+        "Time = 10 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q038",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A train 200 m long is running at 72 km/h. How long will it take to cross a telegraph pole?",
+      "questionHi": "200 m लंबी एक ट्रेन 72 km/h की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "20 s",
+        "10 s",
+        "8 s",
+        "14 s"
+      ],
+      "optionsHi": [
+        "20 s",
+        "10 s",
+        "8 s",
+        "14 s"
+      ],
+      "correctIndex": 1,
+      "trick": "Pole cross = sirf apni length / speed (m/s mein)!",
+      "solutionSteps": [
+        "Speed = 72 x 5/18 = 20 m/s",
+        "Time = Length / Speed = 200 / 20",
+        "Time = 10 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q039",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A 200 m long train running at 90 km/h crosses a 300 m long platform. Find the time taken.",
+      "questionHi": "90 km/h की चाल से चल रही 200 m लंबी ट्रेन 300 m लंबे प्लेटफॉर्म को पार करने में कितना समय लेगी?",
+      "optionsEn": [
+        "20 s",
+        "25 s",
+        "8 s",
+        "16 s"
+      ],
+      "optionsHi": [
+        "20 s",
+        "25 s",
+        "8 s",
+        "16 s"
+      ],
+      "correctIndex": 0,
+      "trick": "Platform cross = (Train + Platform length) / speed (m/s)!",
+      "solutionSteps": [
+        "Total distance = 200 + 300 = 500 m",
+        "Speed = 90 x 5/18 = 25 m/s",
+        "Time = 500/25 = 20 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q040",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A 150 m long train running at 72 km/h crosses a 250 m long platform. Find the time taken.",
+      "questionHi": "72 km/h की चाल से चल रही 150 m लंबी ट्रेन 250 m लंबे प्लेटफॉर्म को पार करने में कितना समय लेगी?",
+      "optionsEn": [
+        "25 s",
+        "20 s",
+        "7 s",
+        "16 s"
+      ],
+      "optionsHi": [
+        "25 s",
+        "20 s",
+        "7 s",
+        "16 s"
+      ],
+      "correctIndex": 1,
+      "trick": "Platform cross = (Train + Platform length) / speed (m/s)!",
+      "solutionSteps": [
+        "Total distance = 150 + 250 = 400 m",
+        "Speed = 72 x 5/18 = 20 m/s",
+        "Time = 400/20 = 20 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q041",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A 180 m long train running at 36 km/h crosses a 220 m long platform. Find the time taken.",
+      "questionHi": "36 km/h की चाल से चल रही 180 m लंबी ट्रेन 220 m लंबे प्लेटफॉर्म को पार करने में कितना समय लेगी?",
+      "optionsEn": [
+        "40 s",
+        "18 s",
+        "45 s",
+        "36 s"
+      ],
+      "optionsHi": [
+        "40 s",
+        "18 s",
+        "45 s",
+        "36 s"
+      ],
+      "correctIndex": 0,
+      "trick": "Platform cross = (Train + Platform length) / speed (m/s)!",
+      "solutionSteps": [
+        "Total distance = 180 + 220 = 400 m",
+        "Speed = 36 x 5/18 = 10 m/s",
+        "Time = 400/10 = 40 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q042",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "Two trains of lengths 140 m and 160 m move in opposite directions at 48 km/h and 60 km/h. In how many seconds will they cross each other?",
+      "questionHi": "140 m और 160 m लंबी दो ट्रेनें विपरीत दिशाओं में क्रमशः 48 km/h और 60 km/h की चाल से चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "20 s",
+        "13 s",
+        "8 s",
+        "10 s"
+      ],
+      "optionsHi": [
+        "20 s",
+        "13 s",
+        "8 s",
+        "10 s"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite direction = speeds JODO, length hamesha JODO!",
+      "solutionSteps": [
+        "Total length = 300 m",
+        "Relative speed = (48+60) x 5/18 = 30 m/s",
+        "Time = 300/30 = 10 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q043",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "Two trains of lengths 200 m and 250 m move in opposite directions at 50 km/h and 40 km/h. In how many seconds will they cross each other?",
+      "questionHi": "200 m और 250 m लंबी दो ट्रेनें विपरीत दिशाओं में क्रमशः 50 km/h और 40 km/h की चाल से चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "18 s",
+        "36 s",
+        "16 s",
+        "21 s"
+      ],
+      "optionsHi": [
+        "18 s",
+        "36 s",
+        "16 s",
+        "21 s"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite direction = speeds JODO, length hamesha JODO!",
+      "solutionSteps": [
+        "Total length = 450 m",
+        "Relative speed = (50+40) x 5/18 = 25 m/s",
+        "Time = 450/25 = 18 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q044",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "Two trains of lengths 180 m and 120 m move in the same direction at 72 km/h and 36 km/h. How long does the faster train take to completely pass the slower train?",
+      "questionHi": "180 m और 120 m लंबी दो ट्रेनें एक ही दिशा में क्रमशः 72 km/h और 36 km/h की चाल से चल रही हैं। तेज ट्रेन धीमी ट्रेन को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "30 s",
+        "15 s",
+        "35 s",
+        "25 s"
+      ],
+      "optionsHi": [
+        "30 s",
+        "15 s",
+        "35 s",
+        "25 s"
+      ],
+      "correctIndex": 0,
+      "trick": "Same direction = speeds GHATAO, par length hamesha JODO!",
+      "solutionSteps": [
+        "Total length = 300 m",
+        "Relative speed = (72-36) x 5/18 = 10 m/s",
+        "Time = 300/10 = 30 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q045",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "Two trains of lengths 150 m and 150 m move in the same direction at 80 km/h and 26 km/h. How long does the faster train take to completely pass the slower train?",
+      "questionHi": "150 m और 150 m लंबी दो ट्रेनें एक ही दिशा में क्रमशः 80 km/h और 26 km/h की चाल से चल रही हैं। तेज ट्रेन धीमी ट्रेन को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "25 s",
+        "15 s",
+        "10 s",
+        "20 s"
+      ],
+      "optionsHi": [
+        "25 s",
+        "15 s",
+        "10 s",
+        "20 s"
+      ],
+      "correctIndex": 3,
+      "trick": "Same direction = speeds GHATAO, par length hamesha JODO!",
+      "solutionSteps": [
+        "Total length = 300 m",
+        "Relative speed = (80-26) x 5/18 = 15 m/s",
+        "Time = 300/15 = 20 s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q046",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A boat's speed in still water is 15 km/h and the stream flows at 3 km/h. How much time will it take to travel 54 km downstream?",
+      "questionHi": "शांत जल में एक नाव की चाल 15 km/h है और धारा की चाल 3 km/h है। धारा के अनुकूल 54 km जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "4 h",
+        "3 h",
+        "5 h",
+        "4.5 h"
+      ],
+      "optionsHi": [
+        "4 h",
+        "3 h",
+        "5 h",
+        "4.5 h"
+      ],
+      "correctIndex": 1,
+      "trick": "Downstream = B + S! Upstream = B - S!",
+      "solutionSteps": [
+        "Downstream speed = 15 + 3 = 18 km/h",
+        "Time = 54 / 18",
+        "Time = 3 h"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q047",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A boat's speed in still water is 12 km/h and the stream flows at 4 km/h. How much time will it take to travel 64 km downstream?",
+      "questionHi": "शांत जल में एक नाव की चाल 12 km/h है और धारा की चाल 4 km/h है। धारा के अनुकूल 64 km जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "4 h",
+        "6 h",
+        "8.0 h",
+        "5 h"
+      ],
+      "optionsHi": [
+        "4 h",
+        "6 h",
+        "8.0 h",
+        "5 h"
+      ],
+      "correctIndex": 0,
+      "trick": "Downstream = B + S! Upstream = B - S!",
+      "solutionSteps": [
+        "Downstream speed = 12 + 4 = 16 km/h",
+        "Time = 64 / 16",
+        "Time = 4 h"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q048",
+      "ruleId": 0,
+      "topic": "TSD & Trains",
+      "questionEn": "A boat's speed in still water is 18 km/h and the stream flows at 2 km/h. How much time will it take to travel 80 km downstream?",
+      "questionHi": "शांत जल में एक नाव की चाल 18 km/h है और धारा की चाल 2 km/h है। धारा के अनुकूल 80 km जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "4 h",
+        "5 h",
+        "6 h",
+        "5.0 h"
+      ],
+      "optionsHi": [
+        "4 h",
+        "5 h",
+        "6 h",
+        "5.0 h"
+      ],
+      "correctIndex": 0,
+      "trick": "Downstream = B + S! Upstream = B - S!",
+      "solutionSteps": [
+        "Downstream speed = 18 + 2 = 20 km/h",
+        "Time = 80 / 20",
+        "Time = 4 h"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/rail_di_train_speeds.png"
+    },
+    {
+      "id": "mains_rail_quant_di_100_q049",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a work in 12 days and B can complete it in 24 days. In how many days can they complete it together?",
+      "questionHi": "A एक कार्य को 12 दिनों में और B उसे 24 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "18 days",
+        "10 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "8 days",
+        "18 days",
+        "10 days",
+        "12 days"
+      ],
+      "correctIndex": 0,
+      "trick": "A+B shortcut: (A x B) / (A + B)! Direct answer 2 second mein.",
+      "solutionSteps": [
+        "Combined days = (12 x 24) / (12 + 24)",
+        "= 288 / 36",
+        "Total = 8 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q050",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a work in 10 days and B can complete it in 15 days. In how many days can they complete it together?",
+      "questionHi": "A एक कार्य को 10 दिनों में और B उसे 15 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "10 days",
+        "12 days",
+        "6 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "10 days",
+        "12 days",
+        "6 days",
+        "8 days"
+      ],
+      "correctIndex": 2,
+      "trick": "A+B shortcut: (A x B) / (A + B)! Direct answer 2 second mein.",
+      "solutionSteps": [
+        "Combined days = (10 x 15) / (10 + 15)",
+        "= 150 / 25",
+        "Total = 6 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q051",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a work in 20 days and B can complete it in 30 days. In how many days can they complete it together?",
+      "questionHi": "A एक कार्य को 20 दिनों में और B उसे 30 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "25 days",
+        "12 days",
+        "16 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "25 days",
+        "12 days",
+        "16 days",
+        "14 days"
+      ],
+      "correctIndex": 1,
+      "trick": "A+B shortcut: (A x B) / (A + B)! Direct answer 2 second mein.",
+      "solutionSteps": [
+        "Combined days = (20 x 30) / (20 + 30)",
+        "= 600 / 50",
+        "Total = 12 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q052",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a work in 15 days and B can complete it in 30 days. In how many days can they complete it together?",
+      "questionHi": "A एक कार्य को 15 दिनों में और B उसे 30 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "10 days",
+        "12 days",
+        "14 days",
+        "22 days"
+      ],
+      "optionsHi": [
+        "10 days",
+        "12 days",
+        "14 days",
+        "22 days"
+      ],
+      "correctIndex": 0,
+      "trick": "A+B shortcut: (A x B) / (A + B)! Direct answer 2 second mein.",
+      "solutionSteps": [
+        "Combined days = (15 x 30) / (15 + 30)",
+        "= 450 / 45",
+        "Total = 10 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q053",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A and B together can finish a job in 6 days. If A alone takes 10 days, how many days will B alone take?",
+      "questionHi": "A और B मिलकर एक कार्य को 6 दिनों में पूरा करते हैं। यदि A अकेला 10 दिन लेता है, तो B अकेला कितने दिन लेगा?",
+      "optionsEn": [
+        "20 days",
+        "15 days",
+        "4 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "20 days",
+        "15 days",
+        "4 days",
+        "12 days"
+      ],
+      "correctIndex": 1,
+      "trick": "B alone = (A x AB) / (A - AB)! Multiply karke difference se divide!",
+      "solutionSteps": [
+        "1/B = 1/6 - 1/10 = (10-6)/(60)",
+        "B = 60/4",
+        "B alone = 15 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q054",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A and B together can finish a job in 12 days. If A alone takes 20 days, how many days will B alone take?",
+      "questionHi": "A और B मिलकर एक कार्य को 12 दिनों में पूरा करते हैं। यदि A अकेला 20 दिन लेता है, तो B अकेला कितने दिन लेगा?",
+      "optionsEn": [
+        "35 days",
+        "30 days",
+        "27 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "35 days",
+        "30 days",
+        "27 days",
+        "8 days"
+      ],
+      "correctIndex": 1,
+      "trick": "B alone = (A x AB) / (A - AB)! Multiply karke difference se divide!",
+      "solutionSteps": [
+        "1/B = 1/12 - 1/20 = (20-12)/(240)",
+        "B = 240/8",
+        "B alone = 30 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q055",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A and B together can finish a job in 8 days. If A alone takes 24 days, how many days will B alone take?",
+      "questionHi": "A और B मिलकर एक कार्य को 8 दिनों में पूरा करते हैं। यदि A अकेला 24 दिन लेता है, तो B अकेला कितने दिन लेगा?",
+      "optionsEn": [
+        "9 days",
+        "16 days",
+        "12 days",
+        "17 days"
+      ],
+      "optionsHi": [
+        "9 days",
+        "16 days",
+        "12 days",
+        "17 days"
+      ],
+      "correctIndex": 2,
+      "trick": "B alone = (A x AB) / (A - AB)! Multiply karke difference se divide!",
+      "solutionSteps": [
+        "1/B = 1/8 - 1/24 = (24-8)/(192)",
+        "B = 192/16",
+        "B alone = 12 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q056",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A, B, and C can individually complete a work in 12, 15, and 20 days respectively. Working together, in how many days will they finish it?",
+      "questionHi": "A, B और C अकेले किसी कार्य को क्रमशः 12, 15 और 20 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "7 days",
+        "5 days",
+        "8 days",
+        "6 days"
+      ],
+      "optionsHi": [
+        "7 days",
+        "5 days",
+        "8 days",
+        "6 days"
+      ],
+      "correctIndex": 1,
+      "trick": "LCM ko Total Work maan lo! 1-day efficiency jod ke divide kar do.",
+      "solutionSteps": [
+        "Combined 1-day work = 1/12 + 1/15 + 1/20 = 1/5",
+        "Time together = 5 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q057",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A, B, and C can individually complete a work in 10, 20, and 20 days respectively. Working together, in how many days will they finish it?",
+      "questionHi": "A, B और C अकेले किसी कार्य को क्रमशः 10, 20 और 20 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "7 days",
+        "5 days",
+        "6 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "7 days",
+        "5 days",
+        "6 days",
+        "8 days"
+      ],
+      "correctIndex": 1,
+      "trick": "LCM ko Total Work maan lo! 1-day efficiency jod ke divide kar do.",
+      "solutionSteps": [
+        "Combined 1-day work = 1/10 + 1/20 + 1/20 = 1/5",
+        "Time together = 5 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q058",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A, B, and C can individually complete a work in 6, 12, and 12 days respectively. Working together, in how many days will they finish it?",
+      "questionHi": "A, B और C अकेले किसी कार्य को क्रमशः 6, 12 और 12 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "3 days",
+        "4 days",
+        "6 days",
+        "5 days"
+      ],
+      "optionsHi": [
+        "3 days",
+        "4 days",
+        "6 days",
+        "5 days"
+      ],
+      "correctIndex": 0,
+      "trick": "LCM ko Total Work maan lo! 1-day efficiency jod ke divide kar do.",
+      "solutionSteps": [
+        "Combined 1-day work = 1/6 + 1/12 + 1/12 = 1/3",
+        "Time together = 3 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q059",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 15 men can complete a job in 12 days, in how many days can 18 men complete the same job?",
+      "questionHi": "यदि 15 पुरुष किसी कार्य को 12 दिनों में पूरा करते हैं, तो 18 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "14 days",
+        "8 days",
+        "12 days",
+        "10 days"
+      ],
+      "optionsHi": [
+        "14 days",
+        "8 days",
+        "12 days",
+        "10 days"
+      ],
+      "correctIndex": 3,
+      "trick": "MDH rule: M1 x D1 = M2 x D2! D2 = (M1 x D1) / M2.",
+      "solutionSteps": [
+        "M1 x D1 = 15 x 12 = 180",
+        "D2 = 180 / 18",
+        "Days required = 10 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q060",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 20 men can complete a job in 18 days, in how many days can 24 men complete the same job?",
+      "questionHi": "यदि 20 पुरुष किसी कार्य को 18 दिनों में पूरा करते हैं, तो 24 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "13 days",
+        "15 days",
+        "17 days",
+        "19 days"
+      ],
+      "optionsHi": [
+        "13 days",
+        "15 days",
+        "17 days",
+        "19 days"
+      ],
+      "correctIndex": 1,
+      "trick": "MDH rule: M1 x D1 = M2 x D2! D2 = (M1 x D1) / M2.",
+      "solutionSteps": [
+        "M1 x D1 = 20 x 18 = 360",
+        "D2 = 360 / 24",
+        "Days required = 15 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q061",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 16 men can complete a job in 15 days, in how many days can 20 men complete the same job?",
+      "questionHi": "यदि 16 पुरुष किसी कार्य को 15 दिनों में पूरा करते हैं, तो 20 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "12 days",
+        "10 days",
+        "14 days",
+        "16 days"
+      ],
+      "optionsHi": [
+        "12 days",
+        "10 days",
+        "14 days",
+        "16 days"
+      ],
+      "correctIndex": 0,
+      "trick": "MDH rule: M1 x D1 = M2 x D2! D2 = (M1 x D1) / M2.",
+      "solutionSteps": [
+        "M1 x D1 = 16 x 15 = 240",
+        "D2 = 240 / 20",
+        "Days required = 12 days"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q062",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 15 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 10 घंटे में भर सकता है और पाइप B उसे 15 घंटे में खाली कर सकता है। यदि दोनों एक साथ खोले जाएं तो टंकी कितने समय में भर जाएगी?",
+      "optionsEn": [
+        "30 hours",
+        "25 hours",
+        "40 hours",
+        "35 hours"
+      ],
+      "optionsHi": [
+        "30 hours",
+        "25 hours",
+        "40 hours",
+        "35 hours"
+      ],
+      "correctIndex": 0,
+      "trick": "Fill - Empty formula: T = (F x E) / (E - F)!",
+      "solutionSteps": [
+        "Net 1-hr work = 1/10 - 1/15 = (5)/(150)",
+        "Time = 30 hours"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q063",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "Pipe A can fill a tank in 12 hours and Pipe B can empty it in 24 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में भर सकता है और पाइप B उसे 24 घंटे में खाली कर सकता है। यदि दोनों एक साथ खोले जाएं तो टंकी कितने समय में भर जाएगी?",
+      "optionsEn": [
+        "34 hours",
+        "19 hours",
+        "24 hours",
+        "29 hours"
+      ],
+      "optionsHi": [
+        "34 hours",
+        "19 hours",
+        "24 hours",
+        "29 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "Fill - Empty formula: T = (F x E) / (E - F)!",
+      "solutionSteps": [
+        "Net 1-hr work = 1/12 - 1/24 = (12)/(288)",
+        "Time = 24 hours"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q064",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "Pipe A can fill a tank in 15 hours and Pipe B can empty it in 20 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 15 घंटे में भर सकता है और पाइप B उसे 20 घंटे में खाली कर सकता है। यदि दोनों एक साथ खोले जाएं तो टंकी कितने समय में भर जाएगी?",
+      "optionsEn": [
+        "65 hours",
+        "55 hours",
+        "70 hours",
+        "60 hours"
+      ],
+      "optionsHi": [
+        "65 hours",
+        "55 hours",
+        "70 hours",
+        "60 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Fill - Empty formula: T = (F x E) / (E - F)!",
+      "solutionSteps": [
+        "Net 1-hr work = 1/15 - 1/20 = (5)/(300)",
+        "Time = 60 hours"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q065",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "The length and breadth of a rectangle are 12 cm and 5 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई और चौड़ाई क्रमशः 12 cm और 5 cm है। इसके विकर्ण की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "12 cm",
+        "13 cm",
+        "17 cm",
+        "15 cm"
+      ],
+      "optionsHi": [
+        "12 cm",
+        "13 cm",
+        "17 cm",
+        "15 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean triplet yaad rakho (3-4-5, 5-12-13, 6-8-10)!",
+      "solutionSteps": [
+        "d = sqrt(l^2 + b^2) = sqrt(144 + 25)",
+        "= sqrt(169)",
+        "Diagonal = 13 cm"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q066",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "The length and breadth of a rectangle are 8 cm and 6 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई और चौड़ाई क्रमशः 8 cm और 6 cm है। इसके विकर्ण की लंबाई ज्ञात कीजिए।",
+      "optionsEn": [
+        "10 cm",
+        "12 cm",
+        "9 cm",
+        "14 cm"
+      ],
+      "optionsHi": [
+        "10 cm",
+        "12 cm",
+        "9 cm",
+        "14 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagorean triplet yaad rakho (3-4-5, 5-12-13, 6-8-10)!",
+      "solutionSteps": [
+        "d = sqrt(l^2 + b^2) = sqrt(64 + 36)",
+        "= sqrt(100)",
+        "Diagonal = 10 cm"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q067",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "Find the area of a circle of radius 7 cm (take pi = 22/7).",
+      "questionHi": "7 cm त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए (pi = 22/7)।",
+      "optionsEn": [
+        "77 cm^2",
+        "154 cm^2",
+        "198 cm^2",
+        "44 cm^2"
+      ],
+      "optionsHi": [
+        "77 cm^2",
+        "154 cm^2",
+        "198 cm^2",
+        "44 cm^2"
+      ],
+      "correctIndex": 1,
+      "trick": "Standard radius table: r=7 -> C=44, A=154; r=14 -> A=4x154=616!",
+      "solutionSteps": [
+        "Area = pi x r^2 = (22/7) x 7 x 7",
+        "Area = 154 cm^2"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q068",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "Find the area of a circle of radius 14 cm (take pi = 22/7).",
+      "questionHi": "14 cm त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए (pi = 22/7)।",
+      "optionsEn": [
+        "88 cm^2",
+        "308 cm^2",
+        "616 cm^2",
+        "660 cm^2"
+      ],
+      "optionsHi": [
+        "88 cm^2",
+        "308 cm^2",
+        "616 cm^2",
+        "660 cm^2"
+      ],
+      "correctIndex": 2,
+      "trick": "Standard radius table: r=7 -> C=44, A=154; r=14 -> A=4x154=616!",
+      "solutionSteps": [
+        "Area = pi x r^2 = (22/7) x 14 x 14",
+        "Area = 616 cm^2"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q069",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "A square has a perimeter of 40 cm. What is its area?",
+      "questionHi": "एक वर्ग का परिमाप 40 cm है। इसका क्षेत्रफल क्या है?",
+      "optionsEn": [
+        "50 cm^2",
+        "120 cm^2",
+        "100 cm^2",
+        "80 cm^2"
+      ],
+      "optionsHi": [
+        "50 cm^2",
+        "120 cm^2",
+        "100 cm^2",
+        "80 cm^2"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle side a = Perimeter / 4 nikalo, phir square kar do!",
+      "solutionSteps": [
+        "Side a = 40/4 = 10 cm",
+        "Area = a^2 = 10^2",
+        "Area = 100 cm^2"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q070",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "A square has a perimeter of 56 cm. What is its area?",
+      "questionHi": "एक वर्ग का परिमाप 56 cm है। इसका क्षेत्रफल क्या है?",
+      "optionsEn": [
+        "98 cm^2",
+        "216 cm^2",
+        "196 cm^2",
+        "112 cm^2"
+      ],
+      "optionsHi": [
+        "98 cm^2",
+        "216 cm^2",
+        "196 cm^2",
+        "112 cm^2"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle side a = Perimeter / 4 nikalo, phir square kar do!",
+      "solutionSteps": [
+        "Side a = 56/4 = 14 cm",
+        "Area = a^2 = 14^2",
+        "Area = 196 cm^2"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q071",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "The edge of a cube is 5 cm. Find its total surface area.",
+      "questionHi": "एक घन की भुजा 5 cm है। इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "150 cm^2",
+        "100 cm^2",
+        "186 cm^2",
+        "174 cm^2"
+      ],
+      "optionsHi": [
+        "150 cm^2",
+        "100 cm^2",
+        "186 cm^2",
+        "174 cm^2"
+      ],
+      "correctIndex": 0,
+      "trick": "Cube TSA = 6a^2, LSA = 4a^2, Volume = a^3!",
+      "solutionSteps": [
+        "TSA = 6 x a^2 = 6 x 25",
+        "Total surface area = 150 cm^2"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q072",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "The edge of a cube is 6 cm. Find its total surface area.",
+      "questionHi": "एक घन की भुजा 6 cm है। इसका कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+      "optionsEn": [
+        "252 cm^2",
+        "240 cm^2",
+        "216 cm^2",
+        "144 cm^2"
+      ],
+      "optionsHi": [
+        "252 cm^2",
+        "240 cm^2",
+        "216 cm^2",
+        "144 cm^2"
+      ],
+      "correctIndex": 2,
+      "trick": "Cube TSA = 6a^2, LSA = 4a^2, Volume = a^3!",
+      "solutionSteps": [
+        "TSA = 6 x a^2 = 6 x 36",
+        "Total surface area = 216 cm^2"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q073",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "Find the volume of a right circular cylinder of radius 7 cm and height 10 cm (pi = 22/7).",
+      "questionHi": "7 cm त्रिज्या और 10 cm ऊंचाई वाले लंब वृत्तीय बेलन का आयतन ज्ञात कीजिए (pi = 22/7)।",
+      "optionsEn": [
+        "1540 cm^3",
+        "770 cm^3",
+        "3080 cm^3",
+        "1760 cm^3"
+      ],
+      "optionsHi": [
+        "1540 cm^3",
+        "770 cm^3",
+        "3080 cm^3",
+        "1760 cm^3"
+      ],
+      "correctIndex": 0,
+      "trick": "r = 7 par base area = 154! Seedha 154 x h kar do!",
+      "solutionSteps": [
+        "Base area = (22/7) x 7 x 7 = 154 cm^2",
+        "Volume = 154 x 10",
+        "Volume = 1540 cm^3"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q074",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "Find the volume of a right circular cylinder of radius 7 cm and height 15 cm (pi = 22/7).",
+      "questionHi": "7 cm त्रिज्या और 15 cm ऊंचाई वाले लंब वृत्तीय बेलन का आयतन ज्ञात कीजिए (pi = 22/7)।",
+      "optionsEn": [
+        "2530 cm^3",
+        "2310 cm^3",
+        "4620 cm^3",
+        "1155 cm^3"
+      ],
+      "optionsHi": [
+        "2530 cm^3",
+        "2310 cm^3",
+        "4620 cm^3",
+        "1155 cm^3"
+      ],
+      "correctIndex": 1,
+      "trick": "r = 7 par base area = 154! Seedha 154 x h kar do!",
+      "solutionSteps": [
+        "Base area = (22/7) x 7 x 7 = 154 cm^2",
+        "Volume = 154 x 15",
+        "Volume = 2310 cm^3"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q075",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "Find the volume of a cone of base radius 7 cm and height 9 cm (pi = 22/7).",
+      "questionHi": "7 cm आधार त्रिज्या और 9 cm ऊंचाई वाले शंकु का आयतन ज्ञात कीजिए (pi = 22/7)।",
+      "optionsEn": [
+        "385 cm^3",
+        "1386 cm^3",
+        "616 cm^3",
+        "462 cm^3"
+      ],
+      "optionsHi": [
+        "385 cm^3",
+        "1386 cm^3",
+        "616 cm^3",
+        "462 cm^3"
+      ],
+      "correctIndex": 3,
+      "trick": "Cone volume = (1/3) x cylinder volume! r=7 par 154 x (h/3).",
+      "solutionSteps": [
+        "V = (1/3) x (22/7) x 7^2 x 9 = 154 x 3",
+        "Volume = 462 cm^3"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q076",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "Find the volume of a cone of base radius 7 cm and height 12 cm (pi = 22/7).",
+      "questionHi": "7 cm आधार त्रिज्या और 12 cm ऊंचाई वाले शंकु का आयतन ज्ञात कीजिए (pi = 22/7)।",
+      "optionsEn": [
+        "770 cm^3",
+        "539 cm^3",
+        "1848 cm^3",
+        "616 cm^3"
+      ],
+      "optionsHi": [
+        "770 cm^3",
+        "539 cm^3",
+        "1848 cm^3",
+        "616 cm^3"
+      ],
+      "correctIndex": 3,
+      "trick": "Cone volume = (1/3) x cylinder volume! r=7 par 154 x (h/3).",
+      "solutionSteps": [
+        "V = (1/3) x (22/7) x 7^2 x 12 = 154 x 4",
+        "Volume = 616 cm^3"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q077",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "Find the surface area of a sphere of radius 7 cm (pi = 22/7).",
+      "questionHi": "7 cm त्रिज्या वाले गोले का पृष्ठीय क्षेत्रफल ज्ञात कीजिए (pi = 22/7)।",
+      "optionsEn": [
+        "308 cm^2",
+        "616 cm^2",
+        "154 cm^2",
+        "770 cm^2"
+      ],
+      "optionsHi": [
+        "308 cm^2",
+        "616 cm^2",
+        "154 cm^2",
+        "770 cm^2"
+      ],
+      "correctIndex": 1,
+      "trick": "Sphere surface area = 4 x circle area = 4 x 154 = 616 (jab r=7)!",
+      "solutionSteps": [
+        "SA = 4 pi r^2 = 4 x (22/7) x 7 x 7",
+        "Surface area = 616 cm^2"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q078",
+      "ruleId": 0,
+      "topic": "Mensuration",
+      "questionEn": "If the radius of a sphere is doubled, by what factor does its volume increase?",
+      "questionHi": "यदि किसी गोले की त्रिज्या दोगुनी कर दी जाए, तो उसका आयतन कितने गुना हो जाएगा?",
+      "optionsEn": [
+        "6 times",
+        "8 times",
+        "2 times",
+        "4 times"
+      ],
+      "optionsHi": [
+        "6 times",
+        "8 times",
+        "2 times",
+        "4 times"
+      ],
+      "correctIndex": 1,
+      "trick": "Volume proportional to r^3! Radius 2x -> Volume 2^3 = 8x!",
+      "solutionSteps": [
+        "V is proportional to r^3",
+        "New radius = 2r => V_new = (2)^3 V",
+        "Volume increases 8 times"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q079",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Rs 1800 is divided between A and B in the ratio 4:5. What is the larger share?",
+      "questionHi": "1800 रुपये को A और B के बीच 4:5 के अनुपात में बांटा जाता है। बड़ा हिस्सा कितना है?",
+      "optionsEn": [
+        "Rs 900",
+        "Rs 800",
+        "Rs 1000",
+        "Rs 1100"
+      ],
+      "optionsHi": [
+        "Rs 900",
+        "Rs 800",
+        "Rs 1000",
+        "Rs 1100"
+      ],
+      "correctIndex": 2,
+      "trick": "Total parts = r1 + r2! Larger = (Total / sum) x bada ratio.",
+      "solutionSteps": [
+        "Sum of ratio = 9",
+        "1 part = 1800/9 = 200",
+        "Larger share = 5 x 200 = Rs 1000"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q080",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Rs 2400 is divided between A and B in the ratio 5:7. What is the larger share?",
+      "questionHi": "2400 रुपये को A और B के बीच 5:7 के अनुपात में बांटा जाता है। बड़ा हिस्सा कितना है?",
+      "optionsEn": [
+        "Rs 1500",
+        "Rs 1400",
+        "Rs 1200",
+        "Rs 1000"
+      ],
+      "optionsHi": [
+        "Rs 1500",
+        "Rs 1400",
+        "Rs 1200",
+        "Rs 1000"
+      ],
+      "correctIndex": 1,
+      "trick": "Total parts = r1 + r2! Larger = (Total / sum) x bada ratio.",
+      "solutionSteps": [
+        "Sum of ratio = 12",
+        "1 part = 2400/12 = 200",
+        "Larger share = 7 x 200 = Rs 1400"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q081",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Find the mean proportional between 4 and 9.",
+      "questionHi": "4 और 9 के बीच मध्यानुपाती (mean proportional) ज्ञात कीजिए।",
+      "optionsEn": [
+        "10",
+        "6",
+        "13",
+        "8"
+      ],
+      "optionsHi": [
+        "10",
+        "6",
+        "13",
+        "8"
+      ],
+      "correctIndex": 1,
+      "trick": "Mean proportional = sqrt(a x b)! Seedha guna karke root nikalo.",
+      "solutionSteps": [
+        "Mean prop = sqrt(4 x 9) = sqrt(36)",
+        "Answer = 6"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q082",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Find the mean proportional between 9 and 16.",
+      "questionHi": "9 और 16 के बीच मध्यानुपाती (mean proportional) ज्ञात कीजिए।",
+      "optionsEn": [
+        "16",
+        "25",
+        "14",
+        "12"
+      ],
+      "optionsHi": [
+        "16",
+        "25",
+        "14",
+        "12"
+      ],
+      "correctIndex": 3,
+      "trick": "Mean proportional = sqrt(a x b)! Seedha guna karke root nikalo.",
+      "solutionSteps": [
+        "Mean prop = sqrt(9 x 16) = sqrt(144)",
+        "Answer = 12"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q083",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Find the third proportional to 4 and 12.",
+      "questionHi": "4 और 12 का तृतीयानुपाती (third proportional) ज्ञात कीजिए।",
+      "optionsEn": [
+        "42",
+        "30",
+        "48",
+        "36"
+      ],
+      "optionsHi": [
+        "42",
+        "30",
+        "48",
+        "36"
+      ],
+      "correctIndex": 3,
+      "trick": "Third proportional = b^2 / a! Doosre ka square / pehla.",
+      "solutionSteps": [
+        "Third prop = b^2 / a = 144 / 4",
+        "Answer = 36"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q084",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "Find the third proportional to 9 and 18.",
+      "questionHi": "9 और 18 का तृतीयानुपाती (third proportional) ज्ञात कीजिए।",
+      "optionsEn": [
+        "36",
+        "48",
+        "42",
+        "30"
+      ],
+      "optionsHi": [
+        "36",
+        "48",
+        "42",
+        "30"
+      ],
+      "correctIndex": 0,
+      "trick": "Third proportional = b^2 / a! Doosre ka square / pehla.",
+      "solutionSteps": [
+        "Third prop = b^2 / a = 324 / 9",
+        "Answer = 36"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q085",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "If A:B = 2:3 and B:C = 4:5, what is the ratio A:C?",
+      "questionHi": "यदि A:B = 2:3 और B:C = 4:5, तो A:C का अनुपात क्या होगा?",
+      "optionsEn": [
+        "15:8",
+        "8:15",
+        "3:4",
+        "2:5"
+      ],
+      "optionsHi": [
+        "15:8",
+        "8:15",
+        "3:4",
+        "2:5"
+      ],
+      "correctIndex": 1,
+      "trick": "A/C = (A/B) x (B/C)! Seedha fraction multiply karke cut kar do.",
+      "solutionSteps": [
+        "A/C = (2/3) x (4/5) = 8/15",
+        "Simplify by 1",
+        "A:C = 8:15"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q086",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "If A:B = 3:5 and B:C = 10:9, what is the ratio A:C?",
+      "questionHi": "यदि A:B = 3:5 और B:C = 10:9, तो A:C का अनुपात क्या होगा?",
+      "optionsEn": [
+        "3:9",
+        "2:3",
+        "3:2",
+        "5:10"
+      ],
+      "optionsHi": [
+        "3:9",
+        "2:3",
+        "3:2",
+        "5:10"
+      ],
+      "correctIndex": 1,
+      "trick": "A/C = (A/B) x (B/C)! Seedha fraction multiply karke cut kar do.",
+      "solutionSteps": [
+        "A/C = (3/5) x (10/9) = 30/45",
+        "Simplify by 15",
+        "A:C = 2:3"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q087",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "A 60 L mixture contains milk and water in ratio 2:1. How much water must be added to make the ratio 1:2?",
+      "questionHi": "60 L के मिश्रण में दूध और पानी का अनुपात 2:1 है। अनुपात 1:2 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "20 L",
+        "70 L",
+        "50 L",
+        "60 L"
+      ],
+      "optionsHi": [
+        "20 L",
+        "70 L",
+        "50 L",
+        "60 L"
+      ],
+      "correctIndex": 3,
+      "trick": "Jo cheez nahi milayi (Milk = 40 L), usse constant rakho! Ratio 1:2 => Water = 80 L.",
+      "solutionSteps": [
+        "Initial: Milk = 40 L, Water = 20 L",
+        "For 1:2, Water needed = 2 x 40 = 80 L",
+        "Add 80 - 20 = 60 L"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q088",
+      "ruleId": 0,
+      "topic": "Ratio & Proportion",
+      "questionEn": "In what ratio must rice at Rs 40/kg be mixed with rice at Rs 60/kg to obtain a mixture worth Rs 45/kg?",
+      "questionHi": "40 रुपये/किग्रा वाले चावल को 60 रुपये/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए ताकि मिश्रण का मूल्य 45 रुपये/किग्रा हो जाए?",
+      "optionsEn": [
+        "3:1",
+        "1:3",
+        "2:1",
+        "3:2"
+      ],
+      "optionsHi": [
+        "3:1",
+        "1:3",
+        "2:1",
+        "3:2"
+      ],
+      "correctIndex": 0,
+      "trick": "Alligation cross lagao: (60-45) : (45-40) = 15 : 5 = 3 : 1!",
+      "solutionSteps": [
+        "Alligation: cheaper = 40, dearer = 60, mean = 45",
+        "(60-45) : (45-40) = 15 : 5",
+        "Ratio = 3:1"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q089",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Table [Units in 2023, 2024, 2025] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240). What is the total production of all four factories in 2024?",
+      "questionHi": "तालिका [2023, 2024, 2025 में इकाइयाँ] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240)। 2024 में चारों कारखानों का कुल उत्पादन कितना है?",
+      "optionsEn": [
+        "620",
+        "700",
+        "680",
+        "640"
+      ],
+      "optionsHi": [
+        "620",
+        "700",
+        "680",
+        "640"
+      ],
+      "correctIndex": 2,
+      "trick": "Column-wise 2024 add karo: 150 + 180 + 140 + 210 = 680!",
+      "solutionSteps": [
+        "2024 values: A=150, B=180, C=140, D=210",
+        "Sum = 150 + 180 + 140 + 210",
+        "Total = 680"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q090",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Table [Units in 2023, 2024, 2025] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240). What is the average annual production of Factory B over the three years?",
+      "questionHi": "तालिका [2023, 2024, 2025 में इकाइयाँ] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240)। तीनों वर्षों में कारखाना B का औसत वार्षिक उत्पादन कितना है?",
+      "optionsEn": [
+        "180",
+        "210",
+        "190",
+        "200"
+      ],
+      "optionsHi": [
+        "180",
+        "210",
+        "190",
+        "200"
+      ],
+      "correctIndex": 3,
+      "trick": "Average = Total / 3 = (200 + 180 + 220) / 3 = 600 / 3 = 200!",
+      "solutionSteps": [
+        "Total of B = 200 + 180 + 220 = 600",
+        "Average = 600 / 3",
+        "Average = 200"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q091",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Table [Units in 2023, 2024, 2025] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240). What is the percentage increase in production of Factory A from 2023 to 2025?",
+      "questionHi": "तालिका [2023, 2024, 2025 में इकाइयाँ] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240)। 2023 से 2025 तक कारखाना A के उत्पादन में कितने प्रतिशत की वृद्धि हुई?",
+      "optionsEn": [
+        "33.3%",
+        "50%",
+        "40%",
+        "60%"
+      ],
+      "optionsHi": [
+        "33.3%",
+        "50%",
+        "40%",
+        "60%"
+      ],
+      "correctIndex": 1,
+      "trick": "% increase = (New - Old) / Old x 100 = 60 / 120 x 100 = 50%!",
+      "solutionSteps": [
+        "A in 2023 = 120, in 2025 = 180",
+        "Increase = 60",
+        "% increase = (60/120) x 100 = 50%"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q092",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Table [Units in 2023, 2024, 2025] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240). What is the ratio of total production of Factory A to Factory D across all three years?",
+      "questionHi": "तालिका [2023, 2024, 2025 में इकाइयाँ] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240)। तीनों वर्षों में कारखाना A और कारखाना D के कुल उत्पादन का अनुपात क्या है?",
+      "optionsEn": [
+        "2:3",
+        "3:4",
+        "5:7",
+        "4:5"
+      ],
+      "optionsHi": [
+        "2:3",
+        "3:4",
+        "5:7",
+        "4:5"
+      ],
+      "correctIndex": 2,
+      "trick": "A=450, D=630 -> 90 se cut karo: 5:7!",
+      "solutionSteps": [
+        "Total A = 450, Total D = 630",
+        "Divide both by 90",
+        "Ratio = 5:7"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q093",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Table [Units in 2023, 2024, 2025] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240). Which factory showed the highest percentage growth from 2023 to 2025?",
+      "questionHi": "तालिका [2023, 2024, 2025 में इकाइयाँ] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240)। 2023 से 2025 तक किस कारखाने ने सर्वाधिक प्रतिशत वृद्धि दर्ज की?",
+      "optionsEn": [
+        "Factory C",
+        "Factory A",
+        "Factory B",
+        "Factory D"
+      ],
+      "optionsHi": [
+        "Factory C",
+        "Factory A",
+        "Factory B",
+        "Factory D"
+      ],
+      "correctIndex": 0,
+      "trick": "C: 100->160 = +60%, A: +50%, D: +33.3%, B: +10%!",
+      "solutionSteps": [
+        "A: (60/120)=50%, B: (20/200)=10%, C: (60/100)=60%, D: (60/180)=33.3%",
+        "Highest is Factory C (60%)"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q094",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Table [Units in 2023, 2024, 2025] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240). What is the difference between total production in 2025 and total production in 2023?",
+      "questionHi": "तालिका [2023, 2024, 2025 में इकाइयाँ] — A:(120,150,180), B:(200,180,220), C:(100,140,160), D:(180,210,240)। 2025 के कुल उत्पादन और 2023 के कुल उत्पादन के बीच का अंतर कितना है?",
+      "optionsEn": [
+        "240",
+        "160",
+        "200",
+        "180"
+      ],
+      "optionsHi": [
+        "240",
+        "160",
+        "200",
+        "180"
+      ],
+      "correctIndex": 2,
+      "trick": "2025 total = 800, 2023 total = 600 -> difference seedha 200!",
+      "solutionSteps": [
+        "Total 2025 = 800",
+        "Total 2023 = 600",
+        "Difference = 800 - 600 = 200"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q095",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Pie Chart (Total Railway Project Budget = Rs 72,000): Track=108°, Signalling=72°, Rolling Stock=120°, Staff=60°. How much amount is allocated to Track?",
+      "questionHi": "पाई चार्ट (कुल बजट = 72,000 रुपये): ट्रैक=108°, सिग्नलिंग=72°, रोलिंग स्टॉक=120°, स्टाफ=60°। ट्रैक के लिए कितनी राशि आवंटित की गई है?",
+      "optionsEn": [
+        "Rs 21600",
+        "Rs 24,000",
+        "Rs 18,000",
+        "Rs 14,400"
+      ],
+      "optionsHi": [
+        "Rs 21600",
+        "Rs 24,000",
+        "Rs 18,000",
+        "Rs 14,400"
+      ],
+      "correctIndex": 0,
+      "trick": "360° = 72000 matlab 1° = Rs 200! Track = 108 x 200 = Rs 21600.",
+      "solutionSteps": [
+        "Value of 1° = 72000 / 360 = Rs 200",
+        "Track = 108 x 200",
+        "Rs 21600"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q096",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Pie Chart (Total Railway Project Budget = Rs 72,000): Track=108°, Signalling=72°, Rolling Stock=120°, Staff=60°. What percentage of the total budget is spent on Signalling?",
+      "questionHi": "पाई चार्ट (कुल बजट = 72,000 रुपये): ट्रैक=108°, सिग्नलिंग=72°, रोलिंग स्टॉक=120°, स्टाफ=60°। कुल बजट का कितना प्रतिशत सिग्नलिंग पर खर्च होता है?",
+      "optionsEn": [
+        "25%",
+        "20%",
+        "30%",
+        "18%"
+      ],
+      "optionsHi": [
+        "25%",
+        "20%",
+        "30%",
+        "18%"
+      ],
+      "correctIndex": 1,
+      "trick": "72° / 360° = 1/5 = 20%! Standard angle: 36°=10%, 72°=20%, 108°=30%.",
+      "solutionSteps": [
+        "% = (72 / 360) x 100",
+        "= (1/5) x 100",
+        "20%"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q097",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Pie Chart (Total Railway Project Budget = Rs 72,000): Track=108°, Signalling=72°, Rolling Stock=120°, Staff=60°. What is the difference between expenditure on Rolling Stock and Staff?",
+      "questionHi": "पाई चार्ट (कुल बजट = 72,000 रुपये): ट्रैक=108°, सिग्नलिंग=72°, रोलिंग स्टॉक=120°, स्टाफ=60°। रोलिंग स्टॉक और स्टाफ पर खर्च के बीच का अंतर कितना है?",
+      "optionsEn": [
+        "Rs 10,000",
+        "Rs 12000",
+        "Rs 18,000",
+        "Rs 14,400"
+      ],
+      "optionsHi": [
+        "Rs 10,000",
+        "Rs 12000",
+        "Rs 18,000",
+        "Rs 14,400"
+      ],
+      "correctIndex": 1,
+      "trick": "Angle difference = 120° - 60° = 60°! 60 x 200 = Rs 12000.",
+      "solutionSteps": [
+        "Degree diff = 120 - 60 = 60°",
+        "1° = Rs 200",
+        "Diff = 60 x 200 = Rs 12000"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q098",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Pie Chart (Total Railway Project Budget = Rs 72,000): Track=108°, Signalling=72°, Rolling Stock=120°, Staff=60°. What is the ratio of expenditure on Signalling to Track?",
+      "questionHi": "पाई चार्ट (कुल बजट = 72,000 रुपये): ट्रैक=108°, सिग्नलिंग=72°, रोलिंग स्टॉक=120°, स्टाफ=60°। सिग्नलिंग और ट्रैक पर खर्च का अनुपात क्या है?",
+      "optionsEn": [
+        "3:2",
+        "2:3",
+        "1:2",
+        "3:4"
+      ],
+      "optionsHi": [
+        "3:2",
+        "2:3",
+        "1:2",
+        "3:4"
+      ],
+      "correctIndex": 1,
+      "trick": "72 : 108 ko 36 se cut karo: 2 : 3!",
+      "solutionSteps": [
+        "Angles: Signalling = 72°, Track = 108°",
+        "Divide by 36",
+        "Ratio = 2:3"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q099",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Pie Chart (Total Railway Project Budget = Rs 72,000): Track=108°, Signalling=72°, Rolling Stock=120°, Staff=60°. How much combined amount is allocated to Track and Signalling?",
+      "questionHi": "पाई चार्ट (कुल बजट = 72,000 रुपये): ट्रैक=108°, सिग्नलिंग=72°, रोलिंग स्टॉक=120°, स्टाफ=60°। ट्रैक और सिग्नलिंग के लिए संयुक्त रूप से कितनी राशि आवंटित है?",
+      "optionsEn": [
+        "Rs 28,800",
+        "Rs 40,000",
+        "Rs 36000",
+        "Rs 32,000"
+      ],
+      "optionsHi": [
+        "Rs 28,800",
+        "Rs 40,000",
+        "Rs 36000",
+        "Rs 32,000"
+      ],
+      "correctIndex": 2,
+      "trick": "108° + 72° = 180° = EXACTLY aadha budget = Rs 36000!",
+      "solutionSteps": [
+        "Sum of angles = 108 + 72 = 180°",
+        "Half of 360° => Half of 72000",
+        "Rs 36000"
+      ]
+    },
+    {
+      "id": "mains_rail_quant_di_100_q100",
+      "ruleId": 0,
+      "topic": "Data Interpretation",
+      "questionEn": "Pie Chart (Total Railway Project Budget = Rs 72,000): Track=108°, Signalling=72°, Rolling Stock=120°, Staff=60°. If the total budget increases by 10% keeping angle proportions unchanged, what will be the new amount for Staff?",
+      "questionHi": "पाई चार्ट (कुल बजट = 72,000 रुपये): ट्रैक=108°, सिग्नलिंग=72°, रोलिंग स्टॉक=120°, स्टाफ=60°। यदि कोण अनुपात समान रखते हुए कुल बजट 10% बढ़ जाए, तो स्टाफ के लिए नई राशि क्या होगी?",
+      "optionsEn": [
+        "Rs 12,600",
+        "Rs 13200",
+        "Rs 12,000",
+        "Rs 14,400"
+      ],
+      "optionsHi": [
+        "Rs 12,600",
+        "Rs 13200",
+        "Rs 12,000",
+        "Rs 14,400"
+      ],
+      "correctIndex": 1,
+      "trick": "Old Staff = 60 x 200 = 12000! +10% = 12000 + 1200 = Rs 13200!",
+      "solutionSteps": [
+        "Old Staff = (60/360) x 72000 = Rs 12000",
+        "Add 10% (1200)",
+        "New Staff = Rs 13200"
+      ]
+    }
+  ]
+}

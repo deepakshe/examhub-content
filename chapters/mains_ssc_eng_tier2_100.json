@@ -1,0 +1,3052 @@
+{
+  "id": "mains_ssc_eng_tier2_100",
+  "section": "english",
+  "subject": "English Mastery",
+  "title": "SSC Tier-2: Voice, Narration, Cloze & RC (100 Qs)",
+  "subtitle": "Complete Tier-2 English mastery with step solutions",
+  "tier": "mains",
+  "exams": [
+    "ssc"
+  ],
+  "questions": [
+    {
+      "id": "mains_ssc_eng_tier2_100_q001",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nThe committee has approved the new policy.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nThe committee has approved the new policy.",
+      "optionsEn": [
+        "The new policy was approved by the committee.",
+        "The new policy has been approved by the committee.",
+        "The new policy had been approved by the committee.",
+        "The new policy is approved by the committee."
+      ],
+      "optionsHi": [
+        "The new policy was approved by the committee.",
+        "The new policy has been approved by the committee.",
+        "The new policy had been approved by the committee.",
+        "The new policy is approved by the committee."
+      ],
+      "correctIndex": 1,
+      "trick": "has/have + V3 ka Passive = has/have + BEEN + V3! Tense kabhi mat badlo!",
+      "solutionSteps": [
+        "Object 'The new policy' becomes subject",
+        "has approved → has been approved",
+        "Add 'by the committee'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "The committee has approved the new policy."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q002",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nShe is writing a detailed report.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nShe is writing a detailed report.",
+      "optionsEn": [
+        "A detailed report is being written by her.",
+        "A detailed report has been written by her.",
+        "A detailed report was being written by her.",
+        "A detailed report is written by her."
+      ],
+      "optionsHi": [
+        "A detailed report is being written by her.",
+        "A detailed report has been written by her.",
+        "A detailed report was being written by her.",
+        "A detailed report is written by her."
+      ],
+      "correctIndex": 0,
+      "trick": "Continuous tense (is/am/are + V-ing) mein 'BEING + V3' lagta hai!",
+      "solutionSteps": [
+        "Object 'A detailed report' (singular)",
+        "is writing → is being written",
+        "'by her'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "She is writing a detailed report."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q003",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nThe chef prepared a delicious meal yesterday.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nThe chef prepared a delicious meal yesterday.",
+      "optionsEn": [
+        "A delicious meal was being prepared by the chef yesterday.",
+        "A delicious meal was prepared by the chef yesterday.",
+        "A delicious meal had been prepared by the chef yesterday.",
+        "A delicious meal is prepared by the chef yesterday."
+      ],
+      "optionsHi": [
+        "A delicious meal was being prepared by the chef yesterday.",
+        "A delicious meal was prepared by the chef yesterday.",
+        "A delicious meal had been prepared by the chef yesterday.",
+        "A delicious meal is prepared by the chef yesterday."
+      ],
+      "correctIndex": 1,
+      "trick": "Simple Past (V2) ka Passive = was/were + V3!",
+      "solutionSteps": [
+        "V2 'prepared' → was prepared",
+        "Singular object 'A delicious meal'",
+        "Add 'by the chef yesterday'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "The chef prepared a delicious meal yesterday."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q004",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nSomeone stole my bicycle last night.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nSomeone stole my bicycle last night.",
+      "optionsEn": [
+        "My bicycle was stolen last night.",
+        "My bicycle had been stolen last night.",
+        "My bicycle was being stolen last night.",
+        "My bicycle is stolen last night."
+      ],
+      "optionsHi": [
+        "My bicycle was stolen last night.",
+        "My bicycle had been stolen last night.",
+        "My bicycle was being stolen last night.",
+        "My bicycle is stolen last night."
+      ],
+      "correctIndex": 0,
+      "trick": "Someone/Nobody/People jaise vague agent Passive mein hata diye jaate hain!",
+      "solutionSteps": [
+        "stole (V2) → was stolen",
+        "Omit vague agent 'by someone'",
+        "'My bicycle was stolen last night.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "Someone stole my bicycle last night."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q005",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nWho broke the windowpane?",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nWho broke the windowpane?",
+      "optionsEn": [
+        "By whom was the windowpane broken?",
+        "By whom is the windowpane broken?",
+        "By whom had the windowpane been broken?",
+        "Who was broken the windowpane?"
+      ],
+      "optionsHi": [
+        "By whom was the windowpane broken?",
+        "By whom is the windowpane broken?",
+        "By whom had the windowpane been broken?",
+        "Who was broken the windowpane?"
+      ],
+      "correctIndex": 0,
+      "trick": "Who wala Active hamesha 'By whom + helping verb + object + V3?' se start hota hai!",
+      "solutionSteps": [
+        "Who → By whom",
+        "broke (V2) → was ... broken",
+        "'By whom was the windowpane broken?'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "Who broke the windowpane?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q006",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nOpen the door immediately.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nOpen the door immediately.",
+      "optionsEn": [
+        "Let the door be opened immediately.",
+        "The door should open immediately.",
+        "You are ordered that the door be opened.",
+        "Let the door opened immediately."
+      ],
+      "optionsHi": [
+        "Let the door be opened immediately.",
+        "The door should open immediately.",
+        "You are ordered that the door be opened.",
+        "Let the door opened immediately."
+      ],
+      "correctIndex": 0,
+      "trick": "Order/Command ka Passive = Let + object + BE + V3!",
+      "solutionSteps": [
+        "Imperative with object → Let + obj + be + V3",
+        "'Let the door be opened immediately.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "Open the door immediately."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q007",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nThey will complete the bridge by December.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nThey will complete the bridge by December.",
+      "optionsEn": [
+        "The bridge will be completed by December.",
+        "The bridge would be completed by December.",
+        "The bridge is completed by December.",
+        "The bridge will have been completed by December."
+      ],
+      "optionsHi": [
+        "The bridge will be completed by December.",
+        "The bridge would be completed by December.",
+        "The bridge is completed by December.",
+        "The bridge will have been completed by December."
+      ],
+      "correctIndex": 0,
+      "trick": "Modal/Future (will + V1) ka Passive = will + BE + V3!",
+      "solutionSteps": [
+        "will complete → will be completed",
+        "Vague 'by them' omitted",
+        "'The bridge will be completed by December.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "They will complete the bridge by December."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q008",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nWe must obey the traffic rules.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nWe must obey the traffic rules.",
+      "optionsEn": [
+        "The traffic rules must be obeyed.",
+        "The traffic rules must have been obeyed.",
+        "The traffic rules must obeyed.",
+        "The traffic rules should be obeyed by us."
+      ],
+      "optionsHi": [
+        "The traffic rules must be obeyed.",
+        "The traffic rules must have been obeyed.",
+        "The traffic rules must obeyed.",
+        "The traffic rules should be obeyed by us."
+      ],
+      "correctIndex": 0,
+      "trick": "Har modal (can/must/should/may) ke baad sirf 'BE + V3' lagao!",
+      "solutionSteps": [
+        "must obey → must be obeyed",
+        "'The traffic rules must be obeyed.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "We must obey the traffic rules."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q009",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nHe had already finished the assignment.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nHe had already finished the assignment.",
+      "optionsEn": [
+        "The assignment had already finished by him.",
+        "The assignment has already been finished by him.",
+        "The assignment had already been finished by him.",
+        "The assignment was already finished by him."
+      ],
+      "optionsHi": [
+        "The assignment had already finished by him.",
+        "The assignment has already been finished by him.",
+        "The assignment had already been finished by him.",
+        "The assignment was already finished by him."
+      ],
+      "correctIndex": 2,
+      "trick": "had + V3 ka Passive = had + BEEN + V3! Adverb (already) 'had' aur 'been' ke beech!",
+      "solutionSteps": [
+        "had finished → had been finished",
+        "Place 'already' between had and been",
+        "'by him'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "He had already finished the assignment."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q010",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nDid he submit the report on time?",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nDid he submit the report on time?",
+      "optionsEn": [
+        "Was the report being submitted by him on time?",
+        "Had the report been submitted by him on time?",
+        "Is the report submitted by him on time?",
+        "Was the report submitted by him on time?"
+      ],
+      "optionsHi": [
+        "Was the report being submitted by him on time?",
+        "Had the report been submitted by him on time?",
+        "Is the report submitted by him on time?",
+        "Was the report submitted by him on time?"
+      ],
+      "correctIndex": 3,
+      "trick": "Did + V1 question ka Passive = Was/Were + object + V3?",
+      "solutionSteps": [
+        "Did ... submit (Simple Past) → Was ... submitted",
+        "Keep question form",
+        "'Was the report submitted by him on time?'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "Did he submit the report on time?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q011",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nThey were painting the walls.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nThey were painting the walls.",
+      "optionsEn": [
+        "The walls had been painted by them.",
+        "The walls were being painted by them.",
+        "The walls were painted by them.",
+        "The walls are being painted by them."
+      ],
+      "optionsHi": [
+        "The walls had been painted by them.",
+        "The walls were being painted by them.",
+        "The walls were painted by them.",
+        "The walls are being painted by them."
+      ],
+      "correctIndex": 1,
+      "trick": "was/were + V-ing → was/were + BEING + V3!",
+      "solutionSteps": [
+        "Object 'The walls' (plural)",
+        "were painting → were being painted",
+        "'by them'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "They were painting the walls."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q012",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nThe teacher gave him a prize.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nThe teacher gave him a prize.",
+      "optionsEn": [
+        "A prize is given to him by the teacher.",
+        "He is given a prize by the teacher.",
+        "He was given a prize by the teacher.",
+        "He had been given a prize by the teacher."
+      ],
+      "optionsHi": [
+        "A prize is given to him by the teacher.",
+        "He is given a prize by the teacher.",
+        "He was given a prize by the teacher.",
+        "He had been given a prize by the teacher."
+      ],
+      "correctIndex": 2,
+      "trick": "Do objects hon toh kisi ek ko subject banao, aur V2 → was/were + V3!",
+      "solutionSteps": [
+        "Indirect object 'him' → 'He'",
+        "gave → was given",
+        "'He was given a prize by the teacher.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "The teacher gave him a prize."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q013",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nPeople speak English all over the world.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nPeople speak English all over the world.",
+      "optionsEn": [
+        "English was spoken all over the world.",
+        "English has been spoken all over the world.",
+        "English is being spoken all over the world.",
+        "English is spoken all over the world."
+      ],
+      "optionsHi": [
+        "English was spoken all over the world.",
+        "English has been spoken all over the world.",
+        "English is being spoken all over the world.",
+        "English is spoken all over the world."
+      ],
+      "correctIndex": 3,
+      "trick": "Simple Present (V1/V5) ka Passive = is/am/are + V3; 'by people' mat likho!",
+      "solutionSteps": [
+        "speak → is spoken",
+        "Drop vague 'by people'",
+        "'English is spoken all over the world.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "People speak English all over the world."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q014",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nPlease help the needy.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nPlease help the needy.",
+      "optionsEn": [
+        "Let the needy be helped please.",
+        "You are ordered to help the needy.",
+        "The needy must be helped.",
+        "You are requested to help the needy."
+      ],
+      "optionsHi": [
+        "Let the needy be helped please.",
+        "You are ordered to help the needy.",
+        "The needy must be helped.",
+        "You are requested to help the needy."
+      ],
+      "correctIndex": 3,
+      "trick": "'Please/Kindly' dekhte hi seedha 'You are requested to + V1' lagao!",
+      "solutionSteps": [
+        "'Please' indicates polite request",
+        "Replace with 'You are requested to'",
+        "Keep base verb 'help'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "Please help the needy."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q015",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nI know him well.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nI know him well.",
+      "optionsEn": [
+        "He was well known to me.",
+        "He is well known by me.",
+        "He is well known to me.",
+        "He is being known to me."
+      ],
+      "optionsHi": [
+        "He was well known to me.",
+        "He is well known by me.",
+        "He is well known to me.",
+        "He is being known to me."
+      ],
+      "correctIndex": 2,
+      "trick": "Fixed preposition trap: 'known' ke saath 'BY' nahi, 'TO' lagta hai!",
+      "solutionSteps": [
+        "know (V1) → is known",
+        "Fixed preposition 'known to' (not by)",
+        "'He is well known to me.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "I know him well."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q016",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nThe news surprised everyone.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nThe news surprised everyone.",
+      "optionsEn": [
+        "Everyone was surprised by the news.",
+        "Everyone had been surprised with the news.",
+        "Everyone was surprised at the news.",
+        "Everyone is surprised at the news."
+      ],
+      "optionsHi": [
+        "Everyone was surprised by the news.",
+        "Everyone had been surprised with the news.",
+        "Everyone was surprised at the news.",
+        "Everyone is surprised at the news."
+      ],
+      "correctIndex": 2,
+      "trick": "Fixed preposition: 'surprised AT', 'pleased WITH', 'interested IN'!",
+      "solutionSteps": [
+        "surprised (V2) → was surprised",
+        "Preposition 'at' with surprised",
+        "'Everyone was surprised at the news.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "The news surprised everyone."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q017",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nWe will have finished the task by noon.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nWe will have finished the task by noon.",
+      "optionsEn": [
+        "The task would have been finished by noon.",
+        "The task will have been finished by noon.",
+        "The task has been finished by noon.",
+        "The task will be finished by noon."
+      ],
+      "optionsHi": [
+        "The task would have been finished by noon.",
+        "The task will have been finished by noon.",
+        "The task has been finished by noon.",
+        "The task will be finished by noon."
+      ],
+      "correctIndex": 1,
+      "trick": "Future Perfect (will have + V3) → will have + BEEN + V3!",
+      "solutionSteps": [
+        "will have finished → will have been finished",
+        "'The task will have been finished by noon.'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "We will have finished the task by noon."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q018",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Passive Voice:\nThe police have caught the thief.",
+      "questionHi": "कर्मवाच्य (Passive Voice) में बदलें:\nThe police have caught the thief.",
+      "optionsEn": [
+        "The thief has been caught by the police.",
+        "The thief have been caught by the police.",
+        "The thief was caught by the police.",
+        "The thief is caught by the police."
+      ],
+      "optionsHi": [
+        "The thief has been caught by the police.",
+        "The thief have been caught by the police.",
+        "The thief was caught by the police.",
+        "The thief is caught by the police."
+      ],
+      "correctIndex": 0,
+      "trick": "'The police' plural tha isliye 'have', par 'The thief' singular hai isliye 'HAS been'!",
+      "solutionSteps": [
+        "Singular subject 'The thief'",
+        "have caught → has been caught",
+        "'by the police'"
+      ],
+      "passageLines": [
+        "Convert to Passive Voice:",
+        "The police have caught the thief."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q019",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Active Voice:\nThe match is being watched by millions.",
+      "questionHi": "कर्तृवाच्य (Active Voice) में बदलें:\nThe match is being watched by millions.",
+      "optionsEn": [
+        "Millions watch the match.",
+        "Millions are watching the match.",
+        "Millions were watching the match.",
+        "Millions have watched the match."
+      ],
+      "optionsHi": [
+        "Millions watch the match.",
+        "Millions are watching the match.",
+        "Millions were watching the match.",
+        "Millions have watched the match."
+      ],
+      "correctIndex": 1,
+      "trick": "'is being + V3' ulta karo → 'are/is + V-ing'! Millions plural hai isliye 'are'!",
+      "solutionSteps": [
+        "Agent 'Millions' becomes plural subject",
+        "is being watched → are watching",
+        "'the match'"
+      ],
+      "passageLines": [
+        "Convert to Active Voice:",
+        "The match is being watched by millions."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q020",
+      "ruleId": 0,
+      "topic": "Active-Passive",
+      "questionEn": "Convert to Active Voice:\nThe letter had been posted by Rohan.",
+      "questionHi": "कर्तृवाच्य (Active Voice) में बदलें:\nThe letter had been posted by Rohan.",
+      "optionsEn": [
+        "Rohan has posted the letter.",
+        "Rohan was posting the letter.",
+        "Rohan had posted the letter.",
+        "Rohan posted the letter."
+      ],
+      "optionsHi": [
+        "Rohan has posted the letter.",
+        "Rohan was posting the letter.",
+        "Rohan had posted the letter.",
+        "Rohan posted the letter."
+      ],
+      "correctIndex": 2,
+      "trick": "'had been + V3' mein se sirf 'been' hatao aur 'by' wala subject aage lao!",
+      "solutionSteps": [
+        "Subject 'Rohan'",
+        "had been posted → had posted",
+        "'the letter'"
+      ],
+      "passageLines": [
+        "Convert to Active Voice:",
+        "The letter had been posted by Rohan."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q021",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nHe said, \"I am busy now.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nHe said, \"I am busy now.\"",
+      "optionsEn": [
+        "He told that he was busy then.",
+        "He said that he is busy now.",
+        "He said that he was busy now.",
+        "He said that he was busy then."
+      ],
+      "optionsHi": [
+        "He told that he was busy then.",
+        "He said that he is busy now.",
+        "He said that he was busy now.",
+        "He said that he was busy then."
+      ],
+      "correctIndex": 3,
+      "trick": "Past reporting verb → am→was, now→then, I→he!",
+      "solutionSteps": [
+        "No object so keep 'said'",
+        "am → was, now → then",
+        "'He said that he was busy then.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "He said, \"I am busy now.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q022",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nShe said to me, \"I have finished my work.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nShe said to me, \"I have finished my work.\"",
+      "optionsEn": [
+        "She told me that she finished her work.",
+        "She told me that she has finished her work.",
+        "She said me that she had finished her work.",
+        "She told me that she had finished her work."
+      ],
+      "optionsHi": [
+        "She told me that she finished her work.",
+        "She told me that she has finished her work.",
+        "She said me that she had finished her work.",
+        "She told me that she had finished her work."
+      ],
+      "correctIndex": 3,
+      "trick": "'said to' = 'told'; Present Perfect (have finished) → Past Perfect (had finished)!",
+      "solutionSteps": [
+        "said to me → told me",
+        "have finished → had finished",
+        "my → her"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "She said to me, \"I have finished my work.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q023",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nThe teacher said, \"The Earth revolves around the Sun.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nThe teacher said, \"The Earth revolves around the Sun.\"",
+      "optionsEn": [
+        "The teacher said that the Earth revolves around the Sun.",
+        "The teacher said that the Earth revolved around the Sun.",
+        "The teacher told that the Earth revolves around the Sun.",
+        "The teacher said that the Earth was revolving around the Sun."
+      ],
+      "optionsHi": [
+        "The teacher said that the Earth revolves around the Sun.",
+        "The teacher said that the Earth revolved around the Sun.",
+        "The teacher told that the Earth revolves around the Sun.",
+        "The teacher said that the Earth was revolving around the Sun."
+      ],
+      "correctIndex": 0,
+      "trick": "Universal truth ka tense KABHI nahi badalta!",
+      "solutionSteps": [
+        "Universal truth retains Simple Present",
+        "Add 'that'",
+        "No tense backshift"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "The teacher said, \"The Earth revolves around the Sun.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q024",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nRohan said to me, \"Where do you live?\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nRohan said to me, \"Where do you live?\"",
+      "optionsEn": [
+        "Rohan asked me where I lived.",
+        "Rohan asked me where did I live.",
+        "Rohan asked me that where I lived.",
+        "Rohan told me where I lived."
+      ],
+      "optionsHi": [
+        "Rohan asked me where I lived.",
+        "Rohan asked me where did I live.",
+        "Rohan asked me that where I lived.",
+        "Rohan told me where I lived."
+      ],
+      "correctIndex": 0,
+      "trick": "WH-word ke saath 'that' nahi lagta, aur question normal statement (S+V) ban jaata hai!",
+      "solutionSteps": [
+        "said to → asked",
+        "Remove 'do' and shift live → lived",
+        "'where I lived.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "Rohan said to me, \"Where do you live?\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q025",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nHe said to her, \"Are you coming to the party?\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nHe said to her, \"Are you coming to the party?\"",
+      "optionsEn": [
+        "He asked her if she was coming to the party.",
+        "He asked her whether was she coming to the party.",
+        "He told her if she was coming to the party.",
+        "He asked her that if she was coming to the party."
+      ],
+      "optionsHi": [
+        "He asked her if she was coming to the party.",
+        "He asked her whether was she coming to the party.",
+        "He told her if she was coming to the party.",
+        "He asked her that if she was coming to the party."
+      ],
+      "correctIndex": 0,
+      "trick": "Yes/No question mein 'if/whether' lagao aur 'are you' → 'she was'!",
+      "solutionSteps": [
+        "Yes/No → if/whether",
+        "Present Cont. → Past Cont.",
+        "'if she was coming to the party.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "He said to her, \"Are you coming to the party?\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q026",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nThe captain said to the soldiers, \"Attack the fort!\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nThe captain said to the soldiers, \"Attack the fort!\"",
+      "optionsEn": [
+        "The captain ordered the soldiers to attack the fort.",
+        "The captain told the soldiers attack the fort.",
+        "The captain requested the soldiers to attack the fort.",
+        "The captain said that attack the fort."
+      ],
+      "optionsHi": [
+        "The captain ordered the soldiers to attack the fort.",
+        "The captain told the soldiers attack the fort.",
+        "The captain requested the soldiers to attack the fort.",
+        "The captain said that attack the fort."
+      ],
+      "correctIndex": 0,
+      "trick": "Order ke liye 'ordered + object + to + V1'!",
+      "solutionSteps": [
+        "Imperative command → ordered",
+        "Connector 'to'",
+        "'to attack the fort.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "The captain said to the soldiers, \"Attack the fort!\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q027",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nShe said to me, \"Please lend me your pen.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nShe said to me, \"Please lend me your pen.\"",
+      "optionsEn": [
+        "She requested me that lend her my pen.",
+        "She requested me to lend her my pen.",
+        "She requested me to please lend her my pen.",
+        "She ordered me to lend her my pen."
+      ],
+      "optionsHi": [
+        "She requested me that lend her my pen.",
+        "She requested me to lend her my pen.",
+        "She requested me to please lend her my pen.",
+        "She ordered me to lend her my pen."
+      ],
+      "correctIndex": 1,
+      "trick": "'Please' hata ke 'requested + obj + to + V1' lagao (dobara 'please' mat likho)!",
+      "solutionSteps": [
+        "Please → requested",
+        "Pronoun changes: me→her, your→my",
+        "'to lend her my pen.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "She said to me, \"Please lend me your pen.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q028",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nThe father said to his son, \"Do not waste time.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nThe father said to his son, \"Do not waste time.\"",
+      "optionsEn": [
+        "The father advised his son to not waste time.",
+        "The father forbade his son not to waste time.",
+        "The father advised his son not to waste time.",
+        "The father advised his son do not waste time."
+      ],
+      "optionsHi": [
+        "The father advised his son to not waste time.",
+        "The father forbade his son not to waste time.",
+        "The father advised his son not to waste time.",
+        "The father advised his son do not waste time."
+      ],
+      "correctIndex": 2,
+      "trick": "Advised ke saath 'NOT TO + V1' lagta hai; 'forbade' ke saath dobara 'not' nahi lagta!",
+      "solutionSteps": [
+        "Negative advice → advised ... not to + V1",
+        "'The father advised his son not to waste time.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "The father said to his son, \"Do not waste time.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q029",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nHe said, \"I bought a car yesterday.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nHe said, \"I bought a car yesterday.\"",
+      "optionsEn": [
+        "He said that he bought a car yesterday.",
+        "He said that he had bought a car yesterday.",
+        "He said that he had bought a car the previous day.",
+        "He said that he was buying a car the previous day."
+      ],
+      "optionsHi": [
+        "He said that he bought a car yesterday.",
+        "He said that he had bought a car yesterday.",
+        "He said that he had bought a car the previous day.",
+        "He said that he was buying a car the previous day."
+      ],
+      "correctIndex": 2,
+      "trick": "Simple Past (V2) → Past Perfect (had + V3), aur yesterday → the previous day!",
+      "solutionSteps": [
+        "bought → had bought",
+        "yesterday → the previous day",
+        "'He said that he had bought a car the previous day.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "He said, \"I bought a car yesterday.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q030",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nShe said, \"I will visit Delhi tomorrow.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nShe said, \"I will visit Delhi tomorrow.\"",
+      "optionsEn": [
+        "She said that she should visit Delhi the next day.",
+        "She said that she would visit Delhi the next day.",
+        "She said that she would visit Delhi tomorrow.",
+        "She said that she will visit Delhi tomorrow."
+      ],
+      "optionsHi": [
+        "She said that she should visit Delhi the next day.",
+        "She said that she would visit Delhi the next day.",
+        "She said that she would visit Delhi tomorrow.",
+        "She said that she will visit Delhi tomorrow."
+      ],
+      "correctIndex": 1,
+      "trick": "will → would, aur tomorrow → the next day / the following day!",
+      "solutionSteps": [
+        "will → would",
+        "tomorrow → the next day",
+        "'She said that she would visit Delhi the next day.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "She said, \"I will visit Delhi tomorrow.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q031",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nThey said, \"Hurrah! We have won the match.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nThey said, \"Hurrah! We have won the match.\"",
+      "optionsEn": [
+        "They exclaimed with joy that they have won the match.",
+        "They exclaimed with joy that they had won the match.",
+        "They said with joy that we have won the match.",
+        "They exclaimed with sorrow that they had won the match."
+      ],
+      "optionsHi": [
+        "They exclaimed with joy that they have won the match.",
+        "They exclaimed with joy that they had won the match.",
+        "They said with joy that we have won the match.",
+        "They exclaimed with sorrow that they had won the match."
+      ],
+      "correctIndex": 1,
+      "trick": "Hurrah! = exclaimed with joy; Alas! = exclaimed with sorrow!",
+      "solutionSteps": [
+        "Hurrah → exclaimed with joy",
+        "we→they, have won→had won"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "They said, \"Hurrah! We have won the match.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q032",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nHe said, \"Alas! I am ruined.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nHe said, \"Alas! I am ruined.\"",
+      "optionsEn": [
+        "He exclaimed with sorrow that he was ruined.",
+        "He told with sorrow that he is ruined.",
+        "He exclaimed with sorrow that I am ruined.",
+        "He exclaimed with joy that he was ruined."
+      ],
+      "optionsHi": [
+        "He exclaimed with sorrow that he was ruined.",
+        "He told with sorrow that he is ruined.",
+        "He exclaimed with sorrow that I am ruined.",
+        "He exclaimed with joy that he was ruined."
+      ],
+      "correctIndex": 0,
+      "trick": "Alas! = dukh → 'exclaimed with sorrow' + am→was!",
+      "solutionSteps": [
+        "Alas → exclaimed with sorrow",
+        "I am → he was",
+        "'that he was ruined.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "He said, \"Alas! I am ruined.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q033",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nThe doctor said, \"You can go home now.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nThe doctor said, \"You can go home now.\"",
+      "optionsEn": [
+        "The doctor said that I could go home now.",
+        "The doctor said that I can go home now.",
+        "The doctor said that I could go home then.",
+        "The doctor asked that I could go home then."
+      ],
+      "optionsHi": [
+        "The doctor said that I could go home now.",
+        "The doctor said that I can go home now.",
+        "The doctor said that I could go home then.",
+        "The doctor asked that I could go home then."
+      ],
+      "correctIndex": 2,
+      "trick": "can → could, now → then!",
+      "solutionSteps": [
+        "can → could",
+        "now → then",
+        "'The doctor said that I could go home then.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "The doctor said, \"You can go home now.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q034",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nMy mother says, \"Honesty is the best policy.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nMy mother says, \"Honesty is the best policy.\"",
+      "optionsEn": [
+        "My mother said that honesty is the best policy.",
+        "My mother tells that honesty was the best policy.",
+        "My mother says that honesty was the best policy.",
+        "My mother says that honesty is the best policy."
+      ],
+      "optionsHi": [
+        "My mother said that honesty is the best policy.",
+        "My mother tells that honesty was the best policy.",
+        "My mother says that honesty was the best policy.",
+        "My mother says that honesty is the best policy."
+      ],
+      "correctIndex": 3,
+      "trick": "Reporting verb 'says' (Present) hai aur quote proverb bhi hai — ZERO change!",
+      "solutionSteps": [
+        "Present reporting verb 'says'",
+        "No tense change",
+        "Add 'that'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "My mother says, \"Honesty is the best policy.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q035",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nShe said to him, \"May you live long!\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nShe said to him, \"May you live long!\"",
+      "optionsEn": [
+        "She ordered him to live long.",
+        "She wished that he may live long.",
+        "She asked him if he might live long.",
+        "She wished that he might live long."
+      ],
+      "optionsHi": [
+        "She ordered him to live long.",
+        "She wished that he may live long.",
+        "She asked him if he might live long.",
+        "She wished that he might live long."
+      ],
+      "correctIndex": 3,
+      "trick": "Optative sentence (May you...) = wished/prayed + that + S + might + V1!",
+      "solutionSteps": [
+        "May you live long → wished/prayed",
+        "may → might",
+        "'that he might live long.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "She said to him, \"May you live long!\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q036",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nHe said, \"I must leave early today.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nHe said, \"I must leave early today.\"",
+      "optionsEn": [
+        "He said that he should leave early today.",
+        "He said that he will have to leave early that day.",
+        "He said that he had to leave early that day.",
+        "He said that he must leave early today."
+      ],
+      "optionsHi": [
+        "He said that he should leave early today.",
+        "He said that he will have to leave early that day.",
+        "He said that he had to leave early that day.",
+        "He said that he must leave early today."
+      ],
+      "correctIndex": 2,
+      "trick": "Present obligation ka 'must' indirect speech mein 'had to', aur today → 'that day'!",
+      "solutionSteps": [
+        "must → had to",
+        "today → that day",
+        "'He said that he had to leave early that day.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "He said, \"I must leave early today.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q037",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nHe said to me, \"Let us go for a walk.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nHe said to me, \"Let us go for a walk.\"",
+      "optionsEn": [
+        "He ordered me that we should go for a walk.",
+        "He said to me to let us go for a walk.",
+        "He suggested to me that we should go for a walk.",
+        "He suggested me that we will go for a walk."
+      ],
+      "optionsHi": [
+        "He ordered me that we should go for a walk.",
+        "He said to me to let us go for a walk.",
+        "He suggested to me that we should go for a walk.",
+        "He suggested me that we will go for a walk."
+      ],
+      "correctIndex": 2,
+      "trick": "'Let us' = proposal/suggestion → suggested TO + obj + that + we/they + SHOULD!",
+      "solutionSteps": [
+        "Let us → suggested to me",
+        "Add 'that we should'",
+        "'go for a walk.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "He said to me, \"Let us go for a walk.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q038",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nShe said, \"What a beautiful painting it is!\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nShe said, \"What a beautiful painting it is!\"",
+      "optionsEn": [
+        "She exclaimed that it is a very beautiful painting.",
+        "She exclaimed that it was a very beautiful painting.",
+        "She asked that it was a very beautiful painting.",
+        "She exclaimed that what a beautiful painting it was."
+      ],
+      "optionsHi": [
+        "She exclaimed that it is a very beautiful painting.",
+        "She exclaimed that it was a very beautiful painting.",
+        "She asked that it was a very beautiful painting.",
+        "She exclaimed that what a beautiful painting it was."
+      ],
+      "correctIndex": 1,
+      "trick": "'What a...!' exclamation ko 'very' aur statement order (it was...) mein badlo!",
+      "solutionSteps": [
+        "What a → very",
+        "it is → it was",
+        "'She exclaimed that it was a very beautiful painting.'"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "She said, \"What a beautiful painting it is!\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q039",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Indirect Speech:\nHe said, \"I have been working here since 2020.\"",
+      "questionHi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलें:\nHe said, \"I have been working here since 2020.\"",
+      "optionsEn": [
+        "He said that he had been working there since 2020.",
+        "He said that he has been working here since 2020.",
+        "He said that he had been working here since 2020.",
+        "He said that he was working there since 2020."
+      ],
+      "optionsHi": [
+        "He said that he had been working there since 2020.",
+        "He said that he has been working here since 2020.",
+        "He said that he had been working here since 2020.",
+        "He said that he was working there since 2020."
+      ],
+      "correctIndex": 0,
+      "trick": "have been → had been, aur here → there!",
+      "solutionSteps": [
+        "Present Perf. Cont. → Past Perf. Cont.",
+        "here → there",
+        "'since 2020' unchanged"
+      ],
+      "passageLines": [
+        "Convert to Indirect Speech:",
+        "He said, \"I have been working here since 2020.\""
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q040",
+      "ruleId": 0,
+      "topic": "Narration",
+      "questionEn": "Convert to Direct Speech:\nHe asked me if I knew his address.",
+      "questionHi": "प्रत्यक्ष कथन (Direct Speech) में बदलें:\nHe asked me if I knew his address.",
+      "optionsEn": [
+        "He said to me, \"You know my address?\"",
+        "He said to me, \"Do you know my address?\"",
+        "He asked me, \"If you know my address?\"",
+        "He said to me, \"Did you know my address?\""
+      ],
+      "optionsHi": [
+        "He said to me, \"You know my address?\"",
+        "He said to me, \"Do you know my address?\"",
+        "He asked me, \"If you know my address?\"",
+        "He said to me, \"Did you know my address?\""
+      ],
+      "correctIndex": 1,
+      "trick": "Indirect mein 'knew' (V2) tha toh Direct mein Simple Present ('Do you know')!",
+      "solutionSteps": [
+        "asked if → said to ... Do you",
+        "knew → know, his → my"
+      ],
+      "passageLines": [
+        "Convert to Direct Speech:",
+        "He asked me if I knew his address."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q041",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nNo sooner [did the train arrived] than the passengers rushed in.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nNo sooner [did the train arrived] than the passengers rushed in.",
+      "optionsEn": [
+        "did the train arrive",
+        "the train arrived",
+        "did the train arrives",
+        "had the train arrive"
+      ],
+      "optionsHi": [
+        "did the train arrive",
+        "the train arrived",
+        "did the train arrives",
+        "had the train arrive"
+      ],
+      "correctIndex": 0,
+      "trick": "'did' ke baad hamesha verb ki FIRST form (V1) lagti hai — kabhi V2 nahi!",
+      "solutionSteps": [
+        "did + subject + V1 inversion",
+        "'arrived' → 'arrive'",
+        "'did the train arrive'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "No sooner [did the train arrived] than the passengers rushed in."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q042",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nHardly had I reached the station [then] the train departed.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nHardly had I reached the station [then] the train departed.",
+      "optionsEn": [
+        "when",
+        "than",
+        "before then",
+        "so"
+      ],
+      "optionsHi": [
+        "when",
+        "than",
+        "before then",
+        "so"
+      ],
+      "correctIndex": 0,
+      "trick": "Fixed pairs: No sooner ... THAN; Hardly/Scarcely ... WHEN!",
+      "solutionSteps": [
+        "Hardly/Scarcely pairs with 'when' (not than/then)",
+        "Replace with 'when'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "Hardly had I reached the station [then] the train departed."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q043",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nOne of my friends [are] moving to Canada next month.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nOne of my friends [are] moving to Canada next month.",
+      "optionsEn": [
+        "is",
+        "am",
+        "were",
+        "have been"
+      ],
+      "optionsHi": [
+        "is",
+        "am",
+        "were",
+        "have been"
+      ],
+      "correctIndex": 0,
+      "trick": "'One of the + plural noun' ke saath verb hamesha SINGULAR lagti hai!",
+      "solutionSteps": [
+        "Subject is 'One' (singular), not 'friends'",
+        "Use singular verb 'is'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "One of my friends [are] moving to Canada next month."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q044",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nI am looking forward [to meet] you soon.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nI am looking forward [to meet] you soon.",
+      "optionsEn": [
+        "to met",
+        "for meeting",
+        "to be met",
+        "to meeting"
+      ],
+      "optionsHi": [
+        "to met",
+        "for meeting",
+        "to be met",
+        "to meeting"
+      ],
+      "correctIndex": 3,
+      "trick": "look forward to / accustomed to / used to ke baad hamesha V-ing (gerund)!",
+      "solutionSteps": [
+        "'to' is a preposition here",
+        "Follow with gerund 'meeting'",
+        "'to meeting'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "I am looking forward [to meet] you soon."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q045",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nNeither the teacher nor the students [was] present.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nNeither the teacher nor the students [was] present.",
+      "optionsEn": [
+        "were",
+        "was being",
+        "has been",
+        "is"
+      ],
+      "optionsHi": [
+        "were",
+        "was being",
+        "has been",
+        "is"
+      ],
+      "correctIndex": 0,
+      "trick": "Neither...nor mein verb apne PAAS wale subject ('students' plural) se match karti hai!",
+      "solutionSteps": [
+        "Nearest subject 'the students' is plural",
+        "Verb must be plural 'were'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "Neither the teacher nor the students [was] present."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q046",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nShe is senior [than] me by three years.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nShe is senior [than] me by three years.",
+      "optionsEn": [
+        "to",
+        "by",
+        "over",
+        "from"
+      ],
+      "optionsHi": [
+        "to",
+        "by",
+        "over",
+        "from"
+      ],
+      "correctIndex": 0,
+      "trick": "Latin comparatives (senior, junior, superior, inferior, prefer) ke saath hamesha 'TO'!",
+      "solutionSteps": [
+        "Replace 'than' after 'senior' with 'to'",
+        "'senior to me'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "She is senior [than] me by three years."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q047",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nIf I [was] a bird, I would fly to you.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nIf I [was] a bird, I would fly to you.",
+      "optionsEn": [
+        "had been",
+        "am",
+        "will be",
+        "were"
+      ],
+      "optionsHi": [
+        "had been",
+        "am",
+        "will be",
+        "were"
+      ],
+      "correctIndex": 3,
+      "trick": "Imaginary/unreal wish ('If I...') mein har subject ke saath 'WERE' lagta hai!",
+      "solutionSteps": [
+        "Second conditional / subjunctive mood",
+        "Use 'were' regardless of subject"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "If I [was] a bird, I would fly to you."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q048",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nIt is high time we [start] preparing seriously.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nIt is high time we [start] preparing seriously.",
+      "optionsEn": [
+        "started",
+        "are starting",
+        "have started",
+        "will start"
+      ],
+      "optionsHi": [
+        "started",
+        "are starting",
+        "have started",
+        "will start"
+      ],
+      "correctIndex": 0,
+      "trick": "'It is high time / It is time' + subject ke baad hamesha V2 (Past Simple)!",
+      "solutionSteps": [
+        "Subjunctive past after 'It is high time we'",
+        "start → started"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "It is high time we [start] preparing seriously."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q049",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nHe is [too tired that] he cannot walk.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nHe is [too tired that] he cannot walk.",
+      "optionsEn": [
+        "such tired that",
+        "very tired that",
+        "too tired to",
+        "so tired that"
+      ],
+      "optionsHi": [
+        "such tired that",
+        "very tired that",
+        "too tired to",
+        "so tired that"
+      ],
+      "correctIndex": 3,
+      "trick": "Pairs: 'too ... TO' ya 'SO ... THAT'! Mix mat karo!",
+      "solutionSteps": [
+        "Clause 'he cannot walk' needs 'that'",
+        "Pair with 'so' → 'so tired that'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "He is [too tired that] he cannot walk."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q050",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nThe furniture in this room [are] very expensive.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nThe furniture in this room [are] very expensive.",
+      "optionsEn": [
+        "is being",
+        "is",
+        "were",
+        "have been"
+      ],
+      "optionsHi": [
+        "is being",
+        "is",
+        "were",
+        "have been"
+      ],
+      "correctIndex": 1,
+      "trick": "Furniture, luggage, scenery, information, advice — hamesha uncountable & SINGULAR!",
+      "solutionSteps": [
+        "'Furniture' is uncountable singular",
+        "Replace 'are' with 'is'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "The furniture in this room [are] very expensive."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q051",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nShe [has been living] here since five years.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nShe [has been living] here since five years.",
+      "optionsEn": [
+        "lived here since",
+        "has lived here since",
+        "has been living here for",
+        "is living here since"
+      ],
+      "optionsHi": [
+        "lived here since",
+        "has lived here since",
+        "has been living here for",
+        "is living here since"
+      ],
+      "correctIndex": 2,
+      "trick": "Duration (five years) ke saath 'FOR'; exact point (2020/Monday) ke saath 'SINCE'!",
+      "solutionSteps": [
+        "Five years = duration",
+        "Replace 'since' with 'for'",
+        "'has been living here for'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "She [has been living] here since five years."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q052",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nUnless you [do not work] hard, you will fail.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nUnless you [do not work] hard, you will fail.",
+      "optionsEn": [
+        "are not working",
+        "will not work",
+        "work",
+        "worked"
+      ],
+      "optionsHi": [
+        "are not working",
+        "will not work",
+        "work",
+        "worked"
+      ],
+      "correctIndex": 2,
+      "trick": "'Unless/Until' khud negative hai — iske saath 'not' double negative banata hai!",
+      "solutionSteps": [
+        "Remove 'do not' after 'Unless'",
+        "Keep Simple Present 'work'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "Unless you [do not work] hard, you will fail."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q053",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nWalk carefully [lest you should not] fall.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nWalk carefully [lest you should not] fall.",
+      "optionsEn": [
+        "lest you should",
+        "lest you will not",
+        "lest you may not",
+        "lest you would"
+      ],
+      "optionsHi": [
+        "lest you should",
+        "lest you will not",
+        "lest you may not",
+        "lest you would"
+      ],
+      "correctIndex": 0,
+      "trick": "'Lest' = warna/taaki nahi! Iske saath 'SHOULD' aata hai, aur 'NOT' kabhi nahi!",
+      "solutionSteps": [
+        "'lest' is negative + pairs with 'should'",
+        "Drop 'not' → 'lest you should'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "Walk carefully [lest you should not] fall."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q054",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nEach of the boys [have] brought a notebook.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nEach of the boys [have] brought a notebook.",
+      "optionsEn": [
+        "has",
+        "have been",
+        "were",
+        "are"
+      ],
+      "optionsHi": [
+        "has",
+        "have been",
+        "were",
+        "are"
+      ],
+      "correctIndex": 0,
+      "trick": "Each/Every/Either/Neither + of + plural noun → verb hamesha SINGULAR!",
+      "solutionSteps": [
+        "'Each' is singular",
+        "Replace 'have' with 'has'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "Each of the boys [have] brought a notebook."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q055",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nHe prevented me [to enter] the hall.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nHe prevented me [to enter] the hall.",
+      "optionsEn": [
+        "for entering",
+        "from entering",
+        "from enter",
+        "to entering"
+      ],
+      "optionsHi": [
+        "for entering",
+        "from entering",
+        "from enter",
+        "to entering"
+      ],
+      "correctIndex": 1,
+      "trick": "prevent/stop/prohibit ke saath hamesha 'FROM + V-ing' lagta hai!",
+      "solutionSteps": [
+        "prevent + obj + from + V-ing",
+        "'from entering'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "He prevented me [to enter] the hall."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q056",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nThe captain, along with his players, [have] arrived.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nThe captain, along with his players, [have] arrived.",
+      "optionsEn": [
+        "were",
+        "are",
+        "has",
+        "have been"
+      ],
+      "optionsHi": [
+        "were",
+        "are",
+        "has",
+        "have been"
+      ],
+      "correctIndex": 2,
+      "trick": "'along with / together with / as well as' mein verb PEHLE subject ('captain') ke hisaab se!",
+      "solutionSteps": [
+        "Primary subject 'The captain' is singular",
+        "Use 'has'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "The captain, along with his players, [have] arrived."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q057",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nScarcely [I had closed] my eyes when the phone rang.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nScarcely [I had closed] my eyes when the phone rang.",
+      "optionsEn": [
+        "I closed",
+        "have I closed",
+        "did I closed",
+        "had I closed"
+      ],
+      "optionsHi": [
+        "I closed",
+        "have I closed",
+        "did I closed",
+        "had I closed"
+      ],
+      "correctIndex": 3,
+      "trick": "Sentence Hardly/Scarcely/No sooner se shuru ho toh Helping Verb subject se pehle (inversion)!",
+      "solutionSteps": [
+        "Apply inversion after 'Scarcely'",
+        "'I had closed' → 'had I closed'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "Scarcely [I had closed] my eyes when the phone rang."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q058",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nI prefer coffee [than] tea.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nI prefer coffee [than] tea.",
+      "optionsEn": [
+        "from",
+        "with",
+        "over than",
+        "to"
+      ],
+      "optionsHi": [
+        "from",
+        "with",
+        "over than",
+        "to"
+      ],
+      "correctIndex": 3,
+      "trick": "'prefer' ke saath hamesha 'TO' lagta hai (na ki 'than')!",
+      "solutionSteps": [
+        "Replace 'than' after 'prefer' with 'to'",
+        "'prefer coffee to tea'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "I prefer coffee [than] tea."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q059",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nHe is [more wiser] than his brother.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nHe is [more wiser] than his brother.",
+      "optionsEn": [
+        "wisest",
+        "most wiser",
+        "wiser",
+        "more wise"
+      ],
+      "optionsHi": [
+        "wisest",
+        "most wiser",
+        "wiser",
+        "more wise"
+      ],
+      "correctIndex": 2,
+      "trick": "Double comparative ('more wiser', 'more better') strictly galat hota hai!",
+      "solutionSteps": [
+        "Drop redundant 'more'",
+        "Keep 'wiser'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "He is [more wiser] than his brother."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q060",
+      "ruleId": 0,
+      "topic": "Sentence Improvement",
+      "questionEn": "Improve the bracketed part:\nThe book [comprises of] ten chapters.",
+      "questionHi": "कोष्ठक वाले भाग में सुधार करें:\nThe book [comprises of] ten chapters.",
+      "optionsEn": [
+        "comprises with",
+        "comprise of",
+        "is comprised from",
+        "comprises"
+      ],
+      "optionsHi": [
+        "comprises with",
+        "comprise of",
+        "is comprised from",
+        "comprises"
+      ],
+      "correctIndex": 3,
+      "trick": "Active voice mein 'comprise' ke baad 'OF' kabhi nahi lagta (consist + of = comprise)!",
+      "solutionSteps": [
+        "Remove redundant 'of' after active 'comprises'",
+        "'The book comprises ten chapters.'"
+      ],
+      "passageLines": [
+        "Improve the bracketed part:",
+        "The book [comprises of] ten chapters."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q061",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: It helps regulate body temperature and remove waste.\nQ: Water is essential for every living cell in our body.\nR: Therefore, doctors advise drinking enough water daily.\nS: Without it, dehydration can quickly impair vital organs.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: यह शरीर का तापमान नियंत्रित करने और अपशिष्ट हटाने में मदद करता है।\nQ: जल हमारे शरीर की प्रत्येक जीवित कोशिका के लिए आवश्यक है।\nR: इसलिए डॉक्टर प्रतिदिन पर्याप्त पानी पीने की सलाह देते हैं।\nS: इसके बिना निर्जलीकरण तेजी से महत्वपूर्ण अंगों को प्रभावित कर सकता है।",
+      "optionsEn": [
+        "QRPS",
+        "QPSR",
+        "PQRS",
+        "SQPR"
+      ],
+      "optionsHi": [
+        "QRPS",
+        "QPSR",
+        "PQRS",
+        "SQPR"
+      ],
+      "correctIndex": 1,
+      "trick": "Opening sentence Q (noun 'Water'); 'It' in P refers to Water; R ('Therefore') hamesha end mein!",
+      "solutionSteps": [
+        "Q introduces 'Water'",
+        "P explains benefits ('It')",
+        "S states risk",
+        "R concludes ('Therefore')"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: It helps regulate body temperature and remove waste.",
+        "Q: Water is essential for every living cell in our body.",
+        "R: Therefore, doctors advise drinking enough water daily.",
+        "S: Without it, dehydration can quickly impair vital organs."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q062",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Consequently, coastal cities face increasing flood risks.\nQ: Human activities release vast amounts of greenhouse gases.\nR: This trapped heat accelerates the melting of polar glaciers.\nS: These gases trap heat within the Earth's atmosphere.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: परिणामस्वरूप तटीय शहरों में बाढ़ का खतरा बढ़ रहा है।\nQ: मानवीय गतिविधियाँ भारी मात्रा में ग्रीनहाउस गैसें छोड़ती हैं।\nR: यह कैद गर्मी ध्रुवीय ग्लेशियरों के पिघलने की गति बढ़ाती है।\nS: ये गैसें पृथ्वी के वायुमंडल में गर्मी को रोक लेती हैं।",
+      "optionsEn": [
+        "QSPR",
+        "PQRS",
+        "QSRP",
+        "QRSP"
+      ],
+      "optionsHi": [
+        "QSPR",
+        "PQRS",
+        "QSRP",
+        "QRSP"
+      ],
+      "correctIndex": 2,
+      "trick": "Chain links: gases (Q) → These gases (S) → This trapped heat (R) → Consequently (P)!",
+      "solutionSteps": [
+        "Q introduces gases",
+        "S links 'These gases'",
+        "R links 'This trapped heat'",
+        "P concludes"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Consequently, coastal cities face increasing flood risks.",
+        "Q: Human activities release vast amounts of greenhouse gases.",
+        "R: This trapped heat accelerates the melting of polar glaciers.",
+        "S: These gases trap heat within the Earth's atmosphere."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q063",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Over time, consistent reading expands vocabulary naturally.\nQ: Reading books is one of the most rewarding daily habits.\nR: In addition, it sharpens concentration and critical thinking.\nS: Thus, spending even twenty minutes reading yields lasting gains.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: समय के साथ नियमित अध्ययन स्वाभाविक रूप से शब्दावली बढ़ाता है।\nQ: पुस्तकें पढ़ना सबसे लाभकारी दैनिक आदतों में से एक है।\nR: इसके अतिरिक्त यह एकाग्रता और तार्किक सोच को तेज करता है।\nS: इस प्रकार बीस मिनट भी पढ़ना स्थायी लाभ देता है।",
+      "optionsEn": [
+        "PQRS",
+        "QSPR",
+        "QRPS",
+        "QPRS"
+      ],
+      "optionsHi": [
+        "PQRS",
+        "QSPR",
+        "QRPS",
+        "QPRS"
+      ],
+      "correctIndex": 3,
+      "trick": "Q = topic; P = benefit 1; R ('In addition') = benefit 2; S ('Thus') = conclusion!",
+      "solutionSteps": [
+        "Q opens topic",
+        "P gives first benefit",
+        "R adds second ('In addition')",
+        "S concludes ('Thus')"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Over time, consistent reading expands vocabulary naturally.",
+        "Q: Reading books is one of the most rewarding daily habits.",
+        "R: In addition, it sharpens concentration and critical thinking.",
+        "S: Thus, spending even twenty minutes reading yields lasting gains."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q064",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Early humans used simple stone tools to hunt and gather.\nQ: Gradually, they discovered agriculture and settled near rivers.\nR: These permanent settlements gave rise to the first civilizations.\nS: Farming ensured a steady food supply for growing communities.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: प्रारंभिक मानव शिकार के लिए सरल पत्थर के औजारों का उपयोग करते थे।\nQ: धीरे-धीरे उन्होंने कृषि की खोज की और नदियों के पास बस गए।\nR: इन स्थायी बस्तियों ने प्रथम सभ्यताओं को जन्म दिया।\nS: खेती ने बढ़ते समुदायों के लिए स्थिर भोजन आपूर्ति सुनिश्चित की।",
+      "optionsEn": [
+        "PQSR",
+        "PQRS",
+        "QPRS",
+        "PSQR"
+      ],
+      "optionsHi": [
+        "PQSR",
+        "PQRS",
+        "QPRS",
+        "PSQR"
+      ],
+      "correctIndex": 0,
+      "trick": "Time order: Early humans (P) → Gradually agriculture (Q) → Farming benefit (S) → Settlements→Civilizations (R)!",
+      "solutionSteps": [
+        "P starts chronologically",
+        "Q introduces farming & settlements",
+        "S explains farming",
+        "R ends with civilizations"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Early humans used simple stone tools to hunt and gather.",
+        "Q: Gradually, they discovered agriculture and settled near rivers.",
+        "R: These permanent settlements gave rise to the first civilizations.",
+        "S: Farming ensured a steady food supply for growing communities."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q065",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: However, poor time management often leads to missed deadlines.\nQ: Effective planning is the cornerstone of exam success.\nR: Therefore, aspirants should follow a realistic daily timetable.\nS: It breaks a vast syllabus into manageable daily targets.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: हालाँकि खराब समय प्रबंधन अक्सर समयसीमा चूकने का कारण बनता है।\nQ: प्रभावी योजना परीक्षा में सफलता की आधारशिला है।\nR: इसलिए अभ्यर्थियों को व्यावहारिक दैनिक समय-सारणी का पालन करना चाहिए।\nS: यह विशाल पाठ्यक्रम को प्रबंधनीय दैनिक लक्ष्यों में बाँटती है।",
+      "optionsEn": [
+        "QSPR",
+        "QPRS",
+        "QRPS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "QSPR",
+        "QPRS",
+        "QRPS",
+        "PQRS"
+      ],
+      "correctIndex": 0,
+      "trick": "Q = topic; S ('It') explains planning; P ('However') = contrast; R ('Therefore') = advice!",
+      "solutionSteps": [
+        "Q introduces planning",
+        "S defines what 'It' does",
+        "P contrasts",
+        "R concludes with advice"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: However, poor time management often leads to missed deadlines.",
+        "Q: Effective planning is the cornerstone of exam success.",
+        "R: Therefore, aspirants should follow a realistic daily timetable.",
+        "S: It breaks a vast syllabus into manageable daily targets."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q066",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: These payments are instant, secure, and available round the clock.\nQ: Digital banking has transformed how Indians handle money.\nR: As a result, even small street vendors now accept QR codes.\nS: Unified Payments Interface (UPI) led this remarkable shift.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: ये भुगतान त्वरित, सुरक्षित और चौबीसों घंटे उपलब्ध होते हैं।\nQ: डिजिटल बैंकिंग ने भारतीयों के धन लेनदेन के तरीके को बदल दिया है।\nR: परिणामस्वरूप अब छोटे रेहड़ी-पटरी वाले भी QR कोड स्वीकार करते हैं।\nS: यूनिफाइड पेमेंट्स इंटरफेस (UPI) ने इस बदलाव का नेतृत्व किया।",
+      "optionsEn": [
+        "PQSR",
+        "QSPR",
+        "SQPR",
+        "QPRS"
+      ],
+      "optionsHi": [
+        "PQSR",
+        "QSPR",
+        "SQPR",
+        "QPRS"
+      ],
+      "correctIndex": 1,
+      "trick": "Q = big trend → S = UPI led it → P ('These payments') → R ('As a result') = vendors!",
+      "solutionSteps": [
+        "Q introduces digital banking",
+        "S names UPI",
+        "P describes UPI payments",
+        "R shows outcome"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: These payments are instant, secure, and available round the clock.",
+        "Q: Digital banking has transformed how Indians handle money.",
+        "R: As a result, even small street vendors now accept QR codes.",
+        "S: Unified Payments Interface (UPI) led this remarkable shift."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q067",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Sunlight strikes the solar panels installed on rooftops.\nQ: This direct current is then converted into alternating current.\nR: Solar power offers a clean and renewable source of energy.\nS: Photovoltaic cells turn that sunlight into direct electricity.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: सूर्य का प्रकाश छतों पर लगे सौर पैनलों पर पड़ता है।\nQ: इस दिष्ट धारा को फिर प्रत्यावर्ती धारा में बदला जाता है।\nR: सौर ऊर्जा एक स्वच्छ और नवीकरणीय ऊर्जा स्रोत प्रदान करती है।\nS: फोटोवोल्टाइक सेल उस प्रकाश को दिष्ट विद्युत में बदल देते हैं।",
+      "optionsEn": [
+        "RPSQ",
+        "RSQP",
+        "PQRS",
+        "PRSQ"
+      ],
+      "optionsHi": [
+        "RPSQ",
+        "RSQP",
+        "PQRS",
+        "PRSQ"
+      ],
+      "correctIndex": 0,
+      "trick": "R = intro; P = sunlight hits panel; S ('that sunlight'→DC); Q ('This DC'→AC)!",
+      "solutionSteps": [
+        "R introduces solar power",
+        "P starts process",
+        "S turns light to DC",
+        "Q converts DC to AC"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Sunlight strikes the solar panels installed on rooftops.",
+        "Q: This direct current is then converted into alternating current.",
+        "R: Solar power offers a clean and renewable source of energy.",
+        "S: Photovoltaic cells turn that sunlight into direct electricity."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q068",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: This weakens the soil and increases surface runoff.\nQ: Deforestation remains a serious threat to biodiversity.\nR: Clearing trees also destroys habitats of countless species.\nS: Without tree roots, rainwater washes away fertile topsoil.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: इससे मिट्टी कमजोर होती है और सतही अपवाह बढ़ता है।\nQ: वनों की कटाई जैव विविधता के लिए एक गंभीर खतरा बनी हुई है।\nR: पेड़ों को काटने से अनगिनत प्रजातियों के आवास भी नष्ट होते हैं।\nS: पेड़ों की जड़ों के बिना वर्षा जल उपजाऊ मिट्टी को बहा ले जाता है।",
+      "optionsEn": [
+        "QRPS",
+        "QSRP",
+        "QPRS",
+        "SQPR"
+      ],
+      "optionsHi": [
+        "QRPS",
+        "QSRP",
+        "QPRS",
+        "SQPR"
+      ],
+      "correctIndex": 1,
+      "trick": "Q = topic; S = roots gone, topsoil washed; P ('This') = weakens soil; R ('also') = habitats!",
+      "solutionSteps": [
+        "Q introduces deforestation",
+        "S explains erosion",
+        "P summarizes 'This' effect",
+        "R adds habitat loss"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: This weakens the soil and increases surface runoff.",
+        "Q: Deforestation remains a serious threat to biodiversity.",
+        "R: Clearing trees also destroys habitats of countless species.",
+        "S: Without tree roots, rainwater washes away fertile topsoil."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q069",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Finally, he published his findings to wide global acclaim.\nQ: For years, the scientist conducted experiments in his lab.\nR: Despite repeated failures, he refused to abandon his hypothesis.\nS: One quiet evening, a breakthrough result appeared on his screen.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: अंततः उन्होंने विश्व स्तर की प्रशंसा के साथ अपने निष्कर्ष प्रकाशित किए।\nQ: वर्षों तक वैज्ञानिक ने अपनी प्रयोगशाला में प्रयोग किए।\nR: बार-बार असफलताओं के बावजूद उन्होंने अपनी परिकल्पना नहीं छोड़ी।\nS: एक शांत शाम को उनकी स्क्रीन पर एक बड़ी सफलता दिखाई दी।",
+      "optionsEn": [
+        "PQRS",
+        "RQSP",
+        "QPRS",
+        "QRSP"
+      ],
+      "optionsHi": [
+        "PQRS",
+        "RQSP",
+        "QPRS",
+        "QRSP"
+      ],
+      "correctIndex": 3,
+      "trick": "Story flow: Years of work (Q) → Failures (R) → Breakthrough (S) → Finally published (P)!",
+      "solutionSteps": [
+        "Q sets scene",
+        "R adds conflict",
+        "S gives climax",
+        "P resolves ('Finally')"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Finally, he published his findings to wide global acclaim.",
+        "Q: For years, the scientist conducted experiments in his lab.",
+        "R: Despite repeated failures, he refused to abandon his hypothesis.",
+        "S: One quiet evening, a breakthrough result appeared on his screen."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q070",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: They act as natural sponges during heavy monsoon rains.\nQ: Wetlands are among the most productive ecosystems on Earth.\nR: Protecting them is therefore vital for urban flood control.\nS: Moreover, they filter pollutants and support migratory birds.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: वे भारी मानसूनी बारिश के दौरान प्राकृतिक स्पंज की तरह काम करते हैं।\nQ: आर्द्रभूमि (Wetlands) पृथ्वी के सबसे उत्पादक पारिस्थितिक तंत्रों में से हैं।\nR: इसलिए शहरी बाढ़ नियंत्रण के लिए उनकी सुरक्षा आवश्यक है।\nS: इसके अलावा वे प्रदूषकों को छानते हैं और प्रवासी पक्षियों को आश्रय देते हैं।",
+      "optionsEn": [
+        "QPSR",
+        "QSPR",
+        "QRPS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "QPSR",
+        "QSPR",
+        "QRPS",
+        "PQRS"
+      ],
+      "correctIndex": 0,
+      "trick": "Q introduces Wetlands → P ('They') flood sponge → S ('Moreover') → R ('therefore')!",
+      "solutionSteps": [
+        "Q introduces subject",
+        "P gives primary role",
+        "S adds secondary ('Moreover')",
+        "R concludes ('therefore')"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: They act as natural sponges during heavy monsoon rains.",
+        "Q: Wetlands are among the most productive ecosystems on Earth.",
+        "R: Protecting them is therefore vital for urban flood control.",
+        "S: Moreover, they filter pollutants and support migratory birds."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q071",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Such misinformation spreads rapidly through unverified shares.\nQ: Social media connects billions of people across the globe.\nR: Users must therefore verify facts before forwarding messages.\nS: Yet this connectivity also amplifies rumors and fake news.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: ऐसी गलत सूचना अप्रमाणित शेयर के माध्यम से तेजी से फैलती है।\nQ: सोशल मीडिया दुनिया भर के अरबों लोगों को जोड़ता है।\nR: इसलिए उपयोगकर्ताओं को संदेश आगे भेजने से पहले तथ्यों की जांच करनी चाहिए।\nS: फिर भी यह जुड़ाव अफवाहों और फर्जी खबरों को भी बढ़ावा देता है।",
+      "optionsEn": [
+        "QSPR",
+        "QPRS",
+        "QRSP",
+        "PQSR"
+      ],
+      "optionsHi": [
+        "QSPR",
+        "QPRS",
+        "QRSP",
+        "PQSR"
+      ],
+      "correctIndex": 0,
+      "trick": "Q = positive → S ('Yet') = negative → P ('Such misinformation') → R ('therefore')!",
+      "solutionSteps": [
+        "Q opens positive",
+        "S contrasts ('Yet')",
+        "P links 'Such misinformation'",
+        "R concludes"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Such misinformation spreads rapidly through unverified shares.",
+        "Q: Social media connects billions of people across the globe.",
+        "R: Users must therefore verify facts before forwarding messages.",
+        "S: Yet this connectivity also amplifies rumors and fake news."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q072",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Regular sleep repairs tissues and consolidates daily memories.\nQ: Many adults overlook sleep in pursuit of busy schedules.\nR: Consequently, chronic sleep debt lowers focus and immunity.\nS: Prioritizing seven hours nightly restores both mind and body.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: नियमित नींद ऊतकों की मरम्मत करती है और यादों को मजबूत बनाती है।\nQ: कई वयस्क व्यस्त दिनचर्या में नींद को नजरअंदाज कर देते हैं।\nR: परिणामस्वरूप पुरानी नींद की कमी एकाग्रता और रोग प्रतिरोधक क्षमता घटाती है।\nS: हर रात सात घंटे की नींद मन और शरीर दोनों को तरोताजा करती है।",
+      "optionsEn": [
+        "QRPS",
+        "QSPR",
+        "QPRS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "QRPS",
+        "QSPR",
+        "QPRS",
+        "PQRS"
+      ],
+      "correctIndex": 2,
+      "trick": "Q (problem) → P (why sleep matters) → R (consequence of skipping) → S (solution)!",
+      "solutionSteps": [
+        "Q notes neglect",
+        "P explains function",
+        "R ('Consequently') shows harm",
+        "S advises"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Regular sleep repairs tissues and consolidates daily memories.",
+        "Q: Many adults overlook sleep in pursuit of busy schedules.",
+        "R: Consequently, chronic sleep debt lowers focus and immunity.",
+        "S: Prioritizing seven hours nightly restores both mind and body."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q073",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: These microplastics enter rivers and eventually reach oceans.\nQ: Single-use plastics persist in nature for hundreds of years.\nR: Choosing reusable alternatives helps curb this growing crisis.\nS: Slowly, sunlight breaks them down into tiny microplastics.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: ये माइक्रोप्लास्टिक नदियों में प्रवेश कर अंततः महासागरों तक पहुँच जाते हैं।\nQ: सिंगल-यूज प्लास्टिक प्रकृति में सैकड़ों वर्षों तक बना रहता है।\nR: पुनः उपयोग योग्य विकल्प चुनने से इस बढ़ते संकट को रोकने में मदद मिलती है।\nS: धीरे-धीरे सूर्य का प्रकाश उन्हें सूक्ष्म माइक्रोप्लास्टिक में तोड़ देता है।",
+      "optionsEn": [
+        "QSPR",
+        "QPRS",
+        "QRSP",
+        "PQSR"
+      ],
+      "optionsHi": [
+        "QSPR",
+        "QPRS",
+        "QRSP",
+        "PQSR"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain: plastics (Q) → microplastics (S) → These microplastics (P) → solution (R)!",
+      "solutionSteps": [
+        "Q introduces plastics",
+        "S introduces microplastics",
+        "P tracks 'These microplastics'",
+        "R offers solution"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: These microplastics enter rivers and eventually reach oceans.",
+        "Q: Single-use plastics persist in nature for hundreds of years.",
+        "R: Choosing reusable alternatives helps curb this growing crisis.",
+        "S: Slowly, sunlight breaks them down into tiny microplastics."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q074",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: As demand grows, battery costs continue to fall sharply.\nQ: Electric vehicles produce zero tailpipe emissions during operation.\nR: This price drop is making clean mobility widely affordable.\nS: Governments are also expanding public charging infrastructure.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: जैसे-जैसे मांग बढ़ रही है, बैटरी की कीमतें तेजी से घट रही हैं।\nQ: इलेक्ट्रिक वाहन संचालन के दौरान शून्य प्रदूषण उत्सर्जित करते हैं।\nR: कीमत में यह गिरावट स्वच्छ गतिशीलता को सभी के लिए सुलभ बना रही है।\nS: सरकारें सार्वजनिक चार्जिंग ढांचे का भी विस्तार कर रही हैं।",
+      "optionsEn": [
+        "PQRS",
+        "QRPS",
+        "QSPR",
+        "QPRS"
+      ],
+      "optionsHi": [
+        "PQRS",
+        "QRPS",
+        "QSPR",
+        "QPRS"
+      ],
+      "correctIndex": 3,
+      "trick": "Q (EV benefit) → P (battery cost fall) → R ('This price drop') → S ('also' charging)!",
+      "solutionSteps": [
+        "Q introduces EVs",
+        "P notes falling costs",
+        "R links 'This price drop'",
+        "S adds policy support"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: As demand grows, battery costs continue to fall sharply.",
+        "Q: Electric vehicles produce zero tailpipe emissions during operation.",
+        "R: This price drop is making clean mobility widely affordable.",
+        "S: Governments are also expanding public charging infrastructure."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q075",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: It trains the mind to stay calm under sudden pressure.\nQ: Regular physical exercise strengthens the heart and lungs.\nR: Beyond physical fitness, sport also builds mental resilience.\nS: Overall, an active lifestyle boosts both health and happiness.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: यह अचानक दबाव में मन को शांत रहना सिखाता है।\nQ: नियमित शारीरिक व्यायाम हृदय और फेफड़ों को मजबूत करता है।\nR: शारीरिक फिटनेस से परे खेल मानसिक मजबूती भी विकसित करते हैं।\nS: कुल मिलाकर एक सक्रिय जीवनशैली स्वास्थ्य और खुशी दोनों बढ़ाती है।",
+      "optionsEn": [
+        "QRPS",
+        "QPRS",
+        "PQRS",
+        "QSPR"
+      ],
+      "optionsHi": [
+        "QRPS",
+        "QPRS",
+        "PQRS",
+        "QSPR"
+      ],
+      "correctIndex": 0,
+      "trick": "Q (physical) → R ('Beyond physical'→mental) → P ('It' explains mental) → S ('Overall')!",
+      "solutionSteps": [
+        "Q physical benefit",
+        "R shifts to mental",
+        "P elaborates mental",
+        "S concludes ('Overall')"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: It trains the mind to stay calm under sudden pressure.",
+        "Q: Regular physical exercise strengthens the heart and lungs.",
+        "R: Beyond physical fitness, sport also builds mental resilience.",
+        "S: Overall, an active lifestyle boosts both health and happiness."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q076",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Early detection dramatically improves treatment outcomes.\nQ: Routine health checkups are vital for preventive care.\nR: Many silent conditions show no symptoms in early stages.\nS: Therefore, scheduling annual screenings is a wise habit.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: प्रारंभिक पहचान उपचार के परिणामों को नाटकीय रूप से बेहतर बनाती है।\nQ: निवारक देखभाल के लिए नियमित स्वास्थ्य जांच अत्यंत आवश्यक है।\nR: कई गंभीर बीमारियाँ शुरुआती चरण में कोई लक्षण नहीं दिखातीं।\nS: इसलिए वार्षिक जांच कराना एक समझदारी भरी आदत है।",
+      "optionsEn": [
+        "QRPS",
+        "RQPS",
+        "PQRS",
+        "QPRS"
+      ],
+      "optionsHi": [
+        "QRPS",
+        "RQPS",
+        "PQRS",
+        "QPRS"
+      ],
+      "correctIndex": 0,
+      "trick": "Q (checkups) → R (why: silent conditions) → P (early detection helps) → S ('Therefore')!",
+      "solutionSteps": [
+        "Q opens topic",
+        "R explains need",
+        "P states benefit",
+        "S concludes ('Therefore')"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Early detection dramatically improves treatment outcomes.",
+        "Q: Routine health checkups are vital for preventive care.",
+        "R: Many silent conditions show no symptoms in early stages.",
+        "S: Therefore, scheduling annual screenings is a wise habit."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q077",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Then, pour the brewed tea through a fine strainer.\nQ: Making masala chai begins with simmering crushed spices.\nR: Next, add tea leaves, milk, and sugar to the pot.\nS: Finally, serve it piping hot in clay cups for aroma.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: फिर उबली हुई चाय को एक बारीक छलनी से छान लें।\nQ: मसाला चाय बनाने की शुरुआत कुटे हुए मसाले उबालने से होती है।\nR: इसके बाद बर्तन में चाय की पत्ती, दूध और चीनी डालें।\nS: अंत में सुगंध के लिए इसे मिट्टी के कुल्हड़ में गरमा-गरम परोसें।",
+      "optionsEn": [
+        "QRPS",
+        "QPRS",
+        "RQPS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "QRPS",
+        "QPRS",
+        "RQPS",
+        "PQRS"
+      ],
+      "correctIndex": 0,
+      "trick": "Recipe order keywords: 'begins' (Q) → 'Next' (R) → 'Then' (P) → 'Finally' (S)!",
+      "solutionSteps": [
+        "Q 'begins'",
+        "R 'Next'",
+        "P 'Then'",
+        "S 'Finally'"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Then, pour the brewed tea through a fine strainer.",
+        "Q: Making masala chai begins with simmering crushed spices.",
+        "R: Next, add tea leaves, milk, and sugar to the pot.",
+        "S: Finally, serve it piping hot in clay cups for aroma."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q078",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Without pollinators, global fruit and vegetable yields would plunge.\nQ: Honeybees play an indispensable role in modern agriculture.\nR: As they gather nectar, they transfer pollen between blossoms.\nS: Sadly, pesticide overuse has sharply reduced bee populations.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: परागणकों के बिना वैश्विक फल और सब्जी उत्पादन गिर जाएगा।\nQ: आधुनिक कृषि में मधुमक्खियाँ अनिवार्य भूमिका निभाती हैं।\nR: रस इकट्ठा करते समय वे फूलों के बीच पराग का स्थानांतरण करती हैं।\nS: दुखद है कि कीटनाशकों के अत्यधिक उपयोग ने मधुमक्खियों की संख्या घटा दी है।",
+      "optionsEn": [
+        "QPRS",
+        "QSPR",
+        "QRPS",
+        "PQRS"
+      ],
+      "optionsHi": [
+        "QPRS",
+        "QSPR",
+        "QRPS",
+        "PQRS"
+      ],
+      "correctIndex": 2,
+      "trick": "Q (bees) → R (how they pollinate) → P (impact without pollinators) → S (threat)!",
+      "solutionSteps": [
+        "Q introduces honeybees",
+        "R explains pollination",
+        "P notes importance",
+        "S states current threat"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Without pollinators, global fruit and vegetable yields would plunge.",
+        "Q: Honeybees play an indispensable role in modern agriculture.",
+        "R: As they gather nectar, they transfer pollen between blossoms.",
+        "S: Sadly, pesticide overuse has sharply reduced bee populations."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q079",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: Soon, the saplings grow into dense patches of green shade.\nQ: Urban tree-planting drives help cool overheated city streets.\nR: Citizens and civic bodies must maintain them through summer.\nS: They also absorb dust and improve local air quality.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: जल्द ही पौधे घनी हरी छाया में बदल जाते हैं।\nQ: शहरी वृक्षारोपण अभियान गर्म शहर की सड़कों को ठंडा करने में मदद करते हैं।\nR: नागरिकों और निकायों को गर्मियों में उनकी देखभाल करनी चाहिए।\nS: वे धूल भी सोखते हैं और स्थानीय वायु गुणवत्ता सुधारते हैं।",
+      "optionsEn": [
+        "QRPS",
+        "QPRS",
+        "QPSR",
+        "SQPR"
+      ],
+      "optionsHi": [
+        "QRPS",
+        "QPRS",
+        "QPSR",
+        "SQPR"
+      ],
+      "correctIndex": 2,
+      "trick": "Q (planting) → P (saplings grow) → S ('They also' air quality) → R (maintenance)!",
+      "solutionSteps": [
+        "Q introduces drives",
+        "P shows growth",
+        "S adds benefits",
+        "R ends with responsibility"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: Soon, the saplings grow into dense patches of green shade.",
+        "Q: Urban tree-planting drives help cool overheated city streets.",
+        "R: Citizens and civic bodies must maintain them through summer.",
+        "S: They also absorb dust and improve local air quality."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q080",
+      "ruleId": 0,
+      "topic": "Para-Jumble",
+      "questionEn": "Arrange P, Q, R, S to form a coherent paragraph:\nP: First, identify the root cause instead of blaming others.\nQ: Resolving a workplace conflict requires calm communication.\nR: Second, listen patiently to the other person's perspective.\nS: Together, these steps lead to a fair and lasting solution.",
+      "questionHi": "सार्थक अनुच्छेद बनाने के लिए P, Q, R, S को सही क्रम में व्यवस्थित करें:\nP: सबसे पहले दूसरों को दोष देने के बजाय मूल कारण की पहचान करें।\nQ: कार्यस्थल के विवाद को सुलझाने के लिए शांत संवाद आवश्यक है।\nR: दूसरा, सामने वाले व्यक्ति के दृष्टिकोण को धैर्यपूर्वक सुनें।\nS: साथ मिलकर ये कदम एक निष्पक्ष और स्थायी समाधान की ओर ले जाते हैं।",
+      "optionsEn": [
+        "PQRS",
+        "QPRS",
+        "QPSR",
+        "QRPS"
+      ],
+      "optionsHi": [
+        "PQRS",
+        "QPRS",
+        "QPSR",
+        "QRPS"
+      ],
+      "correctIndex": 1,
+      "trick": "Markers: Topic (Q) → 'First' (P) → 'Second' (R) → 'Together, these steps' (S)!",
+      "solutionSteps": [
+        "Q introduces topic",
+        "P 'First'",
+        "R 'Second'",
+        "S concludes"
+      ],
+      "passageLines": [
+        "Arrange P, Q, R, S to form a coherent paragraph:",
+        "P: First, identify the root cause instead of blaming others.",
+        "Q: Resolving a workplace conflict requires calm communication.",
+        "R: Second, listen patiently to the other person's perspective.",
+        "S: Together, these steps lead to a fair and lasting solution."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q081",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nThe scientist's discovery was so ______ that it changed the entire field of medicine.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nThe scientist's discovery was so ______ that it changed the entire field of medicine.",
+      "optionsEn": [
+        "groundbreaking",
+        "trivial",
+        "obscure",
+        "obsolete"
+      ],
+      "optionsHi": [
+        "groundbreaking",
+        "trivial",
+        "obscure",
+        "obsolete"
+      ],
+      "correctIndex": 0,
+      "trick": "Poora field badal de → positive/innovative word chahiye = groundbreaking!",
+      "solutionSteps": [
+        "Context demands major positive impact",
+        "trivial/obscure/obsolete are negative",
+        "'groundbreaking' fits"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "The scientist's discovery was so ______ that it changed the entire field of medicine."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q082",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nDespite facing severe setbacks, she remained ______ in her pursuit of the goal.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nDespite facing severe setbacks, she remained ______ in her pursuit of the goal.",
+      "optionsEn": [
+        "fickle",
+        "hesitant",
+        "resolute",
+        "indifferent"
+      ],
+      "optionsHi": [
+        "fickle",
+        "hesitant",
+        "resolute",
+        "indifferent"
+      ],
+      "correctIndex": 2,
+      "trick": "'Despite setbacks' = contrast! Positive dridh-sankalp word = resolute!",
+      "solutionSteps": [
+        "Contrast with 'setbacks' requires determined tone",
+        "'resolute' means firmly determined"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "Despite facing severe setbacks, she remained ______ in her pursuit of the goal."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q083",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nThe manager decided to ______ the meeting until next Monday due to heavy rain.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nThe manager decided to ______ the meeting until next Monday due to heavy rain.",
+      "optionsEn": [
+        "cancel permanently",
+        "advance",
+        "postpone",
+        "abolish"
+      ],
+      "optionsHi": [
+        "cancel permanently",
+        "advance",
+        "postpone",
+        "abolish"
+      ],
+      "correctIndex": 2,
+      "trick": "'until next Monday' = aage badha diya (sthaagit) = postpone/defer!",
+      "solutionSteps": [
+        "Delaying to a later date means 'postpone'",
+        "'advance' means earlier"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "The manager decided to ______ the meeting until next Monday due to heavy rain."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q084",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nA balanced diet ______ with regular exercise ensures long-term vitality.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nA balanced diet ______ with regular exercise ensures long-term vitality.",
+      "optionsEn": [
+        "excluded",
+        "severed",
+        "coupled",
+        "isolated"
+      ],
+      "optionsHi": [
+        "excluded",
+        "severed",
+        "coupled",
+        "isolated"
+      ],
+      "correctIndex": 2,
+      "trick": "'coupled with' = ke saath mila kar! Classic SSC collocation!",
+      "solutionSteps": [
+        "Fixed collocation: 'coupled with' means combined with",
+        "Others mean separated"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "A balanced diet ______ with regular exercise ensures long-term vitality."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q085",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nThe auditor detected several ______ discrepancies in the annual financial ledger.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nThe auditor detected several ______ discrepancies in the annual financial ledger.",
+      "optionsEn": [
+        "trivial",
+        "harmonious",
+        "pleasing",
+        "glaring"
+      ],
+      "optionsHi": [
+        "trivial",
+        "harmonious",
+        "pleasing",
+        "glaring"
+      ],
+      "correctIndex": 3,
+      "trick": "'discrepancies' (galtiyan) ke saath common adjective = 'glaring' (saaf dikhne wali)!",
+      "solutionSteps": [
+        "Identify negative noun 'discrepancies'",
+        "Pair with standard collocation 'glaring' (obvious errors)"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "The auditor detected several ______ discrepancies in the annual financial ledger."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q086",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nHonest leaders always ______ accountability for their team's mistakes.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nHonest leaders always ______ accountability for their team's mistakes.",
+      "optionsEn": [
+        "neglect",
+        "accept",
+        "shirks",
+        "evade"
+      ],
+      "optionsHi": [
+        "neglect",
+        "accept",
+        "shirks",
+        "evade"
+      ],
+      "correctIndex": 1,
+      "trick": "'Honest leaders' → zimmedari lenge (accept), bhaagenge (evade/shirk) nahi!",
+      "solutionSteps": [
+        "Positive subject 'Honest leaders'",
+        "Choose 'accept accountability' (not evade/shirk)"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "Honest leaders always ______ accountability for their team's mistakes."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q087",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nExcessive screen time can ______ a child's ability to concentrate in class.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nExcessive screen time can ______ a child's ability to concentrate in class.",
+      "optionsEn": [
+        "bolster",
+        "impair",
+        "fortify",
+        "enhance"
+      ],
+      "optionsHi": [
+        "bolster",
+        "impair",
+        "fortify",
+        "enhance"
+      ],
+      "correctIndex": 1,
+      "trick": "Excessive screen time negative hai → ability ko kharab karega = impair!",
+      "solutionSteps": [
+        "Identify negative cause 'excessive screen time'",
+        "Choose negative verb 'impair' (weaken)"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "Excessive screen time can ______ a child's ability to concentrate in class."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q088",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nThe new policy aims to ______ bureaucratic hurdles for small startups.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nThe new policy aims to ______ bureaucratic hurdles for small startups.",
+      "optionsEn": [
+        "eliminate",
+        "compound",
+        "erect",
+        "intensify"
+      ],
+      "optionsHi": [
+        "eliminate",
+        "compound",
+        "erect",
+        "intensify"
+      ],
+      "correctIndex": 0,
+      "trick": "Policy startups ki help karegi → hurdles ko khatam karegi = eliminate!",
+      "solutionSteps": [
+        "'hurdles' are obstacles to remove",
+        "'eliminate' fits policy goal"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "The new policy aims to ______ bureaucratic hurdles for small startups."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q089",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nHer ______ explanation made a complex physics theorem easy for beginners to grasp.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nHer ______ explanation made a complex physics theorem easy for beginners to grasp.",
+      "optionsEn": [
+        "lucid",
+        "vague",
+        "ambiguous",
+        "convoluted"
+      ],
+      "optionsHi": [
+        "lucid",
+        "vague",
+        "ambiguous",
+        "convoluted"
+      ],
+      "correctIndex": 0,
+      "trick": "Complex topic easy bana diya → clear/simple explanation = LUCID!",
+      "solutionSteps": [
+        "'easy to grasp' means clear",
+        "'lucid' = clearly expressed"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "Her ______ explanation made a complex physics theorem easy for beginners to grasp."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q090",
+      "ruleId": 0,
+      "topic": "Cloze Test",
+      "questionEn": "Choose the best word to fill the blank:\nThe drought had a ______ impact on agricultural output across the region.",
+      "questionHi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनें:\nThe drought had a ______ impact on agricultural output across the region.",
+      "optionsEn": [
+        "devastating",
+        "beneficial",
+        "negligible",
+        "salutary"
+      ],
+      "optionsHi": [
+        "devastating",
+        "beneficial",
+        "negligible",
+        "salutary"
+      ],
+      "correctIndex": 0,
+      "trick": "Drought (sookha) = tabahi wala asar = devastating!",
+      "solutionSteps": [
+        "Drought harms crops severely",
+        "'devastating' captures severe negative impact"
+      ],
+      "passageLines": [
+        "Choose the best word to fill the blank:",
+        "The drought had a ______ impact on agricultural output across the region."
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q091",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Urban green spaces reduce city temperatures, absorb carbon dioxide, and offer residents calm areas for exercise.\nQuestion: Which benefit of urban green spaces is NOT mentioned in the passage?",
+      "questionHi": "गद्यांश: शहरी हरित क्षेत्र शहर का तापमान कम करते हैं, कार्बन डाइऑक्साइड सोखते हैं, और निवासियों को व्यायाम के लिए शांत स्थान देते हैं।\nप्रश्न: गद्यांश में शहरी हरित क्षेत्रों का कौन-सा लाभ उल्लिखित नहीं है?",
+      "optionsEn": [
+        "Increasing real estate tax revenue",
+        "Reducing city temperatures",
+        "Absorbing carbon dioxide",
+        "Providing areas for exercise"
+      ],
+      "optionsHi": [
+        "Increasing real estate tax revenue",
+        "Reducing city temperatures",
+        "Absorbing carbon dioxide",
+        "Providing areas for exercise"
+      ],
+      "correctIndex": 0,
+      "trick": "Bas 3 cheezein likhi hain: temp kam, CO2 absorb, exercise space — tax revenue nahi hai!",
+      "solutionSteps": [
+        "Check each option against passage",
+        "Temp, CO2, exercise all present",
+        "Tax revenue absent"
+      ],
+      "passageLines": [
+        "Passage: Urban green spaces reduce city temperatures, absorb carbon dioxide, and offer residents calm areas for exercise.",
+        "Question: Which benefit of urban green spaces is NOT mentioned in the passage?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q092",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Although automation replaces certain repetitive tasks, it simultaneously creates demand for skilled technicians and software analysts.\nQuestion: What is the author's tone regarding automation?",
+      "questionHi": "गद्यांश: यद्यपि स्वचालन कुछ दोहराए जाने वाले कार्यों को प्रतिस्थापित करता है, यह साथ ही कुशल तकनीशियनों और सॉफ्टवेयर विश्लेषकों की मांग भी पैदा करता है।\nप्रश्न: स्वचालन के प्रति लेखक का स्वर (tone) कैसा है?",
+      "optionsEn": [
+        "Purely nostalgic",
+        "Balanced and analytical",
+        "Bitter and hostile",
+        "Sarcastic and mocking"
+      ],
+      "optionsHi": [
+        "Purely nostalgic",
+        "Balanced and analytical",
+        "Bitter and hostile",
+        "Sarcastic and mocking"
+      ],
+      "correctIndex": 1,
+      "trick": "'Although' + dono sides (replaces + creates) = Balanced & analytical!",
+      "solutionSteps": [
+        "Presents both drawback and benefit neutrally",
+        "Tone is balanced and analytical"
+      ],
+      "passageLines": [
+        "Passage: Although automation replaces certain repetitive tasks, it simultaneously creates demand for skilled technicians and software analysts.",
+        "Question: What is the author's tone regarding automation?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q093",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Reading print books before bed avoids blue light exposure, helping the brain release melatonin naturally for deeper sleep.\nQuestion: According to the passage, why should one read print books before bed?",
+      "questionHi": "गद्यांश: सोने से पहले मुद्रित पुस्तकें पढ़ने से नीली रोशनी के संपर्क से बचाव होता है, जिससे मस्तिष्क गहरी नींद के लिए स्वाभाविक रूप से मेलाटोनिन छोड़ता है।\nप्रश्न: गद्यांश के अनुसार सोने से पहले मुद्रित पुस्तकें क्यों पढ़नी चाहिए?",
+      "optionsEn": [
+        "They avoid blue light and support natural melatonin release",
+        "They are cheaper than e-books",
+        "They improve typing speed",
+        "They eliminate the need for sleep"
+      ],
+      "optionsHi": [
+        "They avoid blue light and support natural melatonin release",
+        "They are cheaper than e-books",
+        "They improve typing speed",
+        "They eliminate the need for sleep"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct passage line uthao: no blue light → melatonin → deeper sleep!",
+      "solutionSteps": [
+        "Print books avoid blue light",
+        "Brain releases melatonin naturally for deeper sleep"
+      ],
+      "passageLines": [
+        "Passage: Reading print books before bed avoids blue light exposure, helping the brain release melatonin naturally for deeper sleep.",
+        "Question: According to the passage, why should one read print books before bed?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q094",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Millets require far less water than rice or wheat and can thrive even in arid soils with minimal chemical fertilizers.\nQuestion: What can be inferred about millets?",
+      "questionHi": "गद्यांश: मोटे अनाज (बाजरा/ज्वार) को चावल या गेहूं की तुलना में बहुत कम पानी की आवश्यकता होती है और वे कम रासायनिक उर्वरकों के साथ शुष्क मिट्टी में भी पनप सकते हैं।\nप्रश्न: मोटे अनाज के बारे में क्या निष्कर्ष निकाला जा सकता है?",
+      "optionsEn": [
+        "They need more water than rice",
+        "They can only grow in flooded fields",
+        "They require heavy chemical pesticides",
+        "They are well suited for drought-prone, sustainable farming"
+      ],
+      "optionsHi": [
+        "They need more water than rice",
+        "They can only grow in flooded fields",
+        "They require heavy chemical pesticides",
+        "They are well suited for drought-prone, sustainable farming"
+      ],
+      "correctIndex": 3,
+      "trick": "Less water + arid soil + low fertilizer = drought-prone & sustainable!",
+      "solutionSteps": [
+        "Combine low water + arid soil tolerance",
+        "Suited for sustainable dryland farming"
+      ],
+      "passageLines": [
+        "Passage: Millets require far less water than rice or wheat and can thrive even in arid soils with minimal chemical fertilizers.",
+        "Question: What can be inferred about millets?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q095",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Regular handwashing with soap disrupts the lipid membrane of many viruses, making it one of the simplest yet most effective public health measures.\nQuestion: What does the passage imply about soap?",
+      "questionHi": "गद्यांश: साबुन से नियमित हाथ धोने से कई वायरसों की लिपिड झिल्ली टूट जाती है, जिससे यह सबसे सरल लेकिन प्रभावी सार्वजनिक स्वास्थ्य उपायों में से एक बन जाता है।\nप्रश्न: गद्यांश साबुन के बारे में क्या संकेत देता है?",
+      "optionsEn": [
+        "It only removes visible dirt",
+        "It physically breaks down the outer lipid layer of many viruses",
+        "It is ineffective against viruses",
+        "It replaces the need for all vaccines"
+      ],
+      "optionsHi": [
+        "It only removes visible dirt",
+        "It physically breaks down the outer lipid layer of many viruses",
+        "It is ineffective against viruses",
+        "It replaces the need for all vaccines"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct fact: soap disrupts the lipid membrane of many viruses!",
+      "solutionSteps": [
+        "Passage explicitly states soap 'disrupts the lipid membrane'",
+        "Option matches directly"
+      ],
+      "passageLines": [
+        "Passage: Regular handwashing with soap disrupts the lipid membrane of many viruses, making it one of the simplest yet most effective public health measures.",
+        "Question: What does the passage imply about soap?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q096",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Financial literacy empowers young adults to avoid predatory debt traps and build emergency savings early in their careers.\nQuestion: What is the primary purpose of financial literacy mentioned in the passage?",
+      "questionHi": "गद्यांश: वित्तीय साक्षरता युवाओं को शोषणकारी ऋण जाल से बचने और अपने करियर की शुरुआत में ही आपातकालीन बचत बनाने में सक्षम बनाती है।\nप्रश्न: गद्यांश में उल्लिखित वित्तीय साक्षरता का मुख्य उद्देश्य क्या है?",
+      "optionsEn": [
+        "To help young adults avoid debt traps and build savings",
+        "To guarantee instant stock market profits",
+        "To eliminate all taxes",
+        "To discourage bank accounts"
+      ],
+      "optionsHi": [
+        "To help young adults avoid debt traps and build savings",
+        "To guarantee instant stock market profits",
+        "To eliminate all taxes",
+        "To discourage bank accounts"
+      ],
+      "correctIndex": 0,
+      "trick": "Two explicit aims: avoid debt traps + build emergency savings!",
+      "solutionSteps": [
+        "Identify stated benefits in passage",
+        "Avoid debt traps and build emergency savings"
+      ],
+      "passageLines": [
+        "Passage: Financial literacy empowers young adults to avoid predatory debt traps and build emergency savings early in their careers.",
+        "Question: What is the primary purpose of financial literacy mentioned in the passage?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q097",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Coral bleaching occurs when warm ocean waters cause corals to expel the symbiotic algae living in their tissues, turning them white.\nQuestion: What directly triggers the loss of algae in corals?",
+      "questionHi": "गद्यांश: प्रवाल विरंजन तब होता है जब गर्म समुद्री जल के कारण प्रवाल अपने ऊतकों में रहने वाले सहजीवी शैवाल को बाहर निकाल देते हैं और सफेद हो जाते हैं।\nप्रश्न: प्रवालों में शैवाल के नष्ट होने का सीधा कारण क्या है?",
+      "optionsEn": [
+        "Heavy snowfall",
+        "Excessive moonlight",
+        "Lack of ocean salt",
+        "Elevated ocean water temperatures"
+      ],
+      "optionsHi": [
+        "Heavy snowfall",
+        "Excessive moonlight",
+        "Lack of ocean salt",
+        "Elevated ocean water temperatures"
+      ],
+      "correctIndex": 3,
+      "trick": "'when warm ocean waters cause corals to expel...' = high water temp!",
+      "solutionSteps": [
+        "Locate trigger phrase 'when warm ocean waters cause'",
+        "Corresponds to elevated ocean temperatures"
+      ],
+      "passageLines": [
+        "Passage: Coral bleaching occurs when warm ocean waters cause corals to expel the symbiotic algae living in their tissues, turning them white.",
+        "Question: What directly triggers the loss of algae in corals?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q098",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Despite remarkable progress in renewable energy capacity, storage technology remains a bottleneck because wind and solar output fluctuates.\nQuestion: What is the main challenge highlighted by the author?",
+      "questionHi": "गद्यांश: नवीकरणीय ऊर्जा क्षमता में उल्लेखनीय प्रगति के बावजूद भंडारण तकनीक एक बाधा बनी हुई है क्योंकि पवन और सौर उत्पादन घटता-बढ़ता रहता है।\nप्रश्न: लेखक द्वारा उजागर की गई मुख्य चुनौती क्या है?",
+      "optionsEn": [
+        "Total absence of wind on Earth",
+        "Declining interest in clean energy",
+        "Lack of sunlight in summer",
+        "Limited energy storage for fluctuating renewable output"
+      ],
+      "optionsHi": [
+        "Total absence of wind on Earth",
+        "Declining interest in clean energy",
+        "Lack of sunlight in summer",
+        "Limited energy storage for fluctuating renewable output"
+      ],
+      "correctIndex": 3,
+      "trick": "'bottleneck' keyword dekho → storage technology!",
+      "solutionSteps": [
+        "Wind/solar output fluctuates",
+        "Storage technology remains the main bottleneck"
+      ],
+      "passageLines": [
+        "Passage: Despite remarkable progress in renewable energy capacity, storage technology remains a bottleneck because wind and solar output fluctuates.",
+        "Question: What is the main challenge highlighted by the author?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q099",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Active listening requires giving the speaker undivided attention, resisting the urge to interrupt, and paraphrasing key points to confirm understanding.\nQuestion: Which action contradicts active listening?",
+      "questionHi": "गद्यांश: सक्रिय श्रवण के लिए वक्ता को पूरा ध्यान देना, बीच में टोकने से बचना और समझ की पुष्टि के लिए मुख्य बिंदुओं को दोहराना आवश्यक है।\nप्रश्न: कौन-सी क्रिया सक्रिय श्रवण के विपरीत है?",
+      "optionsEn": [
+        "Paraphrasing key points",
+        "Giving undivided attention",
+        "Interrupting the speaker before they finish",
+        "Confirming understanding"
+      ],
+      "optionsHi": [
+        "Paraphrasing key points",
+        "Giving undivided attention",
+        "Interrupting the speaker before they finish",
+        "Confirming understanding"
+      ],
+      "correctIndex": 2,
+      "trick": "Opposite of 'resisting the urge to interrupt' = interrupting!",
+      "solutionSteps": [
+        "Passage advises not interrupting",
+        "Interrupting contradicts active listening"
+      ],
+      "passageLines": [
+        "Passage: Active listening requires giving the speaker undivided attention, resisting the urge to interrupt, and paraphrasing key points to confirm understanding.",
+        "Question: Which action contradicts active listening?"
+      ]
+    },
+    {
+      "id": "mains_ssc_eng_tier2_100_q100",
+      "ruleId": 0,
+      "topic": "Reading Comprehension",
+      "questionEn": "Passage: Public libraries democratize knowledge by providing free access to books, internet resources, and quiet study rooms for learners of all backgrounds.\nQuestion: What does the phrase 'democratize knowledge' mean in this context?",
+      "questionHi": "गद्यांश: सार्वजनिक पुस्तकालय सभी पृष्ठभूमियों के शिक्षार्थियों को पुस्तकों, इंटरनेट संसाधनों और शांत अध्ययन कक्षों तक निःशुल्क पहुंच प्रदान करके ज्ञान का लोकतंत्रीकरण करते हैं।\nप्रश्न: इस संदर्भ में 'knowledge का लोकतंत्रीकरण' का क्या अर्थ है?",
+      "optionsEn": [
+        "Selling rare manuscripts at auctions",
+        "Making knowledge freely accessible to everyone",
+        "Restricting books to wealthy scholars",
+        "Closing study rooms to students"
+      ],
+      "optionsHi": [
+        "Selling rare manuscripts at auctions",
+        "Making knowledge freely accessible to everyone",
+        "Restricting books to wealthy scholars",
+        "Closing study rooms to students"
+      ],
+      "correctIndex": 1,
+      "trick": "Democratize = sabke liye barabar aur free access!",
+      "solutionSteps": [
+        "Look at 'free access ... all backgrounds'",
+        "Means making knowledge freely accessible to everyone"
+      ],
+      "passageLines": [
+        "Passage: Public libraries democratize knowledge by providing free access to books, internet resources, and quiet study rooms for learners of all backgrounds.",
+        "Question: What does the phrase 'democratize knowledge' mean in this context?"
+      ]
+    }
+  ]
+}

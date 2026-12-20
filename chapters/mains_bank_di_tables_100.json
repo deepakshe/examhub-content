@@ -1,0 +1,3091 @@
+{
+  "id": "mains_bank_di_tables_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Banking Mains: DI, Caselets & Tables (100 Qs)",
+  "subtitle": "IBPS/SBI/RRB PO & Clerk Mains DI with charts & steps",
+  "tier": "mains",
+  "exams": [
+    "banking"
+  ],
+  "questions": [
+    {
+      "id": "mains_bank_di_tables_100_q001",
+      "ruleId": 0,
+      "topic": "Table DI - Bank NPA",
+      "questionEn": "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nWhat is the total NPA amount (in Rs. Cr) across all five branches combined?",
+      "questionHi": "5 बैंक शाखाओं की तालिका का अध्ययन करें (कुल ऋण करोड़ रु. में, NPA %, कुल ऋण का खुदरा ऋण %):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nसभी पाँच शाखाओं को मिलाकर कुल NPA राशि (करोड़ रु. में) कितनी है?",
+      "optionsEn": [
+        "Rs. 909 Cr",
+        "Rs. 924 Cr",
+        "Rs. 874 Cr",
+        "Rs. 894 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 909 Cr",
+        "Rs. 924 Cr",
+        "Rs. 874 Cr",
+        "Rs. 894 Cr"
+      ],
+      "correctIndex": 3,
+      "trick": "Har branch ka % directly base se guna karo: 120, 180, 144, 300, 150—jodna super fast!",
+      "solutionSteps": [
+        "NPAs: A=120, B=180, C=144, D=300, E=150",
+        "Sum = 120+180+144+300+150",
+        "Total NPA = Rs. 894 Cr"
+      ],
+      "passageLines": [
+        "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):",
+        "A: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%",
+        "What is the total NPA amount (in Rs. Cr) across all five branches combined?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q002",
+      "ruleId": 0,
+      "topic": "Table DI - Bank NPA",
+      "questionEn": "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nNon-retail loans are corporate loans. Find the ratio of corporate loans of branch B to branch D.",
+      "questionHi": "5 बैंक शाखाओं की तालिका का अध्ययन करें (कुल ऋण करोड़ रु. में, NPA %, कुल ऋण का खुदरा ऋण %):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nगैर-खुदरा ऋण कॉर्पोरेट ऋण हैं। शाखा B और शाखा D के कॉर्पोरेट ऋणों का अनुपात ज्ञात कीजिए।",
+      "optionsEn": [
+        "11:6",
+        "7:11",
+        "6:12",
+        "6:11"
+      ],
+      "optionsHi": [
+        "11:6",
+        "7:11",
+        "6:12",
+        "6:11"
+      ],
+      "correctIndex": 3,
+      "trick": "Retail diya hai to Corporate = 100-Retail%; sidhe ratio nikalo, poora multiply baad mein cut jata hai.",
+      "solutionSteps": [
+        "Corp B = 40% of 1500 = 600, Corp D = 55% of 2000 = 1100",
+        "Ratio = 600:1100",
+        "Simplified = 6:11"
+      ],
+      "passageLines": [
+        "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):",
+        "A: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%",
+        "Non-retail loans are corporate loans. Find the ratio of corporate loans of branch B to branch D."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q003",
+      "ruleId": 0,
+      "topic": "Table DI - Bank NPA",
+      "questionEn": "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nWhat is the average retail loan amount (in Rs. Cr) of branches A and E together?",
+      "questionHi": "5 बैंक शाखाओं की तालिका का अध्ययन करें (कुल ऋण करोड़ रु. में, NPA %, कुल ऋण का खुदरा ऋण %):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nशाखा A और E को मिलाकर औसत खुदरा ऋण राशि (करोड़ रु. में) क्या है?",
+      "optionsEn": [
+        "Rs. 960 Cr",
+        "Rs. 940 Cr",
+        "Rs. 980 Cr",
+        "Rs. 915 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 960 Cr",
+        "Rs. 940 Cr",
+        "Rs. 980 Cr",
+        "Rs. 915 Cr"
+      ],
+      "correctIndex": 1,
+      "trick": "2500 ka 56% = 25*56 = 1400; 1000+400 soch ke turant mental math karo.",
+      "solutionSteps": [
+        "Retail A = 40% of 1200 = 480, Retail E = 56% of 2500 = 1400",
+        "Sum = 1880",
+        "Average = 1880/2 = Rs. 940 Cr"
+      ],
+      "passageLines": [
+        "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):",
+        "A: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%",
+        "What is the average retail loan amount (in Rs. Cr) of branches A and E together?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q004",
+      "ruleId": 0,
+      "topic": "Table DI - Bank NPA",
+      "questionEn": "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nThe NPA of branch C is what percent less than the NPA of branch E?",
+      "questionHi": "5 बैंक शाखाओं की तालिका का अध्ययन करें (कुल ऋण करोड़ रु. में, NPA %, कुल ऋण का खुदरा ऋण %):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nशाखा C का NPA, शाखा E के NPA से कितने प्रतिशत कम है?",
+      "optionsEn": [
+        "8%",
+        "6%",
+        "4%",
+        "2%"
+      ],
+      "optionsHi": [
+        "8%",
+        "6%",
+        "4%",
+        "2%"
+      ],
+      "correctIndex": 2,
+      "trick": "'Than' ke baad wala base hota hai (E=150), difference sirf 6 hai to 6/150 = 4% seedha!",
+      "solutionSteps": [
+        "NPA C = 144, NPA E = 150",
+        "Diff = 6",
+        "% less = (6/150)*100 = 4%"
+      ],
+      "passageLines": [
+        "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):",
+        "A: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%",
+        "The NPA of branch C is what percent less than the NPA of branch E?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q005",
+      "ruleId": 0,
+      "topic": "Table DI - Bank NPA",
+      "questionEn": "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nWhat is the overall NPA percentage across all five branches combined (rounded to 2 decimal places)?",
+      "questionHi": "5 बैंक शाखाओं की तालिका का अध्ययन करें (कुल ऋण करोड़ रु. में, NPA %, कुल ऋण का खुदरा ऋण %):\nA: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%\nसभी पाँच शाखाओं को मिलाकर समग्र NPA प्रतिशत क्या है (2 दशमलव स्थानों तक)?",
+      "optionsEn": [
+        "9.43%",
+        "10.43%",
+        "10.93%",
+        "9.93%"
+      ],
+      "optionsHi": [
+        "9.43%",
+        "10.43%",
+        "10.93%",
+        "9.93%"
+      ],
+      "correctIndex": 3,
+      "trick": "Total loans = 9000 hai; 894/90 seedhe divide karo — 900/90=10% se thoda sa kam!",
+      "solutionSteps": [
+        "Total Loans = 9000, Total NPA = 894",
+        "Overall % = (894/9000)*100",
+        "= 9.93%"
+      ],
+      "passageLines": [
+        "Study the table of 5 bank branches (Total Loans in Rs. Cr, NPA %, Retail Loan % of Total):",
+        "A: 1200, 10%, 40% ; B: 1500, 12%, 60% ; C: 1800, 8%, 50% ; D: 2000, 15%, 45% ; E: 2500, 6%, 56%",
+        "What is the overall NPA percentage across all five branches combined (rounded to 2 decimal places)?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q006",
+      "ruleId": 0,
+      "topic": "Table DI - Production Profit",
+      "questionEn": "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:\nP: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25\nWhat is the difference between units sold by Q and units sold by R?",
+      "questionHi": "5 कंपनियों द्वारा उत्पादित इकाइयाँ, बेचा गया %, और प्रति इकाई लाभ (रु.):\nP: 800, 75%, रु.40 ; Q: 1000, 80%, रु.50 ; R: 1200, 65%, रु.60 ; S: 1500, 70%, रु.30 ; T: 2000, 85%, रु.25\nQ द्वारा बेची गई इकाइयों और R द्वारा बेची गई इकाइयों के बीच अंतर क्या है?",
+      "optionsEn": [
+        "40",
+        "30",
+        "10",
+        "20"
+      ],
+      "optionsHi": [
+        "40",
+        "30",
+        "10",
+        "20"
+      ],
+      "correctIndex": 3,
+      "trick": "65% of 1200 = 60% + 5% = 720+60 = 780; mentally tod ke subtract karo.",
+      "solutionSteps": [
+        "Sold Q = 800, Sold R = 780",
+        "Difference = 800-780",
+        "= 20"
+      ],
+      "passageLines": [
+        "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:",
+        "P: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25",
+        "What is the difference between units sold by Q and units sold by R?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q007",
+      "ruleId": 0,
+      "topic": "Table DI - Production Profit",
+      "questionEn": "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:\nP: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25\nFind the total profit earned by companies P and T together (in Rs.).",
+      "questionHi": "5 कंपनियों द्वारा उत्पादित इकाइयाँ, बेचा गया %, और प्रति इकाई लाभ (रु.):\nP: 800, 75%, रु.40 ; Q: 1000, 80%, रु.50 ; R: 1200, 65%, रु.60 ; S: 1500, 70%, रु.30 ; T: 2000, 85%, रु.25\nकंपनी P और T द्वारा मिलकर अर्जित कुल लाभ (रु. में) ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 68500",
+        "Rs. 69500",
+        "Rs. 66500",
+        "Rs. 65000"
+      ],
+      "optionsHi": [
+        "Rs. 68500",
+        "Rs. 69500",
+        "Rs. 66500",
+        "Rs. 65000"
+      ],
+      "correctIndex": 2,
+      "trick": "Sold * Profit/unit: 600*40 = 24k aur 1700*25 = 42.5k; 1700/4 = 425 x 100 easy!",
+      "solutionSteps": [
+        "Profit P = 600*40 = 24000, Profit T = 1700*25 = 42500",
+        "Total = 24000+42500",
+        "= Rs. 66500"
+      ],
+      "passageLines": [
+        "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:",
+        "P: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25",
+        "Find the total profit earned by companies P and T together (in Rs.)."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q008",
+      "ruleId": 0,
+      "topic": "Table DI - Production Profit",
+      "questionEn": "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:\nP: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25\nWhat is the total number of unsold units across all five companies?",
+      "questionHi": "5 कंपनियों द्वारा उत्पादित इकाइयाँ, बेचा गया %, और प्रति इकाई लाभ (रु.):\nP: 800, 75%, रु.40 ; Q: 1000, 80%, रु.50 ; R: 1200, 65%, रु.60 ; S: 1500, 70%, रु.30 ; T: 2000, 85%, रु.25\nसभी पाँच कंपनियों में कुल बिना बिकी (अविक्रीत) इकाइयों की संख्या कितनी है?",
+      "optionsEn": [
+        "1570",
+        "1590",
+        "1610",
+        "1545"
+      ],
+      "optionsHi": [
+        "1570",
+        "1590",
+        "1610",
+        "1545"
+      ],
+      "correctIndex": 0,
+      "trick": "Total Produced (6500) me se Total Sold (4930) ya seedhe unsold% jod do!",
+      "solutionSteps": [
+        "Unsold: P=200, Q=200, R=420, S=450, T=300",
+        "Sum = 200+200+420+450+300",
+        "= 1570"
+      ],
+      "passageLines": [
+        "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:",
+        "P: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25",
+        "What is the total number of unsold units across all five companies?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q009",
+      "ruleId": 0,
+      "topic": "Table DI - Production Profit",
+      "questionEn": "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:\nP: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25\nFind the ratio of unsold units of company R to unsold units of company S.",
+      "questionHi": "5 कंपनियों द्वारा उत्पादित इकाइयाँ, बेचा गया %, और प्रति इकाई लाभ (रु.):\nP: 800, 75%, रु.40 ; Q: 1000, 80%, रु.50 ; R: 1200, 65%, रु.60 ; S: 1500, 70%, रु.30 ; T: 2000, 85%, रु.25\nकंपनी R और कंपनी S की बिना बिकी इकाइयों का अनुपात ज्ञात कीजिए।",
+      "optionsEn": [
+        "15:14",
+        "14:15",
+        "14:16",
+        "15:15"
+      ],
+      "optionsHi": [
+        "15:14",
+        "14:15",
+        "14:16",
+        "15:15"
+      ],
+      "correctIndex": 1,
+      "trick": "Unsold R=420, S=450; 30 se dono cut jate hain: 14:15!",
+      "solutionSteps": [
+        "Unsold R = 35% of 1200 = 420, Unsold S = 30% of 1500 = 450",
+        "Ratio = 420:450",
+        "= 14:15"
+      ],
+      "passageLines": [
+        "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:",
+        "P: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25",
+        "Find the ratio of unsold units of company R to unsold units of company S."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q010",
+      "ruleId": 0,
+      "topic": "Table DI - Production Profit",
+      "questionEn": "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:\nP: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25\nTotal profit of company R is what percent more than total profit of company Q?",
+      "questionHi": "5 कंपनियों द्वारा उत्पादित इकाइयाँ, बेचा गया %, और प्रति इकाई लाभ (रु.):\nP: 800, 75%, रु.40 ; Q: 1000, 80%, रु.50 ; R: 1200, 65%, रु.60 ; S: 1500, 70%, रु.30 ; T: 2000, 85%, रु.25\nकंपनी R का कुल लाभ, कंपनी Q के कुल लाभ से कितने प्रतिशत अधिक है?",
+      "optionsEn": [
+        "22%",
+        "19%",
+        "15%",
+        "17%"
+      ],
+      "optionsHi": [
+        "22%",
+        "19%",
+        "15%",
+        "17%"
+      ],
+      "correctIndex": 3,
+      "trick": "Profit Q=40k, R=46.8k; diff=6.8k, divide by 40k => 68/4 = 17% seedha!",
+      "solutionSteps": [
+        "Profit Q = 800*50 = 40000, Profit R = 780*60 = 46800",
+        "Diff = 6800",
+        "% more = (6800/40000)*100 = 17%"
+      ],
+      "passageLines": [
+        "Units produced, % sold, and Profit per unit (Rs.) of 5 companies:",
+        "P: 800, 75%, Rs.40 ; Q: 1000, 80%, Rs.50 ; R: 1200, 65%, Rs.60 ; S: 1500, 70%, Rs.30 ; T: 2000, 85%, Rs.25",
+        "Total profit of company R is what percent more than total profit of company Q?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q011",
+      "ruleId": 0,
+      "topic": "Table DI - Workforce Ratios",
+      "questionEn": "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nFind the total number of male employees across all five departments.",
+      "questionHi": "5 विभाग (कुल कर्मचारी, पुरुष:महिला अनुपात, स्नातकोत्तर %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nसभी पाँच विभागों में कुल पुरुष कर्मचारियों की संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "1165",
+        "1155",
+        "1125",
+        "1140"
+      ],
+      "optionsHi": [
+        "1165",
+        "1155",
+        "1125",
+        "1140"
+      ],
+      "correctIndex": 3,
+      "trick": "Har dept me unit value nikalo: HR 30, IT 50, Sales 60, Ops 40, Fin 80; phir M se guna!",
+      "solutionSteps": [
+        "Males: HR=90, IT=350, Sales=300, Ops=160, Fin=240",
+        "Sum = 90+350+300+160+240",
+        "= 1140"
+      ],
+      "passageLines": [
+        "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):",
+        "HR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%",
+        "Find the total number of male employees across all five departments."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q012",
+      "ruleId": 0,
+      "topic": "Table DI - Workforce Ratios",
+      "questionEn": "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nWhat is the difference between total male and total female employees in the organization?",
+      "questionHi": "5 विभाग (कुल कर्मचारी, पुरुष:महिला अनुपात, स्नातकोत्तर %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nसंगठन में कुल पुरुष और कुल महिला कर्मचारियों के बीच अंतर क्या है?",
+      "optionsEn": [
+        "260",
+        "290",
+        "310",
+        "280"
+      ],
+      "optionsHi": [
+        "260",
+        "290",
+        "310",
+        "280"
+      ],
+      "correctIndex": 3,
+      "trick": "Total=2000 hai; M=1140 nikal chuka ho to F=860, diff = 2M - Total = 280!",
+      "solutionSteps": [
+        "Total Males = 1140, Total Females = 860",
+        "Diff = 1140-860",
+        "= 280"
+      ],
+      "passageLines": [
+        "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):",
+        "HR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%",
+        "What is the difference between total male and total female employees in the organization?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q013",
+      "ruleId": 0,
+      "topic": "Table DI - Workforce Ratios",
+      "questionEn": "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nFind the ratio of postgraduates in (HR + IT) to postgraduates in (Sales + Finance).",
+      "questionHi": "5 विभाग (कुल कर्मचारी, पुरुष:महिला अनुपात, स्नातकोत्तर %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\n(HR + IT) के स्नातकोत्तरों का (Sales + Finance) के स्नातकोत्तरों से अनुपात ज्ञात कीजिए।",
+      "optionsEn": [
+        "135:124",
+        "135:125",
+        "136:124",
+        "124:135"
+      ],
+      "optionsHi": [
+        "135:124",
+        "135:125",
+        "136:124",
+        "124:135"
+      ],
+      "correctIndex": 0,
+      "trick": "PG counts jaldi nikalo: HR 180, IT 360, Sales 240, Fin 256; sums 540:496 => 4 se kato!",
+      "solutionSteps": [
+        "PG(HR+IT) = 180+360 = 540, PG(Sales+Fin) = 240+256 = 496",
+        "Ratio = 540:496",
+        "= 135:124"
+      ],
+      "passageLines": [
+        "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):",
+        "HR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%",
+        "Find the ratio of postgraduates in (HR + IT) to postgraduates in (Sales + Finance)."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q014",
+      "ruleId": 0,
+      "topic": "Table DI - Workforce Ratios",
+      "questionEn": "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nWhat is the average number of non-postgraduate employees per department?",
+      "questionHi": "5 विभाग (कुल कर्मचारी, पुरुष:महिला अनुपात, स्नातकोत्तर %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nप्रति विभाग गैर-स्नातकोत्तर कर्मचारियों की औसत संख्या कितनी है?",
+      "optionsEn": [
+        "164",
+        "159",
+        "169",
+        "174"
+      ],
+      "optionsHi": [
+        "164",
+        "159",
+        "169",
+        "174"
+      ],
+      "correctIndex": 0,
+      "trick": "2000 me se total PG (1036) ghatake 5 se bhag do — 964/5 = 192.8 seedhe!",
+      "solutionSteps": [
+        "Non-PG: HR=60, IT=240, Sales=240, Ops=216, Fin=64",
+        "Sum = 820",
+        "Avg = 820/5 = 164"
+      ],
+      "passageLines": [
+        "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):",
+        "HR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%",
+        "What is the average number of non-postgraduate employees per department?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q015",
+      "ruleId": 0,
+      "topic": "Table DI - Workforce Ratios",
+      "questionEn": "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nFemale employees in Ops are what percent of female employees in IT and Sales combined?",
+      "questionHi": "5 विभाग (कुल कर्मचारी, पुरुष:महिला अनुपात, स्नातकोत्तर %):\nHR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%\nOps की महिला कर्मचारी, IT और Sales की कुल महिला कर्मचारियों का कितने प्रतिशत हैं?",
+      "optionsEn": [
+        "48.51%",
+        "50.51%",
+        "44.51%",
+        "46.51%"
+      ],
+      "optionsHi": [
+        "48.51%",
+        "50.51%",
+        "44.51%",
+        "46.51%"
+      ],
+      "correctIndex": 3,
+      "trick": "Ops F=200, IT+Sales F=250+180=430; 200/430 => 20/43 ~ 46.51%.",
+      "solutionSteps": [
+        "Ops F = 200, IT F + Sales F = 250+180 = 430",
+        "% = (200/430)*100",
+        "= 46.51%"
+      ],
+      "passageLines": [
+        "5 departments (Total Employees, Male:Female Ratio, Postgraduate %):",
+        "HR: 240, 3:5, 75% ; IT: 600, 7:5, 60% ; Sales: 480, 5:3, 50% ; Ops: 360, 4:5, 40% ; Fin: 320, 3:1, 80%",
+        "Female employees in Ops are what percent of female employees in IT and Sales combined?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_bar_loans.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q016",
+      "ruleId": 0,
+      "topic": "Missing DI - Exam Data",
+      "questionEn": "Missing DI - 4 cities exam data (some values missing, marked '?'):\nDelhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4\nMumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2\nPune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3\nJaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?\nFind the total number of candidates who appeared in Mumbai.",
+      "questionHi": "मिसिंग DI - 4 शहरों का परीक्षा डेटा (कुछ मान '?' से दर्शाए हैं):\nदिल्ली: शामिल=1200, उत्तीर्ण%=60%, उत्तीर्ण लड़के:लड़कियाँ=5:4\nमुंबई: शामिल=?, उत्तीर्ण%=70%, उत्तीर्ण=1050, B:G=3:2\nपुणे: शामिल=900, उत्तीर्ण%=?, अनुत्तीर्ण=270, उत्तीर्ण B:G=4:3\nजयपुर: शामिल=1600, उत्तीर्ण%=55%, उत्तीर्ण B:G=?\nमुंबई में परीक्षा में शामिल कुल उम्मीदवारों की संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "1600",
+        "1550",
+        "1450",
+        "1500"
+      ],
+      "optionsHi": [
+        "1600",
+        "1550",
+        "1450",
+        "1500"
+      ],
+      "correctIndex": 3,
+      "trick": "70% = 1050 to 10% = 150, 100% = 1500! Zero paper-pen math.",
+      "solutionSteps": [
+        "70% of Appeared = 1050",
+        "Appeared = 1050/0.70",
+        "= 1500"
+      ],
+      "passageLines": [
+        "Missing DI - 4 cities exam data (some values missing, marked '?'):",
+        "Delhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4",
+        "Mumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2",
+        "Pune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3",
+        "Jaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?",
+        "Find the total number of candidates who appeared in Mumbai."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q017",
+      "ruleId": 0,
+      "topic": "Missing DI - Exam Data",
+      "questionEn": "Missing DI - 4 cities exam data (some values missing, marked '?'):\nDelhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4\nMumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2\nPune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3\nJaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?\nWhat is the pass percentage of candidates in Pune?",
+      "questionHi": "मिसिंग DI - 4 शहरों का परीक्षा डेटा (कुछ मान '?' से दर्शाए हैं):\nदिल्ली: शामिल=1200, उत्तीर्ण%=60%, उत्तीर्ण लड़के:लड़कियाँ=5:4\nमुंबई: शामिल=?, उत्तीर्ण%=70%, उत्तीर्ण=1050, B:G=3:2\nपुणे: शामिल=900, उत्तीर्ण%=?, अनुत्तीर्ण=270, उत्तीर्ण B:G=4:3\nजयपुर: शामिल=1600, उत्तीर्ण%=55%, उत्तीर्ण B:G=?\nपुणे में उम्मीदवारों का उत्तीर्ण प्रतिशत क्या है?",
+      "optionsEn": [
+        "73%",
+        "75%",
+        "67%",
+        "70%"
+      ],
+      "optionsHi": [
+        "73%",
+        "75%",
+        "67%",
+        "70%"
+      ],
+      "correctIndex": 3,
+      "trick": "Fail% = 270/900 = 30%, to seedhe Pass% = 100 - 30 = 70%!",
+      "solutionSteps": [
+        "Failed = 270 out of 900",
+        "Failed % = (270/900)*100 = 30%",
+        "Pass % = 70%"
+      ],
+      "passageLines": [
+        "Missing DI - 4 cities exam data (some values missing, marked '?'):",
+        "Delhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4",
+        "Mumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2",
+        "Pune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3",
+        "Jaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?",
+        "What is the pass percentage of candidates in Pune?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q018",
+      "ruleId": 0,
+      "topic": "Missing DI - Exam Data",
+      "questionEn": "Missing DI - 4 cities exam data (some values missing, marked '?'):\nDelhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4\nMumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2\nPune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3\nJaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?\nFind the total number of boys who passed in Delhi and Mumbai combined.",
+      "questionHi": "मिसिंग DI - 4 शहरों का परीक्षा डेटा (कुछ मान '?' से दर्शाए हैं):\nदिल्ली: शामिल=1200, उत्तीर्ण%=60%, उत्तीर्ण लड़के:लड़कियाँ=5:4\nमुंबई: शामिल=?, उत्तीर्ण%=70%, उत्तीर्ण=1050, B:G=3:2\nपुणे: शामिल=900, उत्तीर्ण%=?, अनुत्तीर्ण=270, उत्तीर्ण B:G=4:3\nजयपुर: शामिल=1600, उत्तीर्ण%=55%, उत्तीर्ण B:G=?\nदिल्ली और मुंबई में मिलकर उत्तीर्ण लड़कों की कुल संख्या ज्ञात कीजिए।",
+      "optionsEn": [
+        "1030",
+        "1060",
+        "1010",
+        "1050"
+      ],
+      "optionsHi": [
+        "1030",
+        "1060",
+        "1010",
+        "1050"
+      ],
+      "correctIndex": 0,
+      "trick": "Delhi pass=720 (9 unit => 1 unit=80, Boys=400); Mumbai pass=1050 (3/5=630).",
+      "solutionSteps": [
+        "Delhi passed boys = (5/9)*720 = 400, Mumbai passed boys = (3/5)*1050 = 630",
+        "Sum = 1030"
+      ],
+      "passageLines": [
+        "Missing DI - 4 cities exam data (some values missing, marked '?'):",
+        "Delhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4",
+        "Mumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2",
+        "Pune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3",
+        "Jaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?",
+        "Find the total number of boys who passed in Delhi and Mumbai combined."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q019",
+      "ruleId": 0,
+      "topic": "Missing DI - Exam Data",
+      "questionEn": "Missing DI - 4 cities exam data (some values missing, marked '?'):\nDelhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4\nMumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2\nPune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3\nJaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?\nIf 480 girls passed in Jaipur, what is the difference between total passed in Jaipur and girls passed in Pune?",
+      "questionHi": "मिसिंग DI - 4 शहरों का परीक्षा डेटा (कुछ मान '?' से दर्शाए हैं):\nदिल्ली: शामिल=1200, उत्तीर्ण%=60%, उत्तीर्ण लड़के:लड़कियाँ=5:4\nमुंबई: शामिल=?, उत्तीर्ण%=70%, उत्तीर्ण=1050, B:G=3:2\nपुणे: शामिल=900, उत्तीर्ण%=?, अनुत्तीर्ण=270, उत्तीर्ण B:G=4:3\nजयपुर: शामिल=1600, उत्तीर्ण%=55%, उत्तीर्ण B:G=?\nयदि जयपुर में 480 लड़कियाँ उत्तीर्ण हुईं, तो जयपुर में कुल उत्तीर्ण और पुणे में उत्तीर्ण लड़कियों के बीच अंतर क्या है?",
+      "optionsEn": [
+        "600",
+        "610",
+        "620",
+        "630"
+      ],
+      "optionsHi": [
+        "600",
+        "610",
+        "620",
+        "630"
+      ],
+      "correctIndex": 1,
+      "trick": "55% of 1600 = 880; Pune passed 630, 3/7 = 270; 880-270 = 610 (extra clue ignore karna aana chahiye!).",
+      "solutionSteps": [
+        "Jaipur passed = 55% of 1600 = 880",
+        "Pune girls passed = (3/7)*630 = 270",
+        "Diff = 610"
+      ],
+      "passageLines": [
+        "Missing DI - 4 cities exam data (some values missing, marked '?'):",
+        "Delhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4",
+        "Mumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2",
+        "Pune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3",
+        "Jaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?",
+        "If 480 girls passed in Jaipur, what is the difference between total passed in Jaipur and girls passed in Pune?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q020",
+      "ruleId": 0,
+      "topic": "Missing DI - Exam Data",
+      "questionEn": "Missing DI - 4 cities exam data (some values missing, marked '?'):\nDelhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4\nMumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2\nPune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3\nJaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?\nIf 480 girls passed in Jaipur, find the ratio of boys to girls who passed in Jaipur.",
+      "questionHi": "मिसिंग DI - 4 शहरों का परीक्षा डेटा (कुछ मान '?' से दर्शाए हैं):\nदिल्ली: शामिल=1200, उत्तीर्ण%=60%, उत्तीर्ण लड़के:लड़कियाँ=5:4\nमुंबई: शामिल=?, उत्तीर्ण%=70%, उत्तीर्ण=1050, B:G=3:2\nपुणे: शामिल=900, उत्तीर्ण%=?, अनुत्तीर्ण=270, उत्तीर्ण B:G=4:3\nजयपुर: शामिल=1600, उत्तीर्ण%=55%, उत्तीर्ण B:G=?\nयदि जयपुर में 480 लड़कियाँ उत्तीर्ण हुईं, तो जयपुर में उत्तीर्ण लड़कों और लड़कियों का अनुपात ज्ञात कीजिए।",
+      "optionsEn": [
+        "5:6",
+        "6:6",
+        "6:5",
+        "5:7"
+      ],
+      "optionsHi": [
+        "5:6",
+        "6:6",
+        "6:5",
+        "5:7"
+      ],
+      "correctIndex": 0,
+      "trick": "Total passed 880 - girls 480 = boys 400; ratio 400:480 => 80 se kato = 5:6!",
+      "solutionSteps": [
+        "Jaipur passed = 880, Girls = 480",
+        "Boys = 880-480 = 400",
+        "Ratio = 400:480 = 5:6"
+      ],
+      "passageLines": [
+        "Missing DI - 4 cities exam data (some values missing, marked '?'):",
+        "Delhi: Appeared=1200, Pass%=60%, Ratio of Passed B:G=5:4",
+        "Mumbai: Appeared=?, Pass%=70%, Passed=1050, B:G=3:2",
+        "Pune: Appeared=900, Pass%=?, Failed=270, B:G of Passed=4:3",
+        "Jaipur: Appeared=1600, Pass%=55%, Ratio of Passed B:G=?",
+        "If 480 girls passed in Jaipur, find the ratio of boys to girls who passed in Jaipur."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q021",
+      "ruleId": 0,
+      "topic": "Pie Chart DI - Degrees",
+      "questionEn": "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):\nElectronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800\nHow many Electronics orders were successfully delivered?",
+      "questionHi": "7200 कुल ऑर्डरों का पाई चार्ट (डिग्री में), डिलीवर % और औसत मूल्य (रु.):\nइलेक्ट्रॉनिक्स: 90°, 80%, रु.1200 ; परिधान: 72°, 75%, रु.600 ; किराना: 108°, 90%, रु.400 ; पुस्तकें: 36°, 85%, रु.300 ; होम: 54°, 70%, रु.800\nकितने इलेक्ट्रॉनिक्स ऑर्डर सफलतापूर्वक डिलीवर हुए?",
+      "optionsEn": [
+        "1440",
+        "1400",
+        "1520",
+        "1480"
+      ],
+      "optionsHi": [
+        "1440",
+        "1400",
+        "1520",
+        "1480"
+      ],
+      "correctIndex": 0,
+      "trick": "360° = 7200 => 1° = 20 orders! Bas degree*20 karo: Electronics = 1800, 80% = 1440.",
+      "solutionSteps": [
+        "1° = 7200/360 = 20 orders",
+        "Electronics = 90*20 = 1800",
+        "Delivered = 80% of 1800 = 1440"
+      ],
+      "passageLines": [
+        "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):",
+        "Electronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800",
+        "How many Electronics orders were successfully delivered?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_pie_allocation.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q022",
+      "ruleId": 0,
+      "topic": "Pie Chart DI - Degrees",
+      "questionEn": "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):\nElectronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800\nUndelivered orders are cancelled. Find total cancelled orders in Apparel and Home combined.",
+      "questionHi": "7200 कुल ऑर्डरों का पाई चार्ट (डिग्री में), डिलीवर % और औसत मूल्य (रु.):\nइलेक्ट्रॉनिक्स: 90°, 80%, रु.1200 ; परिधान: 72°, 75%, रु.600 ; किराना: 108°, 90%, रु.400 ; पुस्तकें: 36°, 85%, रु.300 ; होम: 54°, 70%, रु.800\nगैर-डिलीवर ऑर्डर रद्द माने जाते हैं। परिधान और होम में मिलाकर कुल रद्द ऑर्डर ज्ञात कीजिए।",
+      "optionsEn": [
+        "702",
+        "684",
+        "666",
+        "720"
+      ],
+      "optionsHi": [
+        "702",
+        "684",
+        "666",
+        "720"
+      ],
+      "correctIndex": 1,
+      "trick": "1° = 20 se: Apparel=1440 (25%=360), Home=1080 (30%=324). Sum=684!",
+      "solutionSteps": [
+        "Apparel cancelled = 25% of 1440 = 360, Home cancelled = 30% of 1080 = 324",
+        "Total = 684"
+      ],
+      "passageLines": [
+        "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):",
+        "Electronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800",
+        "Undelivered orders are cancelled. Find total cancelled orders in Apparel and Home combined."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_pie_allocation.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q023",
+      "ruleId": 0,
+      "topic": "Pie Chart DI - Degrees",
+      "questionEn": "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):\nElectronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800\nFind the ratio of revenue from delivered Groceries orders to delivered Books orders.",
+      "questionHi": "7200 कुल ऑर्डरों का पाई चार्ट (डिग्री में), डिलीवर % और औसत मूल्य (रु.):\nइलेक्ट्रॉनिक्स: 90°, 80%, रु.1200 ; परिधान: 72°, 75%, रु.600 ; किराना: 108°, 90%, रु.400 ; पुस्तकें: 36°, 85%, रु.300 ; होम: 54°, 70%, रु.800\nडिलीवर किए गए किराना ऑर्डरों के राजस्व का पुस्तकों के डिलीवर ऑर्डरों के राजस्व से अनुपात ज्ञात कीजिए।",
+      "optionsEn": [
+        "73:17",
+        "72:17",
+        "17:72",
+        "72:18"
+      ],
+      "optionsHi": [
+        "73:17",
+        "72:17",
+        "17:72",
+        "72:18"
+      ],
+      "correctIndex": 1,
+      "trick": "1°=20 common hai to ratio directly (deg*del%*value) se nikalo — fast aur exact!",
+      "solutionSteps": [
+        "Groceries rev = 1944*400 = 777600, Books rev = 612*300 = 183600",
+        "Ratio = 72:17"
+      ],
+      "passageLines": [
+        "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):",
+        "Electronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800",
+        "Find the ratio of revenue from delivered Groceries orders to delivered Books orders."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_pie_allocation.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q024",
+      "ruleId": 0,
+      "topic": "Pie Chart DI - Degrees",
+      "questionEn": "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):\nElectronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800\nDelivered Books orders are what percent of total Groceries orders?",
+      "questionHi": "7200 कुल ऑर्डरों का पाई चार्ट (डिग्री में), डिलीवर % और औसत मूल्य (रु.):\nइलेक्ट्रॉनिक्स: 90°, 80%, रु.1200 ; परिधान: 72°, 75%, रु.600 ; किराना: 108°, 90%, रु.400 ; पुस्तकें: 36°, 85%, रु.300 ; होम: 54°, 70%, रु.800\nडिलीवर किए गए पुस्तकों के ऑर्डर, कुल किराना ऑर्डरों का कितने प्रतिशत हैं?",
+      "optionsEn": [
+        "31.83%",
+        "28.33%",
+        "30.33%",
+        "26.33%"
+      ],
+      "optionsHi": [
+        "31.83%",
+        "28.33%",
+        "30.33%",
+        "26.33%"
+      ],
+      "correctIndex": 1,
+      "trick": "36° vs 108° = 1:3 ratio hai; to seedhe 85% / 3 = 28.33%!",
+      "solutionSteps": [
+        "Books/Groceries = 36/108 = 1/3",
+        "% = 85%/3 = 28.33%"
+      ],
+      "passageLines": [
+        "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):",
+        "Electronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800",
+        "Delivered Books orders are what percent of total Groceries orders?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_pie_allocation.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q025",
+      "ruleId": 0,
+      "topic": "Pie Chart DI - Degrees",
+      "questionEn": "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):\nElectronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800\nWhat is the average number of delivered orders across all five categories?",
+      "questionHi": "7200 कुल ऑर्डरों का पाई चार्ट (डिग्री में), डिलीवर % और औसत मूल्य (रु.):\nइलेक्ट्रॉनिक्स: 90°, 80%, रु.1200 ; परिधान: 72°, 75%, रु.600 ; किराना: 108°, 90%, रु.400 ; पुस्तकें: 36°, 85%, रु.300 ; होम: 54°, 70%, रु.800\nसभी पाँच श्रेणियों में डिलीवर किए गए ऑर्डरों की औसत संख्या क्या है?",
+      "optionsEn": [
+        "1154.40",
+        "1190.40",
+        "1178.40",
+        "1166.40"
+      ],
+      "optionsHi": [
+        "1154.40",
+        "1190.40",
+        "1178.40",
+        "1166.40"
+      ],
+      "correctIndex": 3,
+      "trick": "5 numbers jodo (1440, 1080, 1944, 612, 756) = 5832; 5 se bhag = double karke point lagao!",
+      "solutionSteps": [
+        "Delivered: E=1440, A=1080, G=1944, B=612, H=756",
+        "Sum = 5832",
+        "Avg = 1166.40"
+      ],
+      "passageLines": [
+        "Pie chart of 7200 total orders (in degrees) & % Delivered & Avg Value (Rs.):",
+        "Electronics: 90°, 80%, Rs.1200 ; Apparel: 72°, 75%, Rs.600 ; Groceries: 108°, 90%, Rs.400 ; Books: 36°, 85%, Rs.300 ; Home: 54°, 70%, Rs.800",
+        "What is the average number of delivered orders across all five categories?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_pie_allocation.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q026",
+      "ruleId": 0,
+      "topic": "Bar Graph DI - Profit%",
+      "questionEn": "Revenue & Expenditure (in Rs. Cr) of Company X:\n2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600\nProfit% = [(Rev - Exp)/Exp] * 100. What is the profit% in 2022?",
+      "questionHi": "कंपनी X का राजस्व और व्यय (करोड़ रु. में):\n2021: राजस्व=400, व्यय=320 ; 2022: राजस्व=540, व्यय=400 ; 2023: राजस्व=600, व्यय=480 ; 2024: राजस्व=750, व्यय=500 ; 2025: राजस्व=900, व्यय=600\nलाभ% = [(राजस्व - व्यय)/व्यय] * 100. 2022 में लाभ% क्या है?",
+      "optionsEn": [
+        "37%",
+        "40%",
+        "32%",
+        "35%"
+      ],
+      "optionsHi": [
+        "37%",
+        "40%",
+        "32%",
+        "35%"
+      ],
+      "correctIndex": 3,
+      "trick": "Profit = 140, Exp = 400 => 140/4 = 35%! Base hamesha Expenditure lo.",
+      "solutionSteps": [
+        "Profit 2022 = 540-400 = 140",
+        "Profit% = (140/400)*100",
+        "= 35%"
+      ],
+      "passageLines": [
+        "Revenue & Expenditure (in Rs. Cr) of Company X:",
+        "2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600",
+        "Profit% = [(Rev - Exp)/Exp] * 100. What is the profit% in 2022?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q027",
+      "ruleId": 0,
+      "topic": "Bar Graph DI - Profit%",
+      "questionEn": "Revenue & Expenditure (in Rs. Cr) of Company X:\n2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600\nWhat is the total profit (in Rs. Cr) earned from 2021 to 2025 combined?",
+      "questionHi": "कंपनी X का राजस्व और व्यय (करोड़ रु. में):\n2021: राजस्व=400, व्यय=320 ; 2022: राजस्व=540, व्यय=400 ; 2023: राजस्व=600, व्यय=480 ; 2024: राजस्व=750, व्यय=500 ; 2025: राजस्व=900, व्यय=600\n2021 से 2025 तक मिलकर अर्जित कुल लाभ (करोड़ रु. में) कितना है?",
+      "optionsEn": [
+        "Rs. 860 Cr",
+        "Rs. 890 Cr",
+        "Rs. 930 Cr",
+        "Rs. 910 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 860 Cr",
+        "Rs. 890 Cr",
+        "Rs. 930 Cr",
+        "Rs. 910 Cr"
+      ],
+      "correctIndex": 1,
+      "trick": "Rev total (3190) - Exp total (2300) = 890! Ya year-wise: 80+140+120+250+300.",
+      "solutionSteps": [
+        "Profits: 80, 140, 120, 250, 300",
+        "Sum = 890",
+        "Total Profit = Rs. 890 Cr"
+      ],
+      "passageLines": [
+        "Revenue & Expenditure (in Rs. Cr) of Company X:",
+        "2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600",
+        "What is the total profit (in Rs. Cr) earned from 2021 to 2025 combined?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q028",
+      "ruleId": 0,
+      "topic": "Bar Graph DI - Profit%",
+      "questionEn": "Revenue & Expenditure (in Rs. Cr) of Company X:\n2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600\nWhat is the difference between average annual revenue and average annual expenditure?",
+      "questionHi": "कंपनी X का राजस्व और व्यय (करोड़ रु. में):\n2021: राजस्व=400, व्यय=320 ; 2022: राजस्व=540, व्यय=400 ; 2023: राजस्व=600, व्यय=480 ; 2024: राजस्व=750, व्यय=500 ; 2025: राजस्व=900, व्यय=600\nऔसत वार्षिक राजस्व और औसत वार्षिक व्यय के बीच अंतर क्या है?",
+      "optionsEn": [
+        "Rs. 168 Cr",
+        "Rs. 190 Cr",
+        "Rs. 178 Cr",
+        "Rs. 186 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 168 Cr",
+        "Rs. 190 Cr",
+        "Rs. 178 Cr",
+        "Rs. 186 Cr"
+      ],
+      "correctIndex": 2,
+      "trick": "Avg Rev - Avg Exp = Avg Profit = Total Profit / 5 = 890 / 5 = 178!",
+      "solutionSteps": [
+        "Total Profit = 890",
+        "Avg Profit = 890/5",
+        "= Rs. 178 Cr"
+      ],
+      "passageLines": [
+        "Revenue & Expenditure (in Rs. Cr) of Company X:",
+        "2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600",
+        "What is the difference between average annual revenue and average annual expenditure?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q029",
+      "ruleId": 0,
+      "topic": "Bar Graph DI - Profit%",
+      "questionEn": "Revenue & Expenditure (in Rs. Cr) of Company X:\n2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600\nWhat is the percentage increase in revenue from 2021 to 2025?",
+      "questionHi": "कंपनी X का राजस्व और व्यय (करोड़ रु. में):\n2021: राजस्व=400, व्यय=320 ; 2022: राजस्व=540, व्यय=400 ; 2023: राजस्व=600, व्यय=480 ; 2024: राजस्व=750, व्यय=500 ; 2025: राजस्व=900, व्यय=600\n2021 से 2025 तक राजस्व में प्रतिशत वृद्धि कितनी है?",
+      "optionsEn": [
+        "150%",
+        "125%",
+        "130%",
+        "115%"
+      ],
+      "optionsHi": [
+        "150%",
+        "125%",
+        "130%",
+        "115%"
+      ],
+      "correctIndex": 1,
+      "trick": "400 se 900 (+500); 500/400 = 5/4 = 125%!",
+      "solutionSteps": [
+        "Increase = 900-400 = 500",
+        "% Increase = (500/400)*100",
+        "= 125%"
+      ],
+      "passageLines": [
+        "Revenue & Expenditure (in Rs. Cr) of Company X:",
+        "2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600",
+        "What is the percentage increase in revenue from 2021 to 2025?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q030",
+      "ruleId": 0,
+      "topic": "Bar Graph DI - Profit%",
+      "questionEn": "Revenue & Expenditure (in Rs. Cr) of Company X:\n2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600\nFind the ratio of absolute profit in 2022 to absolute profit in 2025.",
+      "questionHi": "कंपनी X का राजस्व और व्यय (करोड़ रु. में):\n2021: राजस्व=400, व्यय=320 ; 2022: राजस्व=540, व्यय=400 ; 2023: राजस्व=600, व्यय=480 ; 2024: राजस्व=750, व्यय=500 ; 2025: राजस्व=900, व्यय=600\n2022 के कुल लाभ का 2025 के कुल लाभ से अनुपात ज्ञात कीजिए।",
+      "optionsEn": [
+        "7:15",
+        "15:7",
+        "8:15",
+        "7:16"
+      ],
+      "optionsHi": [
+        "7:15",
+        "15:7",
+        "8:15",
+        "7:16"
+      ],
+      "correctIndex": 0,
+      "trick": "140 aur 300 ko 20 se kaato => 7:15!",
+      "solutionSteps": [
+        "Profit 2022 = 140, Profit 2025 = 300",
+        "Ratio = 140:300",
+        "= 7:15"
+      ],
+      "passageLines": [
+        "Revenue & Expenditure (in Rs. Cr) of Company X:",
+        "2021: Rev=400, Exp=320 ; 2022: Rev=540, Exp=400 ; 2023: Rev=600, Exp=480 ; 2024: Rev=750, Exp=500 ; 2025: Rev=900, Exp=600",
+        "Find the ratio of absolute profit in 2022 to absolute profit in 2025."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q031",
+      "ruleId": 0,
+      "topic": "Caselet DI - Venn Diagram",
+      "questionEn": "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.\nHow many students do not prepare for any of the three exams?",
+      "questionHi": "300 छात्रों के एक कोचिंग संस्थान में IBPS, SBI और RRB की तैयारी: 20 तीनों की; 30 केवल IBPS व SBI; 25 केवल SBI व RRB; 15 केवल IBPS व RRB; 60 केवल IBPS; 70 केवल SBI; 50 केवल RRB; शेष किसी की नहीं।\nकितने छात्र तीनों में से किसी भी परीक्षा की तैयारी नहीं कर रहे हैं?",
+      "optionsEn": [
+        "35",
+        "30",
+        "25",
+        "40"
+      ],
+      "optionsHi": [
+        "35",
+        "30",
+        "25",
+        "40"
+      ],
+      "correctIndex": 1,
+      "trick": "Only wale (180) + 2-only wale (70) + all-3 (20) = 270; 300-270 = 30!",
+      "solutionSteps": [
+        "At least one = 60+70+50+30+25+15+20 = 270",
+        "None = 300-270",
+        "= 30"
+      ],
+      "passageLines": [
+        "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.",
+        "How many students do not prepare for any of the three exams?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q032",
+      "ruleId": 0,
+      "topic": "Caselet DI - Venn Diagram",
+      "questionEn": "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.\nHow many students prepare for at least two exams?",
+      "questionHi": "300 छात्रों के एक कोचिंग संस्थान में IBPS, SBI और RRB की तैयारी: 20 तीनों की; 30 केवल IBPS व SBI; 25 केवल SBI व RRB; 15 केवल IBPS व RRB; 60 केवल IBPS; 70 केवल SBI; 50 केवल RRB; शेष किसी की नहीं।\nकितने छात्र कम से कम दो परीक्षाओं की तैयारी कर रहे हैं?",
+      "optionsEn": [
+        "100",
+        "95",
+        "85",
+        "90"
+      ],
+      "optionsHi": [
+        "100",
+        "95",
+        "85",
+        "90"
+      ],
+      "correctIndex": 3,
+      "trick": "'At least 2' = exactly 2 + all 3 = 70 + 20 = 90!",
+      "solutionSteps": [
+        "Exactly 2 = 30+25+15 = 70",
+        "All 3 = 20",
+        "At least 2 = 70+20 = 90"
+      ],
+      "passageLines": [
+        "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.",
+        "How many students prepare for at least two exams?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q033",
+      "ruleId": 0,
+      "topic": "Caselet DI - Venn Diagram",
+      "questionEn": "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.\nFind the ratio of total students preparing for IBPS to total students preparing for SBI.",
+      "questionHi": "300 छात्रों के एक कोचिंग संस्थान में IBPS, SBI और RRB की तैयारी: 20 तीनों की; 30 केवल IBPS व SBI; 25 केवल SBI व RRB; 15 केवल IBPS व RRB; 60 केवल IBPS; 70 केवल SBI; 50 केवल RRB; शेष किसी की नहीं।\nIBPS की तैयारी करने वाले कुल छात्रों का SBI की तैयारी करने वाले कुल छात्रों से अनुपात ज्ञात कीजिए।",
+      "optionsEn": [
+        "26:29",
+        "25:29",
+        "25:30",
+        "29:25"
+      ],
+      "optionsHi": [
+        "26:29",
+        "25:29",
+        "25:30",
+        "29:25"
+      ],
+      "correctIndex": 1,
+      "trick": "Common overlapping + only sab jodo: IBPS=125, SBI=145; 5 se kato => 25:29!",
+      "solutionSteps": [
+        "IBPS total = 60+30+15+20 = 125, SBI total = 70+30+25+20 = 145",
+        "Ratio = 25:29"
+      ],
+      "passageLines": [
+        "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.",
+        "Find the ratio of total students preparing for IBPS to total students preparing for SBI."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q034",
+      "ruleId": 0,
+      "topic": "Caselet DI - Venn Diagram",
+      "questionEn": "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.\nStudents preparing for exactly one exam are what percent of total students?",
+      "questionHi": "300 छात्रों के एक कोचिंग संस्थान में IBPS, SBI और RRB की तैयारी: 20 तीनों की; 30 केवल IBPS व SBI; 25 केवल SBI व RRB; 15 केवल IBPS व RRB; 60 केवल IBPS; 70 केवल SBI; 50 केवल RRB; शेष किसी की नहीं।\nकेवल एक परीक्षा की तैयारी करने वाले छात्र, कुल छात्रों का कितने प्रतिशत हैं?",
+      "optionsEn": [
+        "55%",
+        "70%",
+        "60%",
+        "65%"
+      ],
+      "optionsHi": [
+        "55%",
+        "70%",
+        "60%",
+        "65%"
+      ],
+      "correctIndex": 2,
+      "trick": "60+70+50 = 180; 180/300 = 18/30 = 60%!",
+      "solutionSteps": [
+        "Exactly one = 60+70+50 = 180",
+        "% = (180/300)*100",
+        "= 60%"
+      ],
+      "passageLines": [
+        "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.",
+        "Students preparing for exactly one exam are what percent of total students?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q035",
+      "ruleId": 0,
+      "topic": "Caselet DI - Venn Diagram",
+      "questionEn": "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.\nHow many more students prepare for RRB than those preparing for none of the exams?",
+      "questionHi": "300 छात्रों के एक कोचिंग संस्थान में IBPS, SBI और RRB की तैयारी: 20 तीनों की; 30 केवल IBPS व SBI; 25 केवल SBI व RRB; 15 केवल IBPS व RRB; 60 केवल IBPS; 70 केवल SBI; 50 केवल RRB; शेष किसी की नहीं।\nRRB की तैयारी करने वाले छात्र, किसी की भी तैयारी न करने वाले छात्रों से कितने अधिक हैं?",
+      "optionsEn": [
+        "95",
+        "90",
+        "70",
+        "80"
+      ],
+      "optionsHi": [
+        "95",
+        "90",
+        "70",
+        "80"
+      ],
+      "correctIndex": 3,
+      "trick": "RRB total = 50+25+15+20 = 110; None = 30; 110-30 = 80!",
+      "solutionSteps": [
+        "RRB total = 110, None = 30",
+        "Difference = 110-30",
+        "= 80"
+      ],
+      "passageLines": [
+        "In a coaching institute of 300 students preparing for IBPS, SBI, and RRB: 20 prepare for all three; 30 for only IBPS & SBI; 25 for only SBI & RRB; 15 for only IBPS & RRB; 60 for only IBPS; 70 for only SBI; 50 for only RRB; rest prepare for none.",
+        "How many more students prepare for RRB than those preparing for none of the exams?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q036",
+      "ruleId": 0,
+      "topic": "Time & Work DI",
+      "questionEn": "Days taken alone to complete a banking audit project by 5 auditors:\nA: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days\nIn how many days can A, B, and C complete the audit working together?",
+      "questionHi": "5 ऑडिटरों द्वारा अकेले एक बैंक ऑडिट प्रोजेक्ट पूरा करने में लिए गए दिन:\nA: 12 दिन ; B: 15 दिन ; C: 20 दिन ; D: 24 दिन ; E: 30 दिन\nA, B और C मिलकर कार्य करते हुए ऑडिट कितने दिनों में पूरा कर सकते हैं?",
+      "optionsEn": [
+        "5.50 days",
+        "6 days",
+        "5 days",
+        "4.50 days"
+      ],
+      "optionsHi": [
+        "5.50 days",
+        "6 days",
+        "5 days",
+        "4.50 days"
+      ],
+      "correctIndex": 2,
+      "trick": "LCM = 120 units lo! Eff A=10, B=8, C=6 => Sum=24 => 120/24 = 5 days!",
+      "solutionSteps": [
+        "LCM(12,15,20,24,30)=120",
+        "Eff(A+B+C)=10+8+6=24",
+        "Days = 120/24 = 5 days"
+      ],
+      "passageLines": [
+        "Days taken alone to complete a banking audit project by 5 auditors:",
+        "A: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days",
+        "In how many days can A, B, and C complete the audit working together?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q037",
+      "ruleId": 0,
+      "topic": "Time & Work DI",
+      "questionEn": "Days taken alone to complete a banking audit project by 5 auditors:\nA: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days\nA and B work together for 4 days and leave. In how many days will C finish the remaining work?",
+      "questionHi": "5 ऑडिटरों द्वारा अकेले एक बैंक ऑडिट प्रोजेक्ट पूरा करने में लिए गए दिन:\nA: 12 दिन ; B: 15 दिन ; C: 20 दिन ; D: 24 दिन ; E: 30 दिन\nA और B 4 दिन मिलकर काम करते हैं और छोड़ देते हैं। शेष काम C कितने दिनों में पूरा करेगा?",
+      "optionsEn": [
+        "9 days",
+        "7 days",
+        "10 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "9 days",
+        "7 days",
+        "10 days",
+        "8 days"
+      ],
+      "correctIndex": 3,
+      "trick": "4*(10+8)=72 done, remaining 120-72=48; C=6/day => 48/6 = 8 days!",
+      "solutionSteps": [
+        "Work done by A+B in 4d = 4*(10+8) = 72",
+        "Remaining = 120-72 = 48",
+        "C's days = 48/6 = 8 days"
+      ],
+      "passageLines": [
+        "Days taken alone to complete a banking audit project by 5 auditors:",
+        "A: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days",
+        "A and B work together for 4 days and leave. In how many days will C finish the remaining work?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q038",
+      "ruleId": 0,
+      "topic": "Time & Work DI",
+      "questionEn": "Days taken alone to complete a banking audit project by 5 auditors:\nA: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days\nA, B, and D complete the audit together for Rs. 6900. What is D's share?",
+      "questionHi": "5 ऑडिटरों द्वारा अकेले एक बैंक ऑडिट प्रोजेक्ट पूरा करने में लिए गए दिन:\nA: 12 दिन ; B: 15 दिन ; C: 20 दिन ; D: 24 दिन ; E: 30 दिन\nA, B और D मिलकर रु. 6900 में ऑडिट पूरा करते हैं। D का हिस्सा कितना है?",
+      "optionsEn": [
+        "Rs. 1200",
+        "Rs. 1500",
+        "Rs. 1700",
+        "Rs. 1900"
+      ],
+      "optionsHi": [
+        "Rs. 1200",
+        "Rs. 1500",
+        "Rs. 1700",
+        "Rs. 1900"
+      ],
+      "correctIndex": 1,
+      "trick": "Paisa efficiency ke ratio (10:8:5 = 23) me banta hai! 6900/23 = 300 => D = 5*300 = 1500.",
+      "solutionSteps": [
+        "Eff ratio A:B:D = 10:8:5 (sum=23)",
+        "1 unit = 6900/23 = 300",
+        "D's share = 5*300 = Rs. 1500"
+      ],
+      "passageLines": [
+        "Days taken alone to complete a banking audit project by 5 auditors:",
+        "A: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days",
+        "A, B, and D complete the audit together for Rs. 6900. What is D's share?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q039",
+      "ruleId": 0,
+      "topic": "Time & Work DI",
+      "questionEn": "Days taken alone to complete a banking audit project by 5 auditors:\nA: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days\nIf A and B work on alternate days starting with A, in how many days will the audit be completed?",
+      "questionHi": "5 ऑडिटरों द्वारा अकेले एक बैंक ऑडिट प्रोजेक्ट पूरा करने में लिए गए दिन:\nA: 12 दिन ; B: 15 दिन ; C: 20 दिन ; D: 24 दिन ; E: 30 दिन\nयदि A और B बारी-बारी से (A से शुरू करके) काम करें, तो ऑडिट कितने दिनों में पूरा होगा?",
+      "optionsEn": [
+        "13.25 days",
+        "14 days",
+        "13 days",
+        "13.75 days"
+      ],
+      "optionsHi": [
+        "13.25 days",
+        "14 days",
+        "13 days",
+        "13.75 days"
+      ],
+      "correctIndex": 0,
+      "trick": "2 din ka pair = 10+8 = 18 units. 6 pairs = 12 din = 108 units. Day 13 A=10 (118), bache 2/8=0.25 din!",
+      "solutionSteps": [
+        "2-day cycle = 10+8 = 18 units",
+        "6 cycles (12d) = 108, Day 13 (A) = 118",
+        "Rem 2/8 = 0.25d, Total = 13.25 days"
+      ],
+      "passageLines": [
+        "Days taken alone to complete a banking audit project by 5 auditors:",
+        "A: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days",
+        "If A and B work on alternate days starting with A, in how many days will the audit be completed?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q040",
+      "ruleId": 0,
+      "topic": "Time & Work DI",
+      "questionEn": "Days taken alone to complete a banking audit project by 5 auditors:\nA: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days\nIn how many days can all five auditors together finish the project (rounded to 2 decimals)?",
+      "questionHi": "5 ऑडिटरों द्वारा अकेले एक बैंक ऑडिट प्रोजेक्ट पूरा करने में लिए गए दिन:\nA: 12 दिन ; B: 15 दिन ; C: 20 दिन ; D: 24 दिन ; E: 30 दिन\nसभी पाँच ऑडिटर मिलकर प्रोजेक्ट कितने दिनों में पूरा कर सकते हैं (2 दशमलव स्थानों तक)?",
+      "optionsEn": [
+        "3.14 days",
+        "4.64 days",
+        "4.14 days",
+        "3.64 days"
+      ],
+      "optionsHi": [
+        "3.14 days",
+        "4.64 days",
+        "4.14 days",
+        "3.64 days"
+      ],
+      "correctIndex": 3,
+      "trick": "Total eff = 10+8+6+5+4 = 33. Seedha 120/33 = 40/11 = 3.64 days!",
+      "solutionSteps": [
+        "Total Eff = 10+8+6+5+4 = 33",
+        "Days = 120/33 = 40/11",
+        "= 3.64 days"
+      ],
+      "passageLines": [
+        "Days taken alone to complete a banking audit project by 5 auditors:",
+        "A: 12 days ; B: 15 days ; C: 20 days ; D: 24 days ; E: 30 days",
+        "In how many days can all five auditors together finish the project (rounded to 2 decimals)?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q041",
+      "ruleId": 0,
+      "topic": "Markup & Discount DI",
+      "questionEn": "5 electronics items (Cost Price, Markup %, Discount % on MP):\nLaptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%\nWhat is the selling price of the Laptop?",
+      "questionHi": "5 इलेक्ट्रॉनिक्स वस्तुएँ (क्रय मूल्य, अंकित वृद्धि %, छूट %):\nलैपटॉप: 40000, 40%, 15% ; फ़ोन: 20000, 50%, 20% ; टैबलेट: 15000, 60%, 25% ; घड़ी: 8000, 50%, 10% ; ऑडियो: 5000, 80%, 30%\nलैपटॉप का विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "Rs. 48400",
+        "Rs. 48800",
+        "Rs. 47600",
+        "Rs. 46800"
+      ],
+      "optionsHi": [
+        "Rs. 48400",
+        "Rs. 48800",
+        "Rs. 47600",
+        "Rs. 46800"
+      ],
+      "correctIndex": 2,
+      "trick": "MP = 40000*1.4 = 56000; 15% discount = 8400 => SP = 47600!",
+      "solutionSteps": [
+        "MP = 40000 * 1.40 = 56000",
+        "Discount = 15% of 56000 = 8400",
+        "SP = Rs. 47600"
+      ],
+      "passageLines": [
+        "5 electronics items (Cost Price, Markup %, Discount % on MP):",
+        "Laptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%",
+        "What is the selling price of the Laptop?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q042",
+      "ruleId": 0,
+      "topic": "Markup & Discount DI",
+      "questionEn": "5 electronics items (Cost Price, Markup %, Discount % on MP):\nLaptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%\nWhat is the profit percentage earned on selling the Phone?",
+      "questionHi": "5 इलेक्ट्रॉनिक्स वस्तुएँ (क्रय मूल्य, अंकित वृद्धि %, छूट %):\nलैपटॉप: 40000, 40%, 15% ; फ़ोन: 20000, 50%, 20% ; टैबलेट: 15000, 60%, 25% ; घड़ी: 8000, 50%, 10% ; ऑडियो: 5000, 80%, 30%\nफ़ोन बेचने पर अर्जित लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "25%",
+        "30%",
+        "20%",
+        "15%"
+      ],
+      "optionsHi": [
+        "25%",
+        "30%",
+        "20%",
+        "15%"
+      ],
+      "correctIndex": 2,
+      "trick": "Successive formula: M - D - (M*D)/100 = 50 - 20 - 10 = 20%!",
+      "solutionSteps": [
+        "Profit% = M - D - MD/100",
+        "= 50 - 20 - (50*20)/100",
+        "= 20%"
+      ],
+      "passageLines": [
+        "5 electronics items (Cost Price, Markup %, Discount % on MP):",
+        "Laptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%",
+        "What is the profit percentage earned on selling the Phone?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q043",
+      "ruleId": 0,
+      "topic": "Markup & Discount DI",
+      "questionEn": "5 electronics items (Cost Price, Markup %, Discount % on MP):\nLaptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%\nFind the profit (in Rs.) earned on selling one Tablet.",
+      "questionHi": "5 इलेक्ट्रॉनिक्स वस्तुएँ (क्रय मूल्य, अंकित वृद्धि %, छूट %):\nलैपटॉप: 40000, 40%, 15% ; फ़ोन: 20000, 50%, 20% ; टैबलेट: 15000, 60%, 25% ; घड़ी: 8000, 50%, 10% ; ऑडियो: 5000, 80%, 30%\nएक टैबलेट बेचने पर अर्जित लाभ (रु. में) ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 3000",
+        "Rs. 2700",
+        "Rs. 3300",
+        "Rs. 3500"
+      ],
+      "optionsHi": [
+        "Rs. 3000",
+        "Rs. 2700",
+        "Rs. 3300",
+        "Rs. 3500"
+      ],
+      "correctIndex": 0,
+      "trick": "M=60, D=25 => Net% = 60-25-15 = 20%; 20% of 15000 = 3000!",
+      "solutionSteps": [
+        "MP = 24000, SP = 75% of 24000 = 18000",
+        "Profit = 18000-15000",
+        "= Rs. 3000"
+      ],
+      "passageLines": [
+        "5 electronics items (Cost Price, Markup %, Discount % on MP):",
+        "Laptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%",
+        "Find the profit (in Rs.) earned on selling one Tablet."
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q044",
+      "ruleId": 0,
+      "topic": "Markup & Discount DI",
+      "questionEn": "5 electronics items (Cost Price, Markup %, Discount % on MP):\nLaptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%\nWhat is the total discount (in Rs.) given on Watch and Audio combined?",
+      "questionHi": "5 इलेक्ट्रॉनिक्स वस्तुएँ (क्रय मूल्य, अंकित वृद्धि %, छूट %):\nलैपटॉप: 40000, 40%, 15% ; फ़ोन: 20000, 50%, 20% ; टैबलेट: 15000, 60%, 25% ; घड़ी: 8000, 50%, 10% ; ऑडियो: 5000, 80%, 30%\nघड़ी और ऑडियो पर मिलाकर दी गई कुल छूट (रु. में) कितनी है?",
+      "optionsEn": [
+        "Rs. 4300",
+        "Rs. 4100",
+        "Rs. 3600",
+        "Rs. 3900"
+      ],
+      "optionsHi": [
+        "Rs. 4300",
+        "Rs. 4100",
+        "Rs. 3600",
+        "Rs. 3900"
+      ],
+      "correctIndex": 3,
+      "trick": "Watch MP=12000 (10%=1200), Audio MP=9000 (30%=2700); sum = 3900!",
+      "solutionSteps": [
+        "Watch disc = 10% of 12000 = 1200, Audio disc = 30% of 9000 = 2700",
+        "Total = Rs. 3900"
+      ],
+      "passageLines": [
+        "5 electronics items (Cost Price, Markup %, Discount % on MP):",
+        "Laptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%",
+        "What is the total discount (in Rs.) given on Watch and Audio combined?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q045",
+      "ruleId": 0,
+      "topic": "Markup & Discount DI",
+      "questionEn": "5 electronics items (Cost Price, Markup %, Discount % on MP):\nLaptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%\nIf one unit of each item is sold, what is the overall profit percentage (rounded to 2 decimals)?",
+      "questionHi": "5 इलेक्ट्रॉनिक्स वस्तुएँ (क्रय मूल्य, अंकित वृद्धि %, छूट %):\nलैपटॉप: 40000, 40%, 15% ; फ़ोन: 20000, 50%, 20% ; टैबलेट: 15000, 60%, 25% ; घड़ी: 8000, 50%, 10% ; ऑडियो: 5000, 80%, 30%\nयदि प्रत्येक वस्तु की एक इकाई बेची जाए, तो समग्र लाभ प्रतिशत क्या है (2 दशमलव तक)?",
+      "optionsEn": [
+        "23.25%",
+        "20.25%",
+        "22.25%",
+        "21.25%"
+      ],
+      "optionsHi": [
+        "23.25%",
+        "20.25%",
+        "22.25%",
+        "21.25%"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabka net profit jodo: 7600+4000+3000+2800+1300 = 18700; Total CP = 88000!",
+      "solutionSteps": [
+        "Total Profit = 18700, Total CP = 88000",
+        "Overall % = (18700/88000)*100",
+        "= 21.25%"
+      ],
+      "passageLines": [
+        "5 electronics items (Cost Price, Markup %, Discount % on MP):",
+        "Laptop: 40000, 40%, 15% ; Phone: 20000, 50%, 20% ; Tablet: 15000, 60%, 25% ; Watch: 8000, 50%, 10% ; Audio: 5000, 80%, 30%",
+        "If one unit of each item is sold, what is the overall profit percentage (rounded to 2 decimals)?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q046",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation DI",
+      "questionEn": "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nIf V1 and V2 are mixed completely, what is the new Milk:Water ratio?",
+      "questionHi": "दूध और पानी के मिश्रण वाले 5 बर्तन (कुल लीटर, दूध:पानी अनुपात):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nयदि V1 और V2 को पूरी तरह मिला दिया जाए, तो दूध:पानी का नया अनुपात क्या होगा?",
+      "optionsEn": [
+        "19:10",
+        "9:19",
+        "20:9",
+        "19:9"
+      ],
+      "optionsHi": [
+        "19:10",
+        "9:19",
+        "20:9",
+        "19:9"
+      ],
+      "correctIndex": 3,
+      "trick": "V1: M=35, W=25; V2: M=60, W=20 => Total 95:45 => 5 se kaato = 19:9!",
+      "solutionSteps": [
+        "Milk = 35+60 = 95L, Water = 25+20 = 45L",
+        "Ratio = 95:45",
+        "= 19:9"
+      ],
+      "passageLines": [
+        "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):",
+        "V1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3",
+        "If V1 and V2 are mixed completely, what is the new Milk:Water ratio?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q047",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation DI",
+      "questionEn": "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nHow many litres of water should be added to V3 so that Milk:Water becomes 1:1?",
+      "questionHi": "दूध और पानी के मिश्रण वाले 5 बर्तन (कुल लीटर, दूध:पानी अनुपात):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nV3 में कितने लीटर पानी मिलाया जाए कि दूध:पानी का अनुपात 1:1 हो जाए?",
+      "optionsEn": [
+        "30 L",
+        "15 L",
+        "20 L",
+        "25 L"
+      ],
+      "optionsHi": [
+        "30 L",
+        "15 L",
+        "20 L",
+        "25 L"
+      ],
+      "correctIndex": 2,
+      "trick": "V3 me M=60, W=40 hai; 1:1 ke liye W ko M ke barabar karo => +20L!",
+      "solutionSteps": [
+        "V3 has Milk=60L, Water=40L",
+        "Need Water=60L",
+        "Add = 60-40 = 20 L"
+      ],
+      "passageLines": [
+        "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):",
+        "V1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3",
+        "How many litres of water should be added to V3 so that Milk:Water becomes 1:1?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q048",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation DI",
+      "questionEn": "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nIf 20L of mixture is drawn from V5 and replaced with pure milk, what is the final Milk:Water ratio?",
+      "questionHi": "दूध और पानी के मिश्रण वाले 5 बर्तन (कुल लीटर, दूध:पानी अनुपात):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nयदि V5 से 20L मिश्रण निकालकर शुद्ध दूध से बदल दिया जाए, तो अंतिम दूध:पानी अनुपात क्या होगा?",
+      "optionsEn": [
+        "3:2",
+        "4:1",
+        "3:1",
+        "1:3"
+      ],
+      "optionsHi": [
+        "3:2",
+        "4:1",
+        "3:1",
+        "1:3"
+      ],
+      "correctIndex": 2,
+      "trick": "Water sirf 7:3 me nikalta hai: 20L me 6L water gaya => 36-6=30L water bacha, milk=90L => 3:1!",
+      "solutionSteps": [
+        "20L removed in 7:3 -> 14L M, 6L W",
+        "Final: M=84-14+20=90L, W=36-6=30L",
+        "Ratio = 90:30 = 3:1"
+      ],
+      "passageLines": [
+        "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):",
+        "V1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3",
+        "If 20L of mixture is drawn from V5 and replaced with pure milk, what is the final Milk:Water ratio?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q049",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation DI",
+      "questionEn": "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nWhat is the total quantity of pure milk across all five vessels?",
+      "questionHi": "दूध और पानी के मिश्रण वाले 5 बर्तन (कुल लीटर, दूध:पानी अनुपात):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nसभी पाँच बर्तनों में शुद्ध दूध की कुल मात्रा कितनी है?",
+      "optionsEn": [
+        "289 L",
+        "299 L",
+        "309 L",
+        "274 L"
+      ],
+      "optionsHi": [
+        "289 L",
+        "299 L",
+        "309 L",
+        "274 L"
+      ],
+      "correctIndex": 0,
+      "trick": "Milk counts: 35, 60, 60, 50, 84 => jodo = 289L!",
+      "solutionSteps": [
+        "Milk: V1=35, V2=60, V3=60, V4=50, V5=84",
+        "Sum = 289 L"
+      ],
+      "passageLines": [
+        "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):",
+        "V1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3",
+        "What is the total quantity of pure milk across all five vessels?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q050",
+      "ruleId": 0,
+      "topic": "Mixture & Alligation DI",
+      "questionEn": "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nWater in V4 is what percent of total water in all five vessels (rounded to 2 decimals)?",
+      "questionHi": "दूध और पानी के मिश्रण वाले 5 बर्तन (कुल लीटर, दूध:पानी अनुपात):\nV1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3\nV4 में पानी, सभी पाँच बर्तनों के कुल पानी का कितने प्रतिशत है (2 दशमलव तक)?",
+      "optionsEn": [
+        "22.84%",
+        "24.84%",
+        "26.84%",
+        "28.84%"
+      ],
+      "optionsHi": [
+        "22.84%",
+        "24.84%",
+        "26.84%",
+        "28.84%"
+      ],
+      "correctIndex": 1,
+      "trick": "Total L = 450, Total M = 289 => Total W = 161. V4 W = 40 => 40/161!",
+      "solutionSteps": [
+        "V4 Water = 40L, Total Water = 450-289 = 161L",
+        "% = (40/161)*100",
+        "= 24.84%"
+      ],
+      "passageLines": [
+        "5 vessels containing Milk & Water mixtures (Total Litres, Milk:Water Ratio):",
+        "V1: 60L, 7:5 ; V2: 80L, 3:1 ; V3: 100L, 3:2 ; V4: 90L, 5:4 ; V5: 120L, 7:3",
+        "Water in V4 is what percent of total water in all five vessels (rounded to 2 decimals)?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q051",
+      "ruleId": 0,
+      "topic": "SI & CI DI",
+      "questionEn": "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):\nA: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI\nFind the compound interest earned from scheme A.",
+      "questionHi": "5 बैंक निवेश योजनाएँ (मूलधन, वार्षिक दर%, समय वर्ष, प्रकार):\nA: रु.10000, 10%, 2 वर्ष, चक्रवृद्धि ; B: रु.12000, 8%, 3 वर्ष, साधारण ; C: रु.15000, 10%, 2 वर्ष, साधारण ; D: रु.20000, 5%, 2 वर्ष, चक्रवृद्धि ; E: रु.8000, 10%, 3 वर्ष, चक्रवृद्धि\nयोजना A से अर्जित चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 2000",
+        "Rs. 2100",
+        "Rs. 2300",
+        "Rs. 2200"
+      ],
+      "optionsHi": [
+        "Rs. 2000",
+        "Rs. 2100",
+        "Rs. 2300",
+        "Rs. 2200"
+      ],
+      "correctIndex": 1,
+      "trick": "10% 2yr CI = 21% direct! 21% of 10000 = 2100.",
+      "solutionSteps": [
+        "CI% = 10+10+100/100 = 21%",
+        "CI = 21% of 10000",
+        "= Rs. 2100"
+      ],
+      "passageLines": [
+        "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):",
+        "A: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI",
+        "Find the compound interest earned from scheme A."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q052",
+      "ruleId": 0,
+      "topic": "SI & CI DI",
+      "questionEn": "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):\nA: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI\nFind the compound interest earned from scheme E.",
+      "questionHi": "5 बैंक निवेश योजनाएँ (मूलधन, वार्षिक दर%, समय वर्ष, प्रकार):\nA: रु.10000, 10%, 2 वर्ष, चक्रवृद्धि ; B: रु.12000, 8%, 3 वर्ष, साधारण ; C: रु.15000, 10%, 2 वर्ष, साधारण ; D: रु.20000, 5%, 2 वर्ष, चक्रवृद्धि ; E: रु.8000, 10%, 3 वर्ष, चक्रवृद्धि\nयोजना E से अर्जित चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 2748",
+        "Rs. 2648",
+        "Rs. 2888",
+        "Rs. 2548"
+      ],
+      "optionsHi": [
+        "Rs. 2748",
+        "Rs. 2648",
+        "Rs. 2888",
+        "Rs. 2548"
+      ],
+      "correctIndex": 1,
+      "trick": "10% 3yr CI = 33.1% ya ratio 1000:1331! 8*331 = 2648.",
+      "solutionSteps": [
+        "Amount = 8000*(1.1)^3 = 8*1331 = 10648",
+        "CI = 10648-8000",
+        "= Rs. 2648"
+      ],
+      "passageLines": [
+        "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):",
+        "A: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI",
+        "Find the compound interest earned from scheme E."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q053",
+      "ruleId": 0,
+      "topic": "SI & CI DI",
+      "questionEn": "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):\nA: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI\nWhat is the difference between interest from scheme C and scheme D?",
+      "questionHi": "5 बैंक निवेश योजनाएँ (मूलधन, वार्षिक दर%, समय वर्ष, प्रकार):\nA: रु.10000, 10%, 2 वर्ष, चक्रवृद्धि ; B: रु.12000, 8%, 3 वर्ष, साधारण ; C: रु.15000, 10%, 2 वर्ष, साधारण ; D: रु.20000, 5%, 2 वर्ष, चक्रवृद्धि ; E: रु.8000, 10%, 3 वर्ष, चक्रवृद्धि\nयोजना C और योजना D के ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "Rs. 1150",
+        "Rs. 800",
+        "Rs. 1050",
+        "Rs. 950"
+      ],
+      "optionsHi": [
+        "Rs. 1150",
+        "Rs. 800",
+        "Rs. 1050",
+        "Rs. 950"
+      ],
+      "correctIndex": 3,
+      "trick": "5% 2yr CI = 10.25% => 2050. SI C = 3000. Diff = 950!",
+      "solutionSteps": [
+        "Int C = 3000, Int D = 20000*10.25% = 2050",
+        "Diff = Rs. 950"
+      ],
+      "passageLines": [
+        "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):",
+        "A: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI",
+        "What is the difference between interest from scheme C and scheme D?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q054",
+      "ruleId": 0,
+      "topic": "SI & CI DI",
+      "questionEn": "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):\nA: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI\nFind the total interest earned from schemes A and B together.",
+      "questionHi": "5 बैंक निवेश योजनाएँ (मूलधन, वार्षिक दर%, समय वर्ष, प्रकार):\nA: रु.10000, 10%, 2 वर्ष, चक्रवृद्धि ; B: रु.12000, 8%, 3 वर्ष, साधारण ; C: रु.15000, 10%, 2 वर्ष, साधारण ; D: रु.20000, 5%, 2 वर्ष, चक्रवृद्धि ; E: रु.8000, 10%, 3 वर्ष, चक्रवृद्धि\nयोजना A और B से मिलकर अर्जित कुल ब्याज ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 4800",
+        "Rs. 5160",
+        "Rs. 4980",
+        "Rs. 5220"
+      ],
+      "optionsHi": [
+        "Rs. 4800",
+        "Rs. 5160",
+        "Rs. 4980",
+        "Rs. 5220"
+      ],
+      "correctIndex": 2,
+      "trick": "A=2100, B=24%*12000=2880; jodo = 4980!",
+      "solutionSteps": [
+        "Int A = 2100, Int B = 12000*8*3/100 = 2880",
+        "Total = Rs. 4980"
+      ],
+      "passageLines": [
+        "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):",
+        "A: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI",
+        "Find the total interest earned from schemes A and B together."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q055",
+      "ruleId": 0,
+      "topic": "SI & CI DI",
+      "questionEn": "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):\nA: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI\nWhat is the total interest earned across all five schemes?",
+      "questionHi": "5 बैंक निवेश योजनाएँ (मूलधन, वार्षिक दर%, समय वर्ष, प्रकार):\nA: रु.10000, 10%, 2 वर्ष, चक्रवृद्धि ; B: रु.12000, 8%, 3 वर्ष, साधारण ; C: रु.15000, 10%, 2 वर्ष, साधारण ; D: रु.20000, 5%, 2 वर्ष, चक्रवृद्धि ; E: रु.8000, 10%, 3 वर्ष, चक्रवृद्धि\nसभी पाँच योजनाओं से अर्जित कुल ब्याज कितना है?",
+      "optionsEn": [
+        "Rs. 12378",
+        "Rs. 13178",
+        "Rs. 12678",
+        "Rs. 12978"
+      ],
+      "optionsHi": [
+        "Rs. 12378",
+        "Rs. 13178",
+        "Rs. 12678",
+        "Rs. 12978"
+      ],
+      "correctIndex": 2,
+      "trick": "A=2100, B=2880, C=3000, D=2050, E=2648 => unit digit 8 ek hi baar!",
+      "solutionSteps": [
+        "2100+2880+3000+2050+2648",
+        "Sum = Rs. 12678"
+      ],
+      "passageLines": [
+        "5 bank investment schemes (Principal, Rate% p.a., Time yrs, Type):",
+        "A: Rs.10000, 10%, 2y, CI ; B: Rs.12000, 8%, 3y, SI ; C: Rs.15000, 10%, 2y, SI ; D: Rs.20000, 5%, 2y, CI ; E: Rs.8000, 10%, 3y, CI",
+        "What is the total interest earned across all five schemes?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q056",
+      "ruleId": 0,
+      "topic": "Boats & Streams DI",
+      "questionEn": "Speed of boat in still water & stream speed (km/hr) in 5 rivers:\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nFind total time to travel 144 km downstream and return upstream in R1.",
+      "questionHi": "5 नदियों में शांत जल में नाव की चाल और धारा की चाल (किमी/घंटा):\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nR1 में 144 किमी धारा के अनुकूल जाने और प्रतिकूल लौटने में कुल समय ज्ञात कीजिए।",
+      "optionsEn": [
+        "22 hrs",
+        "19 hrs",
+        "20 hrs",
+        "21 hrs"
+      ],
+      "optionsHi": [
+        "22 hrs",
+        "19 hrs",
+        "20 hrs",
+        "21 hrs"
+      ],
+      "correctIndex": 2,
+      "trick": "Down=18, Up=12 mental rakho; 144/18 + 144/12 seedhe!",
+      "solutionSteps": [
+        "Down=18 km/hr, Up=12 km/hr",
+        "Time = 144/18 + 144/12",
+        "= 20 hrs"
+      ],
+      "passageLines": [
+        "Speed of boat in still water & stream speed (km/hr) in 5 rivers:",
+        "R1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)",
+        "Find total time to travel 144 km downstream and return upstream in R1."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q057",
+      "ruleId": 0,
+      "topic": "Boats & Streams DI",
+      "questionEn": "Speed of boat in still water & stream speed (km/hr) in 5 rivers:\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nFind time taken to row 120 km upstream in R2.",
+      "questionHi": "5 नदियों में शांत जल में नाव की चाल और धारा की चाल (किमी/घंटा):\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nR2 में धारा के प्रतिकूल 120 किमी जाने में लगा समय ज्ञात कीजिए।",
+      "optionsEn": [
+        "11 hrs",
+        "12 hrs",
+        "10 hrs",
+        "9 hrs"
+      ],
+      "optionsHi": [
+        "11 hrs",
+        "12 hrs",
+        "10 hrs",
+        "9 hrs"
+      ],
+      "correctIndex": 2,
+      "trick": "Upstream = B - S = 12; 120/12 = 10!",
+      "solutionSteps": [
+        "Upstream speed = 18-6 = 12 km/hr",
+        "Time = 120/12 = 10 hrs"
+      ],
+      "passageLines": [
+        "Speed of boat in still water & stream speed (km/hr) in 5 rivers:",
+        "R1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)",
+        "Find time taken to row 120 km upstream in R2."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q058",
+      "ruleId": 0,
+      "topic": "Boats & Streams DI",
+      "questionEn": "Speed of boat in still water & stream speed (km/hr) in 5 rivers:\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nFind time taken to travel 168 km downstream in R3.",
+      "questionHi": "5 नदियों में शांत जल में नाव की चाल और धारा की चाल (किमी/घंटा):\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nR3 में धारा के अनुकूल 168 किमी जाने में लगा समय ज्ञात कीजिए।",
+      "optionsEn": [
+        "6 hrs",
+        "7 hrs",
+        "8 hrs",
+        "9 hrs"
+      ],
+      "optionsHi": [
+        "6 hrs",
+        "7 hrs",
+        "8 hrs",
+        "9 hrs"
+      ],
+      "correctIndex": 1,
+      "trick": "Downstream = B + S = 24; 168/24 = 7!",
+      "solutionSteps": [
+        "Downstream speed = 20+4 = 24 km/hr",
+        "Time = 168/24 = 7 hrs"
+      ],
+      "passageLines": [
+        "Speed of boat in still water & stream speed (km/hr) in 5 rivers:",
+        "R1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)",
+        "Find time taken to travel 168 km downstream in R3."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q059",
+      "ruleId": 0,
+      "topic": "Boats & Streams DI",
+      "questionEn": "Speed of boat in still water & stream speed (km/hr) in 5 rivers:\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nFind total time to travel 96 km downstream and return upstream in R4.",
+      "questionHi": "5 नदियों में शांत जल में नाव की चाल और धारा की चाल (किमी/घंटा):\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nR4 में 96 किमी धारा के अनुकूल जाने और प्रतिकूल लौटने में कुल समय ज्ञात कीजिए।",
+      "optionsEn": [
+        "13 hrs",
+        "15 hrs",
+        "16 hrs",
+        "14 hrs"
+      ],
+      "optionsHi": [
+        "13 hrs",
+        "15 hrs",
+        "16 hrs",
+        "14 hrs"
+      ],
+      "correctIndex": 3,
+      "trick": "Down=16, Up=12 mental rakho; 96/16 + 96/12 seedhe!",
+      "solutionSteps": [
+        "Down=16 km/hr, Up=12 km/hr",
+        "Time = 96/16 + 96/12",
+        "= 14 hrs"
+      ],
+      "passageLines": [
+        "Speed of boat in still water & stream speed (km/hr) in 5 rivers:",
+        "R1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)",
+        "Find total time to travel 96 km downstream and return upstream in R4."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q060",
+      "ruleId": 0,
+      "topic": "Boats & Streams DI",
+      "questionEn": "Speed of boat in still water & stream speed (km/hr) in 5 rivers:\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nHow many more hours does it take to travel 180 km upstream than downstream in R5?",
+      "questionHi": "5 नदियों में शांत जल में नाव की चाल और धारा की चाल (किमी/घंटा):\nR1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)\nR5 में 180 किमी प्रतिकूल जाने में अनुकूल की तुलना में कितने घंटे अधिक लगते हैं?",
+      "optionsEn": [
+        "3 hrs",
+        "2.50 hrs",
+        "4.50 hrs",
+        "3.50 hrs"
+      ],
+      "optionsHi": [
+        "3 hrs",
+        "2.50 hrs",
+        "4.50 hrs",
+        "3.50 hrs"
+      ],
+      "correctIndex": 0,
+      "trick": "Up=20, Down=30 => 180/20 - 180/30 = 9 - 6!",
+      "solutionSteps": [
+        "Up time = 180/20 = 9, Down time = 180/30 = 6",
+        "Diff = 3 hrs"
+      ],
+      "passageLines": [
+        "Speed of boat in still water & stream speed (km/hr) in 5 rivers:",
+        "R1: (15, 3) ; R2: (18, 6) ; R3: (20, 4) ; R4: (14, 2) ; R5: (25, 5)",
+        "How many more hours does it take to travel 180 km upstream than downstream in R5?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q061",
+      "ruleId": 0,
+      "topic": "Probability DI",
+      "questionEn": "3 bags of colored balls:\nBag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green\n2 balls are drawn from Bag A. Probability that both are Red?",
+      "questionHi": "रंगीन गेंदों के 3 थैले:\nथैला A: 4 लाल, 5 नीली, 3 हरी ; थैला B: 6 लाल, 4 नीली, 2 हरी ; थैला C: 5 लाल, 3 नीली, 7 हरी\nथैला A से 2 गेंदें निकाली जाती हैं। दोनों के लाल होने की प्रायिकता?",
+      "optionsEn": [
+        "2/11",
+        "1/6",
+        "1/8",
+        "1/11"
+      ],
+      "optionsHi": [
+        "2/11",
+        "1/6",
+        "1/8",
+        "1/11"
+      ],
+      "correctIndex": 3,
+      "trick": "4/12 * 3/11 = 12/132 = 1/11! Without replacement = step-by-step reduce.",
+      "solutionSteps": [
+        "Fav = C(4,2)=6, Total = C(12,2)=66",
+        "P = 6/66 = 1/11"
+      ],
+      "passageLines": [
+        "3 bags of colored balls:",
+        "Bag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green",
+        "2 balls are drawn from Bag A. Probability that both are Red?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q062",
+      "ruleId": 0,
+      "topic": "Probability DI",
+      "questionEn": "3 bags of colored balls:\nBag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green\n2 balls are drawn from Bag B. Probability that 1 is Red and 1 is Blue?",
+      "questionHi": "रंगीन गेंदों के 3 थैले:\nथैला A: 4 लाल, 5 नीली, 3 हरी ; थैला B: 6 लाल, 4 नीली, 2 हरी ; थैला C: 5 लाल, 3 नीली, 7 हरी\nथैला B से 2 गेंदें निकाली जाती हैं। 1 लाल और 1 नीली होने की प्रायिकता?",
+      "optionsEn": [
+        "5/11",
+        "3/11",
+        "2/11",
+        "4/11"
+      ],
+      "optionsHi": [
+        "5/11",
+        "3/11",
+        "2/11",
+        "4/11"
+      ],
+      "correctIndex": 3,
+      "trick": "2 order cases (RB, BR) hai to 2*6*4 / (12*11) = 48/132 = 4/11!",
+      "solutionSteps": [
+        "Fav = 6*4 = 24, Total = C(12,2) = 66",
+        "P = 24/66 = 4/11"
+      ],
+      "passageLines": [
+        "3 bags of colored balls:",
+        "Bag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green",
+        "2 balls are drawn from Bag B. Probability that 1 is Red and 1 is Blue?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q063",
+      "ruleId": 0,
+      "topic": "Probability DI",
+      "questionEn": "3 bags of colored balls:\nBag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green\n2 balls are drawn from Bag C. Probability that neither is Green?",
+      "questionHi": "रंगीन गेंदों के 3 थैले:\nथैला A: 4 लाल, 5 नीली, 3 हरी ; थैला B: 6 लाल, 4 नीली, 2 हरी ; थैला C: 5 लाल, 3 नीली, 7 हरी\nथैला C से 2 गेंदें निकाली जाती हैं। किसी के भी हरी न होने की प्रायिकता?",
+      "optionsEn": [
+        "3/7",
+        "2/5",
+        "4/15",
+        "1/3"
+      ],
+      "optionsHi": [
+        "3/7",
+        "2/5",
+        "4/15",
+        "1/3"
+      ],
+      "correctIndex": 2,
+      "trick": "Non-green = 5+3 = 8 out of 15; (8*7)/(15*14) = 4/15!",
+      "solutionSteps": [
+        "Non-green = 8, Total = 15",
+        "P = C(8,2)/C(15,2) = 28/105 = 4/15"
+      ],
+      "passageLines": [
+        "3 bags of colored balls:",
+        "Bag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green",
+        "2 balls are drawn from Bag C. Probability that neither is Green?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q064",
+      "ruleId": 0,
+      "topic": "Probability DI",
+      "questionEn": "3 bags of colored balls:\nBag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green\n1 ball is drawn from Bag A and 1 from Bag B. Probability both are Blue?",
+      "questionHi": "रंगीन गेंदों के 3 थैले:\nथैला A: 4 लाल, 5 नीली, 3 हरी ; थैला B: 6 लाल, 4 नीली, 2 हरी ; थैला C: 5 लाल, 3 नीली, 7 हरी\nथैला A और B प्रत्येक से 1 गेंद निकाली जाती है। दोनों के नीली होने की प्रायिकता?",
+      "optionsEn": [
+        "5/24",
+        "5/36",
+        "7/36",
+        "1/6"
+      ],
+      "optionsHi": [
+        "5/24",
+        "5/36",
+        "7/36",
+        "1/6"
+      ],
+      "correctIndex": 1,
+      "trick": "Independent events hai => sidha multiply: (5/12) * (4/12) = 5/36!",
+      "solutionSteps": [
+        "P(Blue A) = 5/12, P(Blue B) = 4/12",
+        "P = (5/12)*(4/12) = 5/36"
+      ],
+      "passageLines": [
+        "3 bags of colored balls:",
+        "Bag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green",
+        "1 ball is drawn from Bag A and 1 from Bag B. Probability both are Blue?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q065",
+      "ruleId": 0,
+      "topic": "Probability DI",
+      "questionEn": "3 bags of colored balls:\nBag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green\n2 balls are drawn from Bag C. Probability both are of same color?",
+      "questionHi": "रंगीन गेंदों के 3 थैले:\nथैला A: 4 लाल, 5 नीली, 3 हरी ; थैला B: 6 लाल, 4 नीली, 2 हरी ; थैला C: 5 लाल, 3 नीली, 7 हरी\nथैला C से 2 गेंदें निकाली जाती हैं। दोनों के एक ही रंग के होने की प्रायिकता?",
+      "optionsEn": [
+        "11/35",
+        "34/105",
+        "2/7",
+        "1/3"
+      ],
+      "optionsHi": [
+        "11/35",
+        "34/105",
+        "2/7",
+        "1/3"
+      ],
+      "correctIndex": 1,
+      "trick": "Same color = RR + BB + GG = 10+3+21 = 34; 34/105!",
+      "solutionSteps": [
+        "Fav = C(5,2)+C(3,2)+C(7,2) = 10+3+21 = 34",
+        "Total = C(15,2) = 105",
+        "P = 34/105"
+      ],
+      "passageLines": [
+        "3 bags of colored balls:",
+        "Bag A: 4 Red, 5 Blue, 3 Green ; Bag B: 6 Red, 4 Blue, 2 Green ; Bag C: 5 Red, 3 Blue, 7 Green",
+        "2 balls are drawn from Bag C. Probability both are of same color?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q066",
+      "ruleId": 0,
+      "topic": "Mensuration DI",
+      "questionEn": "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):\nP1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45\nWhat is the total fencing cost of plot P1?",
+      "questionHi": "5 प्लॉटों का विवरण (आकार, मीटर में माप, बाड़ लगाने की लागत रु./मी.):\nP1: आयत 40x30, रु.50 ; P2: वर्ग भुजा 25, रु.40 ; P3: वृत्त त्रिज्या 14, रु.60 (pi=22/7) ; P4: आयत 50x20, रु.30 ; P5: वर्ग भुजा 32, रु.45\nप्लॉट P1 पर बाड़ लगाने की कुल लागत क्या है?",
+      "optionsEn": [
+        "Rs. 7000",
+        "Rs. 8000",
+        "Rs. 6000",
+        "Rs. 7500"
+      ],
+      "optionsHi": [
+        "Rs. 7000",
+        "Rs. 8000",
+        "Rs. 6000",
+        "Rs. 7500"
+      ],
+      "correctIndex": 0,
+      "trick": "Perimeter = 2*(40+30) = 140m; 140*50 = 7000!",
+      "solutionSteps": [
+        "Perimeter = 140m",
+        "Cost = 140*50",
+        "= Rs. 7000"
+      ],
+      "passageLines": [
+        "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):",
+        "P1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45",
+        "What is the total fencing cost of plot P1?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q067",
+      "ruleId": 0,
+      "topic": "Mensuration DI",
+      "questionEn": "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):\nP1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45\nWhat is the area (in sq. m) of circular plot P3?",
+      "questionHi": "5 प्लॉटों का विवरण (आकार, मीटर में माप, बाड़ लगाने की लागत रु./मी.):\nP1: आयत 40x30, रु.50 ; P2: वर्ग भुजा 25, रु.40 ; P3: वृत्त त्रिज्या 14, रु.60 (pi=22/7) ; P4: आयत 50x20, रु.30 ; P5: वर्ग भुजा 32, रु.45\nवृत्ताकार प्लॉट P3 का क्षेत्रफल (वर्ग मी. में) क्या है?",
+      "optionsEn": [
+        "588 sq. m",
+        "672 sq. m",
+        "644 sq. m",
+        "616 sq. m"
+      ],
+      "optionsHi": [
+        "588 sq. m",
+        "672 sq. m",
+        "644 sq. m",
+        "616 sq. m"
+      ],
+      "correctIndex": 3,
+      "trick": "r=7 => area 154; r double (14) => area 4x = 616!",
+      "solutionSteps": [
+        "Area = (22/7)*14*14",
+        "= 22*2*14 = 616 sq. m"
+      ],
+      "passageLines": [
+        "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):",
+        "P1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45",
+        "What is the area (in sq. m) of circular plot P3?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q068",
+      "ruleId": 0,
+      "topic": "Mensuration DI",
+      "questionEn": "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):\nP1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45\nWhat is the total fencing cost of plot P3?",
+      "questionHi": "5 प्लॉटों का विवरण (आकार, मीटर में माप, बाड़ लगाने की लागत रु./मी.):\nP1: आयत 40x30, रु.50 ; P2: वर्ग भुजा 25, रु.40 ; P3: वृत्त त्रिज्या 14, रु.60 (pi=22/7) ; P4: आयत 50x20, रु.30 ; P5: वर्ग भुजा 32, रु.45\nप्लॉट P3 पर बाड़ लगाने की कुल लागत क्या है?",
+      "optionsEn": [
+        "Rs. 5040",
+        "Rs. 5280",
+        "Rs. 5600",
+        "Rs. 4800"
+      ],
+      "optionsHi": [
+        "Rs. 5040",
+        "Rs. 5280",
+        "Rs. 5600",
+        "Rs. 4800"
+      ],
+      "correctIndex": 1,
+      "trick": "r=7 => circumference 44; r=14 => 88m; 88*60 = 5280!",
+      "solutionSteps": [
+        "Circumference = 2*(22/7)*14 = 88m",
+        "Cost = 88*60 = Rs. 5280"
+      ],
+      "passageLines": [
+        "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):",
+        "P1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45",
+        "What is the total fencing cost of plot P3?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q069",
+      "ruleId": 0,
+      "topic": "Mensuration DI",
+      "questionEn": "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):\nP1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45\nWhat is the difference between the area of P1 and area of P2 (in sq. m)?",
+      "questionHi": "5 प्लॉटों का विवरण (आकार, मीटर में माप, बाड़ लगाने की लागत रु./मी.):\nP1: आयत 40x30, रु.50 ; P2: वर्ग भुजा 25, रु.40 ; P3: वृत्त त्रिज्या 14, रु.60 (pi=22/7) ; P4: आयत 50x20, रु.30 ; P5: वर्ग भुजा 32, रु.45\nP1 और P2 के क्षेत्रफलों के बीच अंतर (वर्ग मी. में) क्या है?",
+      "optionsEn": [
+        "525 sq. m",
+        "575 sq. m",
+        "625 sq. m",
+        "600 sq. m"
+      ],
+      "optionsHi": [
+        "525 sq. m",
+        "575 sq. m",
+        "625 sq. m",
+        "600 sq. m"
+      ],
+      "correctIndex": 1,
+      "trick": "40*30=1200, 25^2=625; 1200-625 = 575!",
+      "solutionSteps": [
+        "Area P1 = 1200, Area P2 = 625",
+        "Diff = 575 sq. m"
+      ],
+      "passageLines": [
+        "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):",
+        "P1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45",
+        "What is the difference between the area of P1 and area of P2 (in sq. m)?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q070",
+      "ruleId": 0,
+      "topic": "Mensuration DI",
+      "questionEn": "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):\nP1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45\nWhat is the total fencing cost of plots P2 and P4 combined?",
+      "questionHi": "5 प्लॉटों का विवरण (आकार, मीटर में माप, बाड़ लगाने की लागत रु./मी.):\nP1: आयत 40x30, रु.50 ; P2: वर्ग भुजा 25, रु.40 ; P3: वृत्त त्रिज्या 14, रु.60 (pi=22/7) ; P4: आयत 50x20, रु.30 ; P5: वर्ग भुजा 32, रु.45\nप्लॉट P2 और P4 की कुल बाड़ लगाने की लागत कितनी है?",
+      "optionsEn": [
+        "Rs. 8600",
+        "Rs. 8000",
+        "Rs. 8200",
+        "Rs. 7800"
+      ],
+      "optionsHi": [
+        "Rs. 8600",
+        "Rs. 8000",
+        "Rs. 8200",
+        "Rs. 7800"
+      ],
+      "correctIndex": 2,
+      "trick": "P2=100*40=4000, P4=140*30=4200; sum = 8200!",
+      "solutionSteps": [
+        "Cost P2 = 4000, Cost P4 = 4200",
+        "Total = Rs. 8200"
+      ],
+      "passageLines": [
+        "Dimensions of 5 plots (Shape, Dimension in m, Fencing Cost Rs./m):",
+        "P1: Rect 40x30, Rs.50 ; P2: Square side 25, Rs.40 ; P3: Circle r=14, Rs.60 (pi=22/7) ; P4: Rect 50x20, Rs.30 ; P5: Square side 32, Rs.45",
+        "What is the total fencing cost of plots P2 and P4 combined?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q071",
+      "ruleId": 0,
+      "topic": "Partnership DI",
+      "questionEn": "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):\nA: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m\nIf annual profit is Rs. 117 Lakh, what is C's share?",
+      "questionHi": "एक स्टार्टअप में 5 साझेदारों का निवेश (पूंजी लाख रु. में, अवधि महीनों में):\nA: 4L, 12 माह ; B: 6L, 8 माह ; C: 5L, 10 माह ; D: 8L, 6 माह ; E: 10L, 4 माह\nयदि वार्षिक लाभ रु. 117 लाख है, तो C का हिस्सा कितना है?",
+      "optionsEn": [
+        "Rs. 27 Lakh",
+        "Rs. 29 Lakh",
+        "Rs. 25 Lakh",
+        "Rs. 23 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 27 Lakh",
+        "Rs. 29 Lakh",
+        "Rs. 25 Lakh",
+        "Rs. 23 Lakh"
+      ],
+      "correctIndex": 2,
+      "trick": "Cap*Time total = 234! 117 = 234/2 => sabka share half: C=50/2=25L!",
+      "solutionSteps": [
+        "C*T: A=48, B=48, C=50, D=48, E=40 (sum=234)",
+        "1 unit = 0.5L",
+        "C = Rs. 25 Lakh"
+      ],
+      "passageLines": [
+        "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):",
+        "A: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m",
+        "If annual profit is Rs. 117 Lakh, what is C's share?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q072",
+      "ruleId": 0,
+      "topic": "Partnership DI",
+      "questionEn": "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):\nA: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m\nWhat is the ratio of profit share of A to E?",
+      "questionHi": "एक स्टार्टअप में 5 साझेदारों का निवेश (पूंजी लाख रु. में, अवधि महीनों में):\nA: 4L, 12 माह ; B: 6L, 8 माह ; C: 5L, 10 माह ; D: 8L, 6 माह ; E: 10L, 4 माह\nA और E के लाभ हिस्से का अनुपात क्या है?",
+      "optionsEn": [
+        "5:6",
+        "7:5",
+        "6:5",
+        "6:6"
+      ],
+      "optionsHi": [
+        "5:6",
+        "7:5",
+        "6:5",
+        "6:6"
+      ],
+      "correctIndex": 2,
+      "trick": "48:40 ko 8 se kaato => 6:5!",
+      "solutionSteps": [
+        "A = 4*12 = 48, E = 10*4 = 40",
+        "Ratio = 48:40 = 6:5"
+      ],
+      "passageLines": [
+        "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):",
+        "A: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m",
+        "What is the ratio of profit share of A to E?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q073",
+      "ruleId": 0,
+      "topic": "Partnership DI",
+      "questionEn": "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):\nA: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m\nIf annual profit is Rs. 234 Lakh, how much more does C get than E?",
+      "questionHi": "एक स्टार्टअप में 5 साझेदारों का निवेश (पूंजी लाख रु. में, अवधि महीनों में):\nA: 4L, 12 माह ; B: 6L, 8 माह ; C: 5L, 10 माह ; D: 8L, 6 माह ; E: 10L, 4 माह\nयदि वार्षिक लाभ रु. 234 लाख है, तो C को E से कितना अधिक मिलता है?",
+      "optionsEn": [
+        "Rs. 12 Lakh",
+        "Rs. 14 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 8 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 12 Lakh",
+        "Rs. 14 Lakh",
+        "Rs. 10 Lakh",
+        "Rs. 8 Lakh"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum=234 => 1 unit = 1L! Diff = 50-40 = 10 Lakh.",
+      "solutionSteps": [
+        "C = 50L, E = 40L",
+        "Difference = Rs. 10 Lakh"
+      ],
+      "passageLines": [
+        "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):",
+        "A: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m",
+        "If annual profit is Rs. 234 Lakh, how much more does C get than E?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q074",
+      "ruleId": 0,
+      "topic": "Partnership DI",
+      "questionEn": "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):\nA: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m\nIf annual profit is Rs. 117 Lakh, what is the combined share of A, B, and D?",
+      "questionHi": "एक स्टार्टअप में 5 साझेदारों का निवेश (पूंजी लाख रु. में, अवधि महीनों में):\nA: 4L, 12 माह ; B: 6L, 8 माह ; C: 5L, 10 माह ; D: 8L, 6 माह ; E: 10L, 4 माह\nयदि वार्षिक लाभ रु. 117 लाख है, तो A, B और D का संयुक्त हिस्सा कितना है?",
+      "optionsEn": [
+        "Rs. 72 Lakh",
+        "Rs. 70 Lakh",
+        "Rs. 74 Lakh",
+        "Rs. 76 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 72 Lakh",
+        "Rs. 70 Lakh",
+        "Rs. 74 Lakh",
+        "Rs. 76 Lakh"
+      ],
+      "correctIndex": 0,
+      "trick": "A=B=D=48 => teeno milake 144; 1 unit = 0.5L => 72L!",
+      "solutionSteps": [
+        "A+B+D = 144 units",
+        "Share = 144*0.5",
+        "= Rs. 72 Lakh"
+      ],
+      "passageLines": [
+        "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):",
+        "A: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m",
+        "If annual profit is Rs. 117 Lakh, what is the combined share of A, B, and D?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q075",
+      "ruleId": 0,
+      "topic": "Partnership DI",
+      "questionEn": "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):\nA: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m\nE's profit share is what percent of C's profit share?",
+      "questionHi": "एक स्टार्टअप में 5 साझेदारों का निवेश (पूंजी लाख रु. में, अवधि महीनों में):\nA: 4L, 12 माह ; B: 6L, 8 माह ; C: 5L, 10 माह ; D: 8L, 6 माह ; E: 10L, 4 माह\nE का लाभ हिस्सा, C के लाभ हिस्से का कितने प्रतिशत है?",
+      "optionsEn": [
+        "85%",
+        "70%",
+        "80%",
+        "75%"
+      ],
+      "optionsHi": [
+        "85%",
+        "70%",
+        "80%",
+        "75%"
+      ],
+      "correctIndex": 2,
+      "trick": "40/50 = 4/5 = 80% seedha!",
+      "solutionSteps": [
+        "E=40, C=50",
+        "% = (40/50)*100 = 80%"
+      ],
+      "passageLines": [
+        "5 partners' investments in a startup (Capital in Rs. Lakh, Duration in months):",
+        "A: 4L, 12m ; B: 6L, 8m ; C: 5L, 10m ; D: 8L, 6m ; E: 10L, 4m",
+        "E's profit share is what percent of C's profit share?"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/bank_di_line_profit.png"
+    },
+    {
+      "id": "mains_bank_di_tables_100_q076",
+      "ruleId": 0,
+      "topic": "Ages Caselet DI",
+      "questionEn": "Present ages and experience of 5 bank officers:\nSum of A & B = 64 yrs, A:B = 5:3\nC is 4 yrs older than B\nRatio of D:E = 7:5, D - E = 8 yrs\nWhat is the average present age of all five officers?",
+      "questionHi": "5 बैंक अधिकारियों की वर्तमान आयु:\nA और B की आयु का योग = 64 वर्ष, A:B = 5:3\nC, B से 4 वर्ष बड़ा है\nD:E = 7:5, D - E = 8 वर्ष\nसभी पाँच अधिकारियों की औसत वर्तमान आयु क्या है?",
+      "optionsEn": [
+        "28 yrs",
+        "32 yrs",
+        "30 yrs",
+        "26 yrs"
+      ],
+      "optionsHi": [
+        "28 yrs",
+        "32 yrs",
+        "30 yrs",
+        "26 yrs"
+      ],
+      "correctIndex": 0,
+      "trick": "Sum = 64+28+48 = 140; 140/5 = 28!",
+      "solutionSteps": [
+        "A=40, B=24, C=28, D=28, E=20",
+        "Sum=140",
+        "Avg = 140/5 = 28 yrs"
+      ],
+      "passageLines": [
+        "Present ages and experience of 5 bank officers:",
+        "Sum of A & B = 64 yrs, A:B = 5:3",
+        "C is 4 yrs older than B",
+        "Ratio of D:E = 7:5, D - E = 8 yrs",
+        "What is the average present age of all five officers?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q077",
+      "ruleId": 0,
+      "topic": "Ages Caselet DI",
+      "questionEn": "Present ages and experience of 5 bank officers:\nSum of A & B = 64 yrs, A:B = 5:3\nC is 4 yrs older than B\nRatio of D:E = 7:5, D - E = 8 yrs\nAfter 6 years, what will be the ratio of A's age to E's age?",
+      "questionHi": "5 बैंक अधिकारियों की वर्तमान आयु:\nA और B की आयु का योग = 64 वर्ष, A:B = 5:3\nC, B से 4 वर्ष बड़ा है\nD:E = 7:5, D - E = 8 वर्ष\n6 वर्ष बाद A और E की आयु का अनुपात क्या होगा?",
+      "optionsEn": [
+        "23:13",
+        "24:13",
+        "23:14",
+        "13:23"
+      ],
+      "optionsHi": [
+        "23:13",
+        "24:13",
+        "23:14",
+        "13:23"
+      ],
+      "correctIndex": 0,
+      "trick": "A+6=46, E+6=26 => 2 se kato = 23:13!",
+      "solutionSteps": [
+        "A=40->46, E=20->26",
+        "Ratio = 46:26 = 23:13"
+      ],
+      "passageLines": [
+        "Present ages and experience of 5 bank officers:",
+        "Sum of A & B = 64 yrs, A:B = 5:3",
+        "C is 4 yrs older than B",
+        "Ratio of D:E = 7:5, D - E = 8 yrs",
+        "After 6 years, what will be the ratio of A's age to E's age?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q078",
+      "ruleId": 0,
+      "topic": "Ages Caselet DI",
+      "questionEn": "Present ages and experience of 5 bank officers:\nSum of A & B = 64 yrs, A:B = 5:3\nC is 4 yrs older than B\nRatio of D:E = 7:5, D - E = 8 yrs\nWhat was the difference between A's age and C's age 5 years ago?",
+      "questionHi": "5 बैंक अधिकारियों की वर्तमान आयु:\nA और B की आयु का योग = 64 वर्ष, A:B = 5:3\nC, B से 4 वर्ष बड़ा है\nD:E = 7:5, D - E = 8 वर्ष\n5 वर्ष पहले A और C की आयु में कितना अंतर था?",
+      "optionsEn": [
+        "14 yrs",
+        "16 yrs",
+        "10 yrs",
+        "12 yrs"
+      ],
+      "optionsHi": [
+        "14 yrs",
+        "16 yrs",
+        "10 yrs",
+        "12 yrs"
+      ],
+      "correctIndex": 3,
+      "trick": "Age difference kabhi change nahi hota! 40-28 = 12.",
+      "solutionSteps": [
+        "A=40, C=28",
+        "Constant diff = 40-28 = 12 yrs"
+      ],
+      "passageLines": [
+        "Present ages and experience of 5 bank officers:",
+        "Sum of A & B = 64 yrs, A:B = 5:3",
+        "C is 4 yrs older than B",
+        "Ratio of D:E = 7:5, D - E = 8 yrs",
+        "What was the difference between A's age and C's age 5 years ago?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q079",
+      "ruleId": 0,
+      "topic": "Ages Caselet DI",
+      "questionEn": "Present ages and experience of 5 bank officers:\nSum of A & B = 64 yrs, A:B = 5:3\nC is 4 yrs older than B\nRatio of D:E = 7:5, D - E = 8 yrs\nWhat is the ratio of B's age 4 years ago to D's age 4 years hence?",
+      "questionHi": "5 बैंक अधिकारियों की वर्तमान आयु:\nA और B की आयु का योग = 64 वर्ष, A:B = 5:3\nC, B से 4 वर्ष बड़ा है\nD:E = 7:5, D - E = 8 वर्ष\n4 वर्ष पहले B की आयु और 4 वर्ष बाद D की आयु का अनुपात क्या है?",
+      "optionsEn": [
+        "8:5",
+        "5:8",
+        "5:9",
+        "6:8"
+      ],
+      "optionsHi": [
+        "8:5",
+        "5:8",
+        "5:9",
+        "6:8"
+      ],
+      "correctIndex": 1,
+      "trick": "20:32 => 4 se kato = 5:8!",
+      "solutionSteps": [
+        "B-4=20, D+4=32",
+        "Ratio = 20:32 = 5:8"
+      ],
+      "passageLines": [
+        "Present ages and experience of 5 bank officers:",
+        "Sum of A & B = 64 yrs, A:B = 5:3",
+        "C is 4 yrs older than B",
+        "Ratio of D:E = 7:5, D - E = 8 yrs",
+        "What is the ratio of B's age 4 years ago to D's age 4 years hence?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q080",
+      "ruleId": 0,
+      "topic": "Ages Caselet DI",
+      "questionEn": "Present ages and experience of 5 bank officers:\nSum of A & B = 64 yrs, A:B = 5:3\nC is 4 yrs older than B\nRatio of D:E = 7:5, D - E = 8 yrs\nAfter how many years will A's age be twice of E's age?",
+      "questionHi": "5 बैंक अधिकारियों की वर्तमान आयु:\nA और B की आयु का योग = 64 वर्ष, A:B = 5:3\nC, B से 4 वर्ष बड़ा है\nD:E = 7:5, D - E = 8 वर्ष\nकितने वर्षों बाद A की आयु E की आयु की दोगुनी होगी?",
+      "optionsEn": [
+        "6 yrs",
+        "4 yrs",
+        "0 yrs",
+        "2 yrs"
+      ],
+      "optionsHi": [
+        "6 yrs",
+        "4 yrs",
+        "0 yrs",
+        "2 yrs"
+      ],
+      "correctIndex": 2,
+      "trick": "Presently A=40 aur E=20 hai — already double (0 yrs)!",
+      "solutionSteps": [
+        "A=40, E=20",
+        "40 = 2*20",
+        "0 yrs"
+      ],
+      "passageLines": [
+        "Present ages and experience of 5 bank officers:",
+        "Sum of A & B = 64 yrs, A:B = 5:3",
+        "C is 4 yrs older than B",
+        "Ratio of D:E = 7:5, D - E = 8 yrs",
+        "After how many years will A's age be twice of E's age?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q081",
+      "ruleId": 0,
+      "topic": "Trains DI",
+      "questionEn": "5 express trains (Length in m, Speed in km/hr):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nTime taken by T1 to cross a 300m long platform?",
+      "questionHi": "5 एक्सप्रेस ट्रेनें (लंबाई मी. में, चाल किमी/घंटा):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nT1 द्वारा 300 मी. लंबे प्लेटफॉर्म को पार करने में लगा समय?",
+      "optionsEn": [
+        "35 sec",
+        "25 sec",
+        "30 sec",
+        "20 sec"
+      ],
+      "optionsHi": [
+        "35 sec",
+        "25 sec",
+        "30 sec",
+        "20 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "72 km/hr = 20 m/s! Total len = 500 => 500/20 = 25 sec.",
+      "solutionSteps": [
+        "Speed=20 m/s, Dist=500m",
+        "Time=500/20 = 25 sec"
+      ],
+      "passageLines": [
+        "5 express trains (Length in m, Speed in km/hr):",
+        "T1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108",
+        "Time taken by T1 to cross a 300m long platform?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q082",
+      "ruleId": 0,
+      "topic": "Trains DI",
+      "questionEn": "5 express trains (Length in m, Speed in km/hr):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nTime taken by T1 and T2 to cross each other in opposite directions?",
+      "questionHi": "5 एक्सप्रेस ट्रेनें (लंबाई मी. में, चाल किमी/घंटा):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nT1 और T2 द्वारा विपरीत दिशाओं में एक-दूसरे को पार करने में लगा समय?",
+      "optionsEn": [
+        "12 sec",
+        "10 sec",
+        "15 sec",
+        "8 sec"
+      ],
+      "optionsHi": [
+        "12 sec",
+        "10 sec",
+        "15 sec",
+        "8 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite = speeds add (20+25=45)! Dist=450 => 450/45 = 10 sec.",
+      "solutionSteps": [
+        "Rel speed=45 m/s, Dist=450m",
+        "Time=10 sec"
+      ],
+      "passageLines": [
+        "5 express trains (Length in m, Speed in km/hr):",
+        "T1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108",
+        "Time taken by T1 and T2 to cross each other in opposite directions?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q083",
+      "ruleId": 0,
+      "topic": "Trains DI",
+      "questionEn": "5 express trains (Length in m, Speed in km/hr):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nTime taken by T5 to overtake T3 moving in the same direction?",
+      "questionHi": "5 एक्सप्रेस ट्रेनें (लंबाई मी. में, चाल किमी/घंटा):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nसमान दिशा में चलती T3 को ओवरटेक करने में T5 को लगा समय?",
+      "optionsEn": [
+        "43.33 sec",
+        "45 sec",
+        "50 sec",
+        "40 sec"
+      ],
+      "optionsHi": [
+        "43.33 sec",
+        "45 sec",
+        "50 sec",
+        "40 sec"
+      ],
+      "correctIndex": 0,
+      "trick": "Same direction = speeds subtract (30-15=15 m/s); 650/15 = 43.33 sec.",
+      "solutionSteps": [
+        "Rel speed=15 m/s, Dist=650m",
+        "Time=650/15 = 43.33 sec"
+      ],
+      "passageLines": [
+        "5 express trains (Length in m, Speed in km/hr):",
+        "T1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108",
+        "Time taken by T5 to overtake T3 moving in the same direction?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q084",
+      "ruleId": 0,
+      "topic": "Trains DI",
+      "questionEn": "5 express trains (Length in m, Speed in km/hr):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nTime taken by T4 to cross a standing pole?",
+      "questionHi": "5 एक्सप्रेस ट्रेनें (लंबाई मी. में, चाल किमी/घंटा):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nT4 द्वारा एक खड़े खंभे को पार करने में लगा समय?",
+      "optionsEn": [
+        "20 sec",
+        "18 sec",
+        "24 sec",
+        "15 sec"
+      ],
+      "optionsHi": [
+        "20 sec",
+        "18 sec",
+        "24 sec",
+        "15 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "36 km/hr = 10 m/s! 180/10 = 18 sec.",
+      "solutionSteps": [
+        "Speed=10 m/s, Dist=180m",
+        "Time=18 sec"
+      ],
+      "passageLines": [
+        "5 express trains (Length in m, Speed in km/hr):",
+        "T1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108",
+        "Time taken by T4 to cross a standing pole?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q085",
+      "ruleId": 0,
+      "topic": "Trains DI",
+      "questionEn": "5 express trains (Length in m, Speed in km/hr):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nLength of a bridge crossed by T2 in 24 seconds?",
+      "questionHi": "5 एक्सप्रेस ट्रेनें (लंबाई मी. में, चाल किमी/घंटा):\nT1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108\nT2 द्वारा 24 सेकंड में पार किए गए पुल की लंबाई?",
+      "optionsEn": [
+        "350 m",
+        "400 m",
+        "450 m",
+        "300 m"
+      ],
+      "optionsHi": [
+        "350 m",
+        "400 m",
+        "450 m",
+        "300 m"
+      ],
+      "correctIndex": 0,
+      "trick": "24*25 = 600m total; train 250m ghatake bridge = 350m!",
+      "solutionSteps": [
+        "Dist=24*25=600m",
+        "Bridge=600-250 = 350 m"
+      ],
+      "passageLines": [
+        "5 express trains (Length in m, Speed in km/hr):",
+        "T1: 200m, 72 ; T2: 250m, 90 ; T3: 300m, 54 ; T4: 180m, 36 ; T5: 350m, 108",
+        "Length of a bridge crossed by T2 in 24 seconds?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q086",
+      "ruleId": 0,
+      "topic": "Caselet DI - Scholarships",
+      "questionEn": "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.\nHow many students receive scholarships in total?",
+      "questionHi": "एक कॉलेज के 2000 छात्रों में से 60% लड़के हैं। 40% लड़के और 50% लड़कियाँ छात्रवृत्ति प्राप्त करते हैं। शेष छात्र रु. 20000/वर्ष पूरा शुल्क देते हैं।\nकुल कितने छात्रों को छात्रवृत्ति मिलती है?",
+      "optionsEn": [
+        "920",
+        "900",
+        "840",
+        "880"
+      ],
+      "optionsHi": [
+        "920",
+        "900",
+        "840",
+        "880"
+      ],
+      "correctIndex": 3,
+      "trick": "B=480 + G=400 = 880!",
+      "solutionSteps": [
+        "B schol=40% of 1200=480, G=50% of 800=400",
+        "Total=880"
+      ],
+      "passageLines": [
+        "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.",
+        "How many students receive scholarships in total?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q087",
+      "ruleId": 0,
+      "topic": "Caselet DI - Scholarships",
+      "questionEn": "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.\nWhat percent of total students pay full fees?",
+      "questionHi": "एक कॉलेज के 2000 छात्रों में से 60% लड़के हैं। 40% लड़के और 50% लड़कियाँ छात्रवृत्ति प्राप्त करते हैं। शेष छात्र रु. 20000/वर्ष पूरा शुल्क देते हैं।\nकुल छात्रों के कितने प्रतिशत पूरा शुल्क देते हैं?",
+      "optionsEn": [
+        "60%",
+        "52%",
+        "56%",
+        "58%"
+      ],
+      "optionsHi": [
+        "60%",
+        "52%",
+        "56%",
+        "58%"
+      ],
+      "correctIndex": 2,
+      "trick": "880/2000 = 44% schol => 100-44 = 56% full fee!",
+      "solutionSteps": [
+        "Full fee = 2000-880 = 1120",
+        "% = 1120/20 = 56%"
+      ],
+      "passageLines": [
+        "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.",
+        "What percent of total students pay full fees?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q088",
+      "ruleId": 0,
+      "topic": "Caselet DI - Scholarships",
+      "questionEn": "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.\nWhat is the ratio of Boys getting scholarship to Girls paying full fees?",
+      "questionHi": "एक कॉलेज के 2000 छात्रों में से 60% लड़के हैं। 40% लड़के और 50% लड़कियाँ छात्रवृत्ति प्राप्त करते हैं। शेष छात्र रु. 20000/वर्ष पूरा शुल्क देते हैं।\nछात्रवृत्ति पाने वाले लड़कों और पूरा शुल्क देने वाली लड़कियों का अनुपात?",
+      "optionsEn": [
+        "5:6",
+        "6:5",
+        "6:6",
+        "7:5"
+      ],
+      "optionsHi": [
+        "5:6",
+        "6:5",
+        "6:6",
+        "7:5"
+      ],
+      "correctIndex": 1,
+      "trick": "480:400 => 80 se kaato = 6:5!",
+      "solutionSteps": [
+        "B schol=480, G full=400",
+        "Ratio=6:5"
+      ],
+      "passageLines": [
+        "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.",
+        "What is the ratio of Boys getting scholarship to Girls paying full fees?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q089",
+      "ruleId": 0,
+      "topic": "Caselet DI - Scholarships",
+      "questionEn": "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.\nWhat is the total annual fee collected from Girls (in Rs. Lakh)?",
+      "questionHi": "एक कॉलेज के 2000 छात्रों में से 60% लड़के हैं। 40% लड़के और 50% लड़कियाँ छात्रवृत्ति प्राप्त करते हैं। शेष छात्र रु. 20000/वर्ष पूरा शुल्क देते हैं।\nलड़कियों से एकत्र कुल वार्षिक शुल्क (लाख रु. में) कितना है?",
+      "optionsEn": [
+        "Rs. 80 Lakh",
+        "Rs. 72 Lakh",
+        "Rs. 96 Lakh",
+        "Rs. 84 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 80 Lakh",
+        "Rs. 72 Lakh",
+        "Rs. 96 Lakh",
+        "Rs. 84 Lakh"
+      ],
+      "correctIndex": 0,
+      "trick": "400 girls * 20000 = 80 Lakh!",
+      "solutionSteps": [
+        "G full=400",
+        "Fee = 400*20000 = Rs. 80 Lakh"
+      ],
+      "passageLines": [
+        "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.",
+        "What is the total annual fee collected from Girls (in Rs. Lakh)?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q090",
+      "ruleId": 0,
+      "topic": "Caselet DI - Scholarships",
+      "questionEn": "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.\nTotal annual fee collected from Boys is how much more than from Girls (in Rs. Lakh)?",
+      "questionHi": "एक कॉलेज के 2000 छात्रों में से 60% लड़के हैं। 40% लड़के और 50% लड़कियाँ छात्रवृत्ति प्राप्त करते हैं। शेष छात्र रु. 20000/वर्ष पूरा शुल्क देते हैं।\nलड़कों से एकत्र वार्षिक शुल्क लड़कियों से कितना अधिक है (लाख रु. में)?",
+      "optionsEn": [
+        "Rs. 56 Lakh",
+        "Rs. 64 Lakh",
+        "Rs. 72 Lakh",
+        "Rs. 60 Lakh"
+      ],
+      "optionsHi": [
+        "Rs. 56 Lakh",
+        "Rs. 64 Lakh",
+        "Rs. 72 Lakh",
+        "Rs. 60 Lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff = (720-400)*0.2L = 320*0.2 = 64L!",
+      "solutionSteps": [
+        "B full=720, G full=400",
+        "Diff = 320*20000 = Rs. 64 Lakh"
+      ],
+      "passageLines": [
+        "Out of 2000 students in a college, 60% are Boys. 40% of Boys and 50% of Girls receive scholarships. Remaining pay full fees of Rs. 20000/yr.",
+        "Total annual fee collected from Boys is how much more than from Girls (in Rs. Lakh)?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q091",
+      "ruleId": 0,
+      "topic": "Import-Export Ratio DI",
+      "questionEn": "Ratio of Imports to Exports of Country Z over 5 years:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nIf exports in 2021 were Rs. 400 Cr, find imports in 2021.",
+      "questionHi": "5 वर्षों में देश Z के आयात का निर्यात से अनुपात:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nयदि 2021 में निर्यात रु. 400 करोड़ था, तो 2021 में आयात ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 340 Cr",
+        "Rs. 360 Cr",
+        "Rs. 300 Cr",
+        "Rs. 320 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 340 Cr",
+        "Rs. 360 Cr",
+        "Rs. 300 Cr",
+        "Rs. 320 Cr"
+      ],
+      "correctIndex": 3,
+      "trick": "I = 0.8 * E = 0.8 * 400 = 320 Cr!",
+      "solutionSteps": [
+        "I/E = 0.8",
+        "I = 0.8*400 = Rs. 320 Cr"
+      ],
+      "passageLines": [
+        "Ratio of Imports to Exports of Country Z over 5 years:",
+        "2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75",
+        "If exports in 2021 were Rs. 400 Cr, find imports in 2021."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q092",
+      "ruleId": 0,
+      "topic": "Import-Export Ratio DI",
+      "questionEn": "Ratio of Imports to Exports of Country Z over 5 years:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nIf imports in 2022 were Rs. 500 Cr, find exports in 2022.",
+      "questionHi": "5 वर्षों में देश Z के आयात का निर्यात से अनुपात:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nयदि 2022 में आयात रु. 500 करोड़ था, तो 2022 में निर्यात ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 425 Cr",
+        "Rs. 450 Cr",
+        "Rs. 375 Cr",
+        "Rs. 400 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 425 Cr",
+        "Rs. 450 Cr",
+        "Rs. 375 Cr",
+        "Rs. 400 Cr"
+      ],
+      "correctIndex": 3,
+      "trick": "1.25 = 5/4 => E = 500*(4/5) = 400 Cr!",
+      "solutionSteps": [
+        "I/E = 5/4",
+        "E = 500*4/5 = Rs. 400 Cr"
+      ],
+      "passageLines": [
+        "Ratio of Imports to Exports of Country Z over 5 years:",
+        "2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75",
+        "If imports in 2022 were Rs. 500 Cr, find exports in 2022."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q093",
+      "ruleId": 0,
+      "topic": "Import-Export Ratio DI",
+      "questionEn": "Ratio of Imports to Exports of Country Z over 5 years:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nIf exports in 2023 and 2024 were equal at Rs. 200 Cr each, find total imports in these two years.",
+      "questionHi": "5 वर्षों में देश Z के आयात का निर्यात से अनुपात:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nयदि 2023 और 2024 में निर्यात रु. 200 करोड़ प्रत्येक समान था, तो इन दोनों वर्षों का कुल आयात?",
+      "optionsEn": [
+        "Rs. 400 Cr",
+        "Rs. 440 Cr",
+        "Rs. 420 Cr",
+        "Rs. 460 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 400 Cr",
+        "Rs. 440 Cr",
+        "Rs. 420 Cr",
+        "Rs. 460 Cr"
+      ],
+      "correctIndex": 2,
+      "trick": "(0.6+1.5)*200 = 2.1*200 = 420 Cr!",
+      "solutionSteps": [
+        "I23=120, I24=300",
+        "Total=420 Cr"
+      ],
+      "passageLines": [
+        "Ratio of Imports to Exports of Country Z over 5 years:",
+        "2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75",
+        "If exports in 2023 and 2024 were equal at Rs. 200 Cr each, find total imports in these two years."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q094",
+      "ruleId": 0,
+      "topic": "Import-Export Ratio DI",
+      "questionEn": "Ratio of Imports to Exports of Country Z over 5 years:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nIf imports in 2025 were Rs. 300 Cr, find trade surplus (Exports - Imports) in 2025.",
+      "questionHi": "5 वर्षों में देश Z के आयात का निर्यात से अनुपात:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nयदि 2025 में आयात रु. 300 करोड़ था, तो 2025 में व्यापार अधिशेष (निर्यात - आयात) ज्ञात कीजिए।",
+      "optionsEn": [
+        "Rs. 75 Cr",
+        "Rs. 100 Cr",
+        "Rs. 150 Cr",
+        "Rs. 125 Cr"
+      ],
+      "optionsHi": [
+        "Rs. 75 Cr",
+        "Rs. 100 Cr",
+        "Rs. 150 Cr",
+        "Rs. 125 Cr"
+      ],
+      "correctIndex": 1,
+      "trick": "0.75 = 3/4 => E = 400, Surplus = 400-300 = 100 Cr!",
+      "solutionSteps": [
+        "E = 300/0.75 = 400",
+        "Surplus = 400-300 = Rs. 100 Cr"
+      ],
+      "passageLines": [
+        "Ratio of Imports to Exports of Country Z over 5 years:",
+        "2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75",
+        "If imports in 2025 were Rs. 300 Cr, find trade surplus (Exports - Imports) in 2025."
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q095",
+      "ruleId": 0,
+      "topic": "Import-Export Ratio DI",
+      "questionEn": "Ratio of Imports to Exports of Country Z over 5 years:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\nIn 2024, exports are what percent less than imports?",
+      "questionHi": "5 वर्षों में देश Z के आयात का निर्यात से अनुपात:\n2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75\n2024 में निर्यात, आयात से कितने प्रतिशत कम है?",
+      "optionsEn": [
+        "50%",
+        "25%",
+        "33.33%",
+        "40%"
+      ],
+      "optionsHi": [
+        "50%",
+        "25%",
+        "33.33%",
+        "40%"
+      ],
+      "correctIndex": 2,
+      "trick": "I:E = 3:2 => diff=1 on base I(3) => 33.33%!",
+      "solutionSteps": [
+        "I/E = 1.5 = 3/2",
+        "% less = (1/3)*100 = 33.33%"
+      ],
+      "passageLines": [
+        "Ratio of Imports to Exports of Country Z over 5 years:",
+        "2021: 0.8 ; 2022: 1.25 ; 2023: 0.6 ; 2024: 1.5 ; 2025: 0.75",
+        "In 2024, exports are what percent less than imports?"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q096",
+      "ruleId": 0,
+      "topic": "Mains Number Series",
+      "questionEn": "Find missing term: 12, 14, 20, 32, 52, ?",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: 12, 14, 20, 32, 52, ?",
+      "optionsEn": [
+        "84",
+        "82",
+        "80",
+        "78"
+      ],
+      "optionsHi": [
+        "84",
+        "82",
+        "80",
+        "78"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff: +2, +6, +12, +20, +30 (n*(n+1) pattern)!",
+      "solutionSteps": [
+        "Diffs: 2, 6, 12, 20",
+        "Next diff = 30",
+        "52+30 = 82"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q097",
+      "ruleId": 0,
+      "topic": "Mains Number Series",
+      "questionEn": "Find missing term: 5, 11, 24, 51, 106, ?",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: 5, 11, 24, 51, 106, ?",
+      "optionsEn": [
+        "217",
+        "219",
+        "215",
+        "212"
+      ],
+      "optionsHi": [
+        "217",
+        "219",
+        "215",
+        "212"
+      ],
+      "correctIndex": 0,
+      "trick": "*2+1, *2+2, *2+3, *2+4, *2+5!",
+      "solutionSteps": [
+        "106*2 + 5",
+        "= 212 + 5 = 217"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q098",
+      "ruleId": 0,
+      "topic": "Mains Number Series",
+      "questionEn": "Find missing term: 240, 120, 120, 180, 360, ?",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: 240, 120, 120, 180, 360, ?",
+      "optionsEn": [
+        "840",
+        "900",
+        "1080",
+        "720"
+      ],
+      "optionsHi": [
+        "840",
+        "900",
+        "1080",
+        "720"
+      ],
+      "correctIndex": 1,
+      "trick": "Multipliers: *0.5, *1, *1.5, *2, *2.5!",
+      "solutionSteps": [
+        "360 * 2.5",
+        "= 900"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q099",
+      "ruleId": 0,
+      "topic": "Mains Number Series",
+      "questionEn": "Find missing term: 3, 4, 10, 33, 136, ?",
+      "questionHi": "लुप्त पद ज्ञात कीजिए: 3, 4, 10, 33, 136, ?",
+      "optionsEn": [
+        "680",
+        "690",
+        "685",
+        "684"
+      ],
+      "optionsHi": [
+        "680",
+        "690",
+        "685",
+        "684"
+      ],
+      "correctIndex": 2,
+      "trick": "*1+1, *2+2, *3+3, *4+4, *5+5!",
+      "solutionSteps": [
+        "136*5 + 5",
+        "= 680 + 5 = 685"
+      ]
+    },
+    {
+      "id": "mains_bank_di_tables_100_q100",
+      "ruleId": 0,
+      "topic": "Mains Number Series",
+      "questionEn": "Find the wrong term: 10, 15, 25, 42, 65, 95",
+      "questionHi": "गलत पद ज्ञात कीजिए: 10, 15, 25, 42, 65, 95",
+      "optionsEn": [
+        "15",
+        "25",
+        "65",
+        "42"
+      ],
+      "optionsHi": [
+        "15",
+        "25",
+        "65",
+        "42"
+      ],
+      "correctIndex": 3,
+      "trick": "Diff hone chahiye: +5, +10, +15, +20, +25! 25+15 = 40 hona chahiye.",
+      "solutionSteps": [
+        "Diffs: 5, 10, 17, 23, 30",
+        "Expected 25+15=40",
+        "Wrong term = 42"
+      ]
+    }
+  ]
+}

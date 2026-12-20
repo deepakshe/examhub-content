@@ -1,0 +1,3121 @@
+{
+  "id": "mains_ssc_gs_multi_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "SSC Tier-2: Multi-Statement GS (100 Qs)",
+  "subtitle": "Statement-I/II & matching questions formatted vertically",
+  "tier": "mains",
+  "exams": [
+    "ssc"
+  ],
+  "questions": [
+    {
+      "id": "mains_ssc_gs_multi_100_q001",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: Article 32 is called the 'Heart and Soul' of the Indian Constitution by Dr. B.R. Ambedkar.\nStatement II: Under Article 32, the Supreme Court can issue writs only for the enforcement of Fundamental Rights.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: डॉ. बी.आर. अंबेडकर ने अनुच्छेद 32 को भारतीय संविधान का 'हृदय और आत्मा' कहा था।\nकथन II: अनुच्छेद 32 के अंतर्गत सर्वोच्च न्यायालय केवल मौलिक अधिकारों के प्रवर्तन के लिए रिट जारी कर सकता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "SC ka Article 32 sirf FRs ke liye (narrower), jabki HC ka Article 226 FRs + legal rights dono ke liye!",
+      "solutionSteps": [
+        "Ambedkar termed Art 32 'Heart and Soul' (I correct)",
+        "Art 32 writ jurisdiction is limited to Fundamental Rights (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Article 32 is called the 'Heart and Soul' of the Indian Constitution by Dr. B.R. Ambedkar.",
+        "Statement II: Under Article 32, the Supreme Court can issue writs only for the enforcement of Fundamental Rights."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q002",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: A Money Bill can be introduced only in the Lok Sabha.\nStatement II: The Rajya Sabha can amend or reject a Money Bill within 14 days.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: धन विधेयक केवल लोकसभा में ही प्रस्तुत किया जा सकता है।\nकथन II: राज्यसभा 14 दिनों के भीतर धन विधेयक में संशोधन कर सकती है या उसे अस्वीकार कर सकती है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Money Bill pe Lok Sabha ka raj hai — Rajya Sabha sirf recommendation de sakti hai, reject ya amend nahi!",
+      "solutionSteps": [
+        "Art 109: Money Bill introduced only in LS (I correct)",
+        "RS cannot reject/amend, only recommend within 14 days (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: A Money Bill can be introduced only in the Lok Sabha.",
+        "Statement II: The Rajya Sabha can amend or reject a Money Bill within 14 days."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q003",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The 42nd Constitutional Amendment Act, 1976 added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble.\nStatement II: Fundamental Duties were incorporated in Part IV-A by the 44th Amendment Act, 1978.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: 42वें संविधान संशोधन अधिनियम, 1976 द्वारा प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए।\nकथन II: 44वें संशोधन अधिनियम, 1978 द्वारा मौलिक कर्तव्यों को भाग IV-A में शामिल किया गया।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Mini-Constitution = 42nd Amendment (1976)! Preamble ke 3 shabd + Fundamental Duties dono 42nd se aaye!",
+      "solutionSteps": [
+        "42nd Amendment added Socialist, Secular, Integrity (I correct)",
+        "Fundamental Duties (Art 51A) were also added by 42nd, not 44th (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The 42nd Constitutional Amendment Act, 1976 added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble.",
+        "Statement II: Fundamental Duties were incorporated in Part IV-A by the 44th Amendment Act, 1978."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q004",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The Finance Commission of India is a constitutional body constituted under Article 280.\nStatement II: It is constituted by the Prime Minister of India every five years.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारत का वित्त आयोग अनुच्छेद 280 के तहत गठित एक संवैधानिक निकाय है।\nकथन II: इसका गठन भारत के प्रधानमंत्री द्वारा प्रत्येक पाँच वर्ष में किया जाता है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Constitutional bodies ka gathan hamesha PRESIDENT karte hain, Prime Minister nahi!",
+      "solutionSteps": [
+        "Art 280 provides for Finance Commission (I correct)",
+        "Constituted by the President, not PM (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Finance Commission of India is a constitutional body constituted under Article 280.",
+        "Statement II: It is constituted by the Prime Minister of India every five years."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q005",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: Article 17 of the Indian Constitution abolishes 'Untouchability'.\nStatement II: Article 18 abolishes all titles including military and academic distinctions.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारतीय संविधान का अनुच्छेद 17 'अस्पृश्यता' का अंत करता है।\nकथन II: अनुच्छेद 18 सैन्य और शैक्षणिक उपाधियों सहित सभी उपाधियों का अंत करता है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Art 18 mein military (Major/General) aur academic (Dr./Prof.) titles ALLOWED hain — baaki banned!",
+      "solutionSteps": [
+        "Art 17 abolishes untouchability (I correct)",
+        "Art 18 exempts military and academic distinctions (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Article 17 of the Indian Constitution abolishes 'Untouchability'.",
+        "Statement II: Article 18 abolishes all titles including military and academic distinctions."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q006",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following pairs of Writs and meanings:\n1. Habeas Corpus – To have the body of\n2. Mandamus – We command\n3. Quo Warranto – By what authority\nWhich of the pairs given above are correctly matched?",
+      "questionHi": "रिट और उनके अर्थ के निम्नलिखित युग्मों पर विचार करें:\n1. बंदी प्रत्यक्षीकरण (Habeas Corpus) – शरीर को प्रस्तुत करो\n2. परमादेश (Mandamus) – हम आदेश देते हैं\n3. अधिकार पृच्छा (Quo Warranto) – किस प्राधिकार से\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+      "optionsEn": [
+        "Only 1 and 2",
+        "All three pairs (1, 2 and 3)",
+        "Only 2 and 3",
+        "Only 1 and 3"
+      ],
+      "optionsHi": [
+        "Only 1 and 2",
+        "All three pairs (1, 2 and 3)",
+        "Only 2 and 3",
+        "Only 1 and 3"
+      ],
+      "correctIndex": 1,
+      "trick": "Habeas = body, Mandamus = command (order), Quo Warranto = 'kis authority se!' — teeno bilkul sahi!",
+      "solutionSteps": [
+        "Habeas Corpus = produce the body (1 correct)",
+        "Mandamus = command to perform duty (2 correct)",
+        "Quo Warranto = question legal authority (3 correct)"
+      ],
+      "passageLines": [
+        "Consider the following pairs of Writs and meanings:",
+        "1. Habeas Corpus – To have the body of",
+        "2. Mandamus – We command",
+        "3. Quo Warranto – By what authority",
+        "Which of the pairs given above are correctly matched?"
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q007",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The Joint Sitting of Parliament is provided under Article 108 of the Constitution.\nStatement II: It is presided over by the Vice-President of India (Chairman of Rajya Sabha).",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: संसद की संयुक्त बैठक का प्रावधान संविधान के अनुच्छेद 108 में है।\nकथन II: इसकी अध्यक्षता भारत के उपराष्ट्रपति (राज्यसभा के सभापति) द्वारा की जाती है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Joint Sitting bulata hai PRESIDENT, par adhyakshata (preside) karta hai LOK SABHA SPEAKER!",
+      "solutionSteps": [
+        "Art 108 provides for Joint Sitting (I correct)",
+        "Presided over by Speaker of LS, not RS Chairman (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Joint Sitting of Parliament is provided under Article 108 of the Constitution.",
+        "Statement II: It is presided over by the Vice-President of India (Chairman of Rajya Sabha)."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q008",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The Election Commission of India is established under Article 324.\nStatement II: The Election Commission conducts Panchayat and Municipal elections in India.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारत के निर्वाचन आयोग की स्थापना अनुच्छेद 324 के अंतर्गत की गई है।\nकथन II: भारत का निर्वाचन आयोग पंचायत और नगरपालिका चुनावों का संचालन करता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Panchayat aur Municipality election State Election Commission (Art 243K/243ZA) karwata hai, ECI nahi!",
+      "solutionSteps": [
+        "Art 324 establishes ECI (I correct)",
+        "Local body elections are held by State Election Commission (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Election Commission of India is established under Article 324.",
+        "Statement II: The Election Commission conducts Panchayat and Municipal elections in India."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q009",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: Right to Property was removed from Fundamental Rights by the 44th Amendment Act, 1978.\nStatement II: Currently, it is a legal right under Article 300A in Part XII.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: 44वें संशोधन अधिनियम, 1978 द्वारा संपत्ति के अधिकार को मौलिक अधिकारों से हटा दिया गया।\nकथन II: वर्तमान में यह भाग XII में अनुच्छेद 300A के तहत एक कानूनी अधिकार है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "44th Amendment (1978) ne Art 31 se hatake Art 300A mein daal diya — dono statements sahi!",
+      "solutionSteps": [
+        "44th Amendment shifted Right to Property out of Part III (I correct)",
+        "Placed under Art 300A as a legal/constitutional right (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Right to Property was removed from Fundamental Rights by the 44th Amendment Act, 1978.",
+        "Statement II: Currently, it is a legal right under Article 300A in Part XII."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q010",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The Comptroller and Auditor General (CAG) is mentioned under Article 148.\nStatement II: CAG is known as the 'Guardian of the Public Purse' and submits audit reports to the Prime Minister.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: नियंत्रक एवं महालेखा परीक्षक (CAG) का उल्लेख अनुच्छेद 148 में है।\nकथन II: CAG को 'लोक वित्त का संरक्षक' कहा जाता है और वह अपनी रिपोर्ट प्रधानमंत्री को सौंपता है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "CAG apni report PRESIDENT ko (state ke case mein Governor ko) deta hai, PM ko nahi!",
+      "solutionSteps": [
+        "Art 148 establishes CAG (I correct)",
+        "Under Art 151, CAG submits reports to the President, not PM (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Comptroller and Auditor General (CAG) is mentioned under Article 148.",
+        "Statement II: CAG is known as the 'Guardian of the Public Purse' and submits audit reports to the Prime Minister."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q011",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The 73rd Constitutional Amendment Act, 1992 gave constitutional status to Panchayati Raj Institutions.\nStatement II: It added the Twelfth Schedule to the Constitution containing 29 functional items.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: 73वें संविधान संशोधन अधिनियम, 1992 ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया।\nकथन II: इसने संविधान में 29 कार्यात्मक विषयों वाली बारहवीं अनुसूची जोड़ी।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "73rd = 11th Schedule (Panchayat, 29 items); 74th = 12th Schedule (Municipality, 18 items)!",
+      "solutionSteps": [
+        "73rd Amendment gave constitutional status to PRIs (I correct)",
+        "It added 11th Schedule (not 12th) with 29 items (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The 73rd Constitutional Amendment Act, 1992 gave constitutional status to Panchayati Raj Institutions.",
+        "Statement II: It added the Twelfth Schedule to the Constitution containing 29 functional items."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q012",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The Eighth Schedule of the Indian Constitution currently recognizes 22 languages.\nStatement II: English is one of the 22 scheduled languages.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारतीय संविधान की आठवीं अनुसूची वर्तमान में 22 भाषाओं को मान्यता देती है।\nकथन II: अंग्रेजी उन 22 अनुसूचित भाषाओं में से एक है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "SSC ka favorite trap: 8th Schedule ki 22 languages mein ENGLISH shaamil NAHI hai!",
+      "solutionSteps": [
+        "8th Schedule currently lists 22 languages (I correct)",
+        "English is not included in the 8th Schedule (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Eighth Schedule of the Indian Constitution currently recognizes 22 languages.",
+        "Statement II: English is one of the 22 scheduled languages."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q013",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The President of India can promulgate an ordinance under Article 123 when Parliament is not in session.\nStatement II: The maximum life of an ordinance without parliamentary approval is 6 months and 6 weeks.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: संसद का सत्र न चलने पर राष्ट्रपति अनुच्छेद 123 के तहत अध्यादेश जारी कर सकते हैं।\nकथन II: संसदीय अनुमोदन के बिना अध्यादेश की अधिकतम अवधि 6 महीने और 6 सप्ताह होती है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "President = Art 123, Governor = Art 213! Max gap between sessions 6m + 6w approval window!",
+      "solutionSteps": [
+        "Art 123 empowers President to issue ordinances (I correct)",
+        "Valid max 6 months + 6 weeks (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The President of India can promulgate an ordinance under Article 123 when Parliament is not in session.",
+        "Statement II: The maximum life of an ordinance without parliamentary approval is 6 months and 6 weeks."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q014",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The Tenth Schedule of the Constitution deals with the Anti-Defection Law.\nStatement II: It was added by the 52nd Constitutional Amendment Act, 1985.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: संविधान की दसवीं अनुसूची दल-बदल विरोधी कानून से संबंधित है।\nकथन II: इसे 52वें संविधान संशोधन अधिनियम, 1985 द्वारा जोड़ा गया था।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "52nd Amendment (1985) = 10th Schedule ('Das = Dal-badal')!",
+      "solutionSteps": [
+        "10th Schedule covers disqualification on grounds of defection (I correct)",
+        "Added by 52nd Amendment, 1985 (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Tenth Schedule of the Constitution deals with the Anti-Defection Law.",
+        "Statement II: It was added by the 52nd Constitutional Amendment Act, 1985."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q015",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The Attorney General of India (Article 76) can participate in the proceedings of both Houses of Parliament.\nStatement II: He enjoys the right to vote in Parliament during debates.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारत के महान्यायवादी (अनुच्छेद 76) संसद के दोनों सदनों की कार्यवाही में भाग ले सकते हैं।\nकथन II: उन्हें संसद में बहस के दौरान मतदान का अधिकार प्राप्त होता है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Attorney General bol sakta hai, baith sakta hai, par VOTE nahi daal sakta (Art 88)!",
+      "solutionSteps": [
+        "AG can speak and take part in Parliament (I correct)",
+        "Art 88 explicitly denies him the right to vote (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Attorney General of India (Article 76) can participate in the proceedings of both Houses of Parliament.",
+        "Statement II: He enjoys the right to vote in Parliament during debates."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q016",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: During a National Emergency (Article 352), Articles 20 and 21 cannot be suspended.\nStatement II: Article 19 is automatically suspended when National Emergency is declared on the ground of armed rebellion.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: राष्ट्रीय आपातकाल (अनुच्छेद 352) के दौरान अनुच्छेद 20 और 21 को निलंबित नहीं किया जा सकता।\nकथन II: सशस्त्र विद्रोह के आधार पर आपातकाल घोषित होने पर अनुच्छेद 19 स्वतः निलंबित हो जाता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "44th Amendment rule: Armed Rebellion pe Art 19 suspend NAHI hota — sirf War/External Aggression pe!",
+      "solutionSteps": [
+        "Art 359 bars suspension of Arts 20 & 21 (I correct)",
+        "Art 358 suspends Art 19 only for war/external aggression, not armed rebellion (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: During a National Emergency (Article 352), Articles 20 and 21 cannot be suspended.",
+        "Statement II: Article 19 is automatically suspended when National Emergency is declared on the ground of armed rebellion."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q017",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: Directive Principles of State Policy (DPSP) in Part IV are borrowed from the Constitution of Ireland.\nStatement II: DPSPs are justiciable in nature and directly enforceable by courts.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भाग IV में राज्य के नीति निदेशक तत्व (DPSP) आयरलैंड के संविधान से लिए गए हैं।\nकथन II: DPSP वादयोग्य (justiciable) हैं और न्यायालयों द्वारा सीधे लागू कराए जा सकते हैं।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "FR = Justiciable (court ja sakte ho); DPSP = Non-justiciable (Art 37)!",
+      "solutionSteps": [
+        "DPSP inspired by Irish Constitution (I correct)",
+        "Under Art 37, DPSPs are non-justiciable (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Directive Principles of State Policy (DPSP) in Part IV are borrowed from the Constitution of Ireland.",
+        "Statement II: DPSPs are justiciable in nature and directly enforceable by courts."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q018",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The minimum age required to become a member of the Rajya Sabha is 30 years.\nStatement II: One-third of its members retire every two years.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: राज्यसभा का सदस्य बनने के लिए न्यूनतम आयु 30 वर्ष है।\nकथन II: इसके एक-तिहाई सदस्य प्रत्येक दो वर्ष में सेवानिवृत्त होते हैं।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "LS = 25, RS = 30, President/Governor = 35! RS permanent house hai — 1/3 har 2 saal retire!",
+      "solutionSteps": [
+        "Art 84 sets RS minimum age at 30 (I correct)",
+        "Art 83(1) says 1/3 retire every second year (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The minimum age required to become a member of the Rajya Sabha is 30 years.",
+        "Statement II: One-third of its members retire every two years."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q019",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: The GST Council is a constitutional body under Article 279A.\nStatement II: The Union Finance Minister acts as the Chairperson of the GST Council.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: जीएसटी परिषद अनुच्छेद 279A के अंतर्गत एक संवैधानिक निकाय है।\nकथन II: केंद्रीय वित्त मंत्री जीएसटी परिषद के अध्यक्ष होते हैं।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "101st Amendment = GST + Art 279A! Head hamesha Union Finance Minister!",
+      "solutionSteps": [
+        "Art 279A established GST Council via 101st Amendment (I correct)",
+        "Union FM is ex-officio Chairperson (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The GST Council is a constitutional body under Article 279A.",
+        "Statement II: The Union Finance Minister acts as the Chairperson of the GST Council."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q020",
+      "ruleId": 0,
+      "topic": "Polity",
+      "questionEn": "Consider the following statements:\nStatement I: A person who is not a member of Parliament can be appointed as a Union Minister.\nStatement II: Such a minister must get elected or nominated to either House within 12 months.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: ऐसा व्यक्ति जो संसद का सदस्य नहीं है, केंद्रीय मंत्री नियुक्त किया जा सकता है।\nकथन II: ऐसे मंत्री को 12 महीनों के भीतर किसी भी सदन की सदस्यता प्राप्त करनी होती है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Bina MP bane mantri ban sakte ho, par sirf 6 MAHINE ke liye (12 mahine nahi)!",
+      "solutionSteps": [
+        "Art 75(5) allows non-MP to be minister (I correct)",
+        "Must become member within 6 consecutive months, not 12 (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: A person who is not a member of Parliament can be appointed as a Union Minister.",
+        "Statement II: Such a minister must get elected or nominated to either House within 12 months."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q021",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Great Bath was discovered at the Indus Valley site of Mohenjo-daro.\nStatement II: The Dockyard structure of the Harappan civilization was discovered at Lothal.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: विशाल स्नानागार (Great Bath) की खोज सिंधु घाटी स्थल मोहनजोदड़ो में हुई थी।\nकथन II: हड़प्पा सभ्यता का गोदीबाड़ा (Dockyard) लोथल में खोजा गया था।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Mohenjo-daro = Great Bath + Dancing Girl; Lothal (Gujarat) = Dockyard (port)!",
+      "solutionSteps": [
+        "Great Bath is at Mohenjo-daro (I correct)",
+        "Tidal dockyard was unearthed at Lothal (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Great Bath was discovered at the Indus Valley site of Mohenjo-daro.",
+        "Statement II: The Dockyard structure of the Harappan civilization was discovered at Lothal."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q022",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Third Buddhist Council was held at Pataliputra under the patronage of King Ashoka.\nStatement II: The Fourth Buddhist Council was held in Kashmir under the patronage of Kanishka.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: तीसरी बौद्ध संगीति पाटलिपुत्र में सम्राट अशोक के संरक्षण में आयोजित हुई थी।\nकथन II: चौथी बौद्ध संगीति कश्मीर में कनिष्क के संरक्षण में आयोजित हुई थी।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "4 Buddhist Councils trick — R-V-P-K: Rajgriha, Vaishali, Pataliputra (Ashoka), Kashmir (Kanishka)!",
+      "solutionSteps": [
+        "3rd Council at Pataliputra under Ashoka (I correct)",
+        "4th Council at Kundalvana, Kashmir under Kanishka (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Third Buddhist Council was held at Pataliputra under the patronage of King Ashoka.",
+        "Statement II: The Fourth Buddhist Council was held in Kashmir under the patronage of Kanishka."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q023",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: Ashoka's Rock Edict XIII gives details about the Kalinga War and his remorse.\nStatement II: Most of Ashoka's inscriptions in India were written in the Prakrit language using the Brahmi script.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: अशोक के शिलालेख XIII में कलिंग युद्ध और उनके पश्चाताप का विवरण है।\nकथन II: भारत में अशोक के अधिकांश अभिलेख प्राकृत भाषा और ब्राह्मी लिपि में लिखे गए हैं।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Edict 13 = Kalinga War (261 BCE); Bhasha = Prakrit, Lipi = Brahmi (NW mein Kharoshthi)!",
+      "solutionSteps": [
+        "Major Rock Edict XIII records Kalinga conquest (I correct)",
+        "Prakrit/Brahmi dominate Indian edicts (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Ashoka's Rock Edict XIII gives details about the Kalinga War and his remorse.",
+        "Statement II: Most of Ashoka's inscriptions in India were written in the Prakrit language using the Brahmi script."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q024",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Iron Pillar at Mehrauli (Delhi) is associated with Chandragupta II (Vikramaditya).\nStatement II: The Prayag Prashasti (Allahabad Pillar inscription) was composed by Harisena praising Samudragupta.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: महरौली (दिल्ली) का लौह स्तंभ चंद्रगुप्त द्वितीय (विक्रमादित्य) से संबंधित है।\nकथन II: प्रयाग प्रशस्ति (इलाहाबाद स्तंभ अभिलेख) की रचना समुद्रगुप्त की प्रशंसा में हरिषेण ने की थी।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Gupta golden pair: Mehrauli = Chandragupta II; Prayag Prashasti = Samudragupta by Harisena!",
+      "solutionSteps": [
+        "Mehrauli Iron Pillar mentions King Chandra (II) (I correct)",
+        "Harisena composed Prayag Prashasti for Samudragupta (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Iron Pillar at Mehrauli (Delhi) is associated with Chandragupta II (Vikramaditya).",
+        "Statement II: The Prayag Prashasti (Allahabad Pillar inscription) was composed by Harisena praising Samudragupta."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q025",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The First Battle of Panipat (1526) was fought between Babur and Ibrahim Lodi.\nStatement II: The Second Battle of Panipat (1556) was fought between Akbar and Sher Shah Suri.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: पानीपत का प्रथम युद्ध (1526) बाबर और इब्राहिम लोदी के बीच लड़ा गया था।\nकथन II: पानीपत का द्वितीय युद्ध (1556) अकबर और शेरशाह सूरी के बीच लड़ा गया था।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Panipat 1556: Akbar vs HEMU (not Sher Shah — Sher Shah 1545 mein hi mar chuka tha)!",
+      "solutionSteps": [
+        "1526: Babur defeated Ibrahim Lodi (I correct)",
+        "1556: Akbar (Bairam Khan) defeated Hemu (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The First Battle of Panipat (1526) was fought between Babur and Ibrahim Lodi.",
+        "Statement II: The Second Battle of Panipat (1556) was fought between Akbar and Sher Shah Suri."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q026",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Permanent Settlement of Bengal (1793) was introduced by Lord Cornwallis.\nStatement II: Under the Ryotwari System, revenue was collected directly from the zamindars.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: बंगाल का स्थायी बंदोबस्त (1793) लॉर्ड कॉर्नवालिस द्वारा लागू किया गया था।\nकथन II: रैयतवाड़ी व्यवस्था में भू-राजस्व सीधे जमींदारों से वसूला जाता था।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Zamindari = Zamindars; Ryotwari ('Ryot' = kisan/peasant) = direct kisanon se (Thomas Munro)!",
+      "solutionSteps": [
+        "Cornwallis introduced Permanent Settlement in 1793 (I correct)",
+        "Ryotwari settled directly with peasants, not zamindars (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Permanent Settlement of Bengal (1793) was introduced by Lord Cornwallis.",
+        "Statement II: Under the Ryotwari System, revenue was collected directly from the zamindars."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q027",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Subsidiary Alliance policy was popularized by Lord Wellesley.\nStatement II: The Doctrine of Lapse was introduced by Lord Dalhousie.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: सहायक संधि (Subsidiary Alliance) की नीति लॉर्ड वेलेजली द्वारा लोकप्रिय बनाई गई थी।\nकथन II: व्यपगत का सिद्धांत (Doctrine of Lapse) लॉर्ड डलहौजी द्वारा लागू किया गया था।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Wellesley = Subsidiary Alliance (Hyderabad 1798 pehla); Dalhousie = Doctrine of Lapse (Satara 1848 pehla)!",
+      "solutionSteps": [
+        "Wellesley pioneered Subsidiary Alliance (I correct)",
+        "Dalhousie applied Doctrine of Lapse (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Subsidiary Alliance policy was popularized by Lord Wellesley.",
+        "Statement II: The Doctrine of Lapse was introduced by Lord Dalhousie."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q028",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Indian National Congress was founded in 1885 by A.O. Hume.\nStatement II: The first President of the Indian National Congress was Dadabhai Naoroji.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में ए.ओ. ह्यूम द्वारा की गई थी।\nकथन II: भारतीय राष्ट्रीय कांग्रेस के प्रथम अध्यक्ष दादाभाई नौरोजी थे।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle adhyaksh W.C. Bonnerjee (1885 Bombay), Dadabhai Naoroji 2nd session (1886 Calcutta) mein bane!",
+      "solutionSteps": [
+        "INC founded in 1885 by A.O. Hume (I correct)",
+        "First President was W.C. Bonnerjee, not Naoroji (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Indian National Congress was founded in 1885 by A.O. Hume.",
+        "Statement II: The first President of the Indian National Congress was Dadabhai Naoroji."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q029",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Surat Split (1907) divided the Indian National Congress into Moderates and Extremists.\nStatement II: Both factions reunited at the Lucknow Session of 1916.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: सूरत विभाजन (1907) ने भारतीय राष्ट्रीय कांग्रेस को नरम दल और गरम दल में विभाजित कर दिया।\nकथन II: दोनों गुट 1916 के लखनऊ अधिवेशन में पुनः एकजुट हो गए।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "1907 Surat Split (Rash Behari Ghosh) → 1916 Lucknow Reunion (Ambika Charan Mazumdar)!",
+      "solutionSteps": [
+        "INC split in 1907 at Surat (I correct)",
+        "Reunited in 1916 at Lucknow alongside Lucknow Pact (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Surat Split (1907) divided the Indian National Congress into Moderates and Extremists.",
+        "Statement II: Both factions reunited at the Lucknow Session of 1916."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q030",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Morley-Minto Reforms (1909) introduced separate electorates for Muslims.\nStatement II: The Montagu-Chelmsford Reforms (1919) introduced dyarchy in the provinces.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: मार्ले-मिंटो सुधार (1909) ने मुसलमानों के लिए पृथक निर्वाचक मंडल की शुरुआत की।\nकथन II: मोंटेग्यू-चेम्सफोर्ड सुधार (1919) ने प्रांतों में द्वैध शासन (dyarchy) लागू किया।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "1909 = Separate electorate; 1919 = Dyarchy in Provinces; 1935 = Dyarchy at Centre!",
+      "solutionSteps": [
+        "GoI Act 1909 introduced communal electorates (I correct)",
+        "GoI Act 1919 introduced provincial dyarchy (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Morley-Minto Reforms (1909) introduced separate electorates for Muslims.",
+        "Statement II: The Montagu-Chelmsford Reforms (1919) introduced dyarchy in the provinces."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q031",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: Mahatma Gandhi withdrew the Non-Cooperation Movement in 1922 after the Chauri Chaura incident.\nStatement II: The Chauri Chaura incident took place in Bihar.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: चौरी-चौरा कांड के बाद महात्मा गांधी ने 1922 में असहयोग आंदोलन वापस ले लिया।\nकथन II: चौरी-चौरा कांड बिहार में हुआ था।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Chauri Chaura Gorakhpur, UTTAR PRADESH mein hai (Bihar mein nahi)!",
+      "solutionSteps": [
+        "Gandhi halted NCM in Feb 1922 after Chauri Chaura (I correct)",
+        "Chauri Chaura is in Gorakhpur, UP, not Bihar (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Mahatma Gandhi withdrew the Non-Cooperation Movement in 1922 after the Chauri Chaura incident.",
+        "Statement II: The Chauri Chaura incident took place in Bihar."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q032",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The 'Purna Swaraj' resolution was passed at the Lahore Session of Congress in December 1929.\nStatement II: This session was presided over by Jawaharlal Nehru.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: दिसंबर 1929 के लाहौर कांग्रेस अधिवेशन में 'पूर्ण स्वराज' का प्रस्ताव पारित हुआ था।\nकथन II: इस अधिवेशन की अध्यक्षता जवाहरलाल नेहरू ने की थी।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "1929 Lahore = Ravi river, JL Nehru, Purna Swaraj, 26 Jan 1930 first Independence Day!",
+      "solutionSteps": [
+        "Purna Swaraj resolution adopted Dec 1929 (I correct)",
+        "JL Nehru was the President at Lahore (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The 'Purna Swaraj' resolution was passed at the Lahore Session of Congress in December 1929.",
+        "Statement II: This session was presided over by Jawaharlal Nehru."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q033",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: Mahatma Gandhi attended only the Second Round Table Conference (1931).\nStatement II: Dr. B.R. Ambedkar attended all three Round Table Conferences.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: महात्मा गांधी ने केवल द्वितीय गोलमेज सम्मेलन (1931) में भाग लिया था।\nकथन II: डॉ. बी.आर. अंबेडकर ने तीनों गोलमेज सम्मेलनों में भाग लिया था।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Gandhi = sirf 2nd RTC (1931); Ambedkar & Tej Bahadur Sapru = teeno (1st, 2nd, 3rd)!",
+      "solutionSteps": [
+        "Gandhi attended 2nd RTC after Gandhi-Irwin Pact (I correct)",
+        "Ambedkar participated in all three RTCs (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Mahatma Gandhi attended only the Second Round Table Conference (1931).",
+        "Statement II: Dr. B.R. Ambedkar attended all three Round Table Conferences."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q034",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Brahmo Samaj was founded by Raja Ram Mohan Roy in 1828.\nStatement II: The Arya Samaj was founded by Swami Vivekananda in 1875.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: ब्रह्म समाज की स्थापना राजा राममोहन राय ने 1828 में की थी।\nकथन II: आर्य समाज की स्थापना स्वामी विवेकानंद ने 1875 में की थी।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Arya Samaj = Swami DAYANANDA SARASWATI (1875); Ramakrishna Mission = Vivekananda (1897)!",
+      "solutionSteps": [
+        "Raja Ram Mohan Roy founded Brahmo Samaj in 1828 (I correct)",
+        "Dayananda Saraswati founded Arya Samaj in 1875 (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Brahmo Samaj was founded by Raja Ram Mohan Roy in 1828.",
+        "Statement II: The Arya Samaj was founded by Swami Vivekananda in 1875."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q035",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Battle of Plassey (1757) was fought between the British East India Company and Siraj-ud-Daulah.\nStatement II: The Battle of Buxar (1764) established British supremacy over Bengal, Bihar, and Odisha (Diwani rights).",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: प्लासी का युद्ध (1757) ब्रिटिश ईस्ट इंडिया कंपनी और सिराज-उद-दौला के बीच लड़ा गया था।\nकथन II: बक्सर के युद्ध (1764) ने बंगाल, बिहार और ओडिशा पर ब्रिटिश दीवानी अधिकार स्थापित किए।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "1757 Plassey (shuruat) + 1764 Buxar → 1765 Treaty of Allahabad (Diwani rights)!",
+      "solutionSteps": [
+        "Clive defeated Siraj-ud-Daulah in 1757 (I correct)",
+        "Post-Buxar Treaty of Allahabad (1765) granted Diwani (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Battle of Plassey (1757) was fought between the British East India Company and Siraj-ud-Daulah.",
+        "Statement II: The Battle of Buxar (1764) established British supremacy over Bengal, Bihar, and Odisha (Diwani rights)."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q036",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Iqta system during the Delhi Sultanate was introduced by Iltutmish.\nStatement II: The market control (price regulation) reforms were introduced by Alauddin Khalji.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: दिल्ली सल्तनत में इक्ता प्रणाली की शुरुआत इल्तुतमिश ने की थी।\nकथन II: बाजार नियंत्रण (मूल्य विनियमन) सुधार अलाउद्दीन खिलजी द्वारा लागू किए गए थे।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Iltutmish = Iqta (land revenue); Alauddin Khalji = Market Control (Shahna-i-Mandi) + Dagh/Chehra!",
+      "solutionSteps": [
+        "Iltutmish institutionalized Iqta system (I correct)",
+        "Alauddin Khalji enforced strict market price control (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Iqta system during the Delhi Sultanate was introduced by Iltutmish.",
+        "Statement II: The market control (price regulation) reforms were introduced by Alauddin Khalji."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q037",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: Harshavardhana's biography 'Harshacharita' was written by Banabhatta.\nStatement II: Chinese pilgrim Hiuen Tsang visited India during the reign of Chandragupta II.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: हर्षवर्धन की जीवनी 'हर्षचरित' बाणभट्ट द्वारा लिखी गई थी।\nकथन II: चीनी यात्री ह्वेन त्सांग चंद्रगुप्त द्वितीय के शासनकाल में भारत आया था।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 0,
+      "trick": "F-C, H-H trick: Fa-Hien → Chandragupta II; Hiuen Tsang → Harshavardhana!",
+      "solutionSteps": [
+        "Banabhatta wrote Harshacharita (I correct)",
+        "Hiuen Tsang visited during Harsha's reign, not Chandragupta II (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Harshavardhana's biography 'Harshacharita' was written by Banabhatta.",
+        "Statement II: Chinese pilgrim Hiuen Tsang visited India during the reign of Chandragupta II."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q038",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Quit India Resolution was launched on 8 August 1942 in Bombay.\nStatement II: Lord Mountbatten was the Viceroy of India during the Quit India Movement.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारत छोड़ो प्रस्ताव 8 अगस्त 1942 को बंबई में शुरू किया गया था।\nकथन II: भारत छोड़ो आंदोलन के दौरान लॉर्ड माउंटबेटन भारत के वायसराय थे।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "1942 Quit India ke waqt Viceroy Lord LINLITHGOW the; Mountbatten 1947 mein aaye!",
+      "solutionSteps": [
+        "QIM launched 8 Aug 1942 at Gowalia Tank (I correct)",
+        "Lord Linlithgow was Viceroy (1936-1943) (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Quit India Resolution was launched on 8 August 1942 in Bombay.",
+        "Statement II: Lord Mountbatten was the Viceroy of India during the Quit India Movement."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q039",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following statements:\nStatement I: The Regulating Act of 1773 created the post of Governor-General of Bengal.\nStatement II: Lord William Bentinck was the first Governor-General of Bengal.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: 1773 के रेगुलेटिंग एक्ट ने बंगाल के गवर्नर-जनरल का पद सृजित किया।\nकथन II: लॉर्ड विलियम बेंटिंक बंगाल के प्रथम गवर्नर-जनरल थे।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "First GG of Bengal = Warren Hastings (1773); First GG of INDIA = William Bentinck (1833)!",
+      "solutionSteps": [
+        "Regulating Act 1773 created GG of Bengal (I correct)",
+        "Warren Hastings was 1st GG of Bengal, Bentinck was 1st GG of India (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Regulating Act of 1773 created the post of Governor-General of Bengal.",
+        "Statement II: Lord William Bentinck was the first Governor-General of Bengal."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q040",
+      "ruleId": 0,
+      "topic": "History",
+      "questionEn": "Consider the following pairs of Books and Authors:\n1. Arthashastra – Kautilya\n2. Indica – Megasthenes\n3. Mudrarakshasa – Vishakhadatta\nWhich of the pairs given above are correctly matched?",
+      "questionHi": "पुस्तकों और लेखकों के निम्नलिखित युग्मों पर विचार करें:\n1. अर्थशास्त्र – कौटिल्य\n2. इंडिका – मेगस्थनीज\n3. मुद्राराक्षस – विशाखदत्त\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+      "optionsEn": [
+        "Only 2 and 3",
+        "Only 1 and 3",
+        "Only 1 and 2",
+        "All three pairs (1, 2 and 3)"
+      ],
+      "optionsHi": [
+        "Only 2 and 3",
+        "Only 1 and 3",
+        "Only 1 and 2",
+        "All three pairs (1, 2 and 3)"
+      ],
+      "correctIndex": 3,
+      "trick": "Teeno Mauryan-era classics hain aur bilkul sahi match hain!",
+      "solutionSteps": [
+        "Arthashastra by Kautilya (1 correct)",
+        "Indica by Megasthenes (2 correct)",
+        "Mudrarakshasa by Vishakhadatta (3 correct)"
+      ],
+      "passageLines": [
+        "Consider the following pairs of Books and Authors:",
+        "1. Arthashastra – Kautilya",
+        "2. Indica – Megasthenes",
+        "3. Mudrarakshasa – Vishakhadatta",
+        "Which of the pairs given above are correctly matched?"
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q041",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Tropic of Cancer (23.5°N) passes through 8 Indian states.\nStatement II: Maharashtra is one of the states through which the Tropic of Cancer passes.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: कर्क रेखा (23.5°N) भारत के 8 राज्यों से होकर गुजरती है।\nकथन II: महाराष्ट्र उन राज्यों में से एक है जिनसे कर्क रेखा गुजरती है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'Mitra Par Gamcha Jhar' (GJ, RJ, MP, CG, JH, WB, TR, MZ) — Maharashtra is NOT in it!",
+      "solutionSteps": [
+        "Passes through 8 states (I correct)",
+        "Does not pass through Maharashtra (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Tropic of Cancer (23.5°N) passes through 8 Indian states.",
+        "Statement II: Maharashtra is one of the states through which the Tropic of Cancer passes."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q042",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Indian Standard Time (IST) meridian is 82°30'E longitude.\nStatement II: IST is 5 hours and 30 minutes behind Greenwich Mean Time (GMT).",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारतीय मानक समय (IST) याम्योत्तर 82°30' पूर्व देशांतर है।\nकथन II: IST ग्रीनविच माध्य समय (GMT) से 5 घंटे 30 मिनट पीछे है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Suraj poorab (East) mein pehle ugta hai — toh IST GMT se 5:30 ghante AAGE (ahead) hai!",
+      "solutionSteps": [
+        "82.5°E passes near Mirzapur, UP (I correct)",
+        "IST = GMT + 5:30, ahead not behind (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Indian Standard Time (IST) meridian is 82°30'E longitude.",
+        "Statement II: IST is 5 hours and 30 minutes behind Greenwich Mean Time (GMT)."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q043",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: Narmada and Tapi are west-flowing rivers that form estuaries.\nStatement II: Both Narmada and Tapi drain into the Bay of Bengal.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: नर्मदा और तापी पश्चिम की ओर बहने वाली नदियाँ हैं जो ज्वारनदमुख (estuary) बनाती हैं।\nकथन II: नर्मदा और तापी दोनों बंगाल की खाड़ी में गिरती हैं।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "West-flowing rivers (Narmada, Tapi, Mahi, Sabarmati) ARABIAN SEA mein girti hain!",
+      "solutionSteps": [
+        "Both flow west in rift valleys forming estuaries (I correct)",
+        "They empty into the Arabian Sea, not Bay of Bengal (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Narmada and Tapi are west-flowing rivers that form estuaries.",
+        "Statement II: Both Narmada and Tapi drain into the Bay of Bengal."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q044",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Godavari is the longest peninsular river in India and is called 'Dakshin Ganga'.\nStatement II: The Godavari originates from Trimbakeshwar in Maharashtra.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: गोदावरी भारत की सबसे लंबी प्रायद्वीपीय नदी है और इसे 'दक्षिण गंगा' कहा जाता है।\nकथन II: गोदावरी का उद्गम महाराष्ट्र के त्र्यंबकेश्वर से होता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Godavari = Dakshin Ganga (1465 km), origin = Trimbakeshwar (Nashik, Maharashtra)!",
+      "solutionSteps": [
+        "Longest peninsular river (~1465 km) (I correct)",
+        "Originates at Trimbakeshwar, Western Ghats (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Godavari is the longest peninsular river in India and is called 'Dakshin Ganga'.",
+        "Statement II: The Godavari originates from Trimbakeshwar in Maharashtra."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q045",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Troposphere is the lowest layer of the atmosphere where almost all weather phenomena occur.\nStatement II: The Ozone layer is primarily concentrated in the Stratosphere.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: क्षोभमंडल (Troposphere) वायुमंडल की सबसे निचली परत है जहाँ लगभग सभी मौसमी घटनाएँ होती हैं।\nकथन II: ओजोन परत मुख्यतः समतापमंडल (Stratosphere) में पाई जाती है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Order yaad rakho: T-S-M-T-E (Trust Me In The Exam)! Mausam = Troposphere, Ozone = Stratosphere!",
+      "solutionSteps": [
+        "All weather happens in Troposphere (I correct)",
+        "Ozone layer sits in lower Stratosphere (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Troposphere is the lowest layer of the atmosphere where almost all weather phenomena occur.",
+        "Statement II: The Ozone layer is primarily concentrated in the Stratosphere."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q046",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: Black soil (Regur soil) is ideal for cotton cultivation.\nStatement II: Black soil is rich in nitrogen and phosphorus.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: काली मिट्टी (रेगुर मिट्टी) कपास की खेती के लिए आदर्श होती है।\nकथन II: काली मिट्टी नाइट्रोजन और फास्फोरस से समृद्ध होती है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Indian soils mein generally Nitrogen, Phosphorus aur Humus ki KAMI hoti hai (Black soil mein bhi)!",
+      "solutionSteps": [
+        "Regur soil retains moisture well, ideal for cotton (I correct)",
+        "It is poor in nitrogen, phosphorus, and humus (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Black soil (Regur soil) is ideal for cotton cultivation.",
+        "Statement II: Black soil is rich in nitrogen and phosphorus."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q047",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Palk Strait separates India and Sri Lanka.\nStatement II: The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: पाक जलसंधि भारत और श्रीलंका को अलग करती है।\nकथन II: दस डिग्री चैनल अंडमान द्वीप समूह को निकोबार द्वीप समूह से अलग करता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "8° = Minicoy-Maldives, 9° = Lakshadweep-Minicoy, 10° = Andaman-Nicobar!",
+      "solutionSteps": [
+        "Palk Strait lies between Tamil Nadu and Sri Lanka (I correct)",
+        "10° Channel splits Little Andaman and Car Nicobar (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Palk Strait separates India and Sri Lanka.",
+        "Statement II: The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q048",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: El Niño is associated with the unusual warming of the central and eastern Pacific Ocean.\nStatement II: El Niño generally leads to stronger-than-normal monsoon rainfall in India.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: अल नीनो मध्य और पूर्वी प्रशांत महासागर के असामान्य रूप से गर्म होने से संबंधित है।\nकथन II: अल नीनो सामान्यतः भारत में सामान्य से अधिक मानसूनी वर्षा का कारण बनता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "El Niño = Indian monsoon WEAK (drought risk); La Niña = Strong monsoon!",
+      "solutionSteps": [
+        "El Niño warms eastern/central Pacific (I correct)",
+        "It typically weakens Indian monsoon rainfall (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: El Niño is associated with the unusual warming of the central and eastern Pacific Ocean.",
+        "Statement II: El Niño generally leads to stronger-than-normal monsoon rainfall in India."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q049",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Sundarbans delta is formed by the confluence of the Ganga, Brahmaputra, and Meghna rivers.\nStatement II: It is the world's largest mangrove forest and a UNESCO World Heritage Site.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: सुंदरबन डेल्टा गंगा, ब्रह्मपुत्र और मेघना नदियों के संगम से बनता है।\nकथन II: यह विश्व का सबसे बड़ा मैंग्रोव वन और यूनेस्को विश्व धरोहर स्थल है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Sundarbans = Sundari trees + Royal Bengal Tiger + Largest Delta & Mangrove!",
+      "solutionSteps": [
+        "Formed by Ganga-Brahmaputra-Meghna system (I correct)",
+        "Largest mangrove forest and UNESCO site (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Sundarbans delta is formed by the confluence of the Ganga, Brahmaputra, and Meghna rivers.",
+        "Statement II: It is the world's largest mangrove forest and a UNESCO World Heritage Site."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q050",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Western Ghats are continuous and higher in average elevation than the Eastern Ghats.\nStatement II: Anamudi is the highest peak of the Western Ghats and South India.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: पश्चिमी घाट निरंतर हैं और पूर्वी घाट की तुलना में औसत ऊंचाई में अधिक हैं।\nकथन II: अनामुडी पश्चिमी घाट और दक्षिण भारत की सबसे ऊंची चोटी है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Anamudi (2695 m, Kerala) > Doddabetta (2637 m, Nilgiri)!",
+      "solutionSteps": [
+        "Western Ghats are continuous and higher (I correct)",
+        "Anamudi is highest peak in South India (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Western Ghats are continuous and higher in average elevation than the Eastern Ghats.",
+        "Statement II: Anamudi is the highest peak of the Western Ghats and South India."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q051",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following pairs of Mountain Passes and States/UTs:\n1. Zoji La – Ladakh\n2. Nathu La – Sikkim\n3. Bomdi La – Arunachal Pradesh\nWhich of the pairs given above are correctly matched?",
+      "questionHi": "पर्वतीय दर्रों और राज्यों/केंद्र शासित प्रदेशों के निम्नलिखित युग्मों पर विचार करें:\n1. ज़ोजिला – लद्दाख\n2. नाथू ला – सिक्किम\n3. बोमडिला – अरुणाचल प्रदेश\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+      "optionsEn": [
+        "Only 1 and 2",
+        "Only 1 and 3",
+        "Only 2 and 3",
+        "All three pairs (1, 2 and 3)"
+      ],
+      "optionsHi": [
+        "Only 1 and 2",
+        "Only 1 and 3",
+        "Only 2 and 3",
+        "All three pairs (1, 2 and 3)"
+      ],
+      "correctIndex": 3,
+      "trick": "Teeno classic Himalayan passes bilkul sahi matched hain!",
+      "solutionSteps": [
+        "Zoji La connects Srinagar-Leh in Ladakh (1 correct)",
+        "Nathu La in Sikkim (2 correct)",
+        "Bomdi La in Arunachal Pradesh (3 correct)"
+      ],
+      "passageLines": [
+        "Consider the following pairs of Mountain Passes and States/UTs:",
+        "1. Zoji La – Ladakh",
+        "2. Nathu La – Sikkim",
+        "3. Bomdi La – Arunachal Pradesh",
+        "Which of the pairs given above are correctly matched?"
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q052",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Sargasso Sea is located in the North Atlantic Ocean.\nStatement II: It is the only sea on Earth without a land boundary.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: सारगैसो सागर उत्तरी अटलांटिक महासागर में स्थित है।\nकथन II: यह पृथ्वी पर एकमात्र ऐसा सागर है जिसकी कोई स्थलीय सीमा नहीं है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Sargasso = Ocean currents se ghira hua sea (no land border), North Atlantic mein!",
+      "solutionSteps": [
+        "Located in the North Atlantic gyre (I correct)",
+        "Bounded only by ocean currents, zero land border (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Sargasso Sea is located in the North Atlantic Ocean.",
+        "Statement II: It is the only sea on Earth without a land boundary."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q053",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: Kaziranga National Park in Assam is famous for the one-horned rhinoceros.\nStatement II: Keibul Lamjao National Park in Manipur is the world's only floating national park.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: असम का काजीरंगा राष्ट्रीय उद्यान एक सींग वाले गैंडे के लिए प्रसिद्ध है।\nकथन II: मणिपुर का केइबुल लामजाओ राष्ट्रीय उद्यान विश्व का एकमात्र तैरता हुआ राष्ट्रीय उद्यान है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Keibul Lamjao = Loktak Lake + Sangai Deer; Kaziranga = One-horned Rhino!",
+      "solutionSteps": [
+        "Kaziranga hosts ~2/3 of world's one-horned rhinos (I correct)",
+        "Keibul Lamjao floats on phumdis in Loktak Lake (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Kaziranga National Park in Assam is famous for the one-horned rhinoceros.",
+        "Statement II: Keibul Lamjao National Park in Manipur is the world's only floating national park."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q054",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Coriolis force is maximum at the Equator.\nStatement II: It deflects moving air to the right in the Northern Hemisphere.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: कोरिओलिस बल भूमध्य रेखा पर अधिकतम होता है।\nकथन II: यह उत्तरी गोलार्ध में चलती हवा को दाईं ओर विक्षेपित करता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Coriolis force Equator pe ZERO aur Poles pe MAXIMUM hota hai (Ferrel's Law: North = Right)!",
+      "solutionSteps": [
+        "Coriolis force is 0 at Equator and max at Poles (I incorrect)",
+        "Deflects winds right in NH, left in SH (II correct)",
+        "Only II correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Coriolis force is maximum at the Equator.",
+        "Statement II: It deflects moving air to the right in the Northern Hemisphere."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q055",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Suez Canal connects the Mediterranean Sea with the Red Sea.\nStatement II: The Panama Canal connects the Atlantic Ocean with the Indian Ocean.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: स्वेज नहर भूमध्य सागर को लाल सागर से जोड़ती है।\nकथन II: पनामा नहर अटलांटिक महासागर को हिंद महासागर से जोड़ती है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Panama Canal Atlantic ko PACIFIC Ocean se jodti hai (Indian Ocean se nahi)!",
+      "solutionSteps": [
+        "Suez connects Mediterranean and Red Sea (I correct)",
+        "Panama connects Atlantic and Pacific Ocean (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Suez Canal connects the Mediterranean Sea with the Red Sea.",
+        "Statement II: The Panama Canal connects the Atlantic Ocean with the Indian Ocean."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q056",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Aravalli Range is one of the oldest fold mountain systems in the world.\nStatement II: Guru Shikhar is the highest peak of the Aravalli Range.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: अरावली पर्वतमाला विश्व की सबसे प्राचीन वलित पर्वत प्रणालियों में से एक है।\nकथन II: गुरु शिखर अरावली पर्वतमाला की सबसे ऊंची चोटी है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Aravalli = Old residual fold mountains; Highest peak = Guru Shikhar (1722 m, Mount Abu, RJ)!",
+      "solutionSteps": [
+        "Aravalli is an ancient fold/relict range (I correct)",
+        "Guru Shikhar is highest at 1,722 m (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Aravalli Range is one of the oldest fold mountain systems in the world.",
+        "Statement II: Guru Shikhar is the highest peak of the Aravalli Range."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q057",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: Winter rainfall in Northwest India is mainly caused by Western Disturbances.\nStatement II: Tamil Nadu receives most of its annual rainfall from the Retreating (Northeast) Monsoon.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: उत्तर-पश्चिम भारत में शीतकालीन वर्षा मुख्य रूप से पश्चिमी विक्षोभ के कारण होती है।\nकथन II: तमिलनाडु अपनी अधिकांश वार्षिक वर्षा लौटते हुए (उत्तर-पूर्वी) मानसून से प्राप्त करता है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Punjab/Haryana sardi ki barish = Western Disturbance; Chennai/TN Oct-Dec = NE Monsoon!",
+      "solutionSteps": [
+        "Extratropical Western Disturbances bring winter rain to NW India (I correct)",
+        "NE monsoon brings bulk of TN rainfall (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Winter rainfall in Northwest India is mainly caused by Western Disturbances.",
+        "Statement II: Tamil Nadu receives most of its annual rainfall from the Retreating (Northeast) Monsoon."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q058",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Equator passes through South America, Africa, and Asia.\nStatement II: India lies entirely in the Northern and Eastern Hemispheres.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भूमध्य रेखा दक्षिण अमेरिका, अफ्रीका और एशिया से होकर गुजरती है।\nकथन II: भारत पूर्णतः उत्तरी और पूर्वी गोलार्ध में स्थित है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Equator 3 continents se guzarta hai; India North-East quadrant mein hai (8°4'N–37°6'N, 68°7'E–97°25'E)!",
+      "solutionSteps": [
+        "Equator crosses 13 countries across 3 continents (I correct)",
+        "India is wholly in Northern & Eastern Hemispheres (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Equator passes through South America, Africa, and Asia.",
+        "Statement II: India lies entirely in the Northern and Eastern Hemispheres."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q059",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The Great Barrier Reef is located off the northeast coast of Australia.\nStatement II: Coral reefs are formed mainly by calcium carbonate secretions of coral polyps.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: ग्रेट बैरियर रीफ ऑस्ट्रेलिया के उत्तर-पूर्वी तट पर स्थित है।\nकथन II: प्रवाल भित्तियाँ मुख्य रूप से प्रवाल पॉलीप्स के कैल्शियम कार्बोनेट स्राव से बनती हैं।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Great Barrier Reef = Queensland coast (Australia), made of CaCO3!",
+      "solutionSteps": [
+        "World's largest coral system in Coral Sea off Queensland (I correct)",
+        "Built by CaCO3 skeletons of coral polyps (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Great Barrier Reef is located off the northeast coast of Australia.",
+        "Statement II: Coral reefs are formed mainly by calcium carbonate secretions of coral polyps."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q060",
+      "ruleId": 0,
+      "topic": "Geography",
+      "questionEn": "Consider the following statements:\nStatement I: The deepest point in the world's oceans is the Mariana Trench (Challenger Deep) in the Pacific Ocean.\nStatement II: The Atlantic Ocean is the largest ocean in the world by area.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: विश्व के महासागरों का सबसे गहरा बिंदु प्रशांत महासागर में मारियाना गर्त (चैलेंजर डीप) है।\nकथन II: क्षेत्रफल की दृष्टि से अटलांटिक महासागर विश्व का सबसे बड़ा महासागर है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Size order P-A-I-S-A: Pacific > Atlantic > Indian > Southern > Arctic!",
+      "solutionSteps": [
+        "Mariana Trench (~11,000 m) is in Pacific (I correct)",
+        "Pacific, not Atlantic, is largest ocean (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The deepest point in the world's oceans is the Mariana Trench (Challenger Deep) in the Pacific Ocean.",
+        "Statement II: The Atlantic Ocean is the largest ocean in the world by area."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q061",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: The SI unit of electric current is Ampere.\nStatement II: An ammeter is always connected in parallel across a circuit component.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: विद्युत धारा की SI इकाई एम्पीयर है।\nकथन II: अमीटर को हमेशा परिपथ के किसी घटक के समानांतर (parallel) जोड़ा जाता है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Ammeter = SERIES (low resistance); Voltmeter = PARALLEL (high resistance)!",
+      "solutionSteps": [
+        "SI unit of current is Ampere (I correct)",
+        "Ammeter is connected in series, voltmeter in parallel (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The SI unit of electric current is Ampere.",
+        "Statement II: An ammeter is always connected in parallel across a circuit component."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q062",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Total Internal Reflection occurs when light travels from a denser medium to a rarer medium.\nStatement II: Optical fibres work on the principle of Total Internal Reflection.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: पूर्ण आंतरिक परावर्तन (TIR) तब होता है जब प्रकाश सघन माध्यम से विरल माध्यम में जाता है।\nकथन II: ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन के सिद्धांत पर कार्य करते हैं।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "TIR ke 2 rules: Denser → Rarer + angle > critical angle! Mirage & optical fiber isi pe chalte hain!",
+      "solutionSteps": [
+        "Requires denser-to-rarer travel beyond critical angle (I correct)",
+        "Optical fibers rely on TIR (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Total Internal Reflection occurs when light travels from a denser medium to a rarer medium.",
+        "Statement II: Optical fibres work on the principle of Total Internal Reflection."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q063",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Myopia (nearsightedness) is corrected using a concave lens.\nStatement II: Hypermetropia (farsightedness) is corrected using a convex lens.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: निकट दृष्टि दोष (Myopia) को अवतल लेंस (concave) से ठीक किया जाता है।\nकथन II: दूर दृष्टि दोष (Hypermetropia) को उत्तल लेंस (convex) से ठीक किया जाता है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Chhota naam (Myopia) → Bada lens (Concave); Bada naam (Hypermetropia) → Chhota lens (Convex)!",
+      "solutionSteps": [
+        "Myopia focuses before retina → diverging concave lens (I correct)",
+        "Hypermetropia focuses behind → converging convex lens (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Myopia (nearsightedness) is corrected using a concave lens.",
+        "Statement II: Hypermetropia (farsightedness) is corrected using a convex lens."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q064",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Sound waves are longitudinal mechanical waves.\nStatement II: Sound can travel faster in vacuum than in steel.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: ध्वनि तरंगें अनुदैर्ध्य यांत्रिक तरंगें होती हैं।\nकथन II: ध्वनि निर्वात में स्टील की तुलना में अधिक तेजी से चल सकती है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Sound ko medium chahiye! Vacuum mein speed = ZERO; Solid (steel) mein sabse tez!",
+      "solutionSteps": [
+        "Sound waves are longitudinal (I correct)",
+        "Sound cannot travel in vacuum at all (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Sound waves are longitudinal mechanical waves.",
+        "Statement II: Sound can travel faster in vacuum than in steel."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q065",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: The pH value of pure water at 25°C is 7.\nStatement II: A solution with pH 3 is more basic than a solution with pH 9.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: 25°C पर शुद्ध जल का pH मान 7 होता है।\nकथन II: pH 3 वाला विलयन pH 9 वाले विलयन से अधिक क्षारीय (basic) होता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 2,
+      "trick": "pH < 7 = Acidic, pH = 7 = Neutral, pH > 7 = Basic! So pH 3 strong acid hai!",
+      "solutionSteps": [
+        "Pure water at 25°C has pH 7 (I correct)",
+        "pH 3 is acidic, pH 9 is basic (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The pH value of pure water at 25°C is 7.",
+        "Statement II: A solution with pH 3 is more basic than a solution with pH 9."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q066",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Baking soda is chemically known as sodium bicarbonate (NaHCO3).\nStatement II: Washing soda is chemically known as sodium carbonate decahydrate (Na2CO3·10H2O).",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: बेकिंग सोडा का रासायनिक नाम सोडियम बाइकार्बोनेट (NaHCO3) है।\nकथन II: वाशिंग सोडा का रासायनिक नाम सोडियम कार्बोनेट डेकाहाइड्रेट (Na2CO3·10H2O) है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Baking = 'Bi' (NaHCO3); Washing = 10 paani ke molecule (Na2CO3·10H2O)!",
+      "solutionSteps": [
+        "Baking soda is NaHCO3 (I correct)",
+        "Washing soda is Na2CO3·10H2O (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Baking soda is chemically known as sodium bicarbonate (NaHCO3).",
+        "Statement II: Washing soda is chemically known as sodium carbonate decahydrate (Na2CO3·10H2O)."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q067",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Mercury is the only metal that is liquid at room temperature.\nStatement II: Bromine is a non-metal that is liquid at room temperature.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: पारा (Mercury) कमरे के तापमान पर द्रव अवस्था में रहने वाली एकमात्र धातु है।\nकथन II: ब्रोमीन कमरे के तापमान पर द्रव अवस्था में रहने वाली अधातु है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Liquid Metal = Mercury (Hg); Liquid Non-Metal = Bromine (Br)!",
+      "solutionSteps": [
+        "Hg is liquid metal at room temp (I correct)",
+        "Br is liquid non-metal at room temp (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Mercury is the only metal that is liquid at room temperature.",
+        "Statement II: Bromine is a non-metal that is liquid at room temperature."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q068",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Brass is an alloy of Copper and Zinc.\nStatement II: Bronze is an alloy of Copper and Tin.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: पीतल (Brass) तांबे और जस्ते (Zinc) की मिश्र धातु है।\nकथन II: कांसा (Bronze) तांबे और टिन की मिश्र धातु है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "PiTaJi = Pital(Brass): Tamba(Cu) + Jasta(Zn); KaTaTi = Kansa(Bronze): Tamba(Cu) + Tin(Sn)!",
+      "solutionSteps": [
+        "Brass = Cu + Zn (I correct)",
+        "Bronze = Cu + Sn (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Brass is an alloy of Copper and Zinc.",
+        "Statement II: Bronze is an alloy of Copper and Tin."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q069",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Mitochondria are known as the 'Powerhouse of the Cell'.\nStatement II: Lysosomes are known as the 'Suicidal Bags of the Cell'.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: माइटोकॉन्ड्रिया को 'कोशिका का पावरहाउस' कहा जाता है।\nकथन II: लाइसोसोम को 'कोशिका की आत्मघाती थैली' कहा जाता है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Powerhouse = Mitochondria (ATP); Suicidal bag = Lysosome; Protein factory = Ribosome!",
+      "solutionSteps": [
+        "Mitochondria synthesize ATP (I correct)",
+        "Lysosomes contain hydrolytic enzymes (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Mitochondria are known as the 'Powerhouse of the Cell'.",
+        "Statement II: Lysosomes are known as the 'Suicidal Bags of the Cell'."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q070",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Vitamins B and C are water-soluble vitamins.\nStatement II: Vitamins A, D, E, and K are fat-soluble vitamins.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: विटामिन B और C जल में घुलनशील विटामिन हैं।\nकथन II: विटामिन A, D, E और K वसा में घुलनशील विटामिन हैं।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "KEDA = Fat-soluble (K, E, D, A); Baaki (B, C) = Water-soluble!",
+      "solutionSteps": [
+        "B-complex and C dissolve in water (I correct)",
+        "A, D, E, K dissolve in fat (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Vitamins B and C are water-soluble vitamins.",
+        "Statement II: Vitamins A, D, E, and K are fat-soluble vitamins."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q071",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following pairs of Vitamins and Deficiency Diseases:\n1. Vitamin A – Night blindness\n2. Vitamin C – Scurvy\n3. Vitamin D – Rickets\nWhich of the pairs given above are correctly matched?",
+      "questionHi": "विटामिन और उनकी कमी से होने वाले रोगों के निम्नलिखित युग्मों पर विचार करें:\n1. विटामिन A – रतौंधी\n2. विटामिन C – स्कर्वी\n3. विटामिन D – रिकेट्स\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+      "optionsEn": [
+        "Only 2 and 3",
+        "Only 1 and 2",
+        "All three pairs (1, 2 and 3)",
+        "Only 1 and 3"
+      ],
+      "optionsHi": [
+        "Only 2 and 3",
+        "Only 1 and 2",
+        "All three pairs (1, 2 and 3)",
+        "Only 1 and 3"
+      ],
+      "correctIndex": 2,
+      "trick": "A=Ankh (night blindness), C=Scurvy (gums), D=Rickets (bones)!",
+      "solutionSteps": [
+        "Vit A deficiency → Night blindness (1)",
+        "Vit C → Scurvy (2)",
+        "Vit D → Rickets (3)"
+      ],
+      "passageLines": [
+        "Consider the following pairs of Vitamins and Deficiency Diseases:",
+        "1. Vitamin A – Night blindness",
+        "2. Vitamin C – Scurvy",
+        "3. Vitamin D – Rickets",
+        "Which of the pairs given above are correctly matched?"
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q072",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Xylem transports water and minerals from roots to leaves in plants.\nStatement II: Phloem transports food (sucrose) synthesized in leaves to other parts of the plant.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: जाइलम पौधों में जड़ों से पत्तियों तक जल और खनिजों का परिवहन करता है।\nकथन II: फ्लोएम पत्तियों में बने भोजन को पौधे के अन्य भागों तक पहुँचाता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Jal = Xylem (Water, upward); Phal/Food = Phloem (Food, both directions)!",
+      "solutionSteps": [
+        "Xylem carries water/minerals upward (I correct)",
+        "Phloem translocates food (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Xylem transports water and minerals from roots to leaves in plants.",
+        "Statement II: Phloem transports food (sucrose) synthesized in leaves to other parts of the plant."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q073",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Blood group O negative is considered the universal donor.\nStatement II: Blood group AB positive is considered the universal recipient.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: रक्त समूह O नेगेटिव को सार्वभौमिक दाता माना जाता है।\nकथन II: रक्त समूह AB पॉजिटिव को सार्वभौमिक ग्राही माना जाता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "O- sabko de sakta hai (no A/B/Rh antigen); AB+ sabse le sakta hai (no antibody)!",
+      "solutionSteps": [
+        "O- lacks A, B, Rh antigens (I correct)",
+        "AB+ lacks anti-A, anti-B, anti-Rh antibodies (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Blood group O negative is considered the universal donor.",
+        "Statement II: Blood group AB positive is considered the universal recipient."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q074",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Insulin is secreted by the beta cells of the pancreas.\nStatement II: Deficiency of insulin causes diabetes mellitus.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: इंसुलिन अग्न्याशय (pancreas) की बीटा कोशिकाओं द्वारा स्रावित होता है।\nकथन II: इंसुलिन की कमी से मधुमेह (diabetes mellitus) रोग होता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Alpha = Glucagon (sugar badhaye); Beta = Insulin (sugar ghataye)!",
+      "solutionSteps": [
+        "Beta cells of Islets of Langerhans secrete insulin (I correct)",
+        "Low insulin raises blood glucose causing diabetes (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Insulin is secreted by the beta cells of the pancreas.",
+        "Statement II: Deficiency of insulin causes diabetes mellitus."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q075",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: The SI unit of Power is Watt.\nStatement II: 1 Kilowatt-hour (kWh) is a unit of Power.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: शक्ति (Power) की SI इकाई वाट है।\nकथन II: 1 किलोवाट-घंटा (kWh) शक्ति की इकाई है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Watt = Power; kWh (Power × Time) = ENERGY (3.6 × 10⁶ J)!",
+      "solutionSteps": [
+        "Power SI unit is Watt = J/s (I correct)",
+        "kWh = electricity unit = Energy, not Power (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The SI unit of Power is Watt.",
+        "Statement II: 1 Kilowatt-hour (kWh) is a unit of Power."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q076",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Bleaching powder is produced by passing chlorine gas over dry slaked lime.\nStatement II: Its chemical formula is CaOCl2.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: ब्लीचिंग पाउडर शुष्क बुझे हुए चूने पर क्लोरीन गैस प्रवाहित करके बनाया जाता है।\nकथन II: इसका रासायनिक सूत्र CaOCl2 है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Ca(OH)2 + Cl2 → CaOCl2 + H2O — Bleaching powder = Calcium Oxychloride!",
+      "solutionSteps": [
+        "Produced from dry slaked lime + Cl2 (I correct)",
+        "Formula is CaOCl2 (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Bleaching powder is produced by passing chlorine gas over dry slaked lime.",
+        "Statement II: Its chemical formula is CaOCl2."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q077",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: The force of gravity is maximum at the Equator and minimum at the Poles.\nStatement II: The value of standard acceleration due to gravity 'g' near Earth's surface is approximately 9.8 m/s².",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: गुरुत्वाकर्षण बल भूमध्य रेखा पर अधिकतम और ध्रुवों पर न्यूनतम होता है।\nकथन II: पृथ्वी की सतह के पास मानक गुरुत्वीय त्वरण 'g' का मान लगभग 9.8 मी/से² होता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Earth flat hai poles pe (r kam ⇒ g zyada), toh g POLES pe max aur EQUATOR pe min!",
+      "solutionSteps": [
+        "g is max at Poles and min at Equator (I incorrect)",
+        "Standard g ≈ 9.8 m/s² (II correct)",
+        "Only II correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The force of gravity is maximum at the Equator and minimum at the Poles.",
+        "Statement II: The value of standard acceleration due to gravity 'g' near Earth's surface is approximately 9.8 m/s²."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q078",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Graphite is a good conductor of electricity even though it is a non-metal.\nStatement II: Diamond is the hardest naturally occurring substance.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: ग्रेफाइट अधातु होते हुए भी विद्युत का सुचालक है।\nकथन II: हीरा प्राकृतिक रूप से पाया जाने वाला सबसे कठोर पदार्थ है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Dono carbon ke allotropes: Graphite mein free electron (conductor), Diamond = 3D hard network!",
+      "solutionSteps": [
+        "Delocalized π-electrons make graphite conductive (I correct)",
+        "Tetrahedral covalent bonds make diamond hardest (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Graphite is a good conductor of electricity even though it is a non-metal.",
+        "Statement II: Diamond is the hardest naturally occurring substance."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q079",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Red blood cells (RBCs) in adult humans are produced in the bone marrow.\nStatement II: Mature human RBCs contain a prominent nucleus.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: वयस्क मनुष्यों में लाल रक्त कोशिकाएँ (RBCs) अस्थि मज्जा में बनती हैं।\nकथन II: परिपक्व मानव RBCs में एक स्पष्ट केंद्रक (nucleus) होता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Mature mammalian RBCs mein nucleus NAHI hota (exception: Camel & Llama)!",
+      "solutionSteps": [
+        "Erythropoiesis occurs in red bone marrow (I correct)",
+        "Mature human RBCs are enucleated to carry more Hb (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Red blood cells (RBCs) in adult humans are produced in the bone marrow.",
+        "Statement II: Mature human RBCs contain a prominent nucleus."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q080",
+      "ruleId": 0,
+      "topic": "Science",
+      "questionEn": "Consider the following statements:\nStatement I: Newton's First Law of Motion is also known as the Law of Inertia.\nStatement II: Rocket propulsion works on the principle of conservation of linear momentum (Newton's Third Law).",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: न्यूटन के गति के प्रथम नियम को जड़त्व का नियम भी कहा जाता है।\nकथन II: रॉकेट प्रणोदन रेखीय संवेग संरक्षण (न्यूटन के तृतीय नियम) के सिद्धांत पर कार्य करता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "1st = Inertia, 2nd = F=ma, 3rd = Action-Reaction (Rocket, Swimming, Recoil of gun)!",
+      "solutionSteps": [
+        "1st Law defines inertia (I correct)",
+        "Rocket exhaust & thrust follow momentum conservation (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Newton's First Law of Motion is also known as the Law of Inertia.",
+        "Statement II: Rocket propulsion works on the principle of conservation of linear momentum (Newton's Third Law)."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q081",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: The Reserve Bank of India (RBI) was established on 1 April 1935 under the RBI Act, 1934.\nStatement II: RBI was nationalized in 1949.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारतीय रिजर्व बैंक (RBI) की स्थापना RBI अधिनियम, 1934 के तहत 1 अप्रैल 1935 को हुई थी।\nकथन II: RBI का राष्ट्रीयकरण 1949 में किया गया था।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "1934 Act → 1 April 1935 Establishment → 1 Jan 1949 Nationalization (Hilton Young Commission)!",
+      "solutionSteps": [
+        "Established 1 April 1935 under RBI Act 1934 (I correct)",
+        "Nationalized on 1 Jan 1949 (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Reserve Bank of India (RBI) was established on 1 April 1935 under the RBI Act, 1934.",
+        "Statement II: RBI was nationalized in 1949."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q082",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: Repo Rate is the rate at which commercial banks borrow short-term funds from the RBI.\nStatement II: Increasing the Repo Rate is a tool used to curb inflation.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: रेपो दर वह दर है जिस पर वाणिज्यिक बैंक RBI से अल्पकालिक ऋण लेते हैं।\nकथन II: मुद्रास्फीति को नियंत्रित करने के लिए रेपो दर बढ़ाई जाती है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Repo up → loans mehenge → market mein paisa kam → inflation control!",
+      "solutionSteps": [
+        "Repo = RBI lends to banks (I correct)",
+        "Hike tightens liquidity to check inflation (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Repo Rate is the rate at which commercial banks borrow short-term funds from the RBI.",
+        "Statement II: Increasing the Repo Rate is a tool used to curb inflation."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q083",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: Cash Reserve Ratio (CRR) is the percentage of deposits that banks must keep as cash with the RBI.\nStatement II: Banks earn a high rate of interest from the RBI on CRR balances.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: नकद आरक्षित अनुपात (CRR) जमा का वह प्रतिशत है जिसे बैंकों को RBI के पास नकद रखना होता है।\nकथन II: बैंकों को CRR शेष राशि पर RBI से उच्च ब्याज मिलता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "CRR pe RBI ZERO ब्याज (no interest) deta hai; SLR pe bank khud ke paas liquid assets rakhta hai!",
+      "solutionSteps": [
+        "CRR kept as cash with RBI (I correct)",
+        "RBI pays 0% interest on CRR (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Cash Reserve Ratio (CRR) is the percentage of deposits that banks must keep as cash with the RBI.",
+        "Statement II: Banks earn a high rate of interest from the RBI on CRR balances."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q084",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: GDP (Gross Domestic Product) measures the value of goods and services produced within a country's geographical boundaries.\nStatement II: GNP = GDP + Net Factor Income from Abroad (NFIA).",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: सकल घरेलू उत्पाद (GDP) किसी देश की भौगोलिक सीमाओं के भीतर उत्पादित वस्तुओं और सेवाओं के मूल्य को मापता है।\nकथन II: GNP = GDP + विदेश से शुद्ध कारक आय (NFIA)।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Domestic = border ke andar (koi bhi kamaye); National = citizen/resident kamaye (NFIA jodo)!",
+      "solutionSteps": [
+        "GDP is territory-based (I correct)",
+        "GNP = GDP + NFIA (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: GDP (Gross Domestic Product) measures the value of goods and services produced within a country's geographical boundaries.",
+        "Statement II: GNP = GDP + Net Factor Income from Abroad (NFIA)."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q085",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: The Monetary Policy Committee (MPC) of India has 6 members.\nStatement II: The Governor of the RBI acts as the ex-officio Chairperson of the MPC.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारत की मौद्रिक नीति समिति (MPC) में 6 सदस्य होते हैं।\nकथन II: RBI के गवर्नर MPC के पदेन अध्यक्ष होते हैं।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "MPC = 6 members (3 RBI + 3 Govt), Head = RBI Governor (tie hone pe casting vote bhi)!",
+      "solutionSteps": [
+        "Section 45ZB sets 6-member MPC (I correct)",
+        "RBI Governor chairs MPC with casting vote (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Monetary Policy Committee (MPC) of India has 6 members.",
+        "Statement II: The Governor of the RBI acts as the ex-officio Chairperson of the MPC."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q086",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: Fiscal Deficit equals Total Expenditure minus Total Receipts (excluding borrowings).\nStatement II: Primary Deficit equals Fiscal Deficit minus Interest Payments.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: राजकोषीय घाटा = कुल व्यय - कुल प्राप्तियाँ (उधार को छोड़कर)।\nकथन II: प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Fiscal Deficit = total udhaar ki zaroorat; Primary Deficit mein purana byaaj (interest) ghata do!",
+      "solutionSteps": [
+        "FD = Total Exp - Non-debt Receipts (I correct)",
+        "PD = FD - Interest Payments (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Fiscal Deficit equals Total Expenditure minus Total Receipts (excluding borrowings).",
+        "Statement II: Primary Deficit equals Fiscal Deficit minus Interest Payments."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q087",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: Goods and Services Tax (GST) is a direct tax.\nStatement II: GST in India follows the principle of a destination-based consumption tax.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: वस्तु एवं सेवा कर (GST) एक प्रत्यक्ष कर (direct tax) है।\nकथन II: भारत में GST गंतव्य-आधारित उपभोग कर के सिद्धांत का पालन करता है।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 0,
+      "trick": "GST INDIRECT tax hai (dukaan wala govt ko deta hai, jeb se grahak deta hai)!",
+      "solutionSteps": [
+        "GST is an indirect tax, not direct (I incorrect)",
+        "It is destination-based consumption tax (II correct)",
+        "Only II correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Goods and Services Tax (GST) is a direct tax.",
+        "Statement II: GST in India follows the principle of a destination-based consumption tax."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q088",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: NITI Aayog replaced the Planning Commission on 1 January 2015.\nStatement II: The President of India is the ex-officio Chairperson of NITI Aayog.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: 1 जनवरी 2015 को नीति आयोग ने योजना आयोग का स्थान लिया।\nकथन II: भारत के राष्ट्रपति नीति आयोग के पदेन अध्यक्ष होते हैं।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 0,
+      "trick": "NITI Aayog ke Chairperson PRIME MINISTER hote hain (non-constitutional think tank)!",
+      "solutionSteps": [
+        "NITI Aayog replaced Planning Commission in 2015 (I correct)",
+        "PM, not President, is ex-officio Chairperson (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: NITI Aayog replaced the Planning Commission on 1 January 2015.",
+        "Statement II: The President of India is the ex-officio Chairperson of NITI Aayog."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q089",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: The First Five-Year Plan (1951–56) was based on the Harrod-Domar model.\nStatement II: The Second Five-Year Plan (1956–61) was based on the P.C. Mahalanobis model.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: प्रथम पंचवर्षीय योजना (1951–56) हैरोड-डोमर मॉडल पर आधारित थी।\nकथन II: द्वितीय पंचवर्षीय योजना (1956–61) पी.सी. महालनोबिस मॉडल पर आधारित थी।",
+      "optionsEn": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "1st Plan = Harrod-Domar (Agriculture); 2nd Plan = Mahalanobis (Heavy Industries)!",
+      "solutionSteps": [
+        "1st FYP focused on agriculture via Harrod-Domar (I correct)",
+        "2nd FYP focused on industry via Mahalanobis (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The First Five-Year Plan (1951–56) was based on the Harrod-Domar model.",
+        "Statement II: The Second Five-Year Plan (1956–61) was based on the P.C. Mahalanobis model."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q090",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: The Green Revolution in India was pioneered by M.S. Swaminathan.\nStatement II: It initially had its greatest impact on the production of wheat and rice in Punjab, Haryana, and western UP.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारत में हरित क्रांति के जनक एम.एस. स्वामीनाथन थे।\nकथन II: इसका प्रारंभिक सर्वाधिक प्रभाव पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश में गेहूं और चावल के उत्पादन पर पड़ा।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "World = Norman Borlaug; India = M.S. Swaminathan (HYV seeds, 1966–67)!",
+      "solutionSteps": [
+        "Swaminathan led Green Revolution in India (I correct)",
+        "Boosted wheat/rice in NW India (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Green Revolution in India was pioneered by M.S. Swaminathan.",
+        "Statement II: It initially had its greatest impact on the production of wheat and rice in Punjab, Haryana, and western UP."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q091",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: Stagflation is a situation characterized by high inflation combined with high unemployment and stagnant economic growth.\nStatement II: The Phillips Curve shows a long-run inverse relationship between inflation and unemployment.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: स्टैगफ्लेशन वह स्थिति है जिसमें उच्च मुद्रास्फीति के साथ उच्च बेरोजगारी और स्थिर आर्थिक वृद्धि होती है।\nकथन II: फिलिप्स वक्र दीर्घकाल में मुद्रास्फीति और बेरोजगारी के बीच विपरीत संबंध दर्शाता है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Stagflation = Stagnation + Inflation! Phillips curve SHORT-run inverse relation dikhata hai!",
+      "solutionSteps": [
+        "Stagflation pairs inflation with stagnation/unemployment (I correct)",
+        "Short-run Phillips curve is inverse; long-run is vertical (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Stagflation is a situation characterized by high inflation combined with high unemployment and stagnant economic growth.",
+        "Statement II: The Phillips Curve shows a long-run inverse relationship between inflation and unemployment."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q092",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: SEBI (Securities and Exchange Board of India) became a statutory body in 1992.\nStatement II: SEBI regulates the money market in India.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) 1992 में एक वैधानिक निकाय बना।\nकथन II: SEBI भारत में मुद्रा बाजार (money market) को नियंत्रित करता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Money Market = RBI (short-term); Capital Market (stocks/bonds) = SEBI (long-term)!",
+      "solutionSteps": [
+        "SEBI got statutory power via SEBI Act 1992 (I correct)",
+        "SEBI regulates capital market, RBI regulates money market (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: SEBI (Securities and Exchange Board of India) became a statutory body in 1992.",
+        "Statement II: SEBI regulates the money market in India."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q093",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: M3 is known as 'Broad Money' in India.\nStatement II: M1 is the most liquid measure of money supply among M1, M2, M3, and M4.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भारत में M3 को 'व्यापक मुद्रा' (Broad Money) कहा जाता है।\nकथन II: M1, M2, M3 और M4 में से M1 मुद्रा आपूर्ति का सबसे तरल माप है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "M1 = Narrow & MOST liquid; M3 = Broad Money (M1 + time deposits)!",
+      "solutionSteps": [
+        "M3 = M1 + net time deposits = Broad Money (I correct)",
+        "Liquidity decreases M1 > M2 > M3 > M4 (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: M3 is known as 'Broad Money' in India.",
+        "Statement II: M1 is the most liquid measure of money supply among M1, M2, M3, and M4."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q094",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: The Lorenz Curve is used to represent the distribution of income or wealth inequality.\nStatement II: A Gini coefficient value of 0 represents perfect equality.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: लॉरेंज वक्र आय या संपत्ति की असमानता के वितरण को दर्शाता है।\nकथन II: गिनी गुणांक का मान 0 पूर्ण समानता को दर्शाता है।",
+      "optionsEn": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "Gini = 0 (Perfect Equality), Gini = 1 (Perfect Inequality)!",
+      "solutionSteps": [
+        "Lorenz curve plots cumulative share of income (I correct)",
+        "Gini = 0 means everyone earns equally (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Lorenz Curve is used to represent the distribution of income or wealth inequality.",
+        "Statement II: A Gini coefficient value of 0 represents perfect equality."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q095",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.\nStatement II: NABARD is headquartered in New Delhi.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: नाबार्ड (NABARD) की स्थापना बी. शिवरामन समिति की सिफारिश पर 12 जुलाई 1982 को हुई थी।\nकथन II: नाबार्ड का मुख्यालय नई दिल्ली में है।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct",
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct"
+      ],
+      "correctIndex": 0,
+      "trick": "RBI, SEBI, NABARD — teeno ke headquarters MUMBAI mein hain!",
+      "solutionSteps": [
+        "NABARD set up 12 July 1982 via Sivaraman Committee (I correct)",
+        "HQ is in Mumbai, not New Delhi (II incorrect)",
+        "Only I correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee.",
+        "Statement II: NABARD is headquartered in New Delhi."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q096",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: In the Balance of Payments (BoP), trade in goods and services is recorded in the Current Account.\nStatement II: Foreign Direct Investment (FDI) is recorded in the Capital Account.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: भुगतान संतुलन (BoP) में वस्तुओं और सेवाओं का व्यापार चालू खाते (Current Account) में दर्ज होता है।\nकथन II: प्रत्यक्ष विदेशी निवेश (FDI) पूंजी खाते (Capital Account) में दर्ज होता है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 1,
+      "trick": "Roz ka aana-jaana (exports/imports/remittances) = Current; Long-term asset/investment (FDI/FPI) = Capital!",
+      "solutionSteps": [
+        "Goods/services/transfers go to Current Account (I correct)",
+        "FDI/FPI/loans go to Capital Account (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: In the Balance of Payments (BoP), trade in goods and services is recorded in the Current Account.",
+        "Statement II: Foreign Direct Investment (FDI) is recorded in the Capital Account."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q097",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: Disguised unemployment is most commonly found in India's agriculture sector.\nStatement II: In disguised unemployment, the marginal productivity of extra workers is zero.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: प्रच्छन्न बेरोजगारी (छिपी बेरोजगारी) भारत के कृषि क्षेत्र में सबसे अधिक पाई जाती है।\nकथन II: प्रच्छन्न बेरोजगारी में अतिरिक्त श्रमिकों की सीमांत उत्पादकता शून्य होती है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "2 logon ka kaam 5 log karein → extra 3 ka output = 0 = Disguised unemployment!",
+      "solutionSteps": [
+        "Prevalent in rural Indian agriculture (I correct)",
+        "Extra worker adds zero output (MP = 0) (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: Disguised unemployment is most commonly found in India's agriculture sector.",
+        "Statement II: In disguised unemployment, the marginal productivity of extra workers is zero."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q098",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: The Consumer Price Index (CPI) combined is used by the RBI for inflation targeting.\nStatement II: In India, the official inflation target is 4% with a tolerance band of ±2%.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: RBI मुद्रास्फीति लक्ष्यीकरण के लिए संयुक्त उपभोक्ता मूल्य सूचकांक (CPI) का उपयोग करता है।\nकथन II: भारत में आधिकारिक मुद्रास्फीति लक्ष्य ±2% की सहनशीलता सीमा के साथ 4% है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Only Statement I is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "Inflation band = 2% se 6% (4% ± 2%), benchmark = CPI Combined!",
+      "solutionSteps": [
+        "RBI targets headline CPI-Combined (I correct)",
+        "Target is 4% ± 2% (2%–6%) (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The Consumer Price Index (CPI) combined is used by the RBI for inflation targeting.",
+        "Statement II: In India, the official inflation target is 4% with a tolerance band of ±2%."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q099",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: The 15th Finance Commission was chaired by N.K. Singh.\nStatement II: Vertical devolution recommended by the 15th Finance Commission to states was 41% of the divisible tax pool.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: 15वें वित्त आयोग के अध्यक्ष एन.के. सिंह थे।\nकथन II: 15वें वित्त आयोग ने राज्यों को विभाज्य कर पूल का 41% देने की सिफारिश की थी।",
+      "optionsEn": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "optionsHi": [
+        "Only Statement I is correct",
+        "Only Statement II is correct",
+        "Neither Statement I nor Statement II is correct",
+        "Both Statement I and Statement II are correct"
+      ],
+      "correctIndex": 3,
+      "trick": "14th FC = Y.V. Reddy (42%); 15th FC = N.K. Singh (41%, 1% J&K/Ladakh ke liye adjust)!",
+      "solutionSteps": [
+        "N.K. Singh chaired 15th FC (I correct)",
+        "Recommended 41% vertical share to states (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: The 15th Finance Commission was chaired by N.K. Singh.",
+        "Statement II: Vertical devolution recommended by the 15th Finance Commission to states was 41% of the divisible tax pool."
+      ]
+    },
+    {
+      "id": "mains_ssc_gs_multi_100_q100",
+      "ruleId": 0,
+      "topic": "Economy",
+      "questionEn": "Consider the following statements:\nStatement I: A Progressive Tax system imposes a higher tax rate on higher income brackets.\nStatement II: Personal Income Tax in India is an example of a Progressive Tax.",
+      "questionHi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: प्रगतिशील कर प्रणाली में उच्च आय वर्ग पर अधिक कर दर लगाई जाती है।\nकथन II: भारत में व्यक्तिगत आयकर प्रगतिशील कर का एक उदाहरण है।",
+      "optionsEn": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "optionsHi": [
+        "Neither Statement I nor Statement II is correct",
+        "Only Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Only Statement I is correct"
+      ],
+      "correctIndex": 2,
+      "trick": "Income badhe → tax rate badhe = Progressive (e.g. Income Tax); Sab pe same rate = Regressive/Indirect (e.g. GST)!",
+      "solutionSteps": [
+        "Higher earners pay higher percentage under progressive tax (I correct)",
+        "Indian Income Tax follows slab-based progressive rates (II correct)",
+        "Both correct"
+      ],
+      "passageLines": [
+        "Consider the following statements:",
+        "Statement I: A Progressive Tax system imposes a higher tax rate on higher income brackets.",
+        "Statement II: Personal Income Tax in India is an example of a Progressive Tax."
+      ]
+    }
+  ]
+}

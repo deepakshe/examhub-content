@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -183,6 +183,19 @@
           ],
           "assetPath": "chapters/static_monuments_unesco_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_monuments_unesco_100.json"
+        },
+        {
+          "id": "mains_rail_gk_ca_100",
+          "subject": "Static GK",
+          "title": "Railway CBT-2: Railway Zones, GK & Tech (100 Qs)",
+          "subtitle": "Zones, DFCs, Bridges, ISRO, Polity & Static GK",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "railway"
+          ],
+          "assetPath": "chapters/mains_rail_gk_ca_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_rail_gk_ca_100.json"
         }
       ]
     },
@@ -430,6 +443,32 @@
           ],
           "assetPath": "chapters/gs_eco_polity_pre_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_eco_polity_pre_100.json"
+        },
+        {
+          "id": "mains_ssc_gs_multi_100",
+          "subject": "General Studies (GS)",
+          "title": "SSC Tier-2: Multi-Statement GS (100 Qs)",
+          "subtitle": "Statement-I/II & matching questions formatted vertically",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "ssc"
+          ],
+          "assetPath": "chapters/mains_ssc_gs_multi_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_ssc_gs_multi_100.json"
+        },
+        {
+          "id": "mains_rail_science_num_100",
+          "subject": "General Studies (GS)",
+          "title": "Railway CBT-2: Physics & Chem Numericals (100 Qs)",
+          "subtitle": "Motion, Electricity, Optics, Mole & circuit diagrams",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "railway"
+          ],
+          "assetPath": "chapters/mains_rail_science_num_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_rail_science_num_100.json"
         }
       ]
     },
@@ -575,6 +614,19 @@
           ],
           "assetPath": "chapters/ca_2026_intl_summits_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_intl_summits_100.json"
+        },
+        {
+          "id": "mains_bank_ga_rbi_100",
+          "subject": "Current Affairs",
+          "title": "Banking Mains: RBI, Basel & Banking GA (100 Qs)",
+          "subtitle": "Monetary Policy, PSL, NPAs, SEBI, NABARD & Schemes",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking"
+          ],
+          "assetPath": "chapters/mains_bank_ga_rbi_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_bank_ga_rbi_100.json"
         }
       ]
     },
@@ -901,6 +953,32 @@
           ],
           "assetPath": "chapters/eng_voice_narration_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_voice_narration_100.json"
+        },
+        {
+          "id": "mains_bank_eng_rc_100",
+          "subject": "English Mastery",
+          "title": "Banking Mains: RC, Para-Jumbles & Inference (100 Qs)",
+          "subtitle": "Vertical passage lines, connectors & word-swap drill",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking"
+          ],
+          "assetPath": "chapters/mains_bank_eng_rc_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_bank_eng_rc_100.json"
+        },
+        {
+          "id": "mains_ssc_eng_tier2_100",
+          "subject": "English Mastery",
+          "title": "SSC Tier-2: Voice, Narration, Cloze & RC (100 Qs)",
+          "subtitle": "Complete Tier-2 English mastery with step solutions",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "ssc"
+          ],
+          "assetPath": "chapters/mains_ssc_eng_tier2_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_ssc_eng_tier2_100.json"
         }
       ]
     },
@@ -1052,6 +1130,58 @@
           ],
           "assetPath": "chapters/quant_geom_mens_trig_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_geom_mens_trig_100.json"
+        },
+        {
+          "id": "mains_bank_di_tables_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Banking Mains: DI, Caselets & Tables (100 Qs)",
+          "subtitle": "IBPS/SBI/RRB PO & Clerk Mains DI with charts & steps",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking"
+          ],
+          "assetPath": "chapters/mains_bank_di_tables_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_bank_di_tables_100.json"
+        },
+        {
+          "id": "mains_ssc_geom_mens_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "SSC Tier-2: Geometry & Mensuration 2D/3D (100 Qs)",
+          "subtitle": "Circles, tangents, frustum & dark-mode PNG diagrams",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "ssc"
+          ],
+          "assetPath": "chapters/mains_ssc_geom_mens_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_ssc_geom_mens_100.json"
+        },
+        {
+          "id": "mains_ssc_quant_adv_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "SSC Tier-2: Advanced Quant & Stats (100 Qs)",
+          "subtitle": "Algebra, Trigo, Coord Geo, Probability & Statistics",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "ssc"
+          ],
+          "assetPath": "chapters/mains_ssc_quant_adv_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_ssc_quant_adv_100.json"
+        },
+        {
+          "id": "mains_rail_quant_di_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Railway CBT-2: Quant & DI Practice (100 Qs)",
+          "subtitle": "TSD, Trains, Profit-Loss, Mensuration & DI charts",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "railway"
+          ],
+          "assetPath": "chapters/mains_rail_quant_di_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_rail_quant_di_100.json"
         }
       ]
     },
@@ -1203,6 +1333,32 @@
           ],
           "assetPath": "chapters/reas_seating_puzzles_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reas_seating_puzzles_100.json"
+        },
+        {
+          "id": "mains_bank_puzzles_seating_100",
+          "subject": "Logical Reasoning",
+          "title": "Banking Mains: Puzzles & Seating (100 Qs)",
+          "subtitle": "Floor, Box, Month-Date & Circular vertical clue puzzles",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking"
+          ],
+          "assetPath": "chapters/mains_bank_puzzles_seating_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_bank_puzzles_seating_100.json"
+        },
+        {
+          "id": "mains_rail_reas_logic_100",
+          "subject": "Logical Reasoning",
+          "title": "Railway CBT-2: Critical Reasoning & Logic (100 Qs)",
+          "subtitle": "Statements, Assumptions, Data Sufficiency & Seating",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "railway"
+          ],
+          "assetPath": "chapters/mains_rail_reas_logic_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_rail_reas_logic_100.json"
         }
       ]
     }

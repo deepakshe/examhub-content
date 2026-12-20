@@ -1,0 +1,3209 @@
+{
+  "id": "mains_rail_reas_logic_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Railway CBT-2: Critical Reasoning & Logic (100 Qs)",
+  "subtitle": "Statements, Assumptions, Data Sufficiency & Seating",
+  "tier": "mains",
+  "exams": [
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "mains_rail_reas_logic_100_q001",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: All electric trains run faster than diesel trains.\nConclusions:\nI. Some fast trains are electric.\nII. All diesel trains are slow.",
+      "questionHi": "कथन: सभी इलेक्ट्रिक ट्रेनें डीजल ट्रेनों से तेज चलती हैं।\nनिष्कर्ष:\nI. कुछ तेज ट्रेनें इलेक्ट्रिक हैं।\nII. सभी डीजल ट्रेनें धीमी हैं।",
+      "optionsEn": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Comparison 'faster than' se 'slow' absolute statement prove nahi hota!",
+      "solutionSteps": [
+        "I follows directly from 'faster than diesel'",
+        "II claims 'all diesel are slow' which is not stated",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: All electric trains run faster than diesel trains.",
+        "Conclusions:",
+        "I. Some fast trains are electric.",
+        "II. All diesel trains are slow."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q002",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Indian Railways installed CCTV cameras at 500 major stations to curb theft.\nConclusions:\nI. Theft was a concern at major stations.\nII. CCTV cameras guarantee zero theft.",
+      "questionHi": "कथन: चोरी रोकने के लिए भारतीय रेलवे ने 500 प्रमुख स्टेशनों पर CCTV कैमरे लगाए।\nनिष्कर्ष:\nI. प्रमुख स्टेशनों पर चोरी एक चिंता थी।\nII. CCTV कैमरे शून्य चोरी की गारंटी देते हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Extreme word 'guarantee zero' dekh kar II ko turant kaat do!",
+      "solutionSteps": [
+        "Action taken 'to curb theft' shows theft was a concern (I follows)",
+        "'Guarantee zero' is an extreme claim (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Indian Railways installed CCTV cameras at 500 major stations to curb theft.",
+        "Conclusions:",
+        "I. Theft was a concern at major stations.",
+        "II. CCTV cameras guarantee zero theft."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q003",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Only graduates are eligible for the Station Master CBT-2 post.\nConclusions:\nI. Rohan applied for the post, so he is a graduate.\nII. Every graduate becomes a Station Master.",
+      "questionHi": "कथन: स्टेशन मास्टर CBT-2 पद के लिए केवल स्नातक पात्र हैं।\nनिष्कर्ष:\nI. रोहन ने इस पद के लिए आवेदन किया, इसलिए वह स्नातक है।\nII. प्रत्येक स्नातक स्टेशन मास्टर बन जाता है।",
+      "optionsEn": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "'Only A are B' ka matlab: B hai toh A pakka hai, par har A ka B hona zaroori nahi!",
+      "solutionSteps": [
+        "Eligibility requires graduation, so eligible applicants are graduates (I follows)",
+        "II reverses necessity wrongly",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Only graduates are eligible for the Station Master CBT-2 post.",
+        "Conclusions:",
+        "I. Rohan applied for the post, so he is a graduate.",
+        "II. Every graduate becomes a Station Master."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q004",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Over 80% of delayed trains on Zone X last month were caused by signal failures.\nConclusions:\nI. Improving signal maintenance can reduce delays on Zone X.\nII. Zone X has no track maintenance issues.",
+      "questionHi": "कथन: पिछले महीने जोन X पर 80% से अधिक विलंबित ट्रेनें सिग्नल फेल होने के कारण हुईं।\nनिष्कर्ष:\nI. सिग्नल रखरखाव में सुधार से जोन X पर देरी कम हो सकती है।\nII. जोन X में ट्रैक रखरखाव की कोई समस्या नहीं है।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Only conclusion II follows"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Only conclusion II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "80% signal se hai toh 20% kuch aur ho sakta hai — 'no track issues' galat!",
+      "solutionSteps": [
+        "Fixing the main cause (80% signal failure) reduces delays (I follows)",
+        "Remaining 20% could include track issues (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Over 80% of delayed trains on Zone X last month were caused by signal failures.",
+        "Conclusions:",
+        "I. Improving signal maintenance can reduce delays on Zone X.",
+        "II. Zone X has no track maintenance issues."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q005",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Morning walks improve cardiovascular health.\nConclusions:\nI. People who never walk cannot stay healthy.\nII. Evening walks harm the heart.",
+      "questionHi": "कथन: सुबह की सैर हृदय स्वास्थ्य में सुधार करती है।\nनिष्कर्ष:\nI. जो लोग कभी नहीं टहलते वे स्वस्थ नहीं रह सकते।\nII. शाम की सैर हृदय को नुकसान पहुंचाती है।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "trick": "Sirf 'Morning walk helps' diya hai — baaki options ko mana nahi kiya!",
+      "solutionSteps": [
+        "I ignores other ways to stay healthy (fails)",
+        "II invents harm of evening walks (fails)",
+        "Neither I nor II follows"
+      ],
+      "passageLines": [
+        "Statement: Morning walks improve cardiovascular health.",
+        "Conclusions:",
+        "I. People who never walk cannot stay healthy.",
+        "II. Evening walks harm the heart."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q006",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: All passengers must carry a valid ticket while boarding any train.\nConclusions:\nI. Ticketless boarding is not permitted.\nII. Every train provides free tickets to students.",
+      "questionHi": "कथन: किसी भी ट्रेन में चढ़ते समय सभी यात्रियों के पास वैध टिकट होना चाहिए।\nनिष्कर्ष:\nI. बिना टिकट चढ़ना अनुमत नहीं है।\nII. प्रत्येक ट्रेन छात्रों को मुफ्त टिकट देती है।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "trick": "Positive rule 'must carry ticket' = 'without ticket not allowed' (Direct paraphrase!).",
+      "solutionSteps": [
+        "Must carry valid ticket implies ticketless boarding is banned (I follows)",
+        "Free student tickets not mentioned (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: All passengers must carry a valid ticket while boarding any train.",
+        "Conclusions:",
+        "I. Ticketless boarding is not permitted.",
+        "II. Every train provides free tickets to students."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q007",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Regular revision boosts retention in competitive exams.\nConclusions:\nI. Candidates who revise regularly are likely to retain more.\nII. Candidates who revise once will always top the exam.",
+      "questionHi": "कथन: नियमित पुनरावृत्ति प्रतियोगी परीक्षाओं में स्मरण शक्ति बढ़ाती है।\nनिष्कर्ष:\nI. नियमित पुनरावृत्ति करने वाले अभ्यर्थी अधिक याद रख सकते हैं।\nII. एक बार पुनरावृत्ति करने वाले हमेशा टॉप करेंगे।",
+      "optionsEn": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "'Likely' balanced word sahi hota hai, 'always top' extreme galat!",
+      "solutionSteps": [
+        "I logically paraphrases the statement (follows)",
+        "II exaggerates 'once' and 'always top' (fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Regular revision boosts retention in competitive exams.",
+        "Conclusions:",
+        "I. Candidates who revise regularly are likely to retain more.",
+        "II. Candidates who revise once will always top the exam."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q008",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: City A banned single-use plastic bags starting July 1.\nConclusions:\nI. Use of single-use plastic bags in City A is prohibited after July 1.\nII. Plastic manufacturing stopped across the entire country.",
+      "questionHi": "कथन: शहर A ने 1 जुलाई से सिंगल-यूज़ प्लास्टिक बैग पर प्रतिबंध लगा दिया।\nनिष्कर्ष:\nI. 1 जुलाई के बाद शहर A में सिंगल-यूज़ प्लास्टिक बैग का उपयोग वर्जित है।\nII. पूरे देश में प्लास्टिक निर्माण बंद हो गया।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek city ke rule ko poore desh pe mat thopo!",
+      "solutionSteps": [
+        "I restates the city-level ban (follows)",
+        "II over-generalizes to entire country (fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: City A banned single-use plastic bags starting July 1.",
+        "Conclusions:",
+        "I. Use of single-use plastic bags in City A is prohibited after July 1.",
+        "II. Plastic manufacturing stopped across the entire country."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q009",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: No candidate scoring below 40% is shortlisted for the interview.\nConclusions:\nI. Every shortlisted candidate scored at least 40%.\nII. Every candidate scoring 40% or above is shortlisted.",
+      "questionHi": "कथन: 40% से कम अंक पाने वाले किसी भी अभ्यर्थी को साक्षात्कार के लिए शॉर्टलिस्ट नहीं किया जाता।\nनिष्कर्ष:\nI. हर शॉर्टलिस्ट किए गए अभ्यर्थी ने कम से कम 40% अंक प्राप्त किए हैं।\nII. 40% या उससे अधिक अंक पाने वाला हर अभ्यर्थी शॉर्टलिस्ट होता है।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 2,
+      "trick": "40% MINIMUM condition hai, GUARANTEE nahi!",
+      "solutionSteps": [
+        "Below 40% excluded => shortlisted scored >=40% (I follows)",
+        "Other criteria may exist, so >=40% doesn't guarantee shortlisting (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: No candidate scoring below 40% is shortlisted for the interview.",
+        "Conclusions:",
+        "I. Every shortlisted candidate scored at least 40%.",
+        "II. Every candidate scoring 40% or above is shortlisted."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q010",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Solar rooftop installations in State M doubled in 2025.\nConclusions:\nI. Adoption of solar energy grew significantly in State M in 2025.\nII. State M stopped using thermal power completely.",
+      "questionHi": "कथन: 2025 में राज्य M में रूफटॉप सोलर इंस्टॉलेशन दोगुने हो गए।\nनिष्कर्ष:\nI. 2025 में राज्य M में सौर ऊर्जा का उपयोग काफी बढ़ा।\nII. राज्य M ने थर्मल पावर का उपयोग पूरी तरह बंद कर दिया।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Doubled = growth hua, par 'completely stopped' dusre source ke baare mein unsupported!",
+      "solutionSteps": [
+        "Doubling implies significant growth (I follows)",
+        "Thermal power status not mentioned (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Solar rooftop installations in State M doubled in 2025.",
+        "Conclusions:",
+        "I. Adoption of solar energy grew significantly in State M in 2025.",
+        "II. State M stopped using thermal power completely."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q011",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Online banking reduces visits to physical bank branches.\nConclusions:\nI. Fewer customers may visit branches physically for routine tasks.\nII. Physical bank branches will be closed permanently tomorrow.",
+      "questionHi": "कथन: ऑनलाइन बैंकिंग से भौतिक बैंक शाखाओं के चक्कर कम हो जाते हैं।\nनिष्कर्ष:\nI. सामान्य कार्यों के लिए कम ग्राहक शाखाओं में आ सकते हैं।\nII. कल भौतिक बैंक शाखाएं स्थायी रूप से बंद हो जाएंगी।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Reduces ka matlab kam hona hota hai, kal band hona nahi!",
+      "solutionSteps": [
+        "I matches 'reduces visits' (follows)",
+        "II is an extreme prediction (fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Online banking reduces visits to physical bank branches.",
+        "Conclusions:",
+        "I. Fewer customers may visit branches physically for routine tasks.",
+        "II. Physical bank branches will be closed permanently tomorrow."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q012",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Most accidents at unmanned level crossings happen because drivers ignore warning signs.\nConclusions:\nI. Strict enforcement and awareness at crossings can cut accidents.\nII. Drivers never make mistakes at manned crossings.",
+      "questionHi": "कथन: मानवरहित लेवल क्रॉसिंग पर अधिकांश दुर्घटनाएं चालकों द्वारा चेतावनी संकेतों की अनदेखी के कारण होती हैं।\nनिष्कर्ष:\nI. सख्त प्रवर्तन और जागरूकता से दुर्घटनाएं कम हो सकती हैं।\nII. मानवयुक्त क्रॉसिंग पर चालक कभी गलती नहीं करते।",
+      "optionsEn": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Problem driver behaviour hai -> awareness solution hai. Manned crossing ka zikr nahi!",
+      "solutionSteps": [
+        "Addressing ignored warnings reduces accidents (I follows)",
+        "'Never' at manned crossings is unstated (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Most accidents at unmanned level crossings happen because drivers ignore warning signs.",
+        "Conclusions:",
+        "I. Strict enforcement and awareness at crossings can cut accidents.",
+        "II. Drivers never make mistakes at manned crossings."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q013",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Company K raised its employees' salaries by 15% this year.\nConclusions:\nI. Employees of Company K earn more than last year.\nII. Company K pays the highest salary in the industry.",
+      "questionHi": "कथन: कंपनी K ने इस वर्ष अपने कर्मचारियों के वेतन में 15% की वृद्धि की।\nनिष्कर्ष:\nI. कंपनी K के कर्मचारी पिछले वर्ष की तुलना में अधिक कमाते हैं।\nII. कंपनी K उद्योग में सबसे अधिक वेतन देती है।",
+      "optionsEn": [
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Apna pichhla record compare kar sakte hain, doosri companies se nahi!",
+      "solutionSteps": [
+        "15% raise => higher than last year (I follows)",
+        "Industry comparison not given (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Company K raised its employees' salaries by 15% this year.",
+        "Conclusions:",
+        "I. Employees of Company K earn more than last year.",
+        "II. Company K pays the highest salary in the industry."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q014",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: All engineers in Department P know Python.\nConclusions:\nI. Amit is an engineer in Department P, so he knows Python.\nII. Everyone who knows Python works in Department P.",
+      "questionHi": "कथन: विभाग P के सभी इंजीनियर पायथन जानते हैं।\nनिष्कर्ष:\nI. अमित विभाग P में इंजीनियर है, इसलिए वह पायथन जानता है।\nII. जो कोई भी पायथन जानता है वह विभाग P में काम करता है।",
+      "optionsEn": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Subset rule: Engineer in P -> Python (YES). Python -> in P (NO).",
+      "solutionSteps": [
+        "Amit belongs to subset P => knows Python (I follows)",
+        "Converse is not necessarily true (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: All engineers in Department P know Python.",
+        "Conclusions:",
+        "I. Amit is an engineer in Department P, so he knows Python.",
+        "II. Everyone who knows Python works in Department P."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q015",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Rainfall in District D was 20% below normal this monsoon.\nConclusions:\nI. District D received less rain than its normal monsoon average.\nII. All crops in District D were completely destroyed.",
+      "questionHi": "कथन: इस मानसून में जिला D में वर्षा सामान्य से 20% कम रही।\nनिष्कर्ष:\nI. जिला D में सामान्य मानसून औसत से कम वर्षा हुई।\nII. जिला D की सभी फसलें पूरी तरह नष्ट हो गईं।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "20% kam matlab average se kam (I). 'All crops destroyed' bahut extreme hai (II)!",
+      "solutionSteps": [
+        "Below normal = less than average (I follows)",
+        "Crop loss extent not stated (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Rainfall in District D was 20% below normal this monsoon.",
+        "Conclusions:",
+        "I. District D received less rain than its normal monsoon average.",
+        "II. All crops in District D were completely destroyed."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q016",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Library L stays open from 8 AM to 8 PM on weekdays.\nConclusions:\nI. A student can read in Library L at 10 AM on Tuesday.\nII. Library L is open on Sundays as well.",
+      "questionHi": "कथन: पुस्तकालय L सप्ताह के कार्यदिवसों में सुबह 8 बजे से रात 8 बजे तक खुला रहता है।\nनिष्कर्ष:\nI. एक छात्र मंगलवार सुबह 10 बजे पुस्तकालय L में पढ़ सकता है।\nII. पुस्तकालय L रविवार को भी खुला रहता है।",
+      "optionsEn": [
+        "Both conclusions I and II follow",
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows"
+      ],
+      "optionsHi": [
+        "Both conclusions I and II follow",
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Tuesday = weekday aur 10 AM = 8-8 ke beech! Sunday mention nahi.",
+      "solutionSteps": [
+        "Tuesday 10 AM falls inside weekday hours (I follows)",
+        "Sunday status not specified (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Library L stays open from 8 AM to 8 PM on weekdays.",
+        "Conclusions:",
+        "I. A student can read in Library L at 10 AM on Tuesday.",
+        "II. Library L is open on Sundays as well."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q017",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: The city metro carries 10 lakh commuters daily.\nConclusions:\nI. A large number of people depend on the city metro for daily travel.\nII. Buses are no longer running in the city.",
+      "questionHi": "कथन: शहर की मेट्रो प्रतिदिन 10 लाख यात्रियों को ले जाती है।\nनिष्कर्ष:\nI. बड़ी संख्या में लोग दैनिक यात्रा के लिए मेट्रो पर निर्भर हैं।\nII. शहर में अब बसें नहीं चल रही हैं।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "10 lakh daily = high ridership (I). Buses band hone ka koi saboot nahi (II).",
+      "solutionSteps": [
+        "10 lakh daily riders shows heavy usage (I follows)",
+        "Bus operations not mentioned (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: The city metro carries 10 lakh commuters daily.",
+        "Conclusions:",
+        "I. A large number of people depend on the city metro for daily travel.",
+        "II. Buses are no longer running in the city."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q018",
+      "ruleId": 0,
+      "topic": "Statement-Conclusion",
+      "questionEn": "Statement: Hard work combined with smart planning leads to success.\nConclusions:\nI. Smart planning alone guarantees success.\nII. Hard work alone is mentioned as sufficient.",
+      "questionHi": "कथन: स्मार्ट योजना के साथ किया गया कठिन परिश्रम सफलता की ओर ले जाता है।\nनिष्कर्ष:\nI. केवल स्मार्ट योजना सफलता की गारंटी देती है।\nII. केवल कठिन परिश्रम को पर्याप्त बताया गया है।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 0,
+      "trick": "'Combined' word hai — kisi EK ko akela 'sufficient' mat maano!",
+      "solutionSteps": [
+        "Statement stresses combination of both",
+        "Neither alone is claimed sufficient",
+        "Neither I nor II follows"
+      ],
+      "passageLines": [
+        "Statement: Hard work combined with smart planning leads to success.",
+        "Conclusions:",
+        "I. Smart planning alone guarantees success.",
+        "II. Hard work alone is mentioned as sufficient."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q019",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: 'Do not lean out of the running train' — notice inside a coach.\nAssumptions:\nI. Some passengers may lean out of running trains.\nII. Passengers read and pay attention to such notices.",
+      "questionHi": "कथन: 'चलती ट्रेन से बाहर न झांकें' — कोच के अंदर सूचना।\nमान्यताएं:\nI. कुछ यात्री चलती ट्रेन से बाहर झांक सकते हैं।\nII. यात्री ऐसी सूचनाओं को पढ़ते और उन पर ध्यान देते हैं।",
+      "optionsEn": [
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "optionsHi": [
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "correctIndex": 1,
+      "trick": "Notice lagaya hi isliye jaata hai ki log galti kar sakte hain aur notice padh ke rukenge!",
+      "solutionSteps": [
+        "Warning assumes risk exists (I implicit)",
+        "Notice assumes passengers respond to it (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: 'Do not lean out of the running train' — notice inside a coach.",
+        "Assumptions:",
+        "I. Some passengers may lean out of running trains.",
+        "II. Passengers read and pay attention to such notices."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q020",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: The Railway Board decided to increase the number of special trains during Diwali.\nAssumptions:\nI. Passenger demand is likely to rise during Diwali.\nII. Railways has sufficient resources to run extra trains.",
+      "questionHi": "कथन: रेलवे बोर्ड ने दिवाली के दौरान विशेष ट्रेनों की संख्या बढ़ाने का निर्णय लिया।\nमान्यताएं:\nI. दिवाली के दौरान यात्रियों की मांग बढ़ने की संभावना है।\nII. अतिरिक्त ट्रेनें चलाने के लिए रेलवे के पास पर्याप्त संसाधन हैं।",
+      "optionsEn": [
+        "Only assumption II is implicit",
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "optionsHi": [
+        "Only assumption II is implicit",
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "correctIndex": 2,
+      "trick": "Decision ke peeche demand (why?) aur feasibility (how?) dono chhupi hoti hain!",
+      "solutionSteps": [
+        "Extra trains respond to festive demand (I implicit)",
+        "Decision assumes operational capacity (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: The Railway Board decided to increase the number of special trains during Diwali.",
+        "Assumptions:",
+        "I. Passenger demand is likely to rise during Diwali.",
+        "II. Railways has sufficient resources to run extra trains."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q021",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: 'Use stairs during fire' — sign near an office lift.\nAssumptions:\nI. Using lifts during a fire is unsafe.\nII. Every employee knows how to extinguish a fire.",
+      "questionHi": "कथन: 'आग लगने पर सीढ़ियों का उपयोग करें' — ऑफिस लिफ्ट के पास संकेत।\nमान्यताएं:\nI. आग के दौरान लिफ्ट का उपयोग असुरक्षित है।\nII. हर कर्मचारी को आग बुझाना आता है।",
+      "optionsEn": [
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "optionsHi": [
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "correctIndex": 3,
+      "trick": "Sign sirf evacuation ke baare mein hai, fire fighting ke baare mein nahi!",
+      "solutionSteps": [
+        "Redirecting to stairs assumes lift is unsafe (I implicit)",
+        "Extinguishing skill is unrelated (II not implicit)",
+        "Only I is implicit"
+      ],
+      "passageLines": [
+        "Statement: 'Use stairs during fire' — sign near an office lift.",
+        "Assumptions:",
+        "I. Using lifts during a fire is unsafe.",
+        "II. Every employee knows how to extinguish a fire."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q022",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: A bank advertised: 'Get a home loan approved in 24 hours.'\nAssumptions:\nI. Fast approval attracts prospective borrowers.\nII. Customers never read loan terms and conditions.",
+      "questionHi": "कथन: एक बैंक ने विज्ञापन दिया: '24 घंटे में होम लोन स्वीकृत कराएं।'\nमान्यताएं:\nI. त्वरित स्वीकृति संभावित उधारकर्ताओं को आकर्षित करती है।\nII. ग्राहक कभी भी ऋण की नियम व शर्तें नहीं पढ़ते।",
+      "optionsEn": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "optionsHi": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "correctIndex": 0,
+      "trick": "Advertisement hamesha yeh maankar diya jaata hai ki offered feature logo ko kheechega!",
+      "solutionSteps": [
+        "Highlighting 24-hr speed assumes demand for speed (I implicit)",
+        "II is negative and irrelevant",
+        "Only I is implicit"
+      ],
+      "passageLines": [
+        "Statement: A bank advertised: 'Get a home loan approved in 24 hours.'",
+        "Assumptions:",
+        "I. Fast approval attracts prospective borrowers.",
+        "II. Customers never read loan terms and conditions."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q023",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: Municipal authority urged citizens to segregate wet and dry waste.\nAssumptions:\nI. Citizens are capable of segregating waste at home.\nII. Waste segregation helps in better waste management.",
+      "questionHi": "कथन: नगर पालिका ने नागरिकों से गीला और सूखा कचरा अलग करने की अपील की।\nमान्यताएं:\nI. नागरिक घर पर कचरा अलग करने में सक्षम हैं।\nII. कचरा पृथक्करण बेहतर कचरा प्रबंधन में मदद करता है।",
+      "optionsEn": [
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit"
+      ],
+      "optionsHi": [
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit"
+      ],
+      "correctIndex": 1,
+      "trick": "Appeal tabhi ki jaati hai jab kaam possible (I) aur useful (II) dono ho!",
+      "solutionSteps": [
+        "Urging citizens assumes they can do it (I implicit)",
+        "Also assumes it benefits disposal (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: Municipal authority urged citizens to segregate wet and dry waste.",
+        "Assumptions:",
+        "I. Citizens are capable of segregating waste at home.",
+        "II. Waste segregation helps in better waste management."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q024",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: If you want high speed internet, switch to FiberNet.\nAssumptions:\nI. FiberNet provides high speed internet.\nII. All other internet providers are illegal.",
+      "questionHi": "कथन: यदि आप हाई-स्पीड इंटरनेट चाहते हैं, तो फाइबरनेट पर स्विच करें।\nमान्यताएं:\nI. फाइबरनेट हाई-स्पीड इंटरनेट प्रदान करता है।\nII. अन्य सभी इंटरनेट प्रदाता अवैध हैं।",
+      "optionsEn": [
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "optionsHi": [
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "correctIndex": 2,
+      "trick": "Apna feature promote karna valid hai, doosro ko illegal bolna extreme!",
+      "solutionSteps": [
+        "Recommendation assumes FiberNet delivers high speed (I implicit)",
+        "Competitors being illegal is absurd (II fails)",
+        "Only I is implicit"
+      ],
+      "passageLines": [
+        "Statement: If you want high speed internet, switch to FiberNet.",
+        "Assumptions:",
+        "I. FiberNet provides high speed internet.",
+        "II. All other internet providers are illegal."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q025",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: Keep your bags locked while travelling — railway announcement.\nAssumptions:\nI. Passengers carry bags while travelling.\nII. Locking bags reduces the risk of theft.",
+      "questionHi": "कथन: यात्रा के दौरान अपने बैग बंद (लॉक) रखें — रेलवे उद्घोषणा।\nमान्यताएं:\nI. यात्री यात्रा के दौरान बैग लेकर चलते हैं।\nII. बैग लॉक करने से चोरी का खतरा कम होता है।",
+      "optionsEn": [
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "optionsHi": [
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "correctIndex": 3,
+      "trick": "Announcement direct safety premise par based hoti hai — dono logical!",
+      "solutionSteps": [
+        "Advice applies because passengers have bags (I implicit)",
+        "Purpose is theft deterrence (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: Keep your bags locked while travelling — railway announcement.",
+        "Assumptions:",
+        "I. Passengers carry bags while travelling.",
+        "II. Locking bags reduces the risk of theft."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q026",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: The school made helmets mandatory for students riding bicycles or scooters.\nAssumptions:\nI. Helmets help prevent head injuries in accidents.\nII. Students will stop coming to school.",
+      "questionHi": "कथन: स्कूल ने साइकिल या स्कूटर चलाने वाले छात्रों के लिए हेलमेट अनिवार्य कर दिया।\nमान्यताएं:\nI. हेलमेट दुर्घटनाओं में सिर की चोटों को रोकने में मदद करते हैं।\nII. छात्र स्कूल आना बंद कर देंगे।",
+      "optionsEn": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "optionsHi": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "correctIndex": 0,
+      "trick": "Rule hamesha safety assumption par banta hai, negative backlash par nahi!",
+      "solutionSteps": [
+        "Mandatory helmet assumes safety benefit (I implicit)",
+        "Stopping school attendance is illogical (II fails)",
+        "Only I is implicit"
+      ],
+      "passageLines": [
+        "Statement: The school made helmets mandatory for students riding bicycles or scooters.",
+        "Assumptions:",
+        "I. Helmets help prevent head injuries in accidents.",
+        "II. Students will stop coming to school."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q027",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: Book tickets 60 days in advance to get confirmed berths.\nAssumptions:\nI. Advance booking is open 60 days before travel.\nII. Booking on the last day may not always yield confirmed berths.",
+      "questionHi": "कथन: कन्फर्म बर्थ पाने के लिए 60 दिन पहले टिकट बुक करें।\nमान्यताएं:\nI. यात्रा से 60 दिन पहले अग्रिम बुकिंग खुली होती है।\nII. अंतिम दिन बुकिंग करने पर हमेशा कन्फर्म बर्थ नहीं मिलती।",
+      "optionsEn": [
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit"
+      ],
+      "optionsHi": [
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit"
+      ],
+      "correctIndex": 2,
+      "trick": "Advice dene se pehle system allowed (I) aur scarcity (II) dono assumed hain!",
+      "solutionSteps": [
+        "System must allow 60-day booking (I implicit)",
+        "Tip implies late booking risks waitlist (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: Book tickets 60 days in advance to get confirmed berths.",
+        "Assumptions:",
+        "I. Advance booking is open 60 days before travel.",
+        "II. Booking on the last day may not always yield confirmed berths."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q028",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: The coach advised Amit to practice mock tests daily before CBT-2.\nAssumptions:\nI. Amit may follow the coach's advice.\nII. Daily mock test practice helps improve exam performance.",
+      "questionHi": "कथन: कोच ने अमित को CBT-2 से पहले प्रतिदिन मॉक टेस्ट का अभ्यास करने की सलाह दी।\nमान्यताएं:\nI. अमित कोच की सलाह मान सकता है।\nII. दैनिक मॉक टेस्ट अभ्यास से परीक्षा प्रदर्शन में सुधार होता है।",
+      "optionsEn": [
+        "Both assumptions I and II are implicit",
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit"
+      ],
+      "optionsHi": [
+        "Both assumptions I and II are implicit",
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit"
+      ],
+      "correctIndex": 0,
+      "trick": "Advisor ki standard assumption: banda sunega (I) aur usse fayda hoga (II)!",
+      "solutionSteps": [
+        "Giving advice assumes listener may comply (I implicit)",
+        "Recommending mocks assumes utility (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: The coach advised Amit to practice mock tests daily before CBT-2.",
+        "Assumptions:",
+        "I. Amit may follow the coach's advice.",
+        "II. Daily mock test practice helps improve exam performance."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q029",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: 'Silence please' — banner inside a hospital ward.\nAssumptions:\nI. Silence helps patients rest and recover.\nII. People inside the ward can understand the banner.",
+      "questionHi": "कथन: 'कृपया शांत रहें' — अस्पताल के वार्ड के अंदर बैनर।\nमान्यताएं:\nI. शांति से रोगियों को आराम और स्वस्थ होने में मदद मिलती है।\nII. वार्ड के अंदर के लोग बैनर को समझ सकते हैं।",
+      "optionsEn": [
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "optionsHi": [
+        "Only assumption I is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "correctIndex": 1,
+      "trick": "Banner lagane ka matlab hi hai: reason valid (I) aur log padh/samajh sakte hain (II)!",
+      "solutionSteps": [
+        "Purpose is patient comfort (I implicit)",
+        "Sign expects comprehension (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: 'Silence please' — banner inside a hospital ward.",
+        "Assumptions:",
+        "I. Silence helps patients rest and recover.",
+        "II. People inside the ward can understand the banner."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q030",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: Please switch off mobile phones before the exam hall gate closes.\nAssumptions:\nI. Active mobile phones may disturb or violate exam rules.\nII. Candidates carry mobile phones to the venue.",
+      "questionHi": "कथन: परीक्षा हॉल का गेट बंद होने से पहले कृपया मोबाइल फोन बंद कर दें।\nमान्यताएं:\nI. सक्रिय मोबाइल फोन परीक्षा नियमों का उल्लंघन या बाधा डाल सकते हैं।\nII. अभ्यर्थी परीक्षा केंद्र पर मोबाइल फोन लाते हैं।",
+      "optionsEn": [
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "optionsHi": [
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "correctIndex": 1,
+      "trick": "Instruction ke peeche problem (I) aur target audience reality (II) chhupi hoti hai!",
+      "solutionSteps": [
+        "Rule targets disturbance/cheating risk (I implicit)",
+        "Addressed to candidates carrying phones (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: Please switch off mobile phones before the exam hall gate closes.",
+        "Assumptions:",
+        "I. Active mobile phones may disturb or violate exam rules.",
+        "II. Candidates carry mobile phones to the venue."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q031",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: To avoid traffic jams, take the bypass road during peak hours.\nAssumptions:\nI. Peak hours usually experience traffic congestion.\nII. The bypass road is likely to have less traffic.",
+      "questionHi": "कथन: ट्रैफिक जाम से बचने के लिए पीक आवर्स में बाईपास रोड लें।\nमान्यताएं:\nI. पीक आवर्स में आमतौर पर ट्रैफिक जाम रहता है।\nII. बाईपास रोड पर कम ट्रैफिक होने की संभावना है।",
+      "optionsEn": [
+        "Both assumptions I and II are implicit",
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "optionsHi": [
+        "Both assumptions I and II are implicit",
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "correctIndex": 0,
+      "trick": "Alternate route ki advice tabhi valid hai jab main route jam aur bypass clear ho!",
+      "solutionSteps": [
+        "Advice implies congestion at peak hours (I implicit)",
+        "Suggesting bypass assumes smoother flow (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: To avoid traffic jams, take the bypass road during peak hours.",
+        "Assumptions:",
+        "I. Peak hours usually experience traffic congestion.",
+        "II. The bypass road is likely to have less traffic."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q032",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: Do not share your OTP with anyone over phone calls.\nAssumptions:\nI. Fraudsters may try to ask for OTPs over phone calls.\nII. Sharing an OTP can lead to unauthorized access.",
+      "questionHi": "कथन: फोन कॉल पर किसी के साथ भी अपना OTP साझा न करें।\nमान्यताएं:\nI. धोखेबाज फोन कॉल पर OTP मांगने की कोशिश कर सकते हैं।\nII. OTP साझा करने से अनधिकृत पहुंच हो सकती है।",
+      "optionsEn": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "optionsHi": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit"
+      ],
+      "correctIndex": 2,
+      "trick": "Cyber-safety advisory = threat exists (I) + sharing causes harm (II)!",
+      "solutionSteps": [
+        "Advisory assumes call-based phishing attempts (I implicit)",
+        "Risk of misuse is implied (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: Do not share your OTP with anyone over phone calls.",
+        "Assumptions:",
+        "I. Fraudsters may try to ask for OTPs over phone calls.",
+        "II. Sharing an OTP can lead to unauthorized access."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q033",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: The company shifted its meetings online to save travel expenses.\nAssumptions:\nI. Online meetings incur lower travel expenses than in-person meetings.\nII. Physical meetings are banned by the government.",
+      "questionHi": "कथन: कंपनी ने यात्रा खर्च बचाने के लिए अपनी बैठकें ऑनलाइन कर दीं।\nमान्यताएं:\nI. ऑनलाइन बैठकों में प्रत्यक्ष बैठकों की तुलना में यात्रा खर्च कम होता है।\nII. सरकार द्वारा भौतिक बैठकों पर प्रतिबंध लगा दिया गया है।",
+      "optionsEn": [
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "optionsHi": [
+        "Both assumptions I and II are implicit",
+        "Neither assumption I nor II is implicit",
+        "Only assumption II is implicit",
+        "Only assumption I is implicit"
+      ],
+      "correctIndex": 3,
+      "trick": "Cost saving reason diya hai (I), government ban bilkul bahar ka idea hai (II)!",
+      "solutionSteps": [
+        "Goal is saving travel cost (I implicit)",
+        "Govt ban not implied (II fails)",
+        "Only I is implicit"
+      ],
+      "passageLines": [
+        "Statement: The company shifted its meetings online to save travel expenses.",
+        "Assumptions:",
+        "I. Online meetings incur lower travel expenses than in-person meetings.",
+        "II. Physical meetings are banned by the government."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q034",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: Drink boiled water during the rainy season to prevent infections.\nAssumptions:\nI. Contaminated water is a risk during the rainy season.\nII. Boiling water helps make it safer to drink.",
+      "questionHi": "कथन: संक्रमण से बचने के लिए बरसात के मौसम में उबला हुआ पानी पिएं।\nमान्यताएं:\nI. बरसात के मौसम में दूषित पानी का खतरा रहता है।\nII. पानी उबालने से वह पीने के लिए अधिक सुरक्षित हो जाता है।",
+      "optionsEn": [
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption I is implicit",
+        "Only assumption II is implicit"
+      ],
+      "optionsHi": [
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit",
+        "Only assumption I is implicit",
+        "Only assumption II is implicit"
+      ],
+      "correctIndex": 1,
+      "trick": "Health precaution = seasonal risk (I) + remedy works (II)!",
+      "solutionSteps": [
+        "Monsoon warning assumes water contamination risk (I implicit)",
+        "Boiling assumes germ removal (II implicit)",
+        "Both are implicit"
+      ],
+      "passageLines": [
+        "Statement: Drink boiled water during the rainy season to prevent infections.",
+        "Assumptions:",
+        "I. Contaminated water is a risk during the rainy season.",
+        "II. Boiling water helps make it safer to drink."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q035",
+      "ruleId": 0,
+      "topic": "Statement-Assumption",
+      "questionEn": "Statement: A notice states: 'Parking strictly for permit holders only.'\nAssumptions:\nI. Some vehicles without permits may try to park there.\nII. Everyone in the city owns a parking permit.",
+      "questionHi": "कथन: एक सूचना में लिखा है: 'पार्किंग केवल परमिट धारकों के लिए है।'\nमान्यताएं:\nI. बिना परमिट वाले कुछ वाहन वहां पार्क करने का प्रयास कर सकते हैं।\nII. शहर में हर किसी के पास पार्किंग परमिट है।",
+      "optionsEn": [
+        "Only assumption II is implicit",
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "optionsHi": [
+        "Only assumption II is implicit",
+        "Only assumption I is implicit",
+        "Neither assumption I nor II is implicit",
+        "Both assumptions I and II are implicit"
+      ],
+      "correctIndex": 1,
+      "trick": "Agar sabke paas permit hota toh 'permit holders only' notice lagana hi kyun padta!",
+      "solutionSteps": [
+        "Restriction implies non-permit parking attempts (I implicit)",
+        "II contradicts need for restriction",
+        "Only I is implicit"
+      ],
+      "passageLines": [
+        "Statement: A notice states: 'Parking strictly for permit holders only.'",
+        "Assumptions:",
+        "I. Some vehicles without permits may try to park there.",
+        "II. Everyone in the city owns a parking permit."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q036",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Frequent power cuts are disrupting signal operations on a busy rail section.\nCourses of Action:\nI. Install backup power generators/UPS systems at signal cabins immediately.\nII. Stop all train services on that section permanently.",
+      "questionHi": "कथन: बार-बार बिजली कटौती से एक व्यस्त रेल खंड पर सिग्नल संचालन बाधित हो रहा है।\nकार्यवाही:\nI. सिग्नल केबिनों में तुरंत बैकअप जनरेटर/UPS सिस्टम लगाएं।\nII. उस खंड पर सभी ट्रेन सेवाएं स्थायी रूप से बंद कर दें।",
+      "optionsEn": [
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Both courses I and II follow"
+      ],
+      "optionsHi": [
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Both courses I and II follow"
+      ],
+      "correctIndex": 0,
+      "trick": "Extreme action (permanently stop trains) kabhi sahi course of action nahi hota!",
+      "solutionSteps": [
+        "Backup power solves outage practically (I follows)",
+        "Shutting down permanently is extreme/harmful (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Frequent power cuts are disrupting signal operations on a busy rail section.",
+        "Courses of Action:",
+        "I. Install backup power generators/UPS systems at signal cabins immediately.",
+        "II. Stop all train services on that section permanently."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q037",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Pickpocketing cases have surged sharply at a crowded railway junction.\nCourses of Action:\nI. Increase plain-clothes RPF/GRP patrolling at platforms.\nII. Display awareness announcements warning passengers to safeguard valuables.",
+      "questionHi": "कथन: एक भीड़भाड़ वाले रेलवे जंक्शन पर जेबकतरी के मामले तेजी से बढ़े हैं।\nकार्यवाही:\nI. प्लेटफॉर्म पर सादे कपड़ों में RPF/GRP गश्त बढ़ाएं।\nII. यात्रियों को कीमती सामान सुरक्षित रखने की चेतावनी देने वाली उद्घोषणाएं करें।",
+      "optionsEn": [
+        "Both courses I and II follow",
+        "Only course II follows",
+        "Neither course I nor II follows",
+        "Only course I follows"
+      ],
+      "optionsHi": [
+        "Both courses I and II follow",
+        "Only course II follows",
+        "Neither course I nor II follows",
+        "Only course I follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Prevention (patrol) + Awareness (announcement) — dono practical aur complementary!",
+      "solutionSteps": [
+        "Patrolling catches offenders (I follows)",
+        "Announcements alert passengers (II follows)",
+        "Both I and II follow"
+      ],
+      "passageLines": [
+        "Statement: Pickpocketing cases have surged sharply at a crowded railway junction.",
+        "Courses of Action:",
+        "I. Increase plain-clothes RPF/GRP patrolling at platforms.",
+        "II. Display awareness announcements warning passengers to safeguard valuables."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q038",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: A severe heatwave is forecast across northern districts next week.\nCourses of Action:\nI. Set up drinking water kiosks and ORS points at public places and stations.\nII. Issue heatwave safety advisories advising people to avoid peak afternoon sun.",
+      "questionHi": "कथन: अगले सप्ताह उत्तरी जिलों में भीषण लू चलने का पूर्वानुमान है।\nकार्यवाही:\nI. सार्वजनिक स्थानों और स्टेशनों पर पेयजल कियोस्क और ORS केंद्र स्थापित करें।\nII. लोगों को दोपहर की तेज धूप से बचने की सलाह देने वाली एडवाइजरी जारी करें।",
+      "optionsEn": [
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Both courses I and II follow",
+        "Only course II follows"
+      ],
+      "optionsHi": [
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Both courses I and II follow",
+        "Only course II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Hydration (I) aur public advisory (II) dono disaster preparedness ke standard step hain!",
+      "solutionSteps": [
+        "Drinking water/ORS prevents heatstroke (I follows)",
+        "Public advisories reduce exposure (II follows)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statement: A severe heatwave is forecast across northern districts next week.",
+        "Courses of Action:",
+        "I. Set up drinking water kiosks and ORS points at public places and stations.",
+        "II. Issue heatwave safety advisories advising people to avoid peak afternoon sun."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q039",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Several students reported difficulty reading a blurry question paper image in an online exam.\nCourses of Action:\nI. Upgrade image resolution checks before uploading exam papers.\nII. Ban all online examinations forever.",
+      "questionHi": "कथन: कई छात्रों ने ऑनलाइन परीक्षा में धुंधली प्रश्न-पत्र छवि पढ़ने में कठिनाई की शिकायत की।\nकार्यवाही:\nI. प्रश्न-पत्र अपलोड करने से पहले छवि रिज़ॉल्यूशन जांच को बेहतर करें।\nII. सभी ऑनलाइन परीक्षाओं पर हमेशा के लिए प्रतिबंध लगा दें।",
+      "optionsEn": [
+        "Both courses I and II follow",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Only course I follows"
+      ],
+      "optionsHi": [
+        "Both courses I and II follow",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Only course I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Chhoti technical bug ke liye poora system ban karna illogical hai!",
+      "solutionSteps": [
+        "Quality checks fix root cause (I follows)",
+        "Banning all online exams is disproportionate (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Several students reported difficulty reading a blurry question paper image in an online exam.",
+        "Courses of Action:",
+        "I. Upgrade image resolution checks before uploading exam papers.",
+        "II. Ban all online examinations forever."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q040",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Plastic waste is clogging city drains before the monsoon.\nCourses of Action:\nI. Launch urgent drain-desilting drives across vulnerable wards.\nII. Enforce stricter penalties on illegal dumping of plastic into drains.",
+      "questionHi": "कथन: मानसून से पहले प्लास्टिक कचरा शहर की नालियों को जाम कर रहा है।\nकार्यवाही:\nI. संवेदनशील वार्डों में नालियों की तत्काल सफाई अभियान शुरू करें।\nII. नालियों में प्लास्टिक फेंकने पर सख्त जुर्माना लागू करें।",
+      "optionsEn": [
+        "Only course I follows",
+        "Both courses I and II follow",
+        "Only course II follows",
+        "Neither course I nor II follows"
+      ],
+      "optionsHi": [
+        "Only course I follows",
+        "Both courses I and II follow",
+        "Only course II follows",
+        "Neither course I nor II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Short-term fix (safai) + Long-term prevention (penalty) = Golden combo!",
+      "solutionSteps": [
+        "Desilting prevents immediate flooding (I follows)",
+        "Penalties deter future dumping (II follows)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statement: Plastic waste is clogging city drains before the monsoon.",
+        "Courses of Action:",
+        "I. Launch urgent drain-desilting drives across vulnerable wards.",
+        "II. Enforce stricter penalties on illegal dumping of plastic into drains."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q041",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: A bridge pillar developed minor cracks after heavy flooding.\nCourses of Action:\nI. Restrict heavy vehicles temporarily and deploy structural engineers to inspect.\nII. Ignore the cracks until the bridge collapses.",
+      "questionHi": "कथन: भारी बाढ़ के बाद एक पुल के खंभे में हल्की दरारें आ गई हैं।\nकार्यवाही:\nI. अस्थायी रूप से भारी वाहनों पर रोक लगाएं और संरचनात्मक इंजीनियरों से जांच कराएं।\nII. पुल गिरने तक दरारों को अनदेखा करें।",
+      "optionsEn": [
+        "Neither course I nor II follows",
+        "Only course I follows",
+        "Only course II follows",
+        "Both courses I and II follow"
+      ],
+      "optionsHi": [
+        "Neither course I nor II follows",
+        "Only course I follows",
+        "Only course II follows",
+        "Both courses I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "Safety inspection (I) right! Ignoring cracks (II) dangerous!",
+      "solutionSteps": [
+        "Restricting load and inspecting ensures safety (I follows)",
+        "Ignoring cracks risks lives (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: A bridge pillar developed minor cracks after heavy flooding.",
+        "Courses of Action:",
+        "I. Restrict heavy vehicles temporarily and deploy structural engineers to inspect.",
+        "II. Ignore the cracks until the bridge collapses."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q042",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Air pollution index in Metro City reached the 'severe' category.\nCourses of Action:\nI. Encourage work-from-home and increase public transit frequency.\nII. Suspend dust-generating construction activities temporarily.",
+      "questionHi": "कथन: मेट्रो सिटी में वायु प्रदूषण सूचकांक 'गंभीर' श्रेणी में पहुंच गया है।\nकार्यवाही:\nI. वर्क-फ्रॉम-होम को बढ़ावा दें और सार्वजनिक परिवहन की आवृत्ति बढ़ाएं।\nII. धूल उत्पन्न करने वाले निर्माण कार्यों को अस्थायी रूप से रोक दें।",
+      "optionsEn": [
+        "Both courses I and II follow",
+        "Only course I follows",
+        "Only course II follows",
+        "Neither course I nor II follows"
+      ],
+      "optionsHi": [
+        "Both courses I and II follow",
+        "Only course I follows",
+        "Only course II follows",
+        "Neither course I nor II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Vehicle emissions + construction dust dono control karne se AQI sudhrega!",
+      "solutionSteps": [
+        "Reducing private traffic lowers emissions (I follows)",
+        "Pausing dusty construction reduces PM levels (II follows)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statement: Air pollution index in Metro City reached the 'severe' category.",
+        "Courses of Action:",
+        "I. Encourage work-from-home and increase public transit frequency.",
+        "II. Suspend dust-generating construction activities temporarily."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q043",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Road accidents near School Z have increased during dismissal hours.\nCourses of Action:\nI. Deploy a traffic constable and install speed breakers near School Z.\nII. Close School Z permanently.",
+      "questionHi": "कथन: स्कूल Z के पास छुट्टी के समय सड़क दुर्घटनाएं बढ़ गई हैं।\nकार्यवाही:\nI. स्कूल Z के पास ट्रैफिक कांस्टेबल तैनात करें और स्पीड ब्रेकर लगवाएं।\nII. स्कूल Z को स्थायी रूप से बंद कर दें।",
+      "optionsEn": [
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Both courses I and II follow"
+      ],
+      "optionsHi": [
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Both courses I and II follow"
+      ],
+      "correctIndex": 0,
+      "trick": "Traffic calm karna sahi action hai, school band karna nahi!",
+      "solutionSteps": [
+        "Constable + speed breakers control vehicle speed (I follows)",
+        "Closing school permanently is absurd (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Road accidents near School Z have increased during dismissal hours.",
+        "Courses of Action:",
+        "I. Deploy a traffic constable and install speed breakers near School Z.",
+        "II. Close School Z permanently."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q044",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Many customers fell prey to fake KYC update SMS links.\nCourses of Action:\nI. Run SMS/email awareness campaigns reminding customers never to click unknown links.\nII. Coordinate with cybercrime authorities to block reported phishing URLs.",
+      "questionHi": "कथन: कई ग्राहक फर्जी KYC अपडेट SMS लिंक का शिकार हो गए।\nकार्यवाही:\nI. ग्राहकों को अज्ञात लिंक पर क्लिक न करने के लिए जागरूकता अभियान चलाएं।\nII. रिपोर्ट किए गए फ़िशिंग URL को ब्लॉक करने के लिए साइबर अपराध अधिकारियों से समन्वय करें।",
+      "optionsEn": [
+        "Both courses I and II follow",
+        "Only course II follows",
+        "Only course I follows",
+        "Neither course I nor II follows"
+      ],
+      "optionsHi": [
+        "Both courses I and II follow",
+        "Only course II follows",
+        "Only course I follows",
+        "Neither course I nor II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "User awareness (I) + blocking fraud links (II) dono zaroori hain!",
+      "solutionSteps": [
+        "Educating users prevents clicks (I follows)",
+        "Blocking URLs stops ongoing fraud (II follows)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statement: Many customers fell prey to fake KYC update SMS links.",
+        "Courses of Action:",
+        "I. Run SMS/email awareness campaigns reminding customers never to click unknown links.",
+        "II. Coordinate with cybercrime authorities to block reported phishing URLs."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q045",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: A local hospital is running short of blood units of group O-negative.\nCourses of Action:\nI. Appeal to eligible donors and coordinate with nearby blood banks.\nII. Tell patients to return home without treatment.",
+      "questionHi": "कथन: एक स्थानीय अस्पताल में O-नेगेटिव रक्त समूह की इकाइयों की कमी हो गई है।\nकार्यवाही:\nI. पात्र दाताओं से अपील करें और नजदीकी ब्लड बैंकों से समन्वय करें।\nII. मरीजों को बिना इलाज घर लौट जाने को कहें।",
+      "optionsEn": [
+        "Both courses I and II follow",
+        "Only course I follows",
+        "Only course II follows",
+        "Neither course I nor II follows"
+      ],
+      "optionsHi": [
+        "Both courses I and II follow",
+        "Only course I follows",
+        "Only course II follows",
+        "Neither course I nor II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Source arrange karna (I) practical solution; denying care (II) unacceptable!",
+      "solutionSteps": [
+        "Donors + partner blood banks replenish supply (I follows)",
+        "Refusing treatment harms lives (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: A local hospital is running short of blood units of group O-negative.",
+        "Courses of Action:",
+        "I. Appeal to eligible donors and coordinate with nearby blood banks.",
+        "II. Tell patients to return home without treatment."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q046",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Stray cattle are causing frequent hazards on a national highway.\nCourses of Action:\nI. Erect fencing along vulnerable highway stretches and coordinate with cattle shelters.\nII. Allow vehicles to drive at double speed to avoid cattle.",
+      "questionHi": "कथन: राष्ट्रीय राजमार्ग पर आवारा मवेशी अक्सर खतरा पैदा कर रहे हैं।\nकार्यवाही:\nI. संवेदनशील राजमार्ग हिस्सों पर बाड़ लगाएं और गौशालाओं से समन्वय करें।\nII. मवेशियों से बचने के लिए वाहनों को दोगुनी गति से चलने दें।",
+      "optionsEn": [
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Both courses I and II follow",
+        "Only course I follows"
+      ],
+      "optionsHi": [
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Both courses I and II follow",
+        "Only course I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Fencing + shelter = safe solution. Speed badhana toh aur khatarnak!",
+      "solutionSteps": [
+        "Fencing and relocation solve root cause (I follows)",
+        "Doubling speed increases crash risk (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Stray cattle are causing frequent hazards on a national highway.",
+        "Courses of Action:",
+        "I. Erect fencing along vulnerable highway stretches and coordinate with cattle shelters.",
+        "II. Allow vehicles to drive at double speed to avoid cattle."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q047",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Complaint counters at a station face massive queues every morning.\nCourses of Action:\nI. Open additional counters during peak morning hours.\nII. Introduce QR-based digital complaint submission for faster logging.",
+      "questionHi": "कथन: एक स्टेशन के शिकायत काउंटरों पर हर सुबह भारी कतारें लगती हैं।\nकार्यवाही:\nI. सुबह के व्यस्त समय में अतिरिक्त काउंटर खोलें।\nII. त्वरित दर्ज करने के लिए QR-आधारित डिजिटल शिकायत प्रणाली शुरू करें।",
+      "optionsEn": [
+        "Both courses I and II follow",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Only course I follows"
+      ],
+      "optionsHi": [
+        "Both courses I and II follow",
+        "Neither course I nor II follows",
+        "Only course II follows",
+        "Only course I follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Extra counter (capacity) + digital QR (efficiency) = dono effective!",
+      "solutionSteps": [
+        "More counters clear physical backlog (I follows)",
+        "Digital submission cuts waiting time (II follows)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statement: Complaint counters at a station face massive queues every morning.",
+        "Courses of Action:",
+        "I. Open additional counters during peak morning hours.",
+        "II. Introduce QR-based digital complaint submission for faster logging."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q048",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Water leakage from a main pipeline is wasting thousands of litres daily.\nCourses of Action:\nI. Send a repair team immediately to fix the burst pipe.\nII. Wait for a month before reporting the issue.",
+      "questionHi": "कथन: मुख्य पाइपलाइन से पानी के रिसाव के कारण प्रतिदिन हजारों लीटर पानी बर्बाद हो रहा है।\nकार्यवाही:\nI. फटे पाइप को ठीक करने के लिए तुरंत मरम्मत टीम भेजें।\nII. समस्या की सूचना देने से पहले एक महीने प्रतीक्षा करें।",
+      "optionsEn": [
+        "Both courses I and II follow",
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Only course II follows"
+      ],
+      "optionsHi": [
+        "Both courses I and II follow",
+        "Only course I follows",
+        "Neither course I nor II follows",
+        "Only course II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Urgent leak -> immediate repair (I). Delaying a month (II) waste!",
+      "solutionSteps": [
+        "Prompt repair stops wastage (I follows)",
+        "Waiting a month worsens loss (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: Water leakage from a main pipeline is wasting thousands of litres daily.",
+        "Courses of Action:",
+        "I. Send a repair team immediately to fix the burst pipe.",
+        "II. Wait for a month before reporting the issue."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q049",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: A newly launched app keeps crashing on low-memory smartphones.\nCourses of Action:\nI. Optimize memory usage in a bug-fix patch.\nII. Ask all users to buy the most expensive flagship phone.",
+      "questionHi": "कथन: एक नया लॉन्च किया गया ऐप कम मेमोरी वाले स्मार्टफोन पर बार-बार क्रैश हो रहा है।\nकार्यवाही:\nI. बग-फिक्स पैच में मेमोरी उपयोग को अनुकूलित करें।\nII. सभी उपयोगकर्ताओं से सबसे महंगा फ्लैगशिप फोन खरीदने को कहें।",
+      "optionsEn": [
+        "Only course II follows",
+        "Neither course I nor II follows",
+        "Only course I follows",
+        "Both courses I and II follow"
+      ],
+      "optionsHi": [
+        "Only course II follows",
+        "Neither course I nor II follows",
+        "Only course I follows",
+        "Both courses I and II follow"
+      ],
+      "correctIndex": 2,
+      "trick": "Company apna software fix karegi (I), users se mehnga phone kharidwana absurd (II)!",
+      "solutionSteps": [
+        "Patch fixes the technical bug (I follows)",
+        "Forcing users to buy expensive phones is unreasonable (II fails)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statement: A newly launched app keeps crashing on low-memory smartphones.",
+        "Courses of Action:",
+        "I. Optimize memory usage in a bug-fix patch.",
+        "II. Ask all users to buy the most expensive flagship phone."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q050",
+      "ruleId": 0,
+      "topic": "Course of Action",
+      "questionEn": "Statement: Exam centres reported power outages during an evening shift.\nCourses of Action:\nI. Ensure mandatory functional inverters/generators at all allotted centres.\nII. Keep standby backup plans for shifting affected candidates smoothly.",
+      "questionHi": "कथन: शाम की पाली के दौरान परीक्षा केंद्रों पर बिजली कटौती की सूचना मिली।\nकार्यवाही:\nI. सभी आवंटित केंद्रों पर कार्यशील इन्वर्टर/जनरेटर अनिवार्य करें।\nII. प्रभावित अभ्यर्थियों को सुचारू रूप से स्थानांतरित करने की बैकअप योजना रखें।",
+      "optionsEn": [
+        "Only course II follows",
+        "Both courses I and II follow",
+        "Neither course I nor II follows",
+        "Only course I follows"
+      ],
+      "optionsHi": [
+        "Only course II follows",
+        "Both courses I and II follow",
+        "Neither course I nor II follows",
+        "Only course I follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Power backup (I) aur contingency plan (II) dono smooth exam conduct karayenge!",
+      "solutionSteps": [
+        "Generators prevent disruption (I follows)",
+        "Backup shifting plan covers emergencies (II follows)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statement: Exam centres reported power outages during an evening shift.",
+        "Courses of Action:",
+        "I. Ensure mandatory functional inverters/generators at all allotted centres.",
+        "II. Keep standby backup plans for shifting affected candidates smoothly."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q051",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the age of Ravi?\nI. Ravi is 5 years younger than Sita.\nII. Sita's present age is 27 years.",
+      "questionHi": "प्रश्न: रवि की आयु क्या है?\nI. रवि सीता से 5 वर्ष छोटा है।\nII. सीता की वर्तमान आयु 27 वर्ष है।",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "I sirf difference deta hai, II sirf Sita ki age — dono milke 27-5 = 22!",
+      "solutionSteps": [
+        "I gives R = S - 5 (incomplete)",
+        "II gives S = 27 (no R)",
+        "Together: R = 22, so both required"
+      ],
+      "passageLines": [
+        "Question: What is the age of Ravi?",
+        "I. Ravi is 5 years younger than Sita.",
+        "II. Sita's present age is 27 years."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q052",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the value of integer x?\nI. x^2 = 16\nII. x > 0",
+      "questionHi": "प्रश्न: पूर्णांक x का मान क्या है?\nI. x^2 = 16\nII. x > 0",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "Trap alert! x^2=16 se +4 aur -4 dono aate hain — II batata hai +4!",
+      "solutionSteps": [
+        "I gives x = +4 or -4 (not unique)",
+        "II alone gives infinite positives",
+        "Together: x = +4 unique"
+      ],
+      "passageLines": [
+        "Question: What is the value of integer x?",
+        "I. x^2 = 16",
+        "II. x > 0"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q053",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: How many students are there in the row?\nI. Amit is 8th from the left and 12th from the right.\nII. Rohan is 5th from the left.",
+      "questionHi": "प्रश्न: पंक्ति में कितने छात्र हैं?\nI. अमित बाएं से 8वें और दाएं से 12वें स्थान पर है।\nII. रोहन बाएं से 5वें स्थान पर है।",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "correctIndex": 2,
+      "trick": "Left + Right - 1 = 8 + 12 - 1 = 19! Sirf I kaafi hai!",
+      "solutionSteps": [
+        "I gives Total = 8 + 12 - 1 = 19",
+        "II gives no right position",
+        "Statement I alone is sufficient"
+      ],
+      "passageLines": [
+        "Question: How many students are there in the row?",
+        "I. Amit is 8th from the left and 12th from the right.",
+        "II. Rohan is 5th from the left."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q054",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the speed of a train in m/s?\nI. The train is 200 m long.\nII. It crosses a pole in 10 seconds.",
+      "questionHi": "प्रश्न: एक ट्रेन की चाल m/s में क्या है?\nI. ट्रेन की लंबाई 200 m है।\nII. यह एक खंभे को 10 सेकंड में पार करती है।",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient",
+        "Statement II alone is sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient",
+        "Statement II alone is sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "Speed = Length / Time! Length I mein, Time II mein -> dono chahiye!",
+      "solutionSteps": [
+        "I gives L = 200 m only",
+        "II gives t = 10 s only",
+        "Together: Speed = 200/10 = 20 m/s"
+      ],
+      "passageLines": [
+        "Question: What is the speed of a train in m/s?",
+        "I. The train is 200 m long.",
+        "II. It crosses a pole in 10 seconds."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q055",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: Is N divisible by 6?\nI. N is divisible by 2.\nII. N is divisible by 3.",
+      "questionHi": "प्रश्न: क्या N, 6 से विभाज्य है?\nI. N, 2 से विभाज्य है।\nII. N, 3 से विभाज्य है।",
+      "optionsEn": [
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required"
+      ],
+      "optionsHi": [
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required"
+      ],
+      "correctIndex": 3,
+      "trick": "6 = 2 x 3 (co-prime)! Dono test pass honge tabhi 6 se divide hoga!",
+      "solutionSteps": [
+        "I alone fails for 4; II alone fails for 9",
+        "Both together confirm divisibility by 2 and 3 => by 6"
+      ],
+      "passageLines": [
+        "Question: Is N divisible by 6?",
+        "I. N is divisible by 2.",
+        "II. N is divisible by 3."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q056",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the area of a square?\nI. Its perimeter is 40 cm.\nII. Its diagonal is 10 sqrt(2) cm.",
+      "questionHi": "प्रश्न: एक वर्ग का क्षेत्रफल क्या है?\nI. इसका परिमाप 40 cm है।\nII. इसका विकर्ण 10 sqrt(2) cm है।",
+      "optionsEn": [
+        "Either I alone or II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient"
+      ],
+      "optionsHi": [
+        "Either I alone or II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Statement II alone is sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "Square mein sirf ek measurement se side aur area nikal aata hai -> Either!",
+      "solutionSteps": [
+        "From I: side = 10 => Area = 100",
+        "From II: Area = d^2/2 = 200/2 = 100",
+        "Either I or II alone is sufficient"
+      ],
+      "passageLines": [
+        "Question: What is the area of a square?",
+        "I. Its perimeter is 40 cm.",
+        "II. Its diagonal is 10 sqrt(2) cm."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q057",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: Who is the tallest among A, B, and C?\nI. A is taller than B.\nII. B is taller than C.",
+      "questionHi": "प्रश्न: A, B और C में सबसे लंबा कौन है?\nI. A, B से लंबा है।\nII. B, C से लंबा है।",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain banao: I (A > B) + II (B > C) => A > B > C -> A tallest!",
+      "solutionSteps": [
+        "I gives A > B (C unknown)",
+        "II gives B > C (A unknown)",
+        "Together: A > B > C, A is tallest"
+      ],
+      "passageLines": [
+        "Question: Who is the tallest among A, B, and C?",
+        "I. A is taller than B.",
+        "II. B is taller than C."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q058",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the cost price of the article?\nI. Selling price is Rs 600.\nII. Profit earned is 20%.",
+      "questionHi": "प्रश्न: वस्तु का क्रय मूल्य क्या है?\nI. विक्रय मूल्य 600 रुपये है।\nII. अर्जित लाभ 20% है।",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "CP = SP x 100 / (100 + P%) -> SP (I) aur P% (II) dono chahiye!",
+      "solutionSteps": [
+        "I gives SP = 600 only",
+        "II gives profit% = 20% only",
+        "Together: CP = 600 x 100/120 = Rs 500"
+      ],
+      "passageLines": [
+        "Question: What is the cost price of the article?",
+        "I. Selling price is Rs 600.",
+        "II. Profit earned is 20%."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q059",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: In which direction is P facing?\nI. P faces opposite to Q.\nII. Q faces North.",
+      "questionHi": "प्रश्न: P का मुख किस दिशा में है?\nI. P का मुख Q के विपरीत है।\nII. Q का मुख उत्तर की ओर है।",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "Q North (II), P opposite (I) => P South! Dono zaroori.",
+      "solutionSteps": [
+        "I gives relative opposite direction only",
+        "II gives Q = North",
+        "Together: P faces South"
+      ],
+      "passageLines": [
+        "Question: In which direction is P facing?",
+        "I. P faces opposite to Q.",
+        "II. Q faces North."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q060",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the value of a + b?\nI. a - b = 4\nII. 2a - 2b = 8",
+      "questionHi": "प्रश्न: a + b का मान क्या है?\nI. a - b = 4\nII. 2a - 2b = 8",
+      "optionsEn": [
+        "Even both I and II together are not sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Statement I alone is sufficient"
+      ],
+      "optionsHi": [
+        "Even both I and II together are not sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Statement I alone is sufficient"
+      ],
+      "correctIndex": 0,
+      "trick": "II toh I ka hi double hai (same equation)! a+b kabhi nahi milega!",
+      "solutionSteps": [
+        "II simplifies to a - b = 4 (identical to I)",
+        "Only 1 unique equation for 2 unknowns",
+        "Even both are not sufficient"
+      ],
+      "passageLines": [
+        "Question: What is the value of a + b?",
+        "I. a - b = 4",
+        "II. 2a - 2b = 8"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q061",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the radius of circle C?\nI. Its circumference is 44 cm.\nII. Its area is 154 cm^2.",
+      "questionHi": "प्रश्न: वृत्त C की त्रिज्या क्या है?\nI. इसकी परिधि 44 cm है।\nII. इसका क्षेत्रफल 154 cm^2 है।",
+      "optionsEn": [
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Either I alone or II alone is sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "optionsHi": [
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Either I alone or II alone is sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "correctIndex": 2,
+      "trick": "Circumference ya Area — kisi ek se bhi r = 7 cm nikal aata hai!",
+      "solutionSteps": [
+        "From I: 2 pi r = 44 => r = 7 cm",
+        "From II: pi r^2 = 154 => r = 7 cm",
+        "Either alone is sufficient"
+      ],
+      "passageLines": [
+        "Question: What is the radius of circle C?",
+        "I. Its circumference is 44 cm.",
+        "II. Its area is 154 cm^2."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q062",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: On which day of the week is Rahul's birthday?\nI. It falls between Wednesday and Saturday.\nII. It falls on an even-numbered date of the month.",
+      "questionHi": "प्रश्न: राहुल का जन्मदिन सप्ताह के किस दिन है?\nI. यह बुधवार और शनिवार के बीच पड़ता है।\nII. यह महीने की सम (even) तारीख को पड़ता है।",
+      "optionsEn": [
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient",
+        "Both I and II together are required"
+      ],
+      "optionsHi": [
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Even both I and II together are not sufficient",
+        "Both I and II together are required"
+      ],
+      "correctIndex": 2,
+      "trick": "Thu ya Fri mein se kaun sa even date par hai, yeh bina calendar ke kaise pata chalega!",
+      "solutionSteps": [
+        "I gives Thu or Fri",
+        "II gives even date without linking date to weekday",
+        "Even both together are not sufficient"
+      ],
+      "passageLines": [
+        "Question: On which day of the week is Rahul's birthday?",
+        "I. It falls between Wednesday and Saturday.",
+        "II. It falls on an even-numbered date of the month."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q063",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the ratio X:Y?\nI. X is 25% more than Y.\nII. X - Y = 20.",
+      "questionHi": "प्रश्न: अनुपात X:Y क्या है?\nI. X, Y से 25% अधिक है।\nII. X - Y = 20।",
+      "optionsEn": [
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "optionsHi": [
+        "Statement II alone is sufficient",
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "correctIndex": 3,
+      "trick": "Ratio nikalne ke liye % kaafi hota hai! X = 1.25Y => X:Y = 5:4!",
+      "solutionSteps": [
+        "From I: X = (5/4)Y => X:Y = 5:4",
+        "II gives difference only, not ratio",
+        "Statement I alone is sufficient"
+      ],
+      "passageLines": [
+        "Question: What is the ratio X:Y?",
+        "I. X is 25% more than Y.",
+        "II. X - Y = 20."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q064",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: How is M related to N?\nI. M is the brother of N's mother.\nII. N has two sisters.",
+      "questionHi": "प्रश्न: M, N से किस प्रकार संबंधित है?\nI. M, N की माता का भाई है।\nII. N की दो बहनें हैं।",
+      "optionsEn": [
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient"
+      ],
+      "optionsHi": [
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Both I and II together are required",
+        "Even both I and II together are not sufficient"
+      ],
+      "correctIndex": 1,
+      "trick": "Maa ka bhai = Maternal Uncle (Mama)! Sirf I kaafi hai!",
+      "solutionSteps": [
+        "I directly defines M as maternal uncle of N",
+        "II is unrelated extra info",
+        "Statement I alone is sufficient"
+      ],
+      "passageLines": [
+        "Question: How is M related to N?",
+        "I. M is the brother of N's mother.",
+        "II. N has two sisters."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q065",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the average of five consecutive odd numbers?\nI. The largest number is 19.\nII. The smallest number is 11.",
+      "questionHi": "प्रश्न: पाँच क्रमागत विषम संख्याओं का औसत क्या है?\nI. सबसे बड़ी संख्या 19 है।\nII. सबसे छोटी संख्या 11 है।",
+      "optionsEn": [
+        "Both I and II together are required",
+        "Either I alone or II alone is sufficient",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "optionsHi": [
+        "Both I and II together are required",
+        "Either I alone or II alone is sufficient",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient"
+      ],
+      "correctIndex": 1,
+      "trick": "Consecutive odd numbers ka gap fixed (+2) hota hai -> sabse bada ya chhota, kisi ek se poori series mil jaati hai!",
+      "solutionSteps": [
+        "From I: 11,13,15,17,19 => avg = 15",
+        "From II: 11,13,15,17,19 => avg = 15",
+        "Either alone is sufficient"
+      ],
+      "passageLines": [
+        "Question: What is the average of five consecutive odd numbers?",
+        "I. The largest number is 19.",
+        "II. The smallest number is 11."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q066",
+      "ruleId": 0,
+      "topic": "Data Sufficiency",
+      "questionEn": "Question: What is the code for 'train' in a certain code language?\nI. 'fast train runs' is coded as 'la pa ma'.\nII. 'train is late' is coded as 'pa ta ka'.",
+      "questionHi": "प्रश्न: एक निश्चित कूट भाषा में 'train' का कोड क्या है?\nI. 'fast train runs' को 'la pa ma' लिखा जाता है।\nII. 'train is late' को 'pa ta ka' लिखा जाता है।",
+      "optionsEn": [
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required"
+      ],
+      "optionsHi": [
+        "Even both I and II together are not sufficient",
+        "Statement I alone is sufficient",
+        "Statement II alone is sufficient",
+        "Both I and II together are required"
+      ],
+      "correctIndex": 3,
+      "trick": "Common word = 'train', Common code = 'pa'! Dono statements compare karke milta hai.",
+      "solutionSteps": [
+        "I and II share only 'train' on word side and 'pa' on code side",
+        "Together: 'train' = 'pa'",
+        "Both required"
+      ],
+      "passageLines": [
+        "Question: What is the code for 'train' in a certain code language?",
+        "I. 'fast train runs' is coded as 'la pa ma'.",
+        "II. 'train is late' is coded as 'pa ta ka'."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q067",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Five friends A, B, C, D, E sit in a row facing North.\nB is at the extreme left end and E is at the extreme right end.\nA is in the exact middle, C sits between A and E, and D sits immediately right of B. Who sits at the 2nd position from the left?",
+      "questionHi": "पांच मित्र A, B, C, D, E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nB एकदम बाएं छोर पर और E एकदम दाएं छोर पर है।\nA ठीक मध्य में है, C, A और E के बीच बैठा है, तथा D, B के ठीक दाएं बैठा है। बाएं से दूसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "E",
+        "C",
+        "A"
+      ],
+      "optionsHi": [
+        "D",
+        "E",
+        "C",
+        "A"
+      ],
+      "correctIndex": 0,
+      "trick": "Order fix karo: B - D - A - C - E!",
+      "solutionSteps": [
+        "Ends: B(1), E(5)",
+        "Middle: A(3), C between A&E => C(4)",
+        "D(2) is 2nd from left"
+      ],
+      "passageLines": [
+        "Five friends A, B, C, D, E sit in a row facing North.",
+        "B is at the extreme left end and E is at the extreme right end.",
+        "A is in the exact middle, C sits between A and E, and D sits immediately right of B. Who sits at the 2nd position from the left?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q068",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Five friends A, B, C, D, E sit in a row facing North.\nB is at the extreme left end and E is at the extreme right end.\nA is in the exact middle, C sits between A and E, and D sits immediately right of B. Who sits immediately to the left of E?",
+      "questionHi": "पांच मित्र A, B, C, D, E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nB एकदम बाएं छोर पर और E एकदम दाएं छोर पर है।\nA ठीक मध्य में है, C, A और E के बीच बैठा है, तथा D, B के ठीक दाएं बैठा है। E के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "optionsHi": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "correctIndex": 3,
+      "trick": "Order B - D - A - C - E mein E ke left C!",
+      "solutionSteps": [
+        "Ends: B(1), E(5), middle A(3)",
+        "C sits between A and E => C(4)",
+        "C is immediately left of E"
+      ],
+      "passageLines": [
+        "Five friends A, B, C, D, E sit in a row facing North.",
+        "B is at the extreme left end and E is at the extreme right end.",
+        "A is in the exact middle, C sits between A and E, and D sits immediately right of B. Who sits immediately to the left of E?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q069",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Five friends A, B, C, D, E sit in a row facing North.\nB is at the extreme left end and E is at the extreme right end.\nA is in the exact middle, C sits between A and E, and D sits immediately right of B. How many friends sit between D and E?",
+      "questionHi": "पांच मित्र A, B, C, D, E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nB एकदम बाएं छोर पर और E एकदम दाएं छोर पर है।\nA ठीक मध्य में है, C, A और E के बीच बैठा है, तथा D, B के ठीक दाएं बैठा है। D और E के बीच कितने मित्र बैठे हैं?",
+      "optionsEn": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "optionsHi": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctIndex": 1,
+      "trick": "B - D - [A - C] - E => 2 friends!",
+      "solutionSteps": [
+        "Full order: B, D, A, C, E",
+        "Between D(2) and E(5) are A(3) and C(4)",
+        "Count = 2"
+      ],
+      "passageLines": [
+        "Five friends A, B, C, D, E sit in a row facing North.",
+        "B is at the extreme left end and E is at the extreme right end.",
+        "A is in the exact middle, C sits between A and E, and D sits immediately right of B. How many friends sit between D and E?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q070",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Five friends A, B, C, D, E sit in a row facing North.\nB is at the extreme left end and E is at the extreme right end.\nA is in the exact middle, C sits between A and E, and D sits immediately right of B. Who sits immediately to the left of A?",
+      "questionHi": "पांच मित्र A, B, C, D, E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nB एकदम बाएं छोर पर और E एकदम दाएं छोर पर है।\nA ठीक मध्य में है, C, A और E के बीच बैठा है, तथा D, B के ठीक दाएं बैठा है। A के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "E",
+        "B",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "E",
+        "B",
+        "D"
+      ],
+      "correctIndex": 3,
+      "trick": "Order B - D - A - C - E mein A ke left D!",
+      "solutionSteps": [
+        "Full order: B, D, A, C, E",
+        "Position 3 is A",
+        "Position 2 (immediate left) is D"
+      ],
+      "passageLines": [
+        "Five friends A, B, C, D, E sit in a row facing North.",
+        "B is at the extreme left end and E is at the extreme right end.",
+        "A is in the exact middle, C sits between A and E, and D sits immediately right of B. Who sits immediately to the left of A?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q071",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six people P, Q, R, S, T, U sit in a row facing North.\nOrder from left to right is: R is extreme left, S is extreme right.\nP sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. Who sits at the 3rd position from the left?",
+      "questionHi": "छह व्यक्ति P, Q, R, S, T, U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nR एकदम बाएं छोर पर है, S एकदम दाएं छोर पर है।\nP, R के ठीक दाएं, U, S के ठीक बाएं तथा T, Q के ठीक बाएं बैठा है। बाएं से तीसरे स्थान पर कौन बैठा है?",
+      "optionsEn": [
+        "T",
+        "P",
+        "U",
+        "Q"
+      ],
+      "optionsHi": [
+        "T",
+        "P",
+        "U",
+        "Q"
+      ],
+      "correctIndex": 0,
+      "trick": "Final order: R - P - T - Q - U - S!",
+      "solutionSteps": [
+        "Fixed: R(1), P(2), U(5), S(6)",
+        "Remaining pair (T,Q) fills 3,4 with T left of Q",
+        "T is 3rd"
+      ],
+      "passageLines": [
+        "Six people P, Q, R, S, T, U sit in a row facing North.",
+        "Order from left to right is: R is extreme left, S is extreme right.",
+        "P sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. Who sits at the 3rd position from the left?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q072",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six people P, Q, R, S, T, U sit in a row facing North.\nOrder from left to right is: R is extreme left, S is extreme right.\nP sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. Who sits immediately to the right of Q?",
+      "questionHi": "छह व्यक्ति P, Q, R, S, T, U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nR एकदम बाएं छोर पर है, S एकदम दाएं छोर पर है।\nP, R के ठीक दाएं, U, S के ठीक बाएं तथा T, Q के ठीक बाएं बैठा है। Q के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "P",
+        "T",
+        "U",
+        "S"
+      ],
+      "optionsHi": [
+        "P",
+        "T",
+        "U",
+        "S"
+      ],
+      "correctIndex": 2,
+      "trick": "Order R-P-T-Q-U-S mein Q ke right U!",
+      "solutionSteps": [
+        "Order: R(1), P(2), T(3), Q(4), U(5), S(6)",
+        "Right of Q(4) is U(5)"
+      ],
+      "passageLines": [
+        "Six people P, Q, R, S, T, U sit in a row facing North.",
+        "Order from left to right is: R is extreme left, S is extreme right.",
+        "P sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. Who sits immediately to the right of Q?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q073",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six people P, Q, R, S, T, U sit in a row facing North.\nOrder from left to right is: R is extreme left, S is extreme right.\nP sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. Who are the immediate neighbours of T?",
+      "questionHi": "छह व्यक्ति P, Q, R, S, T, U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nR एकदम बाएं छोर पर है, S एकदम दाएं छोर पर है।\nP, R के ठीक दाएं, U, S के ठीक बाएं तथा T, Q के ठीक बाएं बैठा है। T के ठीक पड़ोसी कौन हैं?",
+      "optionsEn": [
+        "R and P",
+        "P and Q",
+        "P and U",
+        "Q and U"
+      ],
+      "optionsHi": [
+        "R and P",
+        "P and Q",
+        "P and U",
+        "Q and U"
+      ],
+      "correctIndex": 1,
+      "trick": "R - [P - T - Q] - U - S!",
+      "solutionSteps": [
+        "Order: R, P, T, Q, U, S",
+        "Neighbours of T(3) are P(2) and Q(4)"
+      ],
+      "passageLines": [
+        "Six people P, Q, R, S, T, U sit in a row facing North.",
+        "Order from left to right is: R is extreme left, S is extreme right.",
+        "P sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. Who are the immediate neighbours of T?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q074",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six people P, Q, R, S, T, U sit in a row facing North.\nOrder from left to right is: R is extreme left, S is extreme right.\nP sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. How many people sit between P and S?",
+      "questionHi": "छह व्यक्ति P, Q, R, S, T, U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं।\nR एकदम बाएं छोर पर है, S एकदम दाएं छोर पर है।\nP, R के ठीक दाएं, U, S के ठीक बाएं तथा T, Q के ठीक बाएं बैठा है। P और S के बीच कितने व्यक्ति बैठे हैं?",
+      "optionsEn": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "optionsHi": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctIndex": 2,
+      "trick": "P(2) aur S(6) ke beech: 6 - 2 - 1 = 3!",
+      "solutionSteps": [
+        "Positions: P=2, S=6",
+        "People between = T, Q, U",
+        "Count = 3"
+      ],
+      "passageLines": [
+        "Six people P, Q, R, S, T, U sit in a row facing North.",
+        "Order from left to right is: R is extreme left, S is extreme right.",
+        "P sits immediately right of R, U sits immediately left of S, and T sits immediately left of Q. How many people sit between P and S?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q075",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six friends J, K, L, M, N, O sit around a circular table facing the centre.\nIn clockwise order they are arranged as J, K, L, M, N, O. Who sits directly opposite to J?",
+      "questionHi": "छह मित्र J, K, L, M, N, O एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं।\nदक्षिणावर्त (clockwise) क्रम में वे J, K, L, M, N, O बैठे हैं। J के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "K",
+        "N",
+        "L",
+        "M"
+      ],
+      "optionsHi": [
+        "K",
+        "N",
+        "L",
+        "M"
+      ],
+      "correctIndex": 3,
+      "trick": "6 logon ke circle mein opposite = +3 steps: J+3 = M!",
+      "solutionSteps": [
+        "Positions 1..6: J=1, K=2, L=3, M=4, N=5, O=6",
+        "Opposite of 1 is 1+3=4",
+        "M"
+      ],
+      "passageLines": [
+        "Six friends J, K, L, M, N, O sit around a circular table facing the centre.",
+        "In clockwise order they are arranged as J, K, L, M, N, O. Who sits directly opposite to J?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q076",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six friends J, K, L, M, N, O sit around a circular table facing the centre.\nIn clockwise order they are arranged as J, K, L, M, N, O. Who sits immediately to the left of K (facing centre)?",
+      "questionHi": "छह मित्र J, K, L, M, N, O एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं।\nदक्षिणावर्त (clockwise) क्रम में वे J, K, L, M, N, O बैठे हैं। K के ठीक बाएं कौन बैठा है (केंद्र की ओर मुख)?",
+      "optionsEn": [
+        "O",
+        "J",
+        "M",
+        "L"
+      ],
+      "optionsHi": [
+        "O",
+        "J",
+        "M",
+        "L"
+      ],
+      "correctIndex": 3,
+      "trick": "Centre face mein CLOCKWISE = LEFT hota hai!",
+      "solutionSteps": [
+        "Facing centre, left = clockwise next",
+        "Clockwise after K is L",
+        "L sits immediate left of K"
+      ],
+      "passageLines": [
+        "Six friends J, K, L, M, N, O sit around a circular table facing the centre.",
+        "In clockwise order they are arranged as J, K, L, M, N, O. Who sits immediately to the left of K (facing centre)?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q077",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six friends J, K, L, M, N, O sit around a circular table facing the centre.\nIn clockwise order they are arranged as J, K, L, M, N, O. Who sits immediately to the right of J (facing centre)?",
+      "questionHi": "छह मित्र J, K, L, M, N, O एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं।\nदक्षिणावर्त (clockwise) क्रम में वे J, K, L, M, N, O बैठे हैं। J के ठीक दाएं कौन बैठा है (केंद्र की ओर मुख)?",
+      "optionsEn": [
+        "K",
+        "L",
+        "O",
+        "N"
+      ],
+      "optionsHi": [
+        "K",
+        "L",
+        "O",
+        "N"
+      ],
+      "correctIndex": 2,
+      "trick": "Centre face mein ANTI-CLOCKWISE = RIGHT hota hai!",
+      "solutionSteps": [
+        "Facing centre, right = anti-clockwise next",
+        "Anti-clockwise from J is O",
+        "O"
+      ],
+      "passageLines": [
+        "Six friends J, K, L, M, N, O sit around a circular table facing the centre.",
+        "In clockwise order they are arranged as J, K, L, M, N, O. Who sits immediately to the right of J (facing centre)?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q078",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Six friends J, K, L, M, N, O sit around a circular table facing the centre.\nIn clockwise order they are arranged as J, K, L, M, N, O. Who sits directly opposite to L?",
+      "questionHi": "छह मित्र J, K, L, M, N, O एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं।\nदक्षिणावर्त (clockwise) क्रम में वे J, K, L, M, N, O बैठे हैं। L के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "N",
+        "M",
+        "J",
+        "O"
+      ],
+      "optionsHi": [
+        "N",
+        "M",
+        "J",
+        "O"
+      ],
+      "correctIndex": 3,
+      "trick": "6 circle mein +3: L(3) -> 3+3 = 6 (O)!",
+      "solutionSteps": [
+        "Positions: L=3, O=6",
+        "Difference is 3 (opposite)",
+        "O"
+      ],
+      "passageLines": [
+        "Six friends J, K, L, M, N, O sit around a circular table facing the centre.",
+        "In clockwise order they are arranged as J, K, L, M, N, O. Who sits directly opposite to L?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q079",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Four friends P, Q, R, S sit at the four corners of a square table facing the centre.\nP is diagonally opposite to R, and Q sits to the immediate right of P.\nWho sits to the immediate left of P?",
+      "questionHi": "चार मित्र P, Q, R, S एक वर्गाकार मेज के चारों कोनों पर केंद्र की ओर मुख करके बैठे हैं।\nP, R के तिरछे सामने है और Q, P के ठीक दाएं बैठा है।\nP के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "Q",
+        "R",
+        "Cannot be determined",
+        "S"
+      ],
+      "optionsHi": [
+        "Q",
+        "R",
+        "Cannot be determined",
+        "S"
+      ],
+      "correctIndex": 3,
+      "trick": "Q right, R opposite -> bacha hua S left par hi hoga!",
+      "solutionSteps": [
+        "Fix P at bottom",
+        "Opposite is R (top), right is Q (east)",
+        "Remaining corner (west, left of P) is S"
+      ],
+      "passageLines": [
+        "Four friends P, Q, R, S sit at the four corners of a square table facing the centre.",
+        "P is diagonally opposite to R, and Q sits to the immediate right of P.",
+        "Who sits to the immediate left of P?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q080",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "In a class of 40 students, Neha ranks 11th from the top.\nWhat is her rank from the bottom?",
+      "questionHi": "40 छात्रों की कक्षा में नेहा का स्थान ऊपर से 11वां है।\nनीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "29th",
+        "31st",
+        "28th",
+        "30th"
+      ],
+      "optionsHi": [
+        "29th",
+        "31st",
+        "28th",
+        "30th"
+      ],
+      "correctIndex": 3,
+      "trick": "Bottom = Total - Top + 1 = 40 - 11 + 1 = 30!",
+      "solutionSteps": [
+        "Formula: Bottom = Total - Top + 1",
+        "40 - 11 + 1",
+        "30th from bottom"
+      ],
+      "passageLines": [
+        "In a class of 40 students, Neha ranks 11th from the top.",
+        "What is her rank from the bottom?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q081",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "In a row of boys, Manoj is 15th from the left and 18th from the right.\nHow many boys are in the row?",
+      "questionHi": "लड़कों की एक पंक्ति में मनोज बाएं से 15वें और दाएं से 18वें स्थान पर है।\nपंक्ति में कुल कितने लड़के हैं?",
+      "optionsEn": [
+        "32",
+        "34",
+        "33",
+        "31"
+      ],
+      "optionsHi": [
+        "32",
+        "34",
+        "33",
+        "31"
+      ],
+      "correctIndex": 0,
+      "trick": "Total = Left + Right - 1 = 15 + 18 - 1 = 32!",
+      "solutionSteps": [
+        "Manoj is counted twice",
+        "Total = 15 + 18 - 1",
+        "32 boys"
+      ],
+      "passageLines": [
+        "In a row of boys, Manoj is 15th from the left and 18th from the right.",
+        "How many boys are in the row?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q082",
+      "ruleId": 0,
+      "topic": "Seating",
+      "questionEn": "Seven trains T1 to T7 stand in a row.\nT4 is exactly in the middle. T1 is immediately left of T4 and T7 is immediately right of T4.\nWhich position from the left is T7?",
+      "questionHi": "सात ट्रेनें T1 से T7 एक पंक्ति में खड़ी हैं।\nT4 ठीक मध्य में है। T1, T4 के ठीक बाएं और T7, T4 के ठीक दाएं है।\nबाएं से T7 का स्थान कौन-सा है?",
+      "optionsEn": [
+        "3rd",
+        "6th",
+        "4th",
+        "5th"
+      ],
+      "optionsHi": [
+        "3rd",
+        "6th",
+        "4th",
+        "5th"
+      ],
+      "correctIndex": 3,
+      "trick": "7 mein middle = 4th! Right side = 4 + 1 = 5th!",
+      "solutionSteps": [
+        "Middle of 7 is 4th (T4)",
+        "Immediate right is 4 + 1 = 5th",
+        "T7 is 5th"
+      ],
+      "passageLines": [
+        "Seven trains T1 to T7 stand in a row.",
+        "T4 is exactly in the middle. T1 is immediately left of T4 and T7 is immediately right of T4.",
+        "Which position from the left is T7?"
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q083",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll cats are dogs.\nAll dogs are animals.\nConclusions:\nI. All cats are animals.\nII. Some animals are cats.",
+      "questionHi": "कथन:\nसभी बिल्लियाँ कुत्ते हैं।\nसभी कुत्ते जानवर हैं।\nनिष्कर्ष:\nI. सभी बिल्लियाँ जानवर हैं।\nII. कुछ जानवर बिल्लियाँ हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "A -> B -> C Venn: andar se bahar 'All' aur bahar se andar 'Some' dono TRUE!",
+      "solutionSteps": [
+        "Cats inside Dogs inside Animals",
+        "I (All cats are animals) TRUE",
+        "II (Some animals are cats) TRUE",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All cats are dogs.",
+        "All dogs are animals.",
+        "Conclusions:",
+        "I. All cats are animals.",
+        "II. Some animals are cats."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q084",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll trains are coaches.\nAll coaches are wheels.\nConclusions:\nI. All wheels are trains.\nII. Some trains are wheels.",
+      "questionHi": "कथन:\nसभी ट्रेनें कोच हैं।\nसभी कोच पहिए हैं।\nनिष्कर्ष:\nI. सभी पहिए ट्रेनें हैं।\nII. कुछ ट्रेनें पहिए हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Bahar se andar 'All' FALSE hota hai! Sirf II sahi!",
+      "solutionSteps": [
+        "Trains inside Coaches inside Wheels",
+        "I reverses All (false)",
+        "II is true (since all trains are wheels)",
+        "Only II follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All trains are coaches.",
+        "All coaches are wheels.",
+        "Conclusions:",
+        "I. All wheels are trains.",
+        "II. Some trains are wheels."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q085",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nNo apple is a banana.\nAll bananas are fruits.\nConclusions:\nI. No apple is a fruit.\nII. Some fruits are bananas.",
+      "questionHi": "कथन:\nकोई सेब केला नहीं है।\nसभी केले फल हैं।\nनिष्कर्ष:\nI. कोई सेब फल नहीं है।\nII. कुछ फल केले हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "All B are F ka conversion = Some F are B (TRUE)! Apple fruit ho sakta hai (I false).",
+      "solutionSteps": [
+        "Apple can still overlap fruit outside banana (I false)",
+        "All bananas are fruits => Some fruits are bananas (II true)",
+        "Only II follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "No apple is a banana.",
+        "All bananas are fruits.",
+        "Conclusions:",
+        "I. No apple is a fruit.",
+        "II. Some fruits are bananas."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q086",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nSome pens are books.\nSome books are pencils.\nConclusions:\nI. Some pens are pencils.\nII. No pen is a pencil.",
+      "questionHi": "कथन:\nकुछ पेन किताबें हैं।\nकुछ किताबें पेंसिल हैं।\nनिष्कर्ष:\nI. कुछ पेन पेंसिल हैं।\nII. कोई पेन पेंसिल नहीं है।",
+      "optionsEn": [
+        "Either conclusion I or II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Only conclusion II follows"
+      ],
+      "optionsHi": [
+        "Either conclusion I or II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Only conclusion II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Classic Either-Or pair! Same subject/predicate + Some + No + dono individual false!",
+      "solutionSteps": [
+        "Pen and pencil have no definite link",
+        "Both I and II fail individually",
+        "Complementary (Some + No) => Either I or II follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "Some pens are books.",
+        "Some books are pencils.",
+        "Conclusions:",
+        "I. Some pens are pencils.",
+        "II. No pen is a pencil."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q087",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll metals are conductors.\nNo conductor is plastic.\nConclusions:\nI. No metal is plastic.\nII. Some conductors are metals.",
+      "questionHi": "कथन:\nसभी धातु चालक हैं।\nकोई चालक प्लास्टिक नहीं है।\nनिष्कर्ष:\nI. कोई धातु प्लास्टिक नहीं है।\nII. कुछ चालक धातु हैं।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "B ka C se koi relation nahi aur A pura B ke andar hai -> A ka bhi C se NO relation!",
+      "solutionSteps": [
+        "Metals sit entirely inside Conductors which exclude Plastic => I true",
+        "All M are C => Some C are M (II true)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All metals are conductors.",
+        "No conductor is plastic.",
+        "Conclusions:",
+        "I. No metal is plastic.",
+        "II. Some conductors are metals."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q088",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nSome roses are red.\nAll red are flowers.\nConclusions:\nI. Some roses are flowers.\nII. All flowers are red.",
+      "questionHi": "कथन:\nकुछ गुलाब लाल हैं।\nसभी लाल फूल हैं।\nनिष्कर्ष:\nI. कुछ गुलाब फूल हैं।\nII. सभी फूल लाल हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Rose-Red overlap pura Flower ke andar hai => Some roses are flowers!",
+      "solutionSteps": [
+        "Red portion of roses lies inside Flowers (I true)",
+        "II reverses All (false)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "Some roses are red.",
+        "All red are flowers.",
+        "Conclusions:",
+        "I. Some roses are flowers.",
+        "II. All flowers are red."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q089",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nNo bird is a fish.\nNo fish is a mammal.\nConclusions:\nI. No bird is a mammal.\nII. Some birds are mammals.",
+      "questionHi": "कथन:\nकोई पक्षी मछली नहीं है।\nकोई मछली स्तनधारी नहीं है।\nनिष्कर्ष:\nI. कोई पक्षी स्तनधारी नहीं है।\nII. कुछ पक्षी स्तनधारी हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Either conclusion I or II follows"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Either conclusion I or II follows"
+      ],
+      "correctIndex": 3,
+      "trick": "No + No = koi definite relation nahi! Subject/Predicate same + Some/No = Either-Or!",
+      "solutionSteps": [
+        "No definite link between Bird and Mammal",
+        "Neither I nor II definite alone",
+        "Complementary (No + Some) => Either I or II"
+      ],
+      "passageLines": [
+        "Statements:",
+        "No bird is a fish.",
+        "No fish is a mammal.",
+        "Conclusions:",
+        "I. No bird is a mammal.",
+        "II. Some birds are mammals."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q090",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll squares are rectangles.\nAll rectangles are polygons.\nConclusions:\nI. All squares are polygons.\nII. Some polygons are rectangles.",
+      "questionHi": "कथन:\nसभी वर्ग आयत हैं।\nसभी आयत बहुभुज हैं।\nनिष्कर्ष:\nI. सभी वर्ग बहुभुज हैं।\nII. कुछ बहुभुज आयत हैं।",
+      "optionsEn": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Nested circles: S inside R inside P -> S in P (All) & P-R overlap (Some)!",
+      "solutionSteps": [
+        "I follows by transitivity",
+        "II follows by conversion of 'All R are P'",
+        "Both I and II follow"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All squares are rectangles.",
+        "All rectangles are polygons.",
+        "Conclusions:",
+        "I. All squares are polygons.",
+        "II. Some polygons are rectangles."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q091",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nSome engineers are doctors.\nAll doctors are graduates.\nConclusions:\nI. Some engineers are graduates.\nII. Some graduates are doctors.",
+      "questionHi": "कथन:\nकुछ इंजीनियर डॉक्टर हैं।\nसभी डॉक्टर स्नातक हैं।\nनिष्कर्ष:\nI. कुछ इंजीनियर स्नातक हैं।\nII. कुछ स्नातक डॉक्टर हैं।",
+      "optionsEn": [
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Common doctor area pura graduate mein hai -> dono conclusion pakke!",
+      "solutionSteps": [
+        "Engineers who are doctors are graduates (I true)",
+        "All D are G => Some G are D (II true)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statements:",
+        "Some engineers are doctors.",
+        "All doctors are graduates.",
+        "Conclusions:",
+        "I. Some engineers are graduates.",
+        "II. Some graduates are doctors."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q092",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll laptops are gadgets.\nNo gadget is a toy.\nConclusions:\nI. No laptop is a toy.\nII. Some toys are laptops.",
+      "questionHi": "कथन:\nसभी लैपटॉप गैजेट हैं।\nकोई गैजेट खिलौना नहीं है।\nनिष्कर्ष:\nI. कोई लैपटॉप खिलौना नहीं है।\nII. कुछ खिलौने लैपटॉप हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "Gadget-Toy mein 0 overlap hai, laptop poora gadget hai => Laptop-Toy bhi 0!",
+      "solutionSteps": [
+        "Laptops inside Gadgets disjoint from Toys => I true",
+        "II contradicts I (false)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All laptops are gadgets.",
+        "No gadget is a toy.",
+        "Conclusions:",
+        "I. No laptop is a toy.",
+        "II. Some toys are laptops."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q093",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nSome cups are plates.\nNo plate is a spoon.\nConclusions:\nI. Some cups are not spoons.\nII. All cups are spoons.",
+      "questionHi": "कथन:\nकुछ कप प्लेट हैं।\nकोई प्लेट चम्मच नहीं है।\nनिष्कर्ष:\nI. कुछ कप चम्मच नहीं हैं।\nII. सभी कप चम्मच हैं।",
+      "optionsEn": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Cups ka jo hissa plate hai, woh kabhi spoon nahi ho sakta!",
+      "solutionSteps": [
+        "Cups overlapping Plates cannot be Spoons (I true)",
+        "II contradicts I (false)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "Some cups are plates.",
+        "No plate is a spoon.",
+        "Conclusions:",
+        "I. Some cups are not spoons.",
+        "II. All cups are spoons."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q094",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll buses are vehicles.\nSome vehicles are electric.\nConclusions:\nI. Some buses are electric.\nII. All electric are buses.",
+      "questionHi": "कथन:\nसभी बसें वाहन हैं।\nकुछ वाहन इलेक्ट्रिक हैं।\nनिष्कर्ष:\nI. कुछ बसें इलेक्ट्रिक हैं।\nII. सभी इलेक्ट्रिक बसें हैं।",
+      "optionsEn": [
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Middle term 'vehicles' undistributed hai — bus aur electric ka pakka overlap nahi!",
+      "solutionSteps": [
+        "Electric vehicles could be outside Buses circle",
+        "Neither I nor II necessarily follows",
+        "Neither"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All buses are vehicles.",
+        "Some vehicles are electric.",
+        "Conclusions:",
+        "I. Some buses are electric.",
+        "II. All electric are buses."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q095",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nSome tables are chairs.\nSome chairs are desks.\nConclusions:\nI. Some chairs are tables.\nII. All desks are chairs.",
+      "questionHi": "कथन:\nकुछ मेज कुर्सियाँ हैं।\nकुछ कुर्सियाँ डेस्क हैं।\nनिष्कर्ष:\nI. कुछ कुर्सियाँ मेज हैं।\nII. सभी डेस्क कुर्सियाँ हैं।",
+      "optionsEn": [
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Only conclusion II follows"
+      ],
+      "optionsHi": [
+        "Neither I nor II follows",
+        "Both conclusions I and II follow",
+        "Only conclusion I follows",
+        "Only conclusion II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "'Some A are B' = 'Some B are A' hamesha TRUE hota hai!",
+      "solutionSteps": [
+        "Direct conversion of first statement gives I (true)",
+        "II claims All from Some (false)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "Some tables are chairs.",
+        "Some chairs are desks.",
+        "Conclusions:",
+        "I. Some chairs are tables.",
+        "II. All desks are chairs."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q096",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nNo river is a mountain.\nSome mountains are plateaus.\nConclusions:\nI. Some plateaus are not rivers.\nII. All plateaus are rivers.",
+      "questionHi": "कथन:\nकोई नदी पहाड़ नहीं है।\nकुछ पहाड़ पठार हैं।\nनिष्कर्ष:\nI. कुछ पठार नदियाँ नहीं हैं।\nII. सभी पठार नदियाँ हैं।",
+      "optionsEn": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "optionsHi": [
+        "Both conclusions I and II follow",
+        "Only conclusion II follows",
+        "Neither I nor II follows",
+        "Only conclusion I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Plateaus ka jo hissa Mountain hai woh kabhi River nahi hoga -> I TRUE!",
+      "solutionSteps": [
+        "Overlap of Plateaus and Mountains is disjoint from Rivers => Some plateaus are not rivers (I true)",
+        "II false"
+      ],
+      "passageLines": [
+        "Statements:",
+        "No river is a mountain.",
+        "Some mountains are plateaus.",
+        "Conclusions:",
+        "I. Some plateaus are not rivers.",
+        "II. All plateaus are rivers."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q097",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll keys are locks.\nAll locks are doors.\nConclusions:\nI. Some doors are keys.\nII. No door is a key.",
+      "questionHi": "कथन:\nसभी चाबियाँ ताले हैं।\nसभी ताले दरवाजे हैं।\nनिष्कर्ष:\nI. कुछ दरवाजे चाबियाँ हैं।\nII. कोई दरवाजा चाबी नहीं है।",
+      "optionsEn": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "optionsHi": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Neither I nor II follows",
+        "Both conclusions I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "Positive statements se negative conclusion (No) nahi aata!",
+      "solutionSteps": [
+        "Keys inside Locks inside Doors => Some doors are keys (I true)",
+        "II contradicts I (false)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All keys are locks.",
+        "All locks are doors.",
+        "Conclusions:",
+        "I. Some doors are keys.",
+        "II. No door is a key."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q098",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nOnly a few signals are green.\nAll green are clear.\nConclusions:\nI. Some signals are clear.\nII. Some signals are not green.",
+      "questionHi": "कथन:\nकेवल कुछ सिग्नल हरे हैं।\nसभी हरे स्पष्ट हैं।\nनिष्कर्ष:\nI. कुछ सिग्नल स्पष्ट हैं।\nII. कुछ सिग्नल हरे नहीं हैं।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "'Only a few' ka matlab = Some + Some NOT! Dono true!",
+      "solutionSteps": [
+        "Green portion of signals lies in Clear (I true)",
+        "'Only a few' explicitly means some are not green (II true)",
+        "Both follow"
+      ],
+      "passageLines": [
+        "Statements:",
+        "Only a few signals are green.",
+        "All green are clear.",
+        "Conclusions:",
+        "I. Some signals are clear.",
+        "II. Some signals are not green."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q099",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nAll books are papers.\nNo paper is plastic.\nConclusions:\nI. No book is plastic.\nII. Some books are plastic.",
+      "questionHi": "कथन:\nसभी किताबें कागज हैं।\nकोई कागज प्लास्टिक नहीं है।\nनिष्कर्ष:\nI. कोई किताब प्लास्टिक नहीं है।\nII. कुछ किताबें प्लास्टिक हैं।",
+      "optionsEn": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Book inside Paper, Paper disjoint from Plastic => Book-Plastic ZERO!",
+      "solutionSteps": [
+        "I follows directly",
+        "II contradicts I (false)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "All books are papers.",
+        "No paper is plastic.",
+        "Conclusions:",
+        "I. No book is plastic.",
+        "II. Some books are plastic."
+      ]
+    },
+    {
+      "id": "mains_rail_reas_logic_100_q100",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements:\nSome stars are planets.\nNo planet is a comet.\nConclusions:\nI. Some stars are not comets.\nII. All comets are stars.",
+      "questionHi": "कथन:\nकुछ तारे ग्रह हैं।\nकोई ग्रह धूमकेतु नहीं है।\nनिष्कर्ष:\nI. कुछ तारे धूमकेतु नहीं हैं।\nII. सभी धूमकेतु तारे हैं।",
+      "optionsEn": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "optionsHi": [
+        "Only conclusion II follows",
+        "Only conclusion I follows",
+        "Both conclusions I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Star ka planet wala hissa comet nahi ho sakta => I pakka TRUE!",
+      "solutionSteps": [
+        "Stars overlapping Planets cannot be Comets (I true)",
+        "II is unsupported (false)",
+        "Only I follows"
+      ],
+      "passageLines": [
+        "Statements:",
+        "Some stars are planets.",
+        "No planet is a comet.",
+        "Conclusions:",
+        "I. Some stars are not comets.",
+        "II. All comets are stars."
+      ]
+    }
+  ]
+}
