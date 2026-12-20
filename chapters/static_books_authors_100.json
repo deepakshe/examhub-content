@@ -1,0 +1,2115 @@
+{
+  "id": "static_books_authors_100",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "Books, Authors, Awards & Honours (100 PYQs)",
+  "subtitle": "Ancient, Medieval & Modern Books, Nobel & Bharat Ratna",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "static_books_authors_100_q001",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the ancient treatise on statecraft and economics, 'Arthashastra'?",
+      "questionHi": "राजनीति और अर्थशास्त्र पर प्राचीन ग्रंथ 'अर्थशास्त्र' किसने लिखा था?",
+      "optionsEn": [
+        "Megasthenes",
+        "Kautilya (Chanakya)",
+        "Kalidasa",
+        "Banabhatta"
+      ],
+      "optionsHi": [
+        "Megasthenes",
+        "Kautilya (Chanakya)",
+        "Kalidasa",
+        "Banabhatta"
+      ],
+      "correctIndex": 1,
+      "trick": "Maurya samrajya ka dimag—Chanakya / Kautilya / Vishnugupta ka Arthashastra."
+    },
+    {
+      "id": "static_books_authors_100_q002",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Indica', giving a detailed account of Mauryan India?",
+      "questionHi": "मौर्यकालीन भारत का विस्तृत विवरण देने वाली पुस्तक 'इंडिका' किसने लिखी थी?",
+      "optionsEn": [
+        "Al-Biruni",
+        "Fa-Hien",
+        "Megasthenes",
+        "Hiuen Tsang"
+      ],
+      "optionsHi": [
+        "Al-Biruni",
+        "Fa-Hien",
+        "Megasthenes",
+        "Hiuen Tsang"
+      ],
+      "correctIndex": 2,
+      "trick": "Seleucus ka rajdoot jo Chandragupta ke darbar me aaya—Megasthenes (Indica)."
+    },
+    {
+      "id": "static_books_authors_100_q003",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who authored the famous Sanskrit grammar treatise 'Ashtadhyayi'?",
+      "questionHi": "प्रसिद्ध संस्कृत व्याकरण ग्रंथ 'अष्टाध्यायी' के लेखक कौन हैं?",
+      "optionsEn": [
+        "Bhartrihari",
+        "Panini",
+        "Katyayana",
+        "Patanjali"
+      ],
+      "optionsHi": [
+        "Bhartrihari",
+        "Panini",
+        "Katyayana",
+        "Patanjali"
+      ],
+      "correctIndex": 1,
+      "trick": "8 adhyay wala Sanskrit grammar—Panini; uspar Mahabhashya likha Patanjali ne."
+    },
+    {
+      "id": "static_books_authors_100_q004",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Mahabhashya', the famous commentary on Panini's Ashtadhyayi?",
+      "questionHi": "पाणिनि की अष्टाध्यायी पर प्रसिद्ध भाष्य 'महाभाष्य' किसने लिखा था?",
+      "optionsEn": [
+        "Patanjali",
+        "Panini",
+        "Varahamihira",
+        "Kalidasa"
+      ],
+      "optionsHi": [
+        "Patanjali",
+        "Panini",
+        "Varahamihira",
+        "Kalidasa"
+      ],
+      "correctIndex": 0,
+      "trick": "Yoga Sutra + Mahabhashya dono ke rachyita—Maharshi Patanjali."
+    },
+    {
+      "id": "static_books_authors_100_q005",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the famous Sanskrit plays 'Abhijnanashakuntalam' and 'Meghadutam'?",
+      "questionHi": "प्रसिद्ध संस्कृत नाटक 'अभिज्ञानशाकुंतलम' और 'मेघदूतम' किसने लिखे?",
+      "optionsEn": [
+        "Shudraka",
+        "Bhasa",
+        "Vishakhadatta",
+        "Kalidasa"
+      ],
+      "optionsHi": [
+        "Shudraka",
+        "Bhasa",
+        "Vishakhadatta",
+        "Kalidasa"
+      ],
+      "correctIndex": 3,
+      "trick": "Shakespeare of India—Kalidasa (Raghuvamsham, Kumarasambhavam bhi inki)."
+    },
+    {
+      "id": "static_books_authors_100_q006",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the political Sanskrit play 'Mudrarakshasa'?",
+      "questionHi": "संस्कृत राजनीतिक नाटक 'मुद्राराक्षस' किसने लिखा था?",
+      "optionsEn": [
+        "Kalidasa",
+        "Banabhatta",
+        "Vishakhadatta",
+        "Harshavardhana"
+      ],
+      "optionsHi": [
+        "Kalidasa",
+        "Banabhatta",
+        "Vishakhadatta",
+        "Harshavardhana"
+      ],
+      "correctIndex": 2,
+      "trick": "Chanakya ki kootneeti par based thriller—Vishakhadatta ka Mudrarakshasa."
+    },
+    {
+      "id": "static_books_authors_100_q007",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Mrichchhakatika' (The Little Clay Cart)?",
+      "questionHi": "'मृच्छकटिकम' (छोटी मिट्टी की गाड़ी) किसने लिखा था?",
+      "optionsEn": [
+        "Dandin",
+        "Shudraka",
+        "Bhasa",
+        "Kalidasa"
+      ],
+      "optionsHi": [
+        "Dandin",
+        "Shudraka",
+        "Bhasa",
+        "Kalidasa"
+      ],
+      "correctIndex": 1,
+      "trick": "Charudatta aur Vasantasena ki love story—Shudraka ka Mrichchhakatika."
+    },
+    {
+      "id": "static_books_authors_100_q008",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who authored 'Harshacharita' and 'Kadambari'?",
+      "questionHi": "'हर्षचरित' और 'कादंबरी' के लेखक कौन हैं?",
+      "optionsEn": [
+        "Banabhatta",
+        "Bhavabhuti",
+        "Harshavardhana",
+        "Kalhana"
+      ],
+      "optionsHi": [
+        "Banabhatta",
+        "Bhavabhuti",
+        "Harshavardhana",
+        "Kalhana"
+      ],
+      "correctIndex": 0,
+      "trick": "Harsha ke darbar ke kavi Banabhatta ne likhi raja ki biography aur Kadambari."
+    },
+    {
+      "id": "static_books_authors_100_q009",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Rajatarangini', the chronicle of the kings of Kashmir?",
+      "questionHi": "कश्मीर के राजाओं का इतिहास 'राजतरंगिणी' किसने लिखी थी?",
+      "optionsEn": [
+        "Banabhatta",
+        "Bilhana",
+        "Kalhana",
+        "Al-Biruni"
+      ],
+      "optionsHi": [
+        "Banabhatta",
+        "Bilhana",
+        "Kalhana",
+        "Al-Biruni"
+      ],
+      "correctIndex": 2,
+      "trick": "'Rajaon ki nadi'—12th century me Kalhana ne likhi pehli historical book."
+    },
+    {
+      "id": "static_books_authors_100_q010",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Panchatantra', the famous collection of animal fables?",
+      "questionHi": "जानवरों की कहानियों का प्रसिद्ध संग्रह 'पंचतंत्र' किसने लिखा था?",
+      "optionsEn": [
+        "Narayana Pandit",
+        "Valmiki",
+        "Kalidasa",
+        "Vishnu Sharma"
+      ],
+      "optionsHi": [
+        "Narayana Pandit",
+        "Valmiki",
+        "Kalidasa",
+        "Vishnu Sharma"
+      ],
+      "correctIndex": 3,
+      "trick": "Bachchon ko smart banane ke liye Vishnu Sharma ne likha Panchatantra (Hitopadesha = Narayana Pandit)."
+    },
+    {
+      "id": "static_books_authors_100_q011",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Gita Govinda' depicting the love of Radha and Krishna?",
+      "questionHi": "राधा और कृष्ण के प्रेम का वर्णन करने वाली 'गीत गोविंद' किसने लिखी थी?",
+      "optionsEn": [
+        "Surdas",
+        "Kabir",
+        "Jayadeva",
+        "Tulsidas"
+      ],
+      "optionsHi": [
+        "Surdas",
+        "Kabir",
+        "Jayadeva",
+        "Tulsidas"
+      ],
+      "correctIndex": 2,
+      "trick": "Sena raja Lakshmana Sena ke darbar ke kavi—Jayadeva (Gita Govinda)."
+    },
+    {
+      "id": "static_books_authors_100_q012",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Buddhacharita', the biography of Gautama Buddha in Sanskrit?",
+      "questionHi": "संस्कृत में गौतम बुद्ध की जीवनी 'बुद्धचरित' किसने लिखी थी?",
+      "optionsEn": [
+        "Ashvaghosha",
+        "Nagarjuna",
+        "Vasumitra",
+        "Banabhatta"
+      ],
+      "optionsHi": [
+        "Ashvaghosha",
+        "Nagarjuna",
+        "Vasumitra",
+        "Banabhatta"
+      ],
+      "correctIndex": 0,
+      "trick": "Kanishka ke samay ke kavi Ashvaghosha ki famous book—Buddhacharita."
+    },
+    {
+      "id": "static_books_authors_100_q013",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the ancient Indian medical treatise 'Charaka Samhita'?",
+      "questionHi": "प्राचीन भारतीय चिकित्सा ग्रंथ 'चरक संहिता' किसने लिखा था?",
+      "optionsEn": [
+        "Vagbhata",
+        "Dhanvantari",
+        "Charaka",
+        "Sushruta"
+      ],
+      "optionsHi": [
+        "Vagbhata",
+        "Dhanvantari",
+        "Charaka",
+        "Sushruta"
+      ],
+      "correctIndex": 2,
+      "trick": "Ayurveda medicine = Charaka Samhita; Surgery = Sushruta Samhita."
+    },
+    {
+      "id": "static_books_authors_100_q014",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who authored 'Sushruta Samhita', known as the foundational text of ancient surgery?",
+      "questionHi": "प्राचीन शल्य चिकित्सा के आधारभूत ग्रंथ 'सुश्रुत संहिता' के लेखक कौन हैं?",
+      "optionsEn": [
+        "Aryabhata",
+        "Charaka",
+        "Patanjali",
+        "Sushruta"
+      ],
+      "optionsHi": [
+        "Aryabhata",
+        "Charaka",
+        "Patanjali",
+        "Sushruta"
+      ],
+      "correctIndex": 3,
+      "trick": "Father of Indian Surgery—Sushruta (plastic surgery bhi describe ki!)."
+    },
+    {
+      "id": "static_books_authors_100_q015",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Aryabhatiya' and 'Surya Siddhanta' (credited)?",
+      "questionHi": "'आर्यभटीय' के प्रसिद्ध प्राचीन भारतीय गणितज्ञ और खगोलशास्त्री लेखक कौन हैं?",
+      "optionsEn": [
+        "Brahmagupta",
+        "Varahamihira",
+        "Aryabhata",
+        "Bhaskaracharya"
+      ],
+      "optionsHi": [
+        "Brahmagupta",
+        "Varahamihira",
+        "Aryabhata",
+        "Bhaskaracharya"
+      ],
+      "correctIndex": 2,
+      "trick": "Zero aur Earth rotation batane wale—Aryabhata (Aryabhatiya)."
+    },
+    {
+      "id": "static_books_authors_100_q016",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Brihat Samhita' and 'Panchasiddhantika'?",
+      "questionHi": "'बृहत् संहिता' और 'पंचसिद्धांतिका' किसने लिखी थीं?",
+      "optionsEn": [
+        "Varahamihira",
+        "Aryabhata",
+        "Charaka",
+        "Brahmagupta"
+      ],
+      "optionsHi": [
+        "Varahamihira",
+        "Aryabhata",
+        "Charaka",
+        "Brahmagupta"
+      ],
+      "correctIndex": 0,
+      "trick": "Chandragupta II ke Navratna scientist—Varahamihira."
+    },
+    {
+      "id": "static_books_authors_100_q017",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Lilavati' (a famous mathematical treatise named after his daughter)?",
+      "questionHi": "'लीलावती' (अपनी बेटी के नाम पर प्रसिद्ध गणित ग्रंथ) किसने लिखा था?",
+      "optionsEn": [
+        "Bhaskaracharya (Bhaskara II)",
+        "Brahmagupta",
+        "Madhava",
+        "Aryabhata"
+      ],
+      "optionsHi": [
+        "Bhaskaracharya (Bhaskara II)",
+        "Brahmagupta",
+        "Madhava",
+        "Aryabhata"
+      ],
+      "correctIndex": 0,
+      "trick": "Math ko kavita ki tarah padhane wale Bhaskara II—Lilavati & Siddhanta Shiromani."
+    },
+    {
+      "id": "static_books_authors_100_q018",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the Tamil epic 'Silappadikaram'?",
+      "questionHi": "तमिल महाकाव्य 'शिलप्पादिकारम' किसने लिखा था?",
+      "optionsEn": [
+        "Tolkappiyar",
+        "Ilango Adigal",
+        "Sattanar",
+        "Thiruvalluvar"
+      ],
+      "optionsHi": [
+        "Tolkappiyar",
+        "Ilango Adigal",
+        "Sattanar",
+        "Thiruvalluvar"
+      ],
+      "correctIndex": 1,
+      "trick": "Kannagi aur Kovalan ki katha—Chera prince Ilango Adigal."
+    },
+    {
+      "id": "static_books_authors_100_q019",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the famous Tamil classic of couplets 'Thirukkural'?",
+      "questionHi": "दोहों के प्रसिद्ध तमिल क्लासिक 'तिरुक्कुरल' किसने लिखा था?",
+      "optionsEn": [
+        "Kamban",
+        "Avvaiyar",
+        "Thiruvalluvar",
+        "Ilango Adigal"
+      ],
+      "optionsHi": [
+        "Kamban",
+        "Avvaiyar",
+        "Thiruvalluvar",
+        "Ilango Adigal"
+      ],
+      "correctIndex": 2,
+      "trick": "Tamil ka 'Fifth Veda'—1330 kurals likhe saint Thiruvalluvar ne."
+    },
+    {
+      "id": "static_books_authors_100_q020",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Ramcharitmanas' in Awadhi language?",
+      "questionHi": "अवधी भाषा में 'रामचरितमानस' किसने लिखी थी?",
+      "optionsEn": [
+        "Kabir",
+        "Surdas",
+        "Valmiki",
+        "Goswami Tulsidas"
+      ],
+      "optionsHi": [
+        "Kabir",
+        "Surdas",
+        "Valmiki",
+        "Goswami Tulsidas"
+      ],
+      "correctIndex": 3,
+      "trick": "Sanskrit Ramayana = Valmiki; Awadhi Ramcharitmanas = Tulsidas!"
+    },
+    {
+      "id": "static_books_authors_100_q021",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Kitab-ul-Hind' (Tahqiq-i-Hind)?",
+      "questionHi": "'किताब-उल-हिंद' (तहकीक-ए-हिंद) किसने लिखी थी?",
+      "optionsEn": [
+        "Abul Fazl",
+        "Ibn Battuta",
+        "Al-Biruni",
+        "Megasthenes"
+      ],
+      "optionsHi": [
+        "Abul Fazl",
+        "Ibn Battuta",
+        "Al-Biruni",
+        "Megasthenes"
+      ],
+      "correctIndex": 2,
+      "trick": "Mahmud of Ghazni ke saath aaya scholar—Al-Biruni (Arabic book on India)."
+    },
+    {
+      "id": "static_books_authors_100_q022",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the travelogue 'Rihla' (describing Muhammad bin Tughlaq's era)?",
+      "questionHi": "यात्रा वृत्तांत 'रिहला' (मुहम्मद बिन तुगलक काल का वर्णन) किसने लिखा था?",
+      "optionsEn": [
+        "Al-Biruni",
+        "Ibn Battuta",
+        "Nicolo Conti",
+        "Marco Polo"
+      ],
+      "optionsHi": [
+        "Al-Biruni",
+        "Ibn Battuta",
+        "Nicolo Conti",
+        "Marco Polo"
+      ],
+      "correctIndex": 1,
+      "trick": "Morocco se aaya traveller Ibn Battuta—Delhi ka Qazi bana, likhi Rihla."
+    },
+    {
+      "id": "static_books_authors_100_q023",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Akbarnama' and 'Ain-i-Akbari'?",
+      "questionHi": "'अकबरनामा' और 'आइन-ए-अकबरी' किसने लिखी थीं?",
+      "optionsEn": [
+        "Birbal",
+        "Abul Fazl",
+        "Faizi",
+        "Badauni"
+      ],
+      "optionsHi": [
+        "Birbal",
+        "Abul Fazl",
+        "Faizi",
+        "Badauni"
+      ],
+      "correctIndex": 1,
+      "trick": "Akbar ke Navratna historian Abul Fazl—3rd volume hai Ain-i-Akbari."
+    },
+    {
+      "id": "static_books_authors_100_q024",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the Mughal autobiography 'Tuzuk-i-Baburi' (Baburnama) in Chagatai Turkic?",
+      "questionHi": "मुगल आत्मकथा 'तुज़ुक-ए-बाबरी' (बाबरनामा) तुर्की भाषा में किसने लिखी थी?",
+      "optionsEn": [
+        "Akbar",
+        "Babur",
+        "Humayun",
+        "Jahangir"
+      ],
+      "optionsHi": [
+        "Akbar",
+        "Babur",
+        "Humayun",
+        "Jahangir"
+      ],
+      "correctIndex": 1,
+      "trick": "Babur aur Jahangir do aise Mughal badshah the jinhone apni biography khud likhi!"
+    },
+    {
+      "id": "static_books_authors_100_q025",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Humayun Nama', the biography of Emperor Humayun?",
+      "questionHi": "बादशाह हुमायूँ की जीवनी 'हुमायूँनामा' किसने लिखी थी?",
+      "optionsEn": [
+        "Gulbadan Begum",
+        "Abul Fazl",
+        "Nur Jahan",
+        "Jahanara Begum"
+      ],
+      "optionsHi": [
+        "Gulbadan Begum",
+        "Abul Fazl",
+        "Nur Jahan",
+        "Jahanara Begum"
+      ],
+      "correctIndex": 0,
+      "trick": "Humayun ki behen Gulbadan Begum ne Akbar ke kehne par likhi Humayun Nama."
+    },
+    {
+      "id": "static_books_authors_100_q026",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Tuzuk-i-Jahangiri' (Jahangirnama)?",
+      "questionHi": "'तुज़ुक-ए-जहाँगीरी' (जहाँगीरनामा) किसने लिखी थी?",
+      "optionsEn": [
+        "Jahangir",
+        "Badauni",
+        "Shah Jahan",
+        "Abul Fazl"
+      ],
+      "optionsHi": [
+        "Jahangir",
+        "Badauni",
+        "Shah Jahan",
+        "Abul Fazl"
+      ],
+      "correctIndex": 0,
+      "trick": "Persian bhasha me Jahangir ne khud likhi apni aatmakatha."
+    },
+    {
+      "id": "static_books_authors_100_q027",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Padshahnama' chronicling the reign of Shah Jahan?",
+      "questionHi": "शाहजहाँ के शासनकाल का वर्णन करने वाली 'पादशाहनामा' किसने लिखी थी?",
+      "optionsEn": [
+        "Badauni",
+        "Khafi Khan",
+        "Abul Fazl",
+        "Abdul Hamid Lahori"
+      ],
+      "optionsHi": [
+        "Badauni",
+        "Khafi Khan",
+        "Abul Fazl",
+        "Abdul Hamid Lahori"
+      ],
+      "correctIndex": 3,
+      "trick": "Taj Mahal ke daur ka itihaas—Abdul Hamid Lahori ka Padshahnama."
+    },
+    {
+      "id": "static_books_authors_100_q028",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the famous Sufi epic poem 'Padmavat' in 1540?",
+      "questionHi": "1540 में प्रसिद्ध सूफी महाकाव्य 'पद्मावत' किसने लिखा था?",
+      "optionsEn": [
+        "Rahim",
+        "Kabir",
+        "Malik Muhammad Jayasi",
+        "Amir Khusrau"
+      ],
+      "optionsHi": [
+        "Rahim",
+        "Kabir",
+        "Malik Muhammad Jayasi",
+        "Amir Khusrau"
+      ],
+      "correctIndex": 2,
+      "trick": "Sher Shah Suri ke samay Awadhi me Jayasi ne likhi Rani Padmavati ki katha."
+    },
+    {
+      "id": "static_books_authors_100_q029",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Prithviraj Raso'?",
+      "questionHi": "'पृथ्वीराज रासो' किसने लिखा था?",
+      "optionsEn": [
+        "Jayadeva",
+        "Chand Bardai",
+        "Jagnik",
+        "Kalhana"
+      ],
+      "optionsHi": [
+        "Jayadeva",
+        "Chand Bardai",
+        "Jagnik",
+        "Kalhana"
+      ],
+      "correctIndex": 1,
+      "trick": "Prithviraj Chauhan ke dost aur rajkavi Chand Bardai—'Char bans chaubis gaj'."
+    },
+    {
+      "id": "static_books_authors_100_q030",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Shahnama' (Book of Kings)?",
+      "questionHi": "'शाहनामा' (राजाओं की पुस्तक) किसने लिखी थी?",
+      "optionsEn": [
+        "Firdausi",
+        "Saadi",
+        "Amir Khusrau",
+        "Al-Biruni"
+      ],
+      "optionsHi": [
+        "Firdausi",
+        "Saadi",
+        "Amir Khusrau",
+        "Al-Biruni"
+      ],
+      "correctIndex": 0,
+      "trick": "Persian poet Firdausi (Mahmud Ghazni ka darbar)—Shahnama."
+    },
+    {
+      "id": "static_books_authors_100_q031",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'My Experiments with Truth' (Satya ke Prayog)?",
+      "questionHi": "'सत्य के प्रयोग' (My Experiments with Truth) आत्मकथा किसने लिखी?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Subhas Chandra Bose",
+        "Mahatma Gandhi"
+      ],
+      "optionsHi": [
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Subhas Chandra Bose",
+        "Mahatma Gandhi"
+      ],
+      "correctIndex": 3,
+      "trick": "Gandhiji ki autobiography—Gujarati me likhi, Mahadev Desai ne English me translate ki."
+    },
+    {
+      "id": "static_books_authors_100_q032",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Hind Swaraj' (1909)?",
+      "questionHi": "'हिंद स्वराज' (1909) किसने लिखी थी?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Dadabhai Naoroji",
+        "Bal Gangadhar Tilak",
+        "Gopal Krishna Gokhale"
+      ],
+      "optionsHi": [
+        "Mahatma Gandhi",
+        "Dadabhai Naoroji",
+        "Bal Gangadhar Tilak",
+        "Gopal Krishna Gokhale"
+      ],
+      "correctIndex": 0,
+      "trick": "London se South Africa jaate ship par Gandhiji ne 1909 me likhi Hind Swaraj."
+    },
+    {
+      "id": "static_books_authors_100_q033",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Discovery of India' (Bharat Ek Khoj)?",
+      "questionHi": "'डिस्कवरी ऑफ इंडिया' (भारत एक खोज) किसने लिखी थी?",
+      "optionsEn": [
+        "Maulana Azad",
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Dr. Rajendra Prasad"
+      ],
+      "optionsHi": [
+        "Maulana Azad",
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Dr. Rajendra Prasad"
+      ],
+      "correctIndex": 1,
+      "trick": "1942-46 Ahmednagar Fort jail me Nehru ji ne likhi Discovery of India."
+    },
+    {
+      "id": "static_books_authors_100_q034",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Glimpses of World History'?",
+      "questionHi": "'ग्लिंप्सेस ऑफ वर्ल्ड हिस्ट्री' किसने लिखी थी?",
+      "optionsEn": [
+        "Sarojini Naidu",
+        "Rabindranath Tagore",
+        "C. Rajagopalachari",
+        "Jawaharlal Nehru"
+      ],
+      "optionsHi": [
+        "Sarojini Naidu",
+        "Rabindranath Tagore",
+        "C. Rajagopalachari",
+        "Jawaharlal Nehru"
+      ],
+      "correctIndex": 3,
+      "trick": "Beti Indira ko jail se likhi 196 chitthiyon ka collection—Nehru ji."
+    },
+    {
+      "id": "static_books_authors_100_q035",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Indian Struggle' (1920–1942)?",
+      "questionHi": "'द इंडियन स्ट्रगल' (1920-1942) किसने लिखी थी?",
+      "optionsEn": [
+        "Subhas Chandra Bose",
+        "Lala Lajpat Rai",
+        "Jawaharlal Nehru",
+        "Bhagat Singh"
+      ],
+      "optionsHi": [
+        "Subhas Chandra Bose",
+        "Lala Lajpat Rai",
+        "Jawaharlal Nehru",
+        "Bhagat Singh"
+      ],
+      "correctIndex": 0,
+      "trick": "Netaji Subhas Chandra Bose ki classic freedom struggle book."
+    },
+    {
+      "id": "static_books_authors_100_q036",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'India Wins Freedom'?",
+      "questionHi": "'इंडिया विंस फ्रीडम' किसने लिखी थी?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Maulana Abul Kalam Azad",
+        "V. P. Menon"
+      ],
+      "optionsHi": [
+        "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Maulana Abul Kalam Azad",
+        "V. P. Menon"
+      ],
+      "correctIndex": 2,
+      "trick": "India ke pehle Education Minister—Maulana Azad ki famous book."
+    },
+    {
+      "id": "static_books_authors_100_q037",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'India Divided'?",
+      "questionHi": "'इंडिया डिवाइडेड' किसने लिखी थी?",
+      "optionsEn": [
+        "B. R. Ambedkar",
+        "Maulana Abul Kalam Azad",
+        "Dr. Rajendra Prasad",
+        "Lala Lajpat Rai"
+      ],
+      "optionsHi": [
+        "B. R. Ambedkar",
+        "Maulana Abul Kalam Azad",
+        "Dr. Rajendra Prasad",
+        "Lala Lajpat Rai"
+      ],
+      "correctIndex": 2,
+      "trick": "Desh ke pehle President Dr. Rajendra Prasad ki partition par kitab."
+    },
+    {
+      "id": "static_books_authors_100_q038",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Annihilation of Caste' and 'The Problem of the Rupee'?",
+      "questionHi": "'एनिहिलेशन ऑफ कास्ट' और 'द प्रॉब्लम ऑफ द रुपी' किसने लिखी थीं?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Dr. B. R. Ambedkar",
+        "Periyar",
+        "Jyotiba Phule"
+      ],
+      "optionsHi": [
+        "Mahatma Gandhi",
+        "Dr. B. R. Ambedkar",
+        "Periyar",
+        "Jyotiba Phule"
+      ],
+      "correctIndex": 1,
+      "trick": "Baba Saheb Ambedkar ke economics aur social justice masterpieces."
+    },
+    {
+      "id": "static_books_authors_100_q039",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Gulamgiri' (Slavery) in 1873?",
+      "questionHi": "1873 में 'गुलामगिरी' किसने लिखी थी?",
+      "optionsEn": [
+        "Raja Ram Mohan Roy",
+        "Jyotirao Phule",
+        "Dayanand Saraswati",
+        "Dr. B. R. Ambedkar"
+      ],
+      "optionsHi": [
+        "Raja Ram Mohan Roy",
+        "Jyotirao Phule",
+        "Dayanand Saraswati",
+        "Dr. B. R. Ambedkar"
+      ],
+      "correctIndex": 1,
+      "trick": "Satyashodhak Samaj ke founder Jyotiba Phule—Marathi classic Gulamgiri."
+    },
+    {
+      "id": "static_books_authors_100_q040",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Satyarth Prakash' (The Light of Truth)?",
+      "questionHi": "'सत्यार्थ प्रकाश' किसने लिखी थी?",
+      "optionsEn": [
+        "Sri Aurobindo",
+        "Swami Dayanand Saraswati",
+        "Swami Vivekananda",
+        "Raja Ram Mohan Roy"
+      ],
+      "optionsHi": [
+        "Sri Aurobindo",
+        "Swami Dayanand Saraswati",
+        "Swami Vivekananda",
+        "Raja Ram Mohan Roy"
+      ],
+      "correctIndex": 1,
+      "trick": "Arya Samaj ke founder Dayanand Saraswati—'Back to the Vedas'."
+    },
+    {
+      "id": "static_books_authors_100_q041",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Gita Rahasya' while imprisoned in Mandalay Jail?",
+      "questionHi": "मांडले जेल में रहते हुए 'गीता रहस्य' किसने लिखी थी?",
+      "optionsEn": [
+        "Mahatma Gandhi",
+        "Vinoba Bhave",
+        "Sri Aurobindo",
+        "Bal Gangadhar Tilak"
+      ],
+      "optionsHi": [
+        "Mahatma Gandhi",
+        "Vinoba Bhave",
+        "Sri Aurobindo",
+        "Bal Gangadhar Tilak"
+      ],
+      "correctIndex": 3,
+      "trick": "Burma ki Mandalay jail (1908-14) me Lokmanya Tilak ne likhi Gita Rahasya."
+    },
+    {
+      "id": "static_books_authors_100_q042",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Unhappy India'?",
+      "questionHi": "'अनहैप्पी इंडिया' किसने लिखी थी?",
+      "optionsEn": [
+        "Lala Lajpat Rai",
+        "Bal Gangadhar Tilak",
+        "Bipin Chandra Pal",
+        "Bhagat Singh"
+      ],
+      "optionsHi": [
+        "Lala Lajpat Rai",
+        "Bal Gangadhar Tilak",
+        "Bipin Chandra Pal",
+        "Bhagat Singh"
+      ],
+      "correctIndex": 0,
+      "trick": "Punjab Kesari Lala Lajpat Rai—'Mother India' ka karara jawab diya."
+    },
+    {
+      "id": "static_books_authors_100_q043",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Poverty and Un-British Rule in India' (Drain of Wealth theory)?",
+      "questionHi": "'पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया' (धन निष्कासन सिद्धांत) किसने लिखी?",
+      "optionsEn": [
+        "M. G. Ranade",
+        "R. C. Dutt",
+        "G. K. Gokhale",
+        "Dadabhai Naoroji"
+      ],
+      "optionsHi": [
+        "M. G. Ranade",
+        "R. C. Dutt",
+        "G. K. Gokhale",
+        "Dadabhai Naoroji"
+      ],
+      "correctIndex": 3,
+      "trick": "Grand Old Man of India Dadabhai Naoroji—1901 classic."
+    },
+    {
+      "id": "static_books_authors_100_q044",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Why I Am an Atheist' inside Lahore Central Jail?",
+      "questionHi": "लाहौर सेंट्रल जेल में 'मैं नास्तिक क्यों हूँ' (Why I Am an Atheist) किसने लिखा था?",
+      "optionsEn": [
+        "Chandrashekhar Azad",
+        "Sukhdev",
+        "Rajguru",
+        "Bhagat Singh"
+      ],
+      "optionsHi": [
+        "Chandrashekhar Azad",
+        "Sukhdev",
+        "Rajguru",
+        "Bhagat Singh"
+      ],
+      "correctIndex": 3,
+      "trick": "1930 me Shaheed-e-Azam Bhagat Singh ka famous essay."
+    },
+    {
+      "id": "static_books_authors_100_q045",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Anandamath', which contains the national song 'Vande Mataram'?",
+      "questionHi": "'आनंदमठ', जिसमें राष्ट्रीय गीत 'वंदे मातरम' है, किसने लिखा था?",
+      "optionsEn": [
+        "Kazi Nazrul Islam",
+        "Bankim Chandra Chattopadhyay",
+        "Sarat Chandra Chattopadhyay",
+        "Rabindranath Tagore"
+      ],
+      "optionsHi": [
+        "Kazi Nazrul Islam",
+        "Bankim Chandra Chattopadhyay",
+        "Sarat Chandra Chattopadhyay",
+        "Rabindranath Tagore"
+      ],
+      "correctIndex": 1,
+      "trick": "1882 me Sanyasi Revolt par based Anandamath—Bankim Babu."
+    },
+    {
+      "id": "static_books_authors_100_q046",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Gitanjali', winning India's first Nobel Prize in Literature (1913)?",
+      "questionHi": "'गीतांजलि' किसने लिखी, जिसने भारत का पहला साहित्य नोबेल पुरस्कार (1913) जीता?",
+      "optionsEn": [
+        "Sri Aurobindo",
+        "Bankim Chandra Chattopadhyay",
+        "Sarojini Naidu",
+        "Rabindranath Tagore"
+      ],
+      "optionsHi": [
+        "Sri Aurobindo",
+        "Bankim Chandra Chattopadhyay",
+        "Sarojini Naidu",
+        "Rabindranath Tagore"
+      ],
+      "correctIndex": 3,
+      "trick": "Gurudev Tagore—Asia ke pehle Nobel laureate (1913, Gitanjali)."
+    },
+    {
+      "id": "static_books_authors_100_q047",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the novel 'Gora' and 'The Home and the World' (Ghare-Baire)?",
+      "questionHi": "उपन्यास 'गोरा' और 'घरे-बाइरे' किसने लिखे थे?",
+      "optionsEn": [
+        "Premchand",
+        "Sarat Chandra",
+        "Rabindranath Tagore",
+        "R. K. Narayan"
+      ],
+      "optionsHi": [
+        "Premchand",
+        "Sarat Chandra",
+        "Rabindranath Tagore",
+        "R. K. Narayan"
+      ],
+      "correctIndex": 2,
+      "trick": "Bengali literature ke king Tagore—nationalism aur samaj par classic novels."
+    },
+    {
+      "id": "static_books_authors_100_q048",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Golden Threshold' and 'The Broken Wing'?",
+      "questionHi": "'द गोल्डन थ्रेशोल्ड' और 'द ब्रोकन विंग' किसने लिखी थीं?",
+      "optionsEn": [
+        "Sarojini Naidu",
+        "Kamala Das",
+        "Annie Besant",
+        "Toru Dutt"
+      ],
+      "optionsHi": [
+        "Sarojini Naidu",
+        "Kamala Das",
+        "Annie Besant",
+        "Toru Dutt"
+      ],
+      "correctIndex": 0,
+      "trick": "'Nightingale of India' Sarojini Naidu ki English poetry books."
+    },
+    {
+      "id": "static_books_authors_100_q049",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Life Divine' and 'Savitri'?",
+      "questionHi": "'द लाइफ डिवाइन' और 'सावित्री' किसने लिखी थीं?",
+      "optionsEn": [
+        "Swami Vivekananda",
+        "Rabindranath Tagore",
+        "S. Radhakrishnan",
+        "Sri Aurobindo"
+      ],
+      "optionsHi": [
+        "Swami Vivekananda",
+        "Rabindranath Tagore",
+        "S. Radhakrishnan",
+        "Sri Aurobindo"
+      ],
+      "correctIndex": 3,
+      "trick": "Revolutionary se yogi bane Sri Aurobindo (Pondicherry ashram)."
+    },
+    {
+      "id": "static_books_authors_100_q050",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Bandi Jeevan', known as the Bible of Indian revolutionaries?",
+      "questionHi": "क्रांतिकारियों की बाइबल कही जाने वाली पुस्तक 'बंदी जीवन' किसने लिखी थी?",
+      "optionsEn": [
+        "Sachindra Nath Sanyal",
+        "Bhagat Singh",
+        "Ram Prasad Bismil",
+        "Batukeshwar Dutt"
+      ],
+      "optionsHi": [
+        "Sachindra Nath Sanyal",
+        "Bhagat Singh",
+        "Ram Prasad Bismil",
+        "Batukeshwar Dutt"
+      ],
+      "correctIndex": 0,
+      "trick": "HRA founder Sachindra Nath Sanyal ki revolutionary kitab—Bandi Jeevan."
+    },
+    {
+      "id": "static_books_authors_100_q051",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Godaan', 'Gaban', and 'Nirmala'?",
+      "questionHi": "'गोदान', 'गबन' और 'निर्मला' किसने लिखे थे?",
+      "optionsEn": [
+        "Suryakant Tripathi Nirala",
+        "Mahadevi Verma",
+        "Jaishankar Prasad",
+        "Munshi Premchand"
+      ],
+      "optionsHi": [
+        "Suryakant Tripathi Nirala",
+        "Mahadevi Verma",
+        "Jaishankar Prasad",
+        "Munshi Premchand"
+      ],
+      "correctIndex": 3,
+      "trick": "Upanyas Samrat Munshi Premchand—Hori aur Dhania (Godaan) amar hain!"
+    },
+    {
+      "id": "static_books_authors_100_q052",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the Hindi epic poem 'Kamayani'?",
+      "questionHi": "हिंदी महाकाव्य 'कामायनी' किसने लिखा था?",
+      "optionsEn": [
+        "Maithili Sharan Gupt",
+        "Jaishankar Prasad",
+        "Mahadevi Verma",
+        "Sumitranandan Pant"
+      ],
+      "optionsHi": [
+        "Maithili Sharan Gupt",
+        "Jaishankar Prasad",
+        "Mahadevi Verma",
+        "Sumitranandan Pant"
+      ],
+      "correctIndex": 1,
+      "trick": "Chhayavad ke pillar Jaishankar Prasad—Manu aur Shraddha ki katha Kamayani."
+    },
+    {
+      "id": "static_books_authors_100_q053",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Bharat-Bharati' (earning the title Rashtrakavi)?",
+      "questionHi": "'भारत-भारती' (जिससे राष्ट्रकवि की उपाधि मिली) किसने लिखी थी?",
+      "optionsEn": [
+        "Makhanlal Chaturvedi",
+        "Harivansh Rai Bachchan",
+        "Ramdhari Singh Dinkar",
+        "Maithili Sharan Gupt"
+      ],
+      "optionsHi": [
+        "Makhanlal Chaturvedi",
+        "Harivansh Rai Bachchan",
+        "Ramdhari Singh Dinkar",
+        "Maithili Sharan Gupt"
+      ],
+      "correctIndex": 3,
+      "trick": "Gandhiji ne Maithili Sharan Gupt ko 'Rashtrakavi' kaha (Saket bhi inki)."
+    },
+    {
+      "id": "static_books_authors_100_q054",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Rashmirathi' and 'Kurukshetra'?",
+      "questionHi": "'रश्मिरथी' और 'कुरुक्षेत्र' किसने लिखे थे?",
+      "optionsEn": [
+        "Jaishankar Prasad",
+        "Maithili Sharan Gupt",
+        "Ramdhari Singh Dinkar",
+        "Premchand"
+      ],
+      "optionsHi": [
+        "Jaishankar Prasad",
+        "Maithili Sharan Gupt",
+        "Ramdhari Singh Dinkar",
+        "Premchand"
+      ],
+      "correctIndex": 2,
+      "trick": "'Ojas' ke kavi Dinkar—Karna ki veer gatha Rashmirathi."
+    },
+    {
+      "id": "static_books_authors_100_q055",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Madhushala'?",
+      "questionHi": "'मधुशाला' किसने लिखी थी?",
+      "optionsEn": [
+        "Dinkar",
+        "Harivansh Rai Bachchan",
+        "Mahadevi Verma",
+        "Sumitranandan Pant"
+      ],
+      "optionsHi": [
+        "Dinkar",
+        "Harivansh Rai Bachchan",
+        "Mahadevi Verma",
+        "Sumitranandan Pant"
+      ],
+      "correctIndex": 1,
+      "trick": "Amitabh Bachchan ke pitaji ki legendary poem—Madhushala (1935)."
+    },
+    {
+      "id": "static_books_authors_100_q056",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Devdas' and 'Parineeta'?",
+      "questionHi": "'देवदास' और 'परिणीता' किसने लिखे थे?",
+      "optionsEn": [
+        "Bibhutibhushan",
+        "Bankim Chandra",
+        "Rabindranath Tagore",
+        "Sarat Chandra Chattopadhyay"
+      ],
+      "optionsHi": [
+        "Bibhutibhushan",
+        "Bankim Chandra",
+        "Rabindranath Tagore",
+        "Sarat Chandra Chattopadhyay"
+      ],
+      "correctIndex": 3,
+      "trick": "Love-tragedy ke master—Bengali lekhak Sarat Chandra Chattopadhyay."
+    },
+    {
+      "id": "static_books_authors_100_q057",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Pather Panchali' (adapted into Satyajit Ray's classic film)?",
+      "questionHi": "'पथेर पांचाली' (जिस पर सत्यजीत रे की क्लासिक फिल्म बनी) किसने लिखी थी?",
+      "optionsEn": [
+        "Bibhutibhushan Bandyopadhyay",
+        "Sarat Chandra",
+        "Tagore",
+        "Bankim Chandra"
+      ],
+      "optionsHi": [
+        "Bibhutibhushan Bandyopadhyay",
+        "Sarat Chandra",
+        "Tagore",
+        "Bankim Chandra"
+      ],
+      "correctIndex": 0,
+      "trick": "Apu aur Durga ki katha—Bibhutibhushan Bandyopadhyay."
+    },
+    {
+      "id": "static_books_authors_100_q058",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Malgudi Days' and 'The Guide'?",
+      "questionHi": "'मालगुडी डेज़' और 'द गाइड' किसने लिखे थे?",
+      "optionsEn": [
+        "Mulk Raj Anand",
+        "R. K. Narayan",
+        "Raja Rao",
+        "Ruskin Bond"
+      ],
+      "optionsHi": [
+        "Mulk Raj Anand",
+        "R. K. Narayan",
+        "Raja Rao",
+        "Ruskin Bond"
+      ],
+      "correctIndex": 1,
+      "trick": "Imaginary town 'Malgudi' aur Swami—R. K. Narayan (1st Sahitya Akademi English winner)."
+    },
+    {
+      "id": "static_books_authors_100_q059",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Untouchable' and 'Coolie'?",
+      "questionHi": "'अनटचेबल' और 'कुली' किसने लिखे थे?",
+      "optionsEn": [
+        "R. K. Narayan",
+        "Vikram Seth",
+        "Mulk Raj Anand",
+        "Raja Rao"
+      ],
+      "optionsHi": [
+        "R. K. Narayan",
+        "Vikram Seth",
+        "Mulk Raj Anand",
+        "Raja Rao"
+      ],
+      "correctIndex": 2,
+      "trick": "Samaj ke shoshit logon ki awaaz—Mulk Raj Anand."
+    },
+    {
+      "id": "static_books_authors_100_q060",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Kanthapura'?",
+      "questionHi": "'कंथापुरा' किसने लिखा था?",
+      "optionsEn": [
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "R. K. Narayan",
+        "Khushwant Singh"
+      ],
+      "optionsHi": [
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "R. K. Narayan",
+        "Khushwant Singh"
+      ],
+      "correctIndex": 1,
+      "trick": "Indian English fiction ke 3 pioneers: Narayan, Anand, Raja Rao (Kanthapura)."
+    },
+    {
+      "id": "static_books_authors_100_q061",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Train to Pakistan'?",
+      "questionHi": "'ट्रेन टू पाकिस्तान' किसने लिखी थी?",
+      "optionsEn": [
+        "Amrita Pritam",
+        "Saadat Hasan Manto",
+        "Khushwant Singh",
+        "Vikram Seth"
+      ],
+      "optionsHi": [
+        "Amrita Pritam",
+        "Saadat Hasan Manto",
+        "Khushwant Singh",
+        "Vikram Seth"
+      ],
+      "correctIndex": 2,
+      "trick": "1947 partition ke dard par Khushwant Singh ki iconic novel."
+    },
+    {
+      "id": "static_books_authors_100_q062",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Pinjar' and 'Ajj Aakhaan Waris Shah Nu'?",
+      "questionHi": "'पिंजर' और 'अज्ज आखाँ वारिस शाह नूँ' किसने लिखे थे?",
+      "optionsEn": [
+        "Krishna Sobti",
+        "Amrita Pritam",
+        "Kamala Das",
+        "Mahashweta Devi"
+      ],
+      "optionsHi": [
+        "Krishna Sobti",
+        "Amrita Pritam",
+        "Kamala Das",
+        "Mahashweta Devi"
+      ],
+      "correctIndex": 1,
+      "trick": "Punjabi sahitya ki queen—Amrita Pritam (Jnanpith 1981)."
+    },
+    {
+      "id": "static_books_authors_100_q063",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'A Suitable Boy'?",
+      "questionHi": "'अ सूटेबल बॉय' किसने लिखा था?",
+      "optionsEn": [
+        "Amitav Ghosh",
+        "Vikram Seth",
+        "Salman Rushdie",
+        "Rohinton Mistry"
+      ],
+      "optionsHi": [
+        "Amitav Ghosh",
+        "Vikram Seth",
+        "Salman Rushdie",
+        "Rohinton Mistry"
+      ],
+      "correctIndex": 1,
+      "trick": "Duniya ke sabse lambe English novels me se ek—Vikram Seth."
+    },
+    {
+      "id": "static_books_authors_100_q064",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Midnight's Children' (Booker Prize 1981 & Booker of Bookers)?",
+      "questionHi": "'मिडनाइट्स चिल्ड्रन' (बुकर पुरस्कार 1981) किसने लिखा था?",
+      "optionsEn": [
+        "Kiran Desai",
+        "Arundhati Roy",
+        "Salman Rushdie",
+        "Aravind Adiga"
+      ],
+      "optionsHi": [
+        "Kiran Desai",
+        "Arundhati Roy",
+        "Salman Rushdie",
+        "Aravind Adiga"
+      ],
+      "correctIndex": 2,
+      "trick": "15 Aug 1947 raat 12 baje janme bachche Saleem Sinai—Salman Rushdie."
+    },
+    {
+      "id": "static_books_authors_100_q065",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The God of Small Things' (Booker Prize 1997)?",
+      "questionHi": "'द गॉड ऑफ स्मॉल थिंग्स' (बुकर पुरस्कार 1997) किसने लिखा था?",
+      "optionsEn": [
+        "Jhumpa Lahiri",
+        "Kiran Desai",
+        "Arundhati Roy",
+        "Anita Desai"
+      ],
+      "optionsHi": [
+        "Jhumpa Lahiri",
+        "Kiran Desai",
+        "Arundhati Roy",
+        "Anita Desai"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehli Bharatiya mahila Booker winner (1997)—Arundhati Roy."
+    },
+    {
+      "id": "static_books_authors_100_q066",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The White Tiger' (Man Booker Prize 2008)?",
+      "questionHi": "'द व्हाइट टाइगर' (मैन बुकर पुरस्कार 2008) किसने लिखा था?",
+      "optionsEn": [
+        "Kiran Desai",
+        "Aravind Adiga",
+        "Salman Rushdie",
+        "Chetan Bhagat"
+      ],
+      "optionsHi": [
+        "Kiran Desai",
+        "Aravind Adiga",
+        "Salman Rushdie",
+        "Chetan Bhagat"
+      ],
+      "correctIndex": 1,
+      "trick": "Balram Halwai ki dark comedy—Aravind Adiga (Booker 2008)."
+    },
+    {
+      "id": "static_books_authors_100_q067",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Inheritance of Loss' (Man Booker Prize 2006)?",
+      "questionHi": "'द इनहेरिटेंस ऑफ लॉस' (मैन बुकर पुरस्कार 2006) किसने लिखा था?",
+      "optionsEn": [
+        "Kiran Desai",
+        "Jhumpa Lahiri",
+        "Anita Desai",
+        "Arundhati Roy"
+      ],
+      "optionsHi": [
+        "Kiran Desai",
+        "Jhumpa Lahiri",
+        "Anita Desai",
+        "Arundhati Roy"
+      ],
+      "correctIndex": 0,
+      "trick": "Anita Desai ki beti Kiran Desai—2006 me jeeta Booker Prize."
+    },
+    {
+      "id": "static_books_authors_100_q068",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Tomb of Sand' (Ret Samadhi), the first Hindi novel to win the International Booker Prize (2022)?",
+      "questionHi": "'रेत समाधि' (Tomb of Sand), अंतर्राष्ट्रीय बुकर जीतने वाला पहला हिंदी उपन्यास, किसने लिखा?",
+      "optionsEn": [
+        "Krishna Sobti",
+        "Mannu Bhandari",
+        "Geetanjali Shree",
+        "Alka Saraogi"
+      ],
+      "optionsHi": [
+        "Krishna Sobti",
+        "Mannu Bhandari",
+        "Geetanjali Shree",
+        "Alka Saraogi"
+      ],
+      "correctIndex": 2,
+      "trick": "Geetanjali Shree (translate Daisy Rockwell)—2022 International Booker Prize!"
+    },
+    {
+      "id": "static_books_authors_100_q069",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Shadow Lines' and 'Sea of Poppies'?",
+      "questionHi": "'द शैडो लाइन्स' और 'सी ऑफ पॉपीज़' किसने लिखे थे?",
+      "optionsEn": [
+        "Ruskin Bond",
+        "Amitav Ghosh",
+        "Vikram Seth",
+        "Shashi Tharoor"
+      ],
+      "optionsHi": [
+        "Ruskin Bond",
+        "Amitav Ghosh",
+        "Vikram Seth",
+        "Shashi Tharoor"
+      ],
+      "correctIndex": 1,
+      "trick": "Jnanpith award (English, 2018) paane wale pehle lekhak—Amitav Ghosh."
+    },
+    {
+      "id": "static_books_authors_100_q070",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Namesake' and 'Interpreter of Maladies' (Pulitzer Prize)?",
+      "questionHi": "'द नेमसेक' और 'इंटरप्रेटर ऑफ मैलाडीज़' किसने लिखे थे?",
+      "optionsEn": [
+        "Arundhati Roy",
+        "Kiran Desai",
+        "Jhumpa Lahiri",
+        "Chitra Banerjee"
+      ],
+      "optionsHi": [
+        "Arundhati Roy",
+        "Kiran Desai",
+        "Jhumpa Lahiri",
+        "Chitra Banerjee"
+      ],
+      "correctIndex": 2,
+      "trick": "Pulitzer Prize winner (2000) Indian-American author—Jhumpa Lahiri."
+    },
+    {
+      "id": "static_books_authors_100_q071",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Room on the Roof' and 'The Blue Umbrella'?",
+      "questionHi": "'द रूम ऑन द रूफ' और 'द ब्लू अम्ब्रेला' किसने लिखे थे?",
+      "optionsEn": [
+        "Rudyard Kipling",
+        "Roald Dahl",
+        "R. K. Narayan",
+        "Ruskin Bond"
+      ],
+      "optionsHi": [
+        "Rudyard Kipling",
+        "Roald Dahl",
+        "R. K. Narayan",
+        "Ruskin Bond"
+      ],
+      "correctIndex": 3,
+      "trick": "Mussoorie ke pahaadon ke pyare lekhak—Ruskin Bond."
+    },
+    {
+      "id": "static_books_authors_100_q072",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Jungle Book' (featuring Mowgli)?",
+      "questionHi": "'द जंगल बुक' (मोगली वाली कहानी) किसने लिखी थी?",
+      "optionsEn": [
+        "Rudyard Kipling",
+        "E. M. Forster",
+        "Ruskin Bond",
+        "Jim Corbett"
+      ],
+      "optionsHi": [
+        "Rudyard Kipling",
+        "E. M. Forster",
+        "Ruskin Bond",
+        "Jim Corbett"
+      ],
+      "correctIndex": 0,
+      "trick": "Pench jungle inspired—Mumbai me janme Nobel winner Rudyard Kipling."
+    },
+    {
+      "id": "static_books_authors_100_q073",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Wings of Fire', the autobiography of India's Missile Man?",
+      "questionHi": "भारत के मिसाइल मैन की आत्मकथा 'विंग्स ऑफ फायर' (अग्नि की उड़ान) किसने लिखी?",
+      "optionsEn": [
+        "Homi Bhabha",
+        "C. V. Raman",
+        "A. P. J. Abdul Kalam (with Arun Tiwari)",
+        "Vikram Sarabhai"
+      ],
+      "optionsHi": [
+        "Homi Bhabha",
+        "C. V. Raman",
+        "A. P. J. Abdul Kalam (with Arun Tiwari)",
+        "Vikram Sarabhai"
+      ],
+      "correctIndex": 2,
+      "trick": "Dr. Kalam ki inspirational autobiography—Wings of Fire & Ignited Minds."
+    },
+    {
+      "id": "static_books_authors_100_q074",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Playing It My Way'?",
+      "questionHi": "'प्लेइंग इट माय वे' किस खिलाड़ी की आत्मकथा है?",
+      "optionsEn": [
+        "Virender Sehwag",
+        "Sachin Tendulkar",
+        "Sourav Ganguly",
+        "Virat Kohli"
+      ],
+      "optionsHi": [
+        "Virender Sehwag",
+        "Sachin Tendulkar",
+        "Sourav Ganguly",
+        "Virat Kohli"
+      ],
+      "correctIndex": 1,
+      "trick": "Master Blaster Sachin Tendulkar ki autobiography—Playing It My Way."
+    },
+    {
+      "id": "static_books_authors_100_q075",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'A Century Is Not Enough'?",
+      "questionHi": "'अ सेंचुरी इज़ नॉट इनफ' किस क्रिकेटर की आत्मकथा है?",
+      "optionsEn": [
+        "Sachin Tendulkar",
+        "Rahul Dravid",
+        "Sourav Ganguly",
+        "Yuvraj Singh"
+      ],
+      "optionsHi": [
+        "Sachin Tendulkar",
+        "Rahul Dravid",
+        "Sourav Ganguly",
+        "Yuvraj Singh"
+      ],
+      "correctIndex": 2,
+      "trick": "Dada Sourav Ganguly ki kitab—A Century Is Not Enough."
+    },
+    {
+      "id": "static_books_authors_100_q076",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Test of My Life'?",
+      "questionHi": "'द टेस्ट ऑफ माय लाइफ' किस क्रिकेटर की आत्मकथा है?",
+      "optionsEn": [
+        "Yuvraj Singh",
+        "Anil Kumble",
+        "Kapil Dev",
+        "Sachin Tendulkar"
+      ],
+      "optionsHi": [
+        "Yuvraj Singh",
+        "Anil Kumble",
+        "Kapil Dev",
+        "Sachin Tendulkar"
+      ],
+      "correctIndex": 0,
+      "trick": "Cancer se ladkar jeetne ki kahani—Yuvraj Singh."
+    },
+    {
+      "id": "static_books_authors_100_q077",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Straight from the Heart'?",
+      "questionHi": "'स्ट्रेट फ्रॉम द हार्ट' किस क्रिकेटर की आत्मकथा है?",
+      "optionsEn": [
+        "Sachin Tendulkar",
+        "Kapil Dev",
+        "Sunil Gavaskar",
+        "M. S. Dhoni"
+      ],
+      "optionsHi": [
+        "Sachin Tendulkar",
+        "Kapil Dev",
+        "Sunil Gavaskar",
+        "M. S. Dhoni"
+      ],
+      "correctIndex": 1,
+      "trick": "1983 World Cup hero Kapil Dev—Straight from the Heart."
+    },
+    {
+      "id": "static_books_authors_100_q078",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Unbreakable', the autobiography of an Olympic boxing medallist?",
+      "questionHi": "ओलंपिक मुक्केबाजी पदक विजेता की आत्मकथा 'अनब्रेकेबल' किसने लिखी?",
+      "optionsEn": [
+        "Mary Kom",
+        "Nikhat Zareen",
+        "Vijender Singh",
+        "Lovlina Borgohain"
+      ],
+      "optionsHi": [
+        "Mary Kom",
+        "Nikhat Zareen",
+        "Vijender Singh",
+        "Lovlina Borgohain"
+      ],
+      "correctIndex": 0,
+      "trick": "Manipur ki 6-time world champ Mary Kom—Unbreakable."
+    },
+    {
+      "id": "static_books_authors_100_q079",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Race of My Life'?",
+      "questionHi": "'द रेस ऑफ माय लाइफ' किस भारतीय एथलीट की आत्मकथा है?",
+      "optionsEn": [
+        "Neeraj Chopra",
+        "Milkha Singh",
+        "P. T. Usha",
+        "Abhinav Bindra"
+      ],
+      "optionsHi": [
+        "Neeraj Chopra",
+        "Milkha Singh",
+        "P. T. Usha",
+        "Abhinav Bindra"
+      ],
+      "correctIndex": 1,
+      "trick": "Flying Sikh Milkha Singh ki kahani (Bhaag Milkha Bhaag)."
+    },
+    {
+      "id": "static_books_authors_100_q080",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'A Shot at History'?",
+      "questionHi": "'अ शॉट एट हिस्ट्री' किस ओलंपिक स्वर्ण पदक विजेता की आत्मकथा है?",
+      "optionsEn": [
+        "Manu Bhaker",
+        "Neeraj Chopra",
+        "Gagan Narang",
+        "Abhinav Bindra"
+      ],
+      "optionsHi": [
+        "Manu Bhaker",
+        "Neeraj Chopra",
+        "Gagan Narang",
+        "Abhinav Bindra"
+      ],
+      "correctIndex": 3,
+      "trick": "2008 Beijing gold medalist shooter—Abhinav Bindra."
+    },
+    {
+      "id": "static_books_authors_100_q081",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Mind Master: Winning Lessons from a Champion's Life'?",
+      "questionHi": "'माइंड मास्टर' किस शतरंज दिग्गज की आत्मकथा है?",
+      "optionsEn": [
+        "Koneru Humpy",
+        "Viswanathan Anand",
+        "D. Gukesh",
+        "R. Praggnanandhaa"
+      ],
+      "optionsHi": [
+        "Koneru Humpy",
+        "Viswanathan Anand",
+        "D. Gukesh",
+        "R. Praggnanandhaa"
+      ],
+      "correctIndex": 1,
+      "trick": "5-time World Chess Champion Vishy Anand—Mind Master."
+    },
+    {
+      "id": "static_books_authors_100_q082",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Ace Against Odds'?",
+      "questionHi": "'एस अगेंस्ट ऑड्स' किस टेनिस खिलाड़ी की आत्मकथा है?",
+      "optionsEn": [
+        "Mahesh Bhupathi",
+        "Leander Paes",
+        "P. V. Sindhu",
+        "Sania Mirza"
+      ],
+      "optionsHi": [
+        "Mahesh Bhupathi",
+        "Leander Paes",
+        "P. V. Sindhu",
+        "Sania Mirza"
+      ],
+      "correctIndex": 3,
+      "trick": "Tennis star Sania Mirza ki autobiography—Ace Against Odds."
+    },
+    {
+      "id": "static_books_authors_100_q083",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'An Era of Darkness' and 'Why I Am a Hindu'?",
+      "questionHi": "'एन एरा ऑफ डार्कनेस' और 'व्हाई आई एम अ हिंदू' किसने लिखी हैं?",
+      "optionsEn": [
+        "Chetan Bhagat",
+        "Ramachandra Guha",
+        "Shashi Tharoor",
+        "Amartya Sen"
+      ],
+      "optionsHi": [
+        "Chetan Bhagat",
+        "Ramachandra Guha",
+        "Shashi Tharoor",
+        "Amartya Sen"
+      ],
+      "correctIndex": 2,
+      "trick": "Angrezi bhasha ke wizard Shashi Tharoor (British loot par An Era of Darkness)."
+    },
+    {
+      "id": "static_books_authors_100_q084",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Argumentative Indian'?",
+      "questionHi": "'द आर्गुमेंटेटिव इंडियन' किसने लिखी थी?",
+      "optionsEn": [
+        "Raghuram Rajan",
+        "Amartya Sen",
+        "Shashi Tharoor",
+        "Abhijit Banerjee"
+      ],
+      "optionsHi": [
+        "Raghuram Rajan",
+        "Amartya Sen",
+        "Shashi Tharoor",
+        "Abhijit Banerjee"
+      ],
+      "correctIndex": 1,
+      "trick": "1998 Economics Nobel laureate Amartya Sen ki classic book."
+    },
+    {
+      "id": "static_books_authors_100_q085",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'I Do What I Do'?",
+      "questionHi": "'आई डू व्हाट आई डू' किस पूर्व RBI गवर्नर ने लिखी है?",
+      "optionsEn": [
+        "Urjit Patel",
+        "Manmohan Singh",
+        "Raghuram Rajan",
+        "D. Subbarao"
+      ],
+      "optionsHi": [
+        "Urjit Patel",
+        "Manmohan Singh",
+        "Raghuram Rajan",
+        "D. Subbarao"
+      ],
+      "correctIndex": 2,
+      "trick": "Former RBI Governor Raghuram Rajan (Overdraft = Urjit Patel)."
+    },
+    {
+      "id": "static_books_authors_100_q086",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'A Brief History of Time'?",
+      "questionHi": "'अ ब्रीफ हिस्ट्री ऑफ टाइम' किसने लिखी थी?",
+      "optionsEn": [
+        "Stephen Hawking",
+        "Albert Einstein",
+        "Richard Feynman",
+        "Carl Sagan"
+      ],
+      "optionsHi": [
+        "Stephen Hawking",
+        "Albert Einstein",
+        "Richard Feynman",
+        "Carl Sagan"
+      ],
+      "correctIndex": 0,
+      "trick": "Black holes aur universe par scientist Stephen Hawking ki bestseller."
+    },
+    {
+      "id": "static_books_authors_100_q087",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Origin of Species' (1859)?",
+      "questionHi": "'द ओरिजिन ऑफ स्पीशीज़' (1859) किसने लिखी थी?",
+      "optionsEn": [
+        "Isaac Newton",
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Gregor Mendel"
+      ],
+      "optionsHi": [
+        "Isaac Newton",
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Gregor Mendel"
+      ],
+      "correctIndex": 1,
+      "trick": "Theory of Evolution—Charles Darwin (1859)."
+    },
+    {
+      "id": "static_books_authors_100_q088",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Das Kapital' and co-authored 'The Communist Manifesto'?",
+      "questionHi": "'दास कैपिटल' किसने लिखी और 'कम्युनिस्ट मैनिफेस्टो' के सह-लेखक कौन थे?",
+      "optionsEn": [
+        "Karl Marx",
+        "Vladimir Lenin",
+        "Max Weber",
+        "Friedrich Nietzsche"
+      ],
+      "optionsHi": [
+        "Karl Marx",
+        "Vladimir Lenin",
+        "Max Weber",
+        "Friedrich Nietzsche"
+      ],
+      "correctIndex": 0,
+      "trick": "Samajwad ke janak Karl Marx (with Friedrich Engels)."
+    },
+    {
+      "id": "static_books_authors_100_q089",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Wealth of Nations' (1776)?",
+      "questionHi": "'द वेल्थ ऑफ नेशंस' (1776) किसने लिखी थी?",
+      "optionsEn": [
+        "David Ricardo",
+        "Adam Smith",
+        "Karl Marx",
+        "John Maynard Keynes"
+      ],
+      "optionsHi": [
+        "David Ricardo",
+        "Adam Smith",
+        "Karl Marx",
+        "John Maynard Keynes"
+      ],
+      "correctIndex": 1,
+      "trick": "Father of Modern Economics—Adam Smith (Invisible hand)."
+    },
+    {
+      "id": "static_books_authors_100_q090",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'War and Peace' and 'Anna Karenina'?",
+      "questionHi": "'वॉर एंड पीस' और 'अन्ना करेनिना' किसने लिखे थे?",
+      "optionsEn": [
+        "Anton Chekhov",
+        "Fyodor Dostoevsky",
+        "Leo Tolstoy",
+        "Maxim Gorky"
+      ],
+      "optionsHi": [
+        "Anton Chekhov",
+        "Fyodor Dostoevsky",
+        "Leo Tolstoy",
+        "Maxim Gorky"
+      ],
+      "correctIndex": 2,
+      "trick": "Gandhiji ke favourite Russian lekhak—Leo Tolstoy."
+    },
+    {
+      "id": "static_books_authors_100_q091",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote '1984' and 'Animal Farm'?",
+      "questionHi": "'1984' और 'एनिमल फार्म' किसने लिखे थे?",
+      "optionsEn": [
+        "H. G. Wells",
+        "Aldous Huxley",
+        "Charles Dickens",
+        "George Orwell"
+      ],
+      "optionsHi": [
+        "H. G. Wells",
+        "Aldous Huxley",
+        "Charles Dickens",
+        "George Orwell"
+      ],
+      "correctIndex": 3,
+      "trick": "Bihar (Motihari) me janme George Orwell—'Big Brother is watching you'."
+    },
+    {
+      "id": "static_books_authors_100_q092",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'To Kill a Mockingbird'?",
+      "questionHi": "'टू किल अ मॉकिंगबर्ड' किसने लिखी थी?",
+      "optionsEn": [
+        "Harper Lee",
+        "Mark Twain",
+        "John Steinbeck",
+        "Ernest Hemingway"
+      ],
+      "optionsHi": [
+        "Harper Lee",
+        "Mark Twain",
+        "John Steinbeck",
+        "Ernest Hemingway"
+      ],
+      "correctIndex": 0,
+      "trick": "Atticus Finch aur racism ke khilaf Pulitzer-winning classic—Harper Lee."
+    },
+    {
+      "id": "static_books_authors_100_q093",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Alchemist'?",
+      "questionHi": "'द अल्केमिस्ट' किसने लिखी थी?",
+      "optionsEn": [
+        "Dan Brown",
+        "J. K. Rowling",
+        "Gabriel Garcia Marquez",
+        "Paulo Coelho"
+      ],
+      "optionsHi": [
+        "Dan Brown",
+        "J. K. Rowling",
+        "Gabriel Garcia Marquez",
+        "Paulo Coelho"
+      ],
+      "correctIndex": 3,
+      "trick": "Santiago ki sapne ki yatra—Brazilian author Paulo Coelho."
+    },
+    {
+      "id": "static_books_authors_100_q094",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'A Long Walk to Freedom'?",
+      "questionHi": "'अ लॉन्ग वॉक टू फ्रीडम' किसने लिखी थी?",
+      "optionsEn": [
+        "Barack Obama",
+        "Nelson Mandela",
+        "Martin Luther King Jr.",
+        "Desmond Tutu"
+      ],
+      "optionsHi": [
+        "Barack Obama",
+        "Nelson Mandela",
+        "Martin Luther King Jr.",
+        "Desmond Tutu"
+      ],
+      "correctIndex": 1,
+      "trick": "27 saal jail me rehne wale South Africa ke hero—Nelson Mandela."
+    },
+    {
+      "id": "static_books_authors_100_q095",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Republic'?",
+      "questionHi": "'द रिपब्लिक' किसने लिखी थी?",
+      "optionsEn": [
+        "Plato",
+        "Herodotus",
+        "Socrates",
+        "Aristotle"
+      ],
+      "optionsHi": [
+        "Plato",
+        "Herodotus",
+        "Socrates",
+        "Aristotle"
+      ],
+      "correctIndex": 0,
+      "trick": "Socrates ke shishya aur Aristotle ke guru—Plato (The Republic)."
+    },
+    {
+      "id": "static_books_authors_100_q096",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'The Prince'?",
+      "questionHi": "'द प्रिंस' किसने लिखी थी?",
+      "optionsEn": [
+        "Plato",
+        "Thomas Hobbes",
+        "Niccolo Machiavelli",
+        "Rousseau"
+      ],
+      "optionsHi": [
+        "Plato",
+        "Thomas Hobbes",
+        "Niccolo Machiavelli",
+        "Rousseau"
+      ],
+      "correctIndex": 2,
+      "trick": "Italian political thinker Machiavelli—'Europe ka Chanakya'."
+    },
+    {
+      "id": "static_books_authors_100_q097",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Hamlet', 'Macbeth', and 'Romeo and Juliet'?",
+      "questionHi": "'हैमलेट', 'मैकबेथ' और 'रोमियो एंड जूलियट' किसने लिखे थे?",
+      "optionsEn": [
+        "John Milton",
+        "Charles Dickens",
+        "William Wordsworth",
+        "William Shakespeare"
+      ],
+      "optionsHi": [
+        "John Milton",
+        "Charles Dickens",
+        "William Wordsworth",
+        "William Shakespeare"
+      ],
+      "correctIndex": 3,
+      "trick": "Bard of Avon William Shakespeare—English drama ke baadshah."
+    },
+    {
+      "id": "static_books_authors_100_q098",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Oliver Twist' and 'A Tale of Two Cities'?",
+      "questionHi": "'ऑलिवर ट्विस्ट' और 'अ टेल ऑफ टू सिटीज़' किसने लिखे थे?",
+      "optionsEn": [
+        "William Shakespeare",
+        "Jane Austen",
+        "George Orwell",
+        "Charles Dickens"
+      ],
+      "optionsHi": [
+        "William Shakespeare",
+        "Jane Austen",
+        "George Orwell",
+        "Charles Dickens"
+      ],
+      "correctIndex": 3,
+      "trick": "Victorian England ke master storyteller—Charles Dickens."
+    },
+    {
+      "id": "static_books_authors_100_q099",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote 'Pride and Prejudice'?",
+      "questionHi": "'प्राइड एंड प्रेजुडिस' किसने लिखा था?",
+      "optionsEn": [
+        "Mary Shelley",
+        "Virginia Woolf",
+        "Emily Bronte",
+        "Jane Austen"
+      ],
+      "optionsHi": [
+        "Mary Shelley",
+        "Virginia Woolf",
+        "Emily Bronte",
+        "Jane Austen"
+      ],
+      "correctIndex": 3,
+      "trick": "Elizabeth Bennet aur Mr. Darcy ki classic novel—Jane Austen."
+    },
+    {
+      "id": "static_books_authors_100_q100",
+      "ruleId": 0,
+      "topic": "Books & Authors",
+      "questionEn": "Who wrote the 'Harry Potter' fantasy series?",
+      "questionHi": "'हैरी पॉटर' फैंटेसी श्रृंखला किसने लिखी थी?",
+      "optionsEn": [
+        "J. R. R. Tolkien",
+        "C. S. Lewis",
+        "George R. R. Martin",
+        "J. K. Rowling"
+      ],
+      "optionsHi": [
+        "J. R. R. Tolkien",
+        "C. S. Lewis",
+        "George R. R. Martin",
+        "J. K. Rowling"
+      ],
+      "correctIndex": 3,
+      "trick": "Hogwarts ki duniya banane wali British author—J. K. Rowling."
+    }
+  ]
+}

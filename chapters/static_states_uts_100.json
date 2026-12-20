@@ -1,0 +1,2115 @@
+{
+  "id": "static_states_uts_100",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "States, UTs, Capitals & Indian Firsts (100 PYQs)",
+  "subtitle": "High-yield SSC & Railway States, Borders, Capitals & Firsts",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "static_states_uts_100_q001",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state shares its border with the maximum number of other Indian states (8 states and 1 UT)?",
+      "questionHi": "कौन सा भारतीय राज्य अधिकतम अन्य भारतीय राज्यों (8 राज्यों और 1 केंद्र शासित प्रदेश) के साथ अपनी सीमा साझा करता है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Assam",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Assam",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "correctIndex": 3,
+      "trick": "UP sabka boss hai—8 rajya aur Delhi UT milakar sabse zyada padosi."
+    },
+    {
+      "id": "static_states_uts_100_q002",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Tripura?",
+      "questionHi": "त्रिपुरा की राजधानी क्या है?",
+      "optionsEn": [
+        "Aizawl",
+        "Agartala",
+        "Kohima",
+        "Imphal"
+      ],
+      "optionsHi": [
+        "Aizawl",
+        "Agartala",
+        "Kohima",
+        "Imphal"
+      ],
+      "correctIndex": 1,
+      "trick": "Tripura me 'Agarbatti' ki khushboo—Agartala."
+    },
+    {
+      "id": "static_states_uts_100_q003",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Arunachal Pradesh?",
+      "questionHi": "अरुणाचल प्रदेश की राजधानी क्या है?",
+      "optionsEn": [
+        "Gangtok",
+        "Shillong",
+        "Itanagar",
+        "Dispur"
+      ],
+      "optionsHi": [
+        "Gangtok",
+        "Shillong",
+        "Itanagar",
+        "Dispur"
+      ],
+      "correctIndex": 2,
+      "trick": "Arun ne 'It' (brick) se apna nagar banaya—Itanagar."
+    },
+    {
+      "id": "static_states_uts_100_q004",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Mizoram?",
+      "questionHi": "मिज़ोरम की राजधानी क्या है?",
+      "optionsEn": [
+        "Kohima",
+        "Agartala",
+        "Shillong",
+        "Aizawl"
+      ],
+      "optionsHi": [
+        "Kohima",
+        "Agartala",
+        "Shillong",
+        "Aizawl"
+      ],
+      "correctIndex": 3,
+      "trick": "Mizo ki 'Aiz' (eyes) badi pyari hain—Aizawl."
+    },
+    {
+      "id": "static_states_uts_100_q005",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Nagaland?",
+      "questionHi": "नागालैंड की राजधानी क्या है?",
+      "optionsEn": [
+        "Dispur",
+        "Kohima",
+        "Aizawl",
+        "Imphal"
+      ],
+      "optionsHi": [
+        "Dispur",
+        "Kohima",
+        "Aizawl",
+        "Imphal"
+      ],
+      "correctIndex": 1,
+      "trick": "Naag se 'Koi' nahi bhidta—Kohima."
+    },
+    {
+      "id": "static_states_uts_100_q006",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Manipur?",
+      "questionHi": "मणिपुर की राजधानी क्या है?",
+      "optionsEn": [
+        "Imphal",
+        "Kohima",
+        "Agartala",
+        "Aizawl"
+      ],
+      "optionsHi": [
+        "Imphal",
+        "Kohima",
+        "Agartala",
+        "Aizawl"
+      ],
+      "correctIndex": 0,
+      "trick": "Mani se bana 'Phal' (fruit) yaad rakho—Imphal."
+    },
+    {
+      "id": "static_states_uts_100_q007",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Meghalaya?",
+      "questionHi": "मेघालय की राजधानी क्या है?",
+      "optionsEn": [
+        "Itanagar",
+        "Gangtok",
+        "Dispur",
+        "Shillong"
+      ],
+      "optionsHi": [
+        "Itanagar",
+        "Gangtok",
+        "Dispur",
+        "Shillong"
+      ],
+      "correctIndex": 3,
+      "trick": "Megh (baadal) jab barse toh 'Shillong' ke pahaad chamke."
+    },
+    {
+      "id": "static_states_uts_100_q008",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Sikkim?",
+      "questionHi": "सिक्किम की राजधानी क्या है?",
+      "optionsEn": [
+        "Shillong",
+        "Itanagar",
+        "Gangtok",
+        "Kohima"
+      ],
+      "optionsHi": [
+        "Shillong",
+        "Itanagar",
+        "Gangtok",
+        "Kohima"
+      ],
+      "correctIndex": 2,
+      "trick": "Sikkim ki 'Ganga' jaisi taazi hawa—Gangtok."
+    },
+    {
+      "id": "static_states_uts_100_q009",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Assam?",
+      "questionHi": "असम की राजधानी क्या है?",
+      "optionsEn": [
+        "Shillong",
+        "Dispur",
+        "Itanagar",
+        "Guwahati"
+      ],
+      "optionsHi": [
+        "Shillong",
+        "Dispur",
+        "Itanagar",
+        "Guwahati"
+      ],
+      "correctIndex": 1,
+      "trick": "Guwahati bada shehar hai, par Assam ki rajdhani 'Dispur' hai."
+    },
+    {
+      "id": "static_states_uts_100_q010",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the summer capital of Uttarakhand?",
+      "questionHi": "उत्तराखंड की ग्रीष्मकालीन राजधानी क्या है?",
+      "optionsEn": [
+        "Dehradun",
+        "Gairsain",
+        "Nainital",
+        "Haldwani"
+      ],
+      "optionsHi": [
+        "Dehradun",
+        "Gairsain",
+        "Nainital",
+        "Haldwani"
+      ],
+      "correctIndex": 1,
+      "trick": "Garmi me 'Gair' (Gairsain), sardi me 'Dehra' (Dehradun)."
+    },
+    {
+      "id": "static_states_uts_100_q011",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the winter capital of Himachal Pradesh?",
+      "questionHi": "हिमाचल प्रदेश की शीतकालीन राजधानी क्या है?",
+      "optionsEn": [
+        "Kullu",
+        "Dharamshala",
+        "Manali",
+        "Shimla"
+      ],
+      "optionsHi": [
+        "Kullu",
+        "Dharamshala",
+        "Manali",
+        "Shimla"
+      ],
+      "correctIndex": 1,
+      "trick": "Thand me 'Dharamshala' ki dhoop, garmi me Shimla ka maza."
+    },
+    {
+      "id": "static_states_uts_100_q012",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state has the longest coastline?",
+      "questionHi": "भारत के किस राज्य की तटरेखा सबसे लंबी है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Maharashtra",
+        "Tamil Nadu",
+        "Gujarat"
+      ],
+      "correctIndex": 3,
+      "trick": "Gujarat ke paas samundar ka sabse bada 'Ghera' hai (~1,600 km)."
+    },
+    {
+      "id": "static_states_uts_100_q013",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Union Territory has the longest coastline in India?",
+      "questionHi": "भारत में किस केंद्र शासित प्रदेश की तटरेखा सबसे लंबी है?",
+      "optionsEn": [
+        "Lakshadweep",
+        "Andaman and Nicobar Islands",
+        "Dadra and Nagar Haveli and Daman and Diu",
+        "Puducherry"
+      ],
+      "optionsHi": [
+        "Lakshadweep",
+        "Andaman and Nicobar Islands",
+        "Dadra and Nagar Haveli and Daman and Diu",
+        "Puducherry"
+      ],
+      "correctIndex": 1,
+      "trick": "Andaman-Nicobar ke saikdon dweep milkar sabse lambi coastline banate hain."
+    },
+    {
+      "id": "static_states_uts_100_q014",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of the Union Territory of Lakshadweep?",
+      "questionHi": "लक्षद्वीप केंद्र शासित प्रदेश की राजधानी क्या है?",
+      "optionsEn": [
+        "Port Blair",
+        "Daman",
+        "Silvassa",
+        "Kavaratti"
+      ],
+      "optionsHi": [
+        "Port Blair",
+        "Daman",
+        "Silvassa",
+        "Kavaratti"
+      ],
+      "correctIndex": 3,
+      "trick": "Lakshya poora karne ko 'Cover' (Kavaratti) karo."
+    },
+    {
+      "id": "static_states_uts_100_q015",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of the Union Territory of Dadra and Nagar Haveli and Daman and Diu?",
+      "questionHi": "दादरा और नगर हवेली तथा दमन और दीव केंद्र शासित प्रदेश की राजधानी क्या है?",
+      "optionsEn": [
+        "Silvassa",
+        "Daman",
+        "Kavaratti",
+        "Diu"
+      ],
+      "optionsHi": [
+        "Silvassa",
+        "Daman",
+        "Kavaratti",
+        "Diu"
+      ],
+      "correctIndex": 1,
+      "trick": "2020 ke merger ke baad Daman ban gaya boss capital."
+    },
+    {
+      "id": "static_states_uts_100_q016",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Andaman and Nicobar Islands?",
+      "questionHi": "अंडमान और निकोबार द्वीप समूह की राजधानी क्या है?",
+      "optionsEn": [
+        "Kavaratti",
+        "Puducherry",
+        "Sri Vijaya Puram (Port Blair)",
+        "Daman"
+      ],
+      "optionsHi": [
+        "Kavaratti",
+        "Puducherry",
+        "Sri Vijaya Puram (Port Blair)",
+        "Daman"
+      ],
+      "correctIndex": 2,
+      "trick": "Port Blair ka naya naam Chola vijay par 'Sri Vijaya Puram' rakha gaya."
+    },
+    {
+      "id": "static_states_uts_100_q017",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Ladakh?",
+      "questionHi": "लद्दाख की राजधानी क्या है?",
+      "optionsEn": [
+        "Jammu",
+        "Srinagar",
+        "Kargil",
+        "Leh"
+      ],
+      "optionsHi": [
+        "Jammu",
+        "Srinagar",
+        "Kargil",
+        "Leh"
+      ],
+      "correctIndex": 3,
+      "trick": "Ladakh ka dil 'Leh'—duniya ki sabse khoobsurat desert highway."
+    },
+    {
+      "id": "static_states_uts_100_q018",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state shares an international border with Bhutan, Nepal, and China (all three)?",
+      "questionHi": "कौन सा भारतीय राज्य भूटान, नेपाल और चीन (तीनों) के साथ अंतर्राष्ट्रीय सीमा साझा करता है?",
+      "optionsEn": [
+        "Sikkim",
+        "Assam",
+        "Arunachal Pradesh",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "Sikkim",
+        "Assam",
+        "Arunachal Pradesh",
+        "West Bengal"
+      ],
+      "correctIndex": 0,
+      "trick": "Sikkim teen deshon ke beech chhota sa 'Sandwich' hai—Nepal, China, Bhutan."
+    },
+    {
+      "id": "static_states_uts_100_q019",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which state is surrounded by Bangladesh on three sides?",
+      "questionHi": "कौन सा राज्य तीन तरफ से बांग्लादेश से घिरा हुआ है?",
+      "optionsEn": [
+        "Mizoram",
+        "Assam",
+        "Tripura",
+        "Meghalaya"
+      ],
+      "optionsHi": [
+        "Mizoram",
+        "Assam",
+        "Tripura",
+        "Meghalaya"
+      ],
+      "correctIndex": 2,
+      "trick": "Tripura me 'Tri' matlab teen—teen taraf se Bangladesh."
+    },
+    {
+      "id": "static_states_uts_100_q020",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state shares the longest international border with Bangladesh?",
+      "questionHi": "कौन सा भारतीय राज्य बांग्लादेश के साथ सबसे लंबी अंतर्राष्ट्रीय सीमा साझा करता है?",
+      "optionsEn": [
+        "West Bengal",
+        "Tripura",
+        "Assam",
+        "Meghalaya"
+      ],
+      "optionsHi": [
+        "West Bengal",
+        "Tripura",
+        "Assam",
+        "Meghalaya"
+      ],
+      "correctIndex": 0,
+      "trick": "Purana Bengal hi toot kar Bangladesh bana, isliye West Bengal ki boundary sabse lambi."
+    },
+    {
+      "id": "static_states_uts_100_q021",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "What is the capital of Goa?",
+      "questionHi": "गोवा की राजधानी क्या है?",
+      "optionsEn": [
+        "Mapusa",
+        "Panaji",
+        "Vasco da Gama",
+        "Margao"
+      ],
+      "optionsHi": [
+        "Mapusa",
+        "Panaji",
+        "Vasco da Gama",
+        "Margao"
+      ],
+      "correctIndex": 1,
+      "trick": "Mandovi nadi ke kinare 'Pan-ji'—Goa ki khoobsurat rajdhani."
+    },
+    {
+      "id": "static_states_uts_100_q022",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state shares its border with ONLY Assam among Indian states?",
+      "questionHi": "भारत के राज्यों में से कौन सा राज्य केवल असम के साथ अपनी सीमा साझा करता है?",
+      "optionsEn": [
+        "Nagaland",
+        "Meghalaya",
+        "Tripura",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "Nagaland",
+        "Meghalaya",
+        "Tripura",
+        "Manipur"
+      ],
+      "correctIndex": 1,
+      "trick": "Meghalaya ke sirf ek hi Indian padosi hai—Assam (dusri taraf Bangladesh)."
+    },
+    {
+      "id": "static_states_uts_100_q023",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which state is the only Indian state to share a border with Sikkim?",
+      "questionHi": "सिक्किम के साथ सीमा साझा करने वाला एकमात्र भारतीय राज्य कौन सा है?",
+      "optionsEn": [
+        "Bihar",
+        "Assam",
+        "Arunachal Pradesh",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "Bihar",
+        "Assam",
+        "Arunachal Pradesh",
+        "West Bengal"
+      ],
+      "correctIndex": 3,
+      "trick": "Siliguri 'Chicken Neck' se West Bengal akela Sikkim ko jodta hai."
+    },
+    {
+      "id": "static_states_uts_100_q024",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "How many Indian states share a border with Myanmar?",
+      "questionHi": "कितने भारतीय राज्य म्यांमार के साथ सीमा साझा करते हैं?",
+      "optionsEn": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "optionsHi": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "Aruna, Naga, Mani, Mizo—ARUNAMAMI (4 states) Myanmar se lagte hain."
+    },
+    {
+      "id": "static_states_uts_100_q025",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state shares the longest border with Myanmar?",
+      "questionHi": "कौन सा भारतीय राज्य म्यांमार के साथ सबसे लंबी सीमा साझा करता है?",
+      "optionsEn": [
+        "Nagaland",
+        "Arunachal Pradesh",
+        "Manipur",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "Nagaland",
+        "Arunachal Pradesh",
+        "Manipur",
+        "Mizoram"
+      ],
+      "correctIndex": 1,
+      "trick": "North-East ka sabse bada state Arunachal hi Myanmar se sabse lamba judta hai."
+    },
+    {
+      "id": "static_states_uts_100_q026",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state does NOT share a border with China?",
+      "questionHi": "निम्नलिखित में से कौन सा भारतीय राज्य चीन के साथ सीमा साझा नहीं करता है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Assam",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Assam",
+        "Arunachal Pradesh"
+      ],
+      "correctIndex": 2,
+      "trick": "Assam beech me chhupa hai—China border se door, Bhutan aur Bangladesh ke paas."
+    },
+    {
+      "id": "static_states_uts_100_q027",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state does NOT share a border with Nepal?",
+      "questionHi": "निम्नलिखित में से कौन सा भारतीय राज्य नेपाल के साथ सीमा साझा नहीं करता है?",
+      "optionsEn": [
+        "Uttarakhand",
+        "Sikkim",
+        "Bihar",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "Uttarakhand",
+        "Sikkim",
+        "Bihar",
+        "Jharkhand"
+      ],
+      "correctIndex": 3,
+      "trick": "Nepal ka border: UP, UK, Bihar, WB, Sikkim—Jharkhand neeche reh jata hai."
+    },
+    {
+      "id": "static_states_uts_100_q028",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state does NOT share a border with Bhutan?",
+      "questionHi": "निम्नलिखित में से कौन सा भारतीय राज्य भूटान के साथ सीमा साझा नहीं करता है?",
+      "optionsEn": [
+        "West Bengal",
+        "Arunachal Pradesh",
+        "Meghalaya",
+        "Assam"
+      ],
+      "optionsHi": [
+        "West Bengal",
+        "Arunachal Pradesh",
+        "Meghalaya",
+        "Assam"
+      ],
+      "correctIndex": 2,
+      "trick": "Bhutan ko 4 states choote hain—SAAB (Sikkim, Arunachal, Assam, Bengal), Meghalaya nahi."
+    },
+    {
+      "id": "static_states_uts_100_q029",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state does NOT share a border with Pakistan?",
+      "questionHi": "निम्नलिखित में से कौन सा भारतीय राज्य पाकिस्तान के साथ सीमा साझा नहीं करता है?",
+      "optionsEn": [
+        "Haryana",
+        "Rajasthan",
+        "Punjab",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "Haryana",
+        "Rajasthan",
+        "Punjab",
+        "Gujarat"
+      ],
+      "correctIndex": 0,
+      "trick": "Pakistan border: Gujarat, Rajasthan, Punjab (states) + J&K, Ladakh (UTs)—Haryana andar hai."
+    },
+    {
+      "id": "static_states_uts_100_q030",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state is the smallest by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे छोटा राज्य कौन सा है?",
+      "optionsEn": [
+        "Sikkim",
+        "Nagaland",
+        "Goa",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "Sikkim",
+        "Nagaland",
+        "Goa",
+        "Tripura"
+      ],
+      "correctIndex": 2,
+      "trick": "Goa chhota packet bada dhamaka—area me sabse chhota (3,702 sq km)."
+    },
+    {
+      "id": "static_states_uts_100_q031",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state is the smallest by population?",
+      "questionHi": "जनसंख्या के अनुसार भारत का सबसे छोटा राज्य कौन सा है?",
+      "optionsEn": [
+        "Goa",
+        "Arunachal Pradesh",
+        "Mizoram",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "Goa",
+        "Arunachal Pradesh",
+        "Mizoram",
+        "Sikkim"
+      ],
+      "correctIndex": 3,
+      "trick": "Area me Goa chhota, par population me Sikkim sabse chhota hai."
+    },
+    {
+      "id": "static_states_uts_100_q032",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Indian state is the largest by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राज्य कौन सा है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "correctIndex": 3,
+      "trick": "Raja ki zameen sabse badi—Rajasthan (R-MP-M-UP order)."
+    },
+    {
+      "id": "static_states_uts_100_q033",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Union Territory is the largest by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा केंद्र शासित प्रदेश कौन सा है?",
+      "optionsEn": [
+        "Delhi",
+        "Andaman and Nicobar Islands",
+        "Ladakh",
+        "Jammu and Kashmir"
+      ],
+      "optionsHi": [
+        "Delhi",
+        "Andaman and Nicobar Islands",
+        "Ladakh",
+        "Jammu and Kashmir"
+      ],
+      "correctIndex": 2,
+      "trick": "Jammu-Kashmir split ke baad Ladakh area me sabse bada UT ban gaya."
+    },
+    {
+      "id": "static_states_uts_100_q034",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which Union Territory is the smallest by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे छोटा केंद्र शासित प्रदेश कौन सा है?",
+      "optionsEn": [
+        "Delhi",
+        "Puducherry",
+        "Chandigarh",
+        "Lakshadweep"
+      ],
+      "optionsHi": [
+        "Delhi",
+        "Puducherry",
+        "Chandigarh",
+        "Lakshadweep"
+      ],
+      "correctIndex": 3,
+      "trick": "Sirf 32 sq km me simta Lakshadweep sabse chhota UT hai."
+    },
+    {
+      "id": "static_states_uts_100_q035",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Gujarat?",
+      "questionHi": "गुजरात का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Indian Elephant",
+        "Bengal Tiger",
+        "Blackbuck",
+        "Asiatic Lion"
+      ],
+      "optionsHi": [
+        "Indian Elephant",
+        "Bengal Tiger",
+        "Blackbuck",
+        "Asiatic Lion"
+      ],
+      "correctIndex": 3,
+      "trick": "Gir ke jungle ka raja—Asiatic Lion Gujarat ki shaan hai."
+    },
+    {
+      "id": "static_states_uts_100_q036",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Assam?",
+      "questionHi": "असम का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Red Panda",
+        "Sangai Deer",
+        "One-horned Rhinoceros",
+        "Clouded Leopard"
+      ],
+      "optionsHi": [
+        "Red Panda",
+        "Sangai Deer",
+        "One-horned Rhinoceros",
+        "Clouded Leopard"
+      ],
+      "correctIndex": 2,
+      "trick": "Kaziranga ka 'Ek Seeng wala Genda' Assam ka state animal hai."
+    },
+    {
+      "id": "static_states_uts_100_q037",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Manipur?",
+      "questionHi": "मणिपुर का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Mithun",
+        "Sangai (Brow-antlered Deer)",
+        "Hoolock Gibbon",
+        "Red Panda"
+      ],
+      "optionsHi": [
+        "Mithun",
+        "Sangai (Brow-antlered Deer)",
+        "Hoolock Gibbon",
+        "Red Panda"
+      ],
+      "correctIndex": 1,
+      "trick": "Loktak lake par naachne wala 'Sangai' dancing deer Manipur ka hai."
+    },
+    {
+      "id": "static_states_uts_100_q038",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Sikkim?",
+      "questionHi": "सिक्किम का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Snow Leopard",
+        "One-horned Rhinoceros",
+        "Red Panda",
+        "Mithun"
+      ],
+      "optionsHi": [
+        "Snow Leopard",
+        "One-horned Rhinoceros",
+        "Red Panda",
+        "Mithun"
+      ],
+      "correctIndex": 2,
+      "trick": "Thande Sikkim ka cute laal bhalu-jaisa 'Red Panda' state animal hai."
+    },
+    {
+      "id": "static_states_uts_100_q039",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Arunachal Pradesh and Nagaland?",
+      "questionHi": "अरुणाचल प्रदेश और नागालैंड का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Mithun (Gayal)",
+        "Red Panda",
+        "Sangai Deer",
+        "Musk Deer"
+      ],
+      "optionsHi": [
+        "Mithun (Gayal)",
+        "Red Panda",
+        "Sangai Deer",
+        "Musk Deer"
+      ],
+      "correctIndex": 0,
+      "trick": "North-East ki shaan 'Mithun' dono Arunachal aur Nagaland ka state animal hai."
+    },
+    {
+      "id": "static_states_uts_100_q040",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Uttarakhand?",
+      "questionHi": "उत्तराखंड का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Snow Leopard",
+        "Hangul",
+        "Blackbuck",
+        "Alpine Musk Deer"
+      ],
+      "optionsHi": [
+        "Snow Leopard",
+        "Hangul",
+        "Blackbuck",
+        "Alpine Musk Deer"
+      ],
+      "correctIndex": 3,
+      "trick": "Himalaya me 'Kasturi Mrig' (Musk Deer) Uttarakhand ki pehchan hai."
+    },
+    {
+      "id": "static_states_uts_100_q041",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Ladakh?",
+      "questionHi": "लद्दाख का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Snow Leopard",
+        "Kashmiri Stag",
+        "Red Panda",
+        "Yak"
+      ],
+      "optionsHi": [
+        "Snow Leopard",
+        "Kashmiri Stag",
+        "Red Panda",
+        "Yak"
+      ],
+      "correctIndex": 0,
+      "trick": "Barf ka shikaari 'Snow Leopard' Ladakh ka state animal hai."
+    },
+    {
+      "id": "static_states_uts_100_q042",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Jammu and Kashmir?",
+      "questionHi": "जम्मू और कश्मीर का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Hangul (Kashmir Stag)",
+        "Markhor",
+        "Snow Leopard",
+        "Musk Deer"
+      ],
+      "optionsHi": [
+        "Hangul (Kashmir Stag)",
+        "Markhor",
+        "Snow Leopard",
+        "Musk Deer"
+      ],
+      "correctIndex": 0,
+      "trick": "Dachigam me milne wala 'Hangul' Kashmir ki shaan hai."
+    },
+    {
+      "id": "static_states_uts_100_q043",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Haryana, Punjab, and Andhra Pradesh?",
+      "questionHi": "हरियाणा, पंजाब और आंध्र प्रदेश का राज्य पशु कौन सा है?",
+      "optionsEn": [
+        "Chinkara",
+        "Tiger",
+        "Nilgai",
+        "Blackbuck"
+      ],
+      "optionsHi": [
+        "Chinkara",
+        "Tiger",
+        "Nilgai",
+        "Blackbuck"
+      ],
+      "correctIndex": 3,
+      "trick": "Kaala Hiran (Blackbuck)—Haryana, Punjab aur Andhra teeno ka common state animal."
+    },
+    {
+      "id": "static_states_uts_100_q044",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Rajasthan?",
+      "questionHi": "राजस्थान का राज्य पशु (वन्यजीव) क्या है?",
+      "optionsEn": [
+        "Nilgai",
+        "Desert Fox",
+        "Chinkara",
+        "Blackbuck"
+      ],
+      "optionsHi": [
+        "Nilgai",
+        "Desert Fox",
+        "Chinkara",
+        "Blackbuck"
+      ],
+      "correctIndex": 2,
+      "trick": "Rajasthan ke registan ka 'Chinkara' (wild) aur 'Camel' (domestic) dono yaad rakho."
+    },
+    {
+      "id": "static_states_uts_100_q045",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Uttar Pradesh and Madhya Pradesh?",
+      "questionHi": "उत्तर प्रदेश और मध्य प्रदेश का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Bengal Tiger",
+        "Indian Elephant",
+        "Blackbuck",
+        "Swamp Deer (Barasingha)"
+      ],
+      "optionsHi": [
+        "Bengal Tiger",
+        "Indian Elephant",
+        "Blackbuck",
+        "Swamp Deer (Barasingha)"
+      ],
+      "correctIndex": 3,
+      "trick": "UP aur MP dono ke 'Bara Seeng'—Barasingha (Swamp Deer)."
+    },
+    {
+      "id": "static_states_uts_100_q046",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Kerala, Karnataka, and Jharkhand?",
+      "questionHi": "केरल, कर्नाटक और झारखंड का राज्य पशु कौन सा है?",
+      "optionsEn": [
+        "Lion-tailed Macaque",
+        "Bengal Tiger",
+        "Indian Gaur",
+        "Indian Elephant"
+      ],
+      "optionsHi": [
+        "Lion-tailed Macaque",
+        "Bengal Tiger",
+        "Indian Gaur",
+        "Indian Elephant"
+      ],
+      "correctIndex": 3,
+      "trick": "Haathi mere saathi—KKJ (Kerala, Karnataka, Jharkhand) ka common animal."
+    },
+    {
+      "id": "static_states_uts_100_q047",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Tamil Nadu?",
+      "questionHi": "तमिलनाडु का राज्य पशु क्या है?",
+      "optionsEn": [
+        "Nilgiri Tahr",
+        "Sloth Bear",
+        "Indian Elephant",
+        "Indian Gaur"
+      ],
+      "optionsHi": [
+        "Nilgiri Tahr",
+        "Sloth Bear",
+        "Indian Elephant",
+        "Indian Gaur"
+      ],
+      "correctIndex": 0,
+      "trick": "Nilgiri ki pahadiyon par chadhne wali bakri-jaisi 'Nilgiri Tahr'."
+    },
+    {
+      "id": "static_states_uts_100_q048",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state animal of Goa and Bihar?",
+      "questionHi": "गोवा और बिहार का राज्य पशु कौन सा है?",
+      "optionsEn": [
+        "Gaur (Indian Bison)",
+        "Tiger",
+        "Blackbuck",
+        "Hangul"
+      ],
+      "optionsHi": [
+        "Gaur (Indian Bison)",
+        "Tiger",
+        "Blackbuck",
+        "Hangul"
+      ],
+      "correctIndex": 0,
+      "trick": "Bade seeng wala taqatwar 'Gaur'—Goa aur Bihar dono ka common."
+    },
+    {
+      "id": "static_states_uts_100_q049",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state bird of Nagaland and Arunachal Pradesh (Great Hornbill)?",
+      "questionHi": "ग्रेट हॉर्नबिल किस राज्य का राज्य पक्षी है?",
+      "optionsEn": [
+        "Goa and Karnataka",
+        "Sikkim and Manipur",
+        "Assam and Tripura",
+        "Kerala and Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "Goa and Karnataka",
+        "Sikkim and Manipur",
+        "Assam and Tripura",
+        "Kerala and Arunachal Pradesh"
+      ],
+      "correctIndex": 3,
+      "trick": "Hornbill festival Nagaland ka hai, par Great Hornbill bird Kerala aur Arunachal ka state bird hai!"
+    },
+    {
+      "id": "static_states_uts_100_q050",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state bird of Uttarakhand?",
+      "questionHi": "उत्तराखंड का राज्य पक्षी क्या है?",
+      "optionsEn": [
+        "Blood Pheasant",
+        "Himalayan Monal",
+        "Indian Roller",
+        "Great Hornbill"
+      ],
+      "optionsHi": [
+        "Blood Pheasant",
+        "Himalayan Monal",
+        "Indian Roller",
+        "Great Hornbill"
+      ],
+      "correctIndex": 1,
+      "trick": "Rangeen pankhon wali 'Monal' Uttarakhand ki shaan hai."
+    },
+    {
+      "id": "static_states_uts_100_q051",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state bird of Rajasthan?",
+      "questionHi": "राजस्थान का राज्य पक्षी क्या है?",
+      "optionsEn": [
+        "Indian Peacock",
+        "Monal",
+        "Sarus Crane",
+        "Great Indian Bustard"
+      ],
+      "optionsHi": [
+        "Indian Peacock",
+        "Monal",
+        "Sarus Crane",
+        "Great Indian Bustard"
+      ],
+      "correctIndex": 3,
+      "trick": "Godawan (Great Indian Bustard) Rajasthan ke Thar desert ka state bird hai."
+    },
+    {
+      "id": "static_states_uts_100_q052",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state bird of Uttar Pradesh?",
+      "questionHi": "उत्तर प्रदेश का राज्य पक्षी क्या है?",
+      "optionsEn": [
+        "House Sparrow",
+        "Koel",
+        "Sarus Crane",
+        "Indian Roller"
+      ],
+      "optionsHi": [
+        "House Sparrow",
+        "Koel",
+        "Sarus Crane",
+        "Indian Roller"
+      ],
+      "correctIndex": 2,
+      "trick": "UP ka state bird sabse lamba udne wala pakshi—Sarus Crane."
+    },
+    {
+      "id": "static_states_uts_100_q053",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state bird of Andhra Pradesh, Karnataka, Odisha, and Telangana?",
+      "questionHi": "आंध्र प्रदेश, कर्नाटक, ओडिशा और तेलंगाना का राज्य पक्षी क्या है?",
+      "optionsEn": [
+        "Koel",
+        "Indian Roller (Neelkanth)",
+        "Emerald Dove",
+        "Sarus Crane"
+      ],
+      "optionsHi": [
+        "Koel",
+        "Indian Roller (Neelkanth)",
+        "Emerald Dove",
+        "Sarus Crane"
+      ],
+      "correctIndex": 1,
+      "trick": "Neelkanth (Indian Roller) char dakshin/purvi rajyon ka shubh state bird hai."
+    },
+    {
+      "id": "static_states_uts_100_q054",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state bird of Delhi and Bihar?",
+      "questionHi": "दिल्ली और बिहार का राज्य पक्षी क्या है?",
+      "optionsEn": [
+        "House Sparrow",
+        "Indian Peacock",
+        "Sarus Crane",
+        "Koel"
+      ],
+      "optionsHi": [
+        "House Sparrow",
+        "Indian Peacock",
+        "Sarus Crane",
+        "Koel"
+      ],
+      "correctIndex": 0,
+      "trick": "Chidiya Rani 'Gauraiya' (House Sparrow)—Delhi aur Bihar dono ki pyaari."
+    },
+    {
+      "id": "static_states_uts_100_q055",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state flower of Maharashtra?",
+      "questionHi": "महाराष्ट्र का राज्य फूल क्या है?",
+      "optionsEn": [
+        "Rhododendron",
+        "Lotus",
+        "Jarul (Pride of India)",
+        "Palash"
+      ],
+      "optionsHi": [
+        "Rhododendron",
+        "Lotus",
+        "Jarul (Pride of India)",
+        "Palash"
+      ],
+      "correctIndex": 2,
+      "trick": "Maharashtra me Pride of India 'Jarul' (Tamhan) khilta hai."
+    },
+    {
+      "id": "static_states_uts_100_q056",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state flower of Uttar Pradesh and Jharkhand?",
+      "questionHi": "उत्तर प्रदेश और झारखंड का राज्य फूल क्या है?",
+      "optionsEn": [
+        "Lotus",
+        "Palash (Flame of the Forest)",
+        "Marigold",
+        "Rhododendron"
+      ],
+      "optionsHi": [
+        "Lotus",
+        "Palash (Flame of the Forest)",
+        "Marigold",
+        "Rhododendron"
+      ],
+      "correctIndex": 1,
+      "trick": "Holi ka rang laane wala 'Palash'—UP aur Jharkhand ka state flower."
+    },
+    {
+      "id": "static_states_uts_100_q057",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state flower of Himachal Pradesh and Nagaland?",
+      "questionHi": "हिमाचल प्रदेश और नागालैंड का राज्य फूल क्या है?",
+      "optionsEn": [
+        "Rhododendron (Buransh)",
+        "Lotus",
+        "Brahmakamal",
+        "Siroi Lily"
+      ],
+      "optionsHi": [
+        "Rhododendron (Buransh)",
+        "Lotus",
+        "Brahmakamal",
+        "Siroi Lily"
+      ],
+      "correctIndex": 0,
+      "trick": "Pahadon ki laali 'Buransh' (Rhododendron)—Himachal aur Nagaland dono ka state flower."
+    },
+    {
+      "id": "static_states_uts_100_q058",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state flower of Uttarakhand?",
+      "questionHi": "उत्तराखंड का राज्य फूल क्या है?",
+      "optionsEn": [
+        "Rhododendron",
+        "Siroi Lily",
+        "Palash",
+        "Brahmakamal"
+      ],
+      "optionsHi": [
+        "Rhododendron",
+        "Siroi Lily",
+        "Palash",
+        "Brahmakamal"
+      ],
+      "correctIndex": 3,
+      "trick": "Himalaya ki oonchai par khilne wala 'Brahmakamal' Uttarakhand ka state flower hai."
+    },
+    {
+      "id": "static_states_uts_100_q059",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state flower of Manipur?",
+      "questionHi": "मणिपुर का राज्य फूल क्या है?",
+      "optionsEn": [
+        "Foxtail Orchid",
+        "Siroi Lily",
+        "Lotus",
+        "Palash"
+      ],
+      "optionsHi": [
+        "Foxtail Orchid",
+        "Siroi Lily",
+        "Lotus",
+        "Palash"
+      ],
+      "correctIndex": 1,
+      "trick": "Duniya me sirf Manipur ki Siroi hill par ugta hai—Siroi Lily."
+    },
+    {
+      "id": "static_states_uts_100_q060",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the state flower of Assam and Arunachal Pradesh?",
+      "questionHi": "असम और अरुणाचल प्रदेश का राज्य फूल क्या है?",
+      "optionsEn": [
+        "Foxtail Orchid (Kopou Phul)",
+        "Palash",
+        "Brahmakamal",
+        "Siroi Lily"
+      ],
+      "optionsHi": [
+        "Foxtail Orchid (Kopou Phul)",
+        "Palash",
+        "Brahmakamal",
+        "Siroi Lily"
+      ],
+      "correctIndex": 0,
+      "trick": "Bihu me ladkiyan baalon me 'Kopou Phul' (Foxtail Orchid) lagati hain."
+    },
+    {
+      "id": "static_states_uts_100_q061",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "The Hornbill Festival is celebrated annually in which state?",
+      "questionHi": "हॉर्नबिल महोत्सव प्रतिवर्ष किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Arunachal Pradesh",
+        "Manipur",
+        "Nagaland",
+        "Assam"
+      ],
+      "optionsHi": [
+        "Arunachal Pradesh",
+        "Manipur",
+        "Nagaland",
+        "Assam"
+      ],
+      "correctIndex": 2,
+      "trick": "Kisama village, Nagaland ka 'Festival of Festivals'—Hornbill (1-10 Dec)."
+    },
+    {
+      "id": "static_states_uts_100_q062",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Losar festival marks the New Year in which Union Territory/region?",
+      "questionHi": "लोसर महोत्सव किस केंद्र शासित प्रदेश/क्षेत्र में नव वर्ष के रूप में मनाया जाता है?",
+      "optionsEn": [
+        "Ladakh",
+        "Puducherry",
+        "Lakshadweep",
+        "Daman and Diu"
+      ],
+      "optionsHi": [
+        "Ladakh",
+        "Puducherry",
+        "Lakshadweep",
+        "Daman and Diu"
+      ],
+      "correctIndex": 0,
+      "trick": "Tibetan Buddhist naya saal 'Losar'—Ladakh aur Sikkim me dhoom se manate hain."
+    },
+    {
+      "id": "static_states_uts_100_q063",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Wangala (100 Drums) Festival is mainly celebrated by the Garo tribe in which state?",
+      "questionHi": "वांगला (100 ढोल) महोत्सव मुख्य रूप से किस राज्य में गारो जनजाति द्वारा मनाया जाता है?",
+      "optionsEn": [
+        "Meghalaya",
+        "Nagaland",
+        "Manipur",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "Meghalaya",
+        "Nagaland",
+        "Manipur",
+        "Tripura"
+      ],
+      "correctIndex": 0,
+      "trick": "'Wan-gala' me 100 dhol bajte hain—Garo hills, Meghalaya."
+    },
+    {
+      "id": "static_states_uts_100_q064",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Chapchar Kut is a famous spring festival of which Indian state?",
+      "questionHi": "चापचर कुट किस भारतीय राज्य का प्रसिद्ध वसंत त्योहार है?",
+      "optionsEn": [
+        "Mizoram",
+        "Nagaland",
+        "Assam",
+        "Manipur"
+      ],
+      "optionsHi": [
+        "Mizoram",
+        "Nagaland",
+        "Assam",
+        "Manipur"
+      ],
+      "correctIndex": 0,
+      "trick": "Mizo log jhum kheti ki safai ke baad 'Chapchar Kut' manate hain."
+    },
+    {
+      "id": "static_states_uts_100_q065",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Kharchi Puja is a famous festival of which state?",
+      "questionHi": "खर्ची पूजा किस राज्य का प्रसिद्ध त्योहार है?",
+      "optionsEn": [
+        "Tripura",
+        "West Bengal",
+        "Odisha",
+        "Assam"
+      ],
+      "optionsHi": [
+        "Tripura",
+        "West Bengal",
+        "Odisha",
+        "Assam"
+      ],
+      "correctIndex": 0,
+      "trick": "Tripura me 14 devtaon ki 'Kharchi Puja' hoti hai."
+    },
+    {
+      "id": "static_states_uts_100_q066",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Yaoshang festival (similar to Holi) is celebrated for five days in which state?",
+      "questionHi": "याओशांग महोत्सव (होली के समान) किस राज्य में पाँच दिनों तक मनाया जाता है?",
+      "optionsEn": [
+        "Sikkim",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "Sikkim",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram"
+      ],
+      "correctIndex": 1,
+      "trick": "Manipur ki 5-din ki Holi ko 'Yaoshang' kehte hain."
+    },
+    {
+      "id": "static_states_uts_100_q067",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Onam is the harvest festival of which Indian state?",
+      "questionHi": "ओणम किस भारतीय राज्य का फसल उत्सव है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala"
+      ],
+      "correctIndex": 3,
+      "trick": "Raja Mahabali aur boat race (Vallam Kali) wali 'Onam'—Kerala."
+    },
+    {
+      "id": "static_states_uts_100_q068",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Pongal is a four-day harvest festival celebrated in which state?",
+      "questionHi": "पोंगल किस राज्य में मनाया जाने वाला चार दिवसीय फसल उत्सव है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "correctIndex": 2,
+      "trick": "Bhogi, Thai, Mattu, Kaanum—4 din ka 'Pongal' Tamil Nadu ka hai."
+    },
+    {
+      "id": "static_states_uts_100_q069",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Bathukamma floral festival is celebrated predominantly in which state?",
+      "questionHi": "बथुकम्मा फूलों का त्योहार मुख्य रूप से किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Telangana",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Telangana",
+        "Kerala"
+      ],
+      "correctIndex": 2,
+      "trick": "Phoolon ka dher 'Bathukamma' Telangana ki mahilaon ka tyohaar hai."
+    },
+    {
+      "id": "static_states_uts_100_q070",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Nuakhai is a major agricultural festival of which Indian state?",
+      "questionHi": "नुआखाई किस भारतीय राज्य का प्रमुख कृषि उत्सव है?",
+      "optionsEn": [
+        "Jharkhand",
+        "Odisha",
+        "Chhattisgarh",
+        "Bihar"
+      ],
+      "optionsHi": [
+        "Jharkhand",
+        "Odisha",
+        "Chhattisgarh",
+        "Bihar"
+      ],
+      "correctIndex": 1,
+      "trick": "'Nua' (naya) + 'Khai' (khana)—naye chawal ki khushi Odisha me."
+    },
+    {
+      "id": "static_states_uts_100_q071",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Sarhul is the most popular spring festival of tribes in which state?",
+      "questionHi": "सरहुल किस राज्य की जनजातियों का सबसे लोकप्रिय वसंत त्योहार है?",
+      "optionsEn": [
+        "Assam",
+        "Jharkhand",
+        "Odisha",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "Assam",
+        "Jharkhand",
+        "Odisha",
+        "Tripura"
+      ],
+      "correctIndex": 1,
+      "trick": "Sal ke ped ki pooja karne wala 'Sarhul' Jharkhand ka tyohaar hai."
+    },
+    {
+      "id": "static_states_uts_100_q072",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Chhath Puja is the most prominent festival of which state?",
+      "questionHi": "छठ पूजा किस राज्य का सबसे प्रमुख त्योहार है?",
+      "optionsEn": [
+        "Bihar",
+        "Assam",
+        "Odisha",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Bihar",
+        "Assam",
+        "Odisha",
+        "Kerala"
+      ],
+      "correctIndex": 0,
+      "trick": "Soorya dev ki aradhana 'Chhath Puja'—Bihar aur Purvanchal ki shaan."
+    },
+    {
+      "id": "static_states_uts_100_q073",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Rann Utsav is celebrated in the white salt desert of which state?",
+      "questionHi": "रण उत्सव किस राज्य के सफेद नमक के रेगिस्तान में मनाया जाता है?",
+      "optionsEn": [
+        "Gujarat",
+        "Goa",
+        "Rajasthan",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "Gujarat",
+        "Goa",
+        "Rajasthan",
+        "Maharashtra"
+      ],
+      "correctIndex": 0,
+      "trick": "Kutch ka safed registan aur chandni raat—Gujarat ka Rann Utsav."
+    },
+    {
+      "id": "static_states_uts_100_q074",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Hemis Festival is celebrated at the Hemis Monastery in which UT?",
+      "questionHi": "हेमिस महोत्सव किस केंद्र शासित प्रदेश में हेमिस मठ में मनाया जाता है?",
+      "optionsEn": [
+        "Chandigarh",
+        "Ladakh",
+        "Jammu and Kashmir",
+        "Puducherry"
+      ],
+      "optionsHi": [
+        "Chandigarh",
+        "Ladakh",
+        "Jammu and Kashmir",
+        "Puducherry"
+      ],
+      "correctIndex": 1,
+      "trick": "Guru Padmasambhava ke naam 'Hemis' mask dance festival—Ladakh."
+    },
+    {
+      "id": "static_states_uts_100_q075",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Kambala is a traditional buffalo race held in which Indian state?",
+      "questionHi": "कंबाला किस भारतीय राज्य में आयोजित होने वाली पारंपरिक भैंसा दौड़ है?",
+      "optionsEn": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "correctIndex": 2,
+      "trick": "Keechad me bhainson ki daud 'Kambala'—Coastal Karnataka (Jallikattu TN me hai)."
+    },
+    {
+      "id": "static_states_uts_100_q076",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Sao Joao festival, where people jump into wells, is celebrated in which state?",
+      "questionHi": "साओ जोआओ त्योहार, जिसमें लोग कुओं में कूदते हैं, किस राज्य में मनाया जाता है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Kerala",
+        "Goa",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "Maharashtra",
+        "Kerala",
+        "Goa",
+        "Tamil Nadu"
+      ],
+      "correctIndex": 2,
+      "trick": "Monsoon me phoolon ka taj pehenkar kuen me koodna—Goa ka Sao Joao."
+    },
+    {
+      "id": "static_states_uts_100_q077",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Tehri Dam, the tallest dam in India, is located in which state?",
+      "questionHi": "भारत का सबसे ऊँचा बाँध टिहरी बाँध किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Himachal Pradesh",
+        "Sikkim",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "Uttar Pradesh",
+        "Himachal Pradesh",
+        "Sikkim",
+        "Uttarakhand"
+      ],
+      "correctIndex": 3,
+      "trick": "Bhagirathi par bana Tehri Dam (~260.5 m)—Uttarakhand ka tallest dam."
+    },
+    {
+      "id": "static_states_uts_100_q078",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Hirakud Dam, the longest earthen dam in the world, is situated in which state?",
+      "questionHi": "दुनिया का सबसे लंबा मिट्टी का बाँध हीराकुंड बाँध किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Jharkhand",
+        "Chhattisgarh",
+        "West Bengal",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "Jharkhand",
+        "Chhattisgarh",
+        "West Bengal",
+        "Odisha"
+      ],
+      "correctIndex": 3,
+      "trick": "Mahanadi par bana Hirakud (Odisha)—'Heera' sabse lamba (length me No. 1)."
+    },
+    {
+      "id": "static_states_uts_100_q079",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Bhakra Nangal Dam is located across the Sutlej river in which state (Bhakra dam site)?",
+      "questionHi": "भाखड़ा नांगल बाँध (भाखड़ा साइट) किस राज्य में सतलज नदी पर स्थित है?",
+      "optionsEn": [
+        "Punjab",
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "Punjab",
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Haryana"
+      ],
+      "correctIndex": 1,
+      "trick": "Bhakra dam HP (Bilaspur) me hai, Nangal Punjab me—reservoir Gobind Sagar."
+    },
+    {
+      "id": "static_states_uts_100_q080",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Sardar Sarovar Dam is built on the Narmada river in which state?",
+      "questionHi": "सरदार सरोवर बाँध किस राज्य में नर्मदा नदी पर बनाया गया है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Gujarat",
+        "Maharashtra",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Gujarat",
+        "Maharashtra",
+        "Rajasthan"
+      ],
+      "correctIndex": 1,
+      "trick": "Sardar Patel ka naam aur Kevadia site—dono Gujarat me hain."
+    },
+    {
+      "id": "static_states_uts_100_q081",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Nagarjuna Sagar Dam is built on the Krishna river on the border of which two states?",
+      "questionHi": "नागार्जुन सागर बाँध कृष्णा नदी पर किन दो राज्यों की सीमा पर बनाया गया है?",
+      "optionsEn": [
+        "Maharashtra and Karnataka",
+        "Tamil Nadu and Kerala",
+        "Telangana and Andhra Pradesh",
+        "Karnataka and Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "Maharashtra and Karnataka",
+        "Tamil Nadu and Kerala",
+        "Telangana and Andhra Pradesh",
+        "Karnataka and Andhra Pradesh"
+      ],
+      "correctIndex": 2,
+      "trick": "Krishna nadi par Nagarjuna Sagar—Telugu bhaiyon (Telangana-AP) ki border par."
+    },
+    {
+      "id": "static_states_uts_100_q082",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Idukki Dam, one of the highest arch dams in Asia, is located in which state?",
+      "questionHi": "एशिया के सबसे ऊँचे आर्च बाँधों में से एक इडुक्की बाँध किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "correctIndex": 3,
+      "trick": "Periyar nadi par curve (arch) shape wala Idukki—Kerala."
+    },
+    {
+      "id": "static_states_uts_100_q083",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Mettur Dam is constructed on the Kaveri river in which state?",
+      "questionHi": "मेट्टूर बाँध किस राज्य में कावेरी नदी पर बनाया गया है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "correctIndex": 0,
+      "trick": "Kaveri nadi par Tamil Nadu ka sabse bada dam—Mettur."
+    },
+    {
+      "id": "static_states_uts_100_q084",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Koyna Dam is one of the largest dams in which Indian state?",
+      "questionHi": "कोयना बाँध किस भारतीय राज्य के सबसे बड़े बाँधों में से एक है?",
+      "optionsEn": [
+        "Karnataka",
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "Karnataka",
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh"
+      ],
+      "correctIndex": 2,
+      "trick": "Koyna nadi aur 1967 earthquake—seedha Maharashtra yaad aaye."
+    },
+    {
+      "id": "static_states_uts_100_q085",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Rihand Dam (Govind Ballabh Pant Sagar) is located in which state?",
+      "questionHi": "रिहंद बाँध (गोविंद बल्लभ पंत सागर) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Jharkhand",
+        "Bihar",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "Uttar Pradesh",
+        "Jharkhand",
+        "Bihar",
+        "Madhya Pradesh"
+      ],
+      "correctIndex": 0,
+      "trick": "Sonbhadra, UP me Rihand—UP ke pehle CM Govind Ballabh Pant ke naam par reservoir."
+    },
+    {
+      "id": "static_states_uts_100_q086",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Indira Sagar Dam on the Narmada river is located in which state?",
+      "questionHi": "नर्मदा नदी पर इंदिरा सागर बाँध किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh"
+      ],
+      "optionsHi": [
+        "Rajasthan",
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh"
+      ],
+      "correctIndex": 3,
+      "trick": "Khandwa, MP me Indira Sagar—paani store karne (capacity) me India ka No. 1."
+    },
+    {
+      "id": "static_states_uts_100_q087",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Salal and Baglihar hydroelectric dams are built on the Chenab river in which UT?",
+      "questionHi": "सलाल और बगलिहार जलविद्युत बाँध किस केंद्र शासित प्रदेश में चिनाब नदी पर बने हैं?",
+      "optionsEn": [
+        "Jammu and Kashmir",
+        "Punjab",
+        "Ladakh",
+        "Himachal Pradesh"
+      ],
+      "optionsHi": [
+        "Jammu and Kashmir",
+        "Punjab",
+        "Ladakh",
+        "Himachal Pradesh"
+      ],
+      "correctIndex": 0,
+      "trick": "Chenab ki teeno famous dams (Salal, Baglihar, Dulhasti) J&K me hain."
+    },
+    {
+      "id": "static_states_uts_100_q088",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Lokpriya Gopinath Bordoloi International Airport is located in which state?",
+      "questionHi": "लोकप्रिय गोपीनाथ बोरदोलोई अंतर्राष्ट्रीय हवाई अड्डा किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Meghalaya",
+        "West Bengal",
+        "Assam",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "Meghalaya",
+        "West Bengal",
+        "Assam",
+        "Tripura"
+      ],
+      "correctIndex": 2,
+      "trick": "Gopinath Bordoloi Assam ke pehle CM the—Guwahati airport unke naam par."
+    },
+    {
+      "id": "static_states_uts_100_q089",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Veer Savarkar International Airport is located in which Union Territory?",
+      "questionHi": "वीर सावरकर अंतर्राष्ट्रीय हवाई अड्डा किस केंद्र शासित प्रदेश में स्थित है?",
+      "optionsEn": [
+        "Goa",
+        "Andaman and Nicobar Islands",
+        "Puducherry",
+        "Lakshadweep"
+      ],
+      "optionsHi": [
+        "Goa",
+        "Andaman and Nicobar Islands",
+        "Puducherry",
+        "Lakshadweep"
+      ],
+      "correctIndex": 1,
+      "trick": "Veer Savarkar Cellular Jail (Port Blair) me rahe—airport wahi hai."
+    },
+    {
+      "id": "static_states_uts_100_q090",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Birsa Munda Airport is located in which Indian state?",
+      "questionHi": "बिरसा मुंडा हवाई अड्डा किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Odisha",
+        "Bihar",
+        "Jharkhand",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "Odisha",
+        "Bihar",
+        "Jharkhand",
+        "Chhattisgarh"
+      ],
+      "correctIndex": 2,
+      "trick": "Dharti Aaba Birsa Munda—Ranchi, Jharkhand airport unke naam."
+    },
+    {
+      "id": "static_states_uts_100_q091",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Kempegowda International Airport is located in which state?",
+      "questionHi": "केम्पेगौड़ा अंतर्राष्ट्रीय हवाई अड्डा किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "correctIndex": 2,
+      "trick": "Bengaluru ke founder Kempegowda—airport Bengaluru, Karnataka me."
+    },
+    {
+      "id": "static_states_uts_100_q092",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Netaji Subhas Chandra Bose International Airport is located in which state?",
+      "questionHi": "नेताजी सुभाष चंद्र बोस अंतर्राष्ट्रीय हवाई अड्डा किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Assam",
+        "Bihar",
+        "Odisha",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "Assam",
+        "Bihar",
+        "Odisha",
+        "West Bengal"
+      ],
+      "correctIndex": 3,
+      "trick": "Dum Dum, Kolkata (West Bengal) me Netaji airport hai."
+    },
+    {
+      "id": "static_states_uts_100_q093",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Shaheed Bhagat Singh International Airport serves which Union Territory/city?",
+      "questionHi": "शहीद भगत सिंह अंतर्राष्ट्रीय हवाई अड्डा किस केंद्र शासित प्रदेश/शहर को सेवा देता है?",
+      "optionsEn": [
+        "Chandigarh",
+        "Puducherry",
+        "Jammu",
+        "New Delhi"
+      ],
+      "optionsHi": [
+        "Chandigarh",
+        "Puducherry",
+        "Jammu",
+        "New Delhi"
+      ],
+      "correctIndex": 0,
+      "trick": "Punjab aur Haryana dono ne milkar Chandigarh airport ko Bhagat Singh ka naam diya."
+    },
+    {
+      "id": "static_states_uts_100_q094",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Devi Ahilya Bai Holkar Airport is located in which Indian state?",
+      "questionHi": "देवी अहिल्याबाई होल्कर हवाई अड्डा किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "correctIndex": 0,
+      "trick": "Indore ki mahan rani Ahilya Bai Holkar—MP ka sabse busy airport."
+    },
+    {
+      "id": "static_states_uts_100_q095",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Chaudhary Charan Singh International Airport is located in which city?",
+      "questionHi": "चौधरी चरण सिंह अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Varanasi",
+        "Patna",
+        "Kanpur",
+        "Lucknow"
+      ],
+      "optionsHi": [
+        "Varanasi",
+        "Patna",
+        "Kanpur",
+        "Lucknow"
+      ],
+      "correctIndex": 3,
+      "trick": "Kisan neta Chaudhary Charan Singh—Amausi, Lucknow (UP) airport."
+    },
+    {
+      "id": "static_states_uts_100_q096",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Lal Bahadur Shastri International Airport is located in which city?",
+      "questionHi": "लाल बहादुर शास्त्री अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Lucknow",
+        "Varanasi",
+        "Agra",
+        "Prayagraj"
+      ],
+      "optionsHi": [
+        "Lucknow",
+        "Varanasi",
+        "Agra",
+        "Prayagraj"
+      ],
+      "correctIndex": 1,
+      "trick": "Babatpur, Varanasi (UP) me Shastri ji ka airport hai."
+    },
+    {
+      "id": "static_states_uts_100_q097",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Pakyong Airport, the first airport of its state, is located in which state?",
+      "questionHi": "पाकयोंग हवाई अड्डा, अपने राज्य का पहला हवाई अड्डा, किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Mizoram",
+        "Meghalaya",
+        "Sikkim",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "Mizoram",
+        "Meghalaya",
+        "Sikkim",
+        "Arunachal Pradesh"
+      ],
+      "correctIndex": 2,
+      "trick": "Sikkim ka pahadon ko kaat kar banaya gaya famous high-altitude airport—Pakyong."
+    },
+    {
+      "id": "static_states_uts_100_q098",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Donyi Polo Airport is located in which Indian state?",
+      "questionHi": "डोनी पोलो हवाई अड्डा किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Sikkim",
+        "Nagaland"
+      ],
+      "optionsHi": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Sikkim",
+        "Nagaland"
+      ],
+      "correctIndex": 1,
+      "trick": "Sun-Moon (Donyi-Polo) Arunachal ki sanskriti—Itanagar airport."
+    },
+    {
+      "id": "static_states_uts_100_q099",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Puducherry UT consists of four enclaves scattered across how many Indian states?",
+      "questionHi": "पुदुचेरी केंद्र शासित प्रदेश कितने भारतीय राज्यों में फैले चार क्षेत्रों से बना है?",
+      "optionsEn": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "3 states me 4 tukde: Puducherry+Karaikal (TN), Yanam (AP), Mahe (Kerala)."
+    },
+    {
+      "id": "static_states_uts_100_q100",
+      "ruleId": 0,
+      "topic": "States & UTs",
+      "questionEn": "Which is the smallest district in India by area (located in Puducherry UT)?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे छोटा जिला कौन सा है (पुदुचेरी UT में स्थित)?",
+      "optionsEn": [
+        "Yanam",
+        "Lakshadweep",
+        "Karaikal",
+        "Mahe"
+      ],
+      "optionsHi": [
+        "Yanam",
+        "Lakshadweep",
+        "Karaikal",
+        "Mahe"
+      ],
+      "correctIndex": 3,
+      "trick": "Kerala coast par chhota sa 'Mahe'—India ka sabse chhota district (~9 sq km)."
+    }
+  ]
+}

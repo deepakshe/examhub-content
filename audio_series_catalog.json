@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -504,6 +504,36 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_computer_shortcuts_pack18.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Ctrl+K/D/M, F2/F5/F7/F12, Shift+Del, OSI layers (Hub L1/Switch L2/Router L3) & HTTP/HTTPS/SMTP/DNS ports."
+        },
+        {
+          "id": "audio_gs_physics_chem_day_pack1",
+          "packNumber": 19,
+          "title": "GS Science Day Pack 1: Physics Units & Chemistry Formulas",
+          "durationSec": 58.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_physics_chem_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — SI units, lenses, sodas & pH."
+        },
+        {
+          "id": "audio_gs_biology_day_pack2",
+          "packNumber": 20,
+          "title": "GS Science Day Pack 2: Cell, Vitamins & Human Body",
+          "durationSec": 59.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_biology_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — organelles, KEDA vitamins, blood & bones."
+        },
+        {
+          "id": "audio_gs_geo_hist_day_pack3",
+          "packNumber": 21,
+          "title": "GS Day Pack 3: Geography & Medieval History Sprint",
+          "durationSec": 55.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_geo_hist_day_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — Tropic of Cancer, rivers, Sultanate & Panipat."
         }
       ]
     },
@@ -812,6 +842,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_conditionals_tenses_pack13.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "All 4 Conditional formulas, Since vs For, Past Perfect sequence, Ago/Yesterday V2 & Stative Verbs."
+        },
+        {
+          "id": "audio_eng_ows_day_pack1",
+          "packNumber": 14,
+          "title": "English Day Pack 1: One-Word Substitutions (Desi Tricks)",
+          "durationSec": 62.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — top SSC/Banking OWS roots."
+        },
+        {
+          "id": "audio_eng_prep_voice_day_pack2",
+          "packNumber": 15,
+          "title": "English Day Pack 2: Fixed Prepositions, Phrasal Verbs & Voice",
+          "durationSec": 65.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_prep_voice_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — golden preposition & voice rules."
         }
       ]
     },
@@ -951,6 +1001,36 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_first_superlatives_pack13.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Nile/Amazon, Superior/Baikal, Angel Falls, Mariana Trench, Yuri Gagarin, Junko Tabei & Marie Curie."
+        },
+        {
+          "id": "audio_static_states_day_pack1",
+          "packNumber": 14,
+          "title": "Static GK Day Pack 1: Passes, States & Ports (Desi Tricks)",
+          "durationSec": 68.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_states_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — passes, borders, coastlines & ports."
+        },
+        {
+          "id": "audio_static_sports_day_pack2",
+          "packNumber": 15,
+          "title": "Static GK Day Pack 2: Sports Trophies & Grand Slams",
+          "durationSec": 64.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_sports_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — Hockey, Football, Cricket, Badminton & Tennis."
+        },
+        {
+          "id": "audio_static_dance_books_day_pack3",
+          "packNumber": 16,
+          "title": "Static GK Day Pack 3: Classical Dances, Books & Days",
+          "durationSec": 64.2,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_dance_books_day_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — 8 classical dances, books, days & monuments."
         }
       ]
     },
@@ -1188,6 +1268,76 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_night_sleep_pack2.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Nile, Amazon, Baikal, Superior, Angel Falls, Everest & Mariana Trench (Aoede)."
+        },
+        {
+          "id": "audio_static_passes_night_sleep_pack1",
+          "packNumber": 6,
+          "title": "Night Pack 6: Passes, States & Ports Sleep Revision",
+          "durationSec": 63.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_passes_night_sleep_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_static_sports_night_sleep_pack2",
+          "packNumber": 7,
+          "title": "Night Pack 7: Sports Trophies & Grand Slams Sleep Revision",
+          "durationSec": 64.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_sports_night_sleep_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_static_dance_books_night_sleep_pack3",
+          "packNumber": 8,
+          "title": "Night Pack 8: Classical Dances, Books & Monuments Sleep Revision",
+          "durationSec": 66.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_dance_books_night_sleep_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_gs_science_night_sleep_pack1",
+          "packNumber": 9,
+          "title": "Night Pack 9: Physics, Chemistry & Biology Sleep Revision",
+          "durationSec": 76.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_science_night_sleep_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_gs_geo_hist_night_sleep_pack2",
+          "packNumber": 10,
+          "title": "Night Pack 10: Geography & Medieval History Sleep Revision",
+          "durationSec": 65.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_gs_geo_hist_night_sleep_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_eng_ows_night_sleep_pack1",
+          "packNumber": 11,
+          "title": "Night Pack 11: One-Word Substitutions Sleep Revision",
+          "durationSec": 56.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_ows_night_sleep_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_eng_prep_voice_night_sleep_pack2",
+          "packNumber": 12,
+          "title": "Night Pack 12: Fixed Prepositions & Voice Sleep Revision",
+          "durationSec": 67.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_prep_voice_night_sleep_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
         }
       ]
     }

@@ -1,0 +1,2115 @@
+{
+  "id": "gs_india_geo_pre_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "Indian Geography: Rivers, Soil, Climate & Crops (100 PYQs)",
+  "subtitle": "Drainage Systems, Soils, Monsoons & Mountain Ranges",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "gs_india_geo_pre_100_q001",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which soil covers the largest area in India?",
+      "questionHi": "भारत में सबसे बड़े क्षेत्रफल पर कौन-सी मिट्टी पाई जाती है?",
+      "optionsEn": [
+        "Laterite Soil",
+        "Alluvial Soil (जलोढ़ मिट्टी)",
+        "Black Soil",
+        "Red Soil"
+      ],
+      "optionsHi": [
+        "Laterite Soil",
+        "Alluvial Soil (जलोढ़ मिट्टी)",
+        "Black Soil",
+        "Red Soil"
+      ],
+      "correctIndex": 1,
+      "trick": "Northern plains ki upjau mitti (~43%) = 'Alluvial Soil' (Khadar new, Bhangar old)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q002",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "What is the local name for old alluvial soil in India?",
+      "questionHi": "भारत में पुरानी जलोढ़ मिट्टी को स्थानीय रूप से क्या कहा जाता है?",
+      "optionsEn": [
+        "Regur",
+        "Bhangar",
+        "Khadar",
+        "Bhabar"
+      ],
+      "optionsHi": [
+        "Regur",
+        "Bhangar",
+        "Khadar",
+        "Bhabar"
+      ],
+      "correctIndex": 1,
+      "trick": "Purani cheez 'Bhangar' (bech do!); Nayi upjau = 'Khadar'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q003",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which soil is locally known as Regur Soil and is best suited for cotton?",
+      "questionHi": "किस मिट्टी को स्थानीय रूप से 'रेगुर मिट्टी' कहा जाता है और यह कपास के लिए सर्वोत्तम है?",
+      "optionsEn": [
+        "Alluvial Soil",
+        "Red Soil",
+        "Black Soil (काली मिट्टी)",
+        "Laterite Soil"
+      ],
+      "optionsHi": [
+        "Alluvial Soil",
+        "Red Soil",
+        "Black Soil (काली मिट्टी)",
+        "Laterite Soil"
+      ],
+      "correctIndex": 2,
+      "trick": "Kapas (cotton) + volcanic basalt = 'Black Cotton Soil (Regur)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q004",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which soil develops due to intense leaching under high temperature and heavy rainfall?",
+      "questionHi": "उच्च तापमान और भारी वर्षा वाले क्षेत्रों में निक्षालन (Leaching) से कौन-सी मिट्टी बनती है?",
+      "optionsEn": [
+        "Black Soil",
+        "Alluvial Soil",
+        "Arid Soil",
+        "Laterite Soil (लेटराइट मिट्टी)"
+      ],
+      "optionsHi": [
+        "Black Soil",
+        "Alluvial Soil",
+        "Arid Soil",
+        "Laterite Soil (लेटराइट मिट्टी)"
+      ],
+      "correctIndex": 3,
+      "trick": "Brick/eent jaisi (later = brick) chai-coffee-kaju wali = 'Laterite Soil'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q005",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Red soil gets its red color primarily due to the presence of which compound?",
+      "questionHi": "लाल मिट्टी का लाल रंग मुख्यतः किस यौगिक की उपस्थिति के कारण होता है?",
+      "optionsEn": [
+        "Aluminium Oxide",
+        "Iron Oxide (Ferric Oxide)",
+        "Calcium Carbonate",
+        "Potassium Sulphate"
+      ],
+      "optionsHi": [
+        "Aluminium Oxide",
+        "Iron Oxide (Ferric Oxide)",
+        "Calcium Carbonate",
+        "Potassium Sulphate"
+      ],
+      "correctIndex": 1,
+      "trick": "Khoon ki tarah Iron -> 'Iron Oxide' se Red Soil!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q006",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Who is known as the Father of the Green Revolution in India?",
+      "questionHi": "भारत में हरित क्रांति का जनक किसे कहा जाता है?",
+      "optionsEn": [
+        "Norman Borlaug",
+        "M.S. Swaminathan",
+        "Sam Pitroda",
+        "Verghese Kurien"
+      ],
+      "optionsHi": [
+        "Norman Borlaug",
+        "M.S. Swaminathan",
+        "Sam Pitroda",
+        "Verghese Kurien"
+      ],
+      "correctIndex": 1,
+      "trick": "World = 'Norman Borlaug'; India = 'M.S. Swaminathan' (1966-67)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q007",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Who is known as the Father of the White Revolution (Operation Flood) in India?",
+      "questionHi": "भारत में श्वेत क्रांति (ऑपरेशन फ्लड) का जनक किसे कहा जाता है?",
+      "optionsEn": [
+        "Hiralal Chaudhuri",
+        "Arun Krishnan",
+        "Verghese Kurien",
+        "M.S. Swaminathan"
+      ],
+      "optionsHi": [
+        "Hiralal Chaudhuri",
+        "Arun Krishnan",
+        "Verghese Kurien",
+        "M.S. Swaminathan"
+      ],
+      "correctIndex": 2,
+      "trick": "Doodh (Amul) ki kranti = 'Verghese Kurien' (Milkman of India)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q008",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Blue Revolution in India is associated with the increased production of what?",
+      "questionHi": "भारत में नीली क्रांति (Blue Revolution) किसके उत्पादन से संबंधित है?",
+      "optionsEn": [
+        "Wheat",
+        "Oilseeds",
+        "Fish (Aquaculture)",
+        "Milk"
+      ],
+      "optionsHi": [
+        "Wheat",
+        "Oilseeds",
+        "Fish (Aquaculture)",
+        "Milk"
+      ],
+      "correctIndex": 2,
+      "trick": "Paani neela = 'Machhli (Fish)' -> Hiralal Chaudhuri & Arun Krishnan!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q009",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Yellow Revolution in India is associated with which crop/product?",
+      "questionHi": "भारत में पीली क्रांति (Yellow Revolution) किसके उत्पादन से संबंधित है?",
+      "optionsEn": [
+        "Pulses",
+        "Eggs",
+        "Oilseeds (Mustard/Edible oils)",
+        "Honey"
+      ],
+      "optionsHi": [
+        "Pulses",
+        "Eggs",
+        "Oilseeds (Mustard/Edible oils)",
+        "Honey"
+      ],
+      "correctIndex": 2,
+      "trick": "Sarso (mustard) peeli hoti hai = 'Oilseeds' (Sam Pitroda)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q010",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Silver Revolution in India is related to what?",
+      "questionHi": "भारत में रजत क्रांति (Silver Revolution) किससे संबंधित है?",
+      "optionsEn": [
+        "Eggs / Poultry",
+        "Onion",
+        "Milk",
+        "Cotton"
+      ],
+      "optionsHi": [
+        "Eggs / Poultry",
+        "Onion",
+        "Milk",
+        "Cotton"
+      ],
+      "correctIndex": 0,
+      "trick": "Ande safed/silver = 'Silver Revolution' (Indira Gandhi); Silver Fiber = Cotton!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q011",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Golden Revolution in India is related to which sector?",
+      "questionHi": "भारत में स्वर्ण क्रांति (Golden Revolution) किससे संबंधित है?",
+      "optionsEn": [
+        "Fish",
+        "Jute",
+        "Gold mining",
+        "Horticulture and Honey"
+      ],
+      "optionsHi": [
+        "Fish",
+        "Jute",
+        "Gold mining",
+        "Horticulture and Honey"
+      ],
+      "correctIndex": 3,
+      "trick": "Phal aur shahad = 'Golden Revolution'; Golden Fiber = Jute!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q012",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state is the largest producer of coffee in India?",
+      "questionHi": "भारत में कॉफी का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+      "optionsEn": [
+        "Assam",
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Assam",
+        "Tamil Nadu",
+        "Karnataka",
+        "Kerala"
+      ],
+      "correctIndex": 2,
+      "trick": "K se Coffee, K se 'Karnataka' (~70% India production)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q013",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state is the largest producer of tea in India?",
+      "questionHi": "भारत में चाय का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "West Bengal",
+        "Kerala",
+        "Assam"
+      ],
+      "optionsHi": [
+        "Tamil Nadu",
+        "West Bengal",
+        "Kerala",
+        "Assam"
+      ],
+      "correctIndex": 3,
+      "trick": "Subah ki chai = 'Assam' (first GI tag Darjeeling tea WB)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q014",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state is known as the 'Spice Garden of India'?",
+      "questionHi": "किस राज्य को 'भारत का मसालों का बगीचा' कहा जाता है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "correctIndex": 1,
+      "trick": "Black pepper, cardamom ka ghar = 'Kerala'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q015",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state is the largest producer of sugarcane in India?",
+      "questionHi": "भारत में गन्ने (Sugarcane) का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Maharashtra",
+        "Uttar Pradesh"
+      ],
+      "correctIndex": 3,
+      "trick": "Ganna sabse zyada 'UP' mein (sugar mills/production kabhi MH race mein)."
+    },
+    {
+      "id": "gs_india_geo_pre_100_q016",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which crop is a classic example of a Kharif crop?",
+      "questionHi": "निम्नलिखित में से कौन-सी फसल खरीफ की प्रमुख फसल है?",
+      "optionsEn": [
+        "Wheat",
+        "Mustard",
+        "Gram",
+        "Rice (Paddy)"
+      ],
+      "optionsHi": [
+        "Wheat",
+        "Mustard",
+        "Gram",
+        "Rice (Paddy)"
+      ],
+      "correctIndex": 3,
+      "trick": "Monsoon (June-July) mein boye = 'Kharif' (Rice, Maize, Cotton, Jowar)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q017",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which crop is a classic example of a Rabi crop?",
+      "questionHi": "निम्नलिखित में से कौन-सी फसल रबी की प्रमुख फसल है?",
+      "optionsEn": [
+        "Cotton",
+        "Wheat",
+        "Jute",
+        "Rice"
+      ],
+      "optionsHi": [
+        "Cotton",
+        "Wheat",
+        "Jute",
+        "Rice"
+      ],
+      "correctIndex": 1,
+      "trick": "Sardi (Oct-Nov) mein boye = 'Rabi' (Wheat, Barley, Mustard, Gram/Pea)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q018",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state is the largest producer of jute in India?",
+      "questionHi": "भारत में जूट (पटसन) का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+      "optionsEn": [
+        "Bihar",
+        "Assam",
+        "Odisha",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "Bihar",
+        "Assam",
+        "Odisha",
+        "West Bengal"
+      ],
+      "correctIndex": 3,
+      "trick": "Hooghly ke kinare Golden Fiber = 'West Bengal'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q019",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state is the largest producer of rubber in India?",
+      "questionHi": "भारत में रबर का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Tripura",
+        "Karnataka",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Tamil Nadu",
+        "Tripura",
+        "Karnataka",
+        "Kerala"
+      ],
+      "correctIndex": 3,
+      "trick": "Natural rubber ka king (~75%+) = 'Kerala'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q020",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Koderma in Jharkhand is famous for the mining of which mineral?",
+      "questionHi": "झारखंड का कोडरमा किस खनिज के खनन के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Iron Ore",
+        "Mica (अभ्रक)",
+        "Coal",
+        "Copper"
+      ],
+      "optionsHi": [
+        "Iron Ore",
+        "Mica (अभ्रक)",
+        "Coal",
+        "Copper"
+      ],
+      "correctIndex": 1,
+      "trick": "Koderma = 'Mica Capital of India' (Andhra Pradesh ab top producer)."
+    },
+    {
+      "id": "gs_india_geo_pre_100_q021",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Khetri mines in Rajasthan are famous for which metal?",
+      "questionHi": "राजस्थान की खेतड़ी खदानें किस धातु के लिए प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Iron",
+        "Copper",
+        "Zinc",
+        "Gold"
+      ],
+      "optionsHi": [
+        "Iron",
+        "Copper",
+        "Zinc",
+        "Gold"
+      ],
+      "correctIndex": 1,
+      "trick": "Indus Valley se famous 'Khetri' = 'Copper (Tamba)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q022",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Kolar and Hutti mines in Karnataka are famous for which mineral?",
+      "questionHi": "कर्नाटक की कोलार और हुट्टी खदानें किस खनिज के लिए प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Gold",
+        "Coal",
+        "Iron",
+        "Diamond"
+      ],
+      "optionsHi": [
+        "Gold",
+        "Coal",
+        "Iron",
+        "Diamond"
+      ],
+      "correctIndex": 0,
+      "trick": "KGF yaad hai na? Kolar Gold Fields = 'Gold'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q023",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Panna in Madhya Pradesh is famous for the mining of which precious mineral?",
+      "questionHi": "मध्य प्रदेश का पन्ना किस बहुमूल्य खनिज के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Diamond",
+        "Emerald",
+        "Silver",
+        "Gold"
+      ],
+      "optionsHi": [
+        "Diamond",
+        "Emerald",
+        "Silver",
+        "Gold"
+      ],
+      "correctIndex": 0,
+      "trick": "MP ka 'Panna' = India ki famous 'Diamond (Heera)' mine!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q024",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Jaduguda mines in Jharkhand are famous for which radioactive mineral?",
+      "questionHi": "झारखंड की जादूगोड़ा खदानें किस रेडियोधर्मी खनिज के लिए प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Radium",
+        "Plutonium",
+        "Thorium",
+        "Uranium"
+      ],
+      "optionsHi": [
+        "Radium",
+        "Plutonium",
+        "Thorium",
+        "Uranium"
+      ],
+      "correctIndex": 3,
+      "trick": "Jadu nahi nuclear fuel = 'Uranium' (Singhbum, Jharkhand)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q025",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Digboi in Assam is famous as India's oldest what?",
+      "questionHi": "असम का डिगबोई भारत का सबसे पुराना किस चीज़ का केंद्र है?",
+      "optionsEn": [
+        "Coal Mine",
+        "Oil Refinery (Petroleum)",
+        "Steel Plant",
+        "Gold Mine"
+      ],
+      "optionsHi": [
+        "Coal Mine",
+        "Oil Refinery (Petroleum)",
+        "Steel Plant",
+        "Gold Mine"
+      ],
+      "correctIndex": 1,
+      "trick": "Dig-boy = khudayi karo tel nikalo (1901, Asia's oldest working refinery)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q026",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the largest coalfield in India?",
+      "questionHi": "भारत का सबसे बड़ा कोयला क्षेत्र कौन-सा है?",
+      "optionsEn": [
+        "Singrauli",
+        "Bokaro",
+        "Jharia (Jharkhand)",
+        "Raniganj"
+      ],
+      "optionsHi": [
+        "Singrauli",
+        "Bokaro",
+        "Jharia (Jharkhand)",
+        "Raniganj"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse purana = Raniganj (WB); Sabse bada = 'Jharia (Jharkhand)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q027",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Bailadila mines in Chhattisgarh are famous for high-grade deposits of what?",
+      "questionHi": "छत्तीसगढ़ की बैलाडीला खदानें किस उच्च कोटि के खनिज के लिए प्रसिद्ध हैं?",
+      "optionsEn": [
+        "Iron Ore (Hematite)",
+        "Copper",
+        "Coal",
+        "Bauxite"
+      ],
+      "optionsHi": [
+        "Iron Ore (Hematite)",
+        "Copper",
+        "Coal",
+        "Bauxite"
+      ],
+      "correctIndex": 0,
+      "trick": "Bail ke kuber jaisi pahadi = 'Iron Ore' (Visakhapatnam se Japan export)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q028",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the largest iron ore producing state in India?",
+      "questionHi": "भारत का सबसे बड़ा लौह अयस्क उत्पादक राज्य कौन-सा है?",
+      "optionsEn": [
+        "Karnataka",
+        "Jharkhand",
+        "Odisha",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "Karnataka",
+        "Jharkhand",
+        "Odisha",
+        "Chhattisgarh"
+      ],
+      "correctIndex": 2,
+      "trick": "Odisha = Iron Ore, Bauxite, Chromite, Manganese mein #1!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q029",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state is the largest producer of bauxite in India?",
+      "questionHi": "भारत में बॉक्साइट का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+      "optionsEn": [
+        "Jharkhand",
+        "Maharashtra",
+        "Gujarat",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "Jharkhand",
+        "Maharashtra",
+        "Gujarat",
+        "Odisha"
+      ],
+      "correctIndex": 3,
+      "trick": "Aluminium ka ore Bauxite mein undisputed #1 = 'Odisha'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q030",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the oldest oilfield in India?",
+      "questionHi": "भारत का सबसे पुराना तेल क्षेत्र कौन-सा है?",
+      "optionsEn": [
+        "Ankleshwar",
+        "Bombay High",
+        "Naharkatiya",
+        "Digboi (Assam)"
+      ],
+      "optionsHi": [
+        "Ankleshwar",
+        "Bombay High",
+        "Naharkatiya",
+        "Digboi (Assam)"
+      ],
+      "correctIndex": 3,
+      "trick": "Digboi (Assam) = 1889/1901, Sabse bada offshore = 'Mumbai High'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q031",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the first Biosphere Reserve of India (established 1986)?",
+      "questionHi": "भारत का पहला बायोस्फीयर रिजर्व (1986) कौन-सा है?",
+      "optionsEn": [
+        "Nanda Devi",
+        "Nilgiri Biosphere Reserve",
+        "Sundarbans",
+        "Gulf of Mannar"
+      ],
+      "optionsHi": [
+        "Nanda Devi",
+        "Nilgiri Biosphere Reserve",
+        "Sundarbans",
+        "Gulf of Mannar"
+      ],
+      "correctIndex": 1,
+      "trick": "TN-KA-KL border pe = 'Nilgiri' (1986, pehla aur 18 mein se ek)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q032",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "How many Biosphere Reserves are there in India?",
+      "questionHi": "भारत में कुल कितने बायोस्फीयर रिजर्व हैं?",
+      "optionsEn": [
+        "10",
+        "18",
+        "22",
+        "14"
+      ],
+      "optionsHi": [
+        "10",
+        "18",
+        "22",
+        "14"
+      ],
+      "correctIndex": 1,
+      "trick": "Total '18' Biosphere Reserves (12 UNESCO MAB list mein)."
+    },
+    {
+      "id": "gs_india_geo_pre_100_q033",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the largest Biosphere Reserve in India by area?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा बायोस्फीयर रिजर्व कौन-सा है?",
+      "optionsEn": [
+        "Nilgiri",
+        "Sundarbans",
+        "Gulf of Mannar",
+        "Rann of Kutch (Gujarat)"
+      ],
+      "optionsHi": [
+        "Nilgiri",
+        "Sundarbans",
+        "Gulf of Mannar",
+        "Rann of Kutch (Gujarat)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse bada = 'Rann of Kutch'; Sabse chota = 'Dibru-Saikhowa' (Assam)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q034",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the first National Park established in India (1936)?",
+      "questionHi": "भारत का पहला राष्ट्रीय उद्यान (1936) कौन-सा है?",
+      "optionsEn": [
+        "Jim Corbett (Hailey) National Park",
+        "Kanha",
+        "Gir",
+        "Kaziranga"
+      ],
+      "optionsHi": [
+        "Jim Corbett (Hailey) National Park",
+        "Kanha",
+        "Gir",
+        "Kaziranga"
+      ],
+      "correctIndex": 0,
+      "trick": "Uttarakhand ka 'Jim Corbett' (pehle Hailey NP, 1936)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q035",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the only floating National Park in the world?",
+      "questionHi": "विश्व का एकमात्र तैरता हुआ राष्ट्रीय उद्यान कौन-सा है?",
+      "optionsEn": [
+        "Loktak Park",
+        "Kaziranga",
+        "Keibul Lamjao National Park (Manipur)",
+        "Sundarbans"
+      ],
+      "optionsHi": [
+        "Loktak Park",
+        "Kaziranga",
+        "Keibul Lamjao National Park (Manipur)",
+        "Sundarbans"
+      ],
+      "correctIndex": 2,
+      "trick": "Loktak lake (Manipur) mein Phumdis pe = 'Keibul Lamjao' (Sangai deer)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q036",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Kaziranga National Park in Assam is famous for which endangered animal?",
+      "questionHi": "असम का काजीरंगा राष्ट्रीय उद्यान किस जीव के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Bengal Tiger",
+        "One-horned Rhinoceros",
+        "Asiatic Lion",
+        "Snow Leopard"
+      ],
+      "optionsHi": [
+        "Bengal Tiger",
+        "One-horned Rhinoceros",
+        "Asiatic Lion",
+        "Snow Leopard"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek sing wala gainda = 'Kaziranga (Assam)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q037",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Gir National Park in Gujarat is the only natural habitat of which animal?",
+      "questionHi": "गुजरात का गिर राष्ट्रीय उद्यान किस जीव का एकमात्र प्राकृतिक आवास है?",
+      "optionsEn": [
+        "Wild Ass",
+        "Bengal Tiger",
+        "Red Panda",
+        "Asiatic Lion"
+      ],
+      "optionsHi": [
+        "Wild Ass",
+        "Bengal Tiger",
+        "Red Panda",
+        "Asiatic Lion"
+      ],
+      "correctIndex": 3,
+      "trick": "Shaan se gujarti Sher ki sawari = 'Gir (Gujarat)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q038",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which was the first Ramsar Wetland site designated in India (1981)?",
+      "questionHi": "भारत का पहला रामसर आर्द्रभूमि स्थल (1981) कौन-सा था?",
+      "optionsEn": [
+        "Wular Lake",
+        "Loktak Lake",
+        "Chilika Lake (and Keoladeo NP)",
+        "Sundarbans"
+      ],
+      "optionsHi": [
+        "Wular Lake",
+        "Loktak Lake",
+        "Chilika Lake (and Keoladeo NP)",
+        "Sundarbans"
+      ],
+      "correctIndex": 2,
+      "trick": "1981 mein jodi aayi: 'Chilika Lake (Odisha)' + 'Keoladeo (Rajasthan)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q039",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state has the highest number of Ramsar wetland sites in India?",
+      "questionHi": "भारत के किस राज्य में सर्वाधिक रामसर स्थल स्थित हैं?",
+      "optionsEn": [
+        "Odisha",
+        "Kerala",
+        "Tamil Nadu",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "Odisha",
+        "Kerala",
+        "Tamil Nadu",
+        "Uttar Pradesh"
+      ],
+      "correctIndex": 2,
+      "trick": "Ramsar ranking mein #1 = 'Tamil Nadu' (UP #2)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q040",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the largest brackish water lagoon lake in India?",
+      "questionHi": "भारत की सबसे बड़ी खारे पानी की लैगून झील कौन-सी है?",
+      "optionsEn": [
+        "Chilika Lake (Odisha)",
+        "Wular Lake",
+        "Sambhar Lake",
+        "Pulicat Lake"
+      ],
+      "optionsHi": [
+        "Chilika Lake (Odisha)",
+        "Wular Lake",
+        "Sambhar Lake",
+        "Pulicat Lake"
+      ],
+      "correctIndex": 0,
+      "trick": "Lagoon = 'Chilika (Odisha)'; Inland saltiest = 'Sambhar (Rajasthan)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q041",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the largest freshwater lake in India?",
+      "questionHi": "भारत की सबसे बड़ी मीठे पानी की झील कौन-सी है?",
+      "optionsEn": [
+        "Dal Lake",
+        "Wular Lake (Jammu & Kashmir)",
+        "Loktak Lake",
+        "Chilika Lake"
+      ],
+      "optionsHi": [
+        "Dal Lake",
+        "Wular Lake (Jammu & Kashmir)",
+        "Loktak Lake",
+        "Chilika Lake"
+      ],
+      "correctIndex": 1,
+      "trick": "Meetha paani J&K mein = 'Wular Lake' (Jhelum river se bani)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q042",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which lake in Maharashtra was formed by a meteorite impact?",
+      "questionHi": "महाराष्ट्र की कौन-सी झील उल्कापिंड के गिरने से बनी है?",
+      "optionsEn": [
+        "Vembanad Lake",
+        "Lonar Lake",
+        "Kolleru Lake",
+        "Pulicat Lake"
+      ],
+      "optionsHi": [
+        "Vembanad Lake",
+        "Lonar Lake",
+        "Kolleru Lake",
+        "Pulicat Lake"
+      ],
+      "correctIndex": 1,
+      "trick": "Meteorite crater lake = 'Lonar Lake (Buldhana, MH)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q043",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the longest lake in India?",
+      "questionHi": "भारत की सबसे लंबी झील कौन-सी है?",
+      "optionsEn": [
+        "Chilika Lake",
+        "Vembanad Lake (Kerala)",
+        "Wular Lake",
+        "Pulicat Lake"
+      ],
+      "optionsHi": [
+        "Chilika Lake",
+        "Vembanad Lake (Kerala)",
+        "Wular Lake",
+        "Pulicat Lake"
+      ],
+      "correctIndex": 1,
+      "trick": "Kerala backwaters ki 'Vembanad' (~96.5 km) = longest lake!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q044",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Where does the Ganga river officially get its name 'Ganga'?",
+      "questionHi": "गंगा नदी को आधिकारिक रूप से 'गंगा' नाम कहाँ मिलता है?",
+      "optionsEn": [
+        "Vishnuprayag",
+        "Rudraprayag",
+        "Devprayag (Bhagirathi + Alaknanda)",
+        "Karnaprayag"
+      ],
+      "optionsHi": [
+        "Vishnuprayag",
+        "Rudraprayag",
+        "Devprayag (Bhagirathi + Alaknanda)",
+        "Karnaprayag"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick 'BhaA-De' = Bhagirathi + Alaknanda milte hain 'Devprayag' mein!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q045",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the longest tributary of the Ganga river?",
+      "questionHi": "गंगा नदी की सबसे लंबी सहायक नदी कौन-सी है?",
+      "optionsEn": [
+        "Kosi",
+        "Ghaghara",
+        "Son",
+        "Yamuna"
+      ],
+      "optionsHi": [
+        "Kosi",
+        "Ghaghara",
+        "Son",
+        "Yamuna"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse lambi tributary = 'Yamuna' (Prayagraj/Sangam mein milti hai)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q046",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which river is known as the 'Sorrow of Bihar'?",
+      "questionHi": "किस नदी को 'बिहार का शोक' कहा जाता है?",
+      "optionsEn": [
+        "Damodar",
+        "Kosi",
+        "Mahanadi",
+        "Gandak"
+      ],
+      "optionsHi": [
+        "Damodar",
+        "Kosi",
+        "Mahanadi",
+        "Gandak"
+      ],
+      "correctIndex": 1,
+      "trick": "Rasta badal ke baadh laye = 'Kosi' (Bihar); 'Damodar' (Bengal ka shok)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q047",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which river is known as the 'Sorrow of Bengal'?",
+      "questionHi": "किस नदी को 'बंगाल का शोक' कहा जाता है?",
+      "optionsEn": [
+        "Kosi",
+        "Hooghly",
+        "Teesta",
+        "Damodar"
+      ],
+      "optionsHi": [
+        "Kosi",
+        "Hooghly",
+        "Teesta",
+        "Damodar"
+      ],
+      "correctIndex": 3,
+      "trick": "Damodar = 'Bengal ka shok' (Ruhr of India valley)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q048",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which river is known as the 'Dakshin Ganga' or 'Vridha Ganga'?",
+      "questionHi": "किस नदी को 'दक्षिण गंगा' या 'वृद्ध गंगा' कहा जाता है?",
+      "optionsEn": [
+        "Krishna",
+        "Godavari",
+        "Mahanadi",
+        "Kaveri"
+      ],
+      "optionsHi": [
+        "Krishna",
+        "Godavari",
+        "Mahanadi",
+        "Kaveri"
+      ],
+      "correctIndex": 1,
+      "trick": "Peninsular India ki sabse lambi nadi (~1465 km) = 'Godavari'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q049",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which two major peninsular rivers flow westward into the Arabian Sea through rift valleys?",
+      "questionHi": "प्रायद्वीपीय भारत की कौन-सी दो प्रमुख नदियाँ भ्रंश घाटी से होते हुए पश्चिम की ओर अरब सागर में गिरती हैं?",
+      "optionsEn": [
+        "Sabarmati and Luni",
+        "Mahanadi and Kaveri",
+        "Narmada and Tapi",
+        "Godavari and Krishna"
+      ],
+      "optionsHi": [
+        "Sabarmati and Luni",
+        "Mahanadi and Kaveri",
+        "Narmada and Tapi",
+        "Godavari and Krishna"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick 'समानता': SA-Sabarmati, MA-Mahi, NA-Narmada, TA-Tapi (Narmada & Tapi estuary banati hain, delta nahi!)."
+    },
+    {
+      "id": "gs_india_geo_pre_100_q050",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which river cuts the Tropic of Cancer twice in India?",
+      "questionHi": "भारत की कौन-सी नदी कर्क रेखा को दो बार काटती है?",
+      "optionsEn": [
+        "Luni",
+        "Narmada",
+        "Mahi River",
+        "Tapi"
+      ],
+      "optionsHi": [
+        "Luni",
+        "Narmada",
+        "Mahi River",
+        "Tapi"
+      ],
+      "correctIndex": 2,
+      "trick": "India mein 'Mahi' (Cancer ko 2 baar); Africa mein Congo (Equator) & Limpopo (Capricorn)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q051",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the largest river island in the world, located in the Brahmaputra River?",
+      "questionHi": "ब्रह्मपुत्र नदी में स्थित विश्व का सबसे बड़ा नदी द्वीप कौन-सा है?",
+      "optionsEn": [
+        "Majuli (Assam)",
+        "Umananda",
+        "Sagar Island",
+        "Diu"
+      ],
+      "optionsHi": [
+        "Majuli (Assam)",
+        "Umananda",
+        "Sagar Island",
+        "Diu"
+      ],
+      "correctIndex": 0,
+      "trick": "Sabse bada = 'Majuli'; Sabse chota = 'Umananda' — dono Assam!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q052",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which river is called 'Tsangpo' in Tibet and 'Dihang' in Arunachal Pradesh?",
+      "questionHi": "कौन-सी नदी तिब्बत में 'सांगपो' और अरुणाचल प्रदेश में 'दिहांग' कहलाती है?",
+      "optionsEn": [
+        "Indus",
+        "Brahmaputra",
+        "Sutlej",
+        "Teesta"
+      ],
+      "optionsHi": [
+        "Indus",
+        "Brahmaputra",
+        "Sutlej",
+        "Teesta"
+      ],
+      "correctIndex": 1,
+      "trick": "Tibet=Tsangpo, Arunachal=Dihang/Siang, Assam=Brahmaputra, Bangladesh=Jamuna!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q053",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "On which river is the Hirakud Dam (longest dam in India) built?",
+      "questionHi": "भारत का सबसे लंबा बांध 'हीराकुंड बांध' किस नदी पर बना है?",
+      "optionsEn": [
+        "Krishna",
+        "Narmada",
+        "Mahanadi (Odisha)",
+        "Godavari"
+      ],
+      "optionsHi": [
+        "Krishna",
+        "Narmada",
+        "Mahanadi (Odisha)",
+        "Godavari"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse lamba = 'Hirakud (Mahanadi)'; Sabse uncha = 'Tehri (Bhagirathi)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q054",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the highest dam in India?",
+      "questionHi": "भारत का सबसे ऊँचा बांध कौन-सा है?",
+      "optionsEn": [
+        "Sardar Sarovar",
+        "Hirakud",
+        "Tehri Dam (Bhagirathi, Uttarakhand)",
+        "Bhakra Nangal"
+      ],
+      "optionsHi": [
+        "Sardar Sarovar",
+        "Hirakud",
+        "Tehri Dam (Bhagirathi, Uttarakhand)",
+        "Bhakra Nangal"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse uncha = 'Tehri' (260.5 m); Sabse uncha gravity dam = 'Bhakra Nangal' (Sutlej)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q055",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "On which river is the Sardar Sarovar Dam constructed?",
+      "questionHi": "सरदार सरोवर बांध किस नदी पर बनाया गया है?",
+      "optionsEn": [
+        "Tapi",
+        "Narmada (Gujarat)",
+        "Mahi",
+        "Sabarmati"
+      ],
+      "optionsHi": [
+        "Tapi",
+        "Narmada (Gujarat)",
+        "Mahi",
+        "Sabarmati"
+      ],
+      "correctIndex": 1,
+      "trick": "Statue of Unity ke paas = 'Narmada' par Sardar Sarovar!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q056",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the highest waterfall in India?",
+      "questionHi": "भारत का सबसे ऊँचा जलप्रपात (Waterfall) कौन-सा है?",
+      "optionsEn": [
+        "Jog Falls",
+        "Kunchikal Falls (Karnataka)",
+        "Dudhsagar Falls",
+        "Dhuandhar Falls"
+      ],
+      "optionsHi": [
+        "Jog Falls",
+        "Kunchikal Falls (Karnataka)",
+        "Dudhsagar Falls",
+        "Dhuandhar Falls"
+      ],
+      "correctIndex": 1,
+      "trick": "Kunchikal (Varahi river, 455m) = highest; Jog/Gersoppa (Sharavati) = famous!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q057",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Dhuandhar Waterfall is located on which river near Jabalpur?",
+      "questionHi": "जबलपुर के पास धुआंधार जलप्रपात किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Tapi",
+        "Narmada",
+        "Chambal",
+        "Son"
+      ],
+      "optionsHi": [
+        "Tapi",
+        "Narmada",
+        "Chambal",
+        "Son"
+      ],
+      "correctIndex": 1,
+      "trick": "Marble rocks (Bhedaghat) ke beech = 'Narmada'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q058",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the longest National Highway in India?",
+      "questionHi": "भारत का सबसे लंबा राष्ट्रीय राजमार्ग (National Highway) कौन-सा है?",
+      "optionsEn": [
+        "NH-16",
+        "NH-44",
+        "NH-27",
+        "NH-48"
+      ],
+      "optionsHi": [
+        "NH-16",
+        "NH-44",
+        "NH-27",
+        "NH-48"
+      ],
+      "correctIndex": 1,
+      "trick": "Srinagar se Kanyakumari = 'NH-44' (~3745 km, pehle NH-7 tha)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q059",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "The Golden Quadrilateral connects which four metro cities of India?",
+      "questionHi": "स्वर्णिम चतुर्भुज (Golden Quadrilateral) भारत के किन चार महानगरों को जोड़ता है?",
+      "optionsEn": [
+        "Delhi, Jaipur, Mumbai, Pune",
+        "Delhi, Mumbai, Chennai, Kolkata",
+        "Delhi, Kolkata, Hyderabad, Bengaluru",
+        "Mumbai, Ahmedabad, Chennai, Kochi"
+      ],
+      "optionsHi": [
+        "Delhi, Jaipur, Mumbai, Pune",
+        "Delhi, Mumbai, Chennai, Kolkata",
+        "Delhi, Kolkata, Hyderabad, Bengaluru",
+        "Mumbai, Ahmedabad, Chennai, Kochi"
+      ],
+      "correctIndex": 1,
+      "trick": "4 corners of India: 'D-M-C-K' (Delhi-Mumbai-Chennai-Kolkata)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q060",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Where do the North-South and East-West Corridors intersect?",
+      "questionHi": "उत्तर-दक्षिण और पूर्व-पश्चिम गलियारे (Corridors) कहाँ मिलते हैं?",
+      "optionsEn": [
+        "Nagpur",
+        "Kanpur",
+        "Jhansi (Uttar Pradesh)",
+        "Bhopal"
+      ],
+      "optionsHi": [
+        "Nagpur",
+        "Kanpur",
+        "Jhansi (Uttar Pradesh)",
+        "Bhopal"
+      ],
+      "correctIndex": 2,
+      "trick": "Chauk pe mile 'Jhansi' (UP) — Srinagar-Kanyakumari & Silchar-Porbandar!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q061",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the longest railway platform in the world (located in Karnataka)?",
+      "questionHi": "विश्व का सबसे लंबा रेलवे प्लेटफॉर्म कौन-सा है?",
+      "optionsEn": [
+        "Hubballi Junction (Shree Siddharoodha Swamiji)",
+        "Kharagpur Junction",
+        "Gorakhpur Junction",
+        "Kollam Junction"
+      ],
+      "optionsHi": [
+        "Hubballi Junction (Shree Siddharoodha Swamiji)",
+        "Kharagpur Junction",
+        "Gorakhpur Junction",
+        "Kollam Junction"
+      ],
+      "correctIndex": 0,
+      "trick": "Hubballi (1507 m) ne Gorakhpur (1366 m) ko cross kar liya!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q062",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which port is known as the 'Queen of the Arabian Sea'?",
+      "questionHi": "किस बंदरगाह/शहर को 'अरब सागर की रानी' कहा जाता है?",
+      "optionsEn": [
+        "Mangalore",
+        "Kandla",
+        "Mumbai",
+        "Kochi"
+      ],
+      "optionsHi": [
+        "Mangalore",
+        "Kandla",
+        "Mumbai",
+        "Kochi"
+      ],
+      "correctIndex": 3,
+      "trick": "Spices trade hub Kerala ka 'Kochi'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q063",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the only tidal port located in the Gulf of Kutch (now Deendayal Port)?",
+      "questionHi": "कच्छ की खाड़ी में स्थित भारत का एकमात्र प्रमुख ज्वारीय बंदरगाह (दीनदयाल पोर्ट) कौन-सा है?",
+      "optionsEn": [
+        "Mundra Port",
+        "Chennai Port",
+        "Kandla Port",
+        "Mumbai Port"
+      ],
+      "optionsHi": [
+        "Mundra Port",
+        "Chennai Port",
+        "Kandla Port",
+        "Mumbai Port"
+      ],
+      "correctIndex": 2,
+      "trick": "Gujarat ka 'Kandla' (Deendayal Port) = major tidal port!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q064",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the deepest landlocked and well-protected port in India?",
+      "questionHi": "भारत का सबसे गहरा और चारों ओर से भूमि से घिरा बंदरगाह कौन-सा है?",
+      "optionsEn": [
+        "Kolkata Port",
+        "Paradip Port",
+        "Chennai Port",
+        "Visakhapatnam Port"
+      ],
+      "optionsHi": [
+        "Kolkata Port",
+        "Paradip Port",
+        "Chennai Port",
+        "Visakhapatnam Port"
+      ],
+      "correctIndex": 3,
+      "trick": "Andhra ka 'Visakhapatnam' (Dolphin's Nose se protected)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q065",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, what was the total population of India?",
+      "questionHi": "जनगणना 2011 के अनुसार भारत की कुल जनसंख्या कितनी थी?",
+      "optionsEn": [
+        "135.20 Crore",
+        "102.87 Crore",
+        "121.08 Crore",
+        "115.50 Crore"
+      ],
+      "optionsHi": [
+        "135.20 Crore",
+        "102.87 Crore",
+        "121.08 Crore",
+        "115.50 Crore"
+      ],
+      "correctIndex": 2,
+      "trick": "1.21 billion yaad rakho (2011 mein 17.5% world population)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q066",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which is the most populous state of India?",
+      "questionHi": "जनगणना 2011 के अनुसार भारत का सर्वाधिक जनसंख्या वाला राज्य कौन-सा है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "West Bengal",
+        "Bihar"
+      ],
+      "optionsHi": [
+        "Uttar Pradesh",
+        "Maharashtra",
+        "West Bengal",
+        "Bihar"
+      ],
+      "correctIndex": 0,
+      "trick": "Top 3: UP > Maharashtra > Bihar!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q067",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which is the least populous state of India?",
+      "questionHi": "जनगणना 2011 के अनुसार भारत का सबसे कम जनसंख्या वाला राज्य कौन-सा है?",
+      "optionsEn": [
+        "Arunachal Pradesh",
+        "Goa",
+        "Sikkim",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "Arunachal Pradesh",
+        "Goa",
+        "Sikkim",
+        "Mizoram"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse kam population = 'Sikkim' (~6.1 lakh); sabse chota area = 'Goa'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q068",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, what was the overall literacy rate of India?",
+      "questionHi": "जनगणना 2011 के अनुसार भारत की कुल साक्षरता दर कितनी थी?",
+      "optionsEn": [
+        "64.84%",
+        "74.04%",
+        "68.50%",
+        "82.14%"
+      ],
+      "optionsHi": [
+        "64.84%",
+        "74.04%",
+        "68.50%",
+        "82.14%"
+      ],
+      "correctIndex": 1,
+      "trick": "Total '74.04%', Male '82.14%', Female '65.46%'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q069",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which state had the highest literacy rate?",
+      "questionHi": "जनगणना 2011 के अनुसार किस राज्य की साक्षरता दर सर्वाधिक थी?",
+      "optionsEn": [
+        "Goa",
+        "Mizoram",
+        "Kerala (94.00%)",
+        "Tripura"
+      ],
+      "optionsHi": [
+        "Goa",
+        "Mizoram",
+        "Kerala (94.00%)",
+        "Tripura"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse padha-likha = 'Kerala' (94%); #2 Mizoram!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q070",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which state had the lowest literacy rate?",
+      "questionHi": "जनगणना 2011 के अनुसार किस राज्य की साक्षरता दर सबसे कम थी?",
+      "optionsEn": [
+        "Rajasthan",
+        "Jharkhand",
+        "Arunachal Pradesh",
+        "Bihar (61.80%)"
+      ],
+      "optionsHi": [
+        "Rajasthan",
+        "Jharkhand",
+        "Arunachal Pradesh",
+        "Bihar (61.80%)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse kam literacy = 'Bihar' (61.8%); female lowest = Rajasthan!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q071",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, what was the overall sex ratio of India?",
+      "questionHi": "जनगणना 2011 के अनुसार भारत का लिंगानुपात (Sex Ratio) कितना था?",
+      "optionsEn": [
+        "950",
+        "933",
+        "943 females per 1000 males",
+        "919"
+      ],
+      "optionsHi": [
+        "950",
+        "933",
+        "943 females per 1000 males",
+        "919"
+      ],
+      "correctIndex": 2,
+      "trick": "Total Sex Ratio = '943'; Child Sex Ratio (0-6) = '919'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q072",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which state had the highest sex ratio?",
+      "questionHi": "जनगणना 2011 के अनुसार किस राज्य का लिंगानुपात सर्वाधिक था?",
+      "optionsEn": [
+        "Manipur",
+        "Kerala (1084)",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "Manipur",
+        "Kerala (1084)",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "correctIndex": 1,
+      "trick": "Kerala = '1084'; Sabse kam = 'Haryana' (879)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q073",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which state had the lowest sex ratio?",
+      "questionHi": "जनगणना 2011 के अनुसार किस राज्य का लिंगानुपात सबसे कम था?",
+      "optionsEn": [
+        "Bihar",
+        "Haryana (879)",
+        "Rajasthan",
+        "Punjab"
+      ],
+      "optionsHi": [
+        "Bihar",
+        "Haryana (879)",
+        "Rajasthan",
+        "Punjab"
+      ],
+      "correctIndex": 1,
+      "trick": "Haryana = '879' (state mein lowest; UT mein Daman & Diu 618)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q074",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, what was the population density of India?",
+      "questionHi": "जनगणना 2011 के अनुसार भारत का जनसंख्या घनत्व कितना था?",
+      "optionsEn": [
+        "412 persons/km²",
+        "382 persons/km²",
+        "325 persons/km²",
+        "298 persons/km²"
+      ],
+      "optionsHi": [
+        "412 persons/km²",
+        "382 persons/km²",
+        "325 persons/km²",
+        "298 persons/km²"
+      ],
+      "correctIndex": 1,
+      "trick": "Total India = '382'/km² (2001 mein 325 tha)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q075",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which state had the highest population density?",
+      "questionHi": "जनगणना 2011 के अनुसार किस राज्य का जनसंख्या घनत्व सर्वाधिक था?",
+      "optionsEn": [
+        "West Bengal",
+        "Kerala",
+        "Uttar Pradesh",
+        "Bihar (1106/km²)"
+      ],
+      "optionsHi": [
+        "West Bengal",
+        "Kerala",
+        "Uttar Pradesh",
+        "Bihar (1106/km²)"
+      ],
+      "correctIndex": 3,
+      "trick": "State mein 'Bihar' (1106) > WB (1028); UT mein Delhi (11,320)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q076",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, which state had the lowest population density?",
+      "questionHi": "जनगणना 2011 के अनुसार किस राज्य का जनसंख्या घनत्व सबसे कम था?",
+      "optionsEn": [
+        "Mizoram",
+        "Arunachal Pradesh (17/km²)",
+        "Nagaland",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "Mizoram",
+        "Arunachal Pradesh (17/km²)",
+        "Nagaland",
+        "Sikkim"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse khali = 'Arunachal Pradesh' sirf '17'/km²!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q077",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "According to Census 2011, what was the decadal growth rate of India (2001-2011)?",
+      "questionHi": "जनगणना 2011 के अनुसार भारत की दशकीय वृद्धि दर कितनी थी?",
+      "optionsEn": [
+        "14.2%",
+        "19.4%",
+        "17.7%",
+        "21.5%"
+      ],
+      "optionsHi": [
+        "14.2%",
+        "19.4%",
+        "17.7%",
+        "21.5%"
+      ],
+      "correctIndex": 2,
+      "trick": "10 saal mein badhi = '17.7%' (Meghalaya highest 27.9%, Nagaland negative -0.6%)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q078",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state recorded the only negative decadal population growth rate in Census 2011?",
+      "questionHi": "जनगणना 2011 में किस एकमात्र राज्य ने नकारात्मक दशकीय जनसंख्या वृद्धि दर दर्ज की?",
+      "optionsEn": [
+        "Nagaland (-0.6%)",
+        "Goa",
+        "Kerala",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "Nagaland (-0.6%)",
+        "Goa",
+        "Kerala",
+        "Sikkim"
+      ],
+      "correctIndex": 0,
+      "trick": "Ekmatra minus wala state = 'Nagaland (-0.6%)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q079",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Who is known as the Father of the Indian Census?",
+      "questionHi": "भारतीय जनगणना का जनक किसे कहा जाता है?",
+      "optionsEn": [
+        "Lord Mayo",
+        "Henry Walter",
+        "C. Chandramouli",
+        "Lord Ripon"
+      ],
+      "optionsHi": [
+        "Lord Mayo",
+        "Henry Walter",
+        "C. Chandramouli",
+        "Lord Ripon"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehli incomplete 1872 (Mayo); pehli regular 1881 (Ripon); Father = 'Henry Walter'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q080",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the southernmost point of the Indian landmass (mainland)?",
+      "questionHi": "भारत की मुख्य भूमि का सबसे दक्षिणी बिंदु कौन-सा है?",
+      "optionsEn": [
+        "Kibithu",
+        "Indira Point",
+        "Kanyakumari (Cape Comorin)",
+        "Indira Col"
+      ],
+      "optionsHi": [
+        "Kibithu",
+        "Indira Point",
+        "Kanyakumari (Cape Comorin)",
+        "Indira Col"
+      ],
+      "correctIndex": 2,
+      "trick": "Mainland = 'Kanyakumari'; Whole India = 'Indira Point' (Great Nicobar)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q081",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the northernmost point of India?",
+      "questionHi": "भारत का सबसे उत्तरी बिंदु कौन-सा है?",
+      "optionsEn": [
+        "Indira Point",
+        "Guhar Moti",
+        "Kibithu",
+        "Indira Col (Ladakh)"
+      ],
+      "optionsHi": [
+        "Indira Point",
+        "Guhar Moti",
+        "Kibithu",
+        "Indira Col (Ladakh)"
+      ],
+      "correctIndex": 3,
+      "trick": "North = 'Indira Col', South = 'Indira Point', East = 'Kibithu', West = 'Guhar Moti'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q082",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which line divides India and China (eastern sector)?",
+      "questionHi": "भारत और चीन को विभाजित करने वाली रेखा (पूर्वी क्षेत्र) कौन-सी है?",
+      "optionsEn": [
+        "Palk Strait",
+        "Radcliffe Line",
+        "Durand Line",
+        "McMahon Line"
+      ],
+      "optionsHi": [
+        "Palk Strait",
+        "Radcliffe Line",
+        "Durand Line",
+        "McMahon Line"
+      ],
+      "correctIndex": 3,
+      "trick": "India-China = 'McMahon' (1914); India-Pak/Ban = 'Radcliffe'; Pak-Afg = 'Durand'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q083",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which channel separates the Andaman Islands from the Nicobar Islands?",
+      "questionHi": "अंडमान द्वीप समूह को निकोबार द्वीप समूह से कौन-सा चैनल अलग करता है?",
+      "optionsEn": [
+        "9° Channel",
+        "Duncan Passage",
+        "8° Channel",
+        "10° Channel"
+      ],
+      "optionsHi": [
+        "9° Channel",
+        "Duncan Passage",
+        "8° Channel",
+        "10° Channel"
+      ],
+      "correctIndex": 3,
+      "trick": "10° = Andaman & Nicobar; 9° = Minicoy & Lakshadweep; 8° = Minicoy & Maldives!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q084",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which pass connects Srinagar to Leh?",
+      "questionHi": "श्रीनगर को लेह से कौन-सा दर्रा (Pass) जोड़ता है?",
+      "optionsEn": [
+        "Rohtang Pass",
+        "Nathu La",
+        "Banihal Pass",
+        "Zoji La"
+      ],
+      "optionsHi": [
+        "Rohtang Pass",
+        "Nathu La",
+        "Banihal Pass",
+        "Zoji La"
+      ],
+      "correctIndex": 3,
+      "trick": "Zoji La (Ladakh); Banihal (Jawahar Tunnel, Srinagar-Jammu)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q085",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Nathu La and Jelep La passes are located in which state?",
+      "questionHi": "नाथू ला और जेलेप ला दर्रे किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Sikkim",
+        "Arunachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "Himachal Pradesh",
+        "Sikkim",
+        "Arunachal Pradesh",
+        "Uttarakhand"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'सिक्किम का नाथ जल गया' -> Nathu La & Jelep La = 'Sikkim'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q086",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Bomdila and Diphu passes are located in which state?",
+      "questionHi": "बोमडिला और दीफू दर्रे किस राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Manipur",
+        "Arunachal Pradesh",
+        "Sikkim",
+        "Meghalaya"
+      ],
+      "optionsHi": [
+        "Manipur",
+        "Arunachal Pradesh",
+        "Sikkim",
+        "Meghalaya"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'अरुण ने बोम फेंका दीपू पर' -> Bomdila & Diphu = 'Arunachal Pradesh'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q087",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which mountain peak is the highest peak entirely within India (and in the Himalayas of India)?",
+      "questionHi": "भारत की सबसे ऊँची हिमालयी चोटी (पूर्णतः भारत में स्थित) कौन-सी है?",
+      "optionsEn": [
+        "Kanchenjunga (8586 m, Sikkim)",
+        "Nanda Devi",
+        "K2 (Godwin-Austen)",
+        "Kamet"
+      ],
+      "optionsHi": [
+        "Kanchenjunga (8586 m, Sikkim)",
+        "Nanda Devi",
+        "K2 (Godwin-Austen)",
+        "Kamet"
+      ],
+      "correctIndex": 0,
+      "trick": "PoK (K2) 8611m highest overall; undisputed/Himalayan in India = 'Kanchenjunga'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q088",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the highest peak of the Aravalli Range?",
+      "questionHi": "अरावली पर्वत श्रृंखला की सबसे ऊँची चोटी कौन-सी है?",
+      "optionsEn": [
+        "Anamudi",
+        "Guru Shikhar (Mount Abu)",
+        "Doddabetta",
+        "Dhupgarh"
+      ],
+      "optionsHi": [
+        "Anamudi",
+        "Guru Shikhar (Mount Abu)",
+        "Doddabetta",
+        "Dhupgarh"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse purani Aravalli ki king = 'Guru Shikhar' (1722 m, Rajasthan)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q089",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the highest peak of Peninsular India (South India)?",
+      "questionHi": "प्रायद्वीपीय भारत (दक्षिण भारत) की सबसे ऊँची चोटी कौन-सी है?",
+      "optionsEn": [
+        "Guru Shikhar",
+        "Anamudi (Kerala)",
+        "Doddabetta",
+        "Mahendragiri"
+      ],
+      "optionsHi": [
+        "Guru Shikhar",
+        "Anamudi (Kerala)",
+        "Doddabetta",
+        "Mahendragiri"
+      ],
+      "correctIndex": 1,
+      "trick": "South ka Everest = 'Anamudi' (2695 m); Nilgiri ki = 'Doddabetta' (2637 m)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q090",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the highest peak of the Satpura Range?",
+      "questionHi": "सतपुड़ा पर्वत श्रृंखला की सबसे ऊँची चोटी कौन-सी है?",
+      "optionsEn": [
+        "Pachmarhi",
+        "Amarkantak",
+        "Dhupgarh (Madhya Pradesh)",
+        "Guru Shikhar"
+      ],
+      "optionsHi": [
+        "Pachmarhi",
+        "Amarkantak",
+        "Dhupgarh (Madhya Pradesh)",
+        "Guru Shikhar"
+      ],
+      "correctIndex": 2,
+      "trick": "Satpura ka raja = 'Dhupgarh' (Pachmarhi, MP)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q091",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "How many Indian states does the Tropic of Cancer (23.5° N) pass through?",
+      "questionHi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?",
+      "optionsEn": [
+        "9 states",
+        "8 states",
+        "7 states",
+        "6 states"
+      ],
+      "optionsHi": [
+        "9 states",
+        "8 states",
+        "7 states",
+        "6 states"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'मित्र पर गमछा झार': Mizoram, Tripura, WB, Rajasthan, Gujarat, MP, Chhattisgarh, Jharkhand!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q092",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "What is the Indian Standard Time (IST) meridian?",
+      "questionHi": "भारतीय मानक समय (IST) याम्योत्तर क्या है?",
+      "optionsEn": [
+        "85.0° E",
+        "82.5° E Longitude",
+        "80.5° E",
+        "77.5° E"
+      ],
+      "optionsHi": [
+        "85.0° E",
+        "82.5° E Longitude",
+        "80.5° E",
+        "77.5° E"
+      ],
+      "correctIndex": 1,
+      "trick": "GMT se '+5:30 hrs' aage -> '82.5° E' (Mirzapur/Prayagraj, 5 states se guzarti hai)!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q093",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "The Indian Standard Time (82.5° E) passes through how many states?",
+      "questionHi": "भारतीय मानक समय रेखा (82.5° E) कितने राज्यों से होकर गुजरती है?",
+      "optionsEn": [
+        "5 states",
+        "6 states",
+        "4 states",
+        "8 states"
+      ],
+      "optionsHi": [
+        "5 states",
+        "6 states",
+        "4 states",
+        "8 states"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'UMCOA': UP, MP, Chhattisgarh, Odisha, Andhra Pradesh!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q094",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which state has the longest coastline in India?",
+      "questionHi": "भारत के किस राज्य की तटरेखा सबसे लंबी है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Maharashtra",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Maharashtra",
+        "Gujarat"
+      ],
+      "correctIndex": 3,
+      "trick": "State mein #1 = 'Gujarat' (~1214 km); #2 Andhra Pradesh!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q095",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the only active volcano in India?",
+      "questionHi": "भारत का एकमात्र सक्रिय ज्वालामुखी कौन-सा है?",
+      "optionsEn": [
+        "Kavaratti",
+        "Barren Island (Andaman)",
+        "Narcondam Island",
+        "Car Nicobar"
+      ],
+      "optionsHi": [
+        "Kavaratti",
+        "Barren Island (Andaman)",
+        "Narcondam Island",
+        "Car Nicobar"
+      ],
+      "correctIndex": 1,
+      "trick": "'Barren Island' = Active; 'Narcondam' = Dormant!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q096",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which Indian city is known as the 'Manchester of India'?",
+      "questionHi": "किस भारतीय शहर को 'भारत का मैनचेस्टर' कहा जाता है?",
+      "optionsEn": [
+        "Surat",
+        "Kanpur",
+        "Ahmedabad",
+        "Coimbatore"
+      ],
+      "optionsHi": [
+        "Surat",
+        "Kanpur",
+        "Ahmedabad",
+        "Coimbatore"
+      ],
+      "correctIndex": 2,
+      "trick": "India = 'Ahmedabad'; North India = 'Kanpur'; South India = 'Coimbatore'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q097",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which is the wettest place on Earth, located in Meghalaya?",
+      "questionHi": "मेघालय में स्थित पृथ्वी का सबसे आर्द्र (सर्वाधिक वर्षा वाला) स्थान कौन-सा है?",
+      "optionsEn": [
+        "Cherrapunji",
+        "Mawsynram",
+        "Agumbe",
+        "Shillong"
+      ],
+      "optionsHi": [
+        "Cherrapunji",
+        "Mawsynram",
+        "Agumbe",
+        "Shillong"
+      ],
+      "correctIndex": 1,
+      "trick": "Khasi hills mein 'Mawsynram' (> Cherrapunji) = #1 rain on Earth!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q098",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which region of India receives rainfall mainly during the winter season (North-East Monsoon)?",
+      "questionHi": "भारत का कौन-सा क्षेत्र मुख्यतः शीत ऋतु (उत्तर-पूर्वी मानसून) में वर्षा प्राप्त करता है?",
+      "optionsEn": [
+        "Konkan Coast",
+        "Gujarat Coast",
+        "Malabar Coast",
+        "Coromandel Coast (Tamil Nadu)"
+      ],
+      "optionsHi": [
+        "Konkan Coast",
+        "Gujarat Coast",
+        "Malabar Coast",
+        "Coromandel Coast (Tamil Nadu)"
+      ],
+      "correctIndex": 3,
+      "trick": "Wapas jaata monsoon barasta hai 'Coromandel Coast (Tamil Nadu)' pe!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q099",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "What is the pre-monsoon shower in Kerala and Karnataka that helps ripen mangoes called?",
+      "questionHi": "केरल और कर्नाटक में आम पकाने में सहायक मानसून-पूर्व वर्षा को क्या कहते हैं?",
+      "optionsEn": [
+        "Bardoli Chheerha",
+        "Kalbaisakhi",
+        "Loo",
+        "Mango Shower"
+      ],
+      "optionsHi": [
+        "Bardoli Chheerha",
+        "Kalbaisakhi",
+        "Loo",
+        "Mango Shower"
+      ],
+      "correctIndex": 3,
+      "trick": "Kerala/KA = 'Mango Shower'; WB/Assam = 'Kalbaisakhi (Nor'wester)'!"
+    },
+    {
+      "id": "gs_india_geo_pre_100_q100",
+      "ruleId": 0,
+      "topic": "India Geography",
+      "questionEn": "Which strait/channel separates Lakshadweep Islands from the Maldives?",
+      "questionHi": "कौन-सा चैनल लक्षद्वीप को मालदीव से अलग करता है?",
+      "optionsEn": [
+        "Palk Strait",
+        "9° Channel",
+        "8° Channel",
+        "10° Channel"
+      ],
+      "optionsHi": [
+        "Palk Strait",
+        "9° Channel",
+        "8° Channel",
+        "10° Channel"
+      ],
+      "correctIndex": 2,
+      "trick": "8° = Minicoy-Maldives; 9° = Minicoy-Lakshadweep; 10° = Andaman-Nicobar!"
+    }
+  ]
+}

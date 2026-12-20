@@ -1,0 +1,2115 @@
+{
+  "id": "gs_physics_pre_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "Physics: SI Units, Optics, Electricity & Laws (100 PYQs)",
+  "subtitle": "SSC CGL/CHSL & Railway Physics Core Revision",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "gs_physics_pre_100_q001",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of luminous intensity?",
+      "questionHi": "ज्योति तीव्रता का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Lux",
+        "Candela",
+        "Lumen",
+        "Watt"
+      ],
+      "optionsHi": [
+        "Lux",
+        "Candela",
+        "Lumen",
+        "Watt"
+      ],
+      "correctIndex": 1,
+      "trick": "Candela = Candle! Jyoti jalane wali candle se Candela yaad rakho."
+    },
+    {
+      "id": "gs_physics_pre_100_q002",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of electric current?",
+      "questionHi": "विद्युत धारा का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Ampere",
+        "Volt",
+        "Ohm",
+        "Coulomb"
+      ],
+      "optionsHi": [
+        "Ampere",
+        "Volt",
+        "Ohm",
+        "Coulomb"
+      ],
+      "correctIndex": 0,
+      "trick": "Current ka jhatka lage to 'Amma-pyare' -> Ampere!"
+    },
+    {
+      "id": "gs_physics_pre_100_q003",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of thermodynamic temperature?",
+      "questionHi": "ऊष्मागतिक तापमान का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Celsius",
+        "Fahrenheit",
+        "Kelvin",
+        "Joule"
+      ],
+      "optionsHi": [
+        "Celsius",
+        "Fahrenheit",
+        "Kelvin",
+        "Joule"
+      ],
+      "correctIndex": 2,
+      "trick": "Temp ka asli king SI mein 'Kelvin' hai, Celsius sirf aam zindagi."
+    },
+    {
+      "id": "gs_physics_pre_100_q004",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of amount of substance?",
+      "questionHi": "पदार्थ की मात्रा का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Gram",
+        "Mole",
+        "Candela",
+        "Kilogram"
+      ],
+      "optionsHi": [
+        "Gram",
+        "Mole",
+        "Candela",
+        "Kilogram"
+      ],
+      "correctIndex": 1,
+      "trick": "Chemistry mein padarth ki ginti 'Mole' (mol-tol) se hoti hai."
+    },
+    {
+      "id": "gs_physics_pre_100_q005",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of electric charge?",
+      "questionHi": "विद्युत आवेश का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Ampere",
+        "Volt",
+        "Coulomb",
+        "Farad"
+      ],
+      "optionsHi": [
+        "Ampere",
+        "Volt",
+        "Coulomb",
+        "Farad"
+      ],
+      "correctIndex": 2,
+      "trick": "Charge rehna hai to 'Cool-omb' (Coulomb) bano!"
+    },
+    {
+      "id": "gs_physics_pre_100_q006",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of electrical resistance?",
+      "questionHi": "विद्युत प्रतिरोध का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Volt",
+        "Siemens",
+        "Mho",
+        "Ohm"
+      ],
+      "optionsHi": [
+        "Volt",
+        "Siemens",
+        "Mho",
+        "Ohm"
+      ],
+      "correctIndex": 3,
+      "trick": "Rukawat (resistance) aaye to 'Ohm' namah bol ke shant raho."
+    },
+    {
+      "id": "gs_physics_pre_100_q007",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of electric conductance?",
+      "questionHi": "विद्युत चालकता का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Tesla",
+        "Siemens",
+        "Henry",
+        "Ohm"
+      ],
+      "optionsHi": [
+        "Tesla",
+        "Siemens",
+        "Henry",
+        "Ohm"
+      ],
+      "correctIndex": 1,
+      "trick": "Ohm ka ulta Mho, aur modern SI unit hai 'Siemens' (Sea-men pass smoothly)."
+    },
+    {
+      "id": "gs_physics_pre_100_q008",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of capacitance?",
+      "questionHi": "धारिता (Capacitance) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Henry",
+        "Weber",
+        "Tesla",
+        "Farad"
+      ],
+      "optionsHi": [
+        "Henry",
+        "Weber",
+        "Tesla",
+        "Farad"
+      ],
+      "correctIndex": 3,
+      "trick": "Charge store karna = 'Farad' (Farade = Faraday ka store)."
+    },
+    {
+      "id": "gs_physics_pre_100_q009",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of inductance?",
+      "questionHi": "प्रेरकत्व (Inductance) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Weber",
+        "Lux",
+        "Henry",
+        "Farad"
+      ],
+      "optionsHi": [
+        "Weber",
+        "Lux",
+        "Henry",
+        "Farad"
+      ],
+      "correctIndex": 2,
+      "trick": "Inductance = 'Henry', yaad rakho H se Henry."
+    },
+    {
+      "id": "gs_physics_pre_100_q010",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of magnetic flux?",
+      "questionHi": "चुंबकीय फ्लक्स का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Gauss",
+        "Oersted",
+        "Tesla",
+        "Weber"
+      ],
+      "optionsHi": [
+        "Gauss",
+        "Oersted",
+        "Tesla",
+        "Weber"
+      ],
+      "correctIndex": 3,
+      "trick": "Flux behta hai 'Web' (Weber) jaise, density hai Tesla!"
+    },
+    {
+      "id": "gs_physics_pre_100_q011",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of magnetic flux density?",
+      "questionHi": "चुंबकीय फ्लक्स घनत्व का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Weber",
+        "Henry",
+        "Maxwell",
+        "Tesla"
+      ],
+      "optionsHi": [
+        "Weber",
+        "Henry",
+        "Maxwell",
+        "Tesla"
+      ],
+      "correctIndex": 3,
+      "trick": "Car ki tarah solid density = 'Tesla', pure flux = Weber."
+    },
+    {
+      "id": "gs_physics_pre_100_q012",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of pressure?",
+      "questionHi": "दाब (Pressure) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Bar",
+        "Pascal",
+        "Joule",
+        "Newton"
+      ],
+      "optionsHi": [
+        "Bar",
+        "Pascal",
+        "Joule",
+        "Newton"
+      ],
+      "correctIndex": 1,
+      "trick": "Exam ka pressure = 'Pass-kal' (Pascal) hona hai bhai!"
+    },
+    {
+      "id": "gs_physics_pre_100_q013",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of frequency?",
+      "questionHi": "आवृत्ति (Frequency) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Decibel",
+        "Second",
+        "Watt",
+        "Hertz"
+      ],
+      "optionsHi": [
+        "Decibel",
+        "Second",
+        "Watt",
+        "Hertz"
+      ],
+      "correctIndex": 3,
+      "trick": "Baar-baar koi 'Hertz' (hurts) kare to woh frequency hai."
+    },
+    {
+      "id": "gs_physics_pre_100_q014",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of power?",
+      "questionHi": "शक्ति (Power) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Joule",
+        "Watt",
+        "Erg",
+        "Newton"
+      ],
+      "optionsHi": [
+        "Joule",
+        "Watt",
+        "Erg",
+        "Newton"
+      ],
+      "correctIndex": 1,
+      "trick": "Power dikhaoge to log bolenge 'Watt' (what) laga di!"
+    },
+    {
+      "id": "gs_physics_pre_100_q015",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of work and energy?",
+      "questionHi": "कार्य और ऊर्जा का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "optionsHi": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "correctIndex": 0,
+      "trick": "Kaam aur energy se milte hain 'Jewels' (Joule)!"
+    },
+    {
+      "id": "gs_physics_pre_100_q016",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of force?",
+      "questionHi": "बल (Force) का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Pascal",
+        "Newton",
+        "Joule",
+        "Dyne"
+      ],
+      "optionsHi": [
+        "Pascal",
+        "Newton",
+        "Joule",
+        "Dyne"
+      ],
+      "correctIndex": 1,
+      "trick": "Seb (apple) gira = Force = 'Newton', CGS mein Dyne."
+    },
+    {
+      "id": "gs_physics_pre_100_q017",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the CGS unit of force?",
+      "questionHi": "बल (Force) का CGS मात्रक क्या है?",
+      "optionsEn": [
+        "Dyne",
+        "Poise",
+        "Erg",
+        "Newton"
+      ],
+      "optionsHi": [
+        "Dyne",
+        "Poise",
+        "Erg",
+        "Newton"
+      ],
+      "correctIndex": 0,
+      "trick": "Force ki choti CGS unit = 'Dyne' (1 N = 10^5 dyne)."
+    },
+    {
+      "id": "gs_physics_pre_100_q018",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of radioactivity?",
+      "questionHi": "रेडियोधर्मिता का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Curie",
+        "Becquerel",
+        "Rutherford",
+        "Sievert"
+      ],
+      "optionsHi": [
+        "Curie",
+        "Becquerel",
+        "Rutherford",
+        "Sievert"
+      ],
+      "correctIndex": 1,
+      "trick": "SI mein 'Becquerel' hai boss; Curie aur Rutherford purane/non-SI hain."
+    },
+    {
+      "id": "gs_physics_pre_100_q019",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is a light-year a unit of?",
+      "questionHi": "प्रकाश वर्ष (Light-year) किसका मात्रक है?",
+      "optionsEn": [
+        "Luminosity",
+        "Distance",
+        "Speed",
+        "Time"
+      ],
+      "optionsHi": [
+        "Luminosity",
+        "Distance",
+        "Speed",
+        "Time"
+      ],
+      "correctIndex": 1,
+      "trick": "Year dekh ke time mat maar dena, yeh lambi 'Distance' ka unit hai!"
+    },
+    {
+      "id": "gs_physics_pre_100_q020",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "How many light-years equal 1 Parsec?",
+      "questionHi": "1 पारसेक कितने प्रकाश वर्ष के बराबर होता है?",
+      "optionsEn": [
+        "1.85 light-years",
+        "3.26 light-years",
+        "2.54 light-years",
+        "4.20 light-years"
+      ],
+      "optionsHi": [
+        "1.85 light-years",
+        "3.26 light-years",
+        "2.54 light-years",
+        "4.20 light-years"
+      ],
+      "correctIndex": 1,
+      "trick": "Parsec sabse bada distance unit = 'Teen-Do-Cheh' (3.26 ly)."
+    },
+    {
+      "id": "gs_physics_pre_100_q021",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures atmospheric pressure?",
+      "questionHi": "वायुमंडलीय दाब किस यंत्र से मापा जाता है?",
+      "optionsEn": [
+        "Manometer",
+        "Barometer",
+        "Hydrometer",
+        "Hygrometer"
+      ],
+      "optionsHi": [
+        "Manometer",
+        "Barometer",
+        "Hydrometer",
+        "Hygrometer"
+      ],
+      "correctIndex": 1,
+      "trick": "Hawa ka bhaar (pressure) = 'Baro-meter'."
+    },
+    {
+      "id": "gs_physics_pre_100_q022",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures relative humidity?",
+      "questionHi": "सापेक्ष आर्द्रता किस यंत्र से मापी जाती है?",
+      "optionsEn": [
+        "Hygrometer",
+        "Barometer",
+        "Anemometer",
+        "Hydrometer"
+      ],
+      "optionsHi": [
+        "Hygrometer",
+        "Barometer",
+        "Anemometer",
+        "Hydrometer"
+      ],
+      "correctIndex": 0,
+      "trick": "Hygro mein 'G' = Gas/moisture; Hydro mein 'D' = Density of liquid!"
+    },
+    {
+      "id": "gs_physics_pre_100_q023",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures the density of liquids?",
+      "questionHi": "द्रवों का घनत्व किस यंत्र से मापा जाता है?",
+      "optionsEn": [
+        "Lactometer",
+        "Hydrometer",
+        "Saccharimeter",
+        "Hygrometer"
+      ],
+      "optionsHi": [
+        "Lactometer",
+        "Hydrometer",
+        "Saccharimeter",
+        "Hygrometer"
+      ],
+      "correctIndex": 1,
+      "trick": "Hydro = paani/liquid density, Lacto = doodh ki shuddhata."
+    },
+    {
+      "id": "gs_physics_pre_100_q024",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures the purity of milk?",
+      "questionHi": "दूध की शुद्धता किस यंत्र से मापी जाती है?",
+      "optionsEn": [
+        "Lactometer",
+        "Hygrometer",
+        "Barometer",
+        "Hydrometer"
+      ],
+      "optionsHi": [
+        "Lactometer",
+        "Hygrometer",
+        "Barometer",
+        "Hydrometer"
+      ],
+      "correctIndex": 0,
+      "trick": "Doodh mein 'Lactose' hota hai, isliye 'Lacto-meter'!"
+    },
+    {
+      "id": "gs_physics_pre_100_q025",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures wind speed?",
+      "questionHi": "पवन की गति किस यंत्र से मापी जाती है?",
+      "optionsEn": [
+        "Altimeter",
+        "Fathometer",
+        "Anemometer",
+        "Barometer"
+      ],
+      "optionsHi": [
+        "Altimeter",
+        "Fathometer",
+        "Anemometer",
+        "Barometer"
+      ],
+      "correctIndex": 2,
+      "trick": "Anemo = hawa ki speed; Alti = altitude (unchai)."
+    },
+    {
+      "id": "gs_physics_pre_100_q026",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures the depth of the ocean?",
+      "questionHi": "समुद्र की गहराई किस यंत्र से मापी जाती है?",
+      "optionsEn": [
+        "Altimeter",
+        "Radar",
+        "Fathometer",
+        "Barometer"
+      ],
+      "optionsHi": [
+        "Altimeter",
+        "Radar",
+        "Fathometer",
+        "Barometer"
+      ],
+      "correctIndex": 2,
+      "trick": "Samudra kitna 'Fathom' gehra hai = 'Fatho-meter'."
+    },
+    {
+      "id": "gs_physics_pre_100_q027",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures blood pressure?",
+      "questionHi": "रक्तचाप (Blood Pressure) किस यंत्र से मापा जाता है?",
+      "optionsEn": [
+        "Electrocardiograph",
+        "Sphygmomanometer",
+        "Stethoscope",
+        "Anemometer"
+      ],
+      "optionsHi": [
+        "Electrocardiograph",
+        "Sphygmomanometer",
+        "Stethoscope",
+        "Anemometer"
+      ],
+      "correctIndex": 1,
+      "trick": "BP machine ka lamba naam = 'Sphygmo-manometer', dhadkan sune Stethoscope."
+    },
+    {
+      "id": "gs_physics_pre_100_q028",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument detects earthquakes?",
+      "questionHi": "भूकंप की तीव्रता किस यंत्र से मापी जाती है?",
+      "optionsEn": [
+        "Hygrograph",
+        "Barograph",
+        "Seismograph",
+        "Lactometer"
+      ],
+      "optionsHi": [
+        "Hygrograph",
+        "Barograph",
+        "Seismograph",
+        "Lactometer"
+      ],
+      "correctIndex": 2,
+      "trick": "Seismic waves ko graph pe dikhaye = 'Seismograph'."
+    },
+    {
+      "id": "gs_physics_pre_100_q029",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures high temperatures like those of furnaces?",
+      "questionHi": "अत्यधिक उच्च तापमान (जैसे भट्टी) किस यंत्र से मापा जाता है?",
+      "optionsEn": [
+        "Barometer",
+        "Pyrometer",
+        "Calorimeter",
+        "Thermometer"
+      ],
+      "optionsHi": [
+        "Barometer",
+        "Pyrometer",
+        "Calorimeter",
+        "Thermometer"
+      ],
+      "correctIndex": 1,
+      "trick": "Pyro = Aag! Bahut garam cheez naapne ke liye 'Pyrometer'."
+    },
+    {
+      "id": "gs_physics_pre_100_q030",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which instrument measures potential difference between two points?",
+      "questionHi": "दो बिंदुओं के बीच विभवांतर किस यंत्र से मापा जाता है?",
+      "optionsEn": [
+        "Ammeter",
+        "Voltmeter",
+        "Wattmeter",
+        "Galvanometer"
+      ],
+      "optionsHi": [
+        "Ammeter",
+        "Voltmeter",
+        "Wattmeter",
+        "Galvanometer"
+      ],
+      "correctIndex": 1,
+      "trick": "Voltage naape 'Voltmeter' (parallel), current naape 'Ammeter' (series)."
+    },
+    {
+      "id": "gs_physics_pre_100_q031",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which device converts chemical energy into electrical energy?",
+      "questionHi": "कौन-सा उपकरण रासायनिक ऊर्जा को विद्युत ऊर्जा में बदलता है?",
+      "optionsEn": [
+        "Electric Cell (Battery)",
+        "Dynamo",
+        "Electric Motor",
+        "Rectifier"
+      ],
+      "optionsHi": [
+        "Electric Cell (Battery)",
+        "Dynamo",
+        "Electric Motor",
+        "Rectifier"
+      ],
+      "correctIndex": 0,
+      "trick": "Battery andar chemical bhar ke bahar bijli deti hai."
+    },
+    {
+      "id": "gs_physics_pre_100_q032",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which device converts mechanical energy into electrical energy?",
+      "questionHi": "कौन-सा उपकरण यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलता है?",
+      "optionsEn": [
+        "Transformer",
+        "Electric Motor",
+        "Dynamo (Generator)",
+        "Battery"
+      ],
+      "optionsHi": [
+        "Transformer",
+        "Electric Motor",
+        "Dynamo (Generator)",
+        "Battery"
+      ],
+      "correctIndex": 2,
+      "trick": "Ghumao aur bijli banao = 'Dynamo/Generator'; Motor iska ulta."
+    },
+    {
+      "id": "gs_physics_pre_100_q033",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which device converts AC into DC?",
+      "questionHi": "AC को DC में कौन-सा उपकरण बदलता है?",
+      "optionsEn": [
+        "Rectifier",
+        "Transformer",
+        "Inverter",
+        "Dynamo"
+      ],
+      "optionsHi": [
+        "Rectifier",
+        "Transformer",
+        "Inverter",
+        "Dynamo"
+      ],
+      "correctIndex": 0,
+      "trick": "Galt (AC) ko 'Right/Rectify' karke seedha (DC) banaye = 'Rectifier'."
+    },
+    {
+      "id": "gs_physics_pre_100_q034",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which device converts DC into AC?",
+      "questionHi": "DC को AC में कौन-सा उपकरण बदलता है?",
+      "optionsEn": [
+        "Generator",
+        "Rectifier",
+        "Capacitor",
+        "Inverter"
+      ],
+      "optionsHi": [
+        "Generator",
+        "Rectifier",
+        "Capacitor",
+        "Inverter"
+      ],
+      "correctIndex": 3,
+      "trick": "Bijli jaane pe ghar ki battery (DC) ko AC banaye = 'Inverter'."
+    },
+    {
+      "id": "gs_physics_pre_100_q035",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which device steps up or steps down AC voltage?",
+      "questionHi": "AC वोल्टेज को बढ़ाने या घटाने वाला उपकरण कौन-सा है?",
+      "optionsEn": [
+        "Inverter",
+        "Transformer",
+        "Rheostat",
+        "Rectifier"
+      ],
+      "optionsHi": [
+        "Inverter",
+        "Transformer",
+        "Rheostat",
+        "Rectifier"
+      ],
+      "correctIndex": 1,
+      "trick": "Transformer sirf AC pe kaam karta hai, DC pe nahi!"
+    },
+    {
+      "id": "gs_physics_pre_100_q036",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the value of acceleration due to gravity (g) on Earth?",
+      "questionHi": "पृथ्वी पर गुरुत्वीय त्वरण (g) का मान क्या है?",
+      "optionsEn": [
+        "6.67 m/s²",
+        "9.8 m/s²",
+        "10.8 m/s²",
+        "1.62 m/s²"
+      ],
+      "optionsHi": [
+        "6.67 m/s²",
+        "9.8 m/s²",
+        "10.8 m/s²",
+        "1.62 m/s²"
+      ],
+      "correctIndex": 1,
+      "trick": "Earth ka g = '9.8', Moon pe iska 1/6 yaani ~1.62 m/s²."
+    },
+    {
+      "id": "gs_physics_pre_100_q037",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Where is the value of 'g' maximum on Earth?",
+      "questionHi": "पृथ्वी पर 'g' का मान कहाँ अधिकतम होता है?",
+      "optionsEn": [
+        "At the Poles",
+        "At the center of Earth",
+        "At the Equator",
+        "On mountains"
+      ],
+      "optionsHi": [
+        "At the Poles",
+        "At the center of Earth",
+        "At the Equator",
+        "On mountains"
+      ],
+      "correctIndex": 0,
+      "trick": "Pole pe radius kam hai isliye 'g' MAXIMUM; center pe ZERO!"
+    },
+    {
+      "id": "gs_physics_pre_100_q038",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the value of 'g' at the center of the Earth?",
+      "questionHi": "पृथ्वी के केंद्र पर 'g' का मान कितना होता है?",
+      "optionsEn": [
+        "Zero",
+        "9.8 m/s²",
+        "Infinite",
+        "Maximum"
+      ],
+      "optionsHi": [
+        "Zero",
+        "9.8 m/s²",
+        "Infinite",
+        "Maximum"
+      ],
+      "correctIndex": 0,
+      "trick": "Dharti ke bilkul beech mein sab barabar kheenchta hai -> 'Zero'."
+    },
+    {
+      "id": "gs_physics_pre_100_q039",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the escape velocity from the Earth's surface?",
+      "questionHi": "पृथ्वी की सतह से पलायन वेग (Escape Velocity) कितना है?",
+      "optionsEn": [
+        "11.2 km/s",
+        "42 km/s",
+        "2.4 km/s",
+        "9.8 km/s"
+      ],
+      "optionsHi": [
+        "11.2 km/s",
+        "42 km/s",
+        "2.4 km/s",
+        "9.8 km/s"
+      ],
+      "correctIndex": 0,
+      "trick": "Earth se bhaagna hai to '11.2 km/s' ki speed pakdo!"
+    },
+    {
+      "id": "gs_physics_pre_100_q040",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which law of Newton is also known as the Law of Inertia?",
+      "questionHi": "न्यूटन का कौन-सा नियम जड़त्व का नियम भी कहलाता है?",
+      "optionsEn": [
+        "Second Law",
+        "Universal Law of Gravitation",
+        "Third Law",
+        "First Law"
+      ],
+      "optionsHi": [
+        "Second Law",
+        "Universal Law of Gravitation",
+        "Third Law",
+        "First Law"
+      ],
+      "correctIndex": 3,
+      "trick": "1st Law = Inertia (sust insaan bina force ke nahi hilta)."
+    },
+    {
+      "id": "gs_physics_pre_100_q041",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which law of Newton gives the formula F = ma?",
+      "questionHi": "न्यूटन का कौन-सा नियम F = ma सूत्र देता है?",
+      "optionsEn": [
+        "Second Law",
+        "First Law",
+        "Law of Conservation of Energy",
+        "Third Law"
+      ],
+      "optionsHi": [
+        "Second Law",
+        "First Law",
+        "Law of Conservation of Energy",
+        "Third Law"
+      ],
+      "correctIndex": 0,
+      "trick": "1st = Inertia definition, 2nd = Force ka formula (F=ma), 3rd = Action-Reaction."
+    },
+    {
+      "id": "gs_physics_pre_100_q042",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Rocket propulsion works on which principle?",
+      "questionHi": "रॉकेट किस सिद्धांत पर कार्य करता है?",
+      "optionsEn": [
+        "Conservation of Linear Momentum",
+        "Archimedes' Principle",
+        "Bernoulli's Principle",
+        "Pascal's Law"
+      ],
+      "optionsHi": [
+        "Conservation of Linear Momentum",
+        "Archimedes' Principle",
+        "Bernoulli's Principle",
+        "Pascal's Law"
+      ],
+      "correctIndex": 0,
+      "trick": "Rocket aur bullet recoil dono 'Momentum conservation' (3rd law) pe chalte hain."
+    },
+    {
+      "id": "gs_physics_pre_100_q043",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Hydraulic brakes and lifts work on which law?",
+      "questionHi": "हाइड्रोलिक ब्रेक और लिफ्ट किस नियम पर कार्य करते हैं?",
+      "optionsEn": [
+        "Bernoulli's Principle",
+        "Ohm's Law",
+        "Pascal's Law",
+        "Boyle's Law"
+      ],
+      "optionsHi": [
+        "Bernoulli's Principle",
+        "Ohm's Law",
+        "Pascal's Law",
+        "Boyle's Law"
+      ],
+      "correctIndex": 2,
+      "trick": "Liquid pressure sab jagah barabar = 'Pascal's Law' (Hydraulic)."
+    },
+    {
+      "id": "gs_physics_pre_100_q044",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Why does an iron ship float on water while an iron nail sinks?",
+      "questionHi": "लोहे का जहाज पानी पर तैरता है जबकि लोहे की कील डूब जाती है, किस सिद्धांत के कारण?",
+      "optionsEn": [
+        "Capillarity",
+        "Surface Tension",
+        "Archimedes' Principle",
+        "Pascal's Law"
+      ],
+      "optionsHi": [
+        "Capillarity",
+        "Surface Tension",
+        "Archimedes' Principle",
+        "Pascal's Law"
+      ],
+      "correctIndex": 2,
+      "trick": "Paani hatane (buoyancy) ka khel = 'Archimedes' Principle'."
+    },
+    {
+      "id": "gs_physics_pre_100_q045",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Why are raindrops spherical in shape?",
+      "questionHi": "वर्षा की बूँदें गोलाकार क्यों होती हैं?",
+      "optionsEn": [
+        "Gravity",
+        "Surface Tension",
+        "Viscosity",
+        "Capillarity"
+      ],
+      "optionsHi": [
+        "Gravity",
+        "Surface Tension",
+        "Viscosity",
+        "Capillarity"
+      ],
+      "correctIndex": 1,
+      "trick": "Surface Tension bhoond ko sabse kam area (gola) mein kheenchta hai."
+    },
+    {
+      "id": "gs_physics_pre_100_q046",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Oil rises up the wick of a lamp due to which phenomenon?",
+      "questionHi": "दीपक की बत्ती में तेल किस घटना के कारण ऊपर चढ़ता है?",
+      "optionsEn": [
+        "Surface Tension",
+        "Capillarity (Capillary action)",
+        "Diffusion",
+        "Viscosity"
+      ],
+      "optionsHi": [
+        "Surface Tension",
+        "Capillarity (Capillary action)",
+        "Diffusion",
+        "Viscosity"
+      ],
+      "correctIndex": 1,
+      "trick": "Batti ya chalk mein paani/tel chadhna = 'Capillarity' (Keshikatva)."
+    },
+    {
+      "id": "gs_physics_pre_100_q047",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "How does an airplane wing generate lift?",
+      "questionHi": "हवाई जहाज का पंख किस सिद्धांत पर लिफ्ट उत्पन्न करता है?",
+      "optionsEn": [
+        "Archimedes' Principle",
+        "Pascal's Law",
+        "Bernoulli's Principle",
+        "Hooke's Law"
+      ],
+      "optionsHi": [
+        "Archimedes' Principle",
+        "Pascal's Law",
+        "Bernoulli's Principle",
+        "Hooke's Law"
+      ],
+      "correctIndex": 2,
+      "trick": "Tez hawa = kam pressure = lift = 'Bernoulli's Principle'!"
+    },
+    {
+      "id": "gs_physics_pre_100_q048",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the formula for kinetic energy?",
+      "questionHi": "गतिज ऊर्जा (Kinetic Energy) का सूत्र क्या है?",
+      "optionsEn": [
+        "1/2 mv²",
+        "ma",
+        "mv",
+        "mgh"
+      ],
+      "optionsHi": [
+        "1/2 mv²",
+        "ma",
+        "mv",
+        "mgh"
+      ],
+      "correctIndex": 0,
+      "trick": "Kinetic = motion (v), isliye '1/2 mv²'. Potential = height (h), 'mgh'."
+    },
+    {
+      "id": "gs_physics_pre_100_q049",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "If the velocity of a body is doubled, its kinetic energy becomes?",
+      "questionHi": "यदि किसी पिंड का वेग दोगुना कर दिया जाए, तो उसकी गतिज ऊर्जा कितनी हो जाती है?",
+      "optionsEn": [
+        "Half",
+        "Eight times",
+        "Four times",
+        "Two times"
+      ],
+      "optionsHi": [
+        "Half",
+        "Eight times",
+        "Four times",
+        "Two times"
+      ],
+      "correctIndex": 2,
+      "trick": "KE ~ v² hai, toh 2 ka square = '4 times'!"
+    },
+    {
+      "id": "gs_physics_pre_100_q050",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "1 Horsepower (HP) is equal to how many watts?",
+      "questionHi": "1 हॉर्सपावर (HP) कितने वाट के बराबर होता है?",
+      "optionsEn": [
+        "756 W",
+        "1000 W",
+        "500 W",
+        "746 W"
+      ],
+      "optionsHi": [
+        "756 W",
+        "1000 W",
+        "500 W",
+        "746 W"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek ghode ki taqat = 'Saat-Chaar-Cheh' (746 Watt)."
+    },
+    {
+      "id": "gs_physics_pre_100_q051",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "1 kilowatt-hour (kWh) is equal to how many joules?",
+      "questionHi": "1 किलोवाट-घंटा (kWh) कितने जूल के बराबर होता है?",
+      "optionsEn": [
+        "3.6 × 10⁵ J",
+        "1000 J",
+        "3.6 × 10⁶ J",
+        "3.6 × 10⁹ J"
+      ],
+      "optionsHi": [
+        "3.6 × 10⁵ J",
+        "1000 J",
+        "3.6 × 10⁶ J",
+        "3.6 × 10⁹ J"
+      ],
+      "correctIndex": 2,
+      "trick": "Bijli ka 1 unit = '3.6 × 10⁶ Joules' (36 lakh J)."
+    },
+    {
+      "id": "gs_physics_pre_100_q052",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the speed of light in vacuum?",
+      "questionHi": "निर्वात में प्रकाश की चाल कितनी होती है?",
+      "optionsEn": [
+        "3 × 10⁸ m/s",
+        "332 m/s",
+        "3 × 10⁶ m/s",
+        "3 × 10⁵ m/s"
+      ],
+      "optionsHi": [
+        "3 × 10⁸ m/s",
+        "332 m/s",
+        "3 × 10⁶ m/s",
+        "3 × 10⁵ m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "Light sabse tez = '3 lakh km/s' yaani '3 × 10⁸ m/s'."
+    },
+    {
+      "id": "gs_physics_pre_100_q053",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which phenomenon proves that light waves are transverse in nature?",
+      "questionHi": "कौन-सी घटना सिद्ध करती है कि प्रकाश तरंगें अनुप्रस्थ (Transverse) हैं?",
+      "optionsEn": [
+        "Refraction",
+        "Polarization",
+        "Interference",
+        "Diffraction"
+      ],
+      "optionsHi": [
+        "Refraction",
+        "Polarization",
+        "Interference",
+        "Diffraction"
+      ],
+      "correctIndex": 1,
+      "trick": "Sirf Transverse wave hi 'Polarize' hoti hai, sound (longitudinal) nahi!"
+    },
+    {
+      "id": "gs_physics_pre_100_q054",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Why does the sky appear blue?",
+      "questionHi": "आकाश नीला क्यों दिखाई देता है?",
+      "optionsEn": [
+        "Total Internal Reflection",
+        "Refraction",
+        "Dispersion",
+        "Scattering of light"
+      ],
+      "optionsHi": [
+        "Total Internal Reflection",
+        "Refraction",
+        "Dispersion",
+        "Scattering of light"
+      ],
+      "correctIndex": 3,
+      "trick": "Chota wavelength (blue) zyada bikhrta hai -> 'Rayleigh Scattering'."
+    },
+    {
+      "id": "gs_physics_pre_100_q055",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which phenomenon causes a diamond to sparkle brilliantly?",
+      "questionHi": "हीरा किस घटना के कारण अत्यधिक चमकता है?",
+      "optionsEn": [
+        "Diffraction",
+        "Total Internal Reflection (TIR)",
+        "Scattering",
+        "Dispersion"
+      ],
+      "optionsHi": [
+        "Diffraction",
+        "Total Internal Reflection (TIR)",
+        "Scattering",
+        "Dispersion"
+      ],
+      "correctIndex": 1,
+      "trick": "Heera aur mirage (mrig-trishna) dono ka secret = 'Total Internal Reflection'."
+    },
+    {
+      "id": "gs_physics_pre_100_q056",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which phenomenon causes a mirage in a desert?",
+      "questionHi": "रेगिस्तान में मरीचिका (Mirage) किस घटना के कारण बनती है?",
+      "optionsEn": [
+        "Scattering",
+        "Interference",
+        "Polarization",
+        "Total Internal Reflection"
+      ],
+      "optionsHi": [
+        "Scattering",
+        "Interference",
+        "Polarization",
+        "Total Internal Reflection"
+      ],
+      "correctIndex": 3,
+      "trick": "Garmi mein paani ka bhram = 'TIR' + Refraction."
+    },
+    {
+      "id": "gs_physics_pre_100_q057",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Optical fiber works on which principle?",
+      "questionHi": "ऑप्टिकल फाइबर किस सिद्धांत पर कार्य करता है?",
+      "optionsEn": [
+        "Scattering",
+        "Interference",
+        "Total Internal Reflection",
+        "Diffraction"
+      ],
+      "optionsHi": [
+        "Scattering",
+        "Interference",
+        "Total Internal Reflection",
+        "Diffraction"
+      ],
+      "correctIndex": 2,
+      "trick": "Internet ki tez light wire = 'Total Internal Reflection'."
+    },
+    {
+      "id": "gs_physics_pre_100_q058",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which phenomenon explains the formation of a rainbow?",
+      "questionHi": "इंद्रधनुष का बनना मुख्यतः किस घटना से संबंधित है?",
+      "optionsEn": [
+        "Polarization",
+        "Diffraction",
+        "Scattering only",
+        "Dispersion, Refraction & Internal Reflection"
+      ],
+      "optionsHi": [
+        "Polarization",
+        "Diffraction",
+        "Scattering only",
+        "Dispersion, Refraction & Internal Reflection"
+      ],
+      "correctIndex": 3,
+      "trick": "Rainbow = 'DRI' (Dispersion + Refraction + Internal reflection)."
+    },
+    {
+      "id": "gs_physics_pre_100_q059",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which color of light has the longest wavelength?",
+      "questionHi": "प्रकाश के किस रंग की तरंगदैर्ध्य (Wavelength) सबसे अधिक होती है?",
+      "optionsEn": [
+        "Green",
+        "Violet",
+        "Red",
+        "Yellow"
+      ],
+      "optionsHi": [
+        "Green",
+        "Violet",
+        "Red",
+        "Yellow"
+      ],
+      "correctIndex": 2,
+      "trick": "Danger light = 'Red', door tak dikhe kyunki wavelength sabse lambi!"
+    },
+    {
+      "id": "gs_physics_pre_100_q060",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which color of light bends (deviates) the most through a prism?",
+      "questionHi": "प्रिज्म से गुजरने पर किस रंग का प्रकाश सबसे अधिक विचलित होता है?",
+      "optionsEn": [
+        "Blue",
+        "Yellow",
+        "Violet",
+        "Red"
+      ],
+      "optionsHi": [
+        "Blue",
+        "Yellow",
+        "Violet",
+        "Red"
+      ],
+      "correctIndex": 2,
+      "trick": "VIBGYOR mein Red sabse kam mudta hai, 'Violet' sabse zyada!"
+    },
+    {
+      "id": "gs_physics_pre_100_q061",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which mirror is used as a rear-view mirror in vehicles?",
+      "questionHi": "वाहनों में पश्च-दृश्य (Rear-view) दर्पण के रूप में किसका उपयोग होता है?",
+      "optionsEn": [
+        "Cylindrical Mirror",
+        "Plane Mirror",
+        "Concave Mirror",
+        "Convex Mirror"
+      ],
+      "optionsHi": [
+        "Cylindrical Mirror",
+        "Plane Mirror",
+        "Concave Mirror",
+        "Convex Mirror"
+      ],
+      "correctIndex": 3,
+      "trick": "Convex chota par bada area (wide view) dikhata hai -> side mirror!"
+    },
+    {
+      "id": "gs_physics_pre_100_q062",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which mirror is used by dentists and as shaving mirrors?",
+      "questionHi": "दंत चिकित्सक और शेविंग दर्पण में किस दर्पण का उपयोग होता है?",
+      "optionsEn": [
+        "Concave Mirror",
+        "Convex Mirror",
+        "Bifocal Mirror",
+        "Plane Mirror"
+      ],
+      "optionsHi": [
+        "Concave Mirror",
+        "Convex Mirror",
+        "Bifocal Mirror",
+        "Plane Mirror"
+      ],
+      "correctIndex": 0,
+      "trick": "Bada aur clear image chahiye to 'Concave Mirror' (cave mein ghus ke dekho)."
+    },
+    {
+      "id": "gs_physics_pre_100_q063",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What type of mirror is used in headlights of cars and solar cookers?",
+      "questionHi": "कार की हेडलाइट और सोलर कुकर में कौन-सा दर्पण प्रयुक्त होता है?",
+      "optionsEn": [
+        "Convex Mirror",
+        "Plane Mirror",
+        "Parabolic Glass",
+        "Concave Mirror"
+      ],
+      "optionsHi": [
+        "Convex Mirror",
+        "Plane Mirror",
+        "Parabolic Glass",
+        "Concave Mirror"
+      ],
+      "correctIndex": 3,
+      "trick": "Beam focus karni ho ya jama karni ho -> 'Concave Mirror'."
+    },
+    {
+      "id": "gs_physics_pre_100_q064",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which defect of vision is also called nearsightedness?",
+      "questionHi": "निकट दृष्टि दोष (Myopia) में व्यक्ति को कहाँ की वस्तु साफ नहीं दिखती?",
+      "optionsEn": [
+        "All objects",
+        "Distant objects (Myopia)",
+        "Colors",
+        "Near objects"
+      ],
+      "optionsHi": [
+        "All objects",
+        "Distant objects (Myopia)",
+        "Colors",
+        "Near objects"
+      ],
+      "correctIndex": 1,
+      "trick": "Myopia = Paas ka saaf, door ka dhundhla! Ilaj = 'Concave Lens' (MCA yaad rakho)."
+    },
+    {
+      "id": "gs_physics_pre_100_q065",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which lens is used to correct Myopia (nearsightedness)?",
+      "questionHi": "निकट दृष्टि दोष (Myopia) को ठीक करने के लिए किस लेंस का उपयोग होता है?",
+      "optionsEn": [
+        "Concave Lens",
+        "Bifocal Lens",
+        "Cylindrical Lens",
+        "Convex Lens"
+      ],
+      "optionsHi": [
+        "Concave Lens",
+        "Bifocal Lens",
+        "Cylindrical Lens",
+        "Convex Lens"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'MaCA' = Myopia -> Concave Lens."
+    },
+    {
+      "id": "gs_physics_pre_100_q066",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which lens is used to correct Hypermetropia (farsightedness)?",
+      "questionHi": "दूर दृष्टि दोष (Hypermetropia) को ठीक करने के लिए किस लेंस का उपयोग होता है?",
+      "optionsEn": [
+        "Convex Lens",
+        "Concave Lens",
+        "Plane Glass",
+        "Cylindrical Lens"
+      ],
+      "optionsHi": [
+        "Convex Lens",
+        "Concave Lens",
+        "Plane Glass",
+        "Cylindrical Lens"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'HyVe' = Hypermetropia -> Convex Lens."
+    },
+    {
+      "id": "gs_physics_pre_100_q067",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which lens is used to correct Presbyopia (old-age defect)?",
+      "questionHi": "जरा दृष्टि दोष (Presbyopia) के निवारण के लिए किस लेंस का उपयोग होता है?",
+      "optionsEn": [
+        "Cylindrical Lens",
+        "Bifocal Lens",
+        "Convex Lens",
+        "Concave Lens"
+      ],
+      "optionsHi": [
+        "Cylindrical Lens",
+        "Bifocal Lens",
+        "Convex Lens",
+        "Concave Lens"
+      ],
+      "correctIndex": 1,
+      "trick": "Budhape mein dono (paas-door) problem -> 'Bifocal Lens'."
+    },
+    {
+      "id": "gs_physics_pre_100_q068",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which lens is used to correct Astigmatism?",
+      "questionHi": "दृष्टि वैषम्य (Astigmatism) को ठीक करने के लिए किस लेंस का उपयोग होता है?",
+      "optionsEn": [
+        "Concave Lens",
+        "Convex Lens",
+        "Bifocal Lens",
+        "Cylindrical Lens"
+      ],
+      "optionsHi": [
+        "Concave Lens",
+        "Convex Lens",
+        "Bifocal Lens",
+        "Cylindrical Lens"
+      ],
+      "correctIndex": 3,
+      "trick": "Angle/line tedhi dikhe -> 'Cylindrical Lens'."
+    },
+    {
+      "id": "gs_physics_pre_100_q069",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the SI unit of power of a lens?",
+      "questionHi": "लेंस की क्षमता का SI मात्रक क्या है?",
+      "optionsEn": [
+        "Dioptre",
+        "Candela",
+        "Meter",
+        "Watt"
+      ],
+      "optionsHi": [
+        "Dioptre",
+        "Candela",
+        "Meter",
+        "Watt"
+      ],
+      "correctIndex": 0,
+      "trick": "Chashme ka number (+1D, -2D) = 'Dioptre' (P = 1/f in meters)."
+    },
+    {
+      "id": "gs_physics_pre_100_q070",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the minimum distance of distinct vision for a normal human eye?",
+      "questionHi": "सामान्य मानव नेत्र के लिए स्पष्ट दृष्टि की न्यूनतम दूरी कितनी होती है?",
+      "optionsEn": [
+        "100 cm",
+        "25 cm",
+        "50 cm",
+        "15 cm"
+      ],
+      "optionsHi": [
+        "100 cm",
+        "25 cm",
+        "50 cm",
+        "15 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Kitab aankh se '25 cm' door rakho, max doori = Infinity!"
+    },
+    {
+      "id": "gs_physics_pre_100_q071",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Why do stars appear to twinkle?",
+      "questionHi": "तारे टिमटिमाते हुए क्यों प्रतीत होते हैं?",
+      "optionsEn": [
+        "Total Internal Reflection",
+        "Atmospheric Refraction",
+        "Dispersion",
+        "Scattering"
+      ],
+      "optionsHi": [
+        "Total Internal Reflection",
+        "Atmospheric Refraction",
+        "Dispersion",
+        "Scattering"
+      ],
+      "correctIndex": 1,
+      "trick": "Hawa ki alag layers se light mudti hai -> 'Atmospheric Refraction'."
+    },
+    {
+      "id": "gs_physics_pre_100_q072",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the nature of sound waves in air?",
+      "questionHi": "वायु में ध्वनि तरंगें किस प्रकार की होती हैं?",
+      "optionsEn": [
+        "Longitudinal Mechanical",
+        "Longitudinal Electromagnetic",
+        "Transverse Mechanical",
+        "Transverse Electromagnetic"
+      ],
+      "optionsHi": [
+        "Longitudinal Mechanical",
+        "Longitudinal Electromagnetic",
+        "Transverse Mechanical",
+        "Transverse Electromagnetic"
+      ],
+      "correctIndex": 0,
+      "trick": "Sound ko chalne ke liye medium chahiye -> 'Longitudinal Mechanical'."
+    },
+    {
+      "id": "gs_physics_pre_100_q073",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Can sound waves travel through a vacuum?",
+      "questionHi": "क्या ध्वनि तरंगें निर्वात में यात्रा कर सकती हैं?",
+      "optionsEn": [
+        "Yes, at speed of light",
+        "Only ultrasonic waves",
+        "Yes, at 332 m/s",
+        "No"
+      ],
+      "optionsHi": [
+        "Yes, at speed of light",
+        "Only ultrasonic waves",
+        "Yes, at 332 m/s",
+        "No"
+      ],
+      "correctIndex": 3,
+      "trick": "Space mein chillao, koi nahi sunega -> Sound needs medium!"
+    },
+    {
+      "id": "gs_physics_pre_100_q074",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "In which medium is the speed of sound maximum?",
+      "questionHi": "ध्वनि की चाल किस माध्यम में अधिकतम होती है?",
+      "optionsEn": [
+        "Solids (e.g., Steel)",
+        "Vacuum",
+        "Liquids",
+        "Gases"
+      ],
+      "optionsHi": [
+        "Solids (e.g., Steel)",
+        "Vacuum",
+        "Liquids",
+        "Gases"
+      ],
+      "correctIndex": 0,
+      "trick": "Patri (solid) pe kaan lagao, train pehle sunayi degi -> Solid > Liquid > Gas!"
+    },
+    {
+      "id": "gs_physics_pre_100_q075",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the audible frequency range for humans?",
+      "questionHi": "मनुष्य के लिए श्रव्य (Audible) ध्वनि की आवृत्ति सीमा क्या है?",
+      "optionsEn": [
+        "100 Hz to 10,000 Hz",
+        "Above 20,000 Hz",
+        "0 to 20 Hz",
+        "20 Hz to 20,000 Hz"
+      ],
+      "optionsHi": [
+        "100 Hz to 10,000 Hz",
+        "Above 20,000 Hz",
+        "0 to 20 Hz",
+        "20 Hz to 20,000 Hz"
+      ],
+      "correctIndex": 3,
+      "trick": "Insaan ke kaan = '20 se 20 Hazar Hz' (20 Hz - 20 kHz)."
+    },
+    {
+      "id": "gs_physics_pre_100_q076",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Bats use which type of sound waves for navigation (echolocation)?",
+      "questionHi": "चमगादड़ नेविगेशन के लिए किस प्रकार की ध्वनि तरंगों का उपयोग करते हैं?",
+      "optionsEn": [
+        "Audible waves",
+        "Radio waves",
+        "Infrasonic waves",
+        "Ultrasonic waves"
+      ],
+      "optionsHi": [
+        "Audible waves",
+        "Radio waves",
+        "Infrasonic waves",
+        "Ultrasonic waves"
+      ],
+      "correctIndex": 3,
+      "trick": "20,000 Hz se upar = 'Ultrasonic' (chamgadad aur sonar dono use karte hain)."
+    },
+    {
+      "id": "gs_physics_pre_100_q077",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the minimum distance required to hear a distinct echo?",
+      "questionHi": "स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए न्यूनतम दूरी कितनी होनी चाहिए?",
+      "optionsEn": [
+        "34 meters",
+        "17 meters (approx 17.2 m)",
+        "25 meters",
+        "10 meters"
+      ],
+      "optionsHi": [
+        "34 meters",
+        "17 meters (approx 17.2 m)",
+        "25 meters",
+        "10 meters"
+      ],
+      "correctIndex": 1,
+      "trick": "Goonj sunne ke liye deewar kam se kam '17 meter' door ho!"
+    },
+    {
+      "id": "gs_physics_pre_100_q078",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the unit used to measure the loudness/intensity level of sound?",
+      "questionHi": "ध्वनि की तीव्रता (Loudness) मापने का मात्रक क्या है?",
+      "optionsEn": [
+        "Weber",
+        "Decibel (dB)",
+        "Pascal",
+        "Hertz"
+      ],
+      "optionsHi": [
+        "Weber",
+        "Decibel (dB)",
+        "Pascal",
+        "Hertz"
+      ],
+      "correctIndex": 1,
+      "trick": "Awaz ka shor 'Decibel' (dB) mein naapte hain; frequency Hertz mein."
+    },
+    {
+      "id": "gs_physics_pre_100_q079",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What happens to the pitch of a train whistle as it approaches an observer (Doppler Effect)?",
+      "questionHi": "डॉप्लर प्रभाव के अनुसार पास आती हुई ट्रेन की सीटी की तारत्व (Pitch) क्या होती है?",
+      "optionsEn": [
+        "Increases",
+        "Decreases",
+        "Remains constant",
+        "Becomes zero"
+      ],
+      "optionsHi": [
+        "Increases",
+        "Decreases",
+        "Remains constant",
+        "Becomes zero"
+      ],
+      "correctIndex": 0,
+      "trick": "Paas aaye to awaaz tez/teekhi (pitch up), door jaye to pitch down!"
+    },
+    {
+      "id": "gs_physics_pre_100_q080",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which phenomenon is used in SONAR to detect underwater objects?",
+      "questionHi": "सोनार (SONAR) पानी के अंदर वस्तुओं का पता लगाने के लिए किसका उपयोग करता है?",
+      "optionsEn": [
+        "X-rays",
+        "Infrared waves",
+        "Ultrasonic waves",
+        "Gamma rays"
+      ],
+      "optionsHi": [
+        "X-rays",
+        "Infrared waves",
+        "Ultrasonic waves",
+        "Gamma rays"
+      ],
+      "correctIndex": 2,
+      "trick": "SONAR = Sound Navigation And Ranging (Ultrasonic use karta hai)."
+    },
+    {
+      "id": "gs_physics_pre_100_q081",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the formula for Ohm's Law?",
+      "questionHi": "ओम का नियम (Ohm's Law) किस सूत्र को दर्शाता है?",
+      "optionsEn": [
+        "V = I/R",
+        "V = IR",
+        "F = ma",
+        "P = VI"
+      ],
+      "optionsHi": [
+        "V = I/R",
+        "V = IR",
+        "F = ma",
+        "P = VI"
+      ],
+      "correctIndex": 1,
+      "trick": "Ohm ka classic formula: 'V = IR' (V-I-R se yaad rakho Veer!)."
+    },
+    {
+      "id": "gs_physics_pre_100_q082",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "How is an Ammeter connected in an electrical circuit?",
+      "questionHi": "विद्युत परिपथ में अमीटर (Ammeter) को कैसे जोड़ा जाता है?",
+      "optionsEn": [
+        "In Parallel",
+        "Either Series or Parallel",
+        "Open circuit",
+        "In Series"
+      ],
+      "optionsHi": [
+        "In Parallel",
+        "Either Series or Parallel",
+        "Open circuit",
+        "In Series"
+      ],
+      "correctIndex": 3,
+      "trick": "Ammeter = 'Series', Voltmeter = 'Parallel' (VP yaad rakho!)."
+    },
+    {
+      "id": "gs_physics_pre_100_q083",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "How is a Voltmeter connected in an electrical circuit?",
+      "questionHi": "विद्युत परिपथ में वोल्टमीटर को कैसे जोड़ा जाता है?",
+      "optionsEn": [
+        "In Zig-zag",
+        "At ground only",
+        "In Series",
+        "In Parallel"
+      ],
+      "optionsHi": [
+        "In Zig-zag",
+        "At ground only",
+        "In Series",
+        "In Parallel"
+      ],
+      "correctIndex": 3,
+      "trick": "Trick 'VP' = Voltmeter always Parallel!"
+    },
+    {
+      "id": "gs_physics_pre_100_q084",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which metal is used for the filament of an incandescent electric bulb?",
+      "questionHi": "विद्युत बल्ब का फिलामेंट किस धातु का बना होता है?",
+      "optionsEn": [
+        "Copper",
+        "Aluminium",
+        "Nichrome",
+        "Tungsten"
+      ],
+      "optionsHi": [
+        "Copper",
+        "Aluminium",
+        "Nichrome",
+        "Tungsten"
+      ],
+      "correctIndex": 3,
+      "trick": "Bulb jalega high melting point pe -> 'Tungsten' (W), ~3400°C!"
+    },
+    {
+      "id": "gs_physics_pre_100_q085",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which alloy is used as the heating element in electric heaters and irons?",
+      "questionHi": "विद्युत हीटर और प्रेस में हीटिंग एलिमेंट किस मिश्रधातु का बना होता है?",
+      "optionsEn": [
+        "Brass",
+        "Nichrome",
+        "Solder",
+        "Tungsten"
+      ],
+      "optionsHi": [
+        "Brass",
+        "Nichrome",
+        "Solder",
+        "Tungsten"
+      ],
+      "correctIndex": 1,
+      "trick": "Garmi chahiye (heater/press) to 'Nichrome' (Ni + Cr + Fe)!"
+    },
+    {
+      "id": "gs_physics_pre_100_q086",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Fuse wire is made of an alloy of which two metals?",
+      "questionHi": "फ्यूज तार किन दो धातुओं की मिश्रधातु से बना होता है?",
+      "optionsEn": [
+        "Aluminium and Copper",
+        "Tin and Lead",
+        "Copper and Zinc",
+        "Iron and Carbon"
+      ],
+      "optionsHi": [
+        "Aluminium and Copper",
+        "Tin and Lead",
+        "Copper and Zinc",
+        "Iron and Carbon"
+      ],
+      "correctIndex": 1,
+      "trick": "Fuse wire ka melting point LOW hona chahiye -> 'Tin + Lead' (Sn + Pb)."
+    },
+    {
+      "id": "gs_physics_pre_100_q087",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "In India, what is the frequency of domestic AC power supply?",
+      "questionHi": "भारत में घरेलू AC बिजली की आवृत्ति (Frequency) कितनी होती है?",
+      "optionsEn": [
+        "220 Hz",
+        "100 Hz",
+        "60 Hz",
+        "50 Hz"
+      ],
+      "optionsHi": [
+        "220 Hz",
+        "100 Hz",
+        "60 Hz",
+        "50 Hz"
+      ],
+      "correctIndex": 3,
+      "trick": "India = '220 V, 50 Hz'; USA = '110 V, 60 Hz'."
+    },
+    {
+      "id": "gs_physics_pre_100_q088",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Which gas is commonly filled inside ordinary incandescent electric bulbs?",
+      "questionHi": "सामान्य विद्युत बल्बों के अंदर मुख्यतः कौन-सी गैस भरी जाती है?",
+      "optionsEn": [
+        "Hydrogen",
+        "Oxygen",
+        "Argon (and Nitrogen)",
+        "Carbon Dioxide"
+      ],
+      "optionsHi": [
+        "Hydrogen",
+        "Oxygen",
+        "Argon (and Nitrogen)",
+        "Carbon Dioxide"
+      ],
+      "correctIndex": 2,
+      "trick": "Filament jalne se bachane ke liye inert 'Argon' (ya Nitrogen) bharte hain."
+    },
+    {
+      "id": "gs_physics_pre_100_q089",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the nature of the material of an electromagnet core?",
+      "questionHi": "विद्युत चुंबक (Electromagnet) का क्रोड किस पदार्थ का बनाया जाता है?",
+      "optionsEn": [
+        "Copper",
+        "Steel",
+        "Soft Iron",
+        "Aluminium"
+      ],
+      "optionsHi": [
+        "Copper",
+        "Steel",
+        "Soft Iron",
+        "Aluminium"
+      ],
+      "correctIndex": 2,
+      "trick": "Temporary magnet = 'Soft Iron'; Permanent magnet = 'Steel'!"
+    },
+    {
+      "id": "gs_physics_pre_100_q090",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "At what temperature does a ferromagnetic material become paramagnetic (Curie Temperature for Iron approx)?",
+      "questionHi": "लोहा किस तापमान (क्यूरी ताप) पर लौह-चुंबकीय से अनुचुंबकीय बन जाता है?",
+      "optionsEn": [
+        "1538 °C",
+        "100 °C",
+        "770 °C (1043 K)",
+        "500 °C"
+      ],
+      "optionsHi": [
+        "1538 °C",
+        "100 °C",
+        "770 °C (1043 K)",
+        "500 °C"
+      ],
+      "correctIndex": 2,
+      "trick": "Iron ka Curie point = '770°C', iske upar chumbak gaya!"
+    },
+    {
+      "id": "gs_physics_pre_100_q091",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Who discovered the electron?",
+      "questionHi": "इलेक्ट्रॉन की खोज किसने की थी?",
+      "optionsEn": [
+        "J.J. Thomson",
+        "Rutherford",
+        "Chadwick",
+        "Goldstein"
+      ],
+      "optionsHi": [
+        "J.J. Thomson",
+        "Rutherford",
+        "Chadwick",
+        "Goldstein"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden trick 'ईंट पर नाच': ईं-ट = Electron (Thomson), प-र = Proton (Rutherford/Goldstein), ना-च = Neutron (Chadwick)!"
+    },
+    {
+      "id": "gs_physics_pre_100_q092",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Who discovered the neutron?",
+      "questionHi": "न्यूट्रॉन की खोज किसने की थी?",
+      "optionsEn": [
+        "James Chadwick",
+        "Niels Bohr",
+        "Ernest Rutherford",
+        "J.J. Thomson"
+      ],
+      "optionsHi": [
+        "James Chadwick",
+        "Niels Bohr",
+        "Ernest Rutherford",
+        "J.J. Thomson"
+      ],
+      "correctIndex": 0,
+      "trick": "'ईंट पर नाच' se 'ना-च' = Neutron -> Chadwick (1932)."
+    },
+    {
+      "id": "gs_physics_pre_100_q093",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Who discovered radioactivity?",
+      "questionHi": "रेडियोधर्मिता की खोज किसने की थी?",
+      "optionsEn": [
+        "Marie Curie",
+        "Max Planck",
+        "Rutherford",
+        "Henri Becquerel"
+      ],
+      "optionsHi": [
+        "Marie Curie",
+        "Max Planck",
+        "Rutherford",
+        "Henri Becquerel"
+      ],
+      "correctIndex": 3,
+      "trick": "Marie Curie se pehle 'Henri Becquerel' (1896) ne khoja tha!"
+    },
+    {
+      "id": "gs_physics_pre_100_q094",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Who discovered X-rays?",
+      "questionHi": "एक्स-रे (X-rays) की खोज किसने की थी?",
+      "optionsEn": [
+        "J.J. Thomson",
+        "Wilhelm Röntgen",
+        "Henri Becquerel",
+        "Nikola Tesla"
+      ],
+      "optionsHi": [
+        "J.J. Thomson",
+        "Wilhelm Röntgen",
+        "Henri Becquerel",
+        "Nikola Tesla"
+      ],
+      "correctIndex": 1,
+      "trick": "Haddi ki photo = X-ray = 'Röntgen' (1895)."
+    },
+    {
+      "id": "gs_physics_pre_100_q095",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Who discovered the Laws of Electromagnetic Induction?",
+      "questionHi": "विद्युत चुंबकीय प्रेरण के नियमों की खोज किसने की थी?",
+      "optionsEn": [
+        "Maxwell",
+        "Michael Faraday",
+        "Ohm",
+        "Ampere"
+      ],
+      "optionsHi": [
+        "Maxwell",
+        "Michael Faraday",
+        "Ohm",
+        "Ampere"
+      ],
+      "correctIndex": 1,
+      "trick": "Dynamo ka baap = 'Michael Faraday'."
+    },
+    {
+      "id": "gs_physics_pre_100_q096",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Who formulated the Theory of Relativity (E = mc²)?",
+      "questionHi": "सापेक्षता का सिद्धांत (E = mc²) किसने प्रतिपादित किया?",
+      "optionsEn": [
+        "Niels Bohr",
+        "Isaac Newton",
+        "Albert Einstein",
+        "Stephen Hawking"
+      ],
+      "optionsHi": [
+        "Niels Bohr",
+        "Isaac Newton",
+        "Albert Einstein",
+        "Stephen Hawking"
+      ],
+      "correctIndex": 2,
+      "trick": "Duniya ka sabse famous formula E=mc² = 'Einstein'."
+    },
+    {
+      "id": "gs_physics_pre_100_q097",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "Who discovered the Raman Effect (scattering of light)?",
+      "questionHi": "रमन प्रभाव (प्रकाश के प्रकीर्णन) की खोज किसने की थी?",
+      "optionsEn": [
+        "J.C. Bose",
+        "Homi Bhabha",
+        "C.V. Raman",
+        "Meghnad Saha"
+      ],
+      "optionsHi": [
+        "J.C. Bose",
+        "Homi Bhabha",
+        "C.V. Raman",
+        "Meghnad Saha"
+      ],
+      "correctIndex": 2,
+      "trick": "28 February = National Science Day -> 'C.V. Raman' (Nobel 1930)!"
+    },
+    {
+      "id": "gs_physics_pre_100_q098",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the temperature at which Celsius and Fahrenheit scales read the same?",
+      "questionHi": "किस तापमान पर सेल्सियस और फारेनहाइट पैमाने का मान समान होता है?",
+      "optionsEn": [
+        "32°",
+        "0°",
+        "-273°",
+        "-40°"
+      ],
+      "optionsHi": [
+        "32°",
+        "0°",
+        "-273°",
+        "-40°"
+      ],
+      "correctIndex": 3,
+      "trick": "Classic SSC favourite: '-40°C = -40°F'!"
+    },
+    {
+      "id": "gs_physics_pre_100_q099",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "What is the value of absolute zero temperature?",
+      "questionHi": "परम शून्य (Absolute Zero) तापमान का मान कितना होता है?",
+      "optionsEn": [
+        "-40 °C",
+        "-273.15 °C (0 K)",
+        "0 °C",
+        "-100 °C"
+      ],
+      "optionsHi": [
+        "-40 °C",
+        "-273.15 °C (0 K)",
+        "0 °C",
+        "-100 °C"
+      ],
+      "correctIndex": 1,
+      "trick": "0 Kelvin = '-273.15°C', isse thanda kuch nahi!"
+    },
+    {
+      "id": "gs_physics_pre_100_q100",
+      "ruleId": 0,
+      "topic": "Physics",
+      "questionEn": "In which mode of heat transfer is no medium required?",
+      "questionHi": "ऊष्मा स्थानांतरण की किस विधि में किसी माध्यम की आवश्यकता नहीं होती?",
+      "optionsEn": [
+        "Radiation",
+        "Conduction",
+        "Evaporation",
+        "Convection"
+      ],
+      "optionsHi": [
+        "Radiation",
+        "Conduction",
+        "Evaporation",
+        "Convection"
+      ],
+      "correctIndex": 0,
+      "trick": "Sooraj ki garmi space se aati hai bina medium -> 'Radiation'!"
+    }
+  ]
+}

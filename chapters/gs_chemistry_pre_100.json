@@ -1,0 +1,2115 @@
+{
+  "id": "gs_chemistry_pre_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "Chemistry: Formulas, Periodic Table & Acids (100 PYQs)",
+  "subtitle": "Daily-life Chemical Names, Alloys, Gases & pH Values",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "gs_chemistry_pre_100_q001",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Who is known as the Father of the Modern Periodic Table?",
+      "questionHi": "आधुनिक आवर्त सारणी का जनक किसे माना जाता है?",
+      "optionsEn": [
+        "John Newlands",
+        "Henry Moseley",
+        "Dobereiner",
+        "Dmitri Mendeleev"
+      ],
+      "optionsHi": [
+        "John Newlands",
+        "Henry Moseley",
+        "Dobereiner",
+        "Dmitri Mendeleev"
+      ],
+      "correctIndex": 1,
+      "trick": "Purani (mass) = Mendeleev; Modern (atomic number) = 'Moseley'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q002",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "The Modern Periodic Law is based on which property of elements?",
+      "questionHi": "आधुनिक आवर्त नियम तत्वों के किस गुण पर आधारित है?",
+      "optionsEn": [
+        "Atomic Mass",
+        "Valency",
+        "Atomic Number",
+        "Density"
+      ],
+      "optionsHi": [
+        "Atomic Mass",
+        "Valency",
+        "Atomic Number",
+        "Density"
+      ],
+      "correctIndex": 2,
+      "trick": "Moseley ne kaha 'Number' (Atomic Number) hi sab kuch hai."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q003",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "How many periods and groups are in the Modern Periodic Table?",
+      "questionHi": "आधुनिक आवर्त सारणी में कितने आवर्त (Periods) और वर्ग (Groups) हैं?",
+      "optionsEn": [
+        "7 periods and 16 groups",
+        "6 periods and 16 groups",
+        "8 periods and 18 groups",
+        "7 periods and 18 groups"
+      ],
+      "optionsHi": [
+        "7 periods and 16 groups",
+        "6 periods and 16 groups",
+        "8 periods and 18 groups",
+        "7 periods and 18 groups"
+      ],
+      "correctIndex": 3,
+      "trick": "7 Horizontal Periods, 18 Vertical Groups -> '7-18' rat lo!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q004",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which element has the highest electronegativity?",
+      "questionHi": "किस तत्व की विद्युत ऋणात्मकता (Electronegativity) सबसे अधिक होती है?",
+      "optionsEn": [
+        "Nitrogen",
+        "Fluorine",
+        "Chlorine",
+        "Oxygen"
+      ],
+      "optionsHi": [
+        "Nitrogen",
+        "Fluorine",
+        "Chlorine",
+        "Oxygen"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'FON' -> Fluorine (F) is the undisputed king of electronegativity!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q005",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which element has the highest electron affinity?",
+      "questionHi": "किस तत्व की इलेक्ट्रॉन बंधुता (Electron Affinity) सबसे अधिक होती है?",
+      "optionsEn": [
+        "Bromine",
+        "Fluorine",
+        "Oxygen",
+        "Chlorine"
+      ],
+      "optionsHi": [
+        "Bromine",
+        "Fluorine",
+        "Oxygen",
+        "Chlorine"
+      ],
+      "correctIndex": 3,
+      "trick": "Electron Affinity mein choti size ki wajah se 'Chlorine' (Cl) ne Fluorine ko hara diya!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q006",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which is the lightest element in the periodic table?",
+      "questionHi": "आवर्त सारणी का सबसे हल्का तत्व कौन-सा है?",
+      "optionsEn": [
+        "Helium",
+        "Hydrogen",
+        "Lithium",
+        "Nitrogen"
+      ],
+      "optionsHi": [
+        "Helium",
+        "Hydrogen",
+        "Lithium",
+        "Nitrogen"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse halka element = 'Hydrogen', sabse halki metal = 'Lithium'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q007",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which is the lightest metal in the periodic table?",
+      "questionHi": "आवर्त सारणी की सबसे हल्की धातु कौन-सी है?",
+      "optionsEn": [
+        "Lithium",
+        "Aluminium",
+        "Sodium",
+        "Magnesium"
+      ],
+      "optionsHi": [
+        "Lithium",
+        "Aluminium",
+        "Sodium",
+        "Magnesium"
+      ],
+      "correctIndex": 0,
+      "trick": "Battery wali metal 'Lithium' sabse halki metal hai."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q008",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which metal is liquid at room temperature?",
+      "questionHi": "कौन-सी धातु कमरे के तापमान पर द्रव (Liquid) अवस्था में होती है?",
+      "optionsEn": [
+        "Bromine",
+        "Sodium",
+        "Gallium",
+        "Mercury (Hg)"
+      ],
+      "optionsHi": [
+        "Bromine",
+        "Sodium",
+        "Gallium",
+        "Mercury (Hg)"
+      ],
+      "correctIndex": 3,
+      "trick": "Liquid Metal = 'Mercury (Para)'; Liquid Non-metal = 'Bromine'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q009",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which non-metal is liquid at room temperature?",
+      "questionHi": "कौन-सी अधातु कमरे के तापमान पर द्रव अवस्था में होती है?",
+      "optionsEn": [
+        "Bromine (Br)",
+        "Mercury",
+        "Iodine",
+        "Chlorine"
+      ],
+      "optionsHi": [
+        "Bromine (Br)",
+        "Mercury",
+        "Iodine",
+        "Chlorine"
+      ],
+      "correctIndex": 0,
+      "trick": "Liquid Non-metal = 'Bromine' (Bro = liquid)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q010",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which is the most malleable and ductile metal?",
+      "questionHi": "सबसे अधिक आघातवर्ध्य और तन्य धातु कौन-सी है?",
+      "optionsEn": [
+        "Gold (Au)",
+        "Silver",
+        "Copper",
+        "Platinum"
+      ],
+      "optionsHi": [
+        "Gold (Au)",
+        "Silver",
+        "Copper",
+        "Platinum"
+      ],
+      "correctIndex": 0,
+      "trick": "1 gram 'Gold' se 2 km lamba taar ban sakta hai!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q011",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which metal is the best conductor of electricity?",
+      "questionHi": "विद्युत का सबसे अच्छा सुचालक कौन-सी धातु है?",
+      "optionsEn": [
+        "Aluminium",
+        "Copper",
+        "Gold",
+        "Silver (Ag)"
+      ],
+      "optionsHi": [
+        "Aluminium",
+        "Copper",
+        "Gold",
+        "Silver (Ag)"
+      ],
+      "correctIndex": 3,
+      "trick": "Chandi (Silver) sabse best, par mehengi hone se taar Copper ka banta hai."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q012",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is known as Stranger Gas?",
+      "questionHi": "किस गैस को स्ट्रेंजर गैस (अजनबी गैस) कहा जाता है?",
+      "optionsEn": [
+        "Neon",
+        "Argon",
+        "Radon",
+        "Xenon"
+      ],
+      "optionsHi": [
+        "Neon",
+        "Argon",
+        "Radon",
+        "Xenon"
+      ],
+      "correctIndex": 3,
+      "trick": "Xeno = stranger -> 'Xenon' (inert gas)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q013",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which noble gas is NOT present in Earth's atmosphere (or is radioactive)?",
+      "questionHi": "कौन-सी अक्रिय गैस पृथ्वी के वायुमंडल में नहीं पाई जाती (रेडियोधर्मी है)?",
+      "optionsEn": [
+        "Neon",
+        "Argon",
+        "Krypton",
+        "Radon"
+      ],
+      "optionsHi": [
+        "Neon",
+        "Argon",
+        "Krypton",
+        "Radon"
+      ],
+      "correctIndex": 3,
+      "trick": "Air mein nahi, zameen/earthquake mein nikle -> 'Radon'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q014",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which noble gas is used in advertising neon signs and glows orange-red?",
+      "questionHi": "विज्ञापन साइन बोर्ड में नारंगी-लाल चमक के लिए किस अक्रिय गैस का उपयोग होता है?",
+      "optionsEn": [
+        "Neon",
+        "Argon",
+        "Xenon",
+        "Helium"
+      ],
+      "optionsHi": [
+        "Neon",
+        "Argon",
+        "Xenon",
+        "Helium"
+      ],
+      "correctIndex": 0,
+      "trick": "Naam mein hi hai 'Neon' lights!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q015",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What are isotopes?",
+      "questionHi": "समस्थानिक (Isotopes) क्या होते हैं?",
+      "optionsEn": [
+        "Different elements with same electrons",
+        "Same mass number, different atomic number",
+        "Same atomic number, different mass number",
+        "Same number of neutrons"
+      ],
+      "optionsHi": [
+        "Different elements with same electrons",
+        "Same mass number, different atomic number",
+        "Same atomic number, different mass number",
+        "Same number of neutrons"
+      ],
+      "correctIndex": 2,
+      "trick": "Iso-'Tope' = Top (Mass) alag, Neeche (Atomic number) same!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q016",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What are isobars?",
+      "questionHi": "समभारिक (Isobars) क्या होते हैं?",
+      "optionsEn": [
+        "Same number of protons",
+        "Same atomic number, different mass number",
+        "Same mass number, different atomic number",
+        "Same number of neutrons"
+      ],
+      "optionsHi": [
+        "Same number of protons",
+        "Same atomic number, different mass number",
+        "Same mass number, different atomic number",
+        "Same number of neutrons"
+      ],
+      "correctIndex": 2,
+      "trick": "Iso-'Bar' = Bhaar (Mass) barabar!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q017",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the maximum number of electrons in the M shell (n=3)?",
+      "questionHi": "M कोश (n=3) में इलेक्ट्रॉनों की अधिकतम संख्या कितनी हो सकती है?",
+      "optionsEn": [
+        "2",
+        "8",
+        "32",
+        "18"
+      ],
+      "optionsHi": [
+        "2",
+        "8",
+        "32",
+        "18"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula 2n²: K=2, L=8, M=18, N=32!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q018",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which radioactive isotope is used in carbon dating of fossils?",
+      "questionHi": "जीवाश्मों की आयु निर्धारण (Carbon dating) में किस समस्थानिक का उपयोग होता है?",
+      "optionsEn": [
+        "Iodine-131",
+        "Carbon-14",
+        "Cobalt-60",
+        "Carbon-12"
+      ],
+      "optionsHi": [
+        "Iodine-131",
+        "Carbon-14",
+        "Cobalt-60",
+        "Carbon-12"
+      ],
+      "correctIndex": 1,
+      "trick": "Purani haddi/ped ki umar = 'C-14' (Carbon-14)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q019",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which isotope is used in the treatment of cancer?",
+      "questionHi": "कैंसर के उपचार में किस समस्थानिक का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Iodine-131",
+        "Uranium-235",
+        "Carbon-14",
+        "Cobalt-60"
+      ],
+      "optionsHi": [
+        "Iodine-131",
+        "Uranium-235",
+        "Carbon-14",
+        "Cobalt-60"
+      ],
+      "correctIndex": 3,
+      "trick": "Cancer = 'C' se 'Cobalt-60' (aur thyroid/goitre = Iodine-131)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q020",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which isotope is used to treat thyroid disorders (goitre)?",
+      "questionHi": "थायरॉयड (घेंघा) रोग के उपचार में किस समस्थानिक का उपयोग होता है?",
+      "optionsEn": [
+        "Cobalt-60",
+        "Iodine-131",
+        "Phosphorus-32",
+        "Sodium-24"
+      ],
+      "optionsHi": [
+        "Cobalt-60",
+        "Iodine-131",
+        "Phosphorus-32",
+        "Sodium-24"
+      ],
+      "correctIndex": 1,
+      "trick": "Ghengha = Iodine ki kami -> ilaj bhi 'Iodine-131'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q021",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the mass of a proton approximately compared to an electron?",
+      "questionHi": "एक प्रोटॉन का द्रव्यमान एक इलेक्ट्रॉन की तुलना में लगभग कितना गुना होता है?",
+      "optionsEn": [
+        "Same mass",
+        "1836 times",
+        "100 times",
+        "1000 times"
+      ],
+      "optionsHi": [
+        "Same mass",
+        "1836 times",
+        "100 times",
+        "1000 times"
+      ],
+      "correctIndex": 1,
+      "trick": "Proton bahut bhaari hai -> ~'1836' guna!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q022",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which metal is kept stored in kerosene oil due to high reactivity?",
+      "questionHi": "अत्यधिक क्रियाशीलता के कारण किस धातु को मिट्टी के तेल (केरोसिन) में रखा जाता है?",
+      "optionsEn": [
+        "Copper",
+        "Magnesium",
+        "Iron",
+        "Sodium (and Potassium)"
+      ],
+      "optionsHi": [
+        "Copper",
+        "Magnesium",
+        "Iron",
+        "Sodium (and Potassium)"
+      ],
+      "correctIndex": 3,
+      "trick": "Paani se aag laga de 'Sodium/Potassium', isliye Kerosene mein dubao!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q023",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "White phosphorus is stored in which liquid?",
+      "questionHi": "श्वेत फॉस्फोरस को किस द्रव में सुरक्षित रखा जाता है?",
+      "optionsEn": [
+        "Cold water",
+        "Mercury",
+        "Kerosene oil",
+        "Alcohol"
+      ],
+      "optionsHi": [
+        "Cold water",
+        "Mercury",
+        "Kerosene oil",
+        "Alcohol"
+      ],
+      "correctIndex": 0,
+      "trick": "Sodium kerosene mein, par 'White Phosphorus' hawa mein jalta hai isliye paani mein!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q024",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which is the hardest naturally occurring substance on Earth?",
+      "questionHi": "पृथ्वी पर प्राकृतिक रूप से पाया जाने वाला सबसे कठोर पदार्थ कौन-सा है?",
+      "optionsEn": [
+        "Corundum",
+        "Diamond",
+        "Quartz",
+        "Graphite"
+      ],
+      "optionsHi": [
+        "Corundum",
+        "Diamond",
+        "Quartz",
+        "Graphite"
+      ],
+      "correctIndex": 1,
+      "trick": "Diamond sabse hard (carbon ka allotrope, insulator)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q025",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which allotrope of carbon is a good conductor of electricity?",
+      "questionHi": "कार्बन का कौन-सा अपरूप विद्युत का सुचालक है?",
+      "optionsEn": [
+        "Charcoal",
+        "Graphite",
+        "Fullerene",
+        "Diamond"
+      ],
+      "optionsHi": [
+        "Charcoal",
+        "Graphite",
+        "Fullerene",
+        "Diamond"
+      ],
+      "correctIndex": 1,
+      "trick": "Pencil ki nok 'Graphite' = non-metal hokar bhi conductor!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q026",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Brass is an alloy of which two metals?",
+      "questionHi": "पीतल (Brass) किन दो धातुओं की मिश्रधातु है?",
+      "optionsEn": [
+        "Lead and Tin",
+        "Copper and Nickel",
+        "Copper and Zinc",
+        "Copper and Tin"
+      ],
+      "optionsHi": [
+        "Lead and Tin",
+        "Copper and Nickel",
+        "Copper and Zinc",
+        "Copper and Tin"
+      ],
+      "correctIndex": 2,
+      "trick": "Classic trick 'पीताजी' = पीतल (Brass) = तांबा (Cu) + ज़िंक (Zn)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q027",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Bronze is an alloy of which two metals?",
+      "questionHi": "कांसा (Bronze) किन दो धातुओं की मिश्रधातु है?",
+      "optionsEn": [
+        "Iron and Carbon",
+        "Aluminium and Copper",
+        "Copper and Zinc",
+        "Copper and Tin"
+      ],
+      "optionsHi": [
+        "Iron and Carbon",
+        "Aluminium and Copper",
+        "Copper and Zinc",
+        "Copper and Tin"
+      ],
+      "correctIndex": 3,
+      "trick": "Trick 'काटाटी' = कांसा = तांबा (Cu) + टिन (Sn)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q028",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Stainless steel is an alloy of iron with which main elements?",
+      "questionHi": "स्टेनलेस स्टील में लोहे के साथ मुख्यतः कौन-से तत्व होते हैं?",
+      "optionsEn": [
+        "Chromium, Nickel and Carbon",
+        "Aluminium and Magnesium",
+        "Copper and Lead",
+        "Zinc and Tin"
+      ],
+      "optionsHi": [
+        "Chromium, Nickel and Carbon",
+        "Aluminium and Magnesium",
+        "Copper and Lead",
+        "Zinc and Tin"
+      ],
+      "correctIndex": 0,
+      "trick": "Jang (rust) rokne ke liye 'Chromium + Nickel' (Cr + Ni) milao!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q029",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "German silver contains NO silver; it is an alloy of which metals?",
+      "questionHi": "जर्मन सिल्वर में चाँदी नहीं होती; यह किन धातुओं की मिश्रधातु है?",
+      "optionsEn": [
+        "Iron, Nickel and Zinc",
+        "Copper, Tin and Nickel",
+        "Copper, Zinc and Nickel",
+        "Silver, Copper and Zinc"
+      ],
+      "optionsHi": [
+        "Iron, Nickel and Zinc",
+        "Copper, Tin and Nickel",
+        "Copper, Zinc and Nickel",
+        "Silver, Copper and Zinc"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick 'नेताजी' (Cu + Zn + Ni) — naam mein silver par 0% silver!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q030",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Solder is an alloy of which two metals?",
+      "questionHi": "सोल्डर (टांका) किन दो धातुओं की मिश्रधातु है?",
+      "optionsEn": [
+        "Aluminium and Zinc",
+        "Copper and Zinc",
+        "Iron and Nickel",
+        "Lead and Tin"
+      ],
+      "optionsHi": [
+        "Aluminium and Zinc",
+        "Copper and Zinc",
+        "Iron and Nickel",
+        "Lead and Tin"
+      ],
+      "correctIndex": 3,
+      "trick": "Fuse aur Solder dono = 'Lead + Tin' (Pb + Sn)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q031",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Amalgam is an alloy that always contains which metal?",
+      "questionHi": "अमलगम (Amalgam) एक मिश्रधातु है जिसमें सदैव कौन-सी धातु होती है?",
+      "optionsEn": [
+        "Silver",
+        "Iron",
+        "Mercury (Hg)",
+        "Gold"
+      ],
+      "optionsHi": [
+        "Silver",
+        "Iron",
+        "Mercury (Hg)",
+        "Gold"
+      ],
+      "correctIndex": 2,
+      "trick": "Koi bhi metal + 'Mercury (Para)' = Amalgam (sirf Iron nahi banata)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q032",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the main ore of aluminium?",
+      "questionHi": "एल्युमिनियम का मुख्य अयस्क (Ore) कौन-सा है?",
+      "optionsEn": [
+        "Cinnabar",
+        "Hematite",
+        "Galena",
+        "Bauxite"
+      ],
+      "optionsHi": [
+        "Cinnabar",
+        "Hematite",
+        "Galena",
+        "Bauxite"
+      ],
+      "correctIndex": 3,
+      "trick": "Aluminium ka box bhar ke nikalo = 'Bauxite' (Al₂O₃·2H₂O)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q033",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Hematite and Magnetite are ores of which metal?",
+      "questionHi": "हेमेटाइट और मैग्नेटाइट किस धातु के अयस्क हैं?",
+      "optionsEn": [
+        "Aluminium",
+        "Copper",
+        "Iron (Fe)",
+        "Zinc"
+      ],
+      "optionsHi": [
+        "Aluminium",
+        "Copper",
+        "Iron (Fe)",
+        "Zinc"
+      ],
+      "correctIndex": 2,
+      "trick": "Iron man ke ore: Hematite, Magnetite, Siderite!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q034",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Galena (PbS) is the chief ore of which metal?",
+      "questionHi": "गैलेना (PbS) किस धातु का मुख्य अयस्क है?",
+      "optionsEn": [
+        "Mercury",
+        "Zinc",
+        "Lead (Pb)",
+        "Copper"
+      ],
+      "optionsHi": [
+        "Mercury",
+        "Zinc",
+        "Lead (Pb)",
+        "Copper"
+      ],
+      "correctIndex": 2,
+      "trick": "Galena = 'PbS' = Lead (seesa)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q035",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Cinnabar (HgS) is the chief ore of which metal?",
+      "questionHi": "सिनेबार (HgS) किस धातु का मुख्य अयस्क है?",
+      "optionsEn": [
+        "Mercury (Hg)",
+        "Lead",
+        "Copper",
+        "Silver"
+      ],
+      "optionsHi": [
+        "Mercury (Hg)",
+        "Lead",
+        "Copper",
+        "Silver"
+      ],
+      "correctIndex": 0,
+      "trick": "Cinema bar mein para chadh gaya -> Cinnabar = 'Mercury'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q036",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Pitchblende is an important ore of which element?",
+      "questionHi": "पिचब्लेंड किस तत्व का महत्वपूर्ण अयस्क है?",
+      "optionsEn": [
+        "Radium",
+        "Uranium",
+        "Thorium",
+        "Aluminium"
+      ],
+      "optionsHi": [
+        "Radium",
+        "Uranium",
+        "Thorium",
+        "Aluminium"
+      ],
+      "correctIndex": 1,
+      "trick": "Nuclear fuel 'Uranium' ka ore = Pitchblende!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q037",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Monazite sand is a major source of which element found in Kerala?",
+      "questionHi": "केरल की मोनाजाइट रेत किस तत्व का प्रमुख स्रोत है?",
+      "optionsEn": [
+        "Thorium",
+        "Titanium",
+        "Gold",
+        "Uranium"
+      ],
+      "optionsHi": [
+        "Thorium",
+        "Titanium",
+        "Gold",
+        "Uranium"
+      ],
+      "correctIndex": 0,
+      "trick": "Kerala beach sand (Monazite) = 'Thorium'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q038",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Baking Soda?",
+      "questionHi": "बेकिंग सोडा (खाने का सोडा) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Sodium Carbonate",
+        "Sodium Bicarbonate",
+        "Sodium Hydroxide",
+        "Calcium Carbonate"
+      ],
+      "optionsHi": [
+        "Sodium Carbonate",
+        "Sodium Bicarbonate",
+        "Sodium Hydroxide",
+        "Calcium Carbonate"
+      ],
+      "correctIndex": 1,
+      "trick": "NaHCO₃ = 'Bi'-carbonate (B for Baking / Khana banane wali biwi!)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q039",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical formula of Washing Soda?",
+      "questionHi": "धावन सोडा (Washing Soda) का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "NaHCO₃",
+        "CaCO₃",
+        "NaOH",
+        "Na₂CO₃·10H₂O"
+      ],
+      "optionsHi": [
+        "NaHCO₃",
+        "CaCO₃",
+        "NaOH",
+        "Na₂CO₃·10H₂O"
+      ],
+      "correctIndex": 3,
+      "trick": "Kapde dhone ke liye 10 balti paani chahiye -> '10H₂O' (Sodium Carbonate)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q040",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Bleaching Powder?",
+      "questionHi": "ब्लीचिंग पाउडर (विरंजक चूर्ण) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Calcium Sulphate",
+        "Sodium Chloride",
+        "Calcium Carbonate",
+        "Calcium Oxychloride (CaOCl₂)"
+      ],
+      "optionsHi": [
+        "Calcium Sulphate",
+        "Sodium Chloride",
+        "Calcium Carbonate",
+        "Calcium Oxychloride (CaOCl₂)"
+      ],
+      "correctIndex": 3,
+      "trick": "Paani saaf kare 'CaOCl₂' = Calcium Oxychloride."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q041",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical formula of Plaster of Paris (POP)?",
+      "questionHi": "प्लास्टर ऑफ पेरिस (POP) का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "CaSO₄·½H₂O",
+        "CaO",
+        "CaCO₃",
+        "CaSO₄·2H₂O"
+      ],
+      "optionsHi": [
+        "CaSO₄·½H₂O",
+        "CaO",
+        "CaCO₃",
+        "CaSO₄·2H₂O"
+      ],
+      "correctIndex": 0,
+      "trick": "Haddi toote to aadha (½) paani -> POP (CaSO₄·½H₂O); Gypsum mein 2H₂O!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q042",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical formula of Gypsum?",
+      "questionHi": "जिप्सम का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "CaSO₄·2H₂O",
+        "MgSO₄·7H₂O",
+        "CaSO₄·½H₂O",
+        "Na₂CO₃·10H₂O"
+      ],
+      "optionsHi": [
+        "CaSO₄·2H₂O",
+        "MgSO₄·7H₂O",
+        "CaSO₄·½H₂O",
+        "Na₂CO₃·10H₂O"
+      ],
+      "correctIndex": 0,
+      "trick": "Gypsum ko garam karke paani udao (2 se ½) to POP ban jata hai!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q043",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Quick Lime (Chuna)?",
+      "questionHi": "बिना बुझे चूने (Quick Lime) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Calcium Hydroxide",
+        "Calcium Carbonate",
+        "Calcium Chloride",
+        "Calcium Oxide (CaO)"
+      ],
+      "optionsHi": [
+        "Calcium Hydroxide",
+        "Calcium Carbonate",
+        "Calcium Chloride",
+        "Calcium Oxide (CaO)"
+      ],
+      "correctIndex": 3,
+      "trick": "Quick lime = CaO; Slaked lime (bujha chuna) = Ca(OH)₂; Chalk/Marble = CaCO₃!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q044",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Dry Ice?",
+      "questionHi": "शुष्क बर्फ (Dry Ice) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Frozen Water",
+        "Solid Ammonia",
+        "Solid Carbon Dioxide",
+        "Solid Nitrogen"
+      ],
+      "optionsHi": [
+        "Frozen Water",
+        "Solid Ammonia",
+        "Solid Carbon Dioxide",
+        "Solid Nitrogen"
+      ],
+      "correctIndex": 2,
+      "trick": "Dhoom machane wala stage dhuan = Solid CO₂ (Dry Ice)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q045",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Laughing Gas?",
+      "questionHi": "हंसाने वाली गैस (Laughing Gas) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Ammonia",
+        "Nitrous Oxide (N₂O)",
+        "Nitric Oxide",
+        "Nitrogen Dioxide"
+      ],
+      "optionsHi": [
+        "Ammonia",
+        "Nitrous Oxide (N₂O)",
+        "Nitric Oxide",
+        "Nitrogen Dioxide"
+      ],
+      "correctIndex": 1,
+      "trick": "N₂O (Nitrous Oxide) soongho aur 'Ha-Ha' hanso!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q046",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Marsh Gas?",
+      "questionHi": "मार्श गैस (दलदली गैस) किसे कहा जाता है?",
+      "optionsEn": [
+        "Propane",
+        "Methane (CH₄)",
+        "Ethane",
+        "Butane"
+      ],
+      "optionsHi": [
+        "Propane",
+        "Methane (CH₄)",
+        "Ethane",
+        "Butane"
+      ],
+      "correctIndex": 1,
+      "trick": "Daldal/gobar gas/paddy field = 'Methane (CH₄)'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q047",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the pH value of pure water?",
+      "questionHi": "शुद्ध जल का pH मान कितना होता है?",
+      "optionsEn": [
+        "7",
+        "5.5",
+        "14",
+        "0"
+      ],
+      "optionsHi": [
+        "7",
+        "5.5",
+        "14",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "pH scale 0-14: beech mein neutral '7' = pure water!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q048",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the pH range of human blood?",
+      "questionHi": "मानव रक्त का pH मान लगभग कितना होता है?",
+      "optionsEn": [
+        "6.0 to 6.5",
+        "8.5 to 9.0",
+        "7.0 exactly",
+        "7.35 to 7.45 (approx 7.4)"
+      ],
+      "optionsHi": [
+        "6.0 to 6.5",
+        "8.5 to 9.0",
+        "7.0 exactly",
+        "7.35 to 7.45 (approx 7.4)"
+      ],
+      "correctIndex": 3,
+      "trick": "Khoon thoda kshariya (basic) = '7.4' (sachcha dost = 7-4)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q049",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "At what pH level does tooth decay start in the mouth?",
+      "questionHi": "मुंह का pH मान कितने से कम होने पर दाँत सड़ने लगते हैं?",
+      "optionsEn": [
+        "Below 5.5",
+        "Below 3.0",
+        "Below 7.0",
+        "Below 8.0"
+      ],
+      "optionsHi": [
+        "Below 5.5",
+        "Below 3.0",
+        "Below 7.0",
+        "Below 8.0"
+      ],
+      "correctIndex": 0,
+      "trick": "5.5 se neeche acid badha -> tooth enamel kharab!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q050",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is found in the human stomach (gastric juice)?",
+      "questionHi": "मानव आमाशय (जठर रस) में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Sulphuric Acid",
+        "Citric Acid",
+        "Acetic Acid",
+        "Hydrochloric Acid (HCl)"
+      ],
+      "optionsHi": [
+        "Sulphuric Acid",
+        "Citric Acid",
+        "Acetic Acid",
+        "Hydrochloric Acid (HCl)"
+      ],
+      "correctIndex": 3,
+      "trick": "Pet ke andar tezaab = 'HCl' (khana pachata hai aur bacteria maarta hai)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q051",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is known as the King of Chemicals?",
+      "questionHi": "किस अम्ल को रसायनों का राजा (King of Chemicals) कहा जाता है?",
+      "optionsEn": [
+        "Nitric Acid",
+        "Acetic Acid",
+        "Hydrochloric Acid",
+        "Sulphuric Acid (H₂SO₄)"
+      ],
+      "optionsHi": [
+        "Nitric Acid",
+        "Acetic Acid",
+        "Hydrochloric Acid",
+        "Sulphuric Acid (H₂SO₄)"
+      ],
+      "correctIndex": 3,
+      "trick": "Car battery aur industry ka raja = 'H₂SO₄' (Oil of Vitriol)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q052",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is present in vinegar (Sirka)?",
+      "questionHi": "सिरके (Vinegar) में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Lactic Acid",
+        "Citric Acid",
+        "Tartaric Acid",
+        "Acetic Acid"
+      ],
+      "optionsHi": [
+        "Lactic Acid",
+        "Citric Acid",
+        "Tartaric Acid",
+        "Acetic Acid"
+      ],
+      "correctIndex": 3,
+      "trick": "Sirke ka taste = 'Acetic Acid' (CH₃COOH)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q053",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is found in tamarind (Imli) and grapes?",
+      "questionHi": "इमली और अंगूर में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Oxalic Acid",
+        "Tartaric Acid",
+        "Citric Acid",
+        "Formic Acid"
+      ],
+      "optionsHi": [
+        "Oxalic Acid",
+        "Tartaric Acid",
+        "Citric Acid",
+        "Formic Acid"
+      ],
+      "correctIndex": 1,
+      "trick": "Imli dekh ke muh mein 'Tar-tar' paani aaye -> 'Tartaric Acid'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q054",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is present in sour milk and curd?",
+      "questionHi": "खट्टे दूध और दही में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Acetic Acid",
+        "Butyric Acid",
+        "Citric Acid",
+        "Lactic Acid"
+      ],
+      "optionsHi": [
+        "Acetic Acid",
+        "Butyric Acid",
+        "Citric Acid",
+        "Lactic Acid"
+      ],
+      "correctIndex": 3,
+      "trick": "Doodh/dahi = 'Lacto' -> Lactic Acid!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q055",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is injected by red ant stings and nettle leaves?",
+      "questionHi": "लाल चींटी के डंक और बिच्छू बूटी में कौन-सा अम्ल होता है?",
+      "optionsEn": [
+        "Citric Acid",
+        "Acetic Acid",
+        "Formic Acid (Methanoic Acid)",
+        "Oxalic Acid"
+      ],
+      "optionsHi": [
+        "Citric Acid",
+        "Acetic Acid",
+        "Formic Acid (Methanoic Acid)",
+        "Oxalic Acid"
+      ],
+      "correctIndex": 2,
+      "trick": "Cheenti (Formica) kaate to 'Formic Acid'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q056",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is found in tomatoes and spinach?",
+      "questionHi": "टमाटर और पालक में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Citric Acid",
+        "Oxalic Acid",
+        "Tartaric Acid",
+        "Malic Acid"
+      ],
+      "optionsHi": [
+        "Citric Acid",
+        "Oxalic Acid",
+        "Tartaric Acid",
+        "Malic Acid"
+      ],
+      "correctIndex": 1,
+      "trick": "Kapde se syahi/rust daag hataye aur tomato mein = 'Oxalic Acid'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q057",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which acid is found in apples?",
+      "questionHi": "सेब (Apple) में कौन-सा अम्ल पाया जाता है?",
+      "optionsEn": [
+        "Citric Acid",
+        "Malic Acid",
+        "Tartaric Acid",
+        "Formic Acid"
+      ],
+      "optionsHi": [
+        "Citric Acid",
+        "Malic Acid",
+        "Tartaric Acid",
+        "Formic Acid"
+      ],
+      "correctIndex": 1,
+      "trick": "Apple khaoge to 'Mal-ai' jaisa swad -> 'Malic Acid'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q058",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Aqua Regia (Royal Water) is a mixture of which two acids in 3:1 ratio?",
+      "questionHi": "अम्लराज (Aqua Regia) किन दो अम्लों का 3:1 मिश्रण है?",
+      "optionsEn": [
+        "HCl and HNO₃",
+        "HF and HCl",
+        "HCl and H₂SO₄",
+        "H₂SO₄ and HNO₃"
+      ],
+      "optionsHi": [
+        "HCl and HNO₃",
+        "HF and HCl",
+        "HCl and H₂SO₄",
+        "H₂SO₄ and HNO₃"
+      ],
+      "correctIndex": 0,
+      "trick": "Sona (gold) gholne wala: '3 HCl + 1 HNO₃'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q059",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is responsible for the Bhopal Gas Tragedy (1984)?",
+      "questionHi": "1984 की भोपाल गैस त्रासदी के लिए कौन-सी गैस जिम्मेदार थी?",
+      "optionsEn": [
+        "Chlorine",
+        "Methyl Isocyanate (MIC)",
+        "Ammonia",
+        "Carbon Monoxide"
+      ],
+      "optionsHi": [
+        "Chlorine",
+        "Methyl Isocyanate (MIC)",
+        "Ammonia",
+        "Carbon Monoxide"
+      ],
+      "correctIndex": 1,
+      "trick": "2-3 Dec 1984 Union Carbide -> 'MIC' (Methyl Isocyanate)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q060",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is mixed in LPG cylinders to detect leakage by smell?",
+      "questionHi": "LPG सिलेंडर में रिसाव का पता लगाने के लिए कौन-सी दुर्गंधयुक्त गैस मिलाई जाती है?",
+      "optionsEn": [
+        "Methane",
+        "Butane",
+        "Ethyl Mercaptan",
+        "Methyl Mercaptan"
+      ],
+      "optionsHi": [
+        "Methane",
+        "Butane",
+        "Ethyl Mercaptan",
+        "Methyl Mercaptan"
+      ],
+      "correctIndex": 2,
+      "trick": "Smell aaye toh 'Ethyl Mercaptan'; asli jalne wali gas Butane + Propane!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q061",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What are the main components of LPG?",
+      "questionHi": "LPG (द्रवित पेट्रोलियम गैस) के मुख्य घटक क्या हैं?",
+      "optionsEn": [
+        "Butane and Propane",
+        "Hydrogen and CO",
+        "Ethane and Propane",
+        "Methane and Ethane"
+      ],
+      "optionsHi": [
+        "Butane and Propane",
+        "Hydrogen and CO",
+        "Ethane and Propane",
+        "Methane and Ethane"
+      ],
+      "correctIndex": 0,
+      "trick": "LPG = 'B-P' (Butane + Propane); CNG = 'Methane'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q062",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the main component of CNG and Natural Gas?",
+      "questionHi": "CNG और प्राकृतिक गैस का मुख्य घटक क्या है?",
+      "optionsEn": [
+        "Ethane",
+        "Propane",
+        "Methane",
+        "Butane"
+      ],
+      "optionsHi": [
+        "Ethane",
+        "Propane",
+        "Methane",
+        "Butane"
+      ],
+      "correctIndex": 2,
+      "trick": "CNG (gaadi) aur Bio-gas dono ka hero = 'Methane (CH₄)'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q063",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which chemical is used in artificial rain (cloud seeding)?",
+      "questionHi": "कृत्रिम वर्षा (क्लाउड सीडिंग) में किस रसायन का उपयोग होता है?",
+      "optionsEn": [
+        "Silver Bromide",
+        "Silver Nitrate",
+        "Sodium Chloride",
+        "Silver Iodide (AgI)"
+      ],
+      "optionsHi": [
+        "Silver Bromide",
+        "Silver Nitrate",
+        "Sodium Chloride",
+        "Silver Iodide (AgI)"
+      ],
+      "correctIndex": 3,
+      "trick": "Baadal barsane ke liye 'Silver Iodide (AgI)'; vote ki syahi Silver Nitrate!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q064",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which silver compound is used in black-and-white photography?",
+      "questionHi": "ब्लैक एंड व्हाइट फोटोग्राफी में चाँदी के किस यौगिक का उपयोग होता है?",
+      "optionsEn": [
+        "Silver Bromide (AgBr)",
+        "Silver Iodide",
+        "Silver Chloride",
+        "Silver Nitrate"
+      ],
+      "optionsHi": [
+        "Silver Bromide (AgBr)",
+        "Silver Iodide",
+        "Silver Chloride",
+        "Silver Nitrate"
+      ],
+      "correctIndex": 0,
+      "trick": "Photo kheenche 'AgBr', rain 'AgI', vote ink 'AgNO₃'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q065",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which chemical is used as indelible voter's ink in Indian elections?",
+      "questionHi": "भारत में चुनावों के दौरान अमिट स्याही के रूप में किस रसायन का उपयोग होता है?",
+      "optionsEn": [
+        "Silver Iodide",
+        "Potassium Permanganate",
+        "Silver Nitrate (AgNO₃)",
+        "Silver Bromide"
+      ],
+      "optionsHi": [
+        "Silver Iodide",
+        "Potassium Permanganate",
+        "Silver Nitrate (AgNO₃)",
+        "Silver Bromide"
+      ],
+      "correctIndex": 2,
+      "trick": "Ungli pe nishan lagaye = 'Silver Nitrate'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q066",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What causes hardness of water?",
+      "questionHi": "जल की कठोरता (Hardness of water) किसके कारण होती है?",
+      "optionsEn": [
+        "Dissolved oxygen",
+        "Salts of Calcium and Magnesium",
+        "Salts of Sodium and Potassium",
+        "Carbon dioxide"
+      ],
+      "optionsHi": [
+        "Dissolved oxygen",
+        "Salts of Calcium and Magnesium",
+        "Salts of Sodium and Potassium",
+        "Carbon dioxide"
+      ],
+      "correctIndex": 1,
+      "trick": "Hard water = 'Ca²⁺ and Mg²⁺' ke bicarbonates, chlorides, sulphates!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q067",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is Heavy Water used as a moderator in nuclear reactors?",
+      "questionHi": "परमाणु रिएक्टरों में मंदक के रूप में प्रयुक्त भारी जल क्या है?",
+      "optionsEn": [
+        "Tritium Oxide",
+        "Pure H₂O",
+        "Deuterium Oxide (D₂O)",
+        "Hydrogen Peroxide"
+      ],
+      "optionsHi": [
+        "Tritium Oxide",
+        "Pure H₂O",
+        "Deuterium Oxide (D₂O)",
+        "Hydrogen Peroxide"
+      ],
+      "correctIndex": 2,
+      "trick": "Heavy water = 'D₂O' (Deuterium Oxide), nuclear reactor mein speed kam karta hai."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q068",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Galvanization is the process of coating iron with a layer of which metal to prevent rust?",
+      "questionHi": "जंग से बचाने के लिए लोहे पर किस धातु की परत चढ़ाने को गैल्वनीकरण कहते हैं?",
+      "optionsEn": [
+        "Zinc",
+        "Aluminium",
+        "Copper",
+        "Tin"
+      ],
+      "optionsHi": [
+        "Zinc",
+        "Aluminium",
+        "Copper",
+        "Tin"
+      ],
+      "correctIndex": 0,
+      "trick": "Jang se bachao, 'Zinc' ki chadar chadhhao = Galvanization!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q069",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Rusting of iron is an example of which chemical process?",
+      "questionHi": "लोहे पर जंग लगना किस रासायनिक प्रक्रिया का उदाहरण है?",
+      "optionsEn": [
+        "Reduction",
+        "Sublimation",
+        "Oxidation (Corrosion)",
+        "Distillation"
+      ],
+      "optionsHi": [
+        "Reduction",
+        "Sublimation",
+        "Oxidation (Corrosion)",
+        "Distillation"
+      ],
+      "correctIndex": 2,
+      "trick": "Hawa + Nami + Iron = 'Oxidation'; isse lohe ka wazan BADHTA hai!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q070",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas turns lime water milky?",
+      "questionHi": "कौन-सी गैस चूने के पानी को दूधिया कर देती है?",
+      "optionsEn": [
+        "Nitrogen",
+        "Hydrogen",
+        "Carbon Dioxide (CO₂)",
+        "Oxygen"
+      ],
+      "optionsHi": [
+        "Nitrogen",
+        "Hydrogen",
+        "Carbon Dioxide (CO₂)",
+        "Oxygen"
+      ],
+      "correctIndex": 2,
+      "trick": "Ca(OH)₂ + 'CO₂' -> milky CaCO₃!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q071",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is evolved when metals react with acids?",
+      "questionHi": "धातुओं की अम्लों से अभिक्रिया पर कौन-सी गैस निकलती है?",
+      "optionsEn": [
+        "Carbon Dioxide",
+        "Oxygen",
+        "Hydrogen (H₂)",
+        "Chlorine"
+      ],
+      "optionsHi": [
+        "Carbon Dioxide",
+        "Oxygen",
+        "Hydrogen (H₂)",
+        "Chlorine"
+      ],
+      "correctIndex": 2,
+      "trick": "'Pop' awaaz ke saath jalti hai -> 'Hydrogen' gas!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q072",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is used in fire extinguishers?",
+      "questionHi": "अग्निशामक यंत्रों (Fire Extinguishers) में किस गैस का उपयोग होता है?",
+      "optionsEn": [
+        "Hydrogen",
+        "Nitrogen",
+        "Oxygen",
+        "Carbon Dioxide (CO₂)"
+      ],
+      "optionsHi": [
+        "Hydrogen",
+        "Nitrogen",
+        "Oxygen",
+        "Carbon Dioxide (CO₂)"
+      ],
+      "correctIndex": 3,
+      "trick": "Aag ko oxygen na mile isliye 'CO₂' chhidko!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q073",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which process converts a solid directly into gas without becoming liquid?",
+      "questionHi": "कौन-सी प्रक्रिया ठोस को बिना द्रव बने सीधे गैस में बदलती है?",
+      "optionsEn": [
+        "Condensation",
+        "Freezing",
+        "Sublimation",
+        "Evaporation"
+      ],
+      "optionsHi": [
+        "Condensation",
+        "Freezing",
+        "Sublimation",
+        "Evaporation"
+      ],
+      "correctIndex": 2,
+      "trick": "Kapur (Camphor) aur Naphthalene uda -> 'Sublimation'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q074",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the pH of acid rain?",
+      "questionHi": "अम्लीय वर्षा (Acid Rain) का pH मान कितना होता है?",
+      "optionsEn": [
+        "Less than 5.6",
+        "More than 7.0",
+        "Less than 2.0",
+        "Less than 7.0"
+      ],
+      "optionsHi": [
+        "Less than 5.6",
+        "More than 7.0",
+        "Less than 2.0",
+        "Less than 7.0"
+      ],
+      "correctIndex": 0,
+      "trick": "pH '5.6' se neeche gire toh woh Acid Rain (SO₂ + NO₂ ki wajah se)."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q075",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which two gases are mainly responsible for Acid Rain?",
+      "questionHi": "अम्लीय वर्षा के लिए मुख्यतः कौन-सी दो गैसें जिम्मेदार हैं?",
+      "optionsEn": [
+        "CO and O₂",
+        "CO₂ and CH₄",
+        "SO₂ and NO₂",
+        "NH₃ and H₂"
+      ],
+      "optionsHi": [
+        "CO and O₂",
+        "CO₂ and CH₄",
+        "SO₂ and NO₂",
+        "NH₃ and H₂"
+      ],
+      "correctIndex": 2,
+      "trick": "Acid Rain ki jodi = 'SO₂ + NO₂' (Taj Mahal peela kar rahi hain)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q076",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is primarily responsible for Ozone Layer depletion?",
+      "questionHi": "ओजोन परत के क्षरण के लिए मुख्यतः कौन-सी गैस जिम्मेदार है?",
+      "optionsEn": [
+        "CO₂",
+        "CFCs (Chlorofluorocarbons)",
+        "CH₄",
+        "O₂"
+      ],
+      "optionsHi": [
+        "CO₂",
+        "CFCs (Chlorofluorocarbons)",
+        "CH₄",
+        "O₂"
+      ],
+      "correctIndex": 1,
+      "trick": "Fridge/AC se nikle 'CFCs' -> ozone hole!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q077",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which metal is found in chlorophyll of green plants?",
+      "questionHi": "हरे पौधों के क्लोरोफिल में कौन-सी धातु पाई जाती है?",
+      "optionsEn": [
+        "Magnesium (Mg)",
+        "Copper",
+        "Iron",
+        "Calcium"
+      ],
+      "optionsHi": [
+        "Magnesium (Mg)",
+        "Copper",
+        "Iron",
+        "Calcium"
+      ],
+      "correctIndex": 0,
+      "trick": "Patte hare = 'Magnesium (Mg)'; khoon laal = 'Iron (Fe)'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q078",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which element is used in the matchstick tip (head)?",
+      "questionHi": "माचिस की तीली के सिरे पर किस तत्व का उपयोग होता है?",
+      "optionsEn": [
+        "Red Phosphorus (and Potassium Chlorate)",
+        "Sulphur",
+        "Sodium",
+        "White Phosphorus"
+      ],
+      "optionsHi": [
+        "Red Phosphorus (and Potassium Chlorate)",
+        "Sulphur",
+        "Sodium",
+        "White Phosphorus"
+      ],
+      "correctIndex": 0,
+      "trick": "Safe maachis pe 'Red Phosphorus' hota hai, White nahi!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q079",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which substance is used as a refrigerant in modern AC/fridges instead of CFCs?",
+      "questionHi": "CFC के स्थान पर आधुनिक फ्रिज/AC में शीतलक के रूप में किसका उपयोग हो रहा है?",
+      "optionsEn": [
+        "CO₂ only",
+        "Ammonia gas in home fridge",
+        "HFCs / Freon-free alternatives (e.g., R-32/R-134a)",
+        "Lead vapor"
+      ],
+      "optionsHi": [
+        "CO₂ only",
+        "Ammonia gas in home fridge",
+        "HFCs / Freon-free alternatives (e.g., R-32/R-134a)",
+        "Lead vapor"
+      ],
+      "correctIndex": 2,
+      "trick": "CFCs ban hone ke baad 'HFCs' aaye, jo ozone ko nuksan nahi pahunchate."
+    },
+    {
+      "id": "gs_chemistry_pre_100_q080",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Blue Vitriol (Neela Thotha)?",
+      "questionHi": "नीला थोथा (Blue Vitriol) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Zinc Sulphate",
+        "Ferrous Sulphate",
+        "Sodium Sulphate",
+        "Copper Sulphate (CuSO₄·5H₂O)"
+      ],
+      "optionsHi": [
+        "Zinc Sulphate",
+        "Ferrous Sulphate",
+        "Sodium Sulphate",
+        "Copper Sulphate (CuSO₄·5H₂O)"
+      ],
+      "correctIndex": 3,
+      "trick": "Neela = Copper Sulphate (5H₂O); Hara = Ferrous Sulphate (7H₂O); Safed = Zinc Sulphate!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q081",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Epsom Salt?",
+      "questionHi": "एप्सम सॉल्ट (Epsom Salt) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Sodium Sulphate",
+        "Magnesium Sulphate (MgSO₄·7H₂O)",
+        "Calcium Sulphate",
+        "Copper Sulphate"
+      ],
+      "optionsHi": [
+        "Sodium Sulphate",
+        "Magnesium Sulphate (MgSO₄·7H₂O)",
+        "Calcium Sulphate",
+        "Copper Sulphate"
+      ],
+      "correctIndex": 1,
+      "trick": "Bath/Epsom salt = 'Magnesium Sulphate'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q082",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical formula of Ozone?",
+      "questionHi": "ओजोन गैस का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "O₄",
+        "CO₃",
+        "O₂",
+        "O₃"
+      ],
+      "optionsHi": [
+        "O₄",
+        "CO₃",
+        "O₂",
+        "O₃"
+      ],
+      "correctIndex": 3,
+      "trick": "Oxygen O₂, aur stratosphere ki guard 'O₃' (Ozone)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q083",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which polymer is used to make non-stick cookware?",
+      "questionHi": "नॉन-स्टिक बर्तन बनाने के लिए किस पॉलीमर का उपयोग होता है?",
+      "optionsEn": [
+        "PVC",
+        "Nylon",
+        "Bakelite",
+        "Teflon (PTFE)"
+      ],
+      "optionsHi": [
+        "PVC",
+        "Nylon",
+        "Bakelite",
+        "Teflon (PTFE)"
+      ],
+      "correctIndex": 3,
+      "trick": "Tawa pe roti na chipke = 'Teflon' (PTFE)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q084",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which thermosetting plastic is used to make electrical switches and handles?",
+      "questionHi": "बिजली के स्विच और कुकर के हैंडल किस थर्मोसेटिंग प्लास्टिक से बनते हैं?",
+      "optionsEn": [
+        "Polythene",
+        "Teflon",
+        "Bakelite",
+        "PVC"
+      ],
+      "optionsHi": [
+        "Polythene",
+        "Teflon",
+        "Bakelite",
+        "PVC"
+      ],
+      "correctIndex": 2,
+      "trick": "Garmi se na pighle, switch ke liye best = 'Bakelite'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q085",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which natural rubber vulcanization element makes rubber hard and elastic?",
+      "questionHi": "प्राकृतिक रबर को कठोर और लचीला बनाने (वल्कनीकरण) के लिए क्या मिलाते हैं?",
+      "optionsEn": [
+        "Zinc",
+        "Carbon",
+        "Sulphur",
+        "Phosphorus"
+      ],
+      "optionsHi": [
+        "Zinc",
+        "Carbon",
+        "Sulphur",
+        "Phosphorus"
+      ],
+      "correctIndex": 2,
+      "trick": "Rubber ko mazboot banaye = 'Sulphur' (Vulcanization)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q086",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical formula of Urea?",
+      "questionHi": "यूरिया (Urea) का रासायनिक सूत्र क्या है?",
+      "optionsEn": [
+        "KNO₃",
+        "NH₄Cl",
+        "NH₂CONH₂",
+        "NaNO₃"
+      ],
+      "optionsHi": [
+        "KNO₃",
+        "NH₄Cl",
+        "NH₂CONH₂",
+        "NaNO₃"
+      ],
+      "correctIndex": 2,
+      "trick": "Lab mein banne wala pehla organic compound = 'Urea' (NH₂CONH₂, Wöhler)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q087",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Who synthesized the first organic compound (Urea) in a laboratory?",
+      "questionHi": "प्रयोगशाला में पहला कार्बनिक यौगिक (यूरिया) किसने बनाया था?",
+      "optionsEn": [
+        "Friedrich Wöhler",
+        "John Dalton",
+        "Robert Boyle",
+        "Antoine Lavoisier"
+      ],
+      "optionsHi": [
+        "Friedrich Wöhler",
+        "John Dalton",
+        "Robert Boyle",
+        "Antoine Lavoisier"
+      ],
+      "correctIndex": 0,
+      "trick": "Wöhler ne banaya 'Urea' (1828), Vital Force theory khatam!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q088",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Who is known as the Father of Modern Chemistry?",
+      "questionHi": "आधुनिक रसायन विज्ञान का जनक किसे कहा जाता है?",
+      "optionsEn": [
+        "Antoine Lavoisier",
+        "Dmitri Mendeleev",
+        "Ernest Rutherford",
+        "John Dalton"
+      ],
+      "optionsHi": [
+        "Antoine Lavoisier",
+        "Dmitri Mendeleev",
+        "Ernest Rutherford",
+        "John Dalton"
+      ],
+      "correctIndex": 0,
+      "trick": "Mass conservation + Oxygen naam dene wale = 'Lavoisier'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q089",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the law of definite proportions given by?",
+      "questionHi": "स्थिर अनुपात का नियम किसने दिया था?",
+      "optionsEn": [
+        "Antoine Lavoisier",
+        "Avogadro",
+        "John Dalton",
+        "Joseph Proust"
+      ],
+      "optionsHi": [
+        "Antoine Lavoisier",
+        "Avogadro",
+        "John Dalton",
+        "Joseph Proust"
+      ],
+      "correctIndex": 3,
+      "trick": "Paani kahin se lo H:O ratio fixed = 'Proust'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q090",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the value of Avogadro's number?",
+      "questionHi": "एवोगैड्रो संख्या (Avogadro's Number) का मान क्या है?",
+      "optionsEn": [
+        "6.67 × 10⁻¹¹",
+        "9.1 × 10⁻³¹",
+        "3 × 10⁸",
+        "6.022 × 10²³"
+      ],
+      "optionsHi": [
+        "6.67 × 10⁻¹¹",
+        "9.1 × 10⁻³¹",
+        "3 × 10⁸",
+        "6.022 × 10²³"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek mole mein molecules = '6.022 × 10²³'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q091",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is produced in Haber's process for manufacturing ammonia?",
+      "questionHi": "हैबर विधि (Haber's Process) से किस गैस का निर्माण होता है?",
+      "optionsEn": [
+        "Chlorine",
+        "Nitric Acid",
+        "Ammonia (NH₃)",
+        "Sulphuric Acid"
+      ],
+      "optionsHi": [
+        "Chlorine",
+        "Nitric Acid",
+        "Ammonia (NH₃)",
+        "Sulphuric Acid"
+      ],
+      "correctIndex": 2,
+      "trick": "Haber = 'Ammonia' (Fe catalyst); Contact = 'H₂SO₄'; Ostwald = 'HNO₃'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q092",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which catalyst is used in the hydrogenation of vegetable oils to make vanaspati ghee?",
+      "questionHi": "वनस्पति तेलों के हाइड्रोजनीकरण (घी बनाने) में किस उत्प्रेरक का उपयोग होता है?",
+      "optionsEn": [
+        "Iron",
+        "Copper",
+        "Platinum",
+        "Nickel (Ni)"
+      ],
+      "optionsHi": [
+        "Iron",
+        "Copper",
+        "Platinum",
+        "Nickel (Ni)"
+      ],
+      "correctIndex": 3,
+      "trick": "Tel ko ghee banaye = 'Nickel (Ni)' catalyst!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q093",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the purest form of iron?",
+      "questionHi": "लोहे का सबसे शुद्ध रूप कौन-सा है?",
+      "optionsEn": [
+        "Pig Iron",
+        "Steel",
+        "Wrought Iron (पिटवाँ लोहा)",
+        "Cast Iron"
+      ],
+      "optionsHi": [
+        "Pig Iron",
+        "Steel",
+        "Wrought Iron (पिटवाँ लोहा)",
+        "Cast Iron"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse kam carbon = 'Wrought Iron' (sabse pure aur ductile)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q094",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which form of coal has the highest carbon content?",
+      "questionHi": "कोयले के किस रूप में कार्बन की मात्रा सबसे अधिक होती है?",
+      "optionsEn": [
+        "Anthracite",
+        "Lignite",
+        "Peat",
+        "Bituminous"
+      ],
+      "optionsHi": [
+        "Anthracite",
+        "Lignite",
+        "Peat",
+        "Bituminous"
+      ],
+      "correctIndex": 0,
+      "trick": "Rank (A-B-L-P): 'Anthracite' (85-95% best), Peat sabse ghatiya!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q095",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the chemical name of Alum (Fitkari)?",
+      "questionHi": "फिटकरी (Alum) का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Potassium Aluminium Sulphate",
+        "Sodium Aluminium Sulphate",
+        "Ferric Chloride",
+        "Calcium Carbonate"
+      ],
+      "optionsHi": [
+        "Potassium Aluminium Sulphate",
+        "Sodium Aluminium Sulphate",
+        "Ferric Chloride",
+        "Calcium Carbonate"
+      ],
+      "correctIndex": 0,
+      "trick": "Shaving cut pe khoon rokne wali Fitkari = 'K₂SO₄·Al₂(SO₄)₃·24H₂O'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q096",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is known as Producer Gas?",
+      "questionHi": "प्रोड्यूसर गैस किसका मिश्रण होती है?",
+      "optionsEn": [
+        "CO₂ + N₂",
+        "CO + N₂",
+        "CH₄ + H₂",
+        "CO + H₂"
+      ],
+      "optionsHi": [
+        "CO₂ + N₂",
+        "CO + N₂",
+        "CH₄ + H₂",
+        "CO + H₂"
+      ],
+      "correctIndex": 1,
+      "trick": "Producer = 'CO + N₂' (Naak band); Water Gas = 'CO + H₂' (H₂ for H₂O)!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q097",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which gas is known as Water Gas?",
+      "questionHi": "वाटर गैस (Water Gas) किसका मिश्रण होती है?",
+      "optionsEn": [
+        "CO₂ + H₂",
+        "CH₄ + CO₂",
+        "CO + H₂",
+        "CO + N₂"
+      ],
+      "optionsHi": [
+        "CO₂ + H₂",
+        "CH₄ + CO₂",
+        "CO + H₂",
+        "CO + N₂"
+      ],
+      "correctIndex": 2,
+      "trick": "Water mein H₂ hota hai, toh Water Gas = 'CO + H₂'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q098",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which element gives red color in fireworks?",
+      "questionHi": "पटाखों में लाल रंग किस तत्व के कारण आता है?",
+      "optionsEn": [
+        "Sodium",
+        "Copper",
+        "Barium",
+        "Strontium"
+      ],
+      "optionsHi": [
+        "Sodium",
+        "Copper",
+        "Barium",
+        "Strontium"
+      ],
+      "correctIndex": 3,
+      "trick": "Lal = 'Strontium', Hara (green) = 'Barium', Neela = 'Copper', Peela = 'Sodium'!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q099",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "Which element gives green color in fireworks?",
+      "questionHi": "पटाखों में हरा रंग किस तत्व के कारण आता है?",
+      "optionsEn": [
+        "Strontium",
+        "Sodium",
+        "Magnesium",
+        "Barium"
+      ],
+      "optionsHi": [
+        "Strontium",
+        "Sodium",
+        "Magnesium",
+        "Barium"
+      ],
+      "correctIndex": 3,
+      "trick": "Trick 'B-G' = Barium -> Green fireworks!"
+    },
+    {
+      "id": "gs_chemistry_pre_100_q100",
+      "ruleId": 0,
+      "topic": "Chemistry",
+      "questionEn": "What is the process of separating salt from seawater using heat called?",
+      "questionHi": "समुद्र के पानी से नमक अलग करने की प्रक्रिया क्या कहलाती है?",
+      "optionsEn": [
+        "Decantation",
+        "Filtration",
+        "Evaporation",
+        "Sublimation"
+      ],
+      "optionsHi": [
+        "Decantation",
+        "Filtration",
+        "Evaporation",
+        "Sublimation"
+      ],
+      "correctIndex": 2,
+      "trick": "Paani bhaap banke ude aur namak reh jaye = 'Evaporation'!"
+    }
+  ]
+}

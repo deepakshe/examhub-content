@@ -1,0 +1,2115 @@
+{
+  "id": "eng_voice_narration_100",
+  "section": "english",
+  "subject": "English Mastery",
+  "title": "Active-Passive Voice & Narration (100 PYQs)",
+  "subtitle": "Direct-Indirect & Voice Transformation Exam Drill",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "eng_voice_narration_100_q001",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"She writes a letter every week.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"She writes a letter every week.\"",
+      "optionsEn": [
+        "A letter is written by her every week.",
+        "A letter was written by her every week.",
+        "A letter has been written by her every week.",
+        "A letter is being written by her every week."
+      ],
+      "optionsHi": [
+        "A letter is written by her every week.",
+        "A letter was written by her every week.",
+        "A letter has been written by her every week.",
+        "A letter is being written by her every week."
+      ],
+      "correctIndex": 0,
+      "trick": "Present Simple (V1/V5) -> is/am/are + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q002",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"They are painting the wall.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"They are painting the wall.\"",
+      "optionsEn": [
+        "The wall is being painted by them.",
+        "The wall was being painted by them.",
+        "The wall is painted by them.",
+        "The wall has been painted by them."
+      ],
+      "optionsHi": [
+        "The wall is being painted by them.",
+        "The wall was being painted by them.",
+        "The wall is painted by them.",
+        "The wall has been painted by them."
+      ],
+      "correctIndex": 0,
+      "trick": "Continuous mein BEING aana zaroori hai (is/am/are + being + V3)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q003",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"He has completed the assignment.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"He has completed the assignment.\"",
+      "optionsEn": [
+        "The assignment had been completed by him.",
+        "The assignment is completed by him.",
+        "The assignment was completed by him.",
+        "The assignment has been completed by him."
+      ],
+      "optionsHi": [
+        "The assignment had been completed by him.",
+        "The assignment is completed by him.",
+        "The assignment was completed by him.",
+        "The assignment has been completed by him."
+      ],
+      "correctIndex": 3,
+      "trick": "Perfect (has/have) -> has/have + BEEN + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q004",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"The cat chased the mouse.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"The cat chased the mouse.\"",
+      "optionsEn": [
+        "The mouse is chased by the cat.",
+        "The mouse was chased by the cat.",
+        "The mouse was being chased by the cat.",
+        "The mouse had been chased by the cat."
+      ],
+      "optionsHi": [
+        "The mouse is chased by the cat.",
+        "The mouse was chased by the cat.",
+        "The mouse was being chased by the cat.",
+        "The mouse had been chased by the cat."
+      ],
+      "correctIndex": 1,
+      "trick": "Past Simple (V2) -> was/were + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q005",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"She was baking a cake.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"She was baking a cake.\"",
+      "optionsEn": [
+        "A cake had been baked by her.",
+        "A cake was being baked by her.",
+        "A cake is being baked by her.",
+        "A cake was baked by her."
+      ],
+      "optionsHi": [
+        "A cake had been baked by her.",
+        "A cake was being baked by her.",
+        "A cake is being baked by her.",
+        "A cake was baked by her."
+      ],
+      "correctIndex": 1,
+      "trick": "Past Continuous -> was/were + BEING + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q006",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"They had won the trophy before sunset.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"They had won the trophy before sunset.\"",
+      "optionsEn": [
+        "The trophy was won by them before sunset.",
+        "The trophy had been won by them before sunset.",
+        "The trophy was being won by them before sunset.",
+        "The trophy has been won by them before sunset."
+      ],
+      "optionsHi": [
+        "The trophy was won by them before sunset.",
+        "The trophy had been won by them before sunset.",
+        "The trophy was being won by them before sunset.",
+        "The trophy has been won by them before sunset."
+      ],
+      "correctIndex": 1,
+      "trick": "Past Perfect -> had + BEEN + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q007",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"She will sign the contract tomorrow.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"She will sign the contract tomorrow.\"",
+      "optionsEn": [
+        "The contract will have been signed by her tomorrow.",
+        "The contract would be signed by her tomorrow.",
+        "The contract is signed by her tomorrow.",
+        "The contract will be signed by her tomorrow."
+      ],
+      "optionsHi": [
+        "The contract will have been signed by her tomorrow.",
+        "The contract would be signed by her tomorrow.",
+        "The contract is signed by her tomorrow.",
+        "The contract will be signed by her tomorrow."
+      ],
+      "correctIndex": 3,
+      "trick": "Future Simple (will + V1) -> will + BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q008",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"He will have finished the task by Monday.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"He will have finished the task by Monday.\"",
+      "optionsEn": [
+        "The task would have been finished by him by Monday.",
+        "The task will be finished by him by Monday.",
+        "The task will have been finished by him by Monday.",
+        "The task has been finished by him by Monday."
+      ],
+      "optionsHi": [
+        "The task would have been finished by him by Monday.",
+        "The task will be finished by him by Monday.",
+        "The task will have been finished by him by Monday.",
+        "The task has been finished by him by Monday."
+      ],
+      "correctIndex": 2,
+      "trick": "Future Perfect -> will have + BEEN + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q009",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"You must obey the traffic rules.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"You must obey the traffic rules.\"",
+      "optionsEn": [
+        "The traffic rules must be obeyed by you.",
+        "The traffic rules must obeyed by you.",
+        "The traffic rules should be obeyed by you.",
+        "The traffic rules are obeyed by you."
+      ],
+      "optionsHi": [
+        "The traffic rules must be obeyed by you.",
+        "The traffic rules must obeyed by you.",
+        "The traffic rules should be obeyed by you.",
+        "The traffic rules are obeyed by you."
+      ],
+      "correctIndex": 0,
+      "trick": "Modal + V1 -> Modal + BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q010",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Can she solve this puzzle?\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Can she solve this puzzle?\"",
+      "optionsEn": [
+        "Can this puzzle be solved by her?",
+        "Is this puzzle solved by her?",
+        "Could this puzzle be solved by her?",
+        "Can this puzzle solved by her?"
+      ],
+      "optionsHi": [
+        "Can this puzzle be solved by her?",
+        "Is this puzzle solved by her?",
+        "Could this puzzle be solved by her?",
+        "Can this puzzle solved by her?"
+      ],
+      "correctIndex": 0,
+      "trick": "Interrogative modal -> Modal + Obj + BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q011",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Close the window immediately.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Close the window immediately.\"",
+      "optionsEn": [
+        "The window is closed immediately.",
+        "Let the window be closed immediately.",
+        "Let the window closed immediately.",
+        "Let the window to be closed immediately."
+      ],
+      "optionsHi": [
+        "The window is closed immediately.",
+        "Let the window be closed immediately.",
+        "Let the window closed immediately.",
+        "Let the window to be closed immediately."
+      ],
+      "correctIndex": 1,
+      "trick": "Imperative Order -> Let + Obj + BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q012",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Please help the old man.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Please help the old man.\"",
+      "optionsEn": [
+        "You are ordered to help the old man.",
+        "You are requested to help the old man.",
+        "The old man is requested to be helped.",
+        "Let the old man be helped."
+      ],
+      "optionsHi": [
+        "You are ordered to help the old man.",
+        "You are requested to help the old man.",
+        "The old man is requested to be helped.",
+        "Let the old man be helped."
+      ],
+      "correctIndex": 1,
+      "trick": "Please/Kindly -> You are requested to + V1!"
+    },
+    {
+      "id": "eng_voice_narration_100_q013",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Don't touch the electric wire.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Don't touch the electric wire.\"",
+      "optionsEn": [
+        "You are warned touch not the wire.",
+        "The wire should not touched.",
+        "Let not the electric wire touched.",
+        "Let the electric wire not be touched."
+      ],
+      "optionsHi": [
+        "You are warned touch not the wire.",
+        "The wire should not touched.",
+        "Let not the electric wire touched.",
+        "Let the electric wire not be touched."
+      ],
+      "correctIndex": 3,
+      "trick": "Negative Imperative -> Let + Obj + NOT + BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q014",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Who broke the glass vase?\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Who broke the glass vase?\"",
+      "optionsEn": [
+        "By who was the glass vase broken?",
+        "By whom was the glass vase broken?",
+        "Who was the glass vase broken?",
+        "By whom the glass vase was broken?"
+      ],
+      "optionsHi": [
+        "By who was the glass vase broken?",
+        "By whom was the glass vase broken?",
+        "Who was the glass vase broken?",
+        "By whom the glass vase was broken?"
+      ],
+      "correctIndex": 1,
+      "trick": "WHO -> BY WHOM + HV + Obj + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q015",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Whom did you invite to the party?\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Whom did you invite to the party?\"",
+      "optionsEn": [
+        "Who was invited to the party by you?",
+        "Who had been invited to the party by you?",
+        "Whom was invited to the party by you?",
+        "By whom were you invited?"
+      ],
+      "optionsHi": [
+        "Who was invited to the party by you?",
+        "Who had been invited to the party by you?",
+        "Whom was invited to the party by you?",
+        "By whom were you invited?"
+      ],
+      "correctIndex": 0,
+      "trick": "WHOM -> WHO + was/were + V3 + by!"
+    },
+    {
+      "id": "eng_voice_narration_100_q016",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Did he submit the report?\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Did he submit the report?\"",
+      "optionsEn": [
+        "Was the report submitted by him?",
+        "Is the report submitted by him?",
+        "Had the report submitted by him?",
+        "Did the report submitted by him?"
+      ],
+      "optionsHi": [
+        "Was the report submitted by him?",
+        "Is the report submitted by him?",
+        "Had the report submitted by him?",
+        "Did the report submitted by him?"
+      ],
+      "correctIndex": 0,
+      "trick": "DID + V1 -> WAS/WERE + Obj + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q017",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Do you speak French?\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Do you speak French?\"",
+      "optionsEn": [
+        "Is French spoken by you?",
+        "Are French spoken by you?",
+        "Is French speak by you?",
+        "Was French spoken by you?"
+      ],
+      "optionsHi": [
+        "Is French spoken by you?",
+        "Are French spoken by you?",
+        "Is French speak by you?",
+        "Was French spoken by you?"
+      ],
+      "correctIndex": 0,
+      "trick": "DO/DOES + V1 -> IS/AM/ARE + Obj + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q018",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"It is time to close the shop.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"It is time to close the shop.\"",
+      "optionsEn": [
+        "It is time the shop is closed.",
+        "It is time for the shop to be closed.",
+        "It is time for the shop closed.",
+        "It is time to be closed the shop."
+      ],
+      "optionsHi": [
+        "It is time the shop is closed.",
+        "It is time for the shop to be closed.",
+        "It is time for the shop closed.",
+        "It is time to be closed the shop."
+      ],
+      "correctIndex": 1,
+      "trick": "It is time + to V1 -> It is time FOR + Obj + TO BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q019",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"I am to write a book.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"I am to write a book.\"",
+      "optionsEn": [
+        "A book is being written by me.",
+        "A book is to be written by me.",
+        "A book is written by me.",
+        "A book has to be written by me."
+      ],
+      "optionsHi": [
+        "A book is being written by me.",
+        "A book is to be written by me.",
+        "A book is written by me.",
+        "A book has to be written by me."
+      ],
+      "correctIndex": 1,
+      "trick": "Infinitive (is/am/are + to V1) -> is/am/are + TO BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q020",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"I know him very well.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"I know him very well.\"",
+      "optionsEn": [
+        "He is known with me very well.",
+        "He is known to me very well.",
+        "He was known to me very well.",
+        "He is known by me very well."
+      ],
+      "optionsHi": [
+        "He is known with me very well.",
+        "He is known to me very well.",
+        "He was known to me very well.",
+        "He is known by me very well."
+      ],
+      "correctIndex": 1,
+      "trick": "Known ke saath BY nahi, TO lagta hai (Fixed Prep)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q021",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Her performance pleased the judges.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Her performance pleased the judges.\"",
+      "optionsEn": [
+        "The judges were pleased at her performance.",
+        "The judges were pleased by her performance.",
+        "The judges were pleased with her performance.",
+        "The judges are pleased with her performance."
+      ],
+      "optionsHi": [
+        "The judges were pleased at her performance.",
+        "The judges were pleased by her performance.",
+        "The judges were pleased with her performance.",
+        "The judges are pleased with her performance."
+      ],
+      "correctIndex": 2,
+      "trick": "Pleased/Satisfied ke saath WITH aata hai (NOT by)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q022",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"The news surprised everyone.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"The news surprised everyone.\"",
+      "optionsEn": [
+        "Everyone was surprised by the news.",
+        "Everyone was surprised with the news.",
+        "Everyone was surprised at the news.",
+        "Everyone is surprised at the news."
+      ],
+      "optionsHi": [
+        "Everyone was surprised by the news.",
+        "Everyone was surprised with the news.",
+        "Everyone was surprised at the news.",
+        "Everyone is surprised at the news."
+      ],
+      "correctIndex": 2,
+      "trick": "Surprised/Astonished ke saath AT lagta hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q023",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"This jar contains pure honey.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"This jar contains pure honey.\"",
+      "optionsEn": [
+        "Pure honey is contained by this jar.",
+        "Pure honey was contained in this jar.",
+        "Pure honey is contained with this jar.",
+        "Pure honey is contained in this jar."
+      ],
+      "optionsHi": [
+        "Pure honey is contained by this jar.",
+        "Pure honey was contained in this jar.",
+        "Pure honey is contained with this jar.",
+        "Pure honey is contained in this jar."
+      ],
+      "correctIndex": 3,
+      "trick": "Contain/Interest ke saath IN lagta hai (NOT by)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q024",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Smoke filled the entire room.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Smoke filled the entire room.\"",
+      "optionsEn": [
+        "The entire room was filled in smoke.",
+        "The entire room was filled with smoke.",
+        "The entire room is filled with smoke.",
+        "The entire room was filled by smoke."
+      ],
+      "optionsHi": [
+        "The entire room was filled in smoke.",
+        "The entire room was filled with smoke.",
+        "The entire room is filled with smoke.",
+        "The entire room was filled by smoke."
+      ],
+      "correctIndex": 1,
+      "trick": "Filled ke saath WITH aata hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q025",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"The nurse is looking after the patient.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"The nurse is looking after the patient.\"",
+      "optionsEn": [
+        "The patient was being looked after by the nurse.",
+        "The patient is being looked by the nurse.",
+        "The patient is being looked after by the nurse.",
+        "The patient is looked after by the nurse."
+      ],
+      "optionsHi": [
+        "The patient was being looked after by the nurse.",
+        "The patient is being looked by the nurse.",
+        "The patient is being looked after by the nurse.",
+        "The patient is looked after by the nurse."
+      ],
+      "correctIndex": 2,
+      "trick": "Phrasal verb ka preposition (after) KABHI drop mat karo!"
+    },
+    {
+      "id": "eng_voice_narration_100_q026",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"They laughed at the clown.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"They laughed at the clown.\"",
+      "optionsEn": [
+        "The clown is laughed at by them.",
+        "The clown was laughed by them.",
+        "The clown was laughed at them.",
+        "The clown was laughed at by them."
+      ],
+      "optionsHi": [
+        "The clown is laughed at by them.",
+        "The clown was laughed by them.",
+        "The clown was laughed at them.",
+        "The clown was laughed at by them."
+      ],
+      "correctIndex": 3,
+      "trick": "Laughed AT — 'at' aur 'by' dono saath aayenge!"
+    },
+    {
+      "id": "eng_voice_narration_100_q027",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"She made me laugh.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"She made me laugh.\"",
+      "optionsEn": [
+        "I am made to laugh by her.",
+        "I was made laughing by her.",
+        "I was made to laugh by her.",
+        "I was made laugh by her."
+      ],
+      "optionsHi": [
+        "I am made to laugh by her.",
+        "I was made laughing by her.",
+        "I was made to laugh by her.",
+        "I was made laugh by her."
+      ],
+      "correctIndex": 2,
+      "trick": "Active 'made + V1' -> Passive 'was made TO + V1'!"
+    },
+    {
+      "id": "eng_voice_narration_100_q028",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"They saw him cross the road.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"They saw him cross the road.\"",
+      "optionsEn": [
+        "He was seen cross the road by them.",
+        "He is seen to cross the road by them.",
+        "He was seen crossed the road.",
+        "He was seen to cross the road by them."
+      ],
+      "optionsHi": [
+        "He was seen cross the road by them.",
+        "He is seen to cross the road by them.",
+        "He was seen crossed the road.",
+        "He was seen to cross the road by them."
+      ],
+      "correctIndex": 3,
+      "trick": "See/Hear bare infinitive -> Passive mein TO lagta hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q029",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Sugar tastes sweet.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Sugar tastes sweet.\"",
+      "optionsEn": [
+        "Sugar is tasted sweet.",
+        "Sugar is sweet when it is tasted.",
+        "Sugar was sweet when tasted.",
+        "Sweet is tasted by sugar."
+      ],
+      "optionsHi": [
+        "Sugar is tasted sweet.",
+        "Sugar is sweet when it is tasted.",
+        "Sugar was sweet when tasted.",
+        "Sweet is tasted by sugar."
+      ],
+      "correctIndex": 1,
+      "trick": "Quasi-passive verb (taste/smell): Sub + is + Adj + when + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q030",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"The teacher gave me a prize.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"The teacher gave me a prize.\"",
+      "optionsEn": [
+        "I am given a prize by the teacher.",
+        "I was given a prize by the teacher.",
+        "A prize was given me by the teacher.",
+        "I had been given a prize by the teacher."
+      ],
+      "optionsHi": [
+        "I am given a prize by the teacher.",
+        "I was given a prize by the teacher.",
+        "A prize was given me by the teacher.",
+        "I had been given a prize by the teacher."
+      ],
+      "correctIndex": 1,
+      "trick": "Double object verb -> dono object subject ban sakte hain!"
+    },
+    {
+      "id": "eng_voice_narration_100_q031",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"People say that he is honest.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"People say that he is honest.\"",
+      "optionsEn": [
+        "He is said by people honest.",
+        "It is said that he is honest.",
+        "People are said he is honest.",
+        "It was said that he is honest."
+      ],
+      "optionsHi": [
+        "He is said by people honest.",
+        "It is said that he is honest.",
+        "People are said he is honest.",
+        "It was said that he is honest."
+      ],
+      "correctIndex": 1,
+      "trick": "General subject (People say) -> It is said that...!"
+    },
+    {
+      "id": "eng_voice_narration_100_q032",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Someone has stolen my wallet.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Someone has stolen my wallet.\"",
+      "optionsEn": [
+        "My wallet is stolen.",
+        "My wallet has been stolen by someone.",
+        "My wallet was stolen.",
+        "My wallet has been stolen."
+      ],
+      "optionsHi": [
+        "My wallet is stolen.",
+        "My wallet has been stolen by someone.",
+        "My wallet was stolen.",
+        "My wallet has been stolen."
+      ],
+      "correctIndex": 3,
+      "trick": "Indefinite agent (Someone/Nobody) passive mein omit hota hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q033",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Nobody can defeat honesty.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Nobody can defeat honesty.\"",
+      "optionsEn": [
+        "Honesty can be defeated by nobody.",
+        "Honesty could not be defeated.",
+        "Honesty cannot defeated.",
+        "Honesty cannot be defeated."
+      ],
+      "optionsHi": [
+        "Honesty can be defeated by nobody.",
+        "Honesty could not be defeated.",
+        "Honesty cannot defeated.",
+        "Honesty cannot be defeated."
+      ],
+      "correctIndex": 3,
+      "trick": "Nobody -> NOT + be + V3 (agent omit)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q034",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"One should keep one's promises.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"One should keep one's promises.\"",
+      "optionsEn": [
+        "Promises must be kept.",
+        "Promises should be kept.",
+        "One's promises should be kept by one.",
+        "Promises should kept."
+      ],
+      "optionsHi": [
+        "Promises must be kept.",
+        "Promises should be kept.",
+        "One's promises should be kept by one.",
+        "Promises should kept."
+      ],
+      "correctIndex": 1,
+      "trick": "One/People general subject ko passive mein hata do!"
+    },
+    {
+      "id": "eng_voice_narration_100_q035",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Let us help the poor.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Let us help the poor.\"",
+      "optionsEn": [
+        "Let the poor helped by us.",
+        "It is suggested that we should help the poor.",
+        "We are ordered to help the poor.",
+        "The poor should helped by us."
+      ],
+      "optionsHi": [
+        "Let the poor helped by us.",
+        "It is suggested that we should help the poor.",
+        "We are ordered to help the poor.",
+        "The poor should helped by us."
+      ],
+      "correctIndex": 1,
+      "trick": "Let us (suggestion) -> It is suggested that we should...!"
+    },
+    {
+      "id": "eng_voice_narration_100_q036",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"He might win the gold medal.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"He might win the gold medal.\"",
+      "optionsEn": [
+        "The gold medal may be won by him.",
+        "The gold medal might be won by him.",
+        "The gold medal was won by him.",
+        "The gold medal might won by him."
+      ],
+      "optionsHi": [
+        "The gold medal may be won by him.",
+        "The gold medal might be won by him.",
+        "The gold medal was won by him.",
+        "The gold medal might won by him."
+      ],
+      "correctIndex": 1,
+      "trick": "Modal 'might' -> might + BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q037",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"They ought to respect elders.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"They ought to respect elders.\"",
+      "optionsEn": [
+        "Elders ought be respected.",
+        "Elders should respected.",
+        "Elders ought to respected.",
+        "Elders ought to be respected."
+      ],
+      "optionsHi": [
+        "Elders ought be respected.",
+        "Elders should respected.",
+        "Elders ought to respected.",
+        "Elders ought to be respected."
+      ],
+      "correctIndex": 3,
+      "trick": "Ought to + V1 -> Ought to + BE + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q038",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Which book did you buy?\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Which book did you buy?\"",
+      "optionsEn": [
+        "Which book is bought by you?",
+        "By which book was bought by you?",
+        "Which book did bought by you?",
+        "Which book was bought by you?"
+      ],
+      "optionsHi": [
+        "Which book is bought by you?",
+        "By which book was bought by you?",
+        "Which book did bought by you?",
+        "Which book was bought by you?"
+      ],
+      "correctIndex": 3,
+      "trick": "Which book + did -> Which book + WAS + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q039",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"Why are they shouting at him?\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"Why are they shouting at him?\"",
+      "optionsEn": [
+        "Why is he being shouted by them?",
+        "Why is he shouted at by them?",
+        "Why was he being shouted at by them?",
+        "Why is he being shouted at by them?"
+      ],
+      "optionsHi": [
+        "Why is he being shouted by them?",
+        "Why is he shouted at by them?",
+        "Why was he being shouted at by them?",
+        "Why is he being shouted at by them?"
+      ],
+      "correctIndex": 3,
+      "trick": "Wh-word + is/am/are + Obj + BEING + V3 + prep!"
+    },
+    {
+      "id": "eng_voice_narration_100_q040",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Choose the passive voice: \"The police have arrested the thief.\"",
+      "questionHi": "सही कर्मवाच्य चुनें: \"The police have arrested the thief.\"",
+      "optionsEn": [
+        "The thief is arrested.",
+        "The thief was arrested by police.",
+        "The thief has been arrested.",
+        "The thief have been arrested."
+      ],
+      "optionsHi": [
+        "The thief is arrested.",
+        "The thief was arrested by police.",
+        "The thief has been arrested.",
+        "The thief have been arrested."
+      ],
+      "correctIndex": 2,
+      "trick": "'Police' obvious agent hai — omit karo!"
+    },
+    {
+      "id": "eng_voice_narration_100_q041",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"The letter (A) / was wrote (B) / by my brother. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"The letter (A) / was wrote (B) / by my brother. (C) / No error (D)\"",
+      "optionsEn": [
+        "A — should be 'A letter'",
+        "D — No error",
+        "B — should be 'was written'",
+        "C — should be 'to my brother'"
+      ],
+      "optionsHi": [
+        "A — should be 'A letter'",
+        "D — No error",
+        "B — should be 'was written'",
+        "C — should be 'to my brother'"
+      ],
+      "correctIndex": 2,
+      "trick": "Passive mein hamesha V3 (written), kabhi V2 (wrote) nahi!"
+    },
+    {
+      "id": "eng_voice_narration_100_q042",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"The meeting (A) / has cancelled (B) / due to rain. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"The meeting (A) / has cancelled (B) / due to rain. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "B — should be 'has been cancelled'",
+        "C — should be 'by rain'",
+        "A — should be 'Meetings'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "B — should be 'has been cancelled'",
+        "C — should be 'by rain'",
+        "A — should be 'Meetings'"
+      ],
+      "correctIndex": 1,
+      "trick": "Meeting khud cancel nahi hoti — passive 'has been cancelled'!"
+    },
+    {
+      "id": "eng_voice_narration_100_q043",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"He is (A) / known by (B) / all the villagers. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"He is (A) / known by (B) / all the villagers. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "A — should be 'He was'",
+        "B — should be 'known to'",
+        "C — should be 'with all'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "A — should be 'He was'",
+        "B — should be 'known to'",
+        "C — should be 'with all'"
+      ],
+      "correctIndex": 2,
+      "trick": "Known ke saath BY nahi, TO lagta hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q044",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"This house (A) / is building (B) / by skilled workers. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"This house (A) / is building (B) / by skilled workers. (C) / No error (D)\"",
+      "optionsEn": [
+        "C — should be 'with skilled workers'",
+        "A — should be 'These house'",
+        "D — No error",
+        "B — should be 'is being built'"
+      ],
+      "optionsHi": [
+        "C — should be 'with skilled workers'",
+        "A — should be 'These house'",
+        "D — No error",
+        "B — should be 'is being built'"
+      ],
+      "correctIndex": 3,
+      "trick": "House khud nahi banata — passive 'is being built' mandatory!"
+    },
+    {
+      "id": "eng_voice_narration_100_q045",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"Let the door (A) / be lock (B) / before you leave. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"Let the door (A) / be lock (B) / before you leave. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "B — should be 'be locked'",
+        "C — should be 'after leave'",
+        "A — should be 'Let a door'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "B — should be 'be locked'",
+        "C — should be 'after leave'",
+        "A — should be 'Let a door'"
+      ],
+      "correctIndex": 1,
+      "trick": "Let + Obj + BE + V3 (locked)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q046",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"I was (A) / amazed by (B) / his sudden success. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"I was (A) / amazed by (B) / his sudden success. (C) / No error (D)\"",
+      "optionsEn": [
+        "C — should be 'successes'",
+        "D — No error",
+        "B — should be 'amazed at'",
+        "A — should be 'I am'"
+      ],
+      "optionsHi": [
+        "C — should be 'successes'",
+        "D — No error",
+        "B — should be 'amazed at'",
+        "A — should be 'I am'"
+      ],
+      "correctIndex": 2,
+      "trick": "Amazed/Surprised/Astonished + AT!"
+    },
+    {
+      "id": "eng_voice_narration_100_q047",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"The thief (A) / was died (B) / in police custody. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"The thief (A) / was died (B) / in police custody. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "A — should be 'A thief'",
+        "C — should be 'at police'",
+        "B — should be 'died' (intransitive, no passive)"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "A — should be 'A thief'",
+        "C — should be 'at police'",
+        "B — should be 'died' (intransitive, no passive)"
+      ],
+      "correctIndex": 3,
+      "trick": "Intransitive verb (die/go/sleep) ka passive KABHI nahi banta!"
+    },
+    {
+      "id": "eng_voice_narration_100_q048",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"The report (A) / will be finish (B) / by tomorrow evening. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"The report (A) / will be finish (B) / by tomorrow evening. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "C — should be 'on tomorrow'",
+        "B — should be 'will be finished'",
+        "A — should be 'Reports'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "C — should be 'on tomorrow'",
+        "B — should be 'will be finished'",
+        "A — should be 'Reports'"
+      ],
+      "correctIndex": 2,
+      "trick": "Will be + V3 (finished)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q049",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"She was (A) / made cry (B) / by the strict warden. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"She was (A) / made cry (B) / by the strict warden. (C) / No error (D)\"",
+      "optionsEn": [
+        "C — should be 'with the warden'",
+        "D — No error",
+        "A — should be 'She is'",
+        "B — should be 'made to cry'"
+      ],
+      "optionsHi": [
+        "C — should be 'with the warden'",
+        "D — No error",
+        "A — should be 'She is'",
+        "B — should be 'made to cry'"
+      ],
+      "correctIndex": 3,
+      "trick": "Passive 'was made' ke baad TO + V1 zaroori hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q050",
+      "ruleId": 0,
+      "topic": "VOICE",
+      "questionEn": "Error spotting (Voice): \"The work (A) / is been done (B) / efficiently. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Voice): \"The work (A) / is been done (B) / efficiently. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "C — should be 'efficient'",
+        "B — should be 'is being done'",
+        "A — should be 'Works'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "C — should be 'efficient'",
+        "B — should be 'is being done'",
+        "A — should be 'Works'"
+      ],
+      "correctIndex": 2,
+      "trick": "is/am/are ke baad BEING, has/have ke baad BEEN!"
+    },
+    {
+      "id": "eng_voice_narration_100_q051",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"I am busy now.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"I am busy now.\"",
+      "optionsEn": [
+        "He said that he was busy then.",
+        "He told that he was busy then.",
+        "He said that I was busy then.",
+        "He said that he is busy now."
+      ],
+      "optionsHi": [
+        "He said that he was busy then.",
+        "He told that he was busy then.",
+        "He said that I was busy then.",
+        "He said that he is busy now."
+      ],
+      "correctIndex": 0,
+      "trick": "Past reporting verb -> am=was, now=then, I=he!"
+    },
+    {
+      "id": "eng_voice_narration_100_q052",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said to me, \"I like classical music.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said to me, \"I like classical music.\"",
+      "optionsEn": [
+        "She told me that she liked classical music.",
+        "She told to me that she liked classical music.",
+        "She told me that she likes classical music.",
+        "She said me that she liked classical music."
+      ],
+      "optionsHi": [
+        "She told me that she liked classical music.",
+        "She told to me that she liked classical music.",
+        "She told me that she likes classical music.",
+        "She said me that she liked classical music."
+      ],
+      "correctIndex": 0,
+      "trick": "Said to -> TOLD (kabhi 'told to' mat lagao!), V1 -> V2!"
+    },
+    {
+      "id": "eng_voice_narration_100_q053",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He says, \"I am going to Delhi.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He says, \"I am going to Delhi.\"",
+      "optionsEn": [
+        "He says that he is going to Delhi.",
+        "He tells that he was going to Delhi.",
+        "He said that he is going to Delhi.",
+        "He says that he was going to Delhi."
+      ],
+      "optionsHi": [
+        "He says that he is going to Delhi.",
+        "He tells that he was going to Delhi.",
+        "He said that he is going to Delhi.",
+        "He says that he was going to Delhi."
+      ],
+      "correctIndex": 0,
+      "trick": "Present reporting verb (says) -> TENSE CHANGE NAHI hota!"
+    },
+    {
+      "id": "eng_voice_narration_100_q054",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: The teacher said, \"The sun rises in the east.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: The teacher said, \"The sun rises in the east.\"",
+      "optionsEn": [
+        "The teacher said that the sun rose in the east.",
+        "The teacher told that the sun rose in the east.",
+        "The teacher said that the sun rises in the east.",
+        "The teacher said the sun had risen in the east."
+      ],
+      "optionsHi": [
+        "The teacher said that the sun rose in the east.",
+        "The teacher told that the sun rose in the east.",
+        "The teacher said that the sun rises in the east.",
+        "The teacher said the sun had risen in the east."
+      ],
+      "correctIndex": 2,
+      "trick": "Universal truth mein tense KABHI backshift nahi hota!"
+    },
+    {
+      "id": "eng_voice_narration_100_q055",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"I have completed my work.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"I have completed my work.\"",
+      "optionsEn": [
+        "She told that she had completed my work.",
+        "She said that she completed her work.",
+        "She said that she has completed her work.",
+        "She said that she had completed her work."
+      ],
+      "optionsHi": [
+        "She told that she had completed my work.",
+        "She said that she completed her work.",
+        "She said that she has completed her work.",
+        "She said that she had completed her work."
+      ],
+      "correctIndex": 3,
+      "trick": "Has/have + V3 -> HAD + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q056",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: Rahul said, \"I bought a car yesterday.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: Rahul said, \"I bought a car yesterday.\"",
+      "optionsEn": [
+        "Rahul said that he had bought a car yesterday.",
+        "Rahul said that he had bought a car the previous day.",
+        "Rahul said that he bought a car yesterday.",
+        "Rahul said that he bought a car the previous day."
+      ],
+      "optionsHi": [
+        "Rahul said that he had bought a car yesterday.",
+        "Rahul said that he had bought a car the previous day.",
+        "Rahul said that he bought a car yesterday.",
+        "Rahul said that he bought a car the previous day."
+      ],
+      "correctIndex": 1,
+      "trick": "Past Simple -> Past Perfect; yesterday -> the previous day!"
+    },
+    {
+      "id": "eng_voice_narration_100_q057",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"I was reading a novel.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"I was reading a novel.\"",
+      "optionsEn": [
+        "He said that he had read a novel.",
+        "He said that he had been reading a novel.",
+        "He said that he was reading a novel.",
+        "He said that he has been reading a novel."
+      ],
+      "optionsHi": [
+        "He said that he had read a novel.",
+        "He said that he had been reading a novel.",
+        "He said that he was reading a novel.",
+        "He said that he has been reading a novel."
+      ],
+      "correctIndex": 1,
+      "trick": "Was/were + V-ing -> HAD BEEN + V-ing!"
+    },
+    {
+      "id": "eng_voice_narration_100_q058",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"I will visit Goa tomorrow.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"I will visit Goa tomorrow.\"",
+      "optionsEn": [
+        "She said that she will visit Goa tomorrow.",
+        "She said that she would visit Goa the next day.",
+        "She told that she would visit Goa the next day.",
+        "She said that she would visit Goa tomorrow."
+      ],
+      "optionsHi": [
+        "She said that she will visit Goa tomorrow.",
+        "She said that she would visit Goa the next day.",
+        "She told that she would visit Goa the next day.",
+        "She said that she would visit Goa tomorrow."
+      ],
+      "correctIndex": 1,
+      "trick": "Will -> WOULD, tomorrow -> the next day!"
+    },
+    {
+      "id": "eng_voice_narration_100_q059",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"I can swim across the river.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"I can swim across the river.\"",
+      "optionsEn": [
+        "He said that he would swim across the river.",
+        "He said that he could swim across the river.",
+        "He said that he can swim across the river.",
+        "He said that he could swam across the river."
+      ],
+      "optionsHi": [
+        "He said that he would swim across the river.",
+        "He said that he could swim across the river.",
+        "He said that he can swim across the river.",
+        "He said that he could swam across the river."
+      ],
+      "correctIndex": 1,
+      "trick": "Can -> COULD + V1!"
+    },
+    {
+      "id": "eng_voice_narration_100_q060",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"I may go home early.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"I may go home early.\"",
+      "optionsEn": [
+        "She told that she might go home early.",
+        "She said that she could go home early.",
+        "She said that she might go home early.",
+        "She said that she may go home early."
+      ],
+      "optionsHi": [
+        "She told that she might go home early.",
+        "She said that she could go home early.",
+        "She said that she might go home early.",
+        "She said that she may go home early."
+      ],
+      "correctIndex": 2,
+      "trick": "May -> MIGHT!"
+    },
+    {
+      "id": "eng_voice_narration_100_q061",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said to her, \"Are you coming today?\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said to her, \"Are you coming today?\"",
+      "optionsEn": [
+        "He asked her whether was she coming that day.",
+        "He asked her that if she was coming today.",
+        "He asked her if she was coming that day.",
+        "He said to her if she was coming that day."
+      ],
+      "optionsHi": [
+        "He asked her whether was she coming that day.",
+        "He asked her that if she was coming today.",
+        "He asked her if she was coming that day.",
+        "He said to her if she was coming that day."
+      ],
+      "correctIndex": 2,
+      "trick": "Yes/No question -> ASKED + if/whether + Assertive order (NO that)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q062",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said to me, \"Do you live in Jaipur?\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said to me, \"Do you live in Jaipur?\"",
+      "optionsEn": [
+        "She asked me if I lived in Jaipur.",
+        "She asked me did I live in Jaipur.",
+        "She asked me if I do live in Jaipur.",
+        "She asked me that I lived in Jaipur."
+      ],
+      "optionsHi": [
+        "She asked me if I lived in Jaipur.",
+        "She asked me did I live in Jaipur.",
+        "She asked me if I do live in Jaipur.",
+        "She asked me that I lived in Jaipur."
+      ],
+      "correctIndex": 0,
+      "trick": "DO/DOES question -> if + Sub + V2!"
+    },
+    {
+      "id": "eng_voice_narration_100_q063",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said to me, \"Did you see the match?\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said to me, \"Did you see the match?\"",
+      "optionsEn": [
+        "He asked me if I saw the match.",
+        "He asked me if I had seen the match.",
+        "He asked me had I seen the match.",
+        "He asked me that I had seen the match."
+      ],
+      "optionsHi": [
+        "He asked me if I saw the match.",
+        "He asked me if I had seen the match.",
+        "He asked me had I seen the match.",
+        "He asked me that I had seen the match."
+      ],
+      "correctIndex": 1,
+      "trick": "DID question -> if + Sub + HAD + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q064",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said to him, \"Where are you going?\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said to him, \"Where are you going?\"",
+      "optionsEn": [
+        "She asked him that where he was going.",
+        "She asked him where was he going.",
+        "She asked him where he was going.",
+        "She asked him if where he was going."
+      ],
+      "optionsHi": [
+        "She asked him that where he was going.",
+        "She asked him where was he going.",
+        "She asked him where he was going.",
+        "She asked him if where he was going."
+      ],
+      "correctIndex": 2,
+      "trick": "Wh-question -> NO if/that; Sub pehle, verb baad mein!"
+    },
+    {
+      "id": "eng_voice_narration_100_q065",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: The teacher said to Ravi, \"Why were you late?\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: The teacher said to Ravi, \"Why were you late?\"",
+      "optionsEn": [
+        "The teacher asked Ravi why he had been late.",
+        "The teacher asked Ravi that why he had been late.",
+        "The teacher asked Ravi why he was late.",
+        "The teacher asked Ravi why had he been late."
+      ],
+      "optionsHi": [
+        "The teacher asked Ravi why he had been late.",
+        "The teacher asked Ravi that why he had been late.",
+        "The teacher asked Ravi why he was late.",
+        "The teacher asked Ravi why had he been late."
+      ],
+      "correctIndex": 0,
+      "trick": "Wh-word + Sub + HAD BEEN (assertive order)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q066",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said to the waiter, \"Bring a glass of water.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said to the waiter, \"Bring a glass of water.\"",
+      "optionsEn": [
+        "He said the waiter to bring a glass of water.",
+        "He ordered the waiter to bring a glass of water.",
+        "He ordered to the waiter to bring water.",
+        "He ordered the waiter that bring water."
+      ],
+      "optionsHi": [
+        "He said the waiter to bring a glass of water.",
+        "He ordered the waiter to bring a glass of water.",
+        "He ordered to the waiter to bring water.",
+        "He ordered the waiter that bring water."
+      ],
+      "correctIndex": 1,
+      "trick": "Imperative -> ordered/requested/advised + Obj + TO + V1!"
+    },
+    {
+      "id": "eng_voice_narration_100_q067",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said to me, \"Please lend me your pen.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said to me, \"Please lend me your pen.\"",
+      "optionsEn": [
+        "She requested me to lend her my pen.",
+        "She requested me that I lend her my pen.",
+        "She asked me please lend her my pen.",
+        "She told me to please lend her pen."
+      ],
+      "optionsHi": [
+        "She requested me to lend her my pen.",
+        "She requested me that I lend her my pen.",
+        "She asked me please lend her my pen.",
+        "She told me to please lend her pen."
+      ],
+      "correctIndex": 0,
+      "trick": "'Please' hatakar REQUESTED + TO + V1 lagao!"
+    },
+    {
+      "id": "eng_voice_narration_100_q068",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: Father said to me, \"Don't waste your time.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: Father said to me, \"Don't waste your time.\"",
+      "optionsEn": [
+        "Father advised me not to waste my time.",
+        "Father advised me to not waste my time.",
+        "Father forbade me not to waste my time.",
+        "Father told me don't waste my time."
+      ],
+      "optionsHi": [
+        "Father advised me not to waste my time.",
+        "Father advised me to not waste my time.",
+        "Father forbade me not to waste my time.",
+        "Father told me don't waste my time."
+      ],
+      "correctIndex": 0,
+      "trick": "'Don't' -> NOT TO + V1 (forbade ke saath NOT kabhi nahi)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q069",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: The doctor said to him, \"Take this medicine regularly.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: The doctor said to him, \"Take this medicine regularly.\"",
+      "optionsEn": [
+        "The doctor advised him to take that medicine regularly.",
+        "The doctor advised him to take this medicine regularly.",
+        "The doctor ordered him take that medicine.",
+        "The doctor told him to take this medicine."
+      ],
+      "optionsHi": [
+        "The doctor advised him to take that medicine regularly.",
+        "The doctor advised him to take this medicine regularly.",
+        "The doctor ordered him take that medicine.",
+        "The doctor told him to take this medicine."
+      ],
+      "correctIndex": 0,
+      "trick": "this -> THAT, Imperative advice -> advised + TO + V1!"
+    },
+    {
+      "id": "eng_voice_narration_100_q070",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"Hurrah! We have won the match.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"Hurrah! We have won the match.\"",
+      "optionsEn": [
+        "He exclaimed with sorrow that they had won.",
+        "He exclaimed joyfully they have won.",
+        "He said with joy that they won the match.",
+        "He exclaimed with joy that they had won the match."
+      ],
+      "optionsHi": [
+        "He exclaimed with sorrow that they had won.",
+        "He exclaimed joyfully they have won.",
+        "He said with joy that they won the match.",
+        "He exclaimed with joy that they had won the match."
+      ],
+      "correctIndex": 3,
+      "trick": "Hurrah -> exclaimed with joy + THAT + had won!"
+    },
+    {
+      "id": "eng_voice_narration_100_q071",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"Alas! I am ruined.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"Alas! I am ruined.\"",
+      "optionsEn": [
+        "She said alas she was ruined.",
+        "She exclaimed with joy that she was ruined.",
+        "She exclaimed with sorrow that she was ruined.",
+        "She exclaimed with sorrow that she is ruined."
+      ],
+      "optionsHi": [
+        "She said alas she was ruined.",
+        "She exclaimed with joy that she was ruined.",
+        "She exclaimed with sorrow that she was ruined.",
+        "She exclaimed with sorrow that she is ruined."
+      ],
+      "correctIndex": 2,
+      "trick": "Alas -> exclaimed with sorrow/grief + THAT!"
+    },
+    {
+      "id": "eng_voice_narration_100_q072",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"What a beautiful painting!\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"What a beautiful painting!\"",
+      "optionsEn": [
+        "He exclaimed that what a beautiful painting.",
+        "He asked what a beautiful painting it was.",
+        "He said that it is a beautiful painting.",
+        "He exclaimed that it was a very beautiful painting."
+      ],
+      "optionsHi": [
+        "He exclaimed that what a beautiful painting.",
+        "He asked what a beautiful painting it was.",
+        "He said that it is a beautiful painting.",
+        "He exclaimed that it was a very beautiful painting."
+      ],
+      "correctIndex": 3,
+      "trick": "What a / How -> exclaimed + VERY/GREAT (question mark nahi)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q073",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said to me, \"May God bless you!\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said to me, \"May God bless you!\"",
+      "optionsEn": [
+        "She prayed that God might bless me.",
+        "She prayed me that God might bless me.",
+        "She wished that God may bless me.",
+        "She said that may God bless me."
+      ],
+      "optionsHi": [
+        "She prayed that God might bless me.",
+        "She prayed me that God might bless me.",
+        "She wished that God may bless me.",
+        "She said that may God bless me."
+      ],
+      "correctIndex": 0,
+      "trick": "Optative 'May God' -> prayed THAT God MIGHT!"
+    },
+    {
+      "id": "eng_voice_narration_100_q074",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: They said, \"Long live the King!\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: They said, \"Long live the King!\"",
+      "optionsEn": [
+        "They said long live the King.",
+        "They wished that the King may live long.",
+        "They wished that the King might live long.",
+        "They prayed the King lived long."
+      ],
+      "optionsHi": [
+        "They said long live the King.",
+        "They wished that the King may live long.",
+        "They wished that the King might live long.",
+        "They prayed the King lived long."
+      ],
+      "correctIndex": 2,
+      "trick": "Optative wish -> wished THAT + Sub + MIGHT!"
+    },
+    {
+      "id": "eng_voice_narration_100_q075",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said to us, \"Let us go for a walk.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said to us, \"Let us go for a walk.\"",
+      "optionsEn": [
+        "He ordered us that we go for a walk.",
+        "He suggested to us that we should go for a walk.",
+        "He asked us to go for a walk.",
+        "He suggested us that we should go for a walk."
+      ],
+      "optionsHi": [
+        "He ordered us that we go for a walk.",
+        "He suggested to us that we should go for a walk.",
+        "He asked us to go for a walk.",
+        "He suggested us that we should go for a walk."
+      ],
+      "correctIndex": 1,
+      "trick": "Suggest/Propose ke baad TO + object + THAT + SHOULD!"
+    },
+    {
+      "id": "eng_voice_narration_100_q076",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said to the guard, \"Let me enter.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said to the guard, \"Let me enter.\"",
+      "optionsEn": [
+        "He suggested the guard that he should enter.",
+        "He requested the guard to let him enter.",
+        "He ordered the guard let him enter.",
+        "He requested the guard that let him enter."
+      ],
+      "optionsHi": [
+        "He suggested the guard that he should enter.",
+        "He requested the guard to let him enter.",
+        "He ordered the guard let him enter.",
+        "He requested the guard that let him enter."
+      ],
+      "correctIndex": 1,
+      "trick": "Let me (permission) -> requested TO LET + him/her!"
+    },
+    {
+      "id": "eng_voice_narration_100_q077",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"I must leave now.\" (general obligation)",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"I must leave now.\"",
+      "optionsEn": [
+        "He said that he had to leave then.",
+        "He said that he must left then.",
+        "He said that he must leave now.",
+        "He told that he has to leave then."
+      ],
+      "optionsHi": [
+        "He said that he had to leave then.",
+        "He said that he must left then.",
+        "He said that he must leave now.",
+        "He told that he has to leave then."
+      ],
+      "correctIndex": 0,
+      "trick": "Past mein compulsion 'must' aksar 'HAD TO' ban jata hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q078",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"Two and two make four.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"Two and two make four.\"",
+      "optionsEn": [
+        "She told that two and two made four.",
+        "She said that two and two made four.",
+        "She said that two and two had made four.",
+        "She said that two and two make four."
+      ],
+      "optionsHi": [
+        "She told that two and two made four.",
+        "She said that two and two made four.",
+        "She said that two and two had made four.",
+        "She said that two and two make four."
+      ],
+      "correctIndex": 3,
+      "trick": "Mathematical fact = NO tense change!"
+    },
+    {
+      "id": "eng_voice_narration_100_q079",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"Good morning, sir!\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"Good morning, sir!\"",
+      "optionsEn": [
+        "He asked him good morning.",
+        "He respectfully wished him good morning.",
+        "He said that good morning sir.",
+        "He told him good morning respectfully."
+      ],
+      "optionsHi": [
+        "He asked him good morning.",
+        "He respectfully wished him good morning.",
+        "He said that good morning sir.",
+        "He told him good morning respectfully."
+      ],
+      "correctIndex": 1,
+      "trick": "'Sir/Madam' -> RESPECTFULLY + wished good morning!"
+    },
+    {
+      "id": "eng_voice_narration_100_q080",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"I will finish this here.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"I will finish this here.\"",
+      "optionsEn": [
+        "She said that she would finish that here.",
+        "She said that she would finish this here.",
+        "She said that she will finish that there.",
+        "She said that she would finish that there."
+      ],
+      "optionsHi": [
+        "She said that she would finish that here.",
+        "She said that she would finish this here.",
+        "She said that she will finish that there.",
+        "She said that she would finish that there."
+      ],
+      "correctIndex": 3,
+      "trick": "this -> THAT, here -> THERE, will -> WOULD!"
+    },
+    {
+      "id": "eng_voice_narration_100_q081",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"I went to Shimla two days ago.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"I went to Shimla two days ago.\"",
+      "optionsEn": [
+        "He told that he had gone to Shimla earlier.",
+        "He said that he went to Shimla two days ago.",
+        "He said that he had gone to Shimla two days before.",
+        "He said that he had gone to Shimla two days ago."
+      ],
+      "optionsHi": [
+        "He told that he had gone to Shimla earlier.",
+        "He said that he went to Shimla two days ago.",
+        "He said that he had gone to Shimla two days before.",
+        "He said that he had gone to Shimla two days ago."
+      ],
+      "correctIndex": 2,
+      "trick": "'ago' -> 'BEFORE', V2 -> had + V3!"
+    },
+    {
+      "id": "eng_voice_narration_100_q082",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said to him, \"Will you help me?\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said to him, \"Will you help me?\"",
+      "optionsEn": [
+        "She asked him if he would help her.",
+        "She asked him would he help her.",
+        "She asked him that he would help her.",
+        "She asked him if he will help her."
+      ],
+      "optionsHi": [
+        "She asked him if he would help her.",
+        "She asked him would he help her.",
+        "She asked him that he would help her.",
+        "She asked him if he will help her."
+      ],
+      "correctIndex": 0,
+      "trick": "Will you -> if + he + WOULD + V1!"
+    },
+    {
+      "id": "eng_voice_narration_100_q083",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"Honesty is the best policy.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"Honesty is the best policy.\"",
+      "optionsEn": [
+        "He said honesty had been the best policy.",
+        "He said that honesty was the best policy.",
+        "He said that honesty is the best policy.",
+        "He told that honesty is the best policy."
+      ],
+      "optionsHi": [
+        "He said honesty had been the best policy.",
+        "He said that honesty was the best policy.",
+        "He said that honesty is the best policy.",
+        "He told that honesty is the best policy."
+      ],
+      "correctIndex": 2,
+      "trick": "Proverb/kahawat mein tense KABHI nahi badalta!"
+    },
+    {
+      "id": "eng_voice_narration_100_q084",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: The coach said to us, \"Work hard.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: The coach said to us, \"Work hard.\"",
+      "optionsEn": [
+        "The coach advised us to work hard.",
+        "The coach said us to work hard.",
+        "The coach advised us that work hard.",
+        "The coach told us work hard."
+      ],
+      "optionsHi": [
+        "The coach advised us to work hard.",
+        "The coach said us to work hard.",
+        "The coach advised us that work hard.",
+        "The coach told us work hard."
+      ],
+      "correctIndex": 0,
+      "trick": "Advised/Ordered + Obj + TO + V1!"
+    },
+    {
+      "id": "eng_voice_narration_100_q085",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said to me, \"Don't go out in the sun.\" (using forbade)",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said to me, \"Don't go out in the sun.\" (forbade का प्रयोग)",
+      "optionsEn": [
+        "He forbade me from go out in the sun.",
+        "He forbade to me to go out in the sun.",
+        "He forbade me not to go out in the sun.",
+        "He forbade me to go out in the sun."
+      ],
+      "optionsHi": [
+        "He forbade me from go out in the sun.",
+        "He forbade to me to go out in the sun.",
+        "He forbade me not to go out in the sun.",
+        "He forbade me to go out in the sun."
+      ],
+      "correctIndex": 3,
+      "trick": "FORBADE mein 'not' pehle se hota hai — double negative mat lagao!"
+    },
+    {
+      "id": "eng_voice_narration_100_q086",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"I have been waiting since morning.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"I have been waiting since morning.\"",
+      "optionsEn": [
+        "She said that she had been waiting since morning.",
+        "She said that she was waiting since morning.",
+        "She told that she had waited since morning.",
+        "She said that she has been waiting since morning."
+      ],
+      "optionsHi": [
+        "She said that she had been waiting since morning.",
+        "She said that she was waiting since morning.",
+        "She told that she had waited since morning.",
+        "She said that she has been waiting since morning."
+      ],
+      "correctIndex": 0,
+      "trick": "have been -> HAD BEEN!"
+    },
+    {
+      "id": "eng_voice_narration_100_q087",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said, \"I had already left when she arrived.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said, \"I had already left when she arrived.\"",
+      "optionsEn": [
+        "He said that he left when she arrived.",
+        "He said that he had left when she had arrived.",
+        "He told that he has already left.",
+        "He said that he had already left when she arrived."
+      ],
+      "optionsHi": [
+        "He said that he left when she arrived.",
+        "He said that he had left when she had arrived.",
+        "He told that he has already left.",
+        "He said that he had already left when she arrived."
+      ],
+      "correctIndex": 3,
+      "trick": "Past Perfect mein aage koi tense shift nahi hota!"
+    },
+    {
+      "id": "eng_voice_narration_100_q088",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"How clever you are!\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"How clever you are!\"",
+      "optionsEn": [
+        "She said that I am very clever.",
+        "She exclaimed that how clever I was.",
+        "She exclaimed that I was very clever.",
+        "She asked how clever I was."
+      ],
+      "optionsHi": [
+        "She said that I am very clever.",
+        "She exclaimed that how clever I was.",
+        "She exclaimed that I was very clever.",
+        "She asked how clever I was."
+      ],
+      "correctIndex": 2,
+      "trick": "How + Adj -> exclaimed + Sub + was + VERY + Adj!"
+    },
+    {
+      "id": "eng_voice_narration_100_q089",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: He said to her, \"Where do you stay?\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: He said to her, \"Where do you stay?\"",
+      "optionsEn": [
+        "He asked her where did she stay.",
+        "He asked her that where she stayed.",
+        "He asked her where does she stay.",
+        "He asked her where she stayed."
+      ],
+      "optionsHi": [
+        "He asked her where did she stay.",
+        "He asked her that where she stayed.",
+        "He asked her where does she stay.",
+        "He asked her where she stayed."
+      ],
+      "correctIndex": 3,
+      "trick": "Where do + Sub + V1 -> where + Sub + V2 (no did)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q090",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Change to indirect: She said, \"My father writes poems.\"",
+      "questionHi": "अप्रत्यक्ष कथन में बदलें: She said, \"My father writes poems.\"",
+      "optionsEn": [
+        "She said that my father wrote poems.",
+        "She told that her father wrote poems.",
+        "She said that her father writes poems.",
+        "She said that her father wrote poems."
+      ],
+      "optionsHi": [
+        "She said that my father wrote poems.",
+        "She told that her father wrote poems.",
+        "She said that her father writes poems.",
+        "She said that her father wrote poems."
+      ],
+      "correctIndex": 3,
+      "trick": "My -> HER (1st person -> subject), writes -> WROTE!"
+    },
+    {
+      "id": "eng_voice_narration_100_q091",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"He told to me (A) / that he was (B) / leaving for Mumbai. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"He told to me (A) / that he was (B) / leaving for Mumbai. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "A — remove 'to' after 'told'",
+        "C — should be 'to Mumbai'",
+        "B — should be 'he is'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "A — remove 'to' after 'told'",
+        "C — should be 'to Mumbai'",
+        "B — should be 'he is'"
+      ],
+      "correctIndex": 1,
+      "trick": "'told' ke baad 'to' KABHI nahi aata (said to -> told)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q092",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"She asked me (A) / that where (B) / I was going. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"She asked me (A) / that where (B) / I was going. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "A — should be 'asked to me'",
+        "B — remove 'that' before 'where'",
+        "C — should be 'was I going'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "A — should be 'asked to me'",
+        "B — remove 'that' before 'where'",
+        "C — should be 'was I going'"
+      ],
+      "correctIndex": 2,
+      "trick": "Wh-word ya if/whether se pehle 'that' lagana paap hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q093",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"He asked me (A) / where was I (B) / going at night. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"He asked me (A) / where was I (B) / going at night. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "A — should be 'said me'",
+        "C — should be 'in night'",
+        "B — should be 'where I was'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "A — should be 'said me'",
+        "C — should be 'in night'",
+        "B — should be 'where I was'"
+      ],
+      "correctIndex": 3,
+      "trick": "Indirect question mein assertive order: Sub pehle, helping verb baad mein!"
+    },
+    {
+      "id": "eng_voice_narration_100_q094",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"My mother forbade me (A) / not to eat (B) / junk food. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"My mother forbade me (A) / not to eat (B) / junk food. (C) / No error (D)\"",
+      "optionsEn": [
+        "A — should be 'forbid me'",
+        "B — should be 'to eat' (remove 'not')",
+        "C — should be 'junk foods'",
+        "D — No error"
+      ],
+      "optionsHi": [
+        "A — should be 'forbid me'",
+        "B — should be 'to eat' (remove 'not')",
+        "C — should be 'junk foods'",
+        "D — No error"
+      ],
+      "correctIndex": 1,
+      "trick": "'Forbade' khud negative hai — saath mein 'not' nahi aata!"
+    },
+    {
+      "id": "eng_voice_narration_100_q095",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"He said that (A) / honesty was (B) / the best policy. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"He said that (A) / honesty was (B) / the best policy. (C) / No error (D)\"",
+      "optionsEn": [
+        "A — should be 'He told that'",
+        "D — No error",
+        "B — should be 'honesty is'",
+        "C — should be 'best policy'"
+      ],
+      "optionsHi": [
+        "A — should be 'He told that'",
+        "D — No error",
+        "B — should be 'honesty is'",
+        "C — should be 'best policy'"
+      ],
+      "correctIndex": 2,
+      "trick": "Universal truth/proverb hamesha present mein rehta hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q096",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"She requested me (A) / to kindly (B) / help her brother. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"She requested me (A) / to kindly (B) / help her brother. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "A — should be 'requested to me'",
+        "B — remove 'kindly' (superfluous)",
+        "C — should be 'helping'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "A — should be 'requested to me'",
+        "B — remove 'kindly' (superfluous)",
+        "C — should be 'helping'"
+      ],
+      "correctIndex": 2,
+      "trick": "'Requested' ke saath 'kindly/please' double use hai!"
+    },
+    {
+      "id": "eng_voice_narration_100_q097",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"He asked her (A) / that if she (B) / liked tea. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"He asked her (A) / that if she (B) / liked tea. (C) / No error (D)\"",
+      "optionsEn": [
+        "A — should be 'asked to her'",
+        "D — No error",
+        "B — remove 'that' before 'if'",
+        "C — should be 'likes tea'"
+      ],
+      "optionsHi": [
+        "A — should be 'asked to her'",
+        "D — No error",
+        "B — remove 'that' before 'if'",
+        "C — should be 'likes tea'"
+      ],
+      "correctIndex": 2,
+      "trick": "'that' aur 'if' dono saath kabhi nahi aate!"
+    },
+    {
+      "id": "eng_voice_narration_100_q098",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"She said (A) / that she will (B) / meet me the next day. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"She said (A) / that she will (B) / meet me the next day. (C) / No error (D)\"",
+      "optionsEn": [
+        "D — No error",
+        "A — should be 'She told'",
+        "C — should be 'tomorrow'",
+        "B — should be 'she would'"
+      ],
+      "optionsHi": [
+        "D — No error",
+        "A — should be 'She told'",
+        "C — should be 'tomorrow'",
+        "B — should be 'she would'"
+      ],
+      "correctIndex": 3,
+      "trick": "Past reporting verb ('said') ke baad 'will' -> 'would'!"
+    },
+    {
+      "id": "eng_voice_narration_100_q099",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"He suggested us (A) / that we should (B) / start early. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"He suggested us (A) / that we should (B) / start early. (C) / No error (D)\"",
+      "optionsEn": [
+        "C — should be 'starting early'",
+        "D — No error",
+        "B — should be 'we must'",
+        "A — should be 'suggested to us'"
+      ],
+      "optionsHi": [
+        "C — should be 'starting early'",
+        "D — No error",
+        "B — should be 'we must'",
+        "A — should be 'suggested to us'"
+      ],
+      "correctIndex": 3,
+      "trick": "'Suggested' aur 'proposed' ke baad TO lagta hai (suggested to us)!"
+    },
+    {
+      "id": "eng_voice_narration_100_q100",
+      "ruleId": 0,
+      "topic": "NARRATION",
+      "questionEn": "Error spotting (Narration): \"He said that (A) / he had gone (B) / to Agra yesterday. (C) / No error (D)\"",
+      "questionHi": "त्रुटि पहचानें (Narration): \"He said that (A) / he had gone (B) / to Agra yesterday. (C) / No error (D)\"",
+      "optionsEn": [
+        "B — should be 'he went'",
+        "A — should be 'He told that'",
+        "D — No error",
+        "C — should be 'the previous day'"
+      ],
+      "optionsHi": [
+        "B — should be 'he went'",
+        "A — should be 'He told that'",
+        "D — No error",
+        "C — should be 'the previous day'"
+      ],
+      "correctIndex": 3,
+      "trick": "Indirect speech mein 'yesterday' -> 'the previous day'!"
+    }
+  ]
+}

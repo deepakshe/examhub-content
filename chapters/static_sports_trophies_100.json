@@ -1,0 +1,2115 @@
+{
+  "id": "static_sports_trophies_100",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "Sports Trophies, Cups, Stadiums & Terms (100 PYQs)",
+  "subtitle": "Hockey, Football, Cricket, Badminton & Grand Slam PYQs",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "static_sports_trophies_100_q001",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Ranji Trophy?",
+      "questionHi": "रणजी ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Hockey",
+        "Badminton",
+        "Football",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "Hockey",
+        "Badminton",
+        "Football",
+        "Cricket"
+      ],
+      "correctIndex": 3,
+      "trick": "Ranjitsinhji ke naam par domestic red-ball Cricket ki sabse badi trophy—Ranji."
+    },
+    {
+      "id": "static_sports_trophies_100_q002",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Santosh Trophy?",
+      "questionHi": "संतोष ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Cricket",
+        "Hockey",
+        "Volleyball",
+        "Football"
+      ],
+      "optionsHi": [
+        "Cricket",
+        "Hockey",
+        "Volleyball",
+        "Football"
+      ],
+      "correctIndex": 3,
+      "trick": "India ki states ke beech Football jung—Santosh Trophy."
+    },
+    {
+      "id": "static_sports_trophies_100_q003",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Durand Cup, Asia's oldest football tournament?",
+      "questionHi": "एशिया का सबसे पुराना फुटबॉल टूर्नामेंट डूरंड कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Hockey",
+        "Football",
+        "Polo",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "Hockey",
+        "Football",
+        "Polo",
+        "Cricket"
+      ],
+      "correctIndex": 1,
+      "trick": "1888 me Shimla me shuru hua Durand Cup—Asia ka sabse purana Football cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q004",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Sultan Azlan Shah Cup?",
+      "questionHi": "सुल्तान अजलान शाह कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Tennis",
+        "Badminton",
+        "Hockey",
+        "Football"
+      ],
+      "optionsHi": [
+        "Tennis",
+        "Badminton",
+        "Hockey",
+        "Football"
+      ],
+      "correctIndex": 2,
+      "trick": "Malaysia me hone wala classic men's field Hockey tournament—Azlan Shah Cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q005",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Thomas Cup?",
+      "questionHi": "थॉमस कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Table Tennis",
+        "Badminton (Women's)",
+        "Squash",
+        "Badminton (Men's)"
+      ],
+      "optionsHi": [
+        "Table Tennis",
+        "Badminton (Women's)",
+        "Squash",
+        "Badminton (Men's)"
+      ],
+      "correctIndex": 3,
+      "trick": "T-for-Thomas = Men's Badminton; U-for-Uber = Women's Badminton!"
+    },
+    {
+      "id": "static_sports_trophies_100_q006",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Uber Cup?",
+      "questionHi": "उबर कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Tennis",
+        "Badminton (Men's)",
+        "Hockey",
+        "Badminton (Women's)"
+      ],
+      "optionsHi": [
+        "Tennis",
+        "Badminton (Men's)",
+        "Hockey",
+        "Badminton (Women's)"
+      ],
+      "correctIndex": 3,
+      "trick": "India ne 2022 me Thomas jeeta; Uber Cup Women's Badminton ka world cup hai."
+    },
+    {
+      "id": "static_sports_trophies_100_q007",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Davis Cup?",
+      "questionHi": "डेविस कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Badminton",
+        "Golf",
+        "Lawn Tennis (Men's)",
+        "Table Tennis"
+      ],
+      "optionsHi": [
+        "Badminton",
+        "Golf",
+        "Lawn Tennis (Men's)",
+        "Table Tennis"
+      ],
+      "correctIndex": 2,
+      "trick": "Men's international team Tennis—Davis Cup (women's wala Billie Jean King Cup)."
+    },
+    {
+      "id": "static_sports_trophies_100_q008",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Ryder Cup?",
+      "questionHi": "राइडर कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Golf",
+        "Polo",
+        "Snooker",
+        "Tennis"
+      ],
+      "optionsHi": [
+        "Golf",
+        "Polo",
+        "Snooker",
+        "Tennis"
+      ],
+      "correctIndex": 0,
+      "trick": "Europe vs USA ka iconic Golf muqabla—Ryder Cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q009",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Walker Cup?",
+      "questionHi": "वॉकर कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Cricket",
+        "Golf",
+        "Archery",
+        "Hockey"
+      ],
+      "optionsHi": [
+        "Cricket",
+        "Golf",
+        "Archery",
+        "Hockey"
+      ],
+      "correctIndex": 1,
+      "trick": "Amateur Golf ka USA vs GB & Ireland tournament—Walker Cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q010",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Aga Khan Cup?",
+      "questionHi": "आगा खान कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Polo",
+        "Football",
+        "Cricket",
+        "Hockey"
+      ],
+      "optionsHi": [
+        "Polo",
+        "Football",
+        "Cricket",
+        "Hockey"
+      ],
+      "correctIndex": 3,
+      "trick": "Mumbai ka historical Hockey cup—Aga Khan Cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q011",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Dhyan Chand Trophy?",
+      "questionHi": "ध्यानचंद ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Wrestling",
+        "Football",
+        "Athletics",
+        "Hockey"
+      ],
+      "optionsHi": [
+        "Wrestling",
+        "Football",
+        "Athletics",
+        "Hockey"
+      ],
+      "correctIndex": 3,
+      "trick": "Hockey ke jaadugar Major Dhyan Chand ke naam par Hockey trophy."
+    },
+    {
+      "id": "static_sports_trophies_100_q012",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Beighton Cup, one of India's oldest tournaments?",
+      "questionHi": "भारत के सबसे पुराने टूर्नामेंटों में से एक बेटन कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Cricket",
+        "Football",
+        "Tennis",
+        "Hockey"
+      ],
+      "optionsHi": [
+        "Cricket",
+        "Football",
+        "Tennis",
+        "Hockey"
+      ],
+      "correctIndex": 3,
+      "trick": "1895 Kolkata se chal raha Beighton Cup—Hockey ka veteran cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q013",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Subroto Cup?",
+      "questionHi": "सुब्रतो कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Football",
+        "Basketball",
+        "Cricket",
+        "Hockey"
+      ],
+      "optionsHi": [
+        "Football",
+        "Basketball",
+        "Cricket",
+        "Hockey"
+      ],
+      "correctIndex": 0,
+      "trick": "Air Marshal Subroto Mukerjee ke naam inter-school Football cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q014",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Nehru Trophy Boat Race (Vallam Kali)?",
+      "questionHi": "नेहरू ट्रॉफी बोट रेस (वल्लम कली) किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Boat Racing",
+        "Sailing",
+        "Swimming",
+        "Kayaking"
+      ],
+      "optionsHi": [
+        "Boat Racing",
+        "Sailing",
+        "Swimming",
+        "Kayaking"
+      ],
+      "correctIndex": 0,
+      "trick": "Kerala ki Punnamada Lake me Onam par snake boat race—Nehru Trophy."
+    },
+    {
+      "id": "static_sports_trophies_100_q015",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Ezra Cup?",
+      "questionHi": "एज़्रा कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Golf",
+        "Hockey",
+        "Cricket",
+        "Polo"
+      ],
+      "optionsHi": [
+        "Golf",
+        "Hockey",
+        "Cricket",
+        "Polo"
+      ],
+      "correctIndex": 3,
+      "trick": "1880 Kolkata ka duniya ka sabse purana Polo cup—Ezra Cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q016",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Deodhar Trophy?",
+      "questionHi": "देवधर ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Tennis",
+        "Hockey",
+        "Football",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "Tennis",
+        "Hockey",
+        "Football",
+        "Cricket"
+      ],
+      "correctIndex": 3,
+      "trick": "Prof. D. B. Deodhar ke naam Indian domestic List-A Cricket trophy."
+    },
+    {
+      "id": "static_sports_trophies_100_q017",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Duleep Trophy?",
+      "questionHi": "दलीप ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Hockey",
+        "Football",
+        "Badminton",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "Hockey",
+        "Football",
+        "Badminton",
+        "Cricket"
+      ],
+      "correctIndex": 3,
+      "trick": "Zonal red-ball Cricket tournament—Kumar Shri Duleepsinhji ke naam."
+    },
+    {
+      "id": "static_sports_trophies_100_q018",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Irani Cup?",
+      "questionHi": "ईरानी कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Cricket",
+        "Kabaddi",
+        "Hockey",
+        "Football"
+      ],
+      "optionsHi": [
+        "Cricket",
+        "Kabaddi",
+        "Hockey",
+        "Football"
+      ],
+      "correctIndex": 0,
+      "trick": "Ranji Champion vs Rest of India ka classic Cricket match—Irani Cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q019",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Vijay Hazare Trophy?",
+      "questionHi": "विजय हजारे ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Football",
+        "Cricket",
+        "Hockey",
+        "Badminton"
+      ],
+      "optionsHi": [
+        "Football",
+        "Cricket",
+        "Hockey",
+        "Badminton"
+      ],
+      "correctIndex": 1,
+      "trick": "India ka major domestic 50-over (List-A) Cricket cup—Vijay Hazare."
+    },
+    {
+      "id": "static_sports_trophies_100_q020",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Syed Mushtaq Ali Trophy?",
+      "questionHi": "सैयद मुश्ताक अली ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Cricket",
+        "Hockey",
+        "Football",
+        "Squash"
+      ],
+      "optionsHi": [
+        "Cricket",
+        "Hockey",
+        "Football",
+        "Squash"
+      ],
+      "correctIndex": 0,
+      "trick": "India ka domestic T20 Cricket dhamaka—Syed Mushtaq Ali Trophy."
+    },
+    {
+      "id": "static_sports_trophies_100_q021",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Wellington Trophy?",
+      "questionHi": "वेलिंगटन ट्रॉफी किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Rowing",
+        "Polo",
+        "Tennis",
+        "Golf"
+      ],
+      "optionsHi": [
+        "Rowing",
+        "Polo",
+        "Tennis",
+        "Golf"
+      ],
+      "correctIndex": 0,
+      "trick": "Paani me chappu chalane (Rowing) ki trophy—Wellington Trophy."
+    },
+    {
+      "id": "static_sports_trophies_100_q022",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Swaythling Cup?",
+      "questionHi": "स्वेथलिंग कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Badminton",
+        "Table Tennis (Men's)",
+        "Tennis",
+        "Chess"
+      ],
+      "optionsHi": [
+        "Badminton",
+        "Table Tennis (Men's)",
+        "Tennis",
+        "Chess"
+      ],
+      "correctIndex": 1,
+      "trick": "Table Tennis World Championship Men's Team = Swaythling; Women's = Corbillon."
+    },
+    {
+      "id": "static_sports_trophies_100_q023",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Corbillon Cup?",
+      "questionHi": "कॉर्बिलॉन कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Tennis",
+        "Table Tennis (Women's)",
+        "Badminton",
+        "Volleyball"
+      ],
+      "optionsHi": [
+        "Tennis",
+        "Table Tennis (Women's)",
+        "Badminton",
+        "Volleyball"
+      ],
+      "correctIndex": 1,
+      "trick": "Table Tennis Women's World team trophy—Corbillon Cup."
+    },
+    {
+      "id": "static_sports_trophies_100_q024",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport is associated with the Sudirman Cup?",
+      "questionHi": "सुदीरमन कप किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Golf",
+        "Badminton (Mixed Team)",
+        "Table Tennis",
+        "Hockey"
+      ],
+      "optionsHi": [
+        "Golf",
+        "Badminton (Mixed Team)",
+        "Table Tennis",
+        "Hockey"
+      ],
+      "correctIndex": 1,
+      "trick": "Mixed team Badminton world cup—Sudirman Cup (Indonesia)."
+    },
+    {
+      "id": "static_sports_trophies_100_q025",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the field per team in Baseball?",
+      "questionHi": "बेसबॉल में प्रति टीम मैदान पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "10",
+        "11",
+        "7",
+        "9"
+      ],
+      "optionsHi": [
+        "10",
+        "11",
+        "7",
+        "9"
+      ],
+      "correctIndex": 3,
+      "trick": "Baseball aur Kho-Kho dono me 9 players per team!"
+    },
+    {
+      "id": "static_sports_trophies_100_q026",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the court per team in Basketball?",
+      "questionHi": "बास्केटबॉल में प्रति टीम कोर्ट पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "correctIndex": 3,
+      "trick": "5 haath, 5 ungliyan—Basketball court par 5 players per team."
+    },
+    {
+      "id": "static_sports_trophies_100_q027",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the court per team in Volleyball?",
+      "questionHi": "वॉलीबॉल में प्रति टीम कोर्ट पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "7",
+        "6",
+        "9",
+        "5"
+      ],
+      "optionsHi": [
+        "7",
+        "6",
+        "9",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Volleyball court me 6 players (3 aage, 3 peeche)."
+    },
+    {
+      "id": "static_sports_trophies_100_q028",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the mat per team in Kabaddi?",
+      "questionHi": "कबड्डी में प्रति टीम मैट पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "6",
+        "9",
+        "7",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "9",
+        "7",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "Saat-sur se yaad rakho—Kabaddi, Water Polo aur Netball me 7 players."
+    },
+    {
+      "id": "static_sports_trophies_100_q029",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are in the pool per team in Water Polo?",
+      "questionHi": "वाटर पोलो में प्रति टीम पूल में कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Water Polo me 7 players; normal horse Polo me sirf 4 players!"
+    },
+    {
+      "id": "static_sports_trophies_100_q030",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the field per team in Horse Polo?",
+      "questionHi": "घोड़ा पोलो में प्रति टीम मैदान पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "optionsHi": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 0,
+      "trick": "'POLO' spelling me 4 akshar = 4 players per team."
+    },
+    {
+      "id": "static_sports_trophies_100_q031",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the field per team in Kho-Kho?",
+      "questionHi": "खो-खो में प्रति टीम मैदान पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "optionsHi": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "correctIndex": 1,
+      "trick": "Kho-Kho = 9 players active (8 baithe + 1 chaser)."
+    },
+    {
+      "id": "static_sports_trophies_100_q032",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the field per team in Rugby Union?",
+      "questionHi": "रग्बी यूनियन में प्रति टीम मैदान पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "13",
+        "11",
+        "12",
+        "15"
+      ],
+      "optionsHi": [
+        "13",
+        "11",
+        "12",
+        "15"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse zyada players wala major field game—Rugby Union (15 per team)."
+    },
+    {
+      "id": "static_sports_trophies_100_q033",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the ice per team in Ice Hockey?",
+      "questionHi": "आइस हॉकी में प्रति टीम बर्फ पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "7",
+        "6",
+        "11",
+        "5"
+      ],
+      "optionsHi": [
+        "7",
+        "6",
+        "11",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Normal field Hockey = 11; thandi Ice Hockey = 6 players."
+    },
+    {
+      "id": "static_sports_trophies_100_q034",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the court per team in Netball?",
+      "questionHi": "नेटबॉल में प्रति टीम कोर्ट पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "6",
+        "9",
+        "7",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "9",
+        "7",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "Kabaddi, Netball, Water Polo—teeno ka magic number 7."
+    },
+    {
+      "id": "static_sports_trophies_100_q035",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many players are on the field per team in Cricket, Football, and Field Hockey?",
+      "questionHi": "क्रिकेट, फुटबॉल और फील्ड हॉकी में प्रति टीम मैदान पर कितने खिलाड़ी होते हैं?",
+      "optionsEn": [
+        "12",
+        "9",
+        "10",
+        "11"
+      ],
+      "optionsHi": [
+        "12",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 3,
+      "trick": "India ke teen sabse famous team sports—CFH = 11 players each."
+    },
+    {
+      "id": "static_sports_trophies_100_q036",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Checkmate' and 'En passant'?",
+      "questionHi": "'चेकमेट' और 'एन पासां' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Badminton",
+        "Bridge",
+        "Chess",
+        "Tennis"
+      ],
+      "optionsHi": [
+        "Badminton",
+        "Bridge",
+        "Chess",
+        "Tennis"
+      ],
+      "correctIndex": 2,
+      "trick": "Raja ki haar 'Checkmate' aur pyade ki secret chaal 'En passant'—Chess."
+    },
+    {
+      "id": "static_sports_trophies_100_q037",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Bullseye'?",
+      "questionHi": "'बुलज़ाई' (Bullseye) शब्द किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Boxing",
+        "Fencing",
+        "Golf",
+        "Shooting / Archery"
+      ],
+      "optionsHi": [
+        "Boxing",
+        "Fencing",
+        "Golf",
+        "Shooting / Archery"
+      ],
+      "correctIndex": 3,
+      "trick": "Target ke bilkul beech wala laal ghera 'Bullseye'—Shooting/Archery."
+    },
+    {
+      "id": "static_sports_trophies_100_q038",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the terms 'Birdie', 'Eagle', and 'Bogey'?",
+      "questionHi": "'बर्डी', 'ईगल' और 'बोगी' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Tennis",
+        "Golf",
+        "Badminton",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "Tennis",
+        "Golf",
+        "Badminton",
+        "Cricket"
+      ],
+      "correctIndex": 1,
+      "trick": "Golf me par se kam strokes = Birdie (-1), Eagle (-2); zyada = Bogey (+1)."
+    },
+    {
+      "id": "static_sports_trophies_100_q039",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the terms 'Deuce', 'Love', and 'Smash'?",
+      "questionHi": "'ड्यूस', 'लव' और 'स्मेश' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Tennis / Badminton",
+        "Hockey",
+        "Football",
+        "Cricket"
+      ],
+      "optionsHi": [
+        "Tennis / Badminton",
+        "Hockey",
+        "Football",
+        "Cricket"
+      ],
+      "correctIndex": 0,
+      "trick": "40-40 = Deuce aur 0 = Love—racket sports (Tennis/Badminton)."
+    },
+    {
+      "id": "static_sports_trophies_100_q040",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Libero'?",
+      "questionHi": "'लिबेरो' (Libero) शब्द किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Handball",
+        "Hockey",
+        "Basketball",
+        "Volleyball"
+      ],
+      "optionsHi": [
+        "Handball",
+        "Hockey",
+        "Basketball",
+        "Volleyball"
+      ],
+      "correctIndex": 3,
+      "trick": "Alag jersey pehenne wala specialist defender 'Libero'—Volleyball."
+    },
+    {
+      "id": "static_sports_trophies_100_q041",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the terms 'Butterfly', 'Freestyle', and 'Backstroke'?",
+      "questionHi": "'बटरफ्लाई', 'फ्रीस्टाइल' और 'बैकस्ट्रोक' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Rowing",
+        "Cycling",
+        "Swimming",
+        "Sailing"
+      ],
+      "optionsHi": [
+        "Rowing",
+        "Cycling",
+        "Swimming",
+        "Sailing"
+      ],
+      "correctIndex": 2,
+      "trick": "Paani me alag-alag strokes—Swimming (100m, 200m)."
+    },
+    {
+      "id": "static_sports_trophies_100_q042",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the terms 'Silly Point', 'Googly', and 'Third Man'?",
+      "questionHi": "'सिली पॉइंट', 'गुगली' और 'थर्ड मैन' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Hockey",
+        "Golf",
+        "Cricket",
+        "Baseball"
+      ],
+      "optionsHi": [
+        "Hockey",
+        "Golf",
+        "Cricket",
+        "Baseball"
+      ],
+      "correctIndex": 2,
+      "trick": "Spinners ki 'Googly' aur close fielder 'Silly Point'—Cricket."
+    },
+    {
+      "id": "static_sports_trophies_100_q043",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the terms 'Penalty Corner', 'Bully', and 'Scoop'?",
+      "questionHi": "'पेनल्टी कॉर्नर', 'बुली' और 'स्कूप' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Hockey",
+        "Rugby",
+        "Football",
+        "Polo"
+      ],
+      "optionsHi": [
+        "Hockey",
+        "Rugby",
+        "Football",
+        "Polo"
+      ],
+      "correctIndex": 0,
+      "trick": "D ke andar se maaro 'Penalty Corner'—Field Hockey."
+    },
+    {
+      "id": "static_sports_trophies_100_q044",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the terms 'Cue', 'Cannon', and 'Jigger'?",
+      "questionHi": "'क्यू', 'कैनन' और 'जिगर' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Polo",
+        "Golf",
+        "Chess",
+        "Billiards / Snooker"
+      ],
+      "optionsHi": [
+        "Polo",
+        "Golf",
+        "Chess",
+        "Billiards / Snooker"
+      ],
+      "correctIndex": 3,
+      "trick": "Stick ko kehte hain 'Cue'—Billiards aur Snooker table game."
+    },
+    {
+      "id": "static_sports_trophies_100_q045",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Knockout', 'Uppercut', and 'Jab'?",
+      "questionHi": "'नॉकआउट', 'अपरकट' और 'जब' शब्दों का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Taekwondo",
+        "Judo",
+        "Wrestling",
+        "Boxing"
+      ],
+      "optionsHi": [
+        "Taekwondo",
+        "Judo",
+        "Wrestling",
+        "Boxing"
+      ],
+      "correctIndex": 3,
+      "trick": "Ring me mukka 'Jab' aur 'Uppercut'—Boxing."
+    },
+    {
+      "id": "static_sports_trophies_100_q046",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Baton' in a relay event?",
+      "questionHi": "रिले इवेंट में 'बैटन' (Baton) शब्द का उपयोग किस खेल में किया जाता है?",
+      "optionsEn": [
+        "Rowing",
+        "Swimming",
+        "Cycling",
+        "Athletics (Track & Field)"
+      ],
+      "optionsHi": [
+        "Rowing",
+        "Swimming",
+        "Cycling",
+        "Athletics (Track & Field)"
+      ],
+      "correctIndex": 3,
+      "trick": "4x100m relay daud me haath se haath dene wali dandi 'Baton'."
+    },
+    {
+      "id": "static_sports_trophies_100_q047",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Chukker'?",
+      "questionHi": "'चक्कर' (Chukker) शब्द किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Boxing",
+        "Hockey",
+        "Polo",
+        "Golf"
+      ],
+      "optionsHi": [
+        "Boxing",
+        "Hockey",
+        "Polo",
+        "Golf"
+      ],
+      "correctIndex": 2,
+      "trick": "Ghoda Polo match ke 7-minute periods ko 'Chukker' kehte hain."
+    },
+    {
+      "id": "static_sports_trophies_100_q048",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Gambit'?",
+      "questionHi": "'गैम्बिट' (Gambit) शब्द किस खेल से संबंधित है?",
+      "optionsEn": [
+        "Carrom",
+        "Poker",
+        "Chess",
+        "Bridge"
+      ],
+      "optionsHi": [
+        "Carrom",
+        "Poker",
+        "Chess",
+        "Bridge"
+      ],
+      "correctIndex": 2,
+      "trick": "Chess opening me fayde ke liye pyada (pawn) qurbaan karna—Gambit."
+    },
+    {
+      "id": "static_sports_trophies_100_q049",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Dummy' and 'Grand Slam'?",
+      "questionHi": "'डमी' और 'ग्रैंड स्लैम' शब्दों का उपयोग किस कार्ड गेम में किया जाता है?",
+      "optionsEn": [
+        "Bridge",
+        "Poker",
+        "Chess",
+        "Rummy"
+      ],
+      "optionsHi": [
+        "Bridge",
+        "Poker",
+        "Chess",
+        "Rummy"
+      ],
+      "correctIndex": 0,
+      "trick": "13 tricks jeetna 'Grand Slam'—Bridge card game (aur Tennis me 4 majors)."
+    },
+    {
+      "id": "static_sports_trophies_100_q050",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which sport uses the term 'Fosbury Flop'?",
+      "questionHi": "'फॉसबरी फ्लॉप' शब्द किस एथलेटिक्स इवेंट से संबंधित है?",
+      "optionsEn": [
+        "Pole Vault",
+        "High Jump",
+        "Long Jump",
+        "Triple Jump"
+      ],
+      "optionsHi": [
+        "Pole Vault",
+        "High Jump",
+        "Long Jump",
+        "Triple Jump"
+      ],
+      "correctIndex": 1,
+      "trick": "Peeth ke bal bar ke upar se koodna—High Jump (Dick Fosbury)."
+    },
+    {
+      "id": "static_sports_trophies_100_q051",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Narendra Modi Stadium (world's largest cricket stadium) located?",
+      "questionHi": "नरेंद्र मोदी स्टेडियम (दुनिया का सबसे बड़ा क्रिकेट स्टेडियम) कहाँ स्थित है?",
+      "optionsEn": [
+        "Kolkata",
+        "Ahmedabad (Motera)",
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "Kolkata",
+        "Ahmedabad (Motera)",
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "correctIndex": 1,
+      "trick": "Ahmedabad me 1.32 lakh seat wala duniya ka sabse bada cricket stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q052",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Eden Gardens cricket stadium located?",
+      "questionHi": "ईडन गार्डन्स क्रिकेट स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai",
+        "Kolkata",
+        "Hyderabad",
+        "Chennai"
+      ],
+      "optionsHi": [
+        "Mumbai",
+        "Kolkata",
+        "Hyderabad",
+        "Chennai"
+      ],
+      "correctIndex": 1,
+      "trick": "City of Joy Kolkata me iconic Eden Gardens (established 1864)."
+    },
+    {
+      "id": "static_sports_trophies_100_q053",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Wankhede Stadium located?",
+      "questionHi": "वानखेड़े स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Nagpur",
+        "Ahmedabad",
+        "Pune",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "Nagpur",
+        "Ahmedabad",
+        "Pune",
+        "Mumbai"
+      ],
+      "correctIndex": 3,
+      "trick": "2011 World Cup final jeetne ki yaad—Mumbai ka Wankhede."
+    },
+    {
+      "id": "static_sports_trophies_100_q054",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the M. Chinnaswamy Stadium located?",
+      "questionHi": "एम. चिन्नास्वामी स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Hyderabad",
+        "Chennai",
+        "Bengaluru",
+        "Kochi"
+      ],
+      "optionsHi": [
+        "Hyderabad",
+        "Chennai",
+        "Bengaluru",
+        "Kochi"
+      ],
+      "correctIndex": 2,
+      "trick": "RCB ka fortress Bengaluru—M. Chinnaswamy Stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q055",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the M. A. Chidambaram (Chepauk) Stadium located?",
+      "questionHi": "एम. ए. चिदंबरम (चेपॉक) स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Coimbatore",
+        "Bengaluru",
+        "Chennai",
+        "Madurai"
+      ],
+      "optionsHi": [
+        "Coimbatore",
+        "Bengaluru",
+        "Chennai",
+        "Madurai"
+      ],
+      "correctIndex": 2,
+      "trick": "CSK ka adda Chennai—Chepauk Stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q056",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Arun Jaitley Stadium (formerly Feroz Shah Kotla) located?",
+      "questionHi": "अरुण जेटली स्टेडियम (पूर्व में फिरोज शाह कोटला) कहाँ स्थित है?",
+      "optionsEn": [
+        "Lucknow",
+        "Jaipur",
+        "New Delhi",
+        "Chandigarh"
+      ],
+      "optionsHi": [
+        "Lucknow",
+        "Jaipur",
+        "New Delhi",
+        "Chandigarh"
+      ],
+      "correctIndex": 2,
+      "trick": "Delhi ka historical Feroz Shah Kotla ab Arun Jaitley Stadium hai."
+    },
+    {
+      "id": "static_sports_trophies_100_q057",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Birsa Munda International Hockey Stadium located?",
+      "questionHi": "बिरसा मुंडा अंतर्राष्ट्रीय हॉकी स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Bhubaneswar",
+        "Jamshedpur",
+        "Rourkela (Odisha)",
+        "Ranchi"
+      ],
+      "optionsHi": [
+        "Bhubaneswar",
+        "Jamshedpur",
+        "Rourkela (Odisha)",
+        "Ranchi"
+      ],
+      "correctIndex": 2,
+      "trick": "2023 Hockey World Cup ke liye Rourkela me bana world's largest all-seater hockey stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q058",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Kalinga Stadium located?",
+      "questionHi": "कलिंगा स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Rourkela",
+        "Bhubaneswar (Odisha)",
+        "Cuttack",
+        "Puri"
+      ],
+      "optionsHi": [
+        "Rourkela",
+        "Bhubaneswar (Odisha)",
+        "Cuttack",
+        "Puri"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha ki sports capital Bhubaneswar me Kalinga Stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q059",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Salt Lake Stadium (Vivekananda Yuba Bharati Krirangan) located?",
+      "questionHi": "सॉल्ट लेक स्टेडियम (विवेकानंद युवा भारती क्रीड़ांगन) कहाँ स्थित है?",
+      "optionsEn": [
+        "Guwahati",
+        "Kochi",
+        "Goa",
+        "Kolkata"
+      ],
+      "optionsHi": [
+        "Guwahati",
+        "Kochi",
+        "Goa",
+        "Kolkata"
+      ],
+      "correctIndex": 3,
+      "trick": "Football ka powerhouse Kolkata—Salt Lake Stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q060",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Barabati Stadium located?",
+      "questionHi": "बाराबती स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Cuttack (Odisha)",
+        "Kolkata",
+        "Patna",
+        "Bhubaneswar"
+      ],
+      "optionsHi": [
+        "Cuttack (Odisha)",
+        "Kolkata",
+        "Patna",
+        "Bhubaneswar"
+      ],
+      "correctIndex": 0,
+      "trick": "Odisha ke Cuttack shehar me famous Barabati cricket stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q061",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Green Park Stadium located?",
+      "questionHi": "ग्रीन पार्क स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Varanasi",
+        "Lucknow",
+        "Agra",
+        "Kanpur (UP)"
+      ],
+      "optionsHi": [
+        "Varanasi",
+        "Lucknow",
+        "Agra",
+        "Kanpur (UP)"
+      ],
+      "correctIndex": 3,
+      "trick": "UP ka purana Test venue—Kanpur ka Green Park."
+    },
+    {
+      "id": "static_sports_trophies_100_q062",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Brabourne Stadium located?",
+      "questionHi": "ब्रेबोर्न स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Ahmedabad",
+        "Pune",
+        "Chennai",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "Ahmedabad",
+        "Pune",
+        "Chennai",
+        "Mumbai"
+      ],
+      "correctIndex": 3,
+      "trick": "Wankhede se thodi hi door Marine Drive ke paas—Brabourne, Mumbai."
+    },
+    {
+      "id": "static_sports_trophies_100_q063",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Ekana Cricket Stadium (Bharat Ratna Shri Atal Bihari Vajpayee) located?",
+      "questionHi": "इकाना क्रिकेट स्टेडियम (भारत रत्न श्री अटल बिहारी वाजपेयी) कहाँ स्थित है?",
+      "optionsEn": [
+        "Varanasi",
+        "Kanpur",
+        "Lucknow",
+        "Noida"
+      ],
+      "optionsHi": [
+        "Varanasi",
+        "Kanpur",
+        "Lucknow",
+        "Noida"
+      ],
+      "correctIndex": 2,
+      "trick": "LSG ka home ground Lucknow—Ekana Stadium."
+    },
+    {
+      "id": "static_sports_trophies_100_q064",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the HPCA Cricket Stadium, famous for its mountain backdrop, located?",
+      "questionHi": "पहाड़ों की पृष्ठभूमि के लिए प्रसिद्ध HPCA क्रिकेट स्टेडियम कहाँ स्थित है?",
+      "optionsEn": [
+        "Manali",
+        "Dharamshala",
+        "Dehradun",
+        "Shimla"
+      ],
+      "optionsHi": [
+        "Manali",
+        "Dharamshala",
+        "Dehradun",
+        "Shimla"
+      ],
+      "correctIndex": 1,
+      "trick": "Dhauladhar barf ki pahadiyon ke neeche—Dharamshala (HP)."
+    },
+    {
+      "id": "static_sports_trophies_100_q065",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Lord's Cricket Ground ('Home of Cricket') located?",
+      "questionHi": "लॉर्ड्स क्रिकेट ग्राउंड ('होम ऑफ क्रिकेट') कहाँ स्थित है?",
+      "optionsEn": [
+        "Sydney",
+        "London",
+        "Cape Town",
+        "Melbourne"
+      ],
+      "optionsHi": [
+        "Sydney",
+        "London",
+        "Cape Town",
+        "Melbourne"
+      ],
+      "correctIndex": 1,
+      "trick": "England ke London me St John's Wood—'Home of Cricket'."
+    },
+    {
+      "id": "static_sports_trophies_100_q066",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where is the Melbourne Cricket Ground (MCG) located?",
+      "questionHi": "मेलबर्न क्रिकेट ग्राउंड (MCG) कहाँ स्थित है?",
+      "optionsEn": [
+        "Australia",
+        "South Africa",
+        "England",
+        "New Zealand"
+      ],
+      "optionsHi": [
+        "Australia",
+        "South Africa",
+        "England",
+        "New Zealand"
+      ],
+      "correctIndex": 0,
+      "trick": "Boxing Day Test wala iconic MCG—Melbourne, Australia."
+    },
+    {
+      "id": "static_sports_trophies_100_q067",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "In which year and city were the first modern Olympic Games held?",
+      "questionHi": "पहले आधुनिक ओलंपिक खेल किस वर्ष और शहर में आयोजित किए गए थे?",
+      "optionsEn": [
+        "1900, Paris",
+        "1892, London",
+        "1904, St. Louis",
+        "1896, Athens"
+      ],
+      "optionsHi": [
+        "1900, Paris",
+        "1892, London",
+        "1904, St. Louis",
+        "1896, Athens"
+      ],
+      "correctIndex": 3,
+      "trick": "Baron Pierre de Coubertin ke efforts se 1896 Athens (Greece) me modern Olympics shuru."
+    },
+    {
+      "id": "static_sports_trophies_100_q068",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What do the five interlocking rings of the Olympic flag represent?",
+      "questionHi": "ओलंपिक ध्वज के पाँच आपस में जुड़े छल्ले क्या दर्शाते हैं?",
+      "optionsEn": [
+        "Five founding nations",
+        "Five inhabited continents",
+        "Five core sports",
+        "Five Greek gods"
+      ],
+      "optionsHi": [
+        "Five founding nations",
+        "Five inhabited continents",
+        "Five core sports",
+        "Five Greek gods"
+      ],
+      "correctIndex": 1,
+      "trick": "Blue=Europe, Yellow=Asia, Black=Africa, Green=Oceania, Red=Americas (5 continents)."
+    },
+    {
+      "id": "static_sports_trophies_100_q069",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who was the first Indian to win an individual Olympic medal (in 1952 Helsinki)?",
+      "questionHi": "व्यक्तिगत ओलंपिक पदक जीतने वाले पहले भारतीय (1952 हेलसिंकी) कौन थे?",
+      "optionsEn": [
+        "Milkha Singh",
+        "K. D. Jadhav",
+        "Norman Pritchard",
+        "Leander Paes"
+      ],
+      "optionsHi": [
+        "Milkha Singh",
+        "K. D. Jadhav",
+        "Norman Pritchard",
+        "Leander Paes"
+      ],
+      "correctIndex": 1,
+      "trick": "1952 Helsinki wrestling bronze—independent India ke pehle individual medalist K. D. Jadhav."
+    },
+    {
+      "id": "static_sports_trophies_100_q070",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who was the first Indian woman to win an Olympic medal (Sydney 2000)?",
+      "questionHi": "ओलंपिक पदक जीतने वाली पहली भारतीय महिला (सिडनी 2000) कौन थीं?",
+      "optionsEn": [
+        "P. V. Sindhu",
+        "Saina Nehwal",
+        "Karnam Malleswari",
+        "Mary Kom"
+      ],
+      "optionsHi": [
+        "P. V. Sindhu",
+        "Saina Nehwal",
+        "Karnam Malleswari",
+        "Mary Kom"
+      ],
+      "correctIndex": 2,
+      "trick": "Weightlifting bronze (Sydney 2000)—Karnam Malleswari ne itihaas racha."
+    },
+    {
+      "id": "static_sports_trophies_100_q071",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who was the first Indian to win an individual Olympic GOLD medal (Beijing 2008)?",
+      "questionHi": "व्यक्तिगत ओलंपिक स्वर्ण पदक जीतने वाले पहले भारतीय (बीजिंग 2008) कौन थे?",
+      "optionsEn": [
+        "Neeraj Chopra",
+        "Sushil Kumar",
+        "Abhinav Bindra",
+        "Rajyavardhan Singh Rathore"
+      ],
+      "optionsHi": [
+        "Neeraj Chopra",
+        "Sushil Kumar",
+        "Abhinav Bindra",
+        "Rajyavardhan Singh Rathore"
+      ],
+      "correctIndex": 2,
+      "trick": "10m Air Rifle shooting me Abhinav Bindra (2008) = India ka pehla individual GOLD."
+    },
+    {
+      "id": "static_sports_trophies_100_q072",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who became the first Indian to win an Olympic gold medal in Track & Field athletics?",
+      "questionHi": "ट्रैक एंड फील्ड एथलेटिक्स में ओलंपिक स्वर्ण पदक जीतने वाले पहले भारतीय कौन बने?",
+      "optionsEn": [
+        "Milkha Singh",
+        "P. T. Usha",
+        "Neeraj Chopra",
+        "Anju Bobby George"
+      ],
+      "optionsHi": [
+        "Milkha Singh",
+        "P. T. Usha",
+        "Neeraj Chopra",
+        "Anju Bobby George"
+      ],
+      "correctIndex": 2,
+      "trick": "Tokyo 2020 Javelin Throw (87.58 m)—Golden Boy Neeraj Chopra!"
+    },
+    {
+      "id": "static_sports_trophies_100_q073",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who is the only Indian woman to win two Olympic medals?",
+      "questionHi": "दो ओलंपिक पदक जीतने वाली एकमात्र भारतीय महिला कौन हैं?",
+      "optionsEn": [
+        "Mary Kom",
+        "Mirabai Chanu",
+        "P. V. Sindhu",
+        "Saina Nehwal"
+      ],
+      "optionsHi": [
+        "Mary Kom",
+        "Mirabai Chanu",
+        "P. V. Sindhu",
+        "Saina Nehwal"
+      ],
+      "correctIndex": 2,
+      "trick": "Badminton queen P. V. Sindhu: Rio 2016 (Silver) + Tokyo 2020 (Bronze)."
+    },
+    {
+      "id": "static_sports_trophies_100_q074",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who became the first Indian athlete to win two medals in a single Olympic Games (Paris 2024)?",
+      "questionHi": "एक ही ओलंपिक खेलों (पेरिस 2024) में दो पदक जीतने वाली पहली भारतीय एथलीट कौन बनीं?",
+      "optionsEn": [
+        "Manu Bhaker",
+        "Neeraj Chopra",
+        "P. V. Sindhu",
+        "Vinesh Phogat"
+      ],
+      "optionsHi": [
+        "Manu Bhaker",
+        "Neeraj Chopra",
+        "P. V. Sindhu",
+        "Vinesh Phogat"
+      ],
+      "correctIndex": 0,
+      "trick": "Paris 2024 shooting me Manu Bhaker ne 2 Bronze jeet kar history banayi."
+    },
+    {
+      "id": "static_sports_trophies_100_q075",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many Olympic gold medals has the Indian men's field hockey team won in total?",
+      "questionHi": "भारतीय पुरुष फील्ड हॉकी टीम ने कुल कितने ओलंपिक स्वर्ण पदक जीते हैं?",
+      "optionsEn": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "optionsHi": [
+        "7",
+        "9",
+        "8",
+        "6"
+      ],
+      "correctIndex": 2,
+      "trick": "1928 se 1980 tak Indian Hockey ne 8 GOLD jeete (plus 1 silver, 3 bronze)."
+    },
+    {
+      "id": "static_sports_trophies_100_q076",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Where was the first Asian Games held in 1951?",
+      "questionHi": "1951 में पहले एशियाई खेल कहाँ आयोजित किए गए थे?",
+      "optionsEn": [
+        "New Delhi, India",
+        "Bangkok, Thailand",
+        "Jakarta, Indonesia",
+        "Tokyo, Japan"
+      ],
+      "optionsHi": [
+        "New Delhi, India",
+        "Bangkok, Thailand",
+        "Jakarta, Indonesia",
+        "Tokyo, Japan"
+      ],
+      "correctIndex": 0,
+      "trick": "India ne 1951 me pehle Asian Games (New Delhi) host kiye the."
+    },
+    {
+      "id": "static_sports_trophies_100_q077",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who was the first Indian woman to win an Asian Games gold medal (1970)?",
+      "questionHi": "एशियाई खेलों में स्वर्ण पदक जीतने वाली पहली भारतीय महिला (1970) कौन थीं?",
+      "optionsEn": [
+        "Kamaljit Sandhu",
+        "Anju Bobby George",
+        "Hima Das",
+        "P. T. Usha"
+      ],
+      "optionsHi": [
+        "Kamaljit Sandhu",
+        "Anju Bobby George",
+        "Hima Das",
+        "P. T. Usha"
+      ],
+      "correctIndex": 0,
+      "trick": "1970 Bangkok 400m race—Kamaljit Sandhu pehli Indian woman gold medalist."
+    },
+    {
+      "id": "static_sports_trophies_100_q078",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "In which year and city were the first Commonwealth Games held?",
+      "questionHi": "पहले राष्ट्रमंडल खेल किस वर्ष और शहर में आयोजित किए गए थे?",
+      "optionsEn": [
+        "1926, Melbourne",
+        "1938, Sydney",
+        "1934, London",
+        "1930, Hamilton (Canada)"
+      ],
+      "optionsHi": [
+        "1926, Melbourne",
+        "1938, Sydney",
+        "1934, London",
+        "1930, Hamilton (Canada)"
+      ],
+      "correctIndex": 3,
+      "trick": "1930 Hamilton (Canada) me British Empire Games ke naam se shuru hua CWG."
+    },
+    {
+      "id": "static_sports_trophies_100_q079",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "In which year did India host the Commonwealth Games?",
+      "questionHi": "भारत ने किस वर्ष राष्ट्रमंडल खेलों की मेजबानी की थी?",
+      "optionsEn": [
+        "2006",
+        "2010",
+        "2012",
+        "2014"
+      ],
+      "optionsHi": [
+        "2006",
+        "2010",
+        "2012",
+        "2014"
+      ],
+      "correctIndex": 1,
+      "trick": "New Delhi ne 2010 me Commonwealth Games host kiye (India won 101 medals)."
+    },
+    {
+      "id": "static_sports_trophies_100_q080",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What is the official motto of the Olympic Games (updated in 2021)?",
+      "questionHi": "ओलंपिक खेलों का आधिकारिक आदर्श वाक्य (2021 में अपडेट) क्या है?",
+      "optionsEn": [
+        "Play True, Play Fair",
+        "Citius, Altius, Fortius",
+        "Faster, Higher, Stronger – Together",
+        "Peace, Unity, Strength"
+      ],
+      "optionsHi": [
+        "Play True, Play Fair",
+        "Citius, Altius, Fortius",
+        "Faster, Higher, Stronger – Together",
+        "Peace, Unity, Strength"
+      ],
+      "correctIndex": 2,
+      "trick": "Purane 'Citius, Altius, Fortius' me 2021 Tokyo se 'Communiter' (Together) joda gaya."
+    },
+    {
+      "id": "static_sports_trophies_100_q081",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which is the highest sporting honour in India?",
+      "questionHi": "भारत का सर्वोच्च खेल सम्मान कौन सा है?",
+      "optionsEn": [
+        "Padma Shri",
+        "Major Dhyan Chand Khel Ratna Award",
+        "Dronacharya Award",
+        "Arjuna Award"
+      ],
+      "optionsHi": [
+        "Padma Shri",
+        "Major Dhyan Chand Khel Ratna Award",
+        "Dronacharya Award",
+        "Arjuna Award"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajiv Gandhi Khel Ratna ka naya naam 2021 se Major Dhyan Chand Khel Ratna."
+    },
+    {
+      "id": "static_sports_trophies_100_q082",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who was the first recipient of the Khel Ratna Award (1991–92)?",
+      "questionHi": "खेल रत्न पुरस्कार (1991-92) के पहले प्राप्तकर्ता कौन थे?",
+      "optionsEn": [
+        "Leander Paes",
+        "Viswanathan Anand",
+        "Geet Sethi",
+        "Sachin Tendulkar"
+      ],
+      "optionsHi": [
+        "Leander Paes",
+        "Viswanathan Anand",
+        "Geet Sethi",
+        "Sachin Tendulkar"
+      ],
+      "correctIndex": 1,
+      "trick": "India ke pehle Chess Grandmaster Viswanathan Anand ko mila pehla Khel Ratna."
+    },
+    {
+      "id": "static_sports_trophies_100_q083",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What is the standard distance of an Olympic Marathon race?",
+      "questionHi": "ओलंपिक मैराथन दौड़ की मानक दूरी कितनी होती है?",
+      "optionsEn": [
+        "42.195 km",
+        "42.0 km",
+        "45.195 km",
+        "40.0 km"
+      ],
+      "optionsHi": [
+        "42.195 km",
+        "42.0 km",
+        "45.195 km",
+        "40.0 km"
+      ],
+      "correctIndex": 0,
+      "trick": "26 miles 385 yards = exact 42.195 km (1908 London Olympics se fix)."
+    },
+    {
+      "id": "static_sports_trophies_100_q084",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What is the length of a standard Olympic swimming pool?",
+      "questionHi": "एक मानक ओलंपिक स्विमिंग पूल की लंबाई कितनी होती है?",
+      "optionsEn": [
+        "75 metres",
+        "50 metres",
+        "100 metres",
+        "25 metres"
+      ],
+      "optionsHi": [
+        "75 metres",
+        "50 metres",
+        "100 metres",
+        "25 metres"
+      ],
+      "correctIndex": 1,
+      "trick": "Short course 25m, par Olympic standard pool = 50 metres (10 lanes)."
+    },
+    {
+      "id": "static_sports_trophies_100_q085",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "How many squares are there on a standard Chessboard?",
+      "questionHi": "एक मानक शतरंज बोर्ड पर कितने वर्ग होते हैं?",
+      "optionsEn": [
+        "64",
+        "48",
+        "100",
+        "32"
+      ],
+      "optionsHi": [
+        "64",
+        "48",
+        "100",
+        "32"
+      ],
+      "correctIndex": 0,
+      "trick": "8x8 grid = 64 squares (32 light, 32 dark)."
+    },
+    {
+      "id": "static_sports_trophies_100_q086",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What is the standard weight of a Men's cricket ball (approx.)?",
+      "questionHi": "पुरुषों की क्रिकेट गेंद का मानक वजन (लगभग) कितना होता है?",
+      "optionsEn": [
+        "190 to 200 grams",
+        "170 to 180 grams",
+        "140 to 150 grams",
+        "155.9 to 163 grams"
+      ],
+      "optionsHi": [
+        "190 to 200 grams",
+        "170 to 180 grams",
+        "140 to 150 grams",
+        "155.9 to 163 grams"
+      ],
+      "correctIndex": 3,
+      "trick": "5.5 se 5.75 ounces = 155.9–163 g (standard red/white ball)."
+    },
+    {
+      "id": "static_sports_trophies_100_q087",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What is the distance between the two sets of stumps (pitch length) in Cricket?",
+      "questionHi": "क्रिकेट में स्टंप्स के दो सेटों के बीच की दूरी (पिच की लंबाई) कितनी होती है?",
+      "optionsEn": [
+        "18 yards",
+        "20 yards",
+        "22 yards (20.12 m)",
+        "24 yards"
+      ],
+      "optionsHi": [
+        "18 yards",
+        "20 yards",
+        "22 yards (20.12 m)",
+        "24 yards"
+      ],
+      "correctIndex": 2,
+      "trick": "Cricket pitch hamesha '22 Gaj' (22 yards = 20.12 m) hoti hai."
+    },
+    {
+      "id": "static_sports_trophies_100_q088",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What is the standard height of the Badminton net at the centre?",
+      "questionHi": "बैडमिंटन नेट की केंद्र में मानक ऊँचाई कितनी होती है?",
+      "optionsEn": [
+        "1.60 metres",
+        "1.524 metres (5 feet)",
+        "1.75 metres",
+        "1.45 metres"
+      ],
+      "optionsHi": [
+        "1.60 metres",
+        "1.524 metres (5 feet)",
+        "1.75 metres",
+        "1.45 metres"
+      ],
+      "correctIndex": 1,
+      "trick": "Badminton net beech me 5 feet (1.524 m), kinaron par 5 ft 1 in."
+    },
+    {
+      "id": "static_sports_trophies_100_q089",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "What is the standard height of a Men's Volleyball net?",
+      "questionHi": "पुरुषों के वॉलीबॉल नेट की मानक ऊँचाई कितनी होती है?",
+      "optionsEn": [
+        "2.43 metres",
+        "2.24 metres",
+        "2.30 metres",
+        "2.55 metres"
+      ],
+      "optionsHi": [
+        "2.43 metres",
+        "2.24 metres",
+        "2.30 metres",
+        "2.55 metres"
+      ],
+      "correctIndex": 0,
+      "trick": "Volleyball net: Men = 2.43 m, Women = 2.24 m."
+    },
+    {
+      "id": "static_sports_trophies_100_q090",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "In which city is the headquarters of the International Olympic Committee (IOC) located?",
+      "questionHi": "अंतर्राष्ट्रीय ओलंपिक समिति (IOC) का मुख्यालय किस शहर में स्थित है?",
+      "optionsEn": [
+        "Geneva, Switzerland",
+        "Lausanne, Switzerland",
+        "Zurich, Switzerland",
+        "Paris, France"
+      ],
+      "optionsHi": [
+        "Geneva, Switzerland",
+        "Lausanne, Switzerland",
+        "Zurich, Switzerland",
+        "Paris, France"
+      ],
+      "correctIndex": 1,
+      "trick": "IOC (aur FIH hockey) dono ka HQ Lausanne, Switzerland me hai."
+    },
+    {
+      "id": "static_sports_trophies_100_q091",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "In which city is the headquarters of FIFA (football's governing body) located?",
+      "questionHi": "फीफा (FIFA) का मुख्यालय किस शहर में स्थित है?",
+      "optionsEn": [
+        "Geneva, Switzerland",
+        "London, UK",
+        "Lausanne, Switzerland",
+        "Zurich, Switzerland"
+      ],
+      "optionsHi": [
+        "Geneva, Switzerland",
+        "London, UK",
+        "Lausanne, Switzerland",
+        "Zurich, Switzerland"
+      ],
+      "correctIndex": 3,
+      "trick": "FIFA = Zurich, Switzerland; IOC = Lausanne, Switzerland."
+    },
+    {
+      "id": "static_sports_trophies_100_q092",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "In which city is the headquarters of the International Cricket Council (ICC) located?",
+      "questionHi": "अंतर्राष्ट्रीय क्रिकेट परिषद (ICC) का मुख्यालय किस शहर में स्थित है?",
+      "optionsEn": [
+        "Mumbai, India",
+        "Melbourne, Australia",
+        "London, UK",
+        "Dubai, UAE"
+      ],
+      "optionsHi": [
+        "Mumbai, India",
+        "Melbourne, Australia",
+        "London, UK",
+        "Dubai, UAE"
+      ],
+      "correctIndex": 3,
+      "trick": "2005 se Lord's (London) se shift hokar ICC ka HQ Dubai, UAE me hai."
+    },
+    {
+      "id": "static_sports_trophies_100_q093",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who is known as the 'Flying Sikh' of India?",
+      "questionHi": "भारत के 'फ्लाइंग सिख' के नाम से किसे जाना जाता है?",
+      "optionsEn": [
+        "P. T. Usha",
+        "Yuvraj Singh",
+        "Milkha Singh",
+        "Sandeep Singh"
+      ],
+      "optionsHi": [
+        "P. T. Usha",
+        "Yuvraj Singh",
+        "Milkha Singh",
+        "Sandeep Singh"
+      ],
+      "correctIndex": 2,
+      "trick": "Pakistan ke Gen. Ayub Khan ne diya tha ye title—Milkha Singh."
+    },
+    {
+      "id": "static_sports_trophies_100_q094",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who is popularly known as the 'Payyoli Express' or 'Golden Girl' of Indian athletics?",
+      "questionHi": "भारतीय एथलेटिक्स की 'पय्योली एक्सप्रेस' या 'गोल्डन गर्ल' के रूप में किसे जाना जाता है?",
+      "optionsEn": [
+        "Hima Das",
+        "P. T. Usha",
+        "Anju Bobby George",
+        "Dutee Chand"
+      ],
+      "optionsHi": [
+        "Hima Das",
+        "P. T. Usha",
+        "Anju Bobby George",
+        "Dutee Chand"
+      ],
+      "correctIndex": 1,
+      "trick": "Kerala ke Payyoli gaon ki legend—P. T. Usha (1984 LA 400m hurdles)."
+    },
+    {
+      "id": "static_sports_trophies_100_q095",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who is popularly known as the 'Dhing Express'?",
+      "questionHi": "'ढिंग एक्सप्रेस' के नाम से किसे जाना जाता है?",
+      "optionsEn": [
+        "Dutee Chand",
+        "P. T. Usha",
+        "Hima Das",
+        "Mirabai Chanu"
+      ],
+      "optionsHi": [
+        "Dutee Chand",
+        "P. T. Usha",
+        "Hima Das",
+        "Mirabai Chanu"
+      ],
+      "correctIndex": 2,
+      "trick": "Assam ke Dhing town ki sprinter—Hima Das (2018 World U20 400m gold)."
+    },
+    {
+      "id": "static_sports_trophies_100_q096",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who is known as the 'Pocket Dynamo' of Indian wrestling?",
+      "questionHi": "भारतीय कुश्ती के 'पॉकेट डायनेमो' के नाम से किसे जाना जाता है?",
+      "optionsEn": [
+        "Yogeshwar Dutt",
+        "K. D. Jadhav",
+        "Sushil Kumar",
+        "Bajrang Punia"
+      ],
+      "optionsHi": [
+        "Yogeshwar Dutt",
+        "K. D. Jadhav",
+        "Sushil Kumar",
+        "Bajrang Punia"
+      ],
+      "correctIndex": 1,
+      "trick": "Chhote kad par bada dhamaka—1952 medalist K. D. Jadhav."
+    },
+    {
+      "id": "static_sports_trophies_100_q097",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who was the first Indian woman to become a Chess Grandmaster?",
+      "questionHi": "शतरंज ग्रैंडमास्टर बनने वाली पहली भारतीय महिला कौन थीं?",
+      "optionsEn": [
+        "Koneru Humpy",
+        "Vaishali Rameshbabu",
+        "Harika Dronavalli",
+        "S. Vijayalakshmi"
+      ],
+      "optionsHi": [
+        "Koneru Humpy",
+        "Vaishali Rameshbabu",
+        "Harika Dronavalli",
+        "S. Vijayalakshmi"
+      ],
+      "correctIndex": 0,
+      "trick": "2002 me Koneru Humpy ne India ki pehli full Grandmaster (GM) title jeeti (women's WGM pehli Vijayalakshmi)."
+    },
+    {
+      "id": "static_sports_trophies_100_q098",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Who won the first-ever FIFA World Cup in 1930?",
+      "questionHi": "1930 में पहला फीफा विश्व कप किसने जीता था?",
+      "optionsEn": [
+        "Argentina",
+        "Uruguay",
+        "Italy",
+        "Brazil"
+      ],
+      "optionsHi": [
+        "Argentina",
+        "Uruguay",
+        "Italy",
+        "Brazil"
+      ],
+      "correctIndex": 1,
+      "trick": "Uruguay ne 1930 me host karke pehla FIFA World Cup jeeta."
+    },
+    {
+      "id": "static_sports_trophies_100_q099",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which country has won the most FIFA Men's World Cup titles (5 times)?",
+      "questionHi": "किस देश ने सबसे अधिक बार फीफा पुरुष विश्व कप (5 बार) जीता है?",
+      "optionsEn": [
+        "Germany",
+        "Argentina",
+        "Brazil",
+        "Italy"
+      ],
+      "optionsHi": [
+        "Germany",
+        "Argentina",
+        "Brazil",
+        "Italy"
+      ],
+      "correctIndex": 2,
+      "trick": "Samba kings Brazil—1958, 1962, 1970, 1994, 2002 (total 5 titles)."
+    },
+    {
+      "id": "static_sports_trophies_100_q100",
+      "ruleId": 0,
+      "topic": "Sports",
+      "questionEn": "Which country has won the most ICC Men's Cricket World Cup (50-over) titles?",
+      "questionHi": "किस देश ने सबसे अधिक आईसीसी पुरुष क्रिकेट विश्व कप (50 ओवर) खिताब जीते हैं?",
+      "optionsEn": [
+        "England",
+        "India",
+        "West Indies",
+        "Australia"
+      ],
+      "optionsHi": [
+        "England",
+        "India",
+        "West Indies",
+        "Australia"
+      ],
+      "correctIndex": 3,
+      "trick": "Australia ne 6 baar ODI World Cup jeeta hai (1987, 1999, 2003, 2007, 2015, 2023)."
+    }
+  ]
+}

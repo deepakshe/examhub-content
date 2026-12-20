@@ -1,0 +1,2115 @@
+{
+  "id": "static_passes_ports_100",
+  "section": "static_gk",
+  "subject": "Static GK",
+  "title": "Mountain Passes, Ports, Airports & Borders (100 PYQs)",
+  "subtitle": "Passes, Major Ports, International Airports & Boundary Lines",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "static_passes_ports_100_q001",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Zoji La Pass connects Srinagar with which city?",
+      "questionHi": "ज़ोजी ला दर्रा श्रीनगर को किस शहर से जोड़ता है?",
+      "optionsEn": [
+        "Manali",
+        "Shimla",
+        "Leh",
+        "Gangtok"
+      ],
+      "optionsHi": [
+        "Manali",
+        "Shimla",
+        "Leh",
+        "Gangtok"
+      ],
+      "correctIndex": 2,
+      "trick": "Srinagar se 'Jao-ji' Ladakh (Leh)—NH-1 par Zoji La."
+    },
+    {
+      "id": "static_passes_ports_100_q002",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Banihal Pass (Jawahar Tunnel) connects Jammu with which valley?",
+      "questionHi": "बनिहाल दर्रा (जवाहर सुरंग) जम्मू को किस घाटी से जोड़ता है?",
+      "optionsEn": [
+        "Kangra Valley",
+        "Kashmir Valley (Srinagar)",
+        "Spiti Valley",
+        "Kullu Valley"
+      ],
+      "optionsHi": [
+        "Kangra Valley",
+        "Kashmir Valley (Srinagar)",
+        "Spiti Valley",
+        "Kullu Valley"
+      ],
+      "correctIndex": 1,
+      "trick": "Jammu ko Srinagar se jodne wali tunnel Banihal me—'Bani-haal' Kashmir ka gate."
+    },
+    {
+      "id": "static_passes_ports_100_q003",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Khardung La Pass is located in which Union Territory?",
+      "questionHi": "खारदुंग ला दर्रा किस केंद्र शासित प्रदेश में स्थित है?",
+      "optionsEn": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Ladakh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Ladakh",
+        "Uttarakhand"
+      ],
+      "correctIndex": 2,
+      "trick": "Leh ke north me Nubra Valley jane ka rasta—Khardung La (Ladakh)."
+    },
+    {
+      "id": "static_passes_ports_100_q004",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Rohtang Pass is located in which mountain range of Himachal Pradesh?",
+      "questionHi": "रोहतांग दर्रा हिमाचल प्रदेश की किस पर्वत श्रृंखला में स्थित है?",
+      "optionsEn": [
+        "Zanskar Range",
+        "Pir Panjal Range",
+        "Aravalli Range",
+        "Karakoram Range"
+      ],
+      "optionsHi": [
+        "Zanskar Range",
+        "Pir Panjal Range",
+        "Aravalli Range",
+        "Karakoram Range"
+      ],
+      "correctIndex": 1,
+      "trick": "Kullu ko Lahaul-Spiti se jodne wala Rohtang—Pir Panjal range me hai."
+    },
+    {
+      "id": "static_passes_ports_100_q005",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Shipki La Pass connects Himachal Pradesh with which region?",
+      "questionHi": "शिपकी ला दर्रा हिमाचल प्रदेश को किस क्षेत्र से जोड़ता है?",
+      "optionsEn": [
+        "Nepal",
+        "Bhutan",
+        "Tibet",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "Nepal",
+        "Bhutan",
+        "Tibet",
+        "Ladakh"
+      ],
+      "correctIndex": 2,
+      "trick": "'Shipki' se Satluj nadi India me ghusti hai—HP to Tibet border."
+    },
+    {
+      "id": "static_passes_ports_100_q006",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Bara Lacha La Pass connects Manali (HP) with which city?",
+      "questionHi": "बारा लाचा ला दर्रा मनाली (हिमाचल प्रदेश) को किस शहर से जोड़ता है?",
+      "optionsEn": [
+        "Gangtok",
+        "Tawang",
+        "Srinagar",
+        "Leh"
+      ],
+      "optionsHi": [
+        "Gangtok",
+        "Tawang",
+        "Srinagar",
+        "Leh"
+      ],
+      "correctIndex": 3,
+      "trick": "Manali-Leh highway par 'Bara' (bada) pass—Bara Lacha La."
+    },
+    {
+      "id": "static_passes_ports_100_q007",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Nathu La Pass connects Sikkim with which region?",
+      "questionHi": "नाथू ला दर्रा सिक्किम को किस क्षेत्र से जोड़ता है?",
+      "optionsEn": [
+        "Myanmar",
+        "Tibet (China)",
+        "Bhutan",
+        "Nepal"
+      ],
+      "optionsHi": [
+        "Myanmar",
+        "Tibet (China)",
+        "Bhutan",
+        "Nepal"
+      ],
+      "correctIndex": 1,
+      "trick": "Sikkim me India-China trade ka famous pass—Nathu La (Chumbi Valley)."
+    },
+    {
+      "id": "static_passes_ports_100_q008",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Jelep La Pass is located in which Indian state?",
+      "questionHi": "जेलेप ला दर्रा किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Arunachal Pradesh",
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "Arunachal Pradesh",
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Sikkim"
+      ],
+      "correctIndex": 3,
+      "trick": "Sikkim ke do 'La' yaad rakho—Nathu La aur Jelep La (Na-Je)."
+    },
+    {
+      "id": "static_passes_ports_100_q009",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Lipulekh Pass is located at the tri-junction of India, Nepal, and which country?",
+      "questionHi": "लिपुलेख दर्रा भारत, नेपाल और किस देश के त्रिसंगम पर स्थित है?",
+      "optionsEn": [
+        "China (Tibet)",
+        "Bhutan",
+        "Myanmar",
+        "Pakistan"
+      ],
+      "optionsHi": [
+        "China (Tibet)",
+        "Bhutan",
+        "Myanmar",
+        "Pakistan"
+      ],
+      "correctIndex": 0,
+      "trick": "Uttarakhand ke Kailash Mansarovar yatra ka rasta—Lipulekh (India-Nepal-China)."
+    },
+    {
+      "id": "static_passes_ports_100_q010",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Mana Pass and Niti Pass are located in which Indian state?",
+      "questionHi": "माना दर्रा और नीति दर्रा किस भारतीय राज्य में स्थित हैं?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Arunachal Pradesh",
+        "Sikkim"
+      ],
+      "optionsHi": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Arunachal Pradesh",
+        "Sikkim"
+      ],
+      "correctIndex": 1,
+      "trick": "UK ki 'Neeti' 'Mana' lo—Lipulekh, Mana, Niti teeno Uttarakhand."
+    },
+    {
+      "id": "static_passes_ports_100_q011",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Bomdi La Pass is located in which Indian state?",
+      "questionHi": "बोमडिला दर्रा किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Sikkim",
+        "Manipur",
+        "Nagaland",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "Sikkim",
+        "Manipur",
+        "Nagaland",
+        "Arunachal Pradesh"
+      ],
+      "correctIndex": 3,
+      "trick": "Arunachal me Tawang jane ka rasta—Bomdi La (BOM-DI-LA)."
+    },
+    {
+      "id": "static_passes_ports_100_q012",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Diphu Pass lies near the tri-junction of India, China, and which country?",
+      "questionHi": "दीफू दर्रा भारत, चीन और किस देश के त्रिसंगम के पास स्थित है?",
+      "optionsEn": [
+        "Bhutan",
+        "Nepal",
+        "Bangladesh",
+        "Myanmar"
+      ],
+      "optionsHi": [
+        "Bhutan",
+        "Nepal",
+        "Bangladesh",
+        "Myanmar"
+      ],
+      "correctIndex": 3,
+      "trick": "Arunachal ka 'Diphu' eastern tip par—India-China-Myanmar point."
+    },
+    {
+      "id": "static_passes_ports_100_q013",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Thal Ghat (Kasara Ghat) connects Mumbai with which city?",
+      "questionHi": "थाल घाट (कसारा घाट) मुंबई को किस शहर से जोड़ता है?",
+      "optionsEn": [
+        "Pune",
+        "Goa",
+        "Surat",
+        "Nashik"
+      ],
+      "optionsHi": [
+        "Pune",
+        "Goa",
+        "Surat",
+        "Nashik"
+      ],
+      "correctIndex": 3,
+      "trick": "'Thal' lekar Mumbai se Nashik (Shirdi) jao."
+    },
+    {
+      "id": "static_passes_ports_100_q014",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Bhor Ghat connects Mumbai with which city?",
+      "questionHi": "भोर घाट मुंबई को किस शहर से जोड़ता है?",
+      "optionsEn": [
+        "Aurangabad",
+        "Nashik",
+        "Nagpur",
+        "Pune"
+      ],
+      "optionsHi": [
+        "Aurangabad",
+        "Nashik",
+        "Nagpur",
+        "Pune"
+      ],
+      "correctIndex": 3,
+      "trick": "Subah-subah ('Bhor') Mumbai se Pune ki drive—Bhor Ghat (Khandala-Lonavala)."
+    },
+    {
+      "id": "static_passes_ports_100_q015",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Pal Ghat (Palakkad Gap) is located between which two hill ranges?",
+      "questionHi": "पाल घाट (पालक्काड दर्रा) किन दो पहाड़ी श्रृंखलाओं के बीच स्थित है?",
+      "optionsEn": [
+        "Satpura and Vindhya",
+        "Nilgiri and Anaimalai Hills",
+        "Garo and Khasi",
+        "Aravalli and Vindhya"
+      ],
+      "optionsHi": [
+        "Satpura and Vindhya",
+        "Nilgiri and Anaimalai Hills",
+        "Garo and Khasi",
+        "Aravalli and Vindhya"
+      ],
+      "correctIndex": 1,
+      "trick": "Tamil Nadu-Kerala ko jodne wala gap—Nilgiri aur Anaimalai ke beech."
+    },
+    {
+      "id": "static_passes_ports_100_q016",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Senkotta Gap connects Tamil Nadu with which state?",
+      "questionHi": "सेनकोट्टा दर्रा तमिलनाडु को किस राज्य से जोड़ता है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Kerala",
+        "Telangana"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Kerala",
+        "Telangana"
+      ],
+      "correctIndex": 2,
+      "trick": "Thiruvananthapuram ko Madurai se jodne wala Senkotta—TN & Kerala."
+    },
+    {
+      "id": "static_passes_ports_100_q017",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Chang La Pass is located in which Union Territory?",
+      "questionHi": "चांग ला दर्रा किस केंद्र शासित प्रदेश में स्थित है?",
+      "optionsEn": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Sikkim",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Sikkim",
+        "Ladakh"
+      ],
+      "correctIndex": 3,
+      "trick": "Pangong Lake jaane ke raste me padta hai 'Chang La'—Ladakh."
+    },
+    {
+      "id": "static_passes_ports_100_q018",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Kunchikal Falls, the highest waterfall in India, is located in which state?",
+      "questionHi": "भारत का सबसे ऊँचा जलप्रपात कुंचिकल जलप्रपात किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Odisha",
+        "Meghalaya",
+        "Karnataka",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Odisha",
+        "Meghalaya",
+        "Karnataka",
+        "Kerala"
+      ],
+      "correctIndex": 2,
+      "trick": "Varahi nadi par 455 m ooncha Kunchikal—Shimoga, Karnataka."
+    },
+    {
+      "id": "static_passes_ports_100_q019",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Jog Falls (Gersoppa Falls) is located on which river?",
+      "questionHi": "जोग जलप्रपात (गरसोप्पा जलप्रपात) किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Narmada",
+        "Kaveri",
+        "Sharavathi",
+        "Krishna"
+      ],
+      "optionsHi": [
+        "Narmada",
+        "Kaveri",
+        "Sharavathi",
+        "Krishna"
+      ],
+      "correctIndex": 2,
+      "trick": "Jog (Karnataka) Sharavathi nadi par—'Sharab' nahi, 'Jog' lagao."
+    },
+    {
+      "id": "static_passes_ports_100_q020",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Nohkalikai Falls, the tallest plunge waterfall in India, is located in which state?",
+      "questionHi": "भारत का सबसे ऊँचा प्लंज जलप्रपात नोहकलिकाई जलप्रपात किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Meghalaya",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "Assam",
+        "Arunachal Pradesh",
+        "Meghalaya",
+        "Mizoram"
+      ],
+      "correctIndex": 2,
+      "trick": "Cherrapunji (Sohra), Meghalaya ka famous 340 m seedha girne wala waterfall."
+    },
+    {
+      "id": "static_passes_ports_100_q021",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Dhuandhar Falls is located near Jabalpur on which river?",
+      "questionHi": "धुआँधार जलप्रपात जबलपुर के पास किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Tapi",
+        "Mahanadi",
+        "Son",
+        "Narmada"
+      ],
+      "optionsHi": [
+        "Tapi",
+        "Mahanadi",
+        "Son",
+        "Narmada"
+      ],
+      "correctIndex": 3,
+      "trick": "Bhedaghat marble rocks par Narmada 'Dhuan' udaati hai—MP."
+    },
+    {
+      "id": "static_passes_ports_100_q022",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Dudhsagar Falls lies on the Mandovi river on the border of which two states?",
+      "questionHi": "दूधसागर जलप्रपात मांडवी नदी पर किन दो राज्यों की सीमा पर स्थित है?",
+      "optionsEn": [
+        "Karnataka and Kerala",
+        "Maharashtra and Goa",
+        "Goa and Karnataka",
+        "Goa and Gujarat"
+      ],
+      "optionsHi": [
+        "Karnataka and Kerala",
+        "Maharashtra and Goa",
+        "Goa and Karnataka",
+        "Goa and Gujarat"
+      ],
+      "correctIndex": 2,
+      "trick": "'Chennai Express' wala safed doodh-jaisa jharna—Goa & Karnataka border."
+    },
+    {
+      "id": "static_passes_ports_100_q023",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Shivasamudram Falls is situated on which river in Karnataka?",
+      "questionHi": "शिवसमुद्रम जलप्रपात कर्नाटक में किस नदी पर स्थित है?",
+      "optionsEn": [
+        "Tungabhadra",
+        "Kaveri",
+        "Krishna",
+        "Sharavathi"
+      ],
+      "optionsHi": [
+        "Tungabhadra",
+        "Kaveri",
+        "Krishna",
+        "Sharavathi"
+      ],
+      "correctIndex": 1,
+      "trick": "Kaveri par bana Shivasamudram—India ka pehla major hydro power project (1902)."
+    },
+    {
+      "id": "static_passes_ports_100_q024",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Hundru Falls is located on the Subarnarekha river in which state?",
+      "questionHi": "हुंडरू जलप्रपात किस राज्य में सुवर्णरेखा नदी पर स्थित है?",
+      "optionsEn": [
+        "Chhattisgarh",
+        "Odisha",
+        "Bihar",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "Chhattisgarh",
+        "Odisha",
+        "Bihar",
+        "Jharkhand"
+      ],
+      "correctIndex": 3,
+      "trick": "Ranchi (Jharkhand) ke paas Subarnarekha par Hundru waterfall."
+    },
+    {
+      "id": "static_passes_ports_100_q025",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Chitrakote Falls, often called the 'Niagara of India', is located in which state?",
+      "questionHi": "चित्रकोट जलप्रपात, जिसे अक्सर 'भारत का नियाग्रा' कहा जाता है, किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Odisha",
+        "Chhattisgarh",
+        "Jharkhand"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Odisha",
+        "Chhattisgarh",
+        "Jharkhand"
+      ],
+      "correctIndex": 2,
+      "trick": "Indravati nadi par ghode ki naal jaisa Chitrakote—Bastar, Chhattisgarh."
+    },
+    {
+      "id": "static_passes_ports_100_q026",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Athirappilly Falls is a famous waterfall located in which state?",
+      "questionHi": "अथिरापल्ली जलप्रपात किस राज्य में स्थित एक प्रसिद्ध जलप्रपात है?",
+      "optionsEn": [
+        "Karnataka",
+        "Goa",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Karnataka",
+        "Goa",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "correctIndex": 3,
+      "trick": "'Bahubali' movie wala iconic waterfall—Chalakudy river, Kerala."
+    },
+    {
+      "id": "static_passes_ports_100_q027",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Barehipani Falls is located inside which National Park in Odisha?",
+      "questionHi": "बरेहीपानी जलप्रपात ओडिशा के किस राष्ट्रीय उद्यान के भीतर स्थित है?",
+      "optionsEn": [
+        "Satkosia Tiger Reserve",
+        "Similipal National Park",
+        "Chilika Sanctuary",
+        "Bhitarkanika National Park"
+      ],
+      "optionsHi": [
+        "Satkosia Tiger Reserve",
+        "Similipal National Park",
+        "Chilika Sanctuary",
+        "Bhitarkanika National Park"
+      ],
+      "correctIndex": 1,
+      "trick": "Similipal (Odisha) ka 2nd highest waterfall in India—Barehipani."
+    },
+    {
+      "id": "static_passes_ports_100_q028",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which is the largest natural port (and busiest) in India by cargo/container history?",
+      "questionHi": "भारत का सबसे बड़ा प्राकृतिक बंदरगाह कौन सा है?",
+      "optionsEn": [
+        "Kandla Port",
+        "Paradip Port",
+        "Chennai Port",
+        "Mumbai Port"
+      ],
+      "optionsHi": [
+        "Kandla Port",
+        "Paradip Port",
+        "Chennai Port",
+        "Mumbai Port"
+      ],
+      "correctIndex": 3,
+      "trick": "Mumbai West Coast ka natural raja hai—India ka sabse bada natural port."
+    },
+    {
+      "id": "static_passes_ports_100_q029",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which major port is known as the 'Deendayal Port' (tidal port)?",
+      "questionHi": "किस प्रमुख बंदरगाह को 'दीनदयाल बंदरगाह' (ज्वारीय बंदरगाह) के नाम से जाना जाता है?",
+      "optionsEn": [
+        "Mundra Port",
+        "Kandla Port",
+        "Kochi Port",
+        "Mumbai Port"
+      ],
+      "optionsHi": [
+        "Mundra Port",
+        "Kandla Port",
+        "Kochi Port",
+        "Mumbai Port"
+      ],
+      "correctIndex": 1,
+      "trick": "Gujarat ka tidal port Kandla—naye naam se Deendayal Port."
+    },
+    {
+      "id": "static_passes_ports_100_q030",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which port is known as the 'Queen of the Arabian Sea'?",
+      "questionHi": "किस बंदरगाह को 'अरब सागर की रानी' के रूप में जाना जाता है?",
+      "optionsEn": [
+        "Mormugao Port",
+        "Mumbai Port",
+        "Kochi Port",
+        "Mangalore Port"
+      ],
+      "optionsHi": [
+        "Mormugao Port",
+        "Mumbai Port",
+        "Kochi Port",
+        "Mangalore Port"
+      ],
+      "correctIndex": 2,
+      "trick": "Kerala ka natural harbour Kochi—Arab Sagar ki rani."
+    },
+    {
+      "id": "static_passes_ports_100_q031",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which is the oldest artificial port on the east coast of India?",
+      "questionHi": "भारत के पूर्वी तट पर सबसे पुराना कृत्रिम बंदरगाह कौन सा है?",
+      "optionsEn": [
+        "Chennai Port",
+        "Visakhapatnam Port",
+        "Haldia Port",
+        "Paradip Port"
+      ],
+      "optionsHi": [
+        "Chennai Port",
+        "Visakhapatnam Port",
+        "Haldia Port",
+        "Paradip Port"
+      ],
+      "correctIndex": 0,
+      "trick": "Chennai ka port East Coast ka sabse purana 'artificial' (man-made) port hai."
+    },
+    {
+      "id": "static_passes_ports_100_q032",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which is the deepest landlocked and protected port in India?",
+      "questionHi": "भारत का सबसे गहरा स्थलरुद्ध (लैंडलॉक) और सुरक्षित बंदरगाह कौन सा है?",
+      "optionsEn": [
+        "Chennai Port",
+        "Paradip Port",
+        "Mumbai Port",
+        "Visakhapatnam Port"
+      ],
+      "optionsHi": [
+        "Chennai Port",
+        "Paradip Port",
+        "Mumbai Port",
+        "Visakhapatnam Port"
+      ],
+      "correctIndex": 3,
+      "trick": "Dolphin's Nose hill se sheltered Vizag—India ka deepest landlocked port."
+    },
+    {
+      "id": "static_passes_ports_100_q033",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which port is located on the Hooghly river and is India's only major riverine port?",
+      "questionHi": "कौन सा बंदरगाह हुगली नदी पर स्थित है और भारत का एकमात्र प्रमुख नदी बंदरगाह है?",
+      "optionsEn": [
+        "Syama Prasad Mookerjee Port (Kolkata)",
+        "Ennore Port",
+        "Paradip Port",
+        "Kandla Port"
+      ],
+      "optionsHi": [
+        "Syama Prasad Mookerjee Port (Kolkata)",
+        "Ennore Port",
+        "Paradip Port",
+        "Kandla Port"
+      ],
+      "correctIndex": 0,
+      "trick": "Kolkata-Haldia port samundar nahi, Hooghly nadi par bana riverine port hai."
+    },
+    {
+      "id": "static_passes_ports_100_q034",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Mormugao Port, famous for iron ore exports, is located in which state?",
+      "questionHi": "लौह अयस्क निर्यात के लिए प्रसिद्ध मोर्मुगाओ बंदरगाह किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Gujarat",
+        "Karnataka",
+        "Goa",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "Gujarat",
+        "Karnataka",
+        "Goa",
+        "Maharashtra"
+      ],
+      "correctIndex": 2,
+      "trick": "Zuari nadi ke muhane par Goa ka Mormugao port."
+    },
+    {
+      "id": "static_passes_ports_100_q035",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "New Mangalore Port is known as the 'Gateway of' which state?",
+      "questionHi": "न्यू मंगलौर बंदरगाह को किस राज्य का 'प्रवेश द्वार' कहा जाता है?",
+      "optionsEn": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Goa"
+      ],
+      "optionsHi": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Goa"
+      ],
+      "correctIndex": 1,
+      "trick": "Kudremukh iron ore export karne wala New Mangalore—Gateway of Karnataka."
+    },
+    {
+      "id": "static_passes_ports_100_q036",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Paradip Port is located on the coast of which Indian state?",
+      "questionHi": "पारादीप बंदरगाह भारत के किस राज्य के तट पर स्थित है?",
+      "optionsEn": [
+        "Odisha",
+        "Andhra Pradesh",
+        "West Bengal",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "Odisha",
+        "Andhra Pradesh",
+        "West Bengal",
+        "Tamil Nadu"
+      ],
+      "correctIndex": 0,
+      "trick": "Mahanadi delta par Odisha ka major port—Paradip."
+    },
+    {
+      "id": "static_passes_ports_100_q037",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "V. O. Chidambaranar Port is the official name of which port in Tamil Nadu?",
+      "questionHi": "वी. ओ. चिदंबरनार बंदरगाह तमिलनाडु के किस बंदरगाह का आधिकारिक नाम है?",
+      "optionsEn": [
+        "Chennai Port",
+        "Ennore Port",
+        "Tuticorin Port",
+        "Karaikal Port"
+      ],
+      "optionsHi": [
+        "Chennai Port",
+        "Ennore Port",
+        "Tuticorin Port",
+        "Karaikal Port"
+      ],
+      "correctIndex": 2,
+      "trick": "Tuticorin (Thoothukudi) ka naya naam—V. O. Chidambaranar Port."
+    },
+    {
+      "id": "static_passes_ports_100_q038",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Kamarajar Port (Ennore), the first corporatized major port in India, is in which state?",
+      "questionHi": "कामराजार बंदरगाह (एन्नोर), भारत का पहला निगमित प्रमुख बंदरगाह, किस राज्य में है?",
+      "optionsEn": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "correctIndex": 1,
+      "trick": "Chennai ke upar Ennore (Kamarajar)—company mode wala pehla major port."
+    },
+    {
+      "id": "static_passes_ports_100_q039",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Jawaharlal Nehru Port (Nhava Sheva), India's largest container port, is in which state?",
+      "questionHi": "जवाहरलाल नेहरू बंदरगाह (न्हावा शेवा), भारत का सबसे बड़ा कंटेनर बंदरगाह, किस राज्य में है?",
+      "optionsEn": [
+        "Karnataka",
+        "Gujarat",
+        "Tamil Nadu",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "Karnataka",
+        "Gujarat",
+        "Tamil Nadu",
+        "Maharashtra"
+      ],
+      "correctIndex": 3,
+      "trick": "Mumbai ke samne Navi Mumbai me JNPT (Nhava Sheva)—containers ka king."
+    },
+    {
+      "id": "static_passes_ports_100_q040",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which is India's largest saline (brackish) water lagoon lake?",
+      "questionHi": "भारत की सबसे बड़ी खारे पानी की लैगून झील कौन सी है?",
+      "optionsEn": [
+        "Sambhar Lake",
+        "Vembanad Lake",
+        "Pulicat Lake",
+        "Chilika Lake"
+      ],
+      "optionsHi": [
+        "Sambhar Lake",
+        "Vembanad Lake",
+        "Pulicat Lake",
+        "Chilika Lake"
+      ],
+      "correctIndex": 3,
+      "trick": "Odisha ki Chilika Lake—Asia ki sabse badi brackish lagoon."
+    },
+    {
+      "id": "static_passes_ports_100_q041",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which is India's largest inland salt water lake?",
+      "questionHi": "भारत की सबसे बड़ी अंतर्देशीय (इनलैंड) खारे पानी की झील कौन सी है?",
+      "optionsEn": [
+        "Chilika Lake",
+        "Wular Lake",
+        "Pulicat Lake",
+        "Sambhar Lake"
+      ],
+      "optionsHi": [
+        "Chilika Lake",
+        "Wular Lake",
+        "Pulicat Lake",
+        "Sambhar Lake"
+      ],
+      "correctIndex": 3,
+      "trick": "Coastal nahi, zameen ke andar (inland) salt lake—Sambhar, Rajasthan."
+    },
+    {
+      "id": "static_passes_ports_100_q042",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which is the largest freshwater lake in India?",
+      "questionHi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?",
+      "optionsEn": [
+        "Wular Lake",
+        "Kolleru Lake",
+        "Loktak Lake",
+        "Dal Lake"
+      ],
+      "optionsHi": [
+        "Wular Lake",
+        "Kolleru Lake",
+        "Loktak Lake",
+        "Dal Lake"
+      ],
+      "correctIndex": 0,
+      "trick": "J&K ki tectonic lake Wular—India ka No. 1 freshwater lake."
+    },
+    {
+      "id": "static_passes_ports_100_q043",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Which is the longest lake in India?",
+      "questionHi": "भारत की सबसे लंबी झील कौन सी है?",
+      "optionsEn": [
+        "Kolleru Lake",
+        "Wular Lake",
+        "Vembanad Lake",
+        "Chilika Lake"
+      ],
+      "optionsHi": [
+        "Kolleru Lake",
+        "Wular Lake",
+        "Vembanad Lake",
+        "Chilika Lake"
+      ],
+      "correctIndex": 2,
+      "trick": "Kerala ki ~96 km lambi Vembanad—yahi hoti hai Onam boat race."
+    },
+    {
+      "id": "static_passes_ports_100_q044",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Loktak Lake, famous for floating phumdis, is located in which state?",
+      "questionHi": "तैरते हुए फुमदी के लिए प्रसिद्ध लोकतक झील किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Meghalaya",
+        "Manipur",
+        "Assam",
+        "Mizoram"
+      ],
+      "optionsHi": [
+        "Meghalaya",
+        "Manipur",
+        "Assam",
+        "Mizoram"
+      ],
+      "correctIndex": 1,
+      "trick": "Loktak par tairta hai duniya ka akela floating park—Keibul Lamjao (Manipur)."
+    },
+    {
+      "id": "static_passes_ports_100_q045",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Pulicat Lake lies on the border of which two Indian states?",
+      "questionHi": "पुलिकट झील किन दो भारतीय राज्यों की सीमा पर स्थित है?",
+      "optionsEn": [
+        "Andhra Pradesh and Tamil Nadu",
+        "Karnataka and Andhra Pradesh",
+        "Odisha and Andhra Pradesh",
+        "Tamil Nadu and Kerala"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh and Tamil Nadu",
+        "Karnataka and Andhra Pradesh",
+        "Odisha and Andhra Pradesh",
+        "Tamil Nadu and Kerala"
+      ],
+      "correctIndex": 0,
+      "trick": "Sriharikota rocket island isi Pulicat lagoon ke paas hai—AP & TN border."
+    },
+    {
+      "id": "static_passes_ports_100_q046",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Lonar Lake, formed by a meteorite impact, is located in which state?",
+      "questionHi": "उल्कापिंड के टकराने से बनी लोनार झील किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Gujarat"
+      ],
+      "correctIndex": 1,
+      "trick": "Buldhana (Maharashtra) me meteor girne se bani gulabi-si Lonar crater lake."
+    },
+    {
+      "id": "static_passes_ports_100_q047",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Cholamu Lake (Tso Lhamo), one of the highest lakes in India, is located in which state?",
+      "questionHi": "चोलामू झील (त्सो ल्हामो), भारत की सबसे ऊँची झीलों में से एक, किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Sikkim",
+        "Ladakh",
+        "Uttarakhand",
+        "Arunachal Pradesh"
+      ],
+      "optionsHi": [
+        "Sikkim",
+        "Ladakh",
+        "Uttarakhand",
+        "Arunachal Pradesh"
+      ],
+      "correctIndex": 0,
+      "trick": "Teesta nadi ka janm sthal—Sikkim ki Cholamu lake (~5,330 m)."
+    },
+    {
+      "id": "static_passes_ports_100_q048",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Roopkund Lake, famously known as the 'Skeleton Lake', is in which state?",
+      "questionHi": "'कंकाल झील' के नाम से प्रसिद्ध रूपकुंड झील किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Sikkim",
+        "Himachal Pradesh",
+        "Jammu and Kashmir",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "Sikkim",
+        "Himachal Pradesh",
+        "Jammu and Kashmir",
+        "Uttarakhand"
+      ],
+      "correctIndex": 3,
+      "trick": "Chamoli (UK) ke barf me chhupe purane kankal—Mystery lake Roopkund."
+    },
+    {
+      "id": "static_passes_ports_100_q049",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Pangong Tso is a famous high-altitude endorheic lake located in which UT?",
+      "questionHi": "पैंगोंग त्सो किस केंद्र शासित प्रदेश में स्थित एक प्रसिद्ध ऊँचाई वाली झील है?",
+      "optionsEn": [
+        "Himachal Pradesh",
+        "Sikkim",
+        "Ladakh",
+        "Jammu and Kashmir"
+      ],
+      "optionsHi": [
+        "Himachal Pradesh",
+        "Sikkim",
+        "Ladakh",
+        "Jammu and Kashmir"
+      ],
+      "correctIndex": 2,
+      "trick": "'3 Idiots' climax wali neeli jheel—Ladakh (India-China border)."
+    },
+    {
+      "id": "static_passes_ports_100_q050",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Kolleru Lake is located between the deltas of which two rivers?",
+      "questionHi": "कोलेरू झील किन दो नदियों के डेल्टा के बीच स्थित है?",
+      "optionsEn": [
+        "Krishna and Kaveri",
+        "Godavari and Krishna",
+        "Ganga and Brahmaputra",
+        "Mahanadi and Godavari"
+      ],
+      "optionsHi": [
+        "Krishna and Kaveri",
+        "Godavari and Krishna",
+        "Ganga and Brahmaputra",
+        "Mahanadi and Godavari"
+      ],
+      "correctIndex": 1,
+      "trick": "Andhra Pradesh ki freshwater lake Kolleru—Godavari aur Krishna ke beech."
+    },
+    {
+      "id": "static_passes_ports_100_q051",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Sasthamkotta Lake, the largest freshwater lake in Kerala, is located in which district?",
+      "questionHi": "केरल की सबसे बड़ी मीठे पानी की झील सास्थमकोट्टा झील किस जिले में स्थित है?",
+      "optionsEn": [
+        "Alappuzha",
+        "Ernakulam",
+        "Thrissur",
+        "Kollam"
+      ],
+      "optionsHi": [
+        "Alappuzha",
+        "Ernakulam",
+        "Thrissur",
+        "Kollam"
+      ],
+      "correctIndex": 3,
+      "trick": "Kollam (Kerala) me hai freshwater Sasthamkotta; Vembanad brackish hai."
+    },
+    {
+      "id": "static_passes_ports_100_q052",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Hussain Sagar, a heart-shaped artificial lake, is located in which city?",
+      "questionHi": "दिल के आकार की कृत्रिम झील हुसैन सागर किस शहर में स्थित है?",
+      "optionsEn": [
+        "Udaipur",
+        "Hyderabad",
+        "Bengaluru",
+        "Jaipur"
+      ],
+      "optionsHi": [
+        "Udaipur",
+        "Hyderabad",
+        "Bengaluru",
+        "Jaipur"
+      ],
+      "correctIndex": 1,
+      "trick": "Hyderabad-Secunderabad ko jodti hai Hussain Sagar—beech me Buddha statue."
+    },
+    {
+      "id": "static_passes_ports_100_q053",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Jim Corbett National Park, India's first National Park (1936), is in which state?",
+      "questionHi": "भारत का पहला राष्ट्रीय उद्यान (1936) जिम कॉर्बेट राष्ट्रीय उद्यान किस राज्य में है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Assam",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Assam",
+        "Uttarakhand"
+      ],
+      "correctIndex": 3,
+      "trick": "Hailey NP se bana Jim Corbett—Ramganga nadi aur Uttarakhand."
+    },
+    {
+      "id": "static_passes_ports_100_q054",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Kaziranga National Park is famous for which endangered species?",
+      "questionHi": "काजीरंगा राष्ट्रीय उद्यान किस लुप्तप्राय प्रजाति के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Snow Leopard",
+        "Asiatic Lion",
+        "Hangul",
+        "One-horned Rhinoceros"
+      ],
+      "optionsHi": [
+        "Snow Leopard",
+        "Asiatic Lion",
+        "Hangul",
+        "One-horned Rhinoceros"
+      ],
+      "correctIndex": 3,
+      "trick": "Assam ka Kaziranga = Ek seeng wala Genda (UNESCO site)."
+    },
+    {
+      "id": "static_passes_ports_100_q055",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Gir National Park in Gujarat is the only natural habitat of which animal?",
+      "questionHi": "गुजरात का गिर राष्ट्रीय उद्यान किस जानवर का एकमात्र प्राकृतिक आवास है?",
+      "optionsEn": [
+        "Asiatic Lion",
+        "Bengal Tiger",
+        "One-horned Rhinoceros",
+        "Indian Elephant"
+      ],
+      "optionsHi": [
+        "Asiatic Lion",
+        "Bengal Tiger",
+        "One-horned Rhinoceros",
+        "Indian Elephant"
+      ],
+      "correctIndex": 0,
+      "trick": "Babar sher (Asiatic Lion) sirf Gir, Gujarat me bache hain."
+    },
+    {
+      "id": "static_passes_ports_100_q056",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Hemis National Park, the largest National Park in India by area, is in which UT?",
+      "questionHi": "क्षेत्रफल के अनुसार भारत का सबसे बड़ा राष्ट्रीय उद्यान हेमिस राष्ट्रीय उद्यान किस UT में है?",
+      "optionsEn": [
+        "Jammu and Kashmir",
+        "Uttarakhand",
+        "Madhya Pradesh",
+        "Ladakh"
+      ],
+      "optionsHi": [
+        "Jammu and Kashmir",
+        "Uttarakhand",
+        "Madhya Pradesh",
+        "Ladakh"
+      ],
+      "correctIndex": 3,
+      "trick": "Area me No. 1 National Park—Hemis (Ladakh, ~4,400 sq km)."
+    },
+    {
+      "id": "static_passes_ports_100_q057",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "South Button Island National Park, India's smallest National Park, is in which UT?",
+      "questionHi": "भारत का सबसे छोटा राष्ट्रीय उद्यान साउथ बटन आइलैंड राष्ट्रीय उद्यान किस UT में है?",
+      "optionsEn": [
+        "Andaman and Nicobar Islands",
+        "Goa",
+        "Lakshadweep",
+        "Puducherry"
+      ],
+      "optionsHi": [
+        "Andaman and Nicobar Islands",
+        "Goa",
+        "Lakshadweep",
+        "Puducherry"
+      ],
+      "correctIndex": 0,
+      "trick": "Sirf 0.03 sq km ka chhota dweep—South Button (Andaman-Nicobar)."
+    },
+    {
+      "id": "static_passes_ports_100_q058",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Kanha National Park is located in which Indian state?",
+      "questionHi": "कान्हा राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Maharashtra",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Chhattisgarh",
+        "Maharashtra",
+        "Rajasthan"
+      ],
+      "correctIndex": 0,
+      "trick": "Hardground Barasingha aur 'Jungle Book' ki inspiration—Kanha, MP."
+    },
+    {
+      "id": "static_passes_ports_100_q059",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Ranthambore National Park is located in which Indian state?",
+      "questionHi": "रणथंभौर राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Haryana",
+        "Madhya Pradesh",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "Haryana",
+        "Madhya Pradesh",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "correctIndex": 3,
+      "trick": "Sawai Madhopur, Rajasthan ka famous tiger reserve—Ranthambore."
+    },
+    {
+      "id": "static_passes_ports_100_q060",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Sundarbans National Park is famous for Royal Bengal Tigers and which forest type?",
+      "questionHi": "सुंदरबन राष्ट्रीय उद्यान रॉयल बंगाल टाइगर और किस प्रकार के वन के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Alpine forests",
+        "Thorn forests",
+        "Deciduous forests",
+        "Mangrove forests"
+      ],
+      "optionsHi": [
+        "Alpine forests",
+        "Thorn forests",
+        "Deciduous forests",
+        "Mangrove forests"
+      ],
+      "correctIndex": 3,
+      "trick": "Sundari ped se bana Sundarbans—duniya ka sabse bada mangrove delta (WB)."
+    },
+    {
+      "id": "static_passes_ports_100_q061",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Periyar National Park and Wildlife Sanctuary is located in which state?",
+      "questionHi": "पेरियार राष्ट्रीय उद्यान और वन्यजीव अभयारण्य किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "correctIndex": 0,
+      "trick": "Kerala me Idukki ke paas haathi aur tiger reserve—Periyar."
+    },
+    {
+      "id": "static_passes_ports_100_q062",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Bandipur National Park is located in which Indian state?",
+      "questionHi": "बांदीपुर राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Karnataka",
+        "Kerala",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "Karnataka",
+        "Kerala",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "correctIndex": 0,
+      "trick": "Nilgiri Biosphere ka hissa Bandipur—Karnataka (Project Tiger 1973)."
+    },
+    {
+      "id": "static_passes_ports_100_q063",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Nagarhole (Rajiv Gandhi) National Park is located in which state?",
+      "questionHi": "नागरहोल (राजीव गांधी) राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Karnataka",
+        "Telangana",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "Karnataka",
+        "Telangana",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "correctIndex": 0,
+      "trick": "Bandipur ka padosi Nagarhole—dono Karnataka me hain."
+    },
+    {
+      "id": "static_passes_ports_100_q064",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Manas National Park, a UNESCO World Heritage Site, is located in which state?",
+      "questionHi": "मानस राष्ट्रीय उद्यान (यूनेस्को विश्व धरोहर स्थल) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Assam",
+        "Meghalaya",
+        "Arunachal Pradesh",
+        "West Bengal"
+      ],
+      "optionsHi": [
+        "Assam",
+        "Meghalaya",
+        "Arunachal Pradesh",
+        "West Bengal"
+      ],
+      "correctIndex": 0,
+      "trick": "Bhutan border par Assam ka Manas—golden langur aur pygmy hog ke liye famous."
+    },
+    {
+      "id": "static_passes_ports_100_q065",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Bhitarkanika National Park, famous for saltwater crocodiles, is in which state?",
+      "questionHi": "खारे पानी के मगरमच्छों के लिए प्रसिद्ध भितरकनिका राष्ट्रीय उद्यान किस राज्य में है?",
+      "optionsEn": [
+        "West Bengal",
+        "Odisha",
+        "Gujarat",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "West Bengal",
+        "Odisha",
+        "Gujarat",
+        "Andhra Pradesh"
+      ],
+      "correctIndex": 1,
+      "trick": "Odisha ka Bhitarkanika—mangrove aur saltwater crocs + Olive Ridley turtles."
+    },
+    {
+      "id": "static_passes_ports_100_q066",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Namdapha National Park is located in which Indian state?",
+      "questionHi": "नामदफा राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Arunachal Pradesh",
+        "Manipur",
+        "Assam",
+        "Nagaland"
+      ],
+      "optionsHi": [
+        "Arunachal Pradesh",
+        "Manipur",
+        "Assam",
+        "Nagaland"
+      ],
+      "correctIndex": 0,
+      "trick": "Arunachal ka Namdapha—yahan charon big cats (tiger, leopard, snow leopard, clouded leopard) milte hain."
+    },
+    {
+      "id": "static_passes_ports_100_q067",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Keoladeo Ghana National Park (formerly Bharatpur Bird Sanctuary) is in which state?",
+      "questionHi": "केवलादेव घाना राष्ट्रीय उद्यान (पूर्व में भरतपुर पक्षी अभयारण्य) किस राज्य में है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Gujarat",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Gujarat",
+        "Haryana"
+      ],
+      "correctIndex": 0,
+      "trick": "Siberian crane aur pakshiyon ka swarg—Bharatpur, Rajasthan."
+    },
+    {
+      "id": "static_passes_ports_100_q068",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Dachigam National Park is located in which Union Territory?",
+      "questionHi": "दाचीगाम राष्ट्रीय उद्यान किस केंद्र शासित प्रदेश में स्थित है?",
+      "optionsEn": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Ladakh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Ladakh",
+        "Uttarakhand"
+      ],
+      "correctIndex": 0,
+      "trick": "Srinagar ke paas Hangul (Kashmiri Stag) ka ghar—Dachigam."
+    },
+    {
+      "id": "static_passes_ports_100_q069",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Valley of Flowers National Park is located in which state?",
+      "questionHi": "फूलों की घाटी राष्ट्रीय उद्यान किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Sikkim",
+        "Arunachal Pradesh",
+        "Uttarakhand",
+        "Himachal Pradesh"
+      ],
+      "optionsHi": [
+        "Sikkim",
+        "Arunachal Pradesh",
+        "Uttarakhand",
+        "Himachal Pradesh"
+      ],
+      "correctIndex": 2,
+      "trick": "Chamoli, Uttarakhand ki UNESCO valley—Nanda Devi ke saath."
+    },
+    {
+      "id": "static_passes_ports_100_q070",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Silent Valley National Park is located in which mountain range of Kerala?",
+      "questionHi": "साइलेंट वैली राष्ट्रीय उद्यान केरल की किस पर्वत श्रृंखला में स्थित है?",
+      "optionsEn": [
+        "Nilgiri Hills",
+        "Satpura Range",
+        "Cardamom Hills",
+        "Vindhya Range"
+      ],
+      "optionsHi": [
+        "Nilgiri Hills",
+        "Satpura Range",
+        "Cardamom Hills",
+        "Vindhya Range"
+      ],
+      "correctIndex": 0,
+      "trick": "Palakkad (Kerala) me Lion-tailed macaque ka ghar—Silent Valley."
+    },
+    {
+      "id": "static_passes_ports_100_q071",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Eravikulam National Park is famous for Nilgiri Tahr in which state?",
+      "questionHi": "एराविकुलम राष्ट्रीय उद्यान किस राज्य में नीलगिरी तहर के लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "correctIndex": 0,
+      "trick": "Munnar (Kerala) ke paas Eravikulam—12 saal me khilne wala Neelakurinji phool bhi yahan."
+    },
+    {
+      "id": "static_passes_ports_100_q072",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Dudhwa National Park is the only National Park in which Indian state?",
+      "questionHi": "दुधवा राष्ट्रीय उद्यान किस भारतीय राज्य का एकमात्र राष्ट्रीय उद्यान है?",
+      "optionsEn": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Punjab",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Punjab",
+        "Haryana"
+      ],
+      "correctIndex": 0,
+      "trick": "Lakhimpur Kheri me Dudhwa—UP ka akela National Park."
+    },
+    {
+      "id": "static_passes_ports_100_q073",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Valmiki National Park is the only National Park in which Indian state?",
+      "questionHi": "वाल्मीकि राष्ट्रीय उद्यान किस भारतीय राज्य का एकमात्र राष्ट्रीय उद्यान है?",
+      "optionsEn": [
+        "Jharkhand",
+        "Bihar",
+        "West Bengal",
+        "Uttar Pradesh"
+      ],
+      "optionsHi": [
+        "Jharkhand",
+        "Bihar",
+        "West Bengal",
+        "Uttar Pradesh"
+      ],
+      "correctIndex": 1,
+      "trick": "West Champaran (Nepal border) me Valmiki—Bihar ka akela National Park."
+    },
+    {
+      "id": "static_passes_ports_100_q074",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Betla National Park is located in which Indian state?",
+      "questionHi": "बेतला राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Jharkhand",
+        "Bihar",
+        "Chhattisgarh",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "Jharkhand",
+        "Bihar",
+        "Chhattisgarh",
+        "Odisha"
+      ],
+      "correctIndex": 0,
+      "trick": "Palamu (Jharkhand) me Betla—duniya ki pehli tiger census (1932) yahan hui."
+    },
+    {
+      "id": "static_passes_ports_100_q075",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Indravati National Park is located in which Indian state?",
+      "questionHi": "इंद्रावती राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Chhattisgarh",
+        "Telangana",
+        "Madhya Pradesh",
+        "Odisha"
+      ],
+      "optionsHi": [
+        "Chhattisgarh",
+        "Telangana",
+        "Madhya Pradesh",
+        "Odisha"
+      ],
+      "correctIndex": 0,
+      "trick": "Bijapur, Chhattisgarh me Indravati—wild water buffalo ke liye famous."
+    },
+    {
+      "id": "static_passes_ports_100_q076",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Sultanpur National Park is located in which Indian state?",
+      "questionHi": "सुल्तानपुर राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Haryana",
+        "Punjab"
+      ],
+      "optionsHi": [
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Haryana",
+        "Punjab"
+      ],
+      "correctIndex": 2,
+      "trick": "Gurugram ke paas bird watchers ka adda—Sultanpur, Haryana."
+    },
+    {
+      "id": "static_passes_ports_100_q077",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Kalesar National Park is located in which Indian state?",
+      "questionHi": "कालेसर राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Haryana",
+        "Punjab",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "optionsHi": [
+        "Haryana",
+        "Punjab",
+        "Himachal Pradesh",
+        "Uttarakhand"
+      ],
+      "correctIndex": 0,
+      "trick": "Yamunanagar, Haryana me Kalesar—Shivalik foothills."
+    },
+    {
+      "id": "static_passes_ports_100_q078",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Tadoba-Andhari Tiger Reserve is the oldest and largest National Park in which state?",
+      "questionHi": "ताडोबा-अंधारी टाइगर रिजर्व किस राज्य का सबसे पुराना और सबसे बड़ा राष्ट्रीय उद्यान है?",
+      "optionsEn": [
+        "Madhya Pradesh",
+        "Telangana",
+        "Gujarat",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "Madhya Pradesh",
+        "Telangana",
+        "Gujarat",
+        "Maharashtra"
+      ],
+      "correctIndex": 3,
+      "trick": "Chandrapur, Maharashtra ka 'Jewel of Vidarbha'—Tadoba."
+    },
+    {
+      "id": "static_passes_ports_100_q079",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Pench National Park is spread across Madhya Pradesh and which other state?",
+      "questionHi": "पेंच राष्ट्रीय उद्यान मध्य प्रदेश और किस अन्य राज्य में फैला हुआ है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Rajasthan",
+        "Gujarat",
+        "Chhattisgarh"
+      ],
+      "optionsHi": [
+        "Maharashtra",
+        "Rajasthan",
+        "Gujarat",
+        "Chhattisgarh"
+      ],
+      "correctIndex": 0,
+      "trick": "Mowgli land Pench—MP aur Maharashtra dono me share hota hai."
+    },
+    {
+      "id": "static_passes_ports_100_q080",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Satpura National Park is located in which Indian state?",
+      "questionHi": "सतपुड़ा राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Chhattisgarh",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Gujarat"
+      ],
+      "optionsHi": [
+        "Chhattisgarh",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Gujarat"
+      ],
+      "correctIndex": 2,
+      "trick": "Pachmarhi biosphere ka hissa Satpura—MP."
+    },
+    {
+      "id": "static_passes_ports_100_q081",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Kuno National Park, where cheetahs were reintroduced in 2022, is in which state?",
+      "questionHi": "कूनो राष्ट्रीय उद्यान, जहाँ 2022 में चीतों को फिर से बसाया गया था, किस राज्य में है?",
+      "optionsEn": [
+        "Maharashtra",
+        "Gujarat",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "optionsHi": [
+        "Maharashtra",
+        "Gujarat",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "correctIndex": 2,
+      "trick": "Namibia aur South Africa se aaye Cheetah—Sheopur, MP (Kuno)."
+    },
+    {
+      "id": "static_passes_ports_100_q082",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Desert National Park, famous for the Great Indian Bustard, is in which state?",
+      "questionHi": "ग्रेट इंडियन बस्टर्ड के लिए प्रसिद्ध डेजर्ट राष्ट्रीय उद्यान किस राज्य में है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Gujarat",
+        "Punjab",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "Rajasthan",
+        "Gujarat",
+        "Punjab",
+        "Haryana"
+      ],
+      "correctIndex": 0,
+      "trick": "Jaisalmer-Barmer me Desert NP—Godawan ka aakhiri ghar."
+    },
+    {
+      "id": "static_passes_ports_100_q083",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Sariska Tiger Reserve is located in which district of Rajasthan?",
+      "questionHi": "सरिस्का टाइगर रिजर्व राजस्थान के किस जिले में स्थित है?",
+      "optionsEn": [
+        "Udaipur",
+        "Alwar",
+        "Kota",
+        "Jodhpur"
+      ],
+      "optionsHi": [
+        "Udaipur",
+        "Alwar",
+        "Kota",
+        "Jodhpur"
+      ],
+      "correctIndex": 1,
+      "trick": "Aravalli ke beech Alwar (Rajasthan) me Sariska."
+    },
+    {
+      "id": "static_passes_ports_100_q084",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Blackbuck National Park (Velavadar) is located in which Indian state?",
+      "questionHi": "ब्लैकबक राष्ट्रीय उद्यान (वेलावदार) किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Rajasthan",
+        "Punjab",
+        "Gujarat",
+        "Haryana"
+      ],
+      "optionsHi": [
+        "Rajasthan",
+        "Punjab",
+        "Gujarat",
+        "Haryana"
+      ],
+      "correctIndex": 2,
+      "trick": "Bhavnagar, Gujarat ke ghaas ke maidan me Velavadar Blackbuck NP."
+    },
+    {
+      "id": "static_passes_ports_100_q085",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Marine National Park (Gulf of Kutch), India's first marine park, is in which state?",
+      "questionHi": "भारत का पहला समुद्री राष्ट्रीय उद्यान (कच्छ की खाड़ी) किस राज्य में स्थित है?",
+      "optionsEn": [
+        "Tamil Nadu",
+        "Gujarat",
+        "Kerala",
+        "Maharashtra"
+      ],
+      "optionsHi": [
+        "Tamil Nadu",
+        "Gujarat",
+        "Kerala",
+        "Maharashtra"
+      ],
+      "correctIndex": 1,
+      "trick": "Jamnagar, Gujarat me 1982 me bana India ka pehla Marine NP."
+    },
+    {
+      "id": "static_passes_ports_100_q086",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Gulf of Mannar Marine National Park is located in which Indian state?",
+      "questionHi": "मन्नार की खाड़ी समुद्री राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Gujarat",
+        "Tamil Nadu",
+        "Kerala",
+        "Andhra Pradesh"
+      ],
+      "optionsHi": [
+        "Gujarat",
+        "Tamil Nadu",
+        "Kerala",
+        "Andhra Pradesh"
+      ],
+      "correctIndex": 1,
+      "trick": "Rameswaram-Tuticorin coast par dugong (sea cow) ka ghar—Tamil Nadu."
+    },
+    {
+      "id": "static_passes_ports_100_q087",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Mudumalai National Park is located in which Indian state?",
+      "questionHi": "मुदुमलाई राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "correctIndex": 2,
+      "trick": "'The Elephant Whisperers' Theppakadu camp—Mudumalai, Tamil Nadu."
+    },
+    {
+      "id": "static_passes_ports_100_q088",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Guindy National Park, located inside a major city, is in which state?",
+      "questionHi": "एक प्रमुख शहर के भीतर स्थित गिंडी राष्ट्रीय उद्यान किस राज्य में है?",
+      "optionsEn": [
+        "West Bengal",
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "West Bengal",
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "correctIndex": 3,
+      "trick": "Chennai shehar ke beech bana chhota green zone—Guindy NP."
+    },
+    {
+      "id": "static_passes_ports_100_q089",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Papi Konda National Park is located in which Indian state?",
+      "questionHi": "पापी कोंडा राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?",
+      "optionsEn": [
+        "Andhra Pradesh",
+        "Odisha",
+        "Karnataka",
+        "Telangana"
+      ],
+      "optionsHi": [
+        "Andhra Pradesh",
+        "Odisha",
+        "Karnataka",
+        "Telangana"
+      ],
+      "correctIndex": 0,
+      "trick": "Godavari nadi ke dono taraf East Godavari me Papi Konda—AP."
+    },
+    {
+      "id": "static_passes_ports_100_q090",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Rajiv Gandhi International Airport (Shamshabad) is located in which city?",
+      "questionHi": "राजीव गांधी अंतर्राष्ट्रीय हवाई अड्डा (शमशाबाद) किस शहर में स्थित है?",
+      "optionsEn": [
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad",
+        "Kochi"
+      ],
+      "optionsHi": [
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad",
+        "Kochi"
+      ],
+      "correctIndex": 2,
+      "trick": "Shamshabad, Hyderabad (Telangana) me hai Rajiv Gandhi airport."
+    },
+    {
+      "id": "static_passes_ports_100_q091",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Sardar Vallabhbhai Patel International Airport is located in which city?",
+      "questionHi": "सरदार वल्लभभाई पटेल अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Surat",
+        "Vadodara",
+        "Ahmedabad",
+        "Rajkot"
+      ],
+      "optionsHi": [
+        "Surat",
+        "Vadodara",
+        "Ahmedabad",
+        "Rajkot"
+      ],
+      "correctIndex": 2,
+      "trick": "Gujarat ka Sabarmati/Ahmedabad airport Sardar Patel ke naam par."
+    },
+    {
+      "id": "static_passes_ports_100_q092",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Chhatrapati Shivaji Maharaj International Airport is located in which city?",
+      "questionHi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Nashik",
+        "Mumbai",
+        "Pune",
+        "Nagpur"
+      ],
+      "optionsHi": [
+        "Nashik",
+        "Mumbai",
+        "Pune",
+        "Nagpur"
+      ],
+      "correctIndex": 1,
+      "trick": "Sahar, Mumbai (Maharashtra) ka iconic airport—Shivaji Maharaj ke naam."
+    },
+    {
+      "id": "static_passes_ports_100_q093",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Dr. Babasaheb Ambedkar International Airport is located in which city?",
+      "questionHi": "डॉ. बाबासाहेब अम्बेडकर अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Aurangabad",
+        "Mumbai",
+        "Nagpur",
+        "Pune"
+      ],
+      "optionsHi": [
+        "Aurangabad",
+        "Mumbai",
+        "Nagpur",
+        "Pune"
+      ],
+      "correctIndex": 2,
+      "trick": "Sonegaon, Nagpur (Maharashtra) me Ambedkar ji ka international airport."
+    },
+    {
+      "id": "static_passes_ports_100_q094",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Sri Guru Ram Dass Jee International Airport is located in which city?",
+      "questionHi": "श्री गुरु रामदास जी अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Jalandhar",
+        "Amritsar",
+        "Ludhiana",
+        "Chandigarh"
+      ],
+      "optionsHi": [
+        "Jalandhar",
+        "Amritsar",
+        "Ludhiana",
+        "Chandigarh"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Temple city Amritsar—founder Guru Ram Dass Jee ke naam airport."
+    },
+    {
+      "id": "static_passes_ports_100_q095",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Biju Patnaik International Airport is located in which city?",
+      "questionHi": "बीजू पटनायक अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Rourkela",
+        "Puri",
+        "Cuttack",
+        "Bhubaneswar"
+      ],
+      "optionsHi": [
+        "Rourkela",
+        "Puri",
+        "Cuttack",
+        "Bhubaneswar"
+      ],
+      "correctIndex": 3,
+      "trick": "Odisha ke famous pilot-CM Biju Patnaik—Bhubaneswar airport."
+    },
+    {
+      "id": "static_passes_ports_100_q096",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Jay Prakash Narayan International Airport is located in which city?",
+      "questionHi": "जय प्रकाश नारायण अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Lucknow",
+        "Gaya",
+        "Ranchi",
+        "Patna"
+      ],
+      "optionsHi": [
+        "Lucknow",
+        "Gaya",
+        "Ranchi",
+        "Patna"
+      ],
+      "correctIndex": 3,
+      "trick": "Loknayak JP—Patna (Bihar) airport unke naam."
+    },
+    {
+      "id": "static_passes_ports_100_q097",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Sheikh ul-Alam International Airport is located in which city?",
+      "questionHi": "शेख उल-आलम अंतर्राष्ट्रीय हवाई अड्डा किस शहर में स्थित है?",
+      "optionsEn": [
+        "Jammu",
+        "Leh",
+        "Shimla",
+        "Srinagar"
+      ],
+      "optionsHi": [
+        "Jammu",
+        "Leh",
+        "Shimla",
+        "Srinagar"
+      ],
+      "correctIndex": 3,
+      "trick": "Kashmir ke saint Sheikh ul-Alam—Srinagar airport unke naam."
+    },
+    {
+      "id": "static_passes_ports_100_q098",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Cochin International Airport is notable for being the world's first airport fully powered by what?",
+      "questionHi": "कोचीन अंतर्राष्ट्रीय हवाई अड्डा दुनिया का पहला पूरी तरह से किस ऊर्जा से संचालित हवाई अड्डा है?",
+      "optionsEn": [
+        "Hydroelectric energy",
+        "Solar energy",
+        "Wind energy",
+        "Geothermal energy"
+      ],
+      "optionsHi": [
+        "Hydroelectric energy",
+        "Solar energy",
+        "Wind energy",
+        "Geothermal energy"
+      ],
+      "correctIndex": 1,
+      "trick": "Kochi (Kerala) airport 2015 se 100% solar powered—duniya ka pehla!"
+    },
+    {
+      "id": "static_passes_ports_100_q099",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Noida International Airport is being developed at which town in Uttar Pradesh?",
+      "questionHi": "नोएडा अंतर्राष्ट्रीय हवाई अड्डा उत्तर प्रदेश के किस शहर में विकसित किया जा रहा है?",
+      "optionsEn": [
+        "Meerut",
+        "Aligarh",
+        "Jewar",
+        "Ghaziabad"
+      ],
+      "optionsHi": [
+        "Meerut",
+        "Aligarh",
+        "Jewar",
+        "Ghaziabad"
+      ],
+      "correctIndex": 2,
+      "trick": "Yamuna Expressway ke paas 'Jewar' me ban raha hai Asia ke bade airports me se ek."
+    },
+    {
+      "id": "static_passes_ports_100_q100",
+      "ruleId": 0,
+      "topic": "Passes & Ports",
+      "questionEn": "Atal Tunnel, the world's longest highway tunnel above 10,000 feet, passes beneath which mountain pass?",
+      "questionHi": "अटल सुरंग (10,000 फीट से ऊपर दुनिया की सबसे लंबी राजमार्ग सुरंग) किस दर्रे के नीचे से गुजरती है?",
+      "optionsEn": [
+        "Banihal Pass",
+        "Rohtang Pass",
+        "Zoji La Pass",
+        "Nathu La Pass"
+      ],
+      "optionsHi": [
+        "Banihal Pass",
+        "Rohtang Pass",
+        "Zoji La Pass",
+        "Nathu La Pass"
+      ],
+      "correctIndex": 1,
+      "trick": "9.02 km lambi Atal Tunnel—Manali ko Lahaul-Spiti se jodti hai (Pir Panjal, Rohtang)."
+    }
+  ]
+}

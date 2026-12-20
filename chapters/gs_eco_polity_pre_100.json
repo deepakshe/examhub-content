@@ -1,0 +1,2115 @@
+{
+  "id": "gs_eco_polity_pre_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "Polity & Economy: Articles, FYPs, RBI & Budget (100 PYQs)",
+  "subtitle": "Constitutional Bodies, Amendments, Inflation & Banking",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "gs_eco_polity_pre_100_q001",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the Chairman of the Planning Commission of India (now replaced by NITI Aayog)?",
+      "questionHi": "भारत के योजना आयोग (अब नीति आयोग) का पदेन अध्यक्ष कौन होता था?",
+      "optionsEn": [
+        "President of India",
+        "Prime Minister of India",
+        "Finance Minister",
+        "RBI Governor"
+      ],
+      "optionsHi": [
+        "President of India",
+        "Prime Minister of India",
+        "Finance Minister",
+        "RBI Governor"
+      ],
+      "correctIndex": 1,
+      "trick": "Planning Commission (1950) ho ya NITI Aayog (1 Jan 2015), boss = 'Prime Minister'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q002",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Five-Year Plan (1951–1956) was based on the Harrod-Domar Model and focused on agriculture?",
+      "questionHi": "कौन-सी पंचवर्षीय योजना (1951–1956) हैरोड-डोमर मॉडल और कृषि पर आधारित थी?",
+      "optionsEn": [
+        "Second Five-Year Plan",
+        "Fourth Five-Year Plan",
+        "Third Five-Year Plan",
+        "First Five-Year Plan"
+      ],
+      "optionsHi": [
+        "Second Five-Year Plan",
+        "Fourth Five-Year Plan",
+        "Third Five-Year Plan",
+        "First Five-Year Plan"
+      ],
+      "correctIndex": 3,
+      "trick": "1st Plan = 'Harrod-Domar' (Kheti); 2nd Plan = 'Mahalanobis' (Industries)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q003",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Five-Year Plan (1956–1961) was based on the P.C. Mahalanobis Model and focused on heavy industries?",
+      "questionHi": "कौन-सी पंचवर्षीय योजना (1956–1961) पी.सी. महालनोबिस मॉडल और भारी उद्योगों पर आधारित थी?",
+      "optionsEn": [
+        "Third Five-Year Plan",
+        "Fifth Five-Year Plan",
+        "Second Five-Year Plan",
+        "First Five-Year Plan"
+      ],
+      "optionsHi": [
+        "Third Five-Year Plan",
+        "Fifth Five-Year Plan",
+        "Second Five-Year Plan",
+        "First Five-Year Plan"
+      ],
+      "correctIndex": 2,
+      "trick": "2nd Plan (Bhilai, Durgapur, Rourkela steel plants) = 'Mahalanobis Model'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q004",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "During which Five-Year Plan was the slogan 'Garibi Hatao' (Remove Poverty) given?",
+      "questionHi": "'गरीबी हटाओ' का नारा किस पंचवर्षीय योजना के दौरान दिया गया था?",
+      "optionsEn": [
+        "Sixth Five-Year Plan",
+        "Third Five-Year Plan",
+        "Fourth Five-Year Plan",
+        "Fifth Five-Year Plan (1974–1978)"
+      ],
+      "optionsHi": [
+        "Sixth Five-Year Plan",
+        "Third Five-Year Plan",
+        "Fourth Five-Year Plan",
+        "Fifth Five-Year Plan (1974–1978)"
+      ],
+      "correctIndex": 3,
+      "trick": "Indira Gandhi ji ka slogan 'Garibi Hatao' = '5th Plan' (1 saal pehle khatam)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q005",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What was the period between 1966 and 1969 called when there were annual plans instead of a 5-year plan?",
+      "questionHi": "1966 से 1969 के बीच की अवधि को क्या कहा जाता है जब पंचवर्षीय योजना के बजाय वार्षिक योजनाएँ आईं?",
+      "optionsEn": [
+        "Plan Holiday",
+        "Golden Holiday",
+        "Rolling Plan",
+        "Annual Freeze"
+      ],
+      "optionsHi": [
+        "Plan Holiday",
+        "Golden Holiday",
+        "Rolling Plan",
+        "Annual Freeze"
+      ],
+      "correctIndex": 0,
+      "trick": "Indo-Pak war + drought -> 'Plan Holiday (1966-69)'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q006",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which government body replaced the Planning Commission on 1 January 2015?",
+      "questionHi": "1 जनवरी 2015 को योजना आयोग के स्थान पर किस संस्था का गठन किया गया?",
+      "optionsEn": [
+        "Economic Advisory Council",
+        "GST Council",
+        "NITI Aayog",
+        "Finance Commission"
+      ],
+      "optionsHi": [
+        "Economic Advisory Council",
+        "GST Council",
+        "NITI Aayog",
+        "Finance Commission"
+      ],
+      "correctIndex": 2,
+      "trick": "NITI = National Institution for Transforming India (think tank)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q007",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the formula for Gross National Product (GNP)?",
+      "questionHi": "सकल राष्ट्रीय उत्पाद (GNP) का सूत्र क्या है?",
+      "optionsEn": [
+        "GDP - Depreciation",
+        "GDP + Subsidies - Taxes",
+        "GNP - Depreciation",
+        "GDP + NFIA (Net Factor Income from Abroad)"
+      ],
+      "optionsHi": [
+        "GDP - Depreciation",
+        "GDP + Subsidies - Taxes",
+        "GNP - Depreciation",
+        "GDP + NFIA (Net Factor Income from Abroad)"
+      ],
+      "correctIndex": 3,
+      "trick": "Apne desh ke andar = 'GDP'; Apne nagrik (desh + videsh) = 'GDP + NFIA = GNP'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q008",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the formula for Net Domestic Product (NDP)?",
+      "questionHi": "शुद्ध घरेलू उत्पाद (NDP) का सूत्र क्या है?",
+      "optionsEn": [
+        "GDP - Depreciation",
+        "GNP - Indirect Taxes",
+        "GDP + NFIA",
+        "NNP + Depreciation"
+      ],
+      "optionsHi": [
+        "GDP - Depreciation",
+        "GNP - Indirect Taxes",
+        "GDP + NFIA",
+        "NNP + Depreciation"
+      ],
+      "correctIndex": 0,
+      "trick": "Gross se 'Net' pe aao = 'Depreciation (ghisavat)' ghata do!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q009",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is known as National Income at factor cost in economics?",
+      "questionHi": "अर्थशास्त्र में 'राष्ट्रीय आय' (National Income) किसे माना जाता है?",
+      "optionsEn": [
+        "GDP at Market Price",
+        "NNP at Factor Cost",
+        "GNP at Market Price",
+        "NDP at Market Price"
+      ],
+      "optionsHi": [
+        "GDP at Market Price",
+        "NNP at Factor Cost",
+        "GNP at Market Price",
+        "NDP at Market Price"
+      ],
+      "correctIndex": 1,
+      "trick": "Exam mein permanent fix: National Income = 'NNP at Factor Cost'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q010",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who first attempted to calculate India's National Income in 1867–68 (Poverty and Un-British Rule in India)?",
+      "questionHi": "भारत की राष्ट्रीय आय की गणना का पहला प्रयास (1867–68) किसने किया था?",
+      "optionsEn": [
+        "Amartya Sen",
+        "V.K.R.V. Rao",
+        "P.C. Mahalanobis",
+        "Dadabhai Naoroji"
+      ],
+      "optionsHi": [
+        "Amartya Sen",
+        "V.K.R.V. Rao",
+        "P.C. Mahalanobis",
+        "Dadabhai Naoroji"
+      ],
+      "correctIndex": 3,
+      "trick": "Grand Old Man 'Dadabhai Naoroji' (₹20 per capita nikala)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q011",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who gave the first scientific estimate of India's National Income in 1931–32?",
+      "questionHi": "1931–32 में भारत की राष्ट्रीय आय का पहला वैज्ञानिक अनुमान किसने लगाया था?",
+      "optionsEn": [
+        "Dadabhai Naoroji",
+        "R.C. Dutt",
+        "V.K.R.V. Rao",
+        "D.R. Gadgil"
+      ],
+      "optionsHi": [
+        "Dadabhai Naoroji",
+        "R.C. Dutt",
+        "V.K.R.V. Rao",
+        "D.R. Gadgil"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehla = Naoroji; Pehla 'scientific' = 'V.K.R.V. Rao'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q012",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the difference between Nominal GDP and Real GDP?",
+      "questionHi": "नाममात्र (Nominal) GDP और वास्तविक (Real) GDP में क्या अंतर है?",
+      "optionsEn": [
+        "Nominal GDP includes exports only",
+        "Nominal GDP excludes taxes",
+        "Real GDP is adjusted for inflation (Base Year prices)",
+        "Real GDP ignores services"
+      ],
+      "optionsHi": [
+        "Nominal GDP includes exports only",
+        "Nominal GDP excludes taxes",
+        "Real GDP is adjusted for inflation (Base Year prices)",
+        "Real GDP ignores services"
+      ],
+      "correctIndex": 2,
+      "trick": "Aaj ke bhaav = 'Nominal'; Base year (inflation-adjusted) = 'Real GDP'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q013",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the situation of rising inflation combined with high unemployment and slow growth called?",
+      "questionHi": "उच्च मुद्रास्फीति, उच्च बेरोजगारी और धीमी आर्थिक वृद्धि की संयुक्त स्थिति क्या कहलाती है?",
+      "optionsEn": [
+        "Stagflation",
+        "Hyperinflation",
+        "Disinflation",
+        "Deflation"
+      ],
+      "optionsHi": [
+        "Stagflation",
+        "Hyperinflation",
+        "Disinflation",
+        "Deflation"
+      ],
+      "correctIndex": 0,
+      "trick": "Stagnation + Inflation = 'Stagflation' (dono taraf se maar)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q014",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is a persistent decrease in the general price level of goods and services called?",
+      "questionHi": "वस्तुओं और सेवाओं के सामान्य मूल्य स्तर में निरंतर गिरावट को क्या कहते हैं?",
+      "optionsEn": [
+        "Deflation",
+        "Disinflation",
+        "Inflation",
+        "Stagflation"
+      ],
+      "optionsHi": [
+        "Deflation",
+        "Disinflation",
+        "Inflation",
+        "Stagflation"
+      ],
+      "correctIndex": 0,
+      "trick": "Price girna (negative inflation) = 'Deflation'; mehangai ki raftaar kam hona = 'Disinflation'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q015",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What does the Phillips Curve depict the inverse relationship between?",
+      "questionHi": "फिलिप्स वक्र (Phillips Curve) किन दो के बीच विपरीत संबंध दर्शाता है?",
+      "optionsEn": [
+        "Inflation and Unemployment",
+        "Tax Rate and Tax Revenue",
+        "GDP and Exports",
+        "Income and Inequality"
+      ],
+      "optionsHi": [
+        "Inflation and Unemployment",
+        "Tax Rate and Tax Revenue",
+        "GDP and Exports",
+        "Income and Inequality"
+      ],
+      "correctIndex": 0,
+      "trick": "'Phillips Curve' = Inflation vs Unemployment; 'Laffer Curve' = Tax Rate vs Revenue!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q016",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What does the Laffer Curve show?",
+      "questionHi": "लाफर वक्र (Laffer Curve) किसके बीच संबंध दर्शाता है?",
+      "optionsEn": [
+        "Tax Rate and Tax Revenue",
+        "Inflation and Unemployment",
+        "Imports and Exports",
+        "Income and Savings"
+      ],
+      "optionsHi": [
+        "Tax Rate and Tax Revenue",
+        "Inflation and Unemployment",
+        "Imports and Exports",
+        "Income and Savings"
+      ],
+      "correctIndex": 0,
+      "trick": "Ek limit ke baad tax badhaoge to collection ghat jayega = 'Laffer Curve'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q017",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What does the Lorenz Curve (and Gini Coefficient) measure?",
+      "questionHi": "लॉरेंज वक्र (और गिनी गुणांक) क्या मापता है?",
+      "optionsEn": [
+        "Inflation",
+        "Income Inequality",
+        "Fiscal Deficit",
+        "Unemployment"
+      ],
+      "optionsHi": [
+        "Inflation",
+        "Income Inequality",
+        "Fiscal Deficit",
+        "Unemployment"
+      ],
+      "correctIndex": 1,
+      "trick": "Gini 0 = bilkul barabar; Gini 1 = poori asamanata ('Income Inequality')!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q018",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which index is currently used by the RBI as its primary anchor for measuring inflation in India?",
+      "questionHi": "भारत में मुद्रास्फीति मापने के लिए RBI मुख्यतः किस सूचकांक का उपयोग करता है?",
+      "optionsEn": [
+        "IIP",
+        "CPI (Consumer Price Index - Combined)",
+        "Sensex",
+        "WPI"
+      ],
+      "optionsHi": [
+        "IIP",
+        "CPI (Consumer Price Index - Combined)",
+        "Sensex",
+        "WPI"
+      ],
+      "correctIndex": 1,
+      "trick": "Urjit Patel committee ke baad 'CPI' (Target 4% ± 2%, yaani 2%–6%)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q019",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Constitutional Amendment introduced the Goods and Services Tax (GST) in India?",
+      "questionHi": "किस संविधान संशोधन ने भारत में वस्तु एवं सेवा कर (GST) लागू किया?",
+      "optionsEn": [
+        "101st Amendment Act (2016)",
+        "100th Amendment",
+        "102nd Amendment",
+        "99th Amendment"
+      ],
+      "optionsHi": [
+        "101st Amendment Act (2016)",
+        "100th Amendment",
+        "102nd Amendment",
+        "99th Amendment"
+      ],
+      "correctIndex": 0,
+      "trick": "GST = '₹101 ka shagun' (101st Amendment, implemented 1 July 2017)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q020",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article of the Indian Constitution establishes the GST Council?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद GST परिषद का प्रावधान करता है?",
+      "optionsEn": [
+        "Article 279A",
+        "Article 265",
+        "Article 280",
+        "Article 246"
+      ],
+      "optionsHi": [
+        "Article 279A",
+        "Article 265",
+        "Article 280",
+        "Article 246"
+      ],
+      "correctIndex": 0,
+      "trick": "Finance Commission = '280'; GST Council = usse ek pehle '279A'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q021",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who is the ex-officio Chairperson of the GST Council?",
+      "questionHi": "GST परिषद (GST Council) का पदेन अध्यक्ष कौन होता है?",
+      "optionsEn": [
+        "Prime Minister",
+        "Union Finance Minister",
+        "President of India",
+        "RBI Governor"
+      ],
+      "optionsHi": [
+        "Prime Minister",
+        "Union Finance Minister",
+        "President of India",
+        "RBI Governor"
+      ],
+      "correctIndex": 1,
+      "trick": "Tax ki council ka boss = 'Union Finance Minister'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q022",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which type of tax is GST (Goods and Services Tax)?",
+      "questionHi": "GST (वस्तु एवं सेवा कर) किस प्रकार का कर है?",
+      "optionsEn": [
+        "Capital Gains Tax",
+        "Progressive Direct Tax",
+        "Indirect Destination-based Tax",
+        "Direct Origin-based Tax"
+      ],
+      "optionsHi": [
+        "Capital Gains Tax",
+        "Progressive Direct Tax",
+        "Indirect Destination-based Tax",
+        "Direct Origin-based Tax"
+      ],
+      "correctIndex": 2,
+      "trick": "GST = 'Indirect, Destination-based' tax (ek desh, ek tax)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q023",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which of the following is an example of a Direct Tax in India?",
+      "questionHi": "निम्नलिखित में से कौन-सा भारत में प्रत्यक्ष कर (Direct Tax) का उदाहरण है?",
+      "optionsEn": [
+        "Income Tax (and Corporate Tax)",
+        "Customs Duty",
+        "GST",
+        "Excise Duty"
+      ],
+      "optionsHi": [
+        "Income Tax (and Corporate Tax)",
+        "Customs Duty",
+        "GST",
+        "Excise Duty"
+      ],
+      "correctIndex": 0,
+      "trick": "Jispe lage wohi bhare = 'Direct' (Income Tax, Corporate Tax)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q024",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "When was the Reserve Bank of India (RBI) established?",
+      "questionHi": "भारतीय रिज़र्व बैंक (RBI) की स्थापना कब हुई थी?",
+      "optionsEn": [
+        "1 January 1949",
+        "1 April 1935",
+        "12 July 1982",
+        "15 August 1947"
+      ],
+      "optionsHi": [
+        "1 January 1949",
+        "1 April 1935",
+        "12 July 1982",
+        "15 August 1947"
+      ],
+      "correctIndex": 1,
+      "trick": "Hilton Young Commission -> Act 1934 -> Est. '1 April 1935' -> Nationalized '1 Jan 1949'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q025",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which commission recommended the establishment of the Reserve Bank of India (RBI)?",
+      "questionHi": "किस आयोग की सिफारिश पर भारतीय रिज़र्व बैंक (RBI) की स्थापना हुई थी?",
+      "optionsEn": [
+        "Hilton Young Commission",
+        "Urjit Patel Committee",
+        "Sarkaria Commission",
+        "Narasimham Committee"
+      ],
+      "optionsHi": [
+        "Hilton Young Commission",
+        "Urjit Patel Committee",
+        "Sarkaria Commission",
+        "Narasimham Committee"
+      ],
+      "correctIndex": 0,
+      "trick": "Royal Commission on Indian Currency = 'Hilton Young Commission' (1926)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q026",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the first Governor of the Reserve Bank of India (RBI)?",
+      "questionHi": "भारतीय रिज़र्व बैंक (RBI) के प्रथम गवर्नर कौन थे?",
+      "optionsEn": [
+        "Urjit Patel",
+        "Manmohan Singh",
+        "Sir Osborne Smith",
+        "C.D. Deshmukh"
+      ],
+      "optionsHi": [
+        "Urjit Patel",
+        "Manmohan Singh",
+        "Sir Osborne Smith",
+        "C.D. Deshmukh"
+      ],
+      "correctIndex": 2,
+      "trick": "1st overall = 'Osborne Smith'; 1st Indian Governor = 'C.D. Deshmukh'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q027",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the first Indian Governor of the Reserve Bank of India?",
+      "questionHi": "भारतीय रिज़र्व बैंक के प्रथम भारतीय गवर्नर कौन थे?",
+      "optionsEn": [
+        "Raghuram Rajan",
+        "Sir Osborne Smith",
+        "C.D. Deshmukh",
+        "Benegal Rama Rau"
+      ],
+      "optionsHi": [
+        "Raghuram Rajan",
+        "Sir Osborne Smith",
+        "C.D. Deshmukh",
+        "Benegal Rama Rau"
+      ],
+      "correctIndex": 2,
+      "trick": "British = Osborne Smith; Indian = 'C.D. Deshmukh' (1943)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q028",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the interest rate at which the RBI lends short-term funds to commercial banks against government securities?",
+      "questionHi": "जिस ब्याज दर पर RBI बैंकों को सरकारी प्रतिभूतियों के बदले अल्पकालिक ऋण देता है, उसे क्या कहते हैं?",
+      "optionsEn": [
+        "Repo Rate",
+        "Reverse Repo Rate",
+        "Bank Rate",
+        "CRR"
+      ],
+      "optionsHi": [
+        "Repo Rate",
+        "Reverse Repo Rate",
+        "Bank Rate",
+        "CRR"
+      ],
+      "correctIndex": 0,
+      "trick": "RBI bank ko de = 'Repo'; Bank RBI ko de = 'Reverse Repo'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q029",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the minimum percentage of deposits that commercial banks must keep as cash with the RBI?",
+      "questionHi": "वाणिज्यिक बैंकों को अपनी जमा राशि का जो न्यूनतम प्रतिशत नकद रूप में RBI के पास रखना होता है, उसे क्या कहते हैं?",
+      "optionsEn": [
+        "CRR (Cash Reserve Ratio)",
+        "SLR",
+        "Repo Rate",
+        "Bank Rate"
+      ],
+      "optionsHi": [
+        "CRR (Cash Reserve Ratio)",
+        "SLR",
+        "Repo Rate",
+        "Bank Rate"
+      ],
+      "correctIndex": 0,
+      "trick": "RBI ke paas cash = 'CRR'; Apne paas (cash/gold/G-sec) = 'SLR'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q030",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "If the RBI wants to control inflation (absorb excess liquidity), what does it usually do to the Repo Rate?",
+      "questionHi": "मुद्रास्फीति नियंत्रित करने (अतिरिक्त नकदी सोखने) के लिए RBI रेपो रेट के साथ क्या करता है?",
+      "optionsEn": [
+        "Increases Repo Rate",
+        "Prints more currency",
+        "Reduces CRR to zero",
+        "Decreases Repo Rate"
+      ],
+      "optionsHi": [
+        "Increases Repo Rate",
+        "Prints more currency",
+        "Reduces CRR to zero",
+        "Decreases Repo Rate"
+      ],
+      "correctIndex": 0,
+      "trick": "Mehangai badhe -> 'Repo Rate badhao' -> loan mehanga -> liquidity kam!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q031",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the buying and selling of government securities by the RBI in the open market called?",
+      "questionHi": "RBI द्वारा खुले बाजार में सरकारी प्रतिभूतियों (G-Secs) की खरीद-बिक्री को क्या कहते हैं?",
+      "optionsEn": [
+        "Moral Suasion",
+        "Deficit Financing",
+        "Bank Rate Policy",
+        "Open Market Operations (OMO)"
+      ],
+      "optionsHi": [
+        "Moral Suasion",
+        "Deficit Financing",
+        "Bank Rate Policy",
+        "Open Market Operations (OMO)"
+      ],
+      "correctIndex": 3,
+      "trick": "Khule bazaar mein bond kharido-becho = 'OMO' (Open Market Operations)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q032",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who is the ex-officio Chairperson of the Monetary Policy Committee (MPC) of India?",
+      "questionHi": "भारत की मौद्रिक नीति समिति (MPC) का पदेन अध्यक्ष कौन होता है?",
+      "optionsEn": [
+        "Prime Minister",
+        "Governor of RBI",
+        "Union Finance Minister",
+        "Chief Economic Advisor"
+      ],
+      "optionsHi": [
+        "Prime Minister",
+        "Governor of RBI",
+        "Union Finance Minister",
+        "Chief Economic Advisor"
+      ],
+      "correctIndex": 1,
+      "trick": "6 members (3 RBI + 3 Govt), boss = 'RBI Governor' (casting vote)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q033",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "On which recommendation was NABARD established on 12 July 1982?",
+      "questionHi": "12 जुलाई 1982 को नाबार्ड (NABARD) की स्थापना किस समिति की सिफारिश पर हुई?",
+      "optionsEn": [
+        "Kothari Commission",
+        "Narasimham Committee",
+        "B. Sivaraman Committee",
+        "Raja Chelliah Committee"
+      ],
+      "optionsHi": [
+        "Kothari Commission",
+        "Narasimham Committee",
+        "B. Sivaraman Committee",
+        "Raja Chelliah Committee"
+      ],
+      "correctIndex": 2,
+      "trick": "Krishi/gramin bank = 'NABARD' (12 July 1982, Sivaraman Committee)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q034",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which bank is known as the 'Banker's Bank' and 'Lender of Last Resort' in India?",
+      "questionHi": "भारत में किस बैंक को 'बैंकों का बैंक' और 'अंतिम ऋणदाता' कहा जाता है?",
+      "optionsEn": [
+        "NABARD",
+        "State Bank of India",
+        "Punjab National Bank",
+        "Reserve Bank of India (RBI)"
+      ],
+      "optionsHi": [
+        "NABARD",
+        "State Bank of India",
+        "Punjab National Bank",
+        "Reserve Bank of India (RBI)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sab banks ka baap = 'RBI'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q035",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "When were 14 major commercial banks nationalized in India?",
+      "questionHi": "भारत में 14 प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण कब किया गया था?",
+      "optionsEn": [
+        "1 July 1955",
+        "1 January 1949",
+        "19 July 1969",
+        "15 April 1980"
+      ],
+      "optionsHi": [
+        "1 July 1955",
+        "1 January 1949",
+        "19 July 1969",
+        "15 April 1980"
+      ],
+      "correctIndex": 2,
+      "trick": "'1969' mein 14 banks (Indira Gandhi); '1980' mein 6 more banks!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q036",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which regulator oversees the Indian stock market and securities (given statutory status in 1992)?",
+      "questionHi": "भारतीय शेयर बाजार और प्रतिभूतियों का नियामक (1992 में वैधानिक दर्जा) कौन है?",
+      "optionsEn": [
+        "IRDAI",
+        "RBI",
+        "SEBI (Securities and Exchange Board of India)",
+        "PFRDA"
+      ],
+      "optionsHi": [
+        "IRDAI",
+        "RBI",
+        "SEBI (Securities and Exchange Board of India)",
+        "PFRDA"
+      ],
+      "correctIndex": 2,
+      "trick": "Share market ka watchman = 'SEBI' (1988 est, 1992 statutory Act, HQ Mumbai)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q037",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which institution regulates the insurance sector in India?",
+      "questionHi": "भारत में बीमा (Insurance) क्षेत्र को कौन-सी संस्था नियंत्रित करती है?",
+      "optionsEn": [
+        "TRAI",
+        "IRDAI",
+        "RBI",
+        "SEBI"
+      ],
+      "optionsHi": [
+        "TRAI",
+        "IRDAI",
+        "RBI",
+        "SEBI"
+      ],
+      "correctIndex": 1,
+      "trick": "Insurance = 'IRDAI' (HQ Hyderabad); Telecom = TRAI!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q038",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+      "questionHi": "भारतीय संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Dr. B.R. Ambedkar",
+        "Sardar Patel"
+      ],
+      "optionsHi": [
+        "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Dr. B.R. Ambedkar",
+        "Sardar Patel"
+      ],
+      "correctIndex": 2,
+      "trick": "7-member Drafting Committee ke boss = 'Dr. B.R. Ambedkar' (Father of Constitution)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q039",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the permanent President of the Constituent Assembly of India?",
+      "questionHi": "भारत की संविधान सभा के स्थायी अध्यक्ष कौन थे?",
+      "optionsEn": [
+        "Jawaharlal Nehru",
+        "B.R. Ambedkar",
+        "Dr. Rajendra Prasad",
+        "Sachchidananda Sinha"
+      ],
+      "optionsHi": [
+        "Jawaharlal Nehru",
+        "B.R. Ambedkar",
+        "Dr. Rajendra Prasad",
+        "Sachchidananda Sinha"
+      ],
+      "correctIndex": 2,
+      "trick": "Temporary (9 Dec 1946) = Sinha; Permanent (11 Dec 1946) = 'Dr. Rajendra Prasad'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q040",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "On which date was the Indian Constitution adopted by the Constituent Assembly?",
+      "questionHi": "भारतीय संविधान को संविधान सभा द्वारा कब अंगीकृत किया गया था?",
+      "optionsEn": [
+        "15 August 1947",
+        "26 November 1949",
+        "9 December 1946",
+        "26 January 1950"
+      ],
+      "optionsHi": [
+        "15 August 1947",
+        "26 November 1949",
+        "9 December 1946",
+        "26 January 1950"
+      ],
+      "correctIndex": 1,
+      "trick": "Adopted = '26 Nov 1949' (Constitution Day); Enforced = '26 Jan 1950'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q041",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article of the Constitution is called the 'Heart and Soul of the Constitution' by Dr. B.R. Ambedkar?",
+      "questionHi": "डॉ. भीमराव अंबेडकर ने किस अनुच्छेद को 'संविधान की आत्मा और हृदय' कहा था?",
+      "optionsEn": [
+        "Article 32 (Right to Constitutional Remedies)",
+        "Article 14",
+        "Article 19",
+        "Article 21"
+      ],
+      "optionsHi": [
+        "Article 32 (Right to Constitutional Remedies)",
+        "Article 14",
+        "Article 19",
+        "Article 21"
+      ],
+      "correctIndex": 0,
+      "trick": "5 writs (Habeas Corpus, Mandamus...) dene wala = 'Article 32'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q042",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article of the Constitution abolishes untouchability?",
+      "questionHi": "संविधान का कौन-सा अनुच्छेद अस्पृश्यता (छुआछूत) का अंत करता है?",
+      "optionsEn": [
+        "Article 18",
+        "Article 17",
+        "Article 14",
+        "Article 15"
+      ],
+      "optionsHi": [
+        "Article 18",
+        "Article 17",
+        "Article 14",
+        "Article 15"
+      ],
+      "correctIndex": 1,
+      "trick": "14=Equality, 15=No discrimination, 16=Job, '17=Untouchability khatam', 18=Titles khatam!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q043",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article deals with Equality before Law and Equal Protection of Laws?",
+      "questionHi": "कौन-सा अनुच्छेद विधि के समक्ष समता और विधियों के समान संरक्षण से संबंधित है?",
+      "optionsEn": [
+        "Article 15",
+        "Article 19",
+        "Article 21",
+        "Article 14"
+      ],
+      "optionsHi": [
+        "Article 15",
+        "Article 19",
+        "Article 21",
+        "Article 14"
+      ],
+      "correctIndex": 3,
+      "trick": "Rule of law = 'Article 14'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q044",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article guarantees Protection of Life and Personal Liberty?",
+      "questionHi": "कौन-सा अनुच्छेद प्राण और दैहिक स्वतंत्रता के संरक्षण की गारंटी देता है?",
+      "optionsEn": [
+        "Article 20",
+        "Article 19",
+        "Article 21",
+        "Article 22"
+      ],
+      "optionsHi": [
+        "Article 20",
+        "Article 19",
+        "Article 21",
+        "Article 22"
+      ],
+      "correctIndex": 2,
+      "trick": "Emergency mein bhi band na ho = 'Article 20 & 21'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q045",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article guarantees free and compulsory education for children aged 6 to 14 years?",
+      "questionHi": "कौन-सा अनुच्छेद 6 से 14 वर्ष के बच्चों को निःशुल्क और अनिवार्य शिक्षा का अधिकार देता है?",
+      "optionsEn": [
+        "Article 21",
+        "Article 51A",
+        "Article 21A",
+        "Article 45"
+      ],
+      "optionsHi": [
+        "Article 21",
+        "Article 51A",
+        "Article 21A",
+        "Article 45"
+      ],
+      "correctIndex": 2,
+      "trick": "86th Amendment (2002) ne joda = 'Article 21A'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q046",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article directs the State to organize Village Panchayats?",
+      "questionHi": "कौन-सा अनुच्छेद राज्य को ग्राम पंचायतों के गठन का निर्देश देता है?",
+      "optionsEn": [
+        "Article 48",
+        "Article 50",
+        "Article 44",
+        "Article 40"
+      ],
+      "optionsHi": [
+        "Article 48",
+        "Article 50",
+        "Article 44",
+        "Article 40"
+      ],
+      "correctIndex": 3,
+      "trick": "Gandhian DPSP = 'Article 40' (Panchayat)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q047",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article of the Indian Constitution deals with the Uniform Civil Code (UCC)?",
+      "questionHi": "भारतीय संविधान का कौन-सा अनुच्छेद समान नागरिक संहिता (UCC) से संबंधित है?",
+      "optionsEn": [
+        "Article 44",
+        "Article 45",
+        "Article 48A",
+        "Article 40"
+      ],
+      "optionsHi": [
+        "Article 44",
+        "Article 45",
+        "Article 48A",
+        "Article 40"
+      ],
+      "correctIndex": 0,
+      "trick": "4 aur 4 ek saman = 'Article 44' (Uniform Civil Code)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q048",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "In which part and Article are Fundamental Duties mentioned in the Indian Constitution?",
+      "questionHi": "भारतीय संविधान में मौलिक कर्तव्यों का उल्लेख किस भाग और अनुच्छेद में है?",
+      "optionsEn": [
+        "Part V, Article 52",
+        "Part IV, Article 36–51",
+        "Part III, Article 12–35",
+        "Part IV-A, Article 51A"
+      ],
+      "optionsHi": [
+        "Part V, Article 52",
+        "Part IV, Article 36–51",
+        "Part III, Article 12–35",
+        "Part IV-A, Article 51A"
+      ],
+      "correctIndex": 3,
+      "trick": "42nd Amendment (1976) + Swaran Singh Committee -> 'Part IV-A, Art 51A' (ab 11 duties)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q049",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which committee recommended the inclusion of Fundamental Duties in the Indian Constitution?",
+      "questionHi": "किस समिति की सिफारिश पर संविधान में मौलिक कर्तव्य जोड़े गए थे?",
+      "optionsEn": [
+        "Swaran Singh Committee",
+        "Balwant Rai Mehta Committee",
+        "Sarkaria Commission",
+        "Punchhi Commission"
+      ],
+      "optionsHi": [
+        "Swaran Singh Committee",
+        "Balwant Rai Mehta Committee",
+        "Sarkaria Commission",
+        "Punchhi Commission"
+      ],
+      "correctIndex": 0,
+      "trick": "1976 mein 'Swaran Singh Committee' (10 jode, 11th 86th Amend ne)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q050",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Constitutional Amendment is known as the 'Mini-Constitution'?",
+      "questionHi": "किस संविधान संशोधन को 'लघु संविधान' (Mini-Constitution) कहा जाता है?",
+      "optionsEn": [
+        "73rd Amendment Act",
+        "86th Amendment Act",
+        "44th Amendment Act",
+        "42nd Amendment Act (1976)"
+      ],
+      "optionsHi": [
+        "73rd Amendment Act",
+        "86th Amendment Act",
+        "44th Amendment Act",
+        "42nd Amendment Act (1976)"
+      ],
+      "correctIndex": 3,
+      "trick": "Socialist, Secular, Integrity + Fundamental Duties = '42nd Amendment (1976)'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q051",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Amendment removed the Right to Property from Fundamental Rights and made it a legal right (Art 300A)?",
+      "questionHi": "किस संशोधन ने संपत्ति के अधिकार को मौलिक अधिकार से हटाकर कानूनी अधिकार (अनुच्छेद 300A) बनाया?",
+      "optionsEn": [
+        "44th Amendment Act (1978)",
+        "61st Amendment Act",
+        "42nd Amendment Act",
+        "52nd Amendment Act"
+      ],
+      "optionsHi": [
+        "44th Amendment Act (1978)",
+        "61st Amendment Act",
+        "42nd Amendment Act",
+        "52nd Amendment Act"
+      ],
+      "correctIndex": 0,
+      "trick": "Morarji Desai govt -> '44th Amendment (1978)' ne Art 31 hataya!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q052",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Amendment lowered the voting age in India from 21 years to 18 years?",
+      "questionHi": "किस संविधान संशोधन ने भारत में मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष की?",
+      "optionsEn": [
+        "73rd Amendment",
+        "86th Amendment",
+        "42nd Amendment",
+        "61st Amendment Act (1988/89)"
+      ],
+      "optionsHi": [
+        "73rd Amendment",
+        "86th Amendment",
+        "42nd Amendment",
+        "61st Amendment Act (1988/89)"
+      ],
+      "correctIndex": 3,
+      "trick": "Rajiv Gandhi ke time = '61st Amendment' (Vote at 18)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q053",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Amendment added the Tenth Schedule (Anti-Defection Law) to the Constitution?",
+      "questionHi": "किस संशोधन द्वारा संविधान में दसवीं अनुसूची (दलबदल विरोधी कानून) जोड़ी गई?",
+      "optionsEn": [
+        "52nd Amendment Act (1985)",
+        "42nd Amendment",
+        "61st Amendment",
+        "73rd Amendment"
+      ],
+      "optionsHi": [
+        "52nd Amendment Act (1985)",
+        "42nd Amendment",
+        "61st Amendment",
+        "73rd Amendment"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick '10-B' (Dasvi-Bawan) = 10th Schedule, '52nd Amendment' (1985)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q054",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Amendment gave constitutional status to Panchayati Raj Institutions (11th Schedule)?",
+      "questionHi": "किस संशोधन ने पंचायती राज संस्थाओं (11वीं अनुसूची) को संवैधानिक दर्जा दिया?",
+      "optionsEn": [
+        "74th Amendment Act",
+        "42nd Amendment",
+        "86th Amendment",
+        "73rd Amendment Act (1992)"
+      ],
+      "optionsHi": [
+        "74th Amendment Act",
+        "42nd Amendment",
+        "86th Amendment",
+        "73rd Amendment Act (1992)"
+      ],
+      "correctIndex": 3,
+      "trick": "73rd = Panchayat (29 items); 74th = Municipalities (18 items)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q055",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which committee recommended the three-tier Panchayati Raj system in India (1957)?",
+      "questionHi": "भारत में त्रि-स्तरीय पंचायती राज व्यवस्था की सिफारिश किस समिति ने की थी?",
+      "optionsEn": [
+        "Sarkaria Commission",
+        "L.M. Singhvi Committee",
+        "Ashok Mehta Committee",
+        "Balwant Rai Mehta Committee"
+      ],
+      "optionsHi": [
+        "Sarkaria Commission",
+        "L.M. Singhvi Committee",
+        "Ashok Mehta Committee",
+        "Balwant Rai Mehta Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "3 naam = 3 tier -> 'Balwant Rai Mehta' (1st state Rajasthan, Nagaur 2 Oct 1959)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q056",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which committee recommended a two-tier Panchayati Raj system (1977)?",
+      "questionHi": "द्वि-स्तरीय पंचायती राज व्यवस्था की सिफारिश किस समिति ने की थी?",
+      "optionsEn": [
+        "G.V.K. Rao Committee",
+        "Swaran Singh Committee",
+        "Balwant Rai Mehta Committee",
+        "Ashok Mehta Committee"
+      ],
+      "optionsHi": [
+        "G.V.K. Rao Committee",
+        "Swaran Singh Committee",
+        "Balwant Rai Mehta Committee",
+        "Ashok Mehta Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "2 naam = 2 tier -> 'Ashok Mehta Committee'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q057",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article deals with the President's power to issue an Ordinance when Parliament is not in session?",
+      "questionHi": "संसद सत्र न चलने पर राष्ट्रपति की अध्यादेश (Ordinance) जारी करने की शक्ति किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 213",
+        "Article 72",
+        "Article 110",
+        "Article 123"
+      ],
+      "optionsHi": [
+        "Article 213",
+        "Article 72",
+        "Article 110",
+        "Article 123"
+      ],
+      "correctIndex": 3,
+      "trick": "President = '1-2-3' (Art 123); Governor = ank ulta '2-1-3' (Art 213)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q058",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article gives the President of India the power to grant pardons?",
+      "questionHi": "भारत के राष्ट्रपति को क्षमादान (Pardon) की शक्ति किस अनुच्छेद के तहत प्राप्त है?",
+      "optionsEn": [
+        "Article 123",
+        "Article 72",
+        "Article 61",
+        "Article 161"
+      ],
+      "optionsHi": [
+        "Article 123",
+        "Article 72",
+        "Article 61",
+        "Article 161"
+      ],
+      "correctIndex": 1,
+      "trick": "President pardon = 'Art 72'; Governor pardon = 'Art 161'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q059",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article deals with the impeachment of the President of India?",
+      "questionHi": "भारत के राष्ट्रपति पर महाभियोग (Impeachment) की प्रक्रिया किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 61",
+        "Article 52",
+        "Article 72",
+        "Article 56"
+      ],
+      "optionsHi": [
+        "Article 61",
+        "Article 52",
+        "Article 72",
+        "Article 56"
+      ],
+      "correctIndex": 0,
+      "trick": "'Article 61' — Parliament ke kisi bhi sadan mein shuru ho sakta hai!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q060",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article of the Constitution defines a Money Bill?",
+      "questionHi": "संविधान का कौन-सा अनुच्छेद धन विधेयक (Money Bill) को परिभाषित करता है?",
+      "optionsEn": [
+        "Article 112",
+        "Article 110",
+        "Article 117",
+        "Article 108"
+      ],
+      "optionsHi": [
+        "Article 112",
+        "Article 110",
+        "Article 117",
+        "Article 108"
+      ],
+      "correctIndex": 1,
+      "trick": "'110' = Money Bill (Speaker decide karta hai, sirf Lok Sabha mein pesh)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q061",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article deals with the Annual Financial Statement (Union Budget)?",
+      "questionHi": "वार्षिक वित्तीय विवरण (केंद्रीय बजट) से संबंधित अनुच्छेद कौन-सा है?",
+      "optionsEn": [
+        "Article 112",
+        "Article 114",
+        "Article 110",
+        "Article 280"
+      ],
+      "optionsHi": [
+        "Article 112",
+        "Article 114",
+        "Article 110",
+        "Article 280"
+      ],
+      "correctIndex": 0,
+      "trick": "Constitution mein 'Budget' shabd nahi hai; 'Art 112' = Annual Financial Statement!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q062",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article empowers the President to summon a Joint Sitting of both Houses of Parliament?",
+      "questionHi": "दोनों सदनों की संयुक्त बैठक (Joint Sitting) बुलाने का अधिकार किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 123",
+        "Article 110",
+        "Article 108",
+        "Article 112"
+      ],
+      "optionsHi": [
+        "Article 123",
+        "Article 110",
+        "Article 108",
+        "Article 112"
+      ],
+      "correctIndex": 2,
+      "trick": "Bulaye President ('Art 108'), chairmanship kare Lok Sabha Speaker!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q063",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article establishes the Finance Commission of India?",
+      "questionHi": "भारत के वित्त आयोग (Finance Commission) का गठन किस अनुच्छेद के तहत होता है?",
+      "optionsEn": [
+        "Article 279A",
+        "Article 324",
+        "Article 315",
+        "Article 280"
+      ],
+      "optionsHi": [
+        "Article 279A",
+        "Article 324",
+        "Article 315",
+        "Article 280"
+      ],
+      "correctIndex": 3,
+      "trick": "Har 5 saal mein President banate hain = 'Article 280'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q064",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article provides for the Election Commission of India?",
+      "questionHi": "भारत के निर्वाचन आयोग (Election Commission) का प्रावधान किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 352",
+        "Article 324",
+        "Article 280",
+        "Article 315"
+      ],
+      "optionsHi": [
+        "Article 352",
+        "Article 324",
+        "Article 280",
+        "Article 315"
+      ],
+      "correctIndex": 1,
+      "trick": "25 Jan 1950 (Voters Day) -> 'Article 324' (Election Commission)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q065",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article deals with National Emergency (war, external aggression, or armed rebellion)?",
+      "questionHi": "राष्ट्रीय आपातकाल (युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह) किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 360",
+        "Article 368",
+        "Article 352",
+        "Article 356"
+      ],
+      "optionsHi": [
+        "Article 360",
+        "Article 368",
+        "Article 352",
+        "Article 356"
+      ],
+      "correctIndex": 2,
+      "trick": "4-4 ka gap: '352' National, '356' President's Rule, '360' Financial (kabhi nahi laga)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q066",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article deals with President's Rule (Constitutional Emergency in a State)?",
+      "questionHi": "किसी राज्य में राष्ट्रपति शासन (संवैधानिक आपातकाल) किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 360",
+        "Article 365",
+        "Article 356",
+        "Article 352"
+      ],
+      "optionsHi": [
+        "Article 360",
+        "Article 365",
+        "Article 356",
+        "Article 352"
+      ],
+      "correctIndex": 2,
+      "trick": "'Article 356' = State Emergency / President's Rule!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q067",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article deals with Financial Emergency in India?",
+      "questionHi": "भारत में वित्तीय आपातकाल (Financial Emergency) किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 356",
+        "Article 368",
+        "Article 360",
+        "Article 352"
+      ],
+      "optionsHi": [
+        "Article 356",
+        "Article 368",
+        "Article 360",
+        "Article 352"
+      ],
+      "correctIndex": 2,
+      "trick": "'Article 360' = aaj tak India mein EK BAAR bhi nahi laga!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q068",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article empowers Parliament to amend the Constitution?",
+      "questionHi": "कौन-सा अनुच्छेद संसद को संविधान संशोधन की शक्ति देता है?",
+      "optionsEn": [
+        "Article 312",
+        "Article 368",
+        "Article 352",
+        "Article 370"
+      ],
+      "optionsHi": [
+        "Article 312",
+        "Article 368",
+        "Article 352",
+        "Article 370"
+      ],
+      "correctIndex": 1,
+      "trick": "South Africa se liya = 'Article 368' (Part XX)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q069",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Article establishes the Supreme Court of India?",
+      "questionHi": "भारत के सर्वोच्च न्यायालय (Supreme Court) की स्थापना किस अनुच्छेद में है?",
+      "optionsEn": [
+        "Article 124",
+        "Article 214",
+        "Article 148",
+        "Article 143"
+      ],
+      "optionsHi": [
+        "Article 124",
+        "Article 214",
+        "Article 148",
+        "Article 143"
+      ],
+      "correctIndex": 0,
+      "trick": "Supreme Court = '124'; High Court = digit shift '214'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q070",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who is the guardian/custodian of the Public Purse (Art 148)?",
+      "questionHi": "भारत में 'लोक निधि का संरक्षक' (अनुच्छेद 148) किसे कहा जाता है?",
+      "optionsEn": [
+        "Attorney General",
+        "Finance Minister",
+        "RBI Governor",
+        "Comptroller and Auditor General (CAG)"
+      ],
+      "optionsHi": [
+        "Attorney General",
+        "Finance Minister",
+        "RBI Governor",
+        "Comptroller and Auditor General (CAG)"
+      ],
+      "correctIndex": 3,
+      "trick": "Kharchon ka audit kare = 'CAG' (Article 148)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q071",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who is the highest law officer of the Government of India (Article 76)?",
+      "questionHi": "भारत सरकार का सर्वोच्च विधि अधिकारी (अनुच्छेद 76) कौन होता है?",
+      "optionsEn": [
+        "Chief Justice of India",
+        "Attorney General of India",
+        "Solicitor General",
+        "Law Minister"
+      ],
+      "optionsHi": [
+        "Chief Justice of India",
+        "Attorney General of India",
+        "Solicitor General",
+        "Law Minister"
+      ],
+      "correctIndex": 1,
+      "trick": "Central govt ka vakil = 'Attorney General (Art 76)'; State ka = 'Advocate General (Art 165)'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q072",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "From which country did India borrow the concept of Fundamental Rights?",
+      "questionHi": "भारत ने मौलिक अधिकारों की अवधारणा किस देश के संविधान से ली है?",
+      "optionsEn": [
+        "UK",
+        "Canada",
+        "USA (United States of America)",
+        "Ireland"
+      ],
+      "optionsHi": [
+        "UK",
+        "Canada",
+        "USA (United States of America)",
+        "Ireland"
+      ],
+      "correctIndex": 2,
+      "trick": "Rights = 'USA'; Duties = 'USSR (Russia)'; DPSP = 'Ireland'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q073",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "From which country did India borrow the Directive Principles of State Policy (DPSP)?",
+      "questionHi": "भारत ने राज्य के नीति निदेशक तत्व (DPSP) किस देश से लिए हैं?",
+      "optionsEn": [
+        "Germany",
+        "USA",
+        "UK",
+        "Ireland"
+      ],
+      "optionsHi": [
+        "Germany",
+        "USA",
+        "UK",
+        "Ireland"
+      ],
+      "correctIndex": 3,
+      "trick": "DPSP (Part IV) = 'Ireland' (jo khud Spain se laya tha)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q074",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "From which country did India borrow the concept of Fundamental Duties?",
+      "questionHi": "भारत ने मौलिक कर्तव्य (Fundamental Duties) किस देश के संविधान से लिए हैं?",
+      "optionsEn": [
+        "France",
+        "Japan",
+        "USSR (Soviet Union / Russia)",
+        "USA"
+      ],
+      "optionsHi": [
+        "France",
+        "Japan",
+        "USSR (Soviet Union / Russia)",
+        "USA"
+      ],
+      "correctIndex": 2,
+      "trick": "5-Year Plan + Fundamental Duties = 'USSR (Russia)'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q075",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "From which country did India borrow the Parliamentary system and Single Citizenship?",
+      "questionHi": "भारत ने संसदीय प्रणाली और एकल नागरिकता किस देश के संविधान से ली है?",
+      "optionsEn": [
+        "USA",
+        "United Kingdom (Britain)",
+        "Canada",
+        "Australia"
+      ],
+      "optionsHi": [
+        "USA",
+        "United Kingdom (Britain)",
+        "Canada",
+        "Australia"
+      ],
+      "correctIndex": 1,
+      "trick": "Parliament, Rule of Law, Single Citizenship = 'UK'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q076",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "From which country did India borrow the Concurrent List and Joint Sitting of Parliament?",
+      "questionHi": "भारत ने समवर्ती सूची और संसद की संयुक्त बैठक किस देश से ली है?",
+      "optionsEn": [
+        "Australia",
+        "UK",
+        "USA",
+        "Canada"
+      ],
+      "optionsHi": [
+        "Australia",
+        "UK",
+        "USA",
+        "Canada"
+      ],
+      "correctIndex": 0,
+      "trick": "Concurrent List + Joint Sitting = 'Australia'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q077",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "From which country did India borrow the federal structure with a strong Centre?",
+      "questionHi": "भारत ने सशक्त केंद्र के साथ संघीय व्यवस्था किस देश से ली है?",
+      "optionsEn": [
+        "Canada",
+        "Australia",
+        "UK",
+        "USA"
+      ],
+      "optionsHi": [
+        "Canada",
+        "Australia",
+        "UK",
+        "USA"
+      ],
+      "correctIndex": 0,
+      "trick": "Strong Centre + Residuary Powers + Governor appointment = 'Canada'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q078",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who presides over the Joint Sitting of both Houses of Parliament?",
+      "questionHi": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+      "optionsEn": [
+        "Prime Minister",
+        "President of India",
+        "Speaker of the Lok Sabha",
+        "Vice President (Rajya Sabha Chairman)"
+      ],
+      "optionsHi": [
+        "Prime Minister",
+        "President of India",
+        "Speaker of the Lok Sabha",
+        "Vice President (Rajya Sabha Chairman)"
+      ],
+      "correctIndex": 2,
+      "trick": "President sirf bulata hai; 'Speaker of Lok Sabha' preside karta hai!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q079",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the maximum tenure of a Rajya Sabha member?",
+      "questionHi": "राज्यसभा के एक सदस्य का कार्यकाल कितने वर्ष का होता है?",
+      "optionsEn": [
+        "5 years",
+        "6 years",
+        "4 years",
+        "2 years"
+      ],
+      "optionsHi": [
+        "5 years",
+        "6 years",
+        "4 years",
+        "2 years"
+      ],
+      "correctIndex": 1,
+      "trick": "Rajya Sabha permanent hai; har member '6 saal' (1/3rd har 2 saal retire)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q080",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the minimum age required to become a member of the Lok Sabha?",
+      "questionHi": "लोकसभा सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+      "optionsEn": [
+        "30 years",
+        "35 years",
+        "25 years",
+        "21 years"
+      ],
+      "optionsHi": [
+        "30 years",
+        "35 years",
+        "25 years",
+        "21 years"
+      ],
+      "correctIndex": 2,
+      "trick": "Panchayat=21, Lok Sabha=25, Rajya Sabha=30, President/Governor=35!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q081",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the minimum age required to become the President of India?",
+      "questionHi": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?",
+      "optionsEn": [
+        "35 years",
+        "25 years",
+        "40 years",
+        "30 years"
+      ],
+      "optionsHi": [
+        "35 years",
+        "25 years",
+        "40 years",
+        "30 years"
+      ],
+      "correctIndex": 0,
+      "trick": "President, Vice President, Governor = sabke liye minimum '35 saal'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q082",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "How many members can the President nominate to the Rajya Sabha?",
+      "questionHi": "राष्ट्रपति राज्यसभा में कितने सदस्यों को मनोनीत कर सकते हैं?",
+      "optionsEn": [
+        "2 members",
+        "10 members",
+        "14 members",
+        "12 members"
+      ],
+      "optionsHi": [
+        "2 members",
+        "10 members",
+        "14 members",
+        "12 members"
+      ],
+      "correctIndex": 3,
+      "trick": "Art, Literature, Science, Social Service se '12' members!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q083",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Schedule of the Constitution contains the 22 officially recognized languages?",
+      "questionHi": "संविधान की किस अनुसूची में 22 आधिकारिक भाषाओं का उल्लेख है?",
+      "optionsEn": [
+        "7th Schedule",
+        "9th Schedule",
+        "8th Schedule",
+        "10th Schedule"
+      ],
+      "optionsHi": [
+        "7th Schedule",
+        "9th Schedule",
+        "8th Schedule",
+        "10th Schedule"
+      ],
+      "correctIndex": 2,
+      "trick": "Initially 14, ab '22 languages' = '8th Schedule'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q084",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which Schedule divides powers between the Union and States (Union, State, Concurrent Lists)?",
+      "questionHi": "कौन-सी अनुसूची केंद्र और राज्यों के बीच शक्तियों का विभाजन (तीन सूचियाँ) करती है?",
+      "optionsEn": [
+        "8th Schedule",
+        "5th Schedule",
+        "6th Schedule",
+        "7th Schedule"
+      ],
+      "optionsHi": [
+        "8th Schedule",
+        "5th Schedule",
+        "6th Schedule",
+        "7th Schedule"
+      ],
+      "correctIndex": 3,
+      "trick": "3 Lists (Union 100, State 61, Concurrent 52) = '7th Schedule'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q085",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the term for the excess of total expenditure over total receipts excluding borrowings?",
+      "questionHi": "कुल व्यय और उधार को छोड़कर कुल प्राप्तियों के अंतर को क्या कहते हैं?",
+      "optionsEn": [
+        "Fiscal Deficit (राजकोषीय घाटा)",
+        "Revenue Deficit",
+        "Trade Deficit",
+        "Primary Deficit"
+      ],
+      "optionsHi": [
+        "Fiscal Deficit (राजकोषीय घाटा)",
+        "Revenue Deficit",
+        "Trade Deficit",
+        "Primary Deficit"
+      ],
+      "correctIndex": 0,
+      "trick": "Sarkar ko kitna udhaar lena padega = 'Fiscal Deficit'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q086",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is Primary Deficit equal to?",
+      "questionHi": "प्राथमिक घाटा (Primary Deficit) किसके बराबर होता है?",
+      "optionsEn": [
+        "Revenue Deficit - Subsidies",
+        "Fiscal Deficit - Interest Payments",
+        "Total Expenditure - Tax Revenue",
+        "Fiscal Deficit + Interest Payments"
+      ],
+      "optionsHi": [
+        "Revenue Deficit - Subsidies",
+        "Fiscal Deficit - Interest Payments",
+        "Total Expenditure - Tax Revenue",
+        "Fiscal Deficit + Interest Payments"
+      ],
+      "correctIndex": 1,
+      "trick": "Is saal ka asli kharcha gap = Fiscal Deficit minus purane loan ka byaaj!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q087",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the landmark 1973 Supreme Court verdict that established the 'Basic Structure Doctrine'?",
+      "questionHi": "1973 के किस ऐतिहासिक सर्वोच्च न्यायालय निर्णय ने 'मूल संरचना का सिद्धांत' दिया?",
+      "optionsEn": [
+        "Minerva Mills Case",
+        "Maneka Gandhi Case",
+        "Golaknath Case",
+        "Kesavananda Bharati Case"
+      ],
+      "optionsHi": [
+        "Minerva Mills Case",
+        "Maneka Gandhi Case",
+        "Golaknath Case",
+        "Kesavananda Bharati Case"
+      ],
+      "correctIndex": 3,
+      "trick": "13 judges ki sabse badi bench = 'Kesavananda Bharati vs State of Kerala (1973)'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q088",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "How many members are there in the Public Accounts Committee (PAC) of India?",
+      "questionHi": "लोक लेखा समिति (PAC) में कुल कितने सदस्य होते हैं?",
+      "optionsEn": [
+        "15 (10 LS + 5 RS)",
+        "30 (all Lok Sabha)",
+        "22 (15 Lok Sabha + 7 Rajya Sabha)",
+        "20 (15 LS + 5 RS)"
+      ],
+      "optionsHi": [
+        "15 (10 LS + 5 RS)",
+        "30 (all Lok Sabha)",
+        "22 (15 Lok Sabha + 7 Rajya Sabha)",
+        "20 (15 LS + 5 RS)"
+      ],
+      "correctIndex": 2,
+      "trick": "PAC = '22' (15 LS + 7 RS, chair usually opposition); Estimates = '30' (sab LS)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q089",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which is the largest Parliamentary Committee consisting exclusively of 30 Lok Sabha members?",
+      "questionHi": "केवल 30 लोकसभा सदस्यों वाली सबसे बड़ी संसदीय समिति कौन-सी है?",
+      "optionsEn": [
+        "Business Advisory Committee",
+        "Estimates Committee (प्राक्कलन समिति)",
+        "Public Undertakings Committee",
+        "Public Accounts Committee"
+      ],
+      "optionsHi": [
+        "Business Advisory Committee",
+        "Estimates Committee (प्राक्कलन समिति)",
+        "Public Undertakings Committee",
+        "Public Accounts Committee"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse badi committee = 'Estimates Committee' (30 sab LS ke)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q090",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which committee recommended major banking sector reforms in 1991 and 1998?",
+      "questionHi": "1991 और 1998 में बैंकिंग क्षेत्र सुधारों की सिफारिश किस समिति ने की थी?",
+      "optionsEn": [
+        "Malegam Committee",
+        "Narasimham Committee",
+        "Kelkar Committee",
+        "Sarkaria Commission"
+      ],
+      "optionsHi": [
+        "Malegam Committee",
+        "Narasimham Committee",
+        "Kelkar Committee",
+        "Sarkaria Commission"
+      ],
+      "correctIndex": 1,
+      "trick": "Banking reforms ka gold standard = 'Narasimham Committee'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q091",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which committee was appointed in 1983 to review Centre-State relations?",
+      "questionHi": "केंद्र-राज्य संबंधों की समीक्षा के लिए 1983 में किस आयोग का गठन किया गया था?",
+      "optionsEn": [
+        "Kothari Commission",
+        "Sarkaria Commission",
+        "Shah Commission",
+        "Mandal Commission"
+      ],
+      "optionsHi": [
+        "Kothari Commission",
+        "Sarkaria Commission",
+        "Shah Commission",
+        "Mandal Commission"
+      ],
+      "correctIndex": 1,
+      "trick": "Centre-State relations = 'Sarkaria Commission' (1983) & Punchhi Commission!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q092",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which commission recommended 27% reservation for OBCs (implemented in 1990)?",
+      "questionHi": "किस आयोग ने OBC के लिए 27% आरक्षण की सिफारिश की थी?",
+      "optionsEn": [
+        "Mandal Commission",
+        "Narasimham Committee",
+        "Sarkaria Commission",
+        "Kaka Kalelkar Commission"
+      ],
+      "optionsHi": [
+        "Mandal Commission",
+        "Narasimham Committee",
+        "Sarkaria Commission",
+        "Kaka Kalelkar Commission"
+      ],
+      "correctIndex": 0,
+      "trick": "B.P. Mandal Commission (1979) -> '27% OBC quota'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q093",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What is the GST slab rate structure traditionally introduced in India (excluding cess)?",
+      "questionHi": "भारत में सामान्यतः लागू GST कर दरों की मुख्य श्रेणियाँ कौन-सी हैं?",
+      "optionsEn": [
+        "5%, 10%, 18%, 30%",
+        "0%, 10%, 15%, 20%",
+        "0%, 5%, 12%, 18%, 28%",
+        "2%, 6%, 12%, 24%"
+      ],
+      "optionsHi": [
+        "5%, 10%, 18%, 30%",
+        "0%, 10%, 15%, 20%",
+        "0%, 5%, 12%, 18%, 28%",
+        "2%, 6%, 12%, 24%"
+      ],
+      "correctIndex": 2,
+      "trick": "Classic 4 main slabs: '5%, 12%, 18%, 28%' (+0% essential)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q094",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Which institution calculates and publishes the Consumer Price Index (CPI - Combined) in India?",
+      "questionHi": "भारत में उपभोक्ता मूल्य सूचकांक (CPI - संयुक्त) कौन जारी करता है?",
+      "optionsEn": [
+        "RBI",
+        "SEBI",
+        "Finance Commission",
+        "NSO (National Statistical Office)"
+      ],
+      "optionsHi": [
+        "RBI",
+        "SEBI",
+        "Finance Commission",
+        "NSO (National Statistical Office)"
+      ],
+      "correctIndex": 3,
+      "trick": "NSO (MoSPI) releases CPI & GDP; Office of Economic Adviser releases WPI!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q095",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the first Chief Election Commissioner of India?",
+      "questionHi": "भारत के प्रथम मुख्य चुनाव आयुक्त कौन थे?",
+      "optionsEn": [
+        "G.V. Mavalankar",
+        "Sukumar Sen",
+        "T.N. Seshan",
+        "H.J. Kania"
+      ],
+      "optionsHi": [
+        "G.V. Mavalankar",
+        "Sukumar Sen",
+        "T.N. Seshan",
+        "H.J. Kania"
+      ],
+      "correctIndex": 1,
+      "trick": "1st CEC = 'Sukumar Sen'; 1st LS Speaker = 'G.V. Mavalankar'; 1st CJI = 'H.J. Kania'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q096",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the first Speaker of the Lok Sabha?",
+      "questionHi": "लोकसभा के प्रथम अध्यक्ष (स्पीकर) कौन थे?",
+      "optionsEn": [
+        "M. Ananthasayanam Ayyangar",
+        "Sukumar Sen",
+        "Hukam Singh",
+        "G.V. Mavalankar"
+      ],
+      "optionsHi": [
+        "M. Ananthasayanam Ayyangar",
+        "Sukumar Sen",
+        "Hukam Singh",
+        "G.V. Mavalankar"
+      ],
+      "correctIndex": 3,
+      "trick": "Father of Lok Sabha = 'Ganesh Vasudev Mavalankar'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q097",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "Who was the first Chief Justice of India?",
+      "questionHi": "भारत के प्रथम मुख्य न्यायाधीश (CJI) कौन थे?",
+      "optionsEn": [
+        "S.R. Das",
+        "B.K. Mukherjea",
+        "H.J. Kania",
+        "M. Patanjali Sastri"
+      ],
+      "optionsHi": [
+        "S.R. Das",
+        "B.K. Mukherjea",
+        "H.J. Kania",
+        "M. Patanjali Sastri"
+      ],
+      "correctIndex": 2,
+      "trick": "Supreme Court ke 1st CJI = 'Harilal Jekisundas Kania'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q098",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "In which year was the Right to Information (RTI) Act enacted in India?",
+      "questionHi": "भारत में सूचना का अधिकार (RTI) अधिनियम किस वर्ष लागू हुआ?",
+      "optionsEn": [
+        "2002",
+        "2013",
+        "2005",
+        "2009"
+      ],
+      "optionsHi": [
+        "2002",
+        "2013",
+        "2005",
+        "2009"
+      ],
+      "correctIndex": 2,
+      "trick": "12 October '2005' = RTI Act (right to ask govt)!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q099",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "In which year was the MGNREGA (National Rural Employment Guarantee Act) passed?",
+      "questionHi": "मनरेगा (MGNREGA) अधिनियम किस वर्ष पारित किया गया था?",
+      "optionsEn": [
+        "2005 (implemented 2006)",
+        "2010",
+        "2008",
+        "2004"
+      ],
+      "optionsHi": [
+        "2005 (implemented 2006)",
+        "2010",
+        "2008",
+        "2004"
+      ],
+      "correctIndex": 0,
+      "trick": "Act passed '2005', 100 din ka kaam scheme launched Feb '2006'!"
+    },
+    {
+      "id": "gs_eco_polity_pre_100_q100",
+      "ruleId": 0,
+      "topic": "Economy & Polity",
+      "questionEn": "What does a 'Hard Currency' refer to in international economics?",
+      "questionHi": "अंतर्राष्ट्रीय अर्थशास्त्र में 'हार्ड करेंसी' (कठोर मुद्रा) का क्या अर्थ है?",
+      "optionsEn": [
+        "Non-convertible local currency",
+        "Gold-backed historic currency",
+        "Coin currency only",
+        "Globally trusted currency with stable value (e.g., USD, EUR, JPY)"
+      ],
+      "optionsHi": [
+        "Non-convertible local currency",
+        "Gold-backed historic currency",
+        "Coin currency only",
+        "Globally trusted currency with stable value (e.g., USD, EUR, JPY)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sab desh khushi se lein (USD, Euro, Pound) = 'Hard Currency'!"
+    }
+  ]
+}

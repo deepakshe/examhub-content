@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -78,6 +78,111 @@
           "questionCount": 100,
           "assetPath": "chapters/static_states_gi_first_world_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_states_gi_first_world_100.json"
+        },
+        {
+          "id": "static_states_uts_100",
+          "subject": "Static GK",
+          "title": "States, UTs, Capitals & Indian Firsts (100 PYQs)",
+          "subtitle": "High-yield SSC & Railway States, Borders, Capitals & Firsts",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/static_states_uts_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_states_uts_100.json"
+        },
+        {
+          "id": "static_passes_ports_100",
+          "subject": "Static GK",
+          "title": "Mountain Passes, Ports, Airports & Borders (100 PYQs)",
+          "subtitle": "Passes, Major Ports, International Airports & Boundary Lines",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/static_passes_ports_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_passes_ports_100.json"
+        },
+        {
+          "id": "static_sports_trophies_100",
+          "subject": "Static GK",
+          "title": "Sports Trophies, Cups, Stadiums & Terms (100 PYQs)",
+          "subtitle": "Hockey, Football, Cricket, Badminton & Grand Slam PYQs",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/static_sports_trophies_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_sports_trophies_100.json"
+        },
+        {
+          "id": "static_dance_music_100",
+          "subject": "Static GK",
+          "title": "Classical & Folk Dances, Music & Instruments (100 PYQs)",
+          "subtitle": "8 Classical Dances, Folk Dances, Gharanas & Instruments",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/static_dance_music_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_dance_music_100.json"
+        },
+        {
+          "id": "static_books_authors_100",
+          "subject": "Static GK",
+          "title": "Books, Authors, Awards & Honours (100 PYQs)",
+          "subtitle": "Ancient, Medieval & Modern Books, Nobel & Bharat Ratna",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/static_books_authors_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_books_authors_100.json"
+        },
+        {
+          "id": "static_days_orgs_100",
+          "subject": "Static GK",
+          "title": "Important Days, Orgs & Head Quarters (100 PYQs)",
+          "subtitle": "UN Agencies, Global Orgs, HQ & National/World Days",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/static_days_orgs_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_days_orgs_100.json"
+        },
+        {
+          "id": "static_monuments_unesco_100",
+          "subject": "Static GK",
+          "title": "Monuments, Temples, Cities & Nicknames (100 PYQs)",
+          "subtitle": "UNESCO Sites, Famous Temples, Riverbank Cities & Nicknames",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/static_monuments_unesco_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_monuments_unesco_100.json"
         }
       ]
     },
@@ -220,6 +325,111 @@
           "questionCount": 100,
           "assetPath": "chapters/gs_computer_banking_vol2_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_computer_banking_vol2_100.json"
+        },
+        {
+          "id": "gs_physics_pre_100",
+          "subject": "General Studies (GS)",
+          "title": "Physics: SI Units, Optics, Electricity & Laws (100 PYQs)",
+          "subtitle": "SSC CGL/CHSL & Railway Physics Core Revision",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/gs_physics_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_physics_pre_100.json"
+        },
+        {
+          "id": "gs_chemistry_pre_100",
+          "subject": "General Studies (GS)",
+          "title": "Chemistry: Formulas, Periodic Table & Acids (100 PYQs)",
+          "subtitle": "Daily-life Chemical Names, Alloys, Gases & pH Values",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/gs_chemistry_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_chemistry_pre_100.json"
+        },
+        {
+          "id": "gs_biology_pre_100",
+          "subject": "General Studies (GS)",
+          "title": "Biology: Cell, Vitamins, Diseases & Body (100 PYQs)",
+          "subtitle": "Human Systems, Deficiencies, Blood Groups & Plant Biology",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/gs_biology_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_biology_pre_100.json"
+        },
+        {
+          "id": "gs_india_geo_pre_100",
+          "subject": "General Studies (GS)",
+          "title": "Indian Geography: Rivers, Soil, Climate & Crops (100 PYQs)",
+          "subtitle": "Drainage Systems, Soils, Monsoons & Mountain Ranges",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/gs_india_geo_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_india_geo_pre_100.json"
+        },
+        {
+          "id": "gs_world_geo_pre_100",
+          "subject": "General Studies (GS)",
+          "title": "World Geography: Oceans, Straits, Deserts & Planets (100 PYQs)",
+          "subtitle": "Trenches, Grasslands, Solar System & Atmosphere",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/gs_world_geo_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_world_geo_pre_100.json"
+        },
+        {
+          "id": "gs_medieval_hist_pre_100",
+          "subject": "General Studies (GS)",
+          "title": "Medieval History: Sultanate, Mughals & Marathas (100 PYQs)",
+          "subtitle": "Delhi Sultanate, Battles, Mughals & Bhakti-Sufi Movement",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/gs_medieval_hist_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_medieval_hist_pre_100.json"
+        },
+        {
+          "id": "gs_eco_polity_pre_100",
+          "subject": "General Studies (GS)",
+          "title": "Polity & Economy: Articles, FYPs, RBI & Budget (100 PYQs)",
+          "subtitle": "Constitutional Bodies, Amendments, Inflation & Banking",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/gs_eco_polity_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_eco_polity_pre_100.json"
         }
       ]
     },
@@ -556,6 +766,66 @@
           "questionCount": 100,
           "assetPath": "chapters/eng_idioms_desi_ch05_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_idioms_desi_ch05_100.json"
+        },
+        {
+          "id": "eng_ows_desi_ch01_100",
+          "subject": "English Mastery",
+          "title": "One-Word Substitutions Part 1 (100 Desi PYQs)",
+          "subtitle": "Phobias, Manias, Killings, Govt & Study Roots",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/eng_ows_desi_ch01_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_ows_desi_ch01_100.json"
+        },
+        {
+          "id": "eng_ows_desi_ch02_100",
+          "subject": "English Mastery",
+          "title": "One-Word Substitutions Part 2 (100 Desi PYQs)",
+          "subtitle": "Personality, Professions, Literature & Places OWS",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/eng_ows_desi_ch02_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_ows_desi_ch02_100.json"
+        },
+        {
+          "id": "eng_prep_phrasal_100",
+          "subject": "English Mastery",
+          "title": "Fixed Prepositions & Phrasal Verbs (100 PYQs)",
+          "subtitle": "High-frequency Preposition Traps & Phrasal Verbs",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/eng_prep_phrasal_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_prep_phrasal_100.json"
+        },
+        {
+          "id": "eng_voice_narration_100",
+          "subject": "English Mastery",
+          "title": "Active-Passive Voice & Narration (100 PYQs)",
+          "subtitle": "Direct-Indirect & Voice Transformation Exam Drill",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/eng_voice_narration_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_voice_narration_100.json"
         }
       ]
     },

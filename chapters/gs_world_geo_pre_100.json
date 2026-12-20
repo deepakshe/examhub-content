@@ -1,0 +1,2115 @@
+{
+  "id": "gs_world_geo_pre_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "World Geography: Oceans, Straits, Deserts & Planets (100 PYQs)",
+  "subtitle": "Trenches, Grasslands, Solar System & Atmosphere",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "gs_world_geo_pre_100_q001",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest continent in the world by area and population?",
+      "questionHi": "क्षेत्रफल और जनसंख्या की दृष्टि से विश्व का सबसे बड़ा महाद्वीप कौन-सा है?",
+      "optionsEn": [
+        "Asia",
+        "North America",
+        "Africa",
+        "Europe"
+      ],
+      "optionsHi": [
+        "Asia",
+        "North America",
+        "Africa",
+        "Europe"
+      ],
+      "correctIndex": 0,
+      "trick": "Sabse bada 'Asia'; #2 Africa; Sabse chota 'Australia'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q002",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the smallest continent in the world by area?",
+      "questionHi": "क्षेत्रफल की दृष्टि से विश्व का सबसे छोटा महाद्वीप कौन-सा है?",
+      "optionsEn": [
+        "Antarctica",
+        "Australia",
+        "Europe",
+        "South America"
+      ],
+      "optionsHi": [
+        "Antarctica",
+        "Australia",
+        "Europe",
+        "South America"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse chota continent = 'Australia' (island continent)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q003",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the only continent through which the Equator, Tropic of Cancer, and Tropic of Capricorn all pass?",
+      "questionHi": "एकमात्र महाद्वीप कौन-सा है जिससे भूमध्य रेखा, कर्क रेखा और मकर रेखा तीनों गुजरती हैं?",
+      "optionsEn": [
+        "Africa",
+        "South America",
+        "Asia",
+        "North America"
+      ],
+      "optionsHi": [
+        "Africa",
+        "South America",
+        "Asia",
+        "North America"
+      ],
+      "correctIndex": 0,
+      "trick": "Teeno main lines cross karein = 'Africa' (Dark Continent)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q004",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the longest mountain range on land in the world?",
+      "questionHi": "विश्व की सबसे लंबी पर्वत श्रृंखला कौन-सी है?",
+      "optionsEn": [
+        "Andes (South America)",
+        "Alps",
+        "Himalayas",
+        "Rockies"
+      ],
+      "optionsHi": [
+        "Andes (South America)",
+        "Alps",
+        "Himalayas",
+        "Rockies"
+      ],
+      "correctIndex": 0,
+      "trick": "Lambi = 'Andes' (~7000 km); Unchi = 'Himalayas' (Everest)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q005",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the highest mountain peak in the world?",
+      "questionHi": "विश्व की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "optionsEn": [
+        "Kanchenjunga",
+        "Lhotse",
+        "K2",
+        "Mount Everest (8848.86 m)"
+      ],
+      "optionsHi": [
+        "Kanchenjunga",
+        "Lhotse",
+        "K2",
+        "Mount Everest (8848.86 m)"
+      ],
+      "correctIndex": 3,
+      "trick": "Nepal mein 'Sagarmatha', Tibet mein 'Chomolungma' = Mount Everest!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q006",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the highest peak of the Andes mountain range?",
+      "questionHi": "एंडीज़ पर्वत श्रृंखला की सबसे ऊँची चोटी कौन-सी है?",
+      "optionsEn": [
+        "Mount Elbrus",
+        "Mount Kilimanjaro",
+        "Mount McKinley",
+        "Mount Aconcagua"
+      ],
+      "optionsHi": [
+        "Mount Elbrus",
+        "Mount Kilimanjaro",
+        "Mount McKinley",
+        "Mount Aconcagua"
+      ],
+      "correctIndex": 3,
+      "trick": "South America ka king = 'Aconcagua' (Argentina)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q007",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the highest mountain peak in Africa?",
+      "questionHi": "अफ्रीका महाद्वीप की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "optionsEn": [
+        "Mount Kilimanjaro (Tanzania)",
+        "Mount Atlas",
+        "Mount Elbrus",
+        "Mount Kenya"
+      ],
+      "optionsHi": [
+        "Mount Kilimanjaro (Tanzania)",
+        "Mount Atlas",
+        "Mount Elbrus",
+        "Mount Kenya"
+      ],
+      "correctIndex": 0,
+      "trick": "Akela khada volcano = 'Kilimanjaro' (Tanzania)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q008",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the highest mountain peak in Europe?",
+      "questionHi": "यूरोप महाद्वीप की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "optionsEn": [
+        "Mont Blanc",
+        "Mount Elbrus (Caucasus, Russia)",
+        "Matterhorn",
+        "Mount Olympus"
+      ],
+      "optionsHi": [
+        "Mont Blanc",
+        "Mount Elbrus (Caucasus, Russia)",
+        "Matterhorn",
+        "Mount Olympus"
+      ],
+      "correctIndex": 1,
+      "trick": "Europe ka top = 'Mount Elbrus' (Russia)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q009",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the highest mountain peak in North America?",
+      "questionHi": "उत्तरी अमेरिका महाद्वीप की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "optionsEn": [
+        "Mount St. Helens",
+        "Mount Logan",
+        "Denali (Mount McKinley, Alaska)",
+        "Mount Rainier"
+      ],
+      "optionsHi": [
+        "Mount St. Helens",
+        "Mount Logan",
+        "Denali (Mount McKinley, Alaska)",
+        "Mount Rainier"
+      ],
+      "correctIndex": 2,
+      "trick": "North America = 'Denali' (Alaska, USA)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q010",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which mountain range separates Europe from Asia?",
+      "questionHi": "कौन-सी पर्वत श्रृंखला यूरोप को एशिया से अलग करती है?",
+      "optionsEn": [
+        "Ural Mountains",
+        "Alps",
+        "Pyrenees",
+        "Carpathians"
+      ],
+      "optionsHi": [
+        "Ural Mountains",
+        "Alps",
+        "Pyrenees",
+        "Carpathians"
+      ],
+      "correctIndex": 0,
+      "trick": "Russia ke beech deewar = 'Ural Mountains' (aur Caspian Sea)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q011",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest hot desert in the world?",
+      "questionHi": "विश्व का सबसे बड़ा गर्म मरुस्थल कौन-सा है?",
+      "optionsEn": [
+        "Gobi Desert",
+        "Sahara Desert (Africa)",
+        "Kalahari Desert",
+        "Arabian Desert"
+      ],
+      "optionsHi": [
+        "Gobi Desert",
+        "Sahara Desert (Africa)",
+        "Kalahari Desert",
+        "Arabian Desert"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse bada desert overall = Antarctica (cold); Sabse bada HOT desert = 'Sahara'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q012",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest cold desert in Asia?",
+      "questionHi": "एशिया का सबसे बड़ा ठंडा मरुस्थल कौन-सा है?",
+      "optionsEn": [
+        "Thar",
+        "Taklamakan",
+        "Gobi Desert (Mongolia-China)",
+        "Karakum"
+      ],
+      "optionsHi": [
+        "Thar",
+        "Taklamakan",
+        "Gobi Desert (Mongolia-China)",
+        "Karakum"
+      ],
+      "correctIndex": 2,
+      "trick": "Gobi (gobhi nahi!) = thanda desert in Mongolia/China!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q013",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which desert in Chile is known as the driest non-polar desert on Earth?",
+      "questionHi": "चिली में स्थित कौन-सा मरुस्थल पृथ्वी का सबसे शुष्क (गैर-ध्रुवीय) मरुस्थल है?",
+      "optionsEn": [
+        "Mojave Desert",
+        "Namib Desert",
+        "Sahara Desert",
+        "Atacama Desert"
+      ],
+      "optionsHi": [
+        "Mojave Desert",
+        "Namib Desert",
+        "Sahara Desert",
+        "Atacama Desert"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse sookha desert = 'Atacama' (Chile, South America)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q014",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "The Kalahari Desert is located in which region of the world?",
+      "questionHi": "कालाहारी मरुस्थल विश्व के किस क्षेत्र में स्थित है?",
+      "optionsEn": [
+        "Southern Africa (Botswana/Namibia/South Africa)",
+        "Central Asia",
+        "North Africa",
+        "Australia"
+      ],
+      "optionsHi": [
+        "Southern Africa (Botswana/Namibia/South Africa)",
+        "Central Asia",
+        "North Africa",
+        "Australia"
+      ],
+      "correctIndex": 0,
+      "trick": "Bushmen जनजाति wala desert = 'Kalahari' (Southern Africa)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q015",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "The Great Victoria and Gibson Deserts are located in which country?",
+      "questionHi": "ग्रेट विक्टोरिया और गिब्सन मरुस्थल किस देश में स्थित हैं?",
+      "optionsEn": [
+        "South Africa",
+        "Australia",
+        "China",
+        "USA"
+      ],
+      "optionsHi": [
+        "South Africa",
+        "Australia",
+        "China",
+        "USA"
+      ],
+      "correctIndex": 1,
+      "trick": "Great Sandy, Gibson, Simpson, Great Victoria — sab 'Australia' mein!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q016",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the temperate grassland of North America called?",
+      "questionHi": "उत्तरी अमेरिका के शीतोष्ण घास के मैदान को क्या कहा जाता है?",
+      "optionsEn": [
+        "Velds",
+        "Prairies",
+        "Pampas",
+        "Steppes"
+      ],
+      "optionsHi": [
+        "Velds",
+        "Prairies",
+        "Pampas",
+        "Steppes"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'USA-Prairies' = Breadbasket of the world!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q017",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the temperate grassland of Argentina (South America) called?",
+      "questionHi": "अर्जेंटीना (दक्षिण अमेरिका) के शीतोष्ण घास के मैदान को क्या कहा जाता है?",
+      "optionsEn": [
+        "Prairies",
+        "Savanna",
+        "Pampas",
+        "Downs"
+      ],
+      "optionsHi": [
+        "Prairies",
+        "Savanna",
+        "Pampas",
+        "Downs"
+      ],
+      "correctIndex": 2,
+      "trick": "Pampas = 'Argentina' (South America)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q018",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the temperate grassland of South Africa called?",
+      "questionHi": "दक्षिण अफ्रीका के शीतोष्ण घास के मैदान को क्या कहा जाता है?",
+      "optionsEn": [
+        "Steppes",
+        "Downs",
+        "Pustaz",
+        "Veld"
+      ],
+      "optionsHi": [
+        "Steppes",
+        "Downs",
+        "Pustaz",
+        "Veld"
+      ],
+      "correctIndex": 3,
+      "trick": "South Africa mein 'Veld' (gold/diamonds region)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q019",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the temperate grassland of Australia called?",
+      "questionHi": "ऑस्ट्रेलिया के शीतोष्ण घास के मैदान को क्या कहा जाता है?",
+      "optionsEn": [
+        "Downs",
+        "Pampas",
+        "Prairies",
+        "Canterbury"
+      ],
+      "optionsHi": [
+        "Downs",
+        "Pampas",
+        "Prairies",
+        "Canterbury"
+      ],
+      "correctIndex": 0,
+      "trick": "Australia neeche (Down Under) hai -> 'Downs'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q020",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the temperate grassland of Eurasia (Russia/Ukraine/Central Asia) called?",
+      "questionHi": "यूरेशिया (रूस/यूक्रेन) के शीतोष्ण घास के मैदान को क्या कहा जाता है?",
+      "optionsEn": [
+        "Savanna",
+        "Campos",
+        "Llanos",
+        "Steppes"
+      ],
+      "optionsHi": [
+        "Savanna",
+        "Campos",
+        "Llanos",
+        "Steppes"
+      ],
+      "correctIndex": 3,
+      "trick": "Tree-less steppe belt = 'Steppes' (Eurasia)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q021",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the tropical grassland of Africa known as?",
+      "questionHi": "अफ्रीका के उष्णकटिबंधीय घास के मैदान को क्या कहा जाता है?",
+      "optionsEn": [
+        "Pampas",
+        "Savanna",
+        "Prairies",
+        "Velds"
+      ],
+      "optionsHi": [
+        "Pampas",
+        "Savanna",
+        "Prairies",
+        "Velds"
+      ],
+      "correctIndex": 1,
+      "trick": "Big Game Country (Sher-Zebra) = 'Savanna'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q022",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the temperate grassland of Hungary called?",
+      "questionHi": "हंगरी के शीतोष्ण घास के मैदान को क्या कहा जाता है?",
+      "optionsEn": [
+        "Canterbury",
+        "Pustaz",
+        "Downs",
+        "Steppes"
+      ],
+      "optionsHi": [
+        "Canterbury",
+        "Pustaz",
+        "Downs",
+        "Steppes"
+      ],
+      "correctIndex": 1,
+      "trick": "Hungary mein 'Pustaz' (Pusta)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q023",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which grassland is located in New Zealand?",
+      "questionHi": "न्यूज़ीलैंड में कौन-सा शीतोष्ण घास का मैदान स्थित है?",
+      "optionsEn": [
+        "Velds",
+        "Canterbury",
+        "Llanos",
+        "Downs"
+      ],
+      "optionsHi": [
+        "Velds",
+        "Canterbury",
+        "Llanos",
+        "Downs"
+      ],
+      "correctIndex": 1,
+      "trick": "NZ cricket ground bhi hai -> 'Canterbury'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q024",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the longest river in the world?",
+      "questionHi": "विश्व की सबसे लंबी नदी कौन-सी है?",
+      "optionsEn": [
+        "Yangtze River",
+        "Nile River (Africa)",
+        "Mississippi River",
+        "Amazon River"
+      ],
+      "optionsHi": [
+        "Yangtze River",
+        "Nile River (Africa)",
+        "Mississippi River",
+        "Amazon River"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse lambi = 'Nile' (Africa); Sabse badi (water volume) = 'Amazon' (South America)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q025",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest river in the world by water volume (discharge)?",
+      "questionHi": "जल प्रवाह (आयतन) की दृष्टि से विश्व की सबसे बड़ी नदी कौन-सी है?",
+      "optionsEn": [
+        "Nile River",
+        "Amazon River",
+        "Congo River",
+        "Ganga River"
+      ],
+      "optionsHi": [
+        "Nile River",
+        "Amazon River",
+        "Congo River",
+        "Ganga River"
+      ],
+      "correctIndex": 1,
+      "trick": "Badi/chaudi = 'Amazon' (South America)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q026",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which river crosses the Equator twice?",
+      "questionHi": "कौन-सी नदी भूमध्य रेखा (Equator) को दो बार काटती है?",
+      "optionsEn": [
+        "Congo (Zaire) River",
+        "Nile River",
+        "Limpopo River",
+        "Mahi River"
+      ],
+      "optionsHi": [
+        "Congo (Zaire) River",
+        "Nile River",
+        "Limpopo River",
+        "Mahi River"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'M-C-L': Mahi (Cancer), 'Congo' (Equator), Limpopo (Capricorn)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q027",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which river crosses the Tropic of Capricorn twice?",
+      "questionHi": "कौन-सी नदी मकर रेखा (Tropic of Capricorn) को दो बार काटती है?",
+      "optionsEn": [
+        "Limpopo River",
+        "Zambezi River",
+        "Congo River",
+        "Mahi River"
+      ],
+      "optionsHi": [
+        "Limpopo River",
+        "Zambezi River",
+        "Congo River",
+        "Mahi River"
+      ],
+      "correctIndex": 0,
+      "trick": "Capricorn ko 2 baar kaate = 'Limpopo' (Southern Africa)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q028",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the deepest lake in the world?",
+      "questionHi": "विश्व की सबसे गहरी झील कौन-सी है?",
+      "optionsEn": [
+        "Caspian Sea",
+        "Lake Superior",
+        "Lake Tanganyika",
+        "Lake Baikal (Russia)"
+      ],
+      "optionsHi": [
+        "Caspian Sea",
+        "Lake Superior",
+        "Lake Tanganyika",
+        "Lake Baikal (Russia)"
+      ],
+      "correctIndex": 3,
+      "trick": "Siberia ki 'Baikal' (~1642 m) = deepest + oldest freshwater lake!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q029",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest freshwater lake in the world by surface area?",
+      "questionHi": "सतही क्षेत्रफल की दृष्टि से विश्व की सबसे बड़ी मीठे पानी की झील कौन-सी है?",
+      "optionsEn": [
+        "Lake Michigan",
+        "Lake Victoria",
+        "Lake Superior",
+        "Lake Baikal"
+      ],
+      "optionsHi": [
+        "Lake Michigan",
+        "Lake Victoria",
+        "Lake Superior",
+        "Lake Baikal"
+      ],
+      "correctIndex": 2,
+      "trick": "North America ki Great Lakes mein 'Superior' sabse bada!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q030",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest lake (saltwater inland sea) in the world by area?",
+      "questionHi": "क्षेत्रफल के अनुसार विश्व की सबसे बड़ी झील (खारे पानी की) कौन-सी है?",
+      "optionsEn": [
+        "Aral Sea",
+        "Lake Superior",
+        "Caspian Sea",
+        "Dead Sea"
+      ],
+      "optionsHi": [
+        "Aral Sea",
+        "Lake Superior",
+        "Caspian Sea",
+        "Dead Sea"
+      ],
+      "correctIndex": 2,
+      "trick": "Naam sea par hai lake = 'Caspian Sea'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q031",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the highest waterfall in the world?",
+      "questionHi": "विश्व का सबसे ऊँचा जलप्रपात कौन-सा है?",
+      "optionsEn": [
+        "Angel Falls (Venezuela)",
+        "Victoria Falls",
+        "Niagara Falls",
+        "Tugela Falls"
+      ],
+      "optionsHi": [
+        "Angel Falls (Venezuela)",
+        "Victoria Falls",
+        "Niagara Falls",
+        "Tugela Falls"
+      ],
+      "correctIndex": 0,
+      "trick": "World highest = 'Angel Falls' (979 m, Venezuela)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q032",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest coral reef system in the world?",
+      "questionHi": "विश्व की सबसे बड़ी प्रवाल भित्ति (Coral Reef) प्रणाली कौन-सी है?",
+      "optionsEn": [
+        "Belize Barrier Reef",
+        "Great Barrier Reef (Australia)",
+        "Lakshadweep Reef",
+        "Maldives Atoll"
+      ],
+      "optionsHi": [
+        "Belize Barrier Reef",
+        "Great Barrier Reef (Australia)",
+        "Lakshadweep Reef",
+        "Maldives Atoll"
+      ],
+      "correctIndex": 1,
+      "trick": "Australia ke NE coast pe = 'Great Barrier Reef'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q033",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the largest island in the world?",
+      "questionHi": "विश्व का सबसे बड़ा द्वीप (Island) कौन-सा है?",
+      "optionsEn": [
+        "Greenland",
+        "Borneo",
+        "New Guinea",
+        "Madagascar"
+      ],
+      "optionsHi": [
+        "Greenland",
+        "Borneo",
+        "New Guinea",
+        "Madagascar"
+      ],
+      "correctIndex": 0,
+      "trick": "Denmark ke under 'Greenland' = duniya ka sabse bada island!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q034",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which ocean is the largest and deepest in the world?",
+      "questionHi": "विश्व का सबसे बड़ा और सबसे गहरा महासागर कौन-सा है?",
+      "optionsEn": [
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean"
+      ],
+      "optionsHi": [
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean"
+      ],
+      "correctIndex": 0,
+      "trick": "Sabse bada = 'Pacific Ocean' (Mariana Trench yahin hai)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q035",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the deepest known trench in the Earth's oceans?",
+      "questionHi": "पृथ्वी के महासागरों की सबसे गहरी खाई (Trench) कौन-सी है?",
+      "optionsEn": [
+        "Mariana Trench (Challenger Deep)",
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Tonga Trench"
+      ],
+      "optionsHi": [
+        "Mariana Trench (Challenger Deep)",
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Tonga Trench"
+      ],
+      "correctIndex": 0,
+      "trick": "Pacific Ocean mein ~11 km gehri = 'Mariana Trench'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q036",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which ocean is shaped like the letter 'S'?",
+      "questionHi": "किस महासागर का आकार अंग्रेजी के अक्षर 'S' जैसा है?",
+      "optionsEn": [
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Southern Ocean"
+      ],
+      "optionsHi": [
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Southern Ocean"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse busy trade ocean 'S' shape = 'Atlantic Ocean'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q037",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which strait separates Asia (Russia) from North America (USA)?",
+      "questionHi": "कौन-सी जलडमरूमध्य (Strait) एशिया को उत्तरी अमेरिका से अलग करती है?",
+      "optionsEn": [
+        "Palk Strait",
+        "Strait of Malacca",
+        "Strait of Gibraltar",
+        "Bering Strait"
+      ],
+      "optionsHi": [
+        "Palk Strait",
+        "Strait of Malacca",
+        "Strait of Gibraltar",
+        "Bering Strait"
+      ],
+      "correctIndex": 3,
+      "trick": "Date line ke paas 'Bering Strait' (Russia-Alaska)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q038",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which strait is known as the 'Key to the Mediterranean Sea'?",
+      "questionHi": "किस जलडमरूमध्य को 'भूमध्य सागर की कुंजी' कहा जाता है?",
+      "optionsEn": [
+        "Suez Canal",
+        "Strait of Gibraltar",
+        "Bosporus Strait",
+        "Strait of Hormuz"
+      ],
+      "optionsHi": [
+        "Suez Canal",
+        "Strait of Gibraltar",
+        "Bosporus Strait",
+        "Strait of Hormuz"
+      ],
+      "correctIndex": 1,
+      "trick": "Europe (Spain) & Africa (Morocco) ke beech = 'Gibraltar Strait'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q039",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which strait connects the Indian Ocean to the South China Sea?",
+      "questionHi": "कौन-सा जलडमरूमध्य हिंद महासागर को दक्षिण चीन सागर से जोड़ता है?",
+      "optionsEn": [
+        "Strait of Malacca",
+        "Strait of Hormuz",
+        "Bab-el-Mandeb",
+        "Bering Strait"
+      ],
+      "optionsHi": [
+        "Strait of Malacca",
+        "Strait of Hormuz",
+        "Bab-el-Mandeb",
+        "Bering Strait"
+      ],
+      "correctIndex": 0,
+      "trick": "World ka busiest shipping lane = 'Malacca Strait'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q040",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which strait separates India from Sri Lanka?",
+      "questionHi": "कौन-सा जलडमरूमध्य भारत को श्रीलंका से अलग करता है?",
+      "optionsEn": [
+        "Duncan Passage",
+        "Palk Strait",
+        "Sunda Strait",
+        "Malacca Strait"
+      ],
+      "optionsHi": [
+        "Duncan Passage",
+        "Palk Strait",
+        "Sunda Strait",
+        "Malacca Strait"
+      ],
+      "correctIndex": 1,
+      "trick": "India-SL ke beech = 'Palk Strait' & Gulf of Mannar!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q041",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which strait connects the Persian Gulf to the Gulf of Oman (oil chokepoint)?",
+      "questionHi": "कौन-सा जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है?",
+      "optionsEn": [
+        "Strait of Hormuz",
+        "Bosporus Strait",
+        "Bab-el-Mandeb",
+        "Suez Canal"
+      ],
+      "optionsHi": [
+        "Strait of Hormuz",
+        "Bosporus Strait",
+        "Bab-el-Mandeb",
+        "Suez Canal"
+      ],
+      "correctIndex": 0,
+      "trick": "Tel ka sabse bada chokepoint = 'Strait of Hormuz'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q042",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which man-made canal connects the Mediterranean Sea to the Red Sea?",
+      "questionHi": "कौन-सी मानव-निर्मित नहर भूमध्य सागर को लाल सागर से जोड़ती है?",
+      "optionsEn": [
+        "Erie Canal",
+        "Panama Canal",
+        "Kiel Canal",
+        "Suez Canal"
+      ],
+      "optionsHi": [
+        "Erie Canal",
+        "Panama Canal",
+        "Kiel Canal",
+        "Suez Canal"
+      ],
+      "correctIndex": 3,
+      "trick": "Egypt ki 'Suez Canal' (1869) — Europe-India shortcut!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q043",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which canal connects the Atlantic Ocean to the Pacific Ocean?",
+      "questionHi": "कौन-सी नहर अटलांटिक महासागर को प्रशांत महासागर से जोड़ती है?",
+      "optionsEn": [
+        "Panama Canal",
+        "Corinth Canal",
+        "Kiel Canal",
+        "Suez Canal"
+      ],
+      "optionsHi": [
+        "Panama Canal",
+        "Corinth Canal",
+        "Kiel Canal",
+        "Suez Canal"
+      ],
+      "correctIndex": 0,
+      "trick": "Americas ko kaat ke bani = 'Panama Canal' (1914)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q044",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which canal connects the North Sea to the Baltic Sea?",
+      "questionHi": "कौन-सी नहर उत्तरी सागर को बाल्टिक सागर से जोड़ती है?",
+      "optionsEn": [
+        "Kiel Canal",
+        "Suez Link",
+        "Suez Canal",
+        "Panama Canal"
+      ],
+      "optionsHi": [
+        "Kiel Canal",
+        "Suez Link",
+        "Suez Canal",
+        "Panama Canal"
+      ],
+      "correctIndex": 0,
+      "trick": "Germany ki 'Kiel Canal' = North Sea to Baltic Sea!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q045",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which ocean current is a warm current flowing in the Atlantic Ocean?",
+      "questionHi": "निम्नलिखित में से कौन-सी अटलांटिक महासागर की एक गर्म जलधारा है?",
+      "optionsEn": [
+        "Labrador Current",
+        "Canary Current",
+        "Benguela Current",
+        "Gulf Stream"
+      ],
+      "optionsHi": [
+        "Labrador Current",
+        "Canary Current",
+        "Benguela Current",
+        "Gulf Stream"
+      ],
+      "correctIndex": 3,
+      "trick": "Western Europe ko garam rakhe = 'Gulf Stream' (warm current)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q046",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which cold ocean current flows along the west coast of South America and causes El Niño disruption?",
+      "questionHi": "दक्षिण अमेरिका के पश्चिमी तट पर बहने वाली ठंडी जलधारा कौन-सी है?",
+      "optionsEn": [
+        "Brazil Current",
+        "Humboldt (Peru) Current",
+        "Gulf Stream",
+        "Kuroshio Current"
+      ],
+      "optionsHi": [
+        "Brazil Current",
+        "Humboldt (Peru) Current",
+        "Gulf Stream",
+        "Kuroshio Current"
+      ],
+      "correctIndex": 1,
+      "trick": "Peru/Chile coast ki thandi dhara = 'Humboldt (Peru) Current'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q047",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which warm ocean current flows near Japan in the Pacific Ocean?",
+      "questionHi": "प्रशांत महासागर में जापान के पास बहने वाली गर्म जलधारा कौन-सी है?",
+      "optionsEn": [
+        "Kuroshio Current",
+        "California Current",
+        "Humboldt Current",
+        "Oyashio Current"
+      ],
+      "optionsHi": [
+        "Kuroshio Current",
+        "California Current",
+        "Humboldt Current",
+        "Oyashio Current"
+      ],
+      "correctIndex": 0,
+      "trick": "'Kuro-shio' = Warm (Black stream); 'Oya-shio' = Cold!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q048",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which cold current meets the warm Gulf Stream near Newfoundland, creating rich fishing grounds?",
+      "questionHi": "न्यूफाउंडलैंड के पास गर्म गल्फ स्ट्रीम से कौन-सी ठंडी धारा मिलती है?",
+      "optionsEn": [
+        "Labrador Current",
+        "Canary Current",
+        "Agulhas Current",
+        "Mozambique Current"
+      ],
+      "optionsHi": [
+        "Labrador Current",
+        "Canary Current",
+        "Agulhas Current",
+        "Mozambique Current"
+      ],
+      "correctIndex": 0,
+      "trick": "Grand Banks fishing heaven = 'Gulf Stream + Labrador'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q049",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which warm current is known as the 'Blanket of Europe'?",
+      "questionHi": "किस गर्म जलधारा को 'यूरोप का कंबल' कहा जाता है?",
+      "optionsEn": [
+        "North Atlantic Drift (Gulf Stream)",
+        "Canary Current",
+        "Labrador Current",
+        "Falkland Current"
+      ],
+      "optionsHi": [
+        "North Atlantic Drift (Gulf Stream)",
+        "Canary Current",
+        "Labrador Current",
+        "Falkland Current"
+      ],
+      "correctIndex": 0,
+      "trick": "Thand mein Europe ka port na jamne de = 'Gulf Stream / North Atlantic Drift'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q050",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the warm, dry local wind descending the eastern slopes of the Rocky Mountains called?",
+      "questionHi": "रॉकी पर्वत की पूर्वी ढलानों पर बहने वाली गर्म और शुष्क स्थानीय पवन को क्या कहते हैं?",
+      "optionsEn": [
+        "Mistral",
+        "Harmattan",
+        "Chinook",
+        "Foehn"
+      ],
+      "optionsHi": [
+        "Mistral",
+        "Harmattan",
+        "Chinook",
+        "Foehn"
+      ],
+      "correctIndex": 2,
+      "trick": "Snow-eater (barf khane wali) = 'Chinook' (USA/Canada)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q051",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which hot, dry wind in West Africa is known as the 'Doctor Wind'?",
+      "questionHi": "पश्चिम अफ्रीका की किस गर्म और शुष्क पवन को 'डॉक्टर विंड' कहा जाता है?",
+      "optionsEn": [
+        "Mistral",
+        "Harmattan",
+        "Loo",
+        "Sirocco"
+      ],
+      "optionsHi": [
+        "Mistral",
+        "Harmattan",
+        "Loo",
+        "Sirocco"
+      ],
+      "correctIndex": 1,
+      "trick": "Chipchipahat bhaga ke sehat de = 'Harmattan' (Doctor Wind)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q052",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the warm, dry local wind blowing in the Alps (Europe) called?",
+      "questionHi": "आल्प्स पर्वत (यूरोप) में बहने वाली गर्म और शुष्क स्थानीय पवन को क्या कहते हैं?",
+      "optionsEn": [
+        "Foehn",
+        "Chinook",
+        "Bora",
+        "Mistral"
+      ],
+      "optionsHi": [
+        "Foehn",
+        "Chinook",
+        "Bora",
+        "Mistral"
+      ],
+      "correctIndex": 0,
+      "trick": "Alps = 'Foehn'; Rockies = 'Chinook'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q053",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the hot, dry dusty wind blowing across North India in summer called?",
+      "questionHi": "ग्रीष्म ऋतु में उत्तर भारत में चलने वाली गर्म और शुष्क पवन को क्या कहते हैं?",
+      "optionsEn": [
+        "Chinook",
+        "Loo",
+        "Bora",
+        "Mango Shower"
+      ],
+      "optionsHi": [
+        "Chinook",
+        "Loo",
+        "Bora",
+        "Mango Shower"
+      ],
+      "correctIndex": 1,
+      "trick": "May-June mein dophar ko mat niklo, 'Loo' lag jayegi!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q054",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the cold, dry local wind blowing in the Rhône Valley of France called?",
+      "questionHi": "फ्रांस की रोन घाटी में बहने वाली ठंडी और शुष्क पवन को क्या कहते हैं?",
+      "optionsEn": [
+        "Foehn",
+        "Mistral",
+        "Sirocco",
+        "Chinook"
+      ],
+      "optionsHi": [
+        "Foehn",
+        "Mistral",
+        "Sirocco",
+        "Chinook"
+      ],
+      "correctIndex": 1,
+      "trick": "France ki thandi hawa = 'Mistral'; Sahara ki garam = 'Sirocco'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q055",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What are the tropical cyclones in the South China Sea and Western Pacific called?",
+      "questionHi": "दक्षिण चीन सागर और पश्चिमी प्रशांत में उष्णकटिबंधीय चक्रवातों को क्या कहते हैं?",
+      "optionsEn": [
+        "Hurricanes",
+        "Tornadoes",
+        "Typhoons",
+        "Willy-Willies"
+      ],
+      "optionsHi": [
+        "Hurricanes",
+        "Tornadoes",
+        "Typhoons",
+        "Willy-Willies"
+      ],
+      "correctIndex": 2,
+      "trick": "China/Japan = 'Typhoon'; USA = 'Hurricane'; Australia = 'Willy-Willy'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q056",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What are tropical cyclones known as in Australia?",
+      "questionHi": "ऑस्ट्रेलिया में उष्णकटिबंधीय चक्रवातों को क्या कहा जाता है?",
+      "optionsEn": [
+        "Hurricanes",
+        "Willy-Willies",
+        "Cyclones",
+        "Typhoons"
+      ],
+      "optionsHi": [
+        "Hurricanes",
+        "Willy-Willies",
+        "Cyclones",
+        "Typhoons"
+      ],
+      "correctIndex": 1,
+      "trick": "Australia = 'Willy-Willy' (funny naam!)."
+    },
+    {
+      "id": "gs_world_geo_pre_100_q057",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the lowest layer of Earth's atmosphere where all weather phenomena occur?",
+      "questionHi": "पृथ्वी के वायुमंडल की सबसे निचली परत कौन-सी है जहाँ सभी मौसमी घटनाएँ होती हैं?",
+      "optionsEn": [
+        "Mesosphere",
+        "Troposphere",
+        "Stratosphere",
+        "Thermosphere"
+      ],
+      "optionsHi": [
+        "Mesosphere",
+        "Troposphere",
+        "Stratosphere",
+        "Thermosphere"
+      ],
+      "correctIndex": 1,
+      "trick": "Baarish, toofan, baadal sab = 'Troposphere' (क्षोभमंडल)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q058",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "In which layer of the atmosphere is the Ozone Layer located?",
+      "questionHi": "वायुमंडल की किस परत में ओजोन परत (Ozone Layer) पाई जाती है?",
+      "optionsEn": [
+        "Stratosphere",
+        "Troposphere",
+        "Exosphere",
+        "Mesosphere"
+      ],
+      "optionsHi": [
+        "Stratosphere",
+        "Troposphere",
+        "Exosphere",
+        "Mesosphere"
+      ],
+      "correctIndex": 0,
+      "trick": "Airplane udte hain + Ozone = 'Stratosphere' (समतापमंडल)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q059",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the coldest layer of Earth's atmosphere where meteors burn up?",
+      "questionHi": "वायुमंडल की सबसे ठंडी परत कौन-सी है जहाँ उल्कापिंड जल जाते हैं?",
+      "optionsEn": [
+        "Troposphere",
+        "Thermosphere",
+        "Stratosphere",
+        "Mesosphere"
+      ],
+      "optionsHi": [
+        "Troposphere",
+        "Thermosphere",
+        "Stratosphere",
+        "Mesosphere"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse thandi (~-90°C) + shooting stars = 'Mesosphere' (मध्यमंडल)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q060",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which layer of the atmosphere reflects radio waves back to Earth?",
+      "questionHi": "वायुमंडल की कौन-सी परत रेडियो तरंगों को पृथ्वी पर वापस परावर्तित करती है?",
+      "optionsEn": [
+        "Troposphere",
+        "Ionosphere (Thermosphere)",
+        "Stratosphere",
+        "Mesosphere"
+      ],
+      "optionsHi": [
+        "Troposphere",
+        "Ionosphere (Thermosphere)",
+        "Stratosphere",
+        "Mesosphere"
+      ],
+      "correctIndex": 1,
+      "trick": "Radio/TV signals bounce kare = 'Ionosphere'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q061",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which gas constitutes about 78% of Earth's atmosphere?",
+      "questionHi": "पृथ्वी के वायुमंडल में लगभग 78% कौन-सी गैस है?",
+      "optionsEn": [
+        "Nitrogen",
+        "Argon",
+        "Oxygen",
+        "Carbon Dioxide"
+      ],
+      "optionsHi": [
+        "Nitrogen",
+        "Argon",
+        "Oxygen",
+        "Carbon Dioxide"
+      ],
+      "correctIndex": 0,
+      "trick": "N₂=78%, O₂=21%, Ar=0.93%, CO₂=0.04%!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q062",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the most abundant gas in the Earth's crust?",
+      "questionHi": "पृथ्वी की भूपर्पटी (Crust) में सर्वाधिक पाया जाने वाला तत्व कौन-सा है?",
+      "optionsEn": [
+        "Oxygen (46.6%)",
+        "Silicon",
+        "Iron",
+        "Aluminium"
+      ],
+      "optionsHi": [
+        "Oxygen (46.6%)",
+        "Silicon",
+        "Iron",
+        "Aluminium"
+      ],
+      "correctIndex": 0,
+      "trick": "Crust mein 'O-Si-Al-Fe': Oxygen #1, Silicon #2, Aluminium #3!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q063",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which is the most abundant metal in the Earth's crust?",
+      "questionHi": "पृथ्वी की भूपर्पटी (Crust) में सर्वाधिक पाई जाने वाली धातु कौन-सी है?",
+      "optionsEn": [
+        "Sodium",
+        "Iron",
+        "Aluminium",
+        "Calcium"
+      ],
+      "optionsHi": [
+        "Sodium",
+        "Iron",
+        "Aluminium",
+        "Calcium"
+      ],
+      "correctIndex": 2,
+      "trick": "Element = Oxygen; Metal = 'Aluminium' (~8.1%)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q064",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which scale measures the magnitude (energy) of an earthquake?",
+      "questionHi": "भूकंप के परिमाण (Magnitude) को किस पैमाने पर मापा जाता है?",
+      "optionsEn": [
+        "Beaufort Scale",
+        "Mercalli Scale",
+        "Kelvin Scale",
+        "Richter Scale (Moment Magnitude)"
+      ],
+      "optionsHi": [
+        "Beaufort Scale",
+        "Mercalli Scale",
+        "Kelvin Scale",
+        "Richter Scale (Moment Magnitude)"
+      ],
+      "correctIndex": 3,
+      "trick": "Magnitude (energy) = 'Richter'; Damage/Intensity = 'Mercalli'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q065",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which seismic waves are the fastest and arrive first at a seismograph?",
+      "questionHi": "कौन-सी भूकंपीय तरंगें सबसे तेज़ होती हैं और सिस्मोग्राफ पर सबसे पहले पहुँचती हैं?",
+      "optionsEn": [
+        "Surface waves",
+        "P-waves (Primary waves)",
+        "S-waves",
+        "L-waves"
+      ],
+      "optionsHi": [
+        "Surface waves",
+        "P-waves (Primary waves)",
+        "S-waves",
+        "L-waves"
+      ],
+      "correctIndex": 1,
+      "trick": "P = 'Primary' (solid, liquid, gas sabmein chale); S = liquid mein nahi!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q066",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which seismic waves are the most destructive during an earthquake?",
+      "questionHi": "भूकंप के दौरान कौन-सी तरंगें सबसे अधिक विनाशकारी होती हैं?",
+      "optionsEn": [
+        "Surface Waves (L-waves / Love waves)",
+        "S-waves",
+        "Body waves",
+        "P-waves"
+      ],
+      "optionsHi": [
+        "Surface Waves (L-waves / Love waves)",
+        "S-waves",
+        "Body waves",
+        "P-waves"
+      ],
+      "correctIndex": 0,
+      "trick": "Zameen ki satah hila de = 'Surface / L-waves'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q067",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the point inside the Earth where an earthquake originates called?",
+      "questionHi": "पृथ्वी के अंदर वह बिंदु जहाँ भूकंप उत्पन्न होता है, क्या कहलाता है?",
+      "optionsEn": [
+        "Fault line",
+        "Focus (Hypocenter)",
+        "Seismic Zone",
+        "Epicenter"
+      ],
+      "optionsHi": [
+        "Fault line",
+        "Focus (Hypocenter)",
+        "Seismic Zone",
+        "Epicenter"
+      ],
+      "correctIndex": 1,
+      "trick": "Andar shuru = 'Focus'; Theek upar satah pe = 'Epicenter'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q068",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the 'Ring of Fire' in the Pacific Ocean known for?",
+      "questionHi": "प्रशांत महासागर का 'रिंग ऑफ फायर' किसके लिए प्रसिद्ध है?",
+      "optionsEn": [
+        "Coral Reefs",
+        "Fishing Grounds",
+        "Frequent Earthquakes and Volcanoes",
+        "Deep Ocean Currents"
+      ],
+      "optionsHi": [
+        "Coral Reefs",
+        "Fishing Grounds",
+        "Frequent Earthquakes and Volcanoes",
+        "Deep Ocean Currents"
+      ],
+      "correctIndex": 2,
+      "trick": "Duniya ke ~75% volcanoes aur ~90% earthquakes = 'Pacific Ring of Fire'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q069",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which volcano is known as the 'Lighthouse of the Mediterranean'?",
+      "questionHi": "किस ज्वालामुखी को 'भूमध्य सागर का प्रकाश स्तंभ' कहा जाता है?",
+      "optionsEn": [
+        "Mount Fuji",
+        "Mount Vesuvius",
+        "Stromboli (Italy)",
+        "Mount Etna"
+      ],
+      "optionsHi": [
+        "Mount Fuji",
+        "Mount Vesuvius",
+        "Stromboli (Italy)",
+        "Mount Etna"
+      ],
+      "correctIndex": 2,
+      "trick": "Lagatar chamakta rehta hai = 'Stromboli' (Italy)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q070",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Mount Vesuvius and Mount Etna are famous volcanoes in which country?",
+      "questionHi": "माउंट वेसुवियस और माउंट एटना किस देश के प्रसिद्ध ज्वालामुखी हैं?",
+      "optionsEn": [
+        "USA",
+        "Indonesia",
+        "Italy",
+        "Japan"
+      ],
+      "optionsHi": [
+        "USA",
+        "Indonesia",
+        "Italy",
+        "Japan"
+      ],
+      "correctIndex": 2,
+      "trick": "Europe ke famous volcano = 'Italy' (Etna active, Vesuvius Pompeii)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q071",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Krakatoa volcano is located in which country?",
+      "questionHi": "क्राकाटोआ ज्वालामुखी किस देश में स्थित है?",
+      "optionsEn": [
+        "Indonesia",
+        "Philippines",
+        "Japan",
+        "Iceland"
+      ],
+      "optionsHi": [
+        "Indonesia",
+        "Philippines",
+        "Japan",
+        "Iceland"
+      ],
+      "correctIndex": 0,
+      "trick": "Java-Sumatra ke beech Sunda Strait mein = 'Indonesia'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q072",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which country is known as the 'Land of the Rising Sun'?",
+      "questionHi": "किस देश को 'उगते सूरज की भूमि' कहा जाता है?",
+      "optionsEn": [
+        "Norway",
+        "South Korea",
+        "Japan",
+        "New Zealand"
+      ],
+      "optionsHi": [
+        "Norway",
+        "South Korea",
+        "Japan",
+        "New Zealand"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse pehle suraj = 'Japan' (Nippon)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q073",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which country is known as the 'Land of the Midnight Sun'?",
+      "questionHi": "किस देश को 'मध्यरात्रि के सूर्य की भूमि' कहा जाता है?",
+      "optionsEn": [
+        "Norway",
+        "Sweden",
+        "Iceland",
+        "Finland"
+      ],
+      "optionsHi": [
+        "Norway",
+        "Sweden",
+        "Iceland",
+        "Finland"
+      ],
+      "correctIndex": 0,
+      "trick": "Garmiyon mein raat ko bhi suraj = 'Norway'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q074",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which country is known as the 'Land of Thousand Lakes'?",
+      "questionHi": "किस देश को 'हजार झीलों की भूमि' कहा जाता है?",
+      "optionsEn": [
+        "Norway",
+        "Finland",
+        "Switzerland",
+        "Canada"
+      ],
+      "optionsHi": [
+        "Norway",
+        "Finland",
+        "Switzerland",
+        "Canada"
+      ],
+      "correctIndex": 1,
+      "trick": "Saaf hawa aur '1.8 lakh+' lakes = 'Finland'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q075",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which country is known as the 'Sugar Bowl of the World'?",
+      "questionHi": "किस देश को 'विश्व का चीनी का कटोरा' कहा जाता है?",
+      "optionsEn": [
+        "Thailand",
+        "Brazil",
+        "India",
+        "Cuba"
+      ],
+      "optionsHi": [
+        "Thailand",
+        "Brazil",
+        "India",
+        "Cuba"
+      ],
+      "correctIndex": 3,
+      "trick": "Classic GK title: 'Cuba' (Caribbean island)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q076",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the boundary line separating North Korea and South Korea?",
+      "questionHi": "उत्तरी कोरिया और दक्षिण कोरिया को अलग करने वाली रेखा कौन-सी है?",
+      "optionsEn": [
+        "17th Parallel",
+        "24th Parallel",
+        "49th Parallel",
+        "38th Parallel"
+      ],
+      "optionsHi": [
+        "17th Parallel",
+        "24th Parallel",
+        "49th Parallel",
+        "38th Parallel"
+      ],
+      "correctIndex": 3,
+      "trick": "38th = North/South Korea; 49th = USA/Canada!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q077",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the boundary line separating the USA and Canada?",
+      "questionHi": "संयुक्त राज्य अमेरिका और कनाडा को अलग करने वाली रेखा कौन-सी है?",
+      "optionsEn": [
+        "38th Parallel",
+        "49th Parallel",
+        "Durand Line",
+        "Radcliffe Line"
+      ],
+      "optionsHi": [
+        "38th Parallel",
+        "49th Parallel",
+        "Durand Line",
+        "Radcliffe Line"
+      ],
+      "correctIndex": 1,
+      "trick": "Duniya ki sabse lambi shant border = '49th Parallel'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q078",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which imaginary line divides the Earth into Northern and Southern Hemispheres?",
+      "questionHi": "कौन-सी काल्पनिक रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्ध में विभाजित करती है?",
+      "optionsEn": [
+        "International Date Line",
+        "Equator (0° Latitude)",
+        "Tropic of Cancer",
+        "Prime Meridian (0° Longitude)"
+      ],
+      "optionsHi": [
+        "International Date Line",
+        "Equator (0° Latitude)",
+        "Tropic of Cancer",
+        "Prime Meridian (0° Longitude)"
+      ],
+      "correctIndex": 1,
+      "trick": "Earth ka belt = 'Equator' (0° akshansh)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q079",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Through which famous city does the Prime Meridian (0° Longitude) pass?",
+      "questionHi": "प्रधान याम्योत्तर रेखा (0° देशांतर) किस प्रसिद्ध शहर से होकर गुजरती है?",
+      "optionsEn": [
+        "New York",
+        "Paris",
+        "Greenwich (London)",
+        "Rome"
+      ],
+      "optionsHi": [
+        "New York",
+        "Paris",
+        "Greenwich (London)",
+        "Rome"
+      ],
+      "correctIndex": 2,
+      "trick": "World time ka zero = 'GMT' (Greenwich, London)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q080",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "How many degrees of longitude correspond to a 1-hour time difference?",
+      "questionHi": "1 घंटे के समय अंतर के लिए कितने डिग्री देशांतर होते हैं?",
+      "optionsEn": [
+        "10°",
+        "15°",
+        "24°",
+        "30°"
+      ],
+      "optionsHi": [
+        "10°",
+        "15°",
+        "24°",
+        "30°"
+      ],
+      "correctIndex": 1,
+      "trick": "360° / 24 hrs = '15° per hour' (1° = 4 minute)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q081",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the latitude of the Tropic of Cancer?",
+      "questionHi": "कर्क रेखा का अक्षांश मान क्या है?",
+      "optionsEn": [
+        "66.5° S",
+        "23.5° N",
+        "23.5° S",
+        "66.5° N"
+      ],
+      "optionsHi": [
+        "66.5° S",
+        "23.5° N",
+        "23.5° S",
+        "66.5° N"
+      ],
+      "correctIndex": 1,
+      "trick": "North mein 23.5° = 'Cancer'; South mein 23.5° = 'Capricorn'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q082",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "On which date is the Summer Solstice in the Northern Hemisphere (longest day)?",
+      "questionHi": "उत्तरी गोलार्ध में ग्रीष्म अयनांत (सबसे लंबा दिन) किस तारीख को होता है?",
+      "optionsEn": [
+        "23 September",
+        "22 December",
+        "21 March",
+        "21 June"
+      ],
+      "optionsHi": [
+        "23 September",
+        "22 December",
+        "21 March",
+        "21 June"
+      ],
+      "correctIndex": 3,
+      "trick": "International Yoga Day = '21 June' (longest day in North)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q083",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "On which date does the Autumnal Equinox occur (equal day and night)?",
+      "questionHi": "शरद विषुव (बराबर दिन और रात) किस तारीख को होता है?",
+      "optionsEn": [
+        "21 March",
+        "21 June",
+        "22 December",
+        "23 September"
+      ],
+      "optionsHi": [
+        "21 March",
+        "21 June",
+        "22 December",
+        "23 September"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal day-night: '21 March' (Vernal) & '23 September' (Autumnal)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q084",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which phenomenon refers to the maximum distance between Earth and the Sun (around July 4)?",
+      "questionHi": "पृथ्वी और सूर्य के बीच अधिकतम दूरी (लगभग 4 जुलाई) को क्या कहते हैं?",
+      "optionsEn": [
+        "Aphelion",
+        "Perigee",
+        "Perihelion",
+        "Apogee"
+      ],
+      "optionsHi": [
+        "Aphelion",
+        "Perigee",
+        "Perihelion",
+        "Apogee"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'A' se Aphelion = 'A'way (4 July); 'P' se Perihelion = 'P'aas (3 Jan)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q085",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which planet is known as the 'Morning Star' and 'Evening Star' (hottest planet)?",
+      "questionHi": "किस ग्रह को 'भोर का तारा' और 'सांझ का तारा' (सबसे गर्म ग्रह) कहा जाता है?",
+      "optionsEn": [
+        "Mercury",
+        "Venus",
+        "Jupiter",
+        "Mars"
+      ],
+      "optionsHi": [
+        "Mercury",
+        "Venus",
+        "Jupiter",
+        "Mars"
+      ],
+      "correctIndex": 1,
+      "trick": "CO₂ greenhouse ki wajah se 'Venus' sabse garam + Earth ki judwa behen!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q086",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which planet is known as the 'Red Planet'?",
+      "questionHi": "किस ग्रह को 'लाल ग्रह' कहा जाता है?",
+      "optionsEn": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "optionsHi": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "trick": "Iron oxide ki mitti se laal = 'Mars' (Phobos & Deimos moons)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q087",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which planet has the most prominent ring system and lowest density (less than water)?",
+      "questionHi": "किस ग्रह के चारों ओर सबसे प्रमुख छल्ले हैं और उसका घनत्व पानी से भी कम है?",
+      "optionsEn": [
+        "Neptune",
+        "Uranus",
+        "Jupiter",
+        "Saturn"
+      ],
+      "optionsHi": [
+        "Neptune",
+        "Uranus",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correctIndex": 3,
+      "trick": "Ringed beauty 'Saturn' — bade tub mein daalo to tair jayega!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q088",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which two planets rotate from East to West (retrograde rotation)?",
+      "questionHi": "कौन-से दो ग्रह पूर्व से पश्चिम की ओर (उल्टा) घूमते हैं?",
+      "optionsEn": [
+        "Venus and Uranus",
+        "Mars and Earth",
+        "Jupiter and Saturn",
+        "Mercury and Venus"
+      ],
+      "optionsHi": [
+        "Venus and Uranus",
+        "Mars and Earth",
+        "Jupiter and Saturn",
+        "Mercury and Venus"
+      ],
+      "correctIndex": 0,
+      "trick": "Last se 2nd dono: 'Venus' (2nd from Sun) aur 'Uranus' (2nd from last)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q089",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the boundary between the Earth's crust and mantle called?",
+      "questionHi": "पृथ्वी की भूपर्पटी (Crust) और मेंटल (Mantle) के बीच की सीमा को क्या कहते हैं?",
+      "optionsEn": [
+        "Conrad Discontinuity",
+        "Lehmann Discontinuity",
+        "Mohorovičić (Moho) Discontinuity",
+        "Gutenberg Discontinuity"
+      ],
+      "optionsHi": [
+        "Conrad Discontinuity",
+        "Lehmann Discontinuity",
+        "Mohorovičić (Moho) Discontinuity",
+        "Gutenberg Discontinuity"
+      ],
+      "correctIndex": 2,
+      "trick": "Crust-Mantle = 'Moho'; Mantle-Core = 'Gutenberg'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q090",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which type of rock is formed by the cooling and solidification of magma or lava?",
+      "questionHi": "मैग्मा या लावा के ठंडा होकर जमने से कौन-सी चट्टान बनती है?",
+      "optionsEn": [
+        "Fossil Rock",
+        "Metamorphic Rock",
+        "Sedimentary Rock",
+        "Igneous Rock (आग्नेय चट्टान)"
+      ],
+      "optionsHi": [
+        "Fossil Rock",
+        "Metamorphic Rock",
+        "Sedimentary Rock",
+        "Igneous Rock (आग्नेय चट्टान)"
+      ],
+      "correctIndex": 3,
+      "trick": "Primary rock (Granite, Basalt) = 'Igneous' (aag se bani)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q091",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "In which type of rock are fossils primarily found?",
+      "questionHi": "जीवाश्म (Fossils) मुख्यतः किस प्रकार की चट्टानों में पाए जाते हैं?",
+      "optionsEn": [
+        "Volcanic Rocks",
+        "Sedimentary Rocks (अवसादी चट्टान)",
+        "Metamorphic Rocks",
+        "Igneous Rocks"
+      ],
+      "optionsHi": [
+        "Volcanic Rocks",
+        "Sedimentary Rocks (अवसादी चट्टान)",
+        "Metamorphic Rocks",
+        "Igneous Rocks"
+      ],
+      "correctIndex": 1,
+      "trick": "Layer-by-layer jame = 'Sedimentary' (coal, limestone, sandstone)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q092",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Marble is a metamorphic form of which sedimentary rock?",
+      "questionHi": "संगमरमर (Marble) किस अवसादी चट्टान का रूपांतरित (Metamorphic) रूप है?",
+      "optionsEn": [
+        "Sandstone",
+        "Shale",
+        "Limestone (चूना पत्थर)",
+        "Granite"
+      ],
+      "optionsHi": [
+        "Sandstone",
+        "Shale",
+        "Limestone (चूना पत्थर)",
+        "Granite"
+      ],
+      "correctIndex": 2,
+      "trick": "Limestone dabav se bane 'Marble'; Sandstone bane 'Quartzite'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q093",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the world's largest landlocked country by area?",
+      "questionHi": "क्षेत्रफल के अनुसार विश्व का सबसे बड़ा स्थलरुद्ध (Landlocked) देश कौन-सा है?",
+      "optionsEn": [
+        "Kazakhstan",
+        "Mongolia",
+        "Afghanistan",
+        "Chad"
+      ],
+      "optionsHi": [
+        "Kazakhstan",
+        "Mongolia",
+        "Afghanistan",
+        "Chad"
+      ],
+      "correctIndex": 0,
+      "trick": "Central Asia ka giant = 'Kazakhstan' (Mongolia #2)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q094",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which continent has the maximum number of countries?",
+      "questionHi": "किस महाद्वीप में देशों की संख्या सर्वाधिक है?",
+      "optionsEn": [
+        "North America",
+        "Asia",
+        "Africa (54 countries)",
+        "Europe"
+      ],
+      "optionsHi": [
+        "North America",
+        "Asia",
+        "Africa (54 countries)",
+        "Europe"
+      ],
+      "correctIndex": 2,
+      "trick": "Sabse zyada desh = 'Africa' (54 countries)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q095",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which river flows through the maximum number of countries in Europe (10 countries)?",
+      "questionHi": "यूरोप में सर्वाधिक देशों (10 देशों) से होकर कौन-सी नदी बहती है?",
+      "optionsEn": [
+        "Danube River",
+        "Volga River",
+        "Thames River",
+        "Rhine River"
+      ],
+      "optionsHi": [
+        "Danube River",
+        "Volga River",
+        "Thames River",
+        "Rhine River"
+      ],
+      "correctIndex": 0,
+      "trick": "4 capitals se guzre 'Danube'; sabse lambi Europe = 'Volga'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q096",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the capital of Australia?",
+      "questionHi": "ऑस्ट्रेलिया की राजधानी क्या है?",
+      "optionsEn": [
+        "Sydney",
+        "Canberra",
+        "Perth",
+        "Melbourne"
+      ],
+      "optionsHi": [
+        "Sydney",
+        "Canberra",
+        "Perth",
+        "Melbourne"
+      ],
+      "correctIndex": 1,
+      "trick": "Sydney ya Melbourne nahi, capital hai 'Canberra'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q097",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the capital of Brazil?",
+      "questionHi": "ब्राज़ील की राजधानी क्या है?",
+      "optionsEn": [
+        "Rio de Janeiro",
+        "Brasília",
+        "Salvador",
+        "São Paulo"
+      ],
+      "optionsHi": [
+        "Rio de Janeiro",
+        "Brasília",
+        "Salvador",
+        "São Paulo"
+      ],
+      "correctIndex": 1,
+      "trick": "Rio nahi, planned capital = 'Brasília'!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q098",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the narrow strip of land connecting North and South America called?",
+      "questionHi": "उत्तरी और दक्षिण अमेरिका को जोड़ने वाली संकरी स्थल पट्टी को क्या कहते हैं?",
+      "optionsEn": [
+        "Isthmus of Suez",
+        "Isthmus of Panama",
+        "Strait of Magellan",
+        "Bering Land Bridge"
+      ],
+      "optionsHi": [
+        "Isthmus of Suez",
+        "Isthmus of Panama",
+        "Strait of Magellan",
+        "Bering Land Bridge"
+      ],
+      "correctIndex": 1,
+      "trick": "Do badi zameeno ko jode = 'Isthmus' (Panama)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q099",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "What is the term for the point in the Moon's orbit when it is closest to the Earth?",
+      "questionHi": "चंद्रमा की कक्षा में वह बिंदु जब वह पृथ्वी के सबसे निकट होता है, क्या कहलाता है?",
+      "optionsEn": [
+        "Aphelion",
+        "Perihelion",
+        "Perigee",
+        "Apogee"
+      ],
+      "optionsHi": [
+        "Aphelion",
+        "Perihelion",
+        "Perigee",
+        "Apogee"
+      ],
+      "correctIndex": 2,
+      "trick": "'P' = Paas ('Perigee' moon-earth); 'Perihelion' (earth-sun)!"
+    },
+    {
+      "id": "gs_world_geo_pre_100_q100",
+      "ruleId": 0,
+      "topic": "World Geography",
+      "questionEn": "Which sea has no coastline (surrounded entirely by ocean currents in the North Atlantic)?",
+      "questionHi": "किस सागर की कोई तटरेखा नहीं है (उत्तरी अटलांटिक में धाराओं से घिरा)?",
+      "optionsEn": [
+        "Black Sea",
+        "Sargasso Sea",
+        "Dead Sea",
+        "Red Sea"
+      ],
+      "optionsHi": [
+        "Black Sea",
+        "Sargasso Sea",
+        "Dead Sea",
+        "Red Sea"
+      ],
+      "correctIndex": 1,
+      "trick": "Bina zameen wala ekmatra samudra = 'Sargasso Sea'!"
+    }
+  ]
+}

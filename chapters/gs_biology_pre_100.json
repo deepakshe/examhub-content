@@ -1,0 +1,2115 @@
+{
+  "id": "gs_biology_pre_100",
+  "section": "gs",
+  "subject": "General Studies (GS)",
+  "title": "Biology: Cell, Vitamins, Diseases & Body (100 PYQs)",
+  "subtitle": "Human Systems, Deficiencies, Blood Groups & Plant Biology",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "gs_biology_pre_100_q001",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who discovered the cell in 1665?",
+      "questionHi": "1665 में कोशिका (Cell) की खोज किसने की थी?",
+      "optionsEn": [
+        "Matthias Schleiden",
+        "Robert Hooke",
+        "Antonie van Leeuwenhoek",
+        "Robert Brown"
+      ],
+      "optionsHi": [
+        "Matthias Schleiden",
+        "Robert Hooke",
+        "Antonie van Leeuwenhoek",
+        "Robert Brown"
+      ],
+      "correctIndex": 1,
+      "trick": "Dead cell (cork) = 'Robert Hooke'; Living cell = 'Leeuwenhoek'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q002",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who discovered the living cell for the first time?",
+      "questionHi": "जीवित कोशिका की खोज सर्वप्रथम किसने की थी?",
+      "optionsEn": [
+        "Antonie van Leeuwenhoek",
+        "Rudolf Virchow",
+        "Robert Brown",
+        "Robert Hooke"
+      ],
+      "optionsHi": [
+        "Antonie van Leeuwenhoek",
+        "Rudolf Virchow",
+        "Robert Brown",
+        "Robert Hooke"
+      ],
+      "correctIndex": 0,
+      "trick": "Pond water mein living cell dekha = 'Leeuwenhoek' (Father of Microbiology)."
+    },
+    {
+      "id": "gs_biology_pre_100_q003",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who discovered the nucleus of the cell?",
+      "questionHi": "कोशिका के केंद्रक (Nucleus) की खोज किसने की थी?",
+      "optionsEn": [
+        "Camillo Golgi",
+        "Robert Brown",
+        "Theodor Schwann",
+        "Robert Hooke"
+      ],
+      "optionsHi": [
+        "Camillo Golgi",
+        "Robert Brown",
+        "Theodor Schwann",
+        "Robert Hooke"
+      ],
+      "correctIndex": 1,
+      "trick": "Cell ka 'Brown' dot (nucleus) = 'Robert Brown' (1831)."
+    },
+    {
+      "id": "gs_biology_pre_100_q004",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which cell organelle is known as the Powerhouse of the Cell?",
+      "questionHi": "किस कोशिकांग को 'कोशिका का पावरहाउस' कहा जाता है?",
+      "optionsEn": [
+        "Mitochondria",
+        "Lysosome",
+        "Golgi Apparatus",
+        "Ribosome"
+      ],
+      "optionsHi": [
+        "Mitochondria",
+        "Lysosome",
+        "Golgi Apparatus",
+        "Ribosome"
+      ],
+      "correctIndex": 0,
+      "trick": "ATP (energy) banata hai = 'Mitochondria' (iska apna DNA hota hai!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q005",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which cell organelle is called the Suicide Bag of the cell?",
+      "questionHi": "किस कोशिकांग को 'आत्महत्या की थैली' कहा जाता है?",
+      "optionsEn": [
+        "Lysosome",
+        "Ribosome",
+        "Peroxisome",
+        "Vacuole"
+      ],
+      "optionsHi": [
+        "Lysosome",
+        "Ribosome",
+        "Peroxisome",
+        "Vacuole"
+      ],
+      "correctIndex": 0,
+      "trick": "Apne hi cell ko digest kar de -> 'Lysosome' (hydrolytic enzymes)."
+    },
+    {
+      "id": "gs_biology_pre_100_q006",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which cell organelle is known as the Protein Factory of the cell?",
+      "questionHi": "किस कोशिकांग को 'प्रोटीन की फैक्ट्री' कहा जाता है?",
+      "optionsEn": [
+        "Ribosome",
+        "Mitochondria",
+        "Chloroplast",
+        "Nucleolus"
+      ],
+      "optionsHi": [
+        "Ribosome",
+        "Mitochondria",
+        "Chloroplast",
+        "Nucleolus"
+      ],
+      "correctIndex": 0,
+      "trick": "Protein banata hai = 'Ribosome' (Palade ne khoja)."
+    },
+    {
+      "id": "gs_biology_pre_100_q007",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which cell organelle is called the Kitchen of the plant cell?",
+      "questionHi": "पादप कोशिका का 'रसोईघर' किस कोशिकांग को कहा जाता है?",
+      "optionsEn": [
+        "Chloroplast",
+        "Mitochondria",
+        "Cell Wall",
+        "Golgi Body"
+      ],
+      "optionsHi": [
+        "Chloroplast",
+        "Mitochondria",
+        "Cell Wall",
+        "Golgi Body"
+      ],
+      "correctIndex": 0,
+      "trick": "Photosynthesis se khana banaye = 'Chloroplast' (isme chlorophyll hota hai)."
+    },
+    {
+      "id": "gs_biology_pre_100_q008",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which cell organelle is responsible for packaging and transporting proteins?",
+      "questionHi": "प्रोटीन की पैकेजिंग और परिवहन के लिए कौन-सा कोशिकांग जिम्मेदार है?",
+      "optionsEn": [
+        "Golgi Apparatus",
+        "Centrosome",
+        "Lysosome",
+        "Ribosome"
+      ],
+      "optionsHi": [
+        "Golgi Apparatus",
+        "Centrosome",
+        "Lysosome",
+        "Ribosome"
+      ],
+      "correctIndex": 0,
+      "trick": "Cell ka 'Post Office' (traffic police) = 'Golgi Apparatus'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q009",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which cell organelle contains DNA besides the nucleus?",
+      "questionHi": "केंद्रक के अलावा किन कोशिकांगों में अपना DNA होता है?",
+      "optionsEn": [
+        "Peroxisome and Centrosome",
+        "Golgi Body and Vacuole",
+        "Mitochondria and Chloroplast",
+        "Ribosome and Lysosome"
+      ],
+      "optionsHi": [
+        "Peroxisome and Centrosome",
+        "Golgi Body and Vacuole",
+        "Mitochondria and Chloroplast",
+        "Ribosome and Lysosome"
+      ],
+      "correctIndex": 2,
+      "trick": "Cell ke andar semi-autonomous bosses = 'Mitochondria & Plastids (Chloroplast)'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q010",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the plant cell wall primarily made of?",
+      "questionHi": "पादप कोशिका भित्ति मुख्यतः किसकी बनी होती है?",
+      "optionsEn": [
+        "Protein",
+        "Peptidoglycan",
+        "Chitin",
+        "Cellulose"
+      ],
+      "optionsHi": [
+        "Protein",
+        "Peptidoglycan",
+        "Chitin",
+        "Cellulose"
+      ],
+      "correctIndex": 3,
+      "trick": "Plants = 'Cellulose'; Fungi = 'Chitin'; Bacteria = 'Peptidoglycan'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q011",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the cell wall of fungi made of?",
+      "questionHi": "कवक (Fungi) की कोशिका भित्ति किसकी बनी होती है?",
+      "optionsEn": [
+        "Lignin",
+        "Chitin",
+        "Cellulose",
+        "Glycogen"
+      ],
+      "optionsHi": [
+        "Lignin",
+        "Chitin",
+        "Cellulose",
+        "Glycogen"
+      ],
+      "correctIndex": 1,
+      "trick": "Fungi ki mazboot wall = 'Chitin' (keede ke exoskeleton mein bhi)."
+    },
+    {
+      "id": "gs_biology_pre_100_q012",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "How many chromosomes are present in a normal human body cell?",
+      "questionHi": "एक सामान्य मानव शरीर की कोशिका में कितने गुणसूत्र होते हैं?",
+      "optionsEn": [
+        "23 (single set)",
+        "44 (22 pairs)",
+        "46 (23 pairs)",
+        "48 (24 pairs)"
+      ],
+      "optionsHi": [
+        "23 (single set)",
+        "44 (22 pairs)",
+        "46 (23 pairs)",
+        "48 (24 pairs)"
+      ],
+      "correctIndex": 2,
+      "trick": "22 pairs Autosomes + 1 pair Sex chromosomes = '46' total!"
+    },
+    {
+      "id": "gs_biology_pre_100_q013",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the largest organ in the human body?",
+      "questionHi": "मानव शरीर का सबसे बड़ा अंग कौन-सा है?",
+      "optionsEn": [
+        "Liver",
+        "Large Intestine",
+        "Brain",
+        "Skin"
+      ],
+      "optionsHi": [
+        "Liver",
+        "Large Intestine",
+        "Brain",
+        "Skin"
+      ],
+      "correctIndex": 3,
+      "trick": "Bahar ka sabse bada = 'Skin'; andar ki sabse badi gland = 'Liver'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q014",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the largest internal gland in the human body?",
+      "questionHi": "मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?",
+      "optionsEn": [
+        "Pancreas",
+        "Thyroid",
+        "Pituitary",
+        "Liver"
+      ],
+      "optionsHi": [
+        "Pancreas",
+        "Thyroid",
+        "Pituitary",
+        "Liver"
+      ],
+      "correctIndex": 3,
+      "trick": "Largest gland = 'Liver' (pit/bile juice banata hai, store Gallbladder mein!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q015",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which organ stores bile juice produced by the liver?",
+      "questionHi": "यकृत द्वारा निर्मित पित्त रस (Bile juice) कहाँ संग्रहित होता है?",
+      "optionsEn": [
+        "Stomach",
+        "Pancreas",
+        "Gallbladder",
+        "Small Intestine"
+      ],
+      "optionsHi": [
+        "Stomach",
+        "Pancreas",
+        "Gallbladder",
+        "Small Intestine"
+      ],
+      "correctIndex": 2,
+      "trick": "Banaye 'Liver', store kare 'Gallbladder'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q016",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Where does complete digestion and absorption of food occur in humans?",
+      "questionHi": "मनुष्य में भोजन का पूर्ण पाचन और अवशोषण कहाँ होता है?",
+      "optionsEn": [
+        "Stomach",
+        "Liver",
+        "Small Intestine",
+        "Large Intestine"
+      ],
+      "optionsHi": [
+        "Stomach",
+        "Liver",
+        "Small Intestine",
+        "Large Intestine"
+      ],
+      "correctIndex": 2,
+      "trick": "Naam chota (Small) par lamba ~6.5m -> saara digestion yahin complete!"
+    },
+    {
+      "id": "gs_biology_pre_100_q017",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which enzyme present in human saliva digests starch?",
+      "questionHi": "मानव लार में कौन-सा एंजाइम स्टार्च का पाचन करता है?",
+      "optionsEn": [
+        "Trypsin",
+        "Salivary Amylase (Ptyalin)",
+        "Lipase",
+        "Pepsin"
+      ],
+      "optionsHi": [
+        "Trypsin",
+        "Salivary Amylase (Ptyalin)",
+        "Lipase",
+        "Pepsin"
+      ],
+      "correctIndex": 1,
+      "trick": "Roti chabane pe meethi lage -> 'Ptyalin (Amylase)' starch ko sugar banata hai."
+    },
+    {
+      "id": "gs_biology_pre_100_q018",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which enzyme in the stomach digests proteins?",
+      "questionHi": "आमाशय (Stomach) में प्रोटीन को पचाने वाला एंजाइम कौन-सा है?",
+      "optionsEn": [
+        "Pepsin",
+        "Ptyalin",
+        "Lipase",
+        "Maltase"
+      ],
+      "optionsHi": [
+        "Pepsin",
+        "Ptyalin",
+        "Lipase",
+        "Maltase"
+      ],
+      "correctIndex": 0,
+      "trick": "Pet (Stomach) mein 'P' se 'Pepsin' -> Protein pachaye!"
+    },
+    {
+      "id": "gs_biology_pre_100_q019",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the functional unit of the kidney?",
+      "questionHi": "वृक्क (Kidney) की कार्यात्मक इकाई क्या है?",
+      "optionsEn": [
+        "Neuron",
+        "Nephron",
+        "Alveoli",
+        "Villi"
+      ],
+      "optionsHi": [
+        "Neuron",
+        "Nephron",
+        "Alveoli",
+        "Villi"
+      ],
+      "correctIndex": 1,
+      "trick": "Kidney = 'Nephron' (saaf kare khoon); Brain = 'Neuron'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q020",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the structural and functional unit of the nervous system?",
+      "questionHi": "तंत्रिका तंत्र की संरचनात्मक और कार्यात्मक इकाई क्या है?",
+      "optionsEn": [
+        "Axon",
+        "Dendrite",
+        "Neuron",
+        "Nephron"
+      ],
+      "optionsHi": [
+        "Axon",
+        "Dendrite",
+        "Neuron",
+        "Nephron"
+      ],
+      "correctIndex": 2,
+      "trick": "Dimag ka wire = 'Neuron' (human body ki sabse lambi cell!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q021",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the largest part of the human brain?",
+      "questionHi": "मानव मस्तिष्क का सबसे बड़ा भाग कौन-सा है?",
+      "optionsEn": [
+        "Thalamus",
+        "Cerebellum",
+        "Medulla Oblongata",
+        "Cerebrum"
+      ],
+      "optionsHi": [
+        "Thalamus",
+        "Cerebellum",
+        "Medulla Oblongata",
+        "Cerebrum"
+      ],
+      "correctIndex": 3,
+      "trick": "Sochna/yaaddasht = 'Cerebrum' (~80%); balance banaye 'Cerebellum'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q022",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which part of the brain maintains body posture and balance?",
+      "questionHi": "मस्तिष्क का कौन-सा भाग शरीर का संतुलन बनाए रखता है?",
+      "optionsEn": [
+        "Hypothalamus",
+        "Cerebrum",
+        "Pons",
+        "Cerebellum"
+      ],
+      "optionsHi": [
+        "Hypothalamus",
+        "Cerebrum",
+        "Pons",
+        "Cerebellum"
+      ],
+      "correctIndex": 3,
+      "trick": "Sharabi log sidhe nahi chal paate kyunki 'Cerebellum' hil jata hai!"
+    },
+    {
+      "id": "gs_biology_pre_100_q023",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which part of the brain controls involuntary actions like heartbeat and breathing?",
+      "questionHi": "हृदय की धड़कन और श्वसन जैसी अनैच्छिक क्रियाओं को मस्तिष्क का कौन-सा भाग नियंत्रित करता है?",
+      "optionsEn": [
+        "Medulla Oblongata",
+        "Cerebrum",
+        "Cerebellum",
+        "Hypothalamus"
+      ],
+      "optionsHi": [
+        "Medulla Oblongata",
+        "Cerebrum",
+        "Cerebellum",
+        "Hypothalamus"
+      ],
+      "correctIndex": 0,
+      "trick": "Zindagi ke auto-switches (BP, saans, ulti) = 'Medulla Oblongata'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q024",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which part of the brain regulates body temperature, hunger, and thirst?",
+      "questionHi": "शरीर का तापमान, भूख और प्यास मस्तिष्क का कौन-सा भाग नियंत्रित करता है?",
+      "optionsEn": [
+        "Hypothalamus",
+        "Thalamus",
+        "Cerebellum",
+        "Medulla"
+      ],
+      "optionsHi": [
+        "Hypothalamus",
+        "Thalamus",
+        "Cerebellum",
+        "Medulla"
+      ],
+      "correctIndex": 0,
+      "trick": "Garmi, bhookh, pyaas, pyaar aur gussa = 'Hypothalamus'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q025",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which gland is known as the Master Gland of the human body?",
+      "questionHi": "मानव शरीर की किस ग्रंथि को 'मास्टर ग्रंथि' कहा जाता है?",
+      "optionsEn": [
+        "Pituitary Gland",
+        "Thyroid Gland",
+        "Pancreas",
+        "Adrenal Gland"
+      ],
+      "optionsHi": [
+        "Pituitary Gland",
+        "Thyroid Gland",
+        "Pancreas",
+        "Adrenal Gland"
+      ],
+      "correctIndex": 0,
+      "trick": "Choti si matar barabar 'Pituitary' sabhi glands ko control karti hai!"
+    },
+    {
+      "id": "gs_biology_pre_100_q026",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which hormone is known as the Emergency (Fight or Flight) Hormone?",
+      "questionHi": "किस हार्मोन को 'आपातकालीन (लड़ो या उड़ो) हार्मोन' कहा जाता है?",
+      "optionsEn": [
+        "Adrenaline",
+        "Insulin",
+        "Thyroxine",
+        "Estrogen"
+      ],
+      "optionsHi": [
+        "Adrenaline",
+        "Insulin",
+        "Thyroxine",
+        "Estrogen"
+      ],
+      "correctIndex": 0,
+      "trick": "Kutta peeche pade to bhaagne ki taqat = 'Adrenaline' (Adrenal gland)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q027",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which gland functions as both an exocrine and endocrine gland (Mixed Gland)?",
+      "questionHi": "कौन-सी ग्रंथि बहिःस्रावी और अंतःस्रावी दोनों (मिश्रित ग्रंथि) के रूप में कार्य करती है?",
+      "optionsEn": [
+        "Thyroid",
+        "Pancreas",
+        "Liver",
+        "Pituitary"
+      ],
+      "optionsHi": [
+        "Thyroid",
+        "Pancreas",
+        "Liver",
+        "Pituitary"
+      ],
+      "correctIndex": 1,
+      "trick": "Mix gland = 'Pancreas' (digestive enzymes + Insulin hormone!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q028",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which hormone lowers blood sugar level?",
+      "questionHi": "कौन-सा हार्मोन रक्त शर्करा (Blood Sugar) के स्तर को कम करता है?",
+      "optionsEn": [
+        "Glucagon",
+        "Adrenaline",
+        "Insulin",
+        "Thyroxine"
+      ],
+      "optionsHi": [
+        "Glucagon",
+        "Adrenaline",
+        "Insulin",
+        "Thyroxine"
+      ],
+      "correctIndex": 2,
+      "trick": "Sugar badhne se roke 'Insulin' (Pancreas ki Beta cells se)."
+    },
+    {
+      "id": "gs_biology_pre_100_q029",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which cells of the Pancreas secrete Insulin?",
+      "questionHi": "अग्न्याशय (Pancreas) की कौन-सी कोशिकाएँ इंसुलिन का स्राव करती हैं?",
+      "optionsEn": [
+        "Alpha cells",
+        "Gamma cells",
+        "Beta cells",
+        "Delta cells"
+      ],
+      "optionsHi": [
+        "Alpha cells",
+        "Gamma cells",
+        "Beta cells",
+        "Delta cells"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick 'A-G, B-I' = Alpha->Glucagon, Beta->Insulin!"
+    },
+    {
+      "id": "gs_biology_pre_100_q030",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which hormone is released in response to low iodine and regulates metabolism?",
+      "questionHi": "मेटाबॉलिज्म को नियंत्रित करने वाला और आयोडीन पर निर्भर हार्मोन कौन-सा है?",
+      "optionsEn": [
+        "Growth Hormone",
+        "Thyroxine",
+        "Cortisol",
+        "Insulin"
+      ],
+      "optionsHi": [
+        "Growth Hormone",
+        "Thyroxine",
+        "Cortisol",
+        "Insulin"
+      ],
+      "correctIndex": 1,
+      "trick": "Thyroid gland -> 'Thyroxine' (kami se Goitre/ghengha)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q031",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "How many chambers does the human heart have?",
+      "questionHi": "मानव हृदय में कितने कक्ष (Chambers) होते हैं?",
+      "optionsEn": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "correctIndex": 1,
+      "trick": "Machhli=2, Mendhak/Reptile=3, Human/Bird/Crocodile=4!"
+    },
+    {
+      "id": "gs_biology_pre_100_q032",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which blood vessel carries oxygenated blood from the heart to the body?",
+      "questionHi": "कौन-सी रक्त वाहिका हृदय से शुद्ध (ऑक्सीजन युक्त) रक्त शरीर को ले जाती है?",
+      "optionsEn": [
+        "Artery (Aorta)",
+        "Vena Cava",
+        "Pulmonary Artery",
+        "Vein"
+      ],
+      "optionsHi": [
+        "Artery (Aorta)",
+        "Vena Cava",
+        "Pulmonary Artery",
+        "Vein"
+      ],
+      "correctIndex": 0,
+      "trick": "Artery = 'A' se Away (dil se door, shuddh); Exception: Pulmonary Artery!"
+    },
+    {
+      "id": "gs_biology_pre_100_q033",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the only artery in the human body that carries deoxygenated blood?",
+      "questionHi": "मानव शरीर की एकमात्र धमनी कौन-सी है जो अशुद्ध रक्त ले जाती है?",
+      "optionsEn": [
+        "Renal Artery",
+        "Aorta",
+        "Pulmonary Artery",
+        "Coronary Artery"
+      ],
+      "optionsHi": [
+        "Renal Artery",
+        "Aorta",
+        "Pulmonary Artery",
+        "Coronary Artery"
+      ],
+      "correctIndex": 2,
+      "trick": "'Pulmonary' lagte hi kaam ulta: Pulmonary Artery = impure, Pulmonary Vein = pure!"
+    },
+    {
+      "id": "gs_biology_pre_100_q034",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the normal blood pressure of a healthy adult human?",
+      "questionHi": "एक स्वस्थ वयस्क मनुष्य का सामान्य रक्तचाप कितना होता है?",
+      "optionsEn": [
+        "100/60 mmHg",
+        "80/120 mmHg",
+        "140/90 mmHg",
+        "120/80 mmHg"
+      ],
+      "optionsHi": [
+        "100/60 mmHg",
+        "80/120 mmHg",
+        "140/90 mmHg",
+        "120/80 mmHg"
+      ],
+      "correctIndex": 3,
+      "trick": "Systolic '120' / Diastolic '80' mmHg!"
+    },
+    {
+      "id": "gs_biology_pre_100_q035",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which component of blood is known as the 'Soldiers of the Body'?",
+      "questionHi": "रक्त के किस घटक को 'शरीर का सैनिक' कहा जाता है?",
+      "optionsEn": [
+        "Platelets",
+        "RBC",
+        "Plasma",
+        "WBC (Leukocytes)"
+      ],
+      "optionsHi": [
+        "Platelets",
+        "RBC",
+        "Plasma",
+        "WBC (Leukocytes)"
+      ],
+      "correctIndex": 3,
+      "trick": "Beemari se lade 'WBC'; oxygen dhoye 'RBC'; khoon jamaye 'Platelets'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q036",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the average lifespan of a human RBC (Red Blood Cell)?",
+      "questionHi": "मानव लाल रक्त कणिका (RBC) का औसत जीवनकाल कितना होता है?",
+      "optionsEn": [
+        "365 days",
+        "60 days",
+        "120 days",
+        "7 days"
+      ],
+      "optionsHi": [
+        "365 days",
+        "60 days",
+        "120 days",
+        "7 days"
+      ],
+      "correctIndex": 2,
+      "trick": "RBC = '120 din' (4 mahine); WBC = kuch din!"
+    },
+    {
+      "id": "gs_biology_pre_100_q037",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which organ is known as the Graveyard of RBCs?",
+      "questionHi": "किस अंग को 'RBC का कब्रिस्तान' कहा जाता है?",
+      "optionsEn": [
+        "Kidney",
+        "Bone Marrow",
+        "Spleen (प्लीहा)",
+        "Liver"
+      ],
+      "optionsHi": [
+        "Kidney",
+        "Bone Marrow",
+        "Spleen (प्लीहा)",
+        "Liver"
+      ],
+      "correctIndex": 2,
+      "trick": "Banti hain 'Bone Marrow' mein, marti hain 'Spleen' mein!"
+    },
+    {
+      "id": "gs_biology_pre_100_q038",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Where are RBCs formed in an adult human?",
+      "questionHi": "वयस्क मनुष्य में RBC का निर्माण कहाँ होता है?",
+      "optionsEn": [
+        "Heart",
+        "Red Bone Marrow",
+        "Liver",
+        "Spleen"
+      ],
+      "optionsHi": [
+        "Heart",
+        "Red Bone Marrow",
+        "Liver",
+        "Spleen"
+      ],
+      "correctIndex": 1,
+      "trick": "Bachpan/fetus mein Liver, bade hone par 'Bone Marrow'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q039",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which blood group is known as the Universal Donor?",
+      "questionHi": "किस रक्त समूह को 'सर्वदाता' (Universal Donor) कहा जाता है?",
+      "optionsEn": [
+        "O negative (O-)",
+        "O positive",
+        "AB negative",
+        "AB positive"
+      ],
+      "optionsHi": [
+        "O negative (O-)",
+        "O positive",
+        "AB negative",
+        "AB positive"
+      ],
+      "correctIndex": 0,
+      "trick": "Sabko khoon de sake = 'O-' (koi antigen nahi!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q040",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which blood group is known as the Universal Acceptor/Recipient?",
+      "questionHi": "किस रक्त समूह को 'सर्वग्राही' (Universal Acceptor) कहा जाता है?",
+      "optionsEn": [
+        "A positive",
+        "AB positive (AB+)",
+        "B negative",
+        "O negative"
+      ],
+      "optionsHi": [
+        "A positive",
+        "AB positive (AB+)",
+        "B negative",
+        "O negative"
+      ],
+      "correctIndex": 1,
+      "trick": "Sabse khoon le sake = 'AB+' (koi antibody nahi!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q041",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who discovered the ABO blood group system?",
+      "questionHi": "ABO रक्त समूह प्रणाली की खोज किसने की थी?",
+      "optionsEn": [
+        "Karl Landsteiner",
+        "William Harvey",
+        "Robert Koch",
+        "Louis Pasteur"
+      ],
+      "optionsHi": [
+        "Karl Landsteiner",
+        "William Harvey",
+        "Robert Koch",
+        "Louis Pasteur"
+      ],
+      "correctIndex": 0,
+      "trick": "Blood group = 'Landsteiner' (1900); Blood circulation = 'William Harvey'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q042",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who discovered blood circulation in the human body?",
+      "questionHi": "मानव शरीर में रक्त परिसंचरण की खोज किसने की थी?",
+      "optionsEn": [
+        "William Harvey",
+        "Karl Landsteiner",
+        "Alexander Fleming",
+        "Edward Jenner"
+      ],
+      "optionsHi": [
+        "William Harvey",
+        "Karl Landsteiner",
+        "Alexander Fleming",
+        "Edward Jenner"
+      ],
+      "correctIndex": 0,
+      "trick": "Khoon ghumta hai = 'William Harvey' (1628)."
+    },
+    {
+      "id": "gs_biology_pre_100_q043",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vitamin is required for blood clotting?",
+      "questionHi": "रक्त का थक्का (Blood Clotting) जमने के लिए कौन-सा विटामिन आवश्यक है?",
+      "optionsEn": [
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin A",
+        "Vitamin C"
+      ],
+      "optionsHi": [
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin A",
+        "Vitamin C"
+      ],
+      "correctIndex": 0,
+      "trick": "'K' = Klotting (Vitamin K) + Platelets + Calcium!"
+    },
+    {
+      "id": "gs_biology_pre_100_q044",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the chemical name of Vitamin A?",
+      "questionHi": "विटामिन A का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Thiamine",
+        "Ascorbic Acid",
+        "Calciferol",
+        "Retinol"
+      ],
+      "optionsHi": [
+        "Thiamine",
+        "Ascorbic Acid",
+        "Calciferol",
+        "Retinol"
+      ],
+      "correctIndex": 3,
+      "trick": "Super trick 'रथ एक टॉफी': A=Retinol, B1=Thiamine, C=Ascorbic, D=Calciferol, E=Tocopherol, K=Phylloquinone!"
+    },
+    {
+      "id": "gs_biology_pre_100_q045",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the chemical name of Vitamin B1?",
+      "questionHi": "विटामिन B1 का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Thiamine",
+        "Cyanocobalamin",
+        "Niacin",
+        "Riboflavin"
+      ],
+      "optionsHi": [
+        "Thiamine",
+        "Cyanocobalamin",
+        "Niacin",
+        "Riboflavin"
+      ],
+      "correctIndex": 0,
+      "trick": "'रथ एक टॉफी' ka 'थ' = Thiamine (kami se Beriberi)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q046",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the chemical name of Vitamin C?",
+      "questionHi": "विटामिन C का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Ascorbic Acid",
+        "Calciferol",
+        "Retinol",
+        "Citric Acid"
+      ],
+      "optionsHi": [
+        "Ascorbic Acid",
+        "Calciferol",
+        "Retinol",
+        "Citric Acid"
+      ],
+      "correctIndex": 0,
+      "trick": "Khatte phal = 'Ascorbic Acid' (kami se Scurvy)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q047",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the chemical name of Vitamin D?",
+      "questionHi": "विटामिन D का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Retinol",
+        "Tocopherol",
+        "Phylloquinone",
+        "Calciferol"
+      ],
+      "optionsHi": [
+        "Retinol",
+        "Tocopherol",
+        "Phylloquinone",
+        "Calciferol"
+      ],
+      "correctIndex": 3,
+      "trick": "Dhoop se mile aur haddi (Calcium) banaye = 'Calciferol'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q048",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the chemical name of Vitamin E?",
+      "questionHi": "विटामिन E का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Tocopherol",
+        "Biotin",
+        "Calciferol",
+        "Phylloquinone"
+      ],
+      "optionsHi": [
+        "Tocopherol",
+        "Biotin",
+        "Calciferol",
+        "Phylloquinone"
+      ],
+      "correctIndex": 0,
+      "trick": "Beauty vitamin = 'Tocopherol' (kami se baanjhpan/sterility)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q049",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the chemical name of Vitamin B12?",
+      "questionHi": "विटामिन B12 का रासायनिक नाम क्या है?",
+      "optionsEn": [
+        "Folic Acid",
+        "Riboflavin",
+        "Thiamine",
+        "Cyanocobalamin"
+      ],
+      "optionsHi": [
+        "Folic Acid",
+        "Riboflavin",
+        "Thiamine",
+        "Cyanocobalamin"
+      ],
+      "correctIndex": 3,
+      "trick": "Ekmatra vitamin jisme 'Cobalt' metal hai = 'Cyanocobalamin'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q050",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vitamins are water-soluble?",
+      "questionHi": "कौन-से विटामिन जल में घुलनशील (Water-soluble) हैं?",
+      "optionsEn": [
+        "Vitamin D and B",
+        "Vitamin B and C",
+        "Vitamin A, D, E, K",
+        "Vitamin A and C"
+      ],
+      "optionsHi": [
+        "Vitamin D and B",
+        "Vitamin B and C",
+        "Vitamin A, D, E, K",
+        "Vitamin A and C"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'B-C Paani mein' (Water soluble); baaki 'KEDA' (K, E, D, A) Fat soluble!"
+    },
+    {
+      "id": "gs_biology_pre_100_q051",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vitamins are fat-soluble?",
+      "questionHi": "कौन-से विटामिन वसा में घुलनशील (Fat-soluble) हैं?",
+      "optionsEn": [
+        "Vitamins B, C, and D",
+        "Only Vitamin A and D",
+        "Vitamins A, D, E, and K",
+        "Vitamins B and C"
+      ],
+      "optionsHi": [
+        "Vitamins B, C, and D",
+        "Only Vitamin A and D",
+        "Vitamins A, D, E, and K",
+        "Vitamins B and C"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick 'KEDA' (K, E, D, A) = Fat (keeda fat mein doob gaya)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q052",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of Vitamin A causes which disease?",
+      "questionHi": "विटामिन A की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Beriberi",
+        "Scurvy",
+        "Night Blindness (रतोंधी)",
+        "Rickets"
+      ],
+      "optionsHi": [
+        "Beriberi",
+        "Scurvy",
+        "Night Blindness (रतोंधी)",
+        "Rickets"
+      ],
+      "correctIndex": 2,
+      "trick": "A se Aankh -> 'Night Blindness' (Xerophthalmia)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q053",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of Vitamin B1 causes which disease?",
+      "questionHi": "विटामिन B1 की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Beriberi",
+        "Pellagra",
+        "Rickets",
+        "Scurvy"
+      ],
+      "optionsHi": [
+        "Beriberi",
+        "Pellagra",
+        "Rickets",
+        "Scurvy"
+      ],
+      "correctIndex": 0,
+      "trick": "B1 se 'Beriberi' (polished chawal khane se hota hai)."
+    },
+    {
+      "id": "gs_biology_pre_100_q054",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of Vitamin B3 (Niacin) causes which disease?",
+      "questionHi": "विटामिन B3 (नियासिन) की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Pellagra",
+        "Anemia",
+        "Beriberi",
+        "Scurvy"
+      ],
+      "optionsHi": [
+        "Pellagra",
+        "Anemia",
+        "Beriberi",
+        "Scurvy"
+      ],
+      "correctIndex": 0,
+      "trick": "B3 = 3D disease (Dermatitis, Diarrhea, Dementia) = 'Pellagra'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q055",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of Vitamin C causes which disease?",
+      "questionHi": "विटामिन C की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Night Blindness",
+        "Scurvy (मसूड़ों से खून)",
+        "Goitre",
+        "Rickets"
+      ],
+      "optionsHi": [
+        "Night Blindness",
+        "Scurvy (मसूड़ों से खून)",
+        "Goitre",
+        "Rickets"
+      ],
+      "correctIndex": 1,
+      "trick": "C se 'Scurvy' (masoodo se khoon, amla khao!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q056",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of Vitamin D in children causes which disease?",
+      "questionHi": "बच्चों में विटामिन D की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Scurvy",
+        "Osteomalacia",
+        "Rickets",
+        "Beriberi"
+      ],
+      "optionsHi": [
+        "Scurvy",
+        "Osteomalacia",
+        "Rickets",
+        "Beriberi"
+      ],
+      "correctIndex": 2,
+      "trick": "Bachon mein 'Rickets', badon mein 'Osteomalacia'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q057",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of iron in the diet causes which disease?",
+      "questionHi": "आहार में लोहे (Iron) की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Scurvy",
+        "Kwashiorkor",
+        "Goitre",
+        "Anemia"
+      ],
+      "optionsHi": [
+        "Scurvy",
+        "Kwashiorkor",
+        "Goitre",
+        "Anemia"
+      ],
+      "correctIndex": 3,
+      "trick": "Iron kam = Hemoglobin kam = 'Anemia' (khoon ki kami)."
+    },
+    {
+      "id": "gs_biology_pre_100_q058",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Deficiency of protein in young children causes which disease?",
+      "questionHi": "छोटे बच्चों में प्रोटीन की गंभीर कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Scurvy",
+        "Beriberi",
+        "Rickets",
+        "Kwashiorkor (and Marasmus)"
+      ],
+      "optionsHi": [
+        "Scurvy",
+        "Beriberi",
+        "Rickets",
+        "Kwashiorkor (and Marasmus)"
+      ],
+      "correctIndex": 3,
+      "trick": "Protein kam = pet phoolna = 'Kwashiorkor'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q059",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which pathogen causes Malaria?",
+      "questionHi": "मलेरिया किस रोगजनक (Pathogen) के कारण होता है?",
+      "optionsEn": [
+        "Bacteria",
+        "Fungus",
+        "Protozoa (Plasmodium)",
+        "Virus"
+      ],
+      "optionsHi": [
+        "Bacteria",
+        "Fungus",
+        "Protozoa (Plasmodium)",
+        "Virus"
+      ],
+      "correctIndex": 2,
+      "trick": "Macchar (female Anopheles) sirf vahak hai; asli villain = 'Plasmodium (Protozoa)'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q060",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vector transmits Malaria?",
+      "questionHi": "मलेरिया रोग का वाहक (Vector) कौन है?",
+      "optionsEn": [
+        "Sandfly",
+        "Culex Mosquito",
+        "Female Aedes Mosquito",
+        "Female Anopheles Mosquito"
+      ],
+      "optionsHi": [
+        "Sandfly",
+        "Culex Mosquito",
+        "Female Aedes Mosquito",
+        "Female Anopheles Mosquito"
+      ],
+      "correctIndex": 3,
+      "trick": "Malaria = 'Anopheles'; Dengue = 'Aedes aegypti'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q061",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which mosquito transmits Dengue fever?",
+      "questionHi": "डेंगू बुखार किस मच्छर के काटने से फैलता है?",
+      "optionsEn": [
+        "Male Culex",
+        "Female Aedes aegypti",
+        "Female Anopheles",
+        "Tsetse fly"
+      ],
+      "optionsHi": [
+        "Male Culex",
+        "Female Aedes aegypti",
+        "Female Anopheles",
+        "Tsetse fly"
+      ],
+      "correctIndex": 1,
+      "trick": "Saaf paani mein din ko kaate = 'Aedes aegypti' (Dengue & Chikungunya)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q062",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which pathogen causes Tuberculosis (TB)?",
+      "questionHi": "क्षय रोग (TB) किस रोगजनक के कारण होता है?",
+      "optionsEn": [
+        "Fungus",
+        "Protozoa",
+        "Bacteria (Mycobacterium tuberculosis)",
+        "Virus"
+      ],
+      "optionsHi": [
+        "Fungus",
+        "Protozoa",
+        "Bacteria (Mycobacterium tuberculosis)",
+        "Virus"
+      ],
+      "correctIndex": 2,
+      "trick": "TB, Cholera, Typhoid, Tetanus = sab 'Bacteria' hain!"
+    },
+    {
+      "id": "gs_biology_pre_100_q063",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which vaccine is given to prevent Tuberculosis (TB)?",
+      "questionHi": "टीबी (TB) से बचाव के लिए कौन-सा टीका लगाया जाता है?",
+      "optionsEn": [
+        "DPT",
+        "MMR",
+        "OPV",
+        "BCG"
+      ],
+      "optionsHi": [
+        "DPT",
+        "MMR",
+        "OPV",
+        "BCG"
+      ],
+      "correctIndex": 3,
+      "trick": "BCG = Bacillus Calmette-Guérin (TB ka tika!)."
+    },
+    {
+      "id": "gs_biology_pre_100_q064",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "DPT vaccine protects against which three diseases?",
+      "questionHi": "DPT का टीका किन तीन रोगों से सुरक्षा प्रदान करता है?",
+      "optionsEn": [
+        "Diphtheria, Pertussis (Whooping Cough), Tetanus",
+        "Dengue, Polio, Typhoid",
+        "Diphtheria, Polio, TB",
+        "Diarrhea, Pneumonia, Tetanus"
+      ],
+      "optionsHi": [
+        "Diphtheria, Pertussis (Whooping Cough), Tetanus",
+        "Dengue, Polio, Typhoid",
+        "Diphtheria, Polio, TB",
+        "Diarrhea, Pneumonia, Tetanus"
+      ],
+      "correctIndex": 0,
+      "trick": "D-P-T = 'Diphtheria, Pertussis, Tetanus'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q065",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which disease is caused by the bite of a rabid dog (Hydrophobia)?",
+      "questionHi": "पागल कुत्ते के काटने से (हाइड्रोफोबिया) कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Rabies (Virus)",
+        "Plague",
+        "Malaria",
+        "Tetanus"
+      ],
+      "optionsHi": [
+        "Rabies (Virus)",
+        "Plague",
+        "Malaria",
+        "Tetanus"
+      ],
+      "correctIndex": 0,
+      "trick": "Paani se dar = 'Rabies' (Virus, Louis Pasteur ne vaccine khoja)."
+    },
+    {
+      "id": "gs_biology_pre_100_q066",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which pathogen causes Polio?",
+      "questionHi": "पोलियो किसके कारण होता है?",
+      "optionsEn": [
+        "Protozoa",
+        "Virus",
+        "Fungus",
+        "Bacteria"
+      ],
+      "optionsHi": [
+        "Protozoa",
+        "Virus",
+        "Fungus",
+        "Bacteria"
+      ],
+      "correctIndex": 1,
+      "trick": "Polio = 'Virus' (Jonas Salk ne injection, Albert Sabin ne drops)."
+    },
+    {
+      "id": "gs_biology_pre_100_q067",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who discovered the first antibiotic Penicillin?",
+      "questionHi": "पहले एंटीबायोटिक 'पेनिसिलिन' की खोज किसने की थी?",
+      "optionsEn": [
+        "Alexander Fleming",
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "optionsHi": [
+        "Alexander Fleming",
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "correctIndex": 0,
+      "trick": "1928 mein fungus se khoja = 'Alexander Fleming'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q068",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who invented the Smallpox vaccine (first vaccine in the world)?",
+      "questionHi": "चेचक (Smallpox) के टीके की खोज किसने की थी?",
+      "optionsEn": [
+        "Jonas Salk",
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "optionsHi": [
+        "Jonas Salk",
+        "Edward Jenner",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "correctIndex": 1,
+      "trick": "Vaccine ka baap = 'Edward Jenner' (1796)."
+    },
+    {
+      "id": "gs_biology_pre_100_q069",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which disease is known as Black Death?",
+      "questionHi": "किस रोग को 'काली मौत' (Black Death) कहा जाता है?",
+      "optionsEn": [
+        "Smallpox",
+        "Malaria",
+        "Cholera",
+        "Plague"
+      ],
+      "optionsHi": [
+        "Smallpox",
+        "Malaria",
+        "Cholera",
+        "Plague"
+      ],
+      "correctIndex": 3,
+      "trick": "Chuhe ke flea (Yersinia pestis) se phaila = 'Plague'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q070",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which disease is caused by excess Mercury in water?",
+      "questionHi": "पानी में पारे (Mercury) की अधिकता से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Minamata Disease",
+        "Fluorosis",
+        "Itai-Itai Disease",
+        "Blue Baby Syndrome"
+      ],
+      "optionsHi": [
+        "Minamata Disease",
+        "Fluorosis",
+        "Itai-Itai Disease",
+        "Blue Baby Syndrome"
+      ],
+      "correctIndex": 0,
+      "trick": "Mercury = 'Minamata' (Japan); Cadmium = 'Itai-Itai'; Nitrate = 'Blue Baby'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q071",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which disease is caused by Cadmium pollution in water?",
+      "questionHi": "पानी में कैडमियम प्रदूषण से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Itai-Itai Disease",
+        "Minamata Disease",
+        "Blue Baby Syndrome",
+        "Black Foot Disease"
+      ],
+      "optionsHi": [
+        "Itai-Itai Disease",
+        "Minamata Disease",
+        "Blue Baby Syndrome",
+        "Black Foot Disease"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'Cd-Itai' = Cadmium -> Itai-Itai (haddi mein dard)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q072",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Excess Nitrate in drinking water causes which disease in infants?",
+      "questionHi": "पीने के पानी में नाइट्रेट की अधिकता से शिशुओं में कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Itai-Itai",
+        "Goitre",
+        "Blue Baby Syndrome",
+        "Minamata"
+      ],
+      "optionsHi": [
+        "Itai-Itai",
+        "Goitre",
+        "Blue Baby Syndrome",
+        "Minamata"
+      ],
+      "correctIndex": 2,
+      "trick": "Nitrate = 'Blue Baby' (Methemoglobinemia)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q073",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which disease is caused by deficiency of Dopamine in the brain?",
+      "questionHi": "मस्तिष्क में डोपामाइन की कमी से कौन-सा रोग होता है?",
+      "optionsEn": [
+        "Parkinson's Disease",
+        "Alzheimer's Disease",
+        "Meningitis",
+        "Epilepsy"
+      ],
+      "optionsHi": [
+        "Parkinson's Disease",
+        "Alzheimer's Disease",
+        "Meningitis",
+        "Epilepsy"
+      ],
+      "correctIndex": 0,
+      "trick": "Haath kaampna = 'Parkinson's' (Dopamine kam)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q074",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "ELISA test is primarily used to diagnose which disease?",
+      "questionHi": "ELISA टेस्ट मुख्यतः किस रोग की जांच के लिए किया जाता है?",
+      "optionsEn": [
+        "Typhoid",
+        "TB",
+        "Malaria",
+        "AIDS"
+      ],
+      "optionsHi": [
+        "Typhoid",
+        "TB",
+        "Malaria",
+        "AIDS"
+      ],
+      "correctIndex": 3,
+      "trick": "AIDS (HIV) = 'ELISA'; Typhoid = 'Widal Test'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q075",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Widal test is used for the diagnosis of which disease?",
+      "questionHi": "विडाल टेस्ट (Widal Test) किस रोग की जांच के लिए किया जाता है?",
+      "optionsEn": [
+        "Typhoid",
+        "Dengue",
+        "Malaria",
+        "AIDS"
+      ],
+      "optionsHi": [
+        "Typhoid",
+        "Dengue",
+        "Malaria",
+        "AIDS"
+      ],
+      "correctIndex": 0,
+      "trick": "Typhoid (Salmonella typhi) = 'Widal Test'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q076",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the longest bone in the human body?",
+      "questionHi": "मानव शरीर की सबसे लंबी हड्डी कौन-सी है?",
+      "optionsEn": [
+        "Femur (Thigh bone)",
+        "Stapes",
+        "Humerus",
+        "Tibia"
+      ],
+      "optionsHi": [
+        "Femur (Thigh bone)",
+        "Stapes",
+        "Humerus",
+        "Tibia"
+      ],
+      "correctIndex": 0,
+      "trick": "Sabse lambi & mazboot = 'Femur' (jaangh ki haddi)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q077",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the smallest bone in the human body?",
+      "questionHi": "मानव शरीर की सबसे छोटी हड्डी कौन-सी है?",
+      "optionsEn": [
+        "Stapes (Ear)",
+        "Incus",
+        "Femur",
+        "Malleus"
+      ],
+      "optionsHi": [
+        "Stapes (Ear)",
+        "Incus",
+        "Femur",
+        "Malleus"
+      ],
+      "correctIndex": 0,
+      "trick": "Kaan mein '3' haddiyan (MIS), sabse choti = 'Stapes'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q078",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "How many bones are there in an adult human body?",
+      "questionHi": "एक वयस्क मानव शरीर में कुल कितनी हड्डियाँ होती हैं?",
+      "optionsEn": [
+        "300",
+        "212",
+        "206",
+        "208"
+      ],
+      "optionsHi": [
+        "300",
+        "212",
+        "206",
+        "208"
+      ],
+      "correctIndex": 2,
+      "trick": "Paida hone par ~300, bade hone par judkar '206'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q079",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which tissue connects bone to bone?",
+      "questionHi": "कौन-सा ऊतक (Tissue) हड्डी को हड्डी से जोड़ता है?",
+      "optionsEn": [
+        "Tendon",
+        "Cartilage",
+        "Ligament",
+        "Muscle"
+      ],
+      "optionsHi": [
+        "Tendon",
+        "Cartilage",
+        "Ligament",
+        "Muscle"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick 'BLB' = Bone-Ligament-Bone; 'MTB' = Muscle-Tendon-Bone!"
+    },
+    {
+      "id": "gs_biology_pre_100_q080",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which tissue connects muscle to bone?",
+      "questionHi": "कौन-सा ऊतक मांसपेशी को हड्डी से जोड़ता है?",
+      "optionsEn": [
+        "Ligament",
+        "Tendon",
+        "Areolar",
+        "Cartilage"
+      ],
+      "optionsHi": [
+        "Ligament",
+        "Tendon",
+        "Areolar",
+        "Cartilage"
+      ],
+      "correctIndex": 1,
+      "trick": "Trick 'MTB' = Muscle to Bone -> 'Tendon'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q081",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which plant tissue transports water and minerals from roots to leaves?",
+      "questionHi": "कौन-सा पादप ऊतक जड़ों से पत्तियों तक जल और खनिज ले जाता है?",
+      "optionsEn": [
+        "Xylem",
+        "Phloem",
+        "Parenchyma",
+        "Sclerenchyma"
+      ],
+      "optionsHi": [
+        "Xylem",
+        "Phloem",
+        "Parenchyma",
+        "Sclerenchyma"
+      ],
+      "correctIndex": 0,
+      "trick": "'X' se Xylem = 'J' se Jal (water); 'P' se Phloem = 'Ph' se Food!"
+    },
+    {
+      "id": "gs_biology_pre_100_q082",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which plant tissue transports prepared food from leaves to all parts of the plant?",
+      "questionHi": "कौन-सा पादप ऊतक पत्तियों से बने भोजन को पौधे के सभी भागों तक पहुँचाता है?",
+      "optionsEn": [
+        "Meristem",
+        "Xylem",
+        "Phloem",
+        "Collenchyma"
+      ],
+      "optionsHi": [
+        "Meristem",
+        "Xylem",
+        "Phloem",
+        "Collenchyma"
+      ],
+      "correctIndex": 2,
+      "trick": "Trick 'Ph' se Phloem = 'F' se Food!"
+    },
+    {
+      "id": "gs_biology_pre_100_q083",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which gas is absorbed by plants during photosynthesis?",
+      "questionHi": "प्रकाश संश्लेषण के दौरान पौधे कौन-सी गैस अवशोषित करते हैं?",
+      "optionsEn": [
+        "Hydrogen",
+        "Oxygen",
+        "Carbon Dioxide (CO₂)",
+        "Nitrogen"
+      ],
+      "optionsHi": [
+        "Hydrogen",
+        "Oxygen",
+        "Carbon Dioxide (CO₂)",
+        "Nitrogen"
+      ],
+      "correctIndex": 2,
+      "trick": "Khana banane ke liye lete hain 'CO₂', dete hain 'O₂'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q084",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "In which part of the plant cell does photosynthesis take place?",
+      "questionHi": "पादप कोशिका के किस भाग में प्रकाश संश्लेषण होता है?",
+      "optionsEn": [
+        "Ribosome",
+        "Nucleus",
+        "Chloroplast",
+        "Mitochondria"
+      ],
+      "optionsHi": [
+        "Ribosome",
+        "Nucleus",
+        "Chloroplast",
+        "Mitochondria"
+      ],
+      "correctIndex": 2,
+      "trick": "Light reaction Grana mein, Dark reaction Stroma mein — dono 'Chloroplast' ke andar!"
+    },
+    {
+      "id": "gs_biology_pre_100_q085",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which plant hormone helps in ripening of fruits?",
+      "questionHi": "कौन-सा पादप हार्मोन फलों को पकाने में सहायक होता है?",
+      "optionsEn": [
+        "Auxin",
+        "Abscisic Acid",
+        "Gibberellin",
+        "Ethylene"
+      ],
+      "optionsHi": [
+        "Auxin",
+        "Abscisic Acid",
+        "Gibberellin",
+        "Ethylene"
+      ],
+      "correctIndex": 3,
+      "trick": "Ekmatra gaseous hormone jo phal pakaye = 'Ethylene'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q086",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which plant hormone is known as the stress hormone and closes stomata?",
+      "questionHi": "कौन-सा पादप हार्मोन तनाव हार्मोन कहलाता है और रंध्र (Stomata) बंद करता है?",
+      "optionsEn": [
+        "Gibberellin",
+        "Abscisic Acid (ABA)",
+        "Cytokinin",
+        "Auxin"
+      ],
+      "optionsHi": [
+        "Gibberellin",
+        "Abscisic Acid (ABA)",
+        "Cytokinin",
+        "Auxin"
+      ],
+      "correctIndex": 1,
+      "trick": "Paani ki kami/growth roke = 'Abscisic Acid' (inhibitor)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q087",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which plant group is known as the 'Amphibians of the Plant Kingdom'?",
+      "questionHi": "किस पादप वर्ग को 'पादप जगत का उभयचर' कहा जाता है?",
+      "optionsEn": [
+        "Algae",
+        "Bryophytes",
+        "Gymnosperms",
+        "Pteridophytes"
+      ],
+      "optionsHi": [
+        "Algae",
+        "Bryophytes",
+        "Gymnosperms",
+        "Pteridophytes"
+      ],
+      "correctIndex": 1,
+      "trick": "Zameen pe rahein par paani bina breed na karein = 'Bryophytes' (Moss)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q088",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the first group of terrestrial plants to possess vascular tissues (Xylem & Phloem)?",
+      "questionHi": "संवहनी ऊतक (जाइलम और फ्लोएम) वाले प्रथम स्थलीय पौधे कौन-से हैं?",
+      "optionsEn": [
+        "Pteridophytes",
+        "Algae",
+        "Thallophytes",
+        "Bryophytes"
+      ],
+      "optionsHi": [
+        "Pteridophytes",
+        "Algae",
+        "Thallophytes",
+        "Bryophytes"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle vascular plants (fern wagera) = 'Pteridophytes'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q089",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Gymnosperms bear what kind of seeds?",
+      "questionHi": "जिम्नोस्पर्म (अनावृतबीजी) पौधों के बीज किस प्रकार के होते हैं?",
+      "optionsEn": [
+        "Naked seeds (not enclosed in fruits)",
+        "Double-coated seeds",
+        "Enclosed inside fruits",
+        "No seeds (spores only)"
+      ],
+      "optionsHi": [
+        "Naked seeds (not enclosed in fruits)",
+        "Double-coated seeds",
+        "Enclosed inside fruits",
+        "No seeds (spores only)"
+      ],
+      "correctIndex": 0,
+      "trick": "Gymno = nanga (naked) seed jaise Pine, Cycas!"
+    },
+    {
+      "id": "gs_biology_pre_100_q090",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the study of fungi called?",
+      "questionHi": "कवकों (Fungi) के अध्ययन को क्या कहा जाता है?",
+      "optionsEn": [
+        "Mycology",
+        "Phycology",
+        "Bryology",
+        "Virology"
+      ],
+      "optionsHi": [
+        "Mycology",
+        "Phycology",
+        "Bryology",
+        "Virology"
+      ],
+      "correctIndex": 0,
+      "trick": "Trick 'SAF-Ma' = Algae->Phycology, Fungi->Mycology!"
+    },
+    {
+      "id": "gs_biology_pre_100_q091",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the study of algae called?",
+      "questionHi": "शैवालों (Algae) के अध्ययन को क्या कहा जाता है?",
+      "optionsEn": [
+        "Phycology",
+        "Mycology",
+        "Cytology",
+        "Botany"
+      ],
+      "optionsHi": [
+        "Phycology",
+        "Mycology",
+        "Cytology",
+        "Botany"
+      ],
+      "correctIndex": 0,
+      "trick": "Algae ka adhyayan = 'Phycology'; Fungi ka = 'Mycology'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q092",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which bacterium converts milk into curd?",
+      "questionHi": "दूध को दही में कौन-सा जीवाणु बदलता है?",
+      "optionsEn": [
+        "Streptococcus",
+        "Lactobacillus",
+        "Rhizobium",
+        "E. coli"
+      ],
+      "optionsHi": [
+        "Streptococcus",
+        "Lactobacillus",
+        "Rhizobium",
+        "E. coli"
+      ],
+      "correctIndex": 1,
+      "trick": "Doodh (Lactose) ko dahi banaye = 'Lactobacillus'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q093",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which nitrogen-fixing bacterium lives in the root nodules of leguminous plants?",
+      "questionHi": "दलहनी पौधों की जड़ों की गांठों में कौन-सा नाइट्रोजन स्थिरीकरण जीवाणु रहता है?",
+      "optionsEn": [
+        "Rhizobium",
+        "Lactobacillus",
+        "Azotobacter",
+        "Nitrobacter"
+      ],
+      "optionsHi": [
+        "Rhizobium",
+        "Lactobacillus",
+        "Azotobacter",
+        "Nitrobacter"
+      ],
+      "correctIndex": 0,
+      "trick": "Dal (pulse) ki jadon mein Nitrogen fix kare = 'Rhizobium'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q094",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which part of the flower becomes the fruit after fertilization?",
+      "questionHi": "निषेचन के बाद फूल का कौन-सा भाग फल (Fruit) बनता है?",
+      "optionsEn": [
+        "Sepal",
+        "Ovule",
+        "Petal",
+        "Ovary"
+      ],
+      "optionsHi": [
+        "Sepal",
+        "Ovule",
+        "Petal",
+        "Ovary"
+      ],
+      "correctIndex": 3,
+      "trick": "Ovary banti hai 'Fruit', Ovule banta hai 'Seed'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q095",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which part of the flower becomes the seed after fertilization?",
+      "questionHi": "निषेचन के बाद फूल का कौन-सा भाग बीज (Seed) बनता है?",
+      "optionsEn": [
+        "Ovary",
+        "Ovule",
+        "Anther",
+        "Stigma"
+      ],
+      "optionsHi": [
+        "Ovary",
+        "Ovule",
+        "Anther",
+        "Stigma"
+      ],
+      "correctIndex": 1,
+      "trick": "Ovule = 'Seed'; Ovary = 'Fruit'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q096",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which is the male reproductive part of a flower?",
+      "questionHi": "फूल का नर जनन अंग कौन-सा होता है?",
+      "optionsEn": [
+        "Stamen (Androecium)",
+        "Pistil (Carpel)",
+        "Sepal",
+        "Petal"
+      ],
+      "optionsHi": [
+        "Stamen (Androecium)",
+        "Pistil (Carpel)",
+        "Sepal",
+        "Petal"
+      ],
+      "correctIndex": 0,
+      "trick": "Stamen mein 'MEN' (male) chhupa hai!"
+    },
+    {
+      "id": "gs_biology_pre_100_q097",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the process of loss of water as vapor from plant leaves called?",
+      "questionHi": "पौधों की पत्तियों से जल का वाष्प के रूप में बाहर निकलना क्या कहलाता है?",
+      "optionsEn": [
+        "Photosynthesis",
+        "Respiration",
+        "Guttation",
+        "Transpiration"
+      ],
+      "optionsHi": [
+        "Photosynthesis",
+        "Respiration",
+        "Guttation",
+        "Transpiration"
+      ],
+      "correctIndex": 3,
+      "trick": "Stomata se paani bhaap ban ke ude = 'Transpiration'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q098",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Which living plant is the tallest tree in the world (Gymnosperm)?",
+      "questionHi": "विश्व का सबसे ऊँचा वृक्ष कौन-सा है?",
+      "optionsEn": [
+        "Banyan",
+        "Eucalyptus",
+        "Oak",
+        "Redwood (Sequoia)"
+      ],
+      "optionsHi": [
+        "Banyan",
+        "Eucalyptus",
+        "Oak",
+        "Redwood (Sequoia)"
+      ],
+      "correctIndex": 3,
+      "trick": "Sabse uncha ped = 'Sequoia' (Giant Redwood, California)!"
+    },
+    {
+      "id": "gs_biology_pre_100_q099",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "What is the scientific name of humans?",
+      "questionHi": "मनुष्य का वैज्ञानिक नाम क्या है?",
+      "optionsEn": [
+        "Panthera leo",
+        "Homo erectus",
+        "Homo sapiens",
+        "Rana tigrina"
+      ],
+      "optionsHi": [
+        "Panthera leo",
+        "Homo erectus",
+        "Homo sapiens",
+        "Rana tigrina"
+      ],
+      "correctIndex": 2,
+      "trick": "Carolus Linnaeus ka Binomial Nomenclature -> 'Homo sapiens'!"
+    },
+    {
+      "id": "gs_biology_pre_100_q100",
+      "ruleId": 0,
+      "topic": "Biology",
+      "questionEn": "Who is known as the Father of Taxonomy?",
+      "questionHi": "वर्गिकी (Taxonomy) का जनक किसे कहा जाता है?",
+      "optionsEn": [
+        "Gregor Mendel",
+        "Carl Linnaeus",
+        "Charles Darwin",
+        "Aristotle"
+      ],
+      "optionsHi": [
+        "Gregor Mendel",
+        "Carl Linnaeus",
+        "Charles Darwin",
+        "Aristotle"
+      ],
+      "correctIndex": 1,
+      "trick": "Naamkaran ke king = 'Carl Linnaeus'; Genetics ke = 'Mendel'; Evolution ke = 'Darwin'!"
+    }
+  ]
+}
