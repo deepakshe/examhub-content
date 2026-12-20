@@ -1,0 +1,2115 @@
+{
+  "id": "reas_seating_puzzles_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Seating Arrangement & PRE Puzzles (100 PRE PYQs)",
+  "subtitle": "Linear, circular & floor-box quick puzzles",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "reas_seating_puzzles_100_q001",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends A, D, C, B, E sit in a row facing North. A is at the extreme left. E is at the extreme right. D is immediately right of A. B is immediately left of E. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र A, D, C, B, E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। A बाएं छोर पर है। E दाएं छोर पर है। D, A के ठीक दाएं है। B, E के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ],
+      "correctIndex": 3,
+      "trick": "Left->Right fix karo: A-D-C-B-E -> middle = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q002",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. D is to the immediate left of E. A is between E and C. B is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। D, E के ठीक बाएं है। A, E और C के बीच है। B दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "C",
+        "E",
+        "A",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "E",
+        "A",
+        "D"
+      ],
+      "correctIndex": 3,
+      "trick": "Order banega: D-E-A-C-B -> extreme left = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q003",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. C is first from the left. D is second from the left. E is third. A is immediately left of B. Who sits immediately right of E?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C बाएं से पहला है। D दूसरा और E तीसरा है। A, B के ठीक बाएं है। E के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "correctIndex": 1,
+      "trick": "Sequence: C-D-E-A-B -> E ke right = A."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q004",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. D is at the right end. B is second from the right. A is in the middle. E is to the immediate left of A. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। D दाएं छोर पर है। B दाएं से दूसरा है। A मध्य में है। E, A के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "B",
+        "A",
+        "C",
+        "E"
+      ],
+      "optionsHi": [
+        "B",
+        "A",
+        "C",
+        "E"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse se bharo: C-E-A-B-D -> left end = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q005",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends B, A, E, C, D sit in a row facing North. B is at the extreme left. D is at the extreme right. A is immediately right of B. C is immediately left of D. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र B, A, E, C, D उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। B बाएं छोर पर है। D दाएं छोर पर है। A, B के ठीक दाएं है। C, D के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "B",
+        "A",
+        "C"
+      ],
+      "optionsHi": [
+        "E",
+        "B",
+        "A",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "Left->Right fix karo: B-A-E-C-D -> middle = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q006",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. E is to the immediate left of D. C is between D and B. A is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। E, D के ठीक बाएं है। C, D और B के बीच है। A दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "E",
+        "D",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "E",
+        "D",
+        "B",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "Order banega: E-D-C-B-A -> extreme left = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q007",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. B is first from the left. E is second from the left. D is third. C is immediately left of A. Who sits immediately right of D?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। B बाएं से पहला है। E दूसरा और D तीसरा है। C, A के ठीक बाएं है। D के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "C",
+        "A",
+        "E"
+      ],
+      "optionsHi": [
+        "B",
+        "C",
+        "A",
+        "E"
+      ],
+      "correctIndex": 1,
+      "trick": "Sequence: B-E-D-C-A -> D ke right = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q008",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. C is at the right end. D is second from the right. B is in the middle. A is to the immediate left of B. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। C दाएं छोर पर है। D दाएं से दूसरा है। B मध्य में है। A, B के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "D",
+        "E",
+        "A",
+        "B"
+      ],
+      "optionsHi": [
+        "D",
+        "E",
+        "A",
+        "B"
+      ],
+      "correctIndex": 1,
+      "trick": "Reverse se bharo: E-A-B-D-C -> left end = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q009",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends D, E, A, B, C sit in a row facing North. D is at the extreme left. C is at the extreme right. E is immediately right of D. B is immediately left of C. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र D, E, A, B, C उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। D बाएं छोर पर है। C दाएं छोर पर है। E, D के ठीक दाएं है। B, C के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "D",
+        "A",
+        "E"
+      ],
+      "optionsHi": [
+        "B",
+        "D",
+        "A",
+        "E"
+      ],
+      "correctIndex": 2,
+      "trick": "Left->Right fix karo: D-E-A-B-C -> middle = A."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q010",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. D is to the immediate left of A. B is between A and C. E is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। D, A के ठीक बाएं है। B, A और C के बीच है। E दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "optionsHi": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "Order banega: D-A-B-C-E -> extreme left = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q011",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. C is first from the left. B is second from the left. A is third. D is immediately left of E. Who sits immediately right of A?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C बाएं से पहला है। B दूसरा और A तीसरा है। D, E के ठीक बाएं है। A के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "E",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "D",
+        "E",
+        "B",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "Sequence: C-B-A-D-E -> A ke right = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q012",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. B is at the right end. C is second from the right. D is in the middle. E is to the immediate left of D. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। B दाएं छोर पर है। C दाएं से दूसरा है। D मध्य में है। E, D के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "D",
+        "E",
+        "A",
+        "C"
+      ],
+      "optionsHi": [
+        "D",
+        "E",
+        "A",
+        "C"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse se bharo: A-E-D-C-B -> left end = A."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q013",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends C, A, E, D, B sit in a row facing North. C is at the extreme left. B is at the extreme right. A is immediately right of C. D is immediately left of B. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र C, A, E, D, B उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C बाएं छोर पर है। B दाएं छोर पर है। A, C के ठीक दाएं है। D, B के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "A",
+        "E",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "A",
+        "E",
+        "D"
+      ],
+      "correctIndex": 2,
+      "trick": "Left->Right fix karo: C-A-E-D-B -> middle = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q014",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. A is to the immediate left of B. C is between B and E. D is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। A, B के ठीक बाएं है। C, B और E के बीच है। D दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "B",
+        "A",
+        "C",
+        "E"
+      ],
+      "optionsHi": [
+        "B",
+        "A",
+        "C",
+        "E"
+      ],
+      "correctIndex": 1,
+      "trick": "Order banega: A-B-C-E-D -> extreme left = A."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q015",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. E is first from the left. A is second from the left. B is third. C is immediately left of D. Who sits immediately right of B?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। E बाएं से पहला है। A दूसरा और B तीसरा है। C, D के ठीक बाएं है। B के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "A",
+        "E",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "A",
+        "E",
+        "D"
+      ],
+      "correctIndex": 0,
+      "trick": "Sequence: E-A-B-C-D -> B ke right = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q016",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. A is at the right end. D is second from the right. C is in the middle. B is to the immediate left of C. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। A दाएं छोर पर है। D दाएं से दूसरा है। C मध्य में है। B, C के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "C",
+        "D",
+        "E",
+        "B"
+      ],
+      "optionsHi": [
+        "C",
+        "D",
+        "E",
+        "B"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse se bharo: E-B-C-D-A -> left end = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q017",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends D, C, B, E, A sit in a row facing North. D is at the extreme left. A is at the extreme right. C is immediately right of D. E is immediately left of A. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र D, C, B, E, A उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। D बाएं छोर पर है। A दाएं छोर पर है। C, D के ठीक दाएं है। E, A के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "optionsHi": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correctIndex": 0,
+      "trick": "Left->Right fix karo: D-C-B-E-A -> middle = B."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q018",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. B is to the immediate left of A. E is between A and D. C is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। B, A के ठीक बाएं है। E, A और D के बीच है। C दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "B",
+        "E",
+        "A",
+        "D"
+      ],
+      "optionsHi": [
+        "B",
+        "E",
+        "A",
+        "D"
+      ],
+      "correctIndex": 0,
+      "trick": "Order banega: B-A-E-D-C -> extreme left = B."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q019",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. D is first from the left. B is second from the left. A is third. E is immediately left of C. Who sits immediately right of A?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। D बाएं से पहला है। B दूसरा और A तीसरा है। E, C के ठीक बाएं है। A के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "E",
+        "B",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "E",
+        "B",
+        "D"
+      ],
+      "correctIndex": 1,
+      "trick": "Sequence: D-B-A-E-C -> A ke right = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q020",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. E is at the right end. A is second from the right. D is in the middle. C is to the immediate left of D. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। E दाएं छोर पर है। A दाएं से दूसरा है। D मध्य में है। C, D के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "optionsHi": [
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse se bharo: B-C-D-A-E -> left end = B."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q021",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends A, B, C, D, E sit in a row facing North. A is at the extreme left. E is at the extreme right. B is immediately right of A. D is immediately left of E. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र A, B, C, D, E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। A बाएं छोर पर है। E दाएं छोर पर है। B, A के ठीक दाएं है। D, E के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "optionsHi": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "correctIndex": 3,
+      "trick": "Left->Right fix karo: A-B-C-D-E -> middle = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q022",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. A is to the immediate left of C. D is between C and E. B is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। A, C के ठीक बाएं है। D, C और E के बीच है। B दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "A",
+        "C",
+        "E",
+        "D"
+      ],
+      "optionsHi": [
+        "A",
+        "C",
+        "E",
+        "D"
+      ],
+      "correctIndex": 0,
+      "trick": "Order banega: A-C-D-E-B -> extreme left = A."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q023",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. E is first from the left. D is second from the left. C is third. A is immediately left of B. Who sits immediately right of C?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। E बाएं से पहला है। D दूसरा और C तीसरा है। A, B के ठीक बाएं है। C के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "A",
+        "B",
+        "D"
+      ],
+      "optionsHi": [
+        "E",
+        "A",
+        "B",
+        "D"
+      ],
+      "correctIndex": 1,
+      "trick": "Sequence: E-D-C-A-B -> C ke right = A."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q024",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. D is at the right end. E is second from the right. A is in the middle. B is to the immediate left of A. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। D दाएं छोर पर है। E दाएं से दूसरा है। A मध्य में है। B, A के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "E",
+        "B",
+        "C",
+        "A"
+      ],
+      "optionsHi": [
+        "E",
+        "B",
+        "C",
+        "A"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse se bharo: C-B-A-E-D -> left end = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q025",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends E, C, B, A, D sit in a row facing North. E is at the extreme left. D is at the extreme right. C is immediately right of E. A is immediately left of D. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र E, C, B, A, D उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। E बाएं छोर पर है। D दाएं छोर पर है। C, E के ठीक दाएं है। A, D के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "A",
+        "C",
+        "B"
+      ],
+      "optionsHi": [
+        "E",
+        "A",
+        "C",
+        "B"
+      ],
+      "correctIndex": 3,
+      "trick": "Left->Right fix karo: E-C-B-A-D -> middle = B."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q026",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. C is to the immediate left of D. E is between D and B. A is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। C, D के ठीक बाएं है। E, D और B के बीच है। A दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "C",
+        "D",
+        "E",
+        "B"
+      ],
+      "optionsHi": [
+        "C",
+        "D",
+        "E",
+        "B"
+      ],
+      "correctIndex": 0,
+      "trick": "Order banega: C-D-E-B-A -> extreme left = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q027",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. B is first from the left. C is second from the left. D is third. E is immediately left of A. Who sits immediately right of D?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। B बाएं से पहला है। C दूसरा और D तीसरा है। E, A के ठीक बाएं है। D के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "A",
+        "E",
+        "C"
+      ],
+      "optionsHi": [
+        "B",
+        "A",
+        "E",
+        "C"
+      ],
+      "correctIndex": 2,
+      "trick": "Sequence: B-C-D-E-A -> D ke right = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q028",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. C is at the right end. A is second from the right. E is in the middle. D is to the immediate left of E. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। C दाएं छोर पर है। A दाएं से दूसरा है। E मध्य में है। D, E के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "B",
+        "D",
+        "A",
+        "E"
+      ],
+      "optionsHi": [
+        "B",
+        "D",
+        "A",
+        "E"
+      ],
+      "correctIndex": 0,
+      "trick": "Reverse se bharo: B-D-E-A-C -> left end = B."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q029",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends A, E, D, B, C sit in a row facing North. A is at the extreme left. C is at the extreme right. E is immediately right of A. B is immediately left of C. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र A, E, D, B, C उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। A बाएं छोर पर है। C दाएं छोर पर है। E, A के ठीक दाएं है। B, C के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "correctIndex": 1,
+      "trick": "Left->Right fix karo: A-E-D-B-C -> middle = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q030",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. D is to the immediate left of C. B is between C and A. E is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। D, C के ठीक बाएं है। B, C और A के बीच है। E दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ],
+      "correctIndex": 1,
+      "trick": "Order banega: D-C-B-A-E -> extreme left = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q031",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. A is first from the left. D is second from the left. C is third. B is immediately left of E. Who sits immediately right of C?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। A बाएं से पहला है। D दूसरा और C तीसरा है। B, E के ठीक बाएं है। C के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "A",
+        "D",
+        "E"
+      ],
+      "optionsHi": [
+        "B",
+        "A",
+        "D",
+        "E"
+      ],
+      "correctIndex": 0,
+      "trick": "Sequence: A-D-C-B-E -> C ke right = B."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q032",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. B is at the right end. C is second from the right. A is in the middle. E is to the immediate left of A. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। B दाएं छोर पर है। C दाएं से दूसरा है। A मध्य में है। E, A के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "E",
+        "A",
+        "D",
+        "C"
+      ],
+      "optionsHi": [
+        "E",
+        "A",
+        "D",
+        "C"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse se bharo: D-E-A-C-B -> left end = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q033",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends C, D, E, A, B sit in a row facing North. C is at the extreme left. B is at the extreme right. D is immediately right of C. A is immediately left of B. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र C, D, E, A, B उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C बाएं छोर पर है। B दाएं छोर पर है। D, C के ठीक दाएं है। A, B के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "A",
+        "C",
+        "E"
+      ],
+      "optionsHi": [
+        "D",
+        "A",
+        "C",
+        "E"
+      ],
+      "correctIndex": 3,
+      "trick": "Left->Right fix karo: C-D-E-A-B -> middle = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q034",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. C is to the immediate left of E. A is between E and B. D is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। C, E के ठीक बाएं है। A, E और B के बीच है। D दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "B",
+        "C",
+        "E",
+        "A"
+      ],
+      "optionsHi": [
+        "B",
+        "C",
+        "E",
+        "A"
+      ],
+      "correctIndex": 1,
+      "trick": "Order banega: C-E-A-B-D -> extreme left = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q035",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. B is first from the left. A is second from the left. E is third. C is immediately left of D. Who sits immediately right of E?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। B बाएं से पहला है। A दूसरा और E तीसरा है। C, D के ठीक बाएं है। E के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "optionsHi": [
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "correctIndex": 1,
+      "trick": "Sequence: B-A-E-C-D -> E ke right = C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q036",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. A is at the right end. B is second from the right. C is in the middle. D is to the immediate left of C. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। A दाएं छोर पर है। B दाएं से दूसरा है। C मध्य में है। D, C के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "E",
+        "B",
+        "D",
+        "C"
+      ],
+      "optionsHi": [
+        "E",
+        "B",
+        "D",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "Reverse se bharo: E-D-C-B-A -> left end = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q037",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends B, E, D, C, A sit in a row facing North. B is at the extreme left. A is at the extreme right. E is immediately right of B. C is immediately left of A. Who sits in the exact middle?",
+      "questionHi": "पाँच मित्र B, E, D, C, A उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। B बाएं छोर पर है। A दाएं छोर पर है। E, B के ठीक दाएं है। C, A के ठीक बाएं है। बिल्कुल बीच में कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "E",
+        "C",
+        "B"
+      ],
+      "optionsHi": [
+        "D",
+        "E",
+        "C",
+        "B"
+      ],
+      "correctIndex": 0,
+      "trick": "Left->Right fix karo: B-E-D-C-A -> middle = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q038",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five people sit in a row facing North from left to right. E is to the immediate left of A. B is between A and D. C is at the extreme right. Who is at the extreme left?",
+      "questionHi": "पाँच व्यक्ति उत्तर की ओर मुख करके बाएं से दाएं एक पंक्ति में बैठे हैं। E, A के ठीक बाएं है। B, A और D के बीच है। C दाएं छोर पर है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "correctIndex": 2,
+      "trick": "Order banega: E-A-B-D-C -> extreme left = E."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q039",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five students sit in a row facing North. D is first from the left. E is second from the left. A is third. B is immediately left of C. Who sits immediately right of A?",
+      "questionHi": "पाँच छात्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। D बाएं से पहला है। E दूसरा और A तीसरा है। B, C के ठीक बाएं है। A के ठीक दाएं कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "C",
+        "D",
+        "B"
+      ],
+      "optionsHi": [
+        "E",
+        "C",
+        "D",
+        "B"
+      ],
+      "correctIndex": 3,
+      "trick": "Sequence: D-E-A-B-C -> A ke right = B."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q040",
+      "ruleId": 0,
+      "topic": "Linear Seating",
+      "questionEn": "Five friends sit in a line facing North. E is at the right end. C is second from the right. B is in the middle. A is to the immediate left of B. Who is at the left end?",
+      "questionHi": "पाँच मित्र उत्तर की ओर मुख करके एक कतार में बैठे हैं। E दाएं छोर पर है। C दाएं से दूसरा है। B मध्य में है। A, B के ठीक बाएं है। बाएं छोर पर कौन है?",
+      "optionsEn": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ],
+      "correctIndex": 1,
+      "trick": "Reverse se bharo: D-A-B-C-E -> left end = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q041",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends A, B, C, D, E, F sit around a circle facing the center. Moving counter-clockwise (to the right), the order is A, B, C, D, E, F. Who sits directly opposite A?",
+      "questionHi": "छह मित्र A, B, C, D, E, F केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। वामावर्त (दाएं) क्रम A, B, C, D, E, F है। A के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "D",
+        "B",
+        "C"
+      ],
+      "optionsHi": [
+        "E",
+        "D",
+        "B",
+        "C"
+      ],
+      "correctIndex": 1,
+      "trick": "6 log circle me: index + 3 wala directly opposite hota hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q042",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six people sit around a circular table facing center in order (rightwards): B, D, F, C, E, A. Who sits directly opposite D?",
+      "questionHi": "छह व्यक्ति केंद्र की ओर मुख करके वृत्ताकार मेज पर दाईं ओर के क्रम B, D, F, C, E, A में बैठे हैं। D के ठीक सामने कौन है?",
+      "optionsEn": [
+        "E",
+        "B",
+        "F",
+        "A"
+      ],
+      "optionsHi": [
+        "E",
+        "B",
+        "F",
+        "A"
+      ],
+      "correctIndex": 0,
+      "trick": "6 ke circle me opposite = index + 3."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q043",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Going to the right from C, they sit as C, D, E, F, A, B. Who sits second to the right of C?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। C से दाईं ओर चलने पर क्रम C, D, E, F, A, B है। C के दाएं दूसरा कौन है?",
+      "optionsEn": [
+        "E",
+        "A",
+        "D",
+        "F"
+      ],
+      "optionsHi": [
+        "E",
+        "A",
+        "D",
+        "F"
+      ],
+      "correctIndex": 0,
+      "trick": "Facing center -> right matlab anti-clockwise (+2 steps)."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q044",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Moving rightwards, the order is D, F, B, E, A, C. Who sits immediately to the left of D?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। दाईं ओर का क्रम D, F, B, E, A, C है। D के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "B",
+        "F",
+        "E"
+      ],
+      "optionsHi": [
+        "C",
+        "B",
+        "F",
+        "E"
+      ],
+      "correctIndex": 0,
+      "trick": "Circle me {p0} ke peeche wala ({p5}) uske immediate left hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q045",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center in rightwards order: E, F, A, B, C, D. Who sits directly opposite A?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके दाईं ओर क्रम E, F, A, B, C, D में बैठे हैं। A के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "F",
+        "D",
+        "E",
+        "C"
+      ],
+      "optionsHi": [
+        "F",
+        "D",
+        "E",
+        "C"
+      ],
+      "correctIndex": 1,
+      "trick": "6 ke circle me opposite = +3 position."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q046",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends F, B, D, A, C, E sit around a circle facing the center. Moving counter-clockwise (to the right), the order is F, B, D, A, C, E. Who sits directly opposite F?",
+      "questionHi": "छह मित्र F, B, D, A, C, E केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। वामावर्त (दाएं) क्रम F, B, D, A, C, E है। F के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "B",
+        "D",
+        "A"
+      ],
+      "optionsHi": [
+        "C",
+        "B",
+        "D",
+        "A"
+      ],
+      "correctIndex": 3,
+      "trick": "6 log circle me: index + 3 wala directly opposite hota hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q047",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six people sit around a circular table facing center in order (rightwards): A, B, C, D, E, F. Who sits directly opposite B?",
+      "questionHi": "छह व्यक्ति केंद्र की ओर मुख करके वृत्ताकार मेज पर दाईं ओर के क्रम A, B, C, D, E, F में बैठे हैं। B के ठीक सामने कौन है?",
+      "optionsEn": [
+        "E",
+        "F",
+        "C",
+        "A"
+      ],
+      "optionsHi": [
+        "E",
+        "F",
+        "C",
+        "A"
+      ],
+      "correctIndex": 0,
+      "trick": "6 ke circle me opposite = index + 3."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q048",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Going to the right from B, they sit as B, D, F, C, E, A. Who sits second to the right of B?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। B से दाईं ओर चलने पर क्रम B, D, F, C, E, A है। B के दाएं दूसरा कौन है?",
+      "optionsEn": [
+        "C",
+        "F",
+        "E",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "F",
+        "E",
+        "D"
+      ],
+      "correctIndex": 1,
+      "trick": "Facing center -> right matlab anti-clockwise (+2 steps)."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q049",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Moving rightwards, the order is C, D, E, F, A, B. Who sits immediately to the left of C?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। दाईं ओर का क्रम C, D, E, F, A, B है। C के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "F",
+        "B",
+        "E"
+      ],
+      "optionsHi": [
+        "D",
+        "F",
+        "B",
+        "E"
+      ],
+      "correctIndex": 2,
+      "trick": "Circle me {p0} ke peeche wala ({p5}) uske immediate left hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q050",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center in rightwards order: D, F, B, E, A, C. Who sits directly opposite B?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके दाईं ओर क्रम D, F, B, E, A, C में बैठे हैं। B के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "F",
+        "C",
+        "A",
+        "D"
+      ],
+      "optionsHi": [
+        "F",
+        "C",
+        "A",
+        "D"
+      ],
+      "correctIndex": 1,
+      "trick": "6 ke circle me opposite = +3 position."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q051",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends E, F, A, B, C, D sit around a circle facing the center. Moving counter-clockwise (to the right), the order is E, F, A, B, C, D. Who sits directly opposite E?",
+      "questionHi": "छह मित्र E, F, A, B, C, D केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। वामावर्त (दाएं) क्रम E, F, A, B, C, D है। E के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "A",
+        "F",
+        "C"
+      ],
+      "optionsHi": [
+        "B",
+        "A",
+        "F",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "6 log circle me: index + 3 wala directly opposite hota hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q052",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six people sit around a circular table facing center in order (rightwards): F, B, D, A, C, E. Who sits directly opposite B?",
+      "questionHi": "छह व्यक्ति केंद्र की ओर मुख करके वृत्ताकार मेज पर दाईं ओर के क्रम F, B, D, A, C, E में बैठे हैं। B के ठीक सामने कौन है?",
+      "optionsEn": [
+        "C",
+        "E",
+        "F",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "E",
+        "F",
+        "D"
+      ],
+      "correctIndex": 0,
+      "trick": "6 ke circle me opposite = index + 3."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q053",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Going to the right from A, they sit as A, B, C, D, E, F. Who sits second to the right of A?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। A से दाईं ओर चलने पर क्रम A, B, C, D, E, F है। A के दाएं दूसरा कौन है?",
+      "optionsEn": [
+        "D",
+        "B",
+        "C",
+        "E"
+      ],
+      "optionsHi": [
+        "D",
+        "B",
+        "C",
+        "E"
+      ],
+      "correctIndex": 2,
+      "trick": "Facing center -> right matlab anti-clockwise (+2 steps)."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q054",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Moving rightwards, the order is B, D, F, C, E, A. Who sits immediately to the left of B?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। दाईं ओर का क्रम B, D, F, C, E, A है। B के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "A",
+        "D",
+        "C",
+        "F"
+      ],
+      "optionsHi": [
+        "A",
+        "D",
+        "C",
+        "F"
+      ],
+      "correctIndex": 0,
+      "trick": "Circle me {p0} ke peeche wala ({p5}) uske immediate left hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q055",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center in rightwards order: C, D, E, F, A, B. Who sits directly opposite E?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके दाईं ओर क्रम C, D, E, F, A, B में बैठे हैं। E के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ],
+      "correctIndex": 3,
+      "trick": "6 ke circle me opposite = +3 position."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q056",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends D, F, B, E, A, C sit around a circle facing the center. Moving counter-clockwise (to the right), the order is D, F, B, E, A, C. Who sits directly opposite D?",
+      "questionHi": "छह मित्र D, F, B, E, A, C केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। वामावर्त (दाएं) क्रम D, F, B, E, A, C है। D के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "F",
+        "A",
+        "B"
+      ],
+      "optionsHi": [
+        "E",
+        "F",
+        "A",
+        "B"
+      ],
+      "correctIndex": 0,
+      "trick": "6 log circle me: index + 3 wala directly opposite hota hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q057",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six people sit around a circular table facing center in order (rightwards): E, F, A, B, C, D. Who sits directly opposite F?",
+      "questionHi": "छह व्यक्ति केंद्र की ओर मुख करके वृत्ताकार मेज पर दाईं ओर के क्रम E, F, A, B, C, D में बैठे हैं। F के ठीक सामने कौन है?",
+      "optionsEn": [
+        "C",
+        "E",
+        "A",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "E",
+        "A",
+        "D"
+      ],
+      "correctIndex": 0,
+      "trick": "6 ke circle me opposite = index + 3."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q058",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Going to the right from F, they sit as F, B, D, A, C, E. Who sits second to the right of F?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। F से दाईं ओर चलने पर क्रम F, B, D, A, C, E है। F के दाएं दूसरा कौन है?",
+      "optionsEn": [
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "optionsHi": [
+        "D",
+        "C",
+        "B",
+        "A"
+      ],
+      "correctIndex": 0,
+      "trick": "Facing center -> right matlab anti-clockwise (+2 steps)."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q059",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Moving rightwards, the order is A, B, C, D, E, F. Who sits immediately to the left of A?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। दाईं ओर का क्रम A, B, C, D, E, F है। A के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "F",
+        "C",
+        "B",
+        "D"
+      ],
+      "optionsHi": [
+        "F",
+        "C",
+        "B",
+        "D"
+      ],
+      "correctIndex": 0,
+      "trick": "Circle me {p0} ke peeche wala ({p5}) uske immediate left hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q060",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center in rightwards order: B, D, F, C, E, A. Who sits directly opposite F?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके दाईं ओर क्रम B, D, F, C, E, A में बैठे हैं। F के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "correctIndex": 0,
+      "trick": "6 ke circle me opposite = +3 position."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q061",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends C, D, E, F, A, B sit around a circle facing the center. Moving counter-clockwise (to the right), the order is C, D, E, F, A, B. Who sits directly opposite C?",
+      "questionHi": "छह मित्र C, D, E, F, A, B केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। वामावर्त (दाएं) क्रम C, D, E, F, A, B है। C के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "A",
+        "F",
+        "D"
+      ],
+      "optionsHi": [
+        "E",
+        "A",
+        "F",
+        "D"
+      ],
+      "correctIndex": 2,
+      "trick": "6 log circle me: index + 3 wala directly opposite hota hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q062",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six people sit around a circular table facing center in order (rightwards): D, F, B, E, A, C. Who sits directly opposite F?",
+      "questionHi": "छह व्यक्ति केंद्र की ओर मुख करके वृत्ताकार मेज पर दाईं ओर के क्रम D, F, B, E, A, C में बैठे हैं। F के ठीक सामने कौन है?",
+      "optionsEn": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "optionsHi": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "correctIndex": 2,
+      "trick": "6 ke circle me opposite = index + 3."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q063",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Going to the right from E, they sit as E, F, A, B, C, D. Who sits second to the right of E?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। E से दाईं ओर चलने पर क्रम E, F, A, B, C, D है। E के दाएं दूसरा कौन है?",
+      "optionsEn": [
+        "F",
+        "B",
+        "C",
+        "A"
+      ],
+      "optionsHi": [
+        "F",
+        "B",
+        "C",
+        "A"
+      ],
+      "correctIndex": 3,
+      "trick": "Facing center -> right matlab anti-clockwise (+2 steps)."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q064",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Moving rightwards, the order is F, B, D, A, C, E. Who sits immediately to the left of F?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। दाईं ओर का क्रम F, B, D, A, C, E है। F के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "B",
+        "E",
+        "D",
+        "A"
+      ],
+      "optionsHi": [
+        "B",
+        "E",
+        "D",
+        "A"
+      ],
+      "correctIndex": 1,
+      "trick": "Circle me {p0} ke peeche wala ({p5}) uske immediate left hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q065",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center in rightwards order: A, B, C, D, E, F. Who sits directly opposite C?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके दाईं ओर क्रम A, B, C, D, E, F में बैठे हैं। C के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "F",
+        "B",
+        "A"
+      ],
+      "optionsHi": [
+        "E",
+        "F",
+        "B",
+        "A"
+      ],
+      "correctIndex": 1,
+      "trick": "6 ke circle me opposite = +3 position."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q066",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends B, D, F, C, E, A sit around a circle facing the center. Moving counter-clockwise (to the right), the order is B, D, F, C, E, A. Who sits directly opposite B?",
+      "questionHi": "छह मित्र B, D, F, C, E, A केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। वामावर्त (दाएं) क्रम B, D, F, C, E, A है। B के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "E",
+        "D",
+        "F",
+        "C"
+      ],
+      "optionsHi": [
+        "E",
+        "D",
+        "F",
+        "C"
+      ],
+      "correctIndex": 3,
+      "trick": "6 log circle me: index + 3 wala directly opposite hota hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q067",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six people sit around a circular table facing center in order (rightwards): C, D, E, F, A, B. Who sits directly opposite D?",
+      "questionHi": "छह व्यक्ति केंद्र की ओर मुख करके वृत्ताकार मेज पर दाईं ओर के क्रम C, D, E, F, A, B में बैठे हैं। D के ठीक सामने कौन है?",
+      "optionsEn": [
+        "A",
+        "B",
+        "E",
+        "C"
+      ],
+      "optionsHi": [
+        "A",
+        "B",
+        "E",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "6 ke circle me opposite = index + 3."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q068",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Going to the right from D, they sit as D, F, B, E, A, C. Who sits second to the right of D?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। D से दाईं ओर चलने पर क्रम D, F, B, E, A, C है। D के दाएं दूसरा कौन है?",
+      "optionsEn": [
+        "A",
+        "F",
+        "E",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "F",
+        "E",
+        "B"
+      ],
+      "correctIndex": 3,
+      "trick": "Facing center -> right matlab anti-clockwise (+2 steps)."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q069",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Moving rightwards, the order is E, F, A, B, C, D. Who sits immediately to the left of E?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। दाईं ओर का क्रम E, F, A, B, C, D है। E के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "A",
+        "D",
+        "F",
+        "B"
+      ],
+      "optionsHi": [
+        "A",
+        "D",
+        "F",
+        "B"
+      ],
+      "correctIndex": 1,
+      "trick": "Circle me {p0} ke peeche wala ({p5}) uske immediate left hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q070",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center in rightwards order: F, B, D, A, C, E. Who sits directly opposite D?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके दाईं ओर क्रम F, B, D, A, C, E में बैठे हैं। D के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "F",
+        "C",
+        "B",
+        "E"
+      ],
+      "optionsHi": [
+        "F",
+        "C",
+        "B",
+        "E"
+      ],
+      "correctIndex": 3,
+      "trick": "6 ke circle me opposite = +3 position."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q071",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends A, B, C, D, E, F sit around a circle facing the center. Moving counter-clockwise (to the right), the order is A, B, C, D, E, F. Who sits directly opposite A?",
+      "questionHi": "छह मित्र A, B, C, D, E, F केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। वामावर्त (दाएं) क्रम A, B, C, D, E, F है। A के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "D",
+        "B",
+        "E",
+        "C"
+      ],
+      "optionsHi": [
+        "D",
+        "B",
+        "E",
+        "C"
+      ],
+      "correctIndex": 0,
+      "trick": "6 log circle me: index + 3 wala directly opposite hota hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q072",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six people sit around a circular table facing center in order (rightwards): B, D, F, C, E, A. Who sits directly opposite D?",
+      "questionHi": "छह व्यक्ति केंद्र की ओर मुख करके वृत्ताकार मेज पर दाईं ओर के क्रम B, D, F, C, E, A में बैठे हैं। D के ठीक सामने कौन है?",
+      "optionsEn": [
+        "A",
+        "B",
+        "E",
+        "F"
+      ],
+      "optionsHi": [
+        "A",
+        "B",
+        "E",
+        "F"
+      ],
+      "correctIndex": 2,
+      "trick": "6 ke circle me opposite = index + 3."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q073",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Going to the right from C, they sit as C, D, E, F, A, B. Who sits second to the right of C?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। C से दाईं ओर चलने पर क्रम C, D, E, F, A, B है। C के दाएं दूसरा कौन है?",
+      "optionsEn": [
+        "D",
+        "E",
+        "A",
+        "F"
+      ],
+      "optionsHi": [
+        "D",
+        "E",
+        "A",
+        "F"
+      ],
+      "correctIndex": 1,
+      "trick": "Facing center -> right matlab anti-clockwise (+2 steps)."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q074",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center. Moving rightwards, the order is D, F, B, E, A, C. Who sits immediately to the left of D?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके एक वृत्त में बैठे हैं। दाईं ओर का क्रम D, F, B, E, A, C है। D के ठीक बाएं कौन बैठा है?",
+      "optionsEn": [
+        "F",
+        "B",
+        "C",
+        "E"
+      ],
+      "optionsHi": [
+        "F",
+        "B",
+        "C",
+        "E"
+      ],
+      "correctIndex": 2,
+      "trick": "Circle me {p0} ke peeche wala ({p5}) uske immediate left hai."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q075",
+      "ruleId": 0,
+      "topic": "Circular Seating",
+      "questionEn": "Six friends sit around a circle facing center in rightwards order: E, F, A, B, C, D. Who sits directly opposite A?",
+      "questionHi": "छह मित्र केंद्र की ओर मुख करके दाईं ओर क्रम E, F, A, B, C, D में बैठे हैं। A के ठीक सामने कौन बैठा है?",
+      "optionsEn": [
+        "C",
+        "F",
+        "E",
+        "D"
+      ],
+      "optionsHi": [
+        "C",
+        "F",
+        "E",
+        "D"
+      ],
+      "correctIndex": 3,
+      "trick": "6 ke circle me opposite = +3 position."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q076",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five floors (1 to 5): A lives on floor 1, B lives just above A, C lives on the top floor (5), D lives just below C. On which floor does E live?",
+      "questionHi": "पाँच मंजिलें (1 से 5): A मंजिल 1 पर, B ठीक A के ऊपर, C सबसे ऊपर (5), D ठीक C के नीचे रहता है। E किस मंजिल पर रहता है?",
+      "optionsEn": [
+        "Floor 4",
+        "Floor 1",
+        "Floor 2",
+        "Floor 3"
+      ],
+      "optionsHi": [
+        "Floor 4",
+        "Floor 1",
+        "Floor 2",
+        "Floor 3"
+      ],
+      "correctIndex": 3,
+      "trick": "Bottom->Top: 1=A, 2=B, 3=E, 4=D, 5=C."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q077",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Among five friends, A is taller than B but shorter than C. D is taller than C. E is shorter than B. Who is the tallest?",
+      "questionHi": "पाँच मित्रों में A, B से लंबा है लेकिन C से छोटा है। D, C से लंबा है। E, B से छोटा है। सबसे लंबा कौन है?",
+      "optionsEn": [
+        "A",
+        "B",
+        "D",
+        "C"
+      ],
+      "optionsHi": [
+        "A",
+        "B",
+        "D",
+        "C"
+      ],
+      "correctIndex": 2,
+      "trick": "Chain banao: D > C > A > B > E -> tallest = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q078",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Among five friends, P is taller than Q but shorter than R. S is taller than R. T is shorter than Q. Who is the shortest?",
+      "questionHi": "पाँच मित्रों में P, Q से लंबा है लेकिन R से छोटा है। S, R से लंबा है। T, Q से छोटा है। सबसे छोटा कौन है?",
+      "optionsEn": [
+        "P",
+        "Q",
+        "R",
+        "T"
+      ],
+      "optionsHi": [
+        "P",
+        "Q",
+        "R",
+        "T"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: S > R > P > Q > T -> shortest = T."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q079",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "In a test, Amit scored more than Neha but less than Ravi. Pooja scored more than Ravi. Who scored the highest?",
+      "questionHi": "एक परीक्षा में अमित ने नेहा से अधिक लेकिन रवि से कम अंक प्राप्त किए। पूजा ने रवि से अधिक अंक प्राप्त किए। सबसे अधिक अंक किसने पाए?",
+      "optionsEn": [
+        "Amit",
+        "Neha",
+        "Ravi",
+        "Pooja"
+      ],
+      "optionsHi": [
+        "Amit",
+        "Neha",
+        "Ravi",
+        "Pooja"
+      ],
+      "correctIndex": 3,
+      "trick": "Order: Pooja > Ravi > Amit > Neha."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q080",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes A, B, C, D, E are stacked. E is at the bottom. A is just above E. C is at the top. B is just below C. Which box is in the middle?",
+      "questionHi": "पाँच डिब्बे A, B, C, D, E रखे गए हैं। E सबसे नीचे, A ठीक E के ऊपर, C सबसे ऊपर, B ठीक C के नीचे है। बीच में कौन सा डिब्बा है?",
+      "optionsEn": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionsHi": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctIndex": 3,
+      "trick": "Stack: E(1), A(2), D(3), B(4), C(5) -> middle = D."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q081",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: P is older than Q. Q is older than R. R is older than S. S is older than T. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: P, Q से बड़ा है। Q, R से बड़ा है। R, S से बड़ा है। S, T से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "P",
+        "S",
+        "Q",
+        "R"
+      ],
+      "optionsHi": [
+        "P",
+        "S",
+        "Q",
+        "R"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain: P > Q > R > S > T -> oldest = P."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q082",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: P is heavier than T. T is heavier than S. S is heavier than R. R is heavier than Q. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: P, T से भारी है। T, S से भारी है। S, R से भारी है। R, Q से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "T",
+        "S",
+        "P",
+        "Q"
+      ],
+      "optionsHi": [
+        "T",
+        "S",
+        "P",
+        "Q"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: P > T > S > R > Q -> lightest = Q."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q083",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: R is older than S. S is older than T. T is older than P. P is older than Q. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: R, S से बड़ा है। S, T से बड़ा है। T, P से बड़ा है। P, Q से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "P",
+        "S",
+        "R",
+        "T"
+      ],
+      "optionsHi": [
+        "P",
+        "S",
+        "R",
+        "T"
+      ],
+      "correctIndex": 2,
+      "trick": "Chain: R > S > T > P > Q -> oldest = R."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q084",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: R is heavier than Q. Q is heavier than P. P is heavier than T. T is heavier than S. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: R, Q से भारी है। Q, P से भारी है। P, T से भारी है। T, S से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "P",
+        "Q",
+        "S",
+        "R"
+      ],
+      "optionsHi": [
+        "P",
+        "Q",
+        "S",
+        "R"
+      ],
+      "correctIndex": 2,
+      "trick": "Chain: R > Q > P > T > S -> lightest = S."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q085",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: T is older than P. P is older than Q. Q is older than R. R is older than S. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: T, P से बड़ा है। P, Q से बड़ा है। Q, R से बड़ा है। R, S से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "R",
+        "T",
+        "P",
+        "Q"
+      ],
+      "optionsHi": [
+        "R",
+        "T",
+        "P",
+        "Q"
+      ],
+      "correctIndex": 1,
+      "trick": "Chain: T > P > Q > R > S -> oldest = T."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q086",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: T is heavier than S. S is heavier than R. R is heavier than Q. Q is heavier than P. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: T, S से भारी है। S, R से भारी है। R, Q से भारी है। Q, P से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "P",
+        "T",
+        "R",
+        "S"
+      ],
+      "optionsHi": [
+        "P",
+        "T",
+        "R",
+        "S"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain: T > S > R > Q > P -> lightest = P."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q087",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: Q is older than R. R is older than S. S is older than T. T is older than P. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: Q, R से बड़ा है। R, S से बड़ा है। S, T से बड़ा है। T, P से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "R",
+        "Q",
+        "S",
+        "T"
+      ],
+      "optionsHi": [
+        "R",
+        "Q",
+        "S",
+        "T"
+      ],
+      "correctIndex": 1,
+      "trick": "Chain: Q > R > S > T > P -> oldest = Q."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q088",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: Q is heavier than P. P is heavier than T. T is heavier than S. S is heavier than R. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: Q, P से भारी है। P, T से भारी है। T, S से भारी है। S, R से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "T",
+        "Q",
+        "P",
+        "R"
+      ],
+      "optionsHi": [
+        "T",
+        "Q",
+        "P",
+        "R"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: Q > P > T > S > R -> lightest = R."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q089",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: S is older than T. T is older than P. P is older than Q. Q is older than R. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: S, T से बड़ा है। T, P से बड़ा है। P, Q से बड़ा है। Q, R से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "Q",
+        "P",
+        "T",
+        "S"
+      ],
+      "optionsHi": [
+        "Q",
+        "P",
+        "T",
+        "S"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: S > T > P > Q > R -> oldest = S."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q090",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: S is heavier than R. R is heavier than Q. Q is heavier than P. P is heavier than T. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: S, R से भारी है। R, Q से भारी है। Q, P से भारी है। P, T से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "T",
+        "R",
+        "Q",
+        "S"
+      ],
+      "optionsHi": [
+        "T",
+        "R",
+        "Q",
+        "S"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain: S > R > Q > P > T -> lightest = T."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q091",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: P is older than Q. Q is older than R. R is older than S. S is older than T. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: P, Q से बड़ा है। Q, R से बड़ा है। R, S से बड़ा है। S, T से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "optionsHi": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain: P > Q > R > S > T -> oldest = P."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q092",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: P is heavier than T. T is heavier than S. S is heavier than R. R is heavier than Q. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: P, T से भारी है। T, S से भारी है। S, R से भारी है। R, Q से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "S",
+        "Q",
+        "P",
+        "T"
+      ],
+      "optionsHi": [
+        "S",
+        "Q",
+        "P",
+        "T"
+      ],
+      "correctIndex": 1,
+      "trick": "Chain: P > T > S > R > Q -> lightest = Q."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q093",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: R is older than S. S is older than T. T is older than P. P is older than Q. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: R, S से बड़ा है। S, T से बड़ा है। T, P से बड़ा है। P, Q से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "T",
+        "S",
+        "P",
+        "R"
+      ],
+      "optionsHi": [
+        "T",
+        "S",
+        "P",
+        "R"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: R > S > T > P > Q -> oldest = R."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q094",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: R is heavier than Q. Q is heavier than P. P is heavier than T. T is heavier than S. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: R, Q से भारी है। Q, P से भारी है। P, T से भारी है। T, S से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "Q",
+        "S",
+        "P",
+        "R"
+      ],
+      "optionsHi": [
+        "Q",
+        "S",
+        "P",
+        "R"
+      ],
+      "correctIndex": 1,
+      "trick": "Chain: R > Q > P > T > S -> lightest = S."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q095",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: T is older than P. P is older than Q. Q is older than R. R is older than S. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: T, P से बड़ा है। P, Q से बड़ा है। Q, R से बड़ा है। R, S से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "R",
+        "Q",
+        "T",
+        "P"
+      ],
+      "optionsHi": [
+        "R",
+        "Q",
+        "T",
+        "P"
+      ],
+      "correctIndex": 2,
+      "trick": "Chain: T > P > Q > R > S -> oldest = T."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q096",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: T is heavier than S. S is heavier than R. R is heavier than Q. Q is heavier than P. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: T, S से भारी है। S, R से भारी है। R, Q से भारी है। Q, P से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "S",
+        "T",
+        "R",
+        "P"
+      ],
+      "optionsHi": [
+        "S",
+        "T",
+        "R",
+        "P"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: T > S > R > Q > P -> lightest = P."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q097",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: Q is older than R. R is older than S. S is older than T. T is older than P. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: Q, R से बड़ा है। R, S से बड़ा है। S, T से बड़ा है। T, P से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "R",
+        "Q",
+        "T",
+        "S"
+      ],
+      "optionsHi": [
+        "R",
+        "Q",
+        "T",
+        "S"
+      ],
+      "correctIndex": 1,
+      "trick": "Chain: Q > R > S > T > P -> oldest = Q."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q098",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: Q is heavier than P. P is heavier than T. T is heavier than S. S is heavier than R. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: Q, P से भारी है। P, T से भारी है। T, S से भारी है। S, R से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "Q",
+        "P",
+        "R",
+        "T"
+      ],
+      "optionsHi": [
+        "Q",
+        "P",
+        "R",
+        "T"
+      ],
+      "correctIndex": 2,
+      "trick": "Chain: Q > P > T > S > R -> lightest = R."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q099",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five friends are compared by age: S is older than T. T is older than P. P is older than Q. Q is older than R. Who is the oldest?",
+      "questionHi": "पाँच मित्रों की आयु की तुलना: S, T से बड़ा है। T, P से बड़ा है। P, Q से बड़ा है। Q, R से बड़ा है। सबसे बड़ा कौन है?",
+      "optionsEn": [
+        "S",
+        "T",
+        "P",
+        "Q"
+      ],
+      "optionsHi": [
+        "S",
+        "T",
+        "P",
+        "Q"
+      ],
+      "correctIndex": 0,
+      "trick": "Chain: S > T > P > Q > R -> oldest = S."
+    },
+    {
+      "id": "reas_seating_puzzles_100_q100",
+      "ruleId": 0,
+      "topic": "PRE Puzzles",
+      "questionEn": "Five boxes are compared by weight: S is heavier than R. R is heavier than Q. Q is heavier than P. P is heavier than T. Which box is the lightest?",
+      "questionHi": "पाँच डिब्बों के वजन की तुलना: S, R से भारी है। R, Q से भारी है। Q, P से भारी है। P, T से भारी है। सबसे हल्का डिब्बा कौन सा है?",
+      "optionsEn": [
+        "S",
+        "T",
+        "R",
+        "Q"
+      ],
+      "optionsHi": [
+        "S",
+        "T",
+        "R",
+        "Q"
+      ],
+      "correctIndex": 1,
+      "trick": "Chain: S > R > Q > P > T -> lightest = T."
+    }
+  ]
+}

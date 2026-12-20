@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -500,6 +500,81 @@
           "questionCount": 130,
           "assetPath": "chapters/ca_2026_schemes_indices_defence_banking_130.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_schemes_indices_defence_banking_130.json"
+        },
+        {
+          "id": "ca_2026_national_schemes_100",
+          "subject": "Current Affairs",
+          "title": "CA 2026: National Schemes & Policies (100 PYQs)",
+          "subtitle": "Flagship govt missions, bills & static-polity links",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/ca_2026_national_schemes_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_national_schemes_100.json"
+        },
+        {
+          "id": "ca_2026_banking_eco_100",
+          "subject": "Current Affairs",
+          "title": "CA 2026: Banking, RBI & Economy (100 PYQs)",
+          "subtitle": "MPC tools, budget terms, institutions & taxation",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/ca_2026_banking_eco_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_banking_eco_100.json"
+        },
+        {
+          "id": "ca_2026_awards_sports_100",
+          "subject": "Current Affairs",
+          "title": "CA 2026: Awards, Honours & Sports (100 PYQs)",
+          "subtitle": "Major championships, appointments & venues",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/ca_2026_awards_sports_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_awards_sports_100.json"
+        },
+        {
+          "id": "ca_2026_sci_def_space_100",
+          "subject": "Current Affairs",
+          "title": "CA 2026: Defence, Space & Sci-Tech (100 PYQs)",
+          "subtitle": "Exercises, missiles, ISRO, AI & clean energy",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/ca_2026_sci_def_space_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_sci_def_space_100.json"
+        },
+        {
+          "id": "ca_2026_intl_summits_100",
+          "subject": "Current Affairs",
+          "title": "CA 2026: Summits, Indexes & Environment (100 PYQs)",
+          "subtitle": "G20, BRICS, QUAD, SCO, global indexes & COP",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/ca_2026_intl_summits_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_intl_summits_100.json"
         }
       ]
     },
@@ -887,6 +962,96 @@
           "questionCount": 100,
           "assetPath": "chapters/quant_geo_mens_trig_alg_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_geo_mens_trig_alg_100.json"
+        },
+        {
+          "id": "quant_pct_profit_pre_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Percentage, Profit & Loss, Discount (100 PRE PYQs)",
+          "subtitle": "Fraction equivalents, successive % & ratio tricks",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/quant_pct_profit_pre_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_pct_profit_pre_100.json"
+        },
+        {
+          "id": "quant_ratio_avg_mix_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Ratio, Average, Mixture & Alligation (100 PRE PYQs)",
+          "subtitle": "High-speed Banking, SSC & Railway ratio drill",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/quant_ratio_avg_mix_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_ratio_avg_mix_100.json"
+        },
+        {
+          "id": "quant_si_ci_time_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "SI-CI, Time & Work, Pipes & Cisterns (100 PRE PYQs)",
+          "subtitle": "LCM efficiency, 2-year/3-year CI shortcuts",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/quant_si_ci_time_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_si_ci_time_100.json"
+        },
+        {
+          "id": "quant_tsd_boats_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "TSD, Trains, Boats & Streams (100 PRE PYQs)",
+          "subtitle": "Relative speed, downstream/upstream & conversion tricks",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/quant_tsd_boats_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_tsd_boats_100.json"
+        },
+        {
+          "id": "quant_number_alg_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Number System, HCF-LCM & Algebra (100 PRE PYQs)",
+          "subtitle": "Divisibility, unit digit, identities & simplification",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/quant_number_alg_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_number_alg_100.json"
+        },
+        {
+          "id": "quant_geom_mens_trig_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Geometry, Mensuration & Trigonometry (100 PRE PYQs)",
+          "subtitle": "PRE triplets, cyclic quads, volumes & identities",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/quant_geom_mens_trig_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_geom_mens_trig_100.json"
         }
       ]
     },
@@ -948,6 +1113,96 @@
           "questionCount": 100,
           "assetPath": "chapters/reasoning_dice_clock_cal_venn_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_dice_clock_cal_venn_100.json"
+        },
+        {
+          "id": "reas_analogy_class_100",
+          "subject": "Logical Reasoning",
+          "title": "Analogy & Odd One Out Classification (100 PRE PYQs)",
+          "subtitle": "Word, letter & number analogy speed drill",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/reas_analogy_class_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reas_analogy_class_100.json"
+        },
+        {
+          "id": "reas_series_coding_100",
+          "subject": "Logical Reasoning",
+          "title": "Number/Letter Series & Coding-Decoding (100 PRE PYQs)",
+          "subtitle": "EJOTY, opposite pairs & difference-pattern mastery",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/reas_series_coding_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reas_series_coding_100.json"
+        },
+        {
+          "id": "reas_blood_direction_100",
+          "subject": "Logical Reasoning",
+          "title": "Blood Relations, Direction & Ranking (100 PRE PYQs)",
+          "subtitle": "Family trees, Pythagoras turns & rank formulas",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/reas_blood_direction_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reas_blood_direction_100.json"
+        },
+        {
+          "id": "reas_syllogism_venn_100",
+          "subject": "Logical Reasoning",
+          "title": "Syllogism, Venn & Coded Inequality (100 PRE PYQs)",
+          "subtitle": "Either-Or rules, signs priority & Venn logic",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/reas_syllogism_venn_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reas_syllogism_venn_100.json"
+        },
+        {
+          "id": "reas_clock_calendar_100",
+          "subject": "Logical Reasoning",
+          "title": "Clocks, Calendars & BODMAS Ops (100 PRE PYQs)",
+          "subtitle": "Angle formula, odd-days & sign-swap practice",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/reas_clock_calendar_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reas_clock_calendar_100.json"
+        },
+        {
+          "id": "reas_seating_puzzles_100",
+          "subject": "Logical Reasoning",
+          "title": "Seating Arrangement & PRE Puzzles (100 PRE PYQs)",
+          "subtitle": "Linear, circular & floor-box quick puzzles",
+          "questionCount": 100,
+          "tier": "pre",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/reas_seating_puzzles_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reas_seating_puzzles_100.json"
         }
       ]
     }

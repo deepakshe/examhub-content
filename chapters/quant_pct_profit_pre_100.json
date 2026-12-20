@@ -1,0 +1,2115 @@
+{
+  "id": "quant_pct_profit_pre_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Percentage, Profit & Loss, Discount (100 PRE PYQs)",
+  "subtitle": "Fraction equivalents, successive % & ratio tricks",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "quant_pct_profit_pre_100_q001",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 15% of 240?",
+      "questionHi": "240 का 15% कितना होगा?",
+      "optionsEn": [
+        "42",
+        "32",
+        "36",
+        "48"
+      ],
+      "optionsHi": [
+        "42",
+        "32",
+        "36",
+        "48"
+      ],
+      "correctIndex": 2,
+      "trick": "10% + 5% = 24 + 12"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q002",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 25% of 360?",
+      "questionHi": "360 का 25% कितना होगा?",
+      "optionsEn": [
+        "86",
+        "90",
+        "102",
+        "96"
+      ],
+      "optionsHi": [
+        "86",
+        "90",
+        "102",
+        "96"
+      ],
+      "correctIndex": 1,
+      "trick": "25% = 1/4, 360/4 karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q003",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 12.5% of 640?",
+      "questionHi": "640 का 12.5% कितना होगा?",
+      "optionsEn": [
+        "86",
+        "76",
+        "80",
+        "92"
+      ],
+      "optionsHi": [
+        "86",
+        "76",
+        "80",
+        "92"
+      ],
+      "correctIndex": 2,
+      "trick": "12.5% = 1/8, 640/8 karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q004",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 37.5% of 480?",
+      "questionHi": "480 का 37.5% कितना होगा?",
+      "optionsEn": [
+        "186",
+        "180",
+        "192",
+        "176"
+      ],
+      "optionsHi": [
+        "186",
+        "180",
+        "192",
+        "176"
+      ],
+      "correctIndex": 1,
+      "trick": "37.5% = 3/8, 480*(3/8)"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q005",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 62.5% of 320?",
+      "questionHi": "320 का 62.5% कितना होगा?",
+      "optionsEn": [
+        "206",
+        "196",
+        "200",
+        "212"
+      ],
+      "optionsHi": [
+        "206",
+        "196",
+        "200",
+        "212"
+      ],
+      "correctIndex": 2,
+      "trick": "62.5% = 5/8, 320*(5/8)"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q006",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 20% of 450?",
+      "questionHi": "450 का 20% कितना होगा?",
+      "optionsEn": [
+        "86",
+        "102",
+        "96",
+        "90"
+      ],
+      "optionsHi": [
+        "86",
+        "102",
+        "96",
+        "90"
+      ],
+      "correctIndex": 3,
+      "trick": "20% = 1/5, 450/5 karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q007",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 35% of 200?",
+      "questionHi": "200 का 35% कितना होगा?",
+      "optionsEn": [
+        "82",
+        "70",
+        "66",
+        "76"
+      ],
+      "optionsHi": [
+        "82",
+        "70",
+        "66",
+        "76"
+      ],
+      "correctIndex": 1,
+      "trick": "35*2 = 70 (zero cut)"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q008",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 45% of 800?",
+      "questionHi": "800 का 45% कितना होगा?",
+      "optionsEn": [
+        "366",
+        "372",
+        "356",
+        "360"
+      ],
+      "optionsHi": [
+        "366",
+        "372",
+        "356",
+        "360"
+      ],
+      "correctIndex": 3,
+      "trick": "45*8 = 360 (zero cut)"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q009",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 16% of 250?",
+      "questionHi": "250 का 16% कितना होगा?",
+      "optionsEn": [
+        "40",
+        "46",
+        "36",
+        "52"
+      ],
+      "optionsHi": [
+        "40",
+        "46",
+        "36",
+        "52"
+      ],
+      "correctIndex": 0,
+      "trick": "16% of 250 = 250% of 16 = 40"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q010",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "What is 75% of 520?",
+      "questionHi": "520 का 75% कितना होगा?",
+      "optionsEn": [
+        "396",
+        "390",
+        "402",
+        "386"
+      ],
+      "optionsHi": [
+        "396",
+        "390",
+        "402",
+        "386"
+      ],
+      "correctIndex": 1,
+      "trick": "75% = 3/4, 520*(3/4)"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q011",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "45 is what percent of 180?",
+      "questionHi": "45, 180 का कितना प्रतिशत है?",
+      "optionsEn": [
+        "30%",
+        "35%",
+        "20%",
+        "25%"
+      ],
+      "optionsHi": [
+        "30%",
+        "35%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "45/180 = 1/4 = 25%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q012",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "72 is what percent of 240?",
+      "questionHi": "72, 240 का कितना प्रतिशत है?",
+      "optionsEn": [
+        "35%",
+        "25%",
+        "40%",
+        "30%"
+      ],
+      "optionsHi": [
+        "35%",
+        "25%",
+        "40%",
+        "30%"
+      ],
+      "correctIndex": 3,
+      "trick": "72/240 = 3/10 = 30%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q013",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "90 is what percent of 200?",
+      "questionHi": "90, 200 का कितना प्रतिशत है?",
+      "optionsEn": [
+        "50%",
+        "55%",
+        "40%",
+        "45%"
+      ],
+      "optionsHi": [
+        "50%",
+        "55%",
+        "40%",
+        "45%"
+      ],
+      "correctIndex": 3,
+      "trick": "90/200 = 45/100 = 45%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q014",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "36 is what percent of 150?",
+      "questionHi": "36, 150 का कितना प्रतिशत है?",
+      "optionsEn": [
+        "34%",
+        "29%",
+        "19%",
+        "24%"
+      ],
+      "optionsHi": [
+        "34%",
+        "29%",
+        "19%",
+        "24%"
+      ],
+      "correctIndex": 3,
+      "trick": "36/150 = 12/50 = 24%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q015",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "84 is what percent of 300?",
+      "questionHi": "84, 300 का कितना प्रतिशत है?",
+      "optionsEn": [
+        "33%",
+        "28%",
+        "23%",
+        "38%"
+      ],
+      "optionsHi": [
+        "33%",
+        "28%",
+        "23%",
+        "38%"
+      ],
+      "correctIndex": 1,
+      "trick": "84/3 = 28%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q016",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "54 is what percent of 90?",
+      "questionHi": "54, 90 का कितना प्रतिशत है?",
+      "optionsEn": [
+        "55%",
+        "65%",
+        "60%",
+        "70%"
+      ],
+      "optionsHi": [
+        "55%",
+        "65%",
+        "60%",
+        "70%"
+      ],
+      "correctIndex": 2,
+      "trick": "54/90 = 3/5 = 60%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q017",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 25%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 25% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "25%",
+        "17%",
+        "22%",
+        "20%"
+      ],
+      "optionsHi": [
+        "25%",
+        "17%",
+        "22%",
+        "20%"
+      ],
+      "correctIndex": 3,
+      "trick": "25% = 1/4 badha, toh 1/5 = 20% ghatao"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q018",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 20%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 20% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "13.67%",
+        "21.67%",
+        "16.67%",
+        "20%"
+      ],
+      "optionsHi": [
+        "13.67%",
+        "21.67%",
+        "16.67%",
+        "20%"
+      ],
+      "correctIndex": 2,
+      "trick": "20% = 1/5 badha, toh 1/6 = 16.67% ghatao"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q019",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 10%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 10% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "6.09%",
+        "10%",
+        "9.09%",
+        "14.09%"
+      ],
+      "optionsHi": [
+        "6.09%",
+        "10%",
+        "9.09%",
+        "14.09%"
+      ],
+      "correctIndex": 2,
+      "trick": "10% = 1/10 badha, toh 1/11 = 9.09% ghatao"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q020",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 50%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 50% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "50%",
+        "38.33%",
+        "33.33%",
+        "30.33%"
+      ],
+      "optionsHi": [
+        "50%",
+        "38.33%",
+        "33.33%",
+        "30.33%"
+      ],
+      "correctIndex": 2,
+      "trick": "50% = 1/2 badha, toh 1/3 = 33.33% ghatao"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q021",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 100%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 100% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "100%",
+        "47%",
+        "55%",
+        "50%"
+      ],
+      "optionsHi": [
+        "100%",
+        "47%",
+        "55%",
+        "50%"
+      ],
+      "correctIndex": 3,
+      "trick": "100% = 1/1 badha, toh 1/2 = 50% ghatao"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q022",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 40%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 40% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "33.57%",
+        "40%",
+        "28.57%",
+        "25.57%"
+      ],
+      "optionsHi": [
+        "33.57%",
+        "40%",
+        "28.57%",
+        "25.57%"
+      ],
+      "correctIndex": 2,
+      "trick": "40% = 2/5 badha, toh 2/7 = 28.57% ghatao"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q023",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 60%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 60% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "42.5%",
+        "37.5%",
+        "60%",
+        "34.5%"
+      ],
+      "optionsHi": [
+        "42.5%",
+        "37.5%",
+        "60%",
+        "34.5%"
+      ],
+      "correctIndex": 1,
+      "trick": "60% = 3/5 badha, toh 3/8 = 37.5% ghatao"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q024",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of sugar increases by 30%, by what percent should consumption be reduced so expenditure remains unchanged?",
+      "questionHi": "यदि चीनी के मूल्य में 30% की वृद्धि होती है, तो खर्च अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी चाहिए?",
+      "optionsEn": [
+        "20.08%",
+        "28.08%",
+        "30%",
+        "23.08%"
+      ],
+      "optionsHi": [
+        "20.08%",
+        "28.08%",
+        "30%",
+        "23.08%"
+      ],
+      "correctIndex": 3,
+      "trick": "30/(100+30)*100 = 300/13 = 23.08%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q025",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 20% and then increased by 10%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 20% बढ़ाया जाता है और फिर 10% बढ़ाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "32% decrease",
+        "30% increase",
+        "32% increase",
+        "34% increase"
+      ],
+      "optionsHi": [
+        "32% decrease",
+        "30% increase",
+        "32% increase",
+        "34% increase"
+      ],
+      "correctIndex": 2,
+      "trick": "AB rule: 20 + (10) + (20×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q026",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 10% and then increased by 10%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 10% बढ़ाया जाता है और फिर 10% बढ़ाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "20% increase",
+        "23% increase",
+        "21% decrease",
+        "21% increase"
+      ],
+      "optionsHi": [
+        "20% increase",
+        "23% increase",
+        "21% decrease",
+        "21% increase"
+      ],
+      "correctIndex": 3,
+      "trick": "AB rule: 10 + (10) + (10×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q027",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 25% and then increased by 20%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 25% बढ़ाया जाता है और फिर 20% बढ़ाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "45% increase",
+        "50% increase",
+        "52% increase",
+        "50% decrease"
+      ],
+      "optionsHi": [
+        "45% increase",
+        "50% increase",
+        "52% increase",
+        "50% decrease"
+      ],
+      "correctIndex": 1,
+      "trick": "AB rule: 25 + (20) + (25×20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q028",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 30% and then increased by 10%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 30% बढ़ाया जाता है और फिर 10% बढ़ाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "40% increase",
+        "45% increase",
+        "43% decrease",
+        "43% increase"
+      ],
+      "optionsHi": [
+        "40% increase",
+        "45% increase",
+        "43% decrease",
+        "43% increase"
+      ],
+      "correctIndex": 3,
+      "trick": "AB rule: 30 + (10) + (30×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q029",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 15% and then increased by 20%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 15% बढ़ाया जाता है और फिर 20% बढ़ाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "38% decrease",
+        "38% increase",
+        "40% increase",
+        "35% increase"
+      ],
+      "optionsHi": [
+        "38% decrease",
+        "38% increase",
+        "40% increase",
+        "35% increase"
+      ],
+      "correctIndex": 1,
+      "trick": "AB rule: 15 + (20) + (15×20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q030",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 20% and then decreased by 20%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 20% बढ़ाया जाता है और फिर 20% घटाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "6% decrease",
+        "No change",
+        "4% decrease",
+        "4% increase"
+      ],
+      "optionsHi": [
+        "6% decrease",
+        "No change",
+        "4% decrease",
+        "4% increase"
+      ],
+      "correctIndex": 2,
+      "trick": "AB rule: 20 + (-20) + (20×-20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q031",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 30% and then decreased by 20%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 30% बढ़ाया जाता है और फिर 20% घटाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "4% increase",
+        "10% increase",
+        "6% increase",
+        "4% decrease"
+      ],
+      "optionsHi": [
+        "4% increase",
+        "10% increase",
+        "6% increase",
+        "4% decrease"
+      ],
+      "correctIndex": 0,
+      "trick": "AB rule: 30 + (-20) + (30×-20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q032",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 25% and then decreased by 20%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 25% बढ़ाया जाता है और फिर 20% घटाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "1% decrease",
+        "1% increase",
+        "2% decrease",
+        "No change"
+      ],
+      "optionsHi": [
+        "1% decrease",
+        "1% increase",
+        "2% decrease",
+        "No change"
+      ],
+      "correctIndex": 3,
+      "trick": "AB rule: 25 + (-20) + (25×-20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q033",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first decreased by 10% and then decreased by 20%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 10% घटाया जाता है और फिर 20% घटाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "28% decrease",
+        "30% decrease",
+        "28% increase",
+        "No change"
+      ],
+      "optionsHi": [
+        "28% decrease",
+        "30% decrease",
+        "28% increase",
+        "No change"
+      ],
+      "correctIndex": 0,
+      "trick": "AB rule: -10 + (-20) + (-10×-20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q034",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is first increased by 40% and then decreased by 25%. What is the net percentage change?",
+      "questionHi": "एक संख्या को पहले 40% बढ़ाया जाता है और फिर 25% घटाया जाता है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "7% increase",
+        "5% decrease",
+        "5% increase",
+        "15% increase"
+      ],
+      "optionsHi": [
+        "7% increase",
+        "5% decrease",
+        "5% increase",
+        "15% increase"
+      ],
+      "correctIndex": 2,
+      "trick": "AB rule: 40 + (-25) + (40×-25)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q035",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "The population of a town is 10000. It increases by 10% annually. What will be its population after 2 years?",
+      "questionHi": "एक शहर की जनसंख्या 10000 है। यह प्रति वर्ष 10% बढ़ती है। 2 वर्ष बाद इसकी जनसंख्या कितनी होगी?",
+      "optionsEn": [
+        "12000",
+        "12100",
+        "11900",
+        "12200"
+      ],
+      "optionsHi": [
+        "12000",
+        "12100",
+        "11900",
+        "12200"
+      ],
+      "correctIndex": 1,
+      "trick": "Ratio: (1+10/100)^2 se seedha multiply karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q036",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "The population of a town is 20000. It increases by 5% annually. What will be its population after 2 years?",
+      "questionHi": "एक शहर की जनसंख्या 20000 है। यह प्रति वर्ष 5% बढ़ती है। 2 वर्ष बाद इसकी जनसंख्या कितनी होगी?",
+      "optionsEn": [
+        "22050",
+        "22150",
+        "22000",
+        "21850"
+      ],
+      "optionsHi": [
+        "22050",
+        "22150",
+        "22000",
+        "21850"
+      ],
+      "correctIndex": 0,
+      "trick": "Ratio: (1+5/100)^2 se seedha multiply karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q037",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "The population of a town is 8000. It increases by 25% annually. What will be its population after 2 years?",
+      "questionHi": "एक शहर की जनसंख्या 8000 है। यह प्रति वर्ष 25% बढ़ती है। 2 वर्ष बाद इसकी जनसंख्या कितनी होगी?",
+      "optionsEn": [
+        "12600",
+        "12000",
+        "12500",
+        "12300"
+      ],
+      "optionsHi": [
+        "12600",
+        "12000",
+        "12500",
+        "12300"
+      ],
+      "correctIndex": 2,
+      "trick": "Ratio: (1+25/100)^2 se seedha multiply karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q038",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "The population of a town is 16000. It increases by 10% annually. What will be its population after 3 years?",
+      "questionHi": "एक शहर की जनसंख्या 16000 है। यह प्रति वर्ष 10% बढ़ती है। 3 वर्ष बाद इसकी जनसंख्या कितनी होगी?",
+      "optionsEn": [
+        "21396",
+        "21296",
+        "21096",
+        "20800"
+      ],
+      "optionsHi": [
+        "21396",
+        "21296",
+        "21096",
+        "20800"
+      ],
+      "correctIndex": 1,
+      "trick": "Ratio: (1+10/100)^3 se seedha multiply karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q039",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "The population of a town is 50000. It increases by 20% annually. What will be its population after 2 years?",
+      "questionHi": "एक शहर की जनसंख्या 50000 है। यह प्रति वर्ष 20% बढ़ती है। 2 वर्ष बाद इसकी जनसंख्या कितनी होगी?",
+      "optionsEn": [
+        "71800",
+        "70000",
+        "72100",
+        "72000"
+      ],
+      "optionsHi": [
+        "71800",
+        "70000",
+        "72100",
+        "72000"
+      ],
+      "correctIndex": 3,
+      "trick": "Ratio: (1+20/100)^2 se seedha multiply karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q040",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "The population of a town is 10000. It increases by 20% annually. What will be its population after 2 years?",
+      "questionHi": "एक शहर की जनसंख्या 10000 है। यह प्रति वर्ष 20% बढ़ती है। 2 वर्ष बाद इसकी जनसंख्या कितनी होगी?",
+      "optionsEn": [
+        "14500",
+        "14200",
+        "14000",
+        "14400"
+      ],
+      "optionsHi": [
+        "14500",
+        "14200",
+        "14000",
+        "14400"
+      ],
+      "correctIndex": 3,
+      "trick": "Ratio: (1+20/100)^2 se seedha multiply karo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q041",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "In an exam, a student scores 30% and fails by 20 marks, while another scores 40% and gets 20 marks more than passing marks. Find the maximum marks.",
+      "questionHi": "एक परीक्षा में एक छात्र 30% अंक पाकर 20 अंकों से फेल होता है, जबकि दूसरा 40% पाकर उत्तीर्ण अंकों से 20 अंक अधिक लाता है। पूर्णांक ज्ञात करें।",
+      "optionsEn": [
+        "450",
+        "500",
+        "350",
+        "400"
+      ],
+      "optionsHi": [
+        "450",
+        "500",
+        "350",
+        "400"
+      ],
+      "correctIndex": 3,
+      "trick": "Diff% = 10% = 40 marks; 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q042",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "In an exam, a student scores 35% and fails by 30 marks, while another scores 45% and gets 30 marks more than passing marks. Find the maximum marks.",
+      "questionHi": "एक परीक्षा में एक छात्र 35% अंक पाकर 30 अंकों से फेल होता है, जबकि दूसरा 45% पाकर उत्तीर्ण अंकों से 30 अंक अधिक लाता है। पूर्णांक ज्ञात करें।",
+      "optionsEn": [
+        "600",
+        "700",
+        "550",
+        "650"
+      ],
+      "optionsHi": [
+        "600",
+        "700",
+        "550",
+        "650"
+      ],
+      "correctIndex": 0,
+      "trick": "Diff% = 10% = 60 marks; 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q043",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "In an exam, a student scores 25% and fails by 40 marks, while another scores 45% and gets 20 marks more than passing marks. Find the maximum marks.",
+      "questionHi": "एक परीक्षा में एक छात्र 25% अंक पाकर 40 अंकों से फेल होता है, जबकि दूसरा 45% पाकर उत्तीर्ण अंकों से 20 अंक अधिक लाता है। पूर्णांक ज्ञात करें।",
+      "optionsEn": [
+        "400",
+        "250",
+        "300",
+        "350"
+      ],
+      "optionsHi": [
+        "400",
+        "250",
+        "300",
+        "350"
+      ],
+      "correctIndex": 2,
+      "trick": "Diff% = 20% = 60 marks; 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q044",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "In an exam, a student scores 32% and fails by 16 marks, while another scores 42% and gets 24 marks more than passing marks. Find the maximum marks.",
+      "questionHi": "एक परीक्षा में एक छात्र 32% अंक पाकर 16 अंकों से फेल होता है, जबकि दूसरा 42% पाकर उत्तीर्ण अंकों से 24 अंक अधिक लाता है। पूर्णांक ज्ञात करें।",
+      "optionsEn": [
+        "450",
+        "400",
+        "500",
+        "350"
+      ],
+      "optionsHi": [
+        "450",
+        "400",
+        "500",
+        "350"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff% = 10% = 40 marks; 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q045",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "In an exam, a student scores 28% and fails by 36 marks, while another scores 40% and gets 24 marks more than passing marks. Find the maximum marks.",
+      "questionHi": "एक परीक्षा में एक छात्र 28% अंक पाकर 36 अंकों से फेल होता है, जबकि दूसरा 40% पाकर उत्तीर्ण अंकों से 24 अंक अधिक लाता है। पूर्णांक ज्ञात करें।",
+      "optionsEn": [
+        "500",
+        "600",
+        "450",
+        "550"
+      ],
+      "optionsHi": [
+        "500",
+        "600",
+        "450",
+        "550"
+      ],
+      "correctIndex": 0,
+      "trick": "Diff% = 12% = 60 marks; 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q046",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "In an exam, a student scores 30% and fails by 15 marks, while another scores 40% and gets 35 marks more than passing marks. Find the maximum marks.",
+      "questionHi": "एक परीक्षा में एक छात्र 30% अंक पाकर 15 अंकों से फेल होता है, जबकि दूसरा 40% पाकर उत्तीर्ण अंकों से 35 अंक अधिक लाता है। पूर्णांक ज्ञात करें।",
+      "optionsEn": [
+        "550",
+        "500",
+        "450",
+        "600"
+      ],
+      "optionsHi": [
+        "550",
+        "500",
+        "450",
+        "600"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff% = 10% = 50 marks; 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q047",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 400 is sold at a profit of 20%. Find the selling price.",
+      "questionHi": "₹400 में खरीदी गई एक वस्तु को 20% लाभ पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 480",
+        "Rs. 500",
+        "Rs. 520",
+        "Rs. 460"
+      ],
+      "optionsHi": [
+        "Rs. 480",
+        "Rs. 500",
+        "Rs. 520",
+        "Rs. 460"
+      ],
+      "correctIndex": 0,
+      "trick": "CP*(100+20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q048",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 500 is sold at a profit of 15%. Find the selling price.",
+      "questionHi": "₹500 में खरीदी गई एक वस्तु को 15% लाभ पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 555",
+        "Rs. 595",
+        "Rs. 615",
+        "Rs. 575"
+      ],
+      "optionsHi": [
+        "Rs. 555",
+        "Rs. 595",
+        "Rs. 615",
+        "Rs. 575"
+      ],
+      "correctIndex": 3,
+      "trick": "CP*(100+15)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q049",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 800 is sold at a profit of 25%. Find the selling price.",
+      "questionHi": "₹800 में खरीदी गई एक वस्तु को 25% लाभ पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 980",
+        "Rs. 1040",
+        "Rs. 1000",
+        "Rs. 1020"
+      ],
+      "optionsHi": [
+        "Rs. 980",
+        "Rs. 1040",
+        "Rs. 1000",
+        "Rs. 1020"
+      ],
+      "correctIndex": 2,
+      "trick": "CP*(100+25)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q050",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 640 is sold at a profit of 12.5%. Find the selling price.",
+      "questionHi": "₹640 में खरीदी गई एक वस्तु को 12.5% लाभ पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 740",
+        "Rs. 720",
+        "Rs. 760",
+        "Rs. 700"
+      ],
+      "optionsHi": [
+        "Rs. 740",
+        "Rs. 720",
+        "Rs. 760",
+        "Rs. 700"
+      ],
+      "correctIndex": 1,
+      "trick": "CP*(100+12.5)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q051",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 1200 is sold at a profit of 30%. Find the selling price.",
+      "questionHi": "₹1200 में खरीदी गई एक वस्तु को 30% लाभ पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1580",
+        "Rs. 1540",
+        "Rs. 1600",
+        "Rs. 1560"
+      ],
+      "optionsHi": [
+        "Rs. 1580",
+        "Rs. 1540",
+        "Rs. 1600",
+        "Rs. 1560"
+      ],
+      "correctIndex": 3,
+      "trick": "CP*(100+30)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q052",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 500 is sold at a loss of 20%. Find the selling price.",
+      "questionHi": "₹500 में खरीदी गई एक वस्तु को 20% हानि पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 440",
+        "Rs. 400",
+        "Rs. 420",
+        "Rs. 380"
+      ],
+      "optionsHi": [
+        "Rs. 440",
+        "Rs. 400",
+        "Rs. 420",
+        "Rs. 380"
+      ],
+      "correctIndex": 1,
+      "trick": "CP*(100-20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q053",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 750 is sold at a loss of 10%. Find the selling price.",
+      "questionHi": "₹750 में खरीदी गई एक वस्तु को 10% हानि पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 695",
+        "Rs. 655",
+        "Rs. 715",
+        "Rs. 675"
+      ],
+      "optionsHi": [
+        "Rs. 695",
+        "Rs. 655",
+        "Rs. 715",
+        "Rs. 675"
+      ],
+      "correctIndex": 3,
+      "trick": "CP*(100-10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q054",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 900 is sold at a loss of 30%. Find the selling price.",
+      "questionHi": "₹900 में खरीदी गई एक वस्तु को 30% हानि पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 670",
+        "Rs. 650",
+        "Rs. 610",
+        "Rs. 630"
+      ],
+      "optionsHi": [
+        "Rs. 670",
+        "Rs. 650",
+        "Rs. 610",
+        "Rs. 630"
+      ],
+      "correctIndex": 3,
+      "trick": "CP*(100-30)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q055",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 1600 is sold at a loss of 12.5%. Find the selling price.",
+      "questionHi": "₹1600 में खरीदी गई एक वस्तु को 12.5% हानि पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1400",
+        "Rs. 1420",
+        "Rs. 1380",
+        "Rs. 1440"
+      ],
+      "optionsHi": [
+        "Rs. 1400",
+        "Rs. 1420",
+        "Rs. 1380",
+        "Rs. 1440"
+      ],
+      "correctIndex": 0,
+      "trick": "CP*(100-12.5)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q056",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "An article bought for Rs. 450 is sold at a loss of 20%. Find the selling price.",
+      "questionHi": "₹450 में खरीदी गई एक वस्तु को 20% हानि पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 380",
+        "Rs. 340",
+        "Rs. 400",
+        "Rs. 360"
+      ],
+      "optionsHi": [
+        "Rs. 380",
+        "Rs. 340",
+        "Rs. 400",
+        "Rs. 360"
+      ],
+      "correctIndex": 3,
+      "trick": "CP*(100-20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q057",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 600, a shopkeeper incurs a profit of 20%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹600 में बेचने पर दुकानदार को 20% की लाभ होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 500",
+        "Rs. 600",
+        "Rs. 550",
+        "Rs. 450"
+      ],
+      "optionsHi": [
+        "Rs. 500",
+        "Rs. 600",
+        "Rs. 550",
+        "Rs. 450"
+      ],
+      "correctIndex": 0,
+      "trick": "120% = 600, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q058",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 720, a shopkeeper incurs a profit of 20%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹720 में बेचने पर दुकानदार को 20% की लाभ होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 600",
+        "Rs. 650",
+        "Rs. 550",
+        "Rs. 700"
+      ],
+      "optionsHi": [
+        "Rs. 600",
+        "Rs. 650",
+        "Rs. 550",
+        "Rs. 700"
+      ],
+      "correctIndex": 0,
+      "trick": "120% = 720, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q059",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 900, a shopkeeper incurs a profit of 25%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹900 में बेचने पर दुकानदार को 25% की लाभ होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 820",
+        "Rs. 670",
+        "Rs. 770",
+        "Rs. 720"
+      ],
+      "optionsHi": [
+        "Rs. 820",
+        "Rs. 670",
+        "Rs. 770",
+        "Rs. 720"
+      ],
+      "correctIndex": 3,
+      "trick": "125% = 900, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q060",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 550, a shopkeeper incurs a profit of 10%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹550 में बेचने पर दुकानदार को 10% की लाभ होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 550",
+        "Rs. 600",
+        "Rs. 450",
+        "Rs. 500"
+      ],
+      "optionsHi": [
+        "Rs. 550",
+        "Rs. 600",
+        "Rs. 450",
+        "Rs. 500"
+      ],
+      "correctIndex": 3,
+      "trick": "110% = 550, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q061",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 1300, a shopkeeper incurs a profit of 30%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹1300 में बेचने पर दुकानदार को 30% की लाभ होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1000",
+        "Rs. 1100",
+        "Rs. 1050",
+        "Rs. 950"
+      ],
+      "optionsHi": [
+        "Rs. 1000",
+        "Rs. 1100",
+        "Rs. 1050",
+        "Rs. 950"
+      ],
+      "correctIndex": 0,
+      "trick": "130% = 1300, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q062",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 400, a shopkeeper incurs a loss of 20%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹400 में बेचने पर दुकानदार को 20% की हानि होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 500",
+        "Rs. 450",
+        "Rs. 550",
+        "Rs. 600"
+      ],
+      "optionsHi": [
+        "Rs. 500",
+        "Rs. 450",
+        "Rs. 550",
+        "Rs. 600"
+      ],
+      "correctIndex": 0,
+      "trick": "80% = 400, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q063",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 630, a shopkeeper incurs a loss of 10%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹630 में बेचने पर दुकानदार को 10% की हानि होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 700",
+        "Rs. 800",
+        "Rs. 650",
+        "Rs. 750"
+      ],
+      "optionsHi": [
+        "Rs. 700",
+        "Rs. 800",
+        "Rs. 650",
+        "Rs. 750"
+      ],
+      "correctIndex": 0,
+      "trick": "90% = 630, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q064",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 560, a shopkeeper incurs a loss of 20%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹560 में बेचने पर दुकानदार को 20% की हानि होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 700",
+        "Rs. 650",
+        "Rs. 750",
+        "Rs. 800"
+      ],
+      "optionsHi": [
+        "Rs. 700",
+        "Rs. 650",
+        "Rs. 750",
+        "Rs. 800"
+      ],
+      "correctIndex": 0,
+      "trick": "80% = 560, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q065",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 750, a shopkeeper incurs a loss of 25%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹750 में बेचने पर दुकानदार को 25% की हानि होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1050",
+        "Rs. 1000",
+        "Rs. 1100",
+        "Rs. 950"
+      ],
+      "optionsHi": [
+        "Rs. 1050",
+        "Rs. 1000",
+        "Rs. 1100",
+        "Rs. 950"
+      ],
+      "correctIndex": 1,
+      "trick": "75% = 750, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q066",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "By selling an article for Rs. 840, a shopkeeper incurs a loss of 30%. Find its cost price.",
+      "questionHi": "एक वस्तु को ₹840 में बेचने पर दुकानदार को 30% की हानि होती है। क्रय मूल्य ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1200",
+        "Rs. 1300",
+        "Rs. 1250",
+        "Rs. 1150"
+      ],
+      "optionsHi": [
+        "Rs. 1200",
+        "Rs. 1300",
+        "Rs. 1250",
+        "Rs. 1150"
+      ],
+      "correctIndex": 0,
+      "trick": "70% = 840, toh 100% nikalo"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q067",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "If the cost price of 12 articles is equal to the selling price of 10 articles, find the profit or loss percentage.",
+      "questionHi": "यदि 12 वस्तुओं का क्रय मूल्य 10 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "20% profit",
+        "16.67% profit",
+        "25% profit",
+        "20% loss"
+      ],
+      "optionsHi": [
+        "20% profit",
+        "16.67% profit",
+        "25% profit",
+        "20% loss"
+      ],
+      "correctIndex": 0,
+      "trick": "(CP-SP)/SP × 100 = (12-10)/10 × 100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q068",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "If the cost price of 15 articles is equal to the selling price of 12 articles, find the profit or loss percentage.",
+      "questionHi": "यदि 15 वस्तुओं का क्रय मूल्य 12 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "25% profit",
+        "20% profit",
+        "25% loss",
+        "30% profit"
+      ],
+      "optionsHi": [
+        "25% profit",
+        "20% profit",
+        "25% loss",
+        "30% profit"
+      ],
+      "correctIndex": 0,
+      "trick": "(CP-SP)/SP × 100 = (15-12)/12 × 100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q069",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "If the cost price of 20 articles is equal to the selling price of 16 articles, find the profit or loss percentage.",
+      "questionHi": "यदि 20 वस्तुओं का क्रय मूल्य 16 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "20% profit",
+        "30% profit",
+        "25% profit",
+        "25% loss"
+      ],
+      "optionsHi": [
+        "20% profit",
+        "30% profit",
+        "25% profit",
+        "25% loss"
+      ],
+      "correctIndex": 2,
+      "trick": "(CP-SP)/SP × 100 = (20-16)/16 × 100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q070",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "If the cost price of 25 articles is equal to the selling price of 20 articles, find the profit or loss percentage.",
+      "questionHi": "यदि 25 वस्तुओं का क्रय मूल्य 20 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "25% profit",
+        "20% profit",
+        "25% loss",
+        "30% profit"
+      ],
+      "optionsHi": [
+        "25% profit",
+        "20% profit",
+        "25% loss",
+        "30% profit"
+      ],
+      "correctIndex": 0,
+      "trick": "(CP-SP)/SP × 100 = (25-20)/20 × 100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q071",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "If the cost price of 10 articles is equal to the selling price of 12 articles, find the profit or loss percentage.",
+      "questionHi": "यदि 10 वस्तुओं का क्रय मूल्य 12 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "16.67% loss",
+        "21.67% loss",
+        "16.67% profit",
+        "20% loss"
+      ],
+      "optionsHi": [
+        "16.67% loss",
+        "21.67% loss",
+        "16.67% profit",
+        "20% loss"
+      ],
+      "correctIndex": 0,
+      "trick": "(CP-SP)/SP × 100 = (10-12)/12 × 100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q072",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "If the cost price of 16 articles is equal to the selling price of 20 articles, find the profit or loss percentage.",
+      "questionHi": "यदि 16 वस्तुओं का क्रय मूल्य 20 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "20% loss",
+        "20% profit",
+        "30% loss",
+        "25% loss"
+      ],
+      "optionsHi": [
+        "20% loss",
+        "20% profit",
+        "30% loss",
+        "25% loss"
+      ],
+      "correctIndex": 0,
+      "trick": "(CP-SP)/SP × 100 = (16-20)/20 × 100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q073",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "A man sells two articles at the same price, one at 10% profit and the other at 10% loss. What is the overall result?",
+      "questionHi": "एक व्यक्ति दो वस्तुएं समान मूल्य पर बेचता है, एक पर 10% लाभ और दूसरे पर 10% हानि। कुल परिणाम क्या होगा?",
+      "optionsEn": [
+        "No profit, no loss",
+        "1% loss",
+        "10% loss",
+        "1% profit"
+      ],
+      "optionsHi": [
+        "No profit, no loss",
+        "1% loss",
+        "10% loss",
+        "1% profit"
+      ],
+      "correctIndex": 1,
+      "trick": "Hamesha (x^2/100)% loss = 10²/100%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q074",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "A man sells two articles at the same price, one at 20% profit and the other at 20% loss. What is the overall result?",
+      "questionHi": "एक व्यक्ति दो वस्तुएं समान मूल्य पर बेचता है, एक पर 20% लाभ और दूसरे पर 20% हानि। कुल परिणाम क्या होगा?",
+      "optionsEn": [
+        "4% loss",
+        "4% profit",
+        "20% loss",
+        "No profit, no loss"
+      ],
+      "optionsHi": [
+        "4% loss",
+        "4% profit",
+        "20% loss",
+        "No profit, no loss"
+      ],
+      "correctIndex": 0,
+      "trick": "Hamesha (x^2/100)% loss = 20²/100%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q075",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "A man sells two articles at the same price, one at 15% profit and the other at 15% loss. What is the overall result?",
+      "questionHi": "एक व्यक्ति दो वस्तुएं समान मूल्य पर बेचता है, एक पर 15% लाभ और दूसरे पर 15% हानि। कुल परिणाम क्या होगा?",
+      "optionsEn": [
+        "2.25% loss",
+        "15% loss",
+        "2.25% profit",
+        "No profit, no loss"
+      ],
+      "optionsHi": [
+        "2.25% loss",
+        "15% loss",
+        "2.25% profit",
+        "No profit, no loss"
+      ],
+      "correctIndex": 0,
+      "trick": "Hamesha (x^2/100)% loss = 15²/100%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q076",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "A man sells two articles at the same price, one at 25% profit and the other at 25% loss. What is the overall result?",
+      "questionHi": "एक व्यक्ति दो वस्तुएं समान मूल्य पर बेचता है, एक पर 25% लाभ और दूसरे पर 25% हानि। कुल परिणाम क्या होगा?",
+      "optionsEn": [
+        "6.25% profit",
+        "No profit, no loss",
+        "6.25% loss",
+        "25% loss"
+      ],
+      "optionsHi": [
+        "6.25% profit",
+        "No profit, no loss",
+        "6.25% loss",
+        "25% loss"
+      ],
+      "correctIndex": 2,
+      "trick": "Hamesha (x^2/100)% loss = 25²/100%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q077",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "A man sells two articles at the same price, one at 30% profit and the other at 30% loss. What is the overall result?",
+      "questionHi": "एक व्यक्ति दो वस्तुएं समान मूल्य पर बेचता है, एक पर 30% लाभ और दूसरे पर 30% हानि। कुल परिणाम क्या होगा?",
+      "optionsEn": [
+        "9% loss",
+        "30% loss",
+        "9% profit",
+        "No profit, no loss"
+      ],
+      "optionsHi": [
+        "9% loss",
+        "30% loss",
+        "9% profit",
+        "No profit, no loss"
+      ],
+      "correctIndex": 0,
+      "trick": "Hamesha (x^2/100)% loss = 30²/100%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q078",
+      "ruleId": 0,
+      "topic": "Profit and Loss",
+      "questionEn": "A man sells two articles at the same price, one at 12% profit and the other at 12% loss. What is the overall result?",
+      "questionHi": "एक व्यक्ति दो वस्तुएं समान मूल्य पर बेचता है, एक पर 12% लाभ और दूसरे पर 12% हानि। कुल परिणाम क्या होगा?",
+      "optionsEn": [
+        "1.44% profit",
+        "12% loss",
+        "No profit, no loss",
+        "1.44% loss"
+      ],
+      "optionsHi": [
+        "1.44% profit",
+        "12% loss",
+        "No profit, no loss",
+        "1.44% loss"
+      ],
+      "correctIndex": 3,
+      "trick": "Hamesha (x^2/100)% loss = 12²/100%"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q079",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "The marked price of a shirt is Rs. 500. If a discount of 20% is allowed, what is the selling price?",
+      "questionHi": "एक शर्ट का अंकित मूल्य ₹500 है। यदि 20% की छूट दी जाए, तो विक्रय मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 400",
+        "Rs. 460",
+        "Rs. 370",
+        "Rs. 440"
+      ],
+      "optionsHi": [
+        "Rs. 400",
+        "Rs. 460",
+        "Rs. 370",
+        "Rs. 440"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = MP × (100-20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q080",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "The marked price of a shirt is Rs. 800. If a discount of 15% is allowed, what is the selling price?",
+      "questionHi": "एक शर्ट का अंकित मूल्य ₹800 है। यदि 15% की छूट दी जाए, तो विक्रय मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 740",
+        "Rs. 720",
+        "Rs. 680",
+        "Rs. 650"
+      ],
+      "optionsHi": [
+        "Rs. 740",
+        "Rs. 720",
+        "Rs. 680",
+        "Rs. 650"
+      ],
+      "correctIndex": 2,
+      "trick": "SP = MP × (100-15)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q081",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "The marked price of a shirt is Rs. 1200. If a discount of 25% is allowed, what is the selling price?",
+      "questionHi": "एक शर्ट का अंकित मूल्य ₹1200 है। यदि 25% की छूट दी जाए, तो विक्रय मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 960",
+        "Rs. 870",
+        "Rs. 900",
+        "Rs. 940"
+      ],
+      "optionsHi": [
+        "Rs. 960",
+        "Rs. 870",
+        "Rs. 900",
+        "Rs. 940"
+      ],
+      "correctIndex": 2,
+      "trick": "SP = MP × (100-25)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q082",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "The marked price of a shirt is Rs. 1500. If a discount of 10% is allowed, what is the selling price?",
+      "questionHi": "एक शर्ट का अंकित मूल्य ₹1500 है। यदि 10% की छूट दी जाए, तो विक्रय मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 1350",
+        "Rs. 1390",
+        "Rs. 1410",
+        "Rs. 1320"
+      ],
+      "optionsHi": [
+        "Rs. 1350",
+        "Rs. 1390",
+        "Rs. 1410",
+        "Rs. 1320"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = MP × (100-10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q083",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "The marked price of a shirt is Rs. 2000. If a discount of 35% is allowed, what is the selling price?",
+      "questionHi": "एक शर्ट का अंकित मूल्य ₹2000 है। यदि 35% की छूट दी जाए, तो विक्रय मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 1270",
+        "Rs. 1300",
+        "Rs. 1360",
+        "Rs. 1340"
+      ],
+      "optionsHi": [
+        "Rs. 1270",
+        "Rs. 1300",
+        "Rs. 1360",
+        "Rs. 1340"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = MP × (100-35)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q084",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "The marked price of a shirt is Rs. 600. If a discount of 12% is allowed, what is the selling price?",
+      "questionHi": "एक शर्ट का अंकित मूल्य ₹600 है। यदि 12% की छूट दी जाए, तो विक्रय मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 568",
+        "Rs. 588",
+        "Rs. 528",
+        "Rs. 498"
+      ],
+      "optionsHi": [
+        "Rs. 568",
+        "Rs. 588",
+        "Rs. 528",
+        "Rs. 498"
+      ],
+      "correctIndex": 2,
+      "trick": "SP = MP × (100-12)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q085",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 20% and 10%?",
+      "questionHi": "20% और 10% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "30%",
+        "28%",
+        "32%",
+        "26%"
+      ],
+      "optionsHi": [
+        "30%",
+        "28%",
+        "32%",
+        "26%"
+      ],
+      "correctIndex": 1,
+      "trick": "a + b - ab/100 = 20+10-(20×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q086",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 10% and 10%?",
+      "questionHi": "10% और 10% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "17%",
+        "19%",
+        "20%",
+        "21%"
+      ],
+      "optionsHi": [
+        "17%",
+        "19%",
+        "20%",
+        "21%"
+      ],
+      "correctIndex": 1,
+      "trick": "a + b - ab/100 = 10+10-(10×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q087",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 30% and 20%?",
+      "questionHi": "30% और 20% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "42%",
+        "50%",
+        "44%",
+        "46%"
+      ],
+      "optionsHi": [
+        "42%",
+        "50%",
+        "44%",
+        "46%"
+      ],
+      "correctIndex": 2,
+      "trick": "a + b - ab/100 = 30+20-(30×20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q088",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 25% and 20%?",
+      "questionHi": "25% और 20% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "38%",
+        "42%",
+        "45%",
+        "40%"
+      ],
+      "optionsHi": [
+        "38%",
+        "42%",
+        "45%",
+        "40%"
+      ],
+      "correctIndex": 3,
+      "trick": "a + b - ab/100 = 25+20-(25×20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q089",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 40% and 10%?",
+      "questionHi": "40% और 10% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "46%",
+        "44%",
+        "48%",
+        "50%"
+      ],
+      "optionsHi": [
+        "46%",
+        "44%",
+        "48%",
+        "50%"
+      ],
+      "correctIndex": 0,
+      "trick": "a + b - ab/100 = 40+10-(40×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q090",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "What is the single equivalent discount for two successive discounts of 50% and 20%?",
+      "questionHi": "50% और 20% की दो क्रमिक छूटों के समतुल्य एकल छूट कितनी होगी?",
+      "optionsEn": [
+        "70%",
+        "62%",
+        "60%",
+        "58%"
+      ],
+      "optionsHi": [
+        "70%",
+        "62%",
+        "60%",
+        "58%"
+      ],
+      "correctIndex": 2,
+      "trick": "a + b - ab/100 = 50+20-(50×20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q091",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "A trader marks his goods 25% above cost price and allows a discount of 10%. Find his net profit or loss percent.",
+      "questionHi": "एक व्यापारी अपने माल पर क्रय मूल्य से 25% अधिक अंकित करता है और 10% की छूट देता है। उसका शुद्ध लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "12.5% loss",
+        "15% profit",
+        "12.5% profit",
+        "15.5% profit"
+      ],
+      "optionsHi": [
+        "12.5% loss",
+        "15% profit",
+        "12.5% profit",
+        "15.5% profit"
+      ],
+      "correctIndex": 2,
+      "trick": "Net = 25 - 10 - (25×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q092",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "A trader marks his goods 40% above cost price and allows a discount of 20%. Find his net profit or loss percent.",
+      "questionHi": "एक व्यापारी अपने माल पर क्रय मूल्य से 40% अधिक अंकित करता है और 20% की छूट देता है। उसका शुद्ध लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "15% profit",
+        "12% profit",
+        "12% loss",
+        "20% profit"
+      ],
+      "optionsHi": [
+        "15% profit",
+        "12% profit",
+        "12% loss",
+        "20% profit"
+      ],
+      "correctIndex": 1,
+      "trick": "Net = 40 - 20 - (40×20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q093",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "A trader marks his goods 50% above cost price and allows a discount of 20%. Find his net profit or loss percent.",
+      "questionHi": "एक व्यापारी अपने माल पर क्रय मूल्य से 50% अधिक अंकित करता है और 20% की छूट देता है। उसका शुद्ध लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "23% profit",
+        "20% loss",
+        "20% profit",
+        "30% profit"
+      ],
+      "optionsHi": [
+        "23% profit",
+        "20% loss",
+        "20% profit",
+        "30% profit"
+      ],
+      "correctIndex": 2,
+      "trick": "Net = 50 - 20 - (50×20)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q094",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "A trader marks his goods 30% above cost price and allows a discount of 10%. Find his net profit or loss percent.",
+      "questionHi": "एक व्यापारी अपने माल पर क्रय मूल्य से 30% अधिक अंकित करता है और 10% की छूट देता है। उसका शुद्ध लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "22% profit",
+        "17% profit",
+        "20% profit",
+        "17% loss"
+      ],
+      "optionsHi": [
+        "22% profit",
+        "17% profit",
+        "20% profit",
+        "17% loss"
+      ],
+      "correctIndex": 1,
+      "trick": "Net = 30 - 10 - (30×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q095",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "A trader marks his goods 20% above cost price and allows a discount of 10%. Find his net profit or loss percent.",
+      "questionHi": "एक व्यापारी अपने माल पर क्रय मूल्य से 20% अधिक अंकित करता है और 10% की छूट देता है। उसका शुद्ध लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "11% profit",
+        "10% profit",
+        "8% loss",
+        "8% profit"
+      ],
+      "optionsHi": [
+        "11% profit",
+        "10% profit",
+        "8% loss",
+        "8% profit"
+      ],
+      "correctIndex": 3,
+      "trick": "Net = 20 - 10 - (20×10)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q096",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "A trader marks his goods 60% above cost price and allows a discount of 25%. Find his net profit or loss percent.",
+      "questionHi": "एक व्यापारी अपने माल पर क्रय मूल्य से 60% अधिक अंकित करता है और 25% की छूट देता है। उसका शुद्ध लाभ या हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "23% profit",
+        "20% loss",
+        "35% profit",
+        "20% profit"
+      ],
+      "optionsHi": [
+        "23% profit",
+        "20% loss",
+        "35% profit",
+        "20% profit"
+      ],
+      "correctIndex": 3,
+      "trick": "Net = 60 - 25 - (60×25)/100"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q097",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "After allowing a discount of 20% on marked price, a shopkeeper still earns 20% profit. What is the ratio of marked price to cost price?",
+      "questionHi": "अंकित मूल्य पर 20% की छूट देने के बाद भी दुकानदार को 20% का लाभ होता है। अंकित मूल्य और क्रय मूल्य का अनुपात क्या है?",
+      "optionsEn": [
+        "2:3",
+        "4:2",
+        "3:3",
+        "3:2"
+      ],
+      "optionsHi": [
+        "2:3",
+        "4:2",
+        "3:3",
+        "3:2"
+      ],
+      "correctIndex": 3,
+      "trick": "MP/CP = (100+P)/(100-D) = 120/80"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q098",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "After allowing a discount of 10% on marked price, a shopkeeper still earns 20% profit. What is the ratio of marked price to cost price?",
+      "questionHi": "अंकित मूल्य पर 10% की छूट देने के बाद भी दुकानदार को 20% का लाभ होता है। अंकित मूल्य और क्रय मूल्य का अनुपात क्या है?",
+      "optionsEn": [
+        "5:3",
+        "4:3",
+        "3:4",
+        "4:4"
+      ],
+      "optionsHi": [
+        "5:3",
+        "4:3",
+        "3:4",
+        "4:4"
+      ],
+      "correctIndex": 1,
+      "trick": "MP/CP = (100+P)/(100-D) = 120/90"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q099",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "After allowing a discount of 25% on marked price, a shopkeeper still earns 25% profit. What is the ratio of marked price to cost price?",
+      "questionHi": "अंकित मूल्य पर 25% की छूट देने के बाद भी दुकानदार को 25% का लाभ होता है। अंकित मूल्य और क्रय मूल्य का अनुपात क्या है?",
+      "optionsEn": [
+        "6:3",
+        "5:4",
+        "5:3",
+        "3:5"
+      ],
+      "optionsHi": [
+        "6:3",
+        "5:4",
+        "5:3",
+        "3:5"
+      ],
+      "correctIndex": 2,
+      "trick": "MP/CP = (100+P)/(100-D) = 125/75"
+    },
+    {
+      "id": "quant_pct_profit_pre_100_q100",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "After allowing a discount of 10% on marked price, a shopkeeper still earns 35% profit. What is the ratio of marked price to cost price?",
+      "questionHi": "अंकित मूल्य पर 10% की छूट देने के बाद भी दुकानदार को 35% का लाभ होता है। अंकित मूल्य और क्रय मूल्य का अनुपात क्या है?",
+      "optionsEn": [
+        "4:2",
+        "3:2",
+        "2:3",
+        "3:3"
+      ],
+      "optionsHi": [
+        "4:2",
+        "3:2",
+        "2:3",
+        "3:3"
+      ],
+      "correctIndex": 1,
+      "trick": "MP/CP = (100+P)/(100-D) = 135/90"
+    }
+  ]
+}

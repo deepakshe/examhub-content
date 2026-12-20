@@ -1,0 +1,2115 @@
+{
+  "id": "ca_2026_banking_eco_100",
+  "section": "ca",
+  "subject": "Current Affairs",
+  "title": "CA 2026: Banking, RBI & Economy (100 PYQs)",
+  "subtitle": "MPC tools, budget terms, institutions & taxation",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "ca_2026_banking_eco_100_q001",
+      "ruleId": 0,
+      "topic": "RBI Foundation",
+      "questionEn": "The Reserve Bank of India (RBI) was established on which date?",
+      "questionHi": "भारतीय रिजर्व बैंक (RBI) की स्थापना किस तिथि को हुई थी?",
+      "optionsEn": [
+        "1 April 1935",
+        "1 April 1949",
+        "1 January 1935",
+        "1 July 1935"
+      ],
+      "optionsHi": [
+        "1 April 1935",
+        "1 April 1949",
+        "1 January 1935",
+        "1 July 1935"
+      ],
+      "correctIndex": 0,
+      "trick": "1934 Act se bana, 1 April 1935 ko chalu hua RBI"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q002",
+      "ruleId": 0,
+      "topic": "RBI Nationalisation",
+      "questionEn": "In which year was the Reserve Bank of India nationalised?",
+      "questionHi": "भारतीय रिजर्व बैंक का राष्ट्रीयकरण किस वर्ष किया गया था?",
+      "optionsEn": [
+        "1935",
+        "1955",
+        "1949",
+        "1969"
+      ],
+      "optionsHi": [
+        "1935",
+        "1955",
+        "1949",
+        "1969"
+      ],
+      "correctIndex": 2,
+      "trick": "1 January 1949 = azaadi ke baad sarkar ne liya RBI"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q003",
+      "ruleId": 0,
+      "topic": "Hilton Young",
+      "questionEn": "RBI was set up on the recommendation of which commission?",
+      "questionHi": "RBI की स्थापना किस आयोग की सिफारिश पर की गई थी?",
+      "optionsEn": [
+        "Sarkaria Commission",
+        "Hilton Young Commission",
+        "Narasimham Committee",
+        "Rangarajan Committee"
+      ],
+      "optionsHi": [
+        "Sarkaria Commission",
+        "Hilton Young Commission",
+        "Narasimham Committee",
+        "Rangarajan Committee"
+      ],
+      "correctIndex": 1,
+      "trick": "Young (jawani) mein bana RBI = Hilton Young Commission"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q004",
+      "ruleId": 0,
+      "topic": "Repo Rate",
+      "questionEn": "What is the interest rate at which RBI lends short-term funds to commercial banks against securities?",
+      "questionHi": "वह ब्याज दर क्या कहलाती है जिस पर RBI प्रतिभूतियों के बदले बैंकों को अल्पकालिक ऋण देता है?",
+      "optionsEn": [
+        "Repo Rate",
+        "Bank Rate",
+        "SLR",
+        "CRR"
+      ],
+      "optionsHi": [
+        "Repo Rate",
+        "Bank Rate",
+        "SLR",
+        "CRR"
+      ],
+      "correctIndex": 0,
+      "trick": "Repo = Repurchase option = short-term udhaar ki rate"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q005",
+      "ruleId": 0,
+      "topic": "Reverse Repo",
+      "questionEn": "The rate at which banks park excess short-term funds with the RBI is called what?",
+      "questionHi": "जिस दर पर बैंक अपना अतिरिक्त अल्पकालिक धन RBI के पास जमा करते हैं, उसे क्या कहते हैं?",
+      "optionsEn": [
+        "Reverse Repo Rate",
+        "MSF Rate",
+        "Bank Rate",
+        "SLR"
+      ],
+      "optionsHi": [
+        "Reverse Repo Rate",
+        "MSF Rate",
+        "Bank Rate",
+        "SLR"
+      ],
+      "correctIndex": 0,
+      "trick": "Repo ka ulta = bank paisa RBI ko de = Reverse Repo"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q006",
+      "ruleId": 0,
+      "topic": "SDF",
+      "questionEn": "In RBI monetary policy, SDF stands for what?",
+      "questionHi": "RBI की मौद्रिक नीति में SDF का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Standing Deposit Facility",
+        "Systemic Deposit Formula",
+        "Standard Debt Fund",
+        "State Development Fund"
+      ],
+      "optionsHi": [
+        "Standing Deposit Facility",
+        "Systemic Deposit Formula",
+        "Standard Debt Fund",
+        "State Development Fund"
+      ],
+      "correctIndex": 0,
+      "trick": "SDF = bina collateral ke bank paisa RBI mein rakhe"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q007",
+      "ruleId": 0,
+      "topic": "MSF",
+      "questionEn": "Marginal Standing Facility (MSF) allows banks to borrow overnight funds up to what percentage of NDTL?",
+      "questionHi": "मार्जिनल स्टैंडिंग फैसिलिटी (MSF) बैंकों को एनडीटीएल के कितने प्रतिशत तक ओवरनाइट फंड उधार लेने की अनुमति देती है?",
+      "optionsEn": [
+        "0.5 percent",
+        "2 percent",
+        "5 percent",
+        "10 percent"
+      ],
+      "optionsHi": [
+        "0.5 percent",
+        "2 percent",
+        "5 percent",
+        "10 percent"
+      ],
+      "correctIndex": 1,
+      "trick": "MSF = emergency night loan, aam taur par Repo + 0.25%"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q008",
+      "ruleId": 0,
+      "topic": "CRR",
+      "questionEn": "Cash Reserve Ratio (CRR) must be maintained by banks with the RBI in which form?",
+      "questionHi": "बैंकों को नकद आरक्षित अनुपात (CRR) RBI के पास किस रूप में रखना होता है?",
+      "optionsEn": [
+        "Cash only",
+        "Government securities only",
+        "Foreign currency only",
+        "Gold only"
+      ],
+      "optionsHi": [
+        "Cash only",
+        "Government securities only",
+        "Foreign currency only",
+        "Gold only"
+      ],
+      "correctIndex": 0,
+      "trick": "Naam mein hi Cash hai = CRR sirf cash mein rakhna hai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q009",
+      "ruleId": 0,
+      "topic": "SLR",
+      "questionEn": "Statutory Liquidity Ratio (SLR) is maintained by banks with whom?",
+      "questionHi": "वैधानिक तरलता अनुपात (SLR) बैंक किसके पास रखते हैं?",
+      "optionsEn": [
+        "With Ministry of Finance",
+        "With RBI",
+        "With themselves",
+        "With SEBI"
+      ],
+      "optionsHi": [
+        "With Ministry of Finance",
+        "With RBI",
+        "With themselves",
+        "With SEBI"
+      ],
+      "correctIndex": 2,
+      "trick": "SLR = bank apni tijori mein liquid assets (cash/gold/G-sec) rakhe"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q010",
+      "ruleId": 0,
+      "topic": "Bank Rate",
+      "questionEn": "What distinguishes Bank Rate from Repo Rate?",
+      "questionHi": "बैंक दर (Bank Rate) और रेपो दर (Repo Rate) में मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Bank Rate is only for foreign banks",
+        "Bank Rate is for long-term loans without collateral",
+        "Repo Rate has no repurchase agreement",
+        "Bank Rate is decided by SEBI"
+      ],
+      "optionsHi": [
+        "Bank Rate is only for foreign banks",
+        "Bank Rate is for long-term loans without collateral",
+        "Repo Rate has no repurchase agreement",
+        "Bank Rate is decided by SEBI"
+      ],
+      "correctIndex": 1,
+      "trick": "Bank Rate = lamba udhaar bina security ke"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q011",
+      "ruleId": 0,
+      "topic": "MPC Composition",
+      "questionEn": "How many members are there in RBI's Monetary Policy Committee (MPC)?",
+      "questionHi": "RBI की मौद्रिक नीति समिति (MPC) में कुल कितने सदस्य होते हैं?",
+      "optionsEn": [
+        "4 members",
+        "6 members",
+        "5 members",
+        "8 members"
+      ],
+      "optionsHi": [
+        "4 members",
+        "6 members",
+        "5 members",
+        "8 members"
+      ],
+      "correctIndex": 1,
+      "trick": "MPC = 3 RBI ke + 3 Sarkar ke = 6 members"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q012",
+      "ruleId": 0,
+      "topic": "MPC Chair",
+      "questionEn": "Who is the ex-officio Chairperson of the Monetary Policy Committee (MPC)?",
+      "questionHi": "मौद्रिक नीति समिति (MPC) के पदेन अध्यक्ष कौन होते हैं?",
+      "optionsEn": [
+        "Chief Economic Adviser",
+        "RBI Governor",
+        "SEBI Chairperson",
+        "Finance Minister"
+      ],
+      "optionsHi": [
+        "Chief Economic Adviser",
+        "RBI Governor",
+        "SEBI Chairperson",
+        "Finance Minister"
+      ],
+      "correctIndex": 1,
+      "trick": "Policy RBI banata hai = mukhiya bhi RBI Governor"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q013",
+      "ruleId": 0,
+      "topic": "Inflation Target",
+      "questionEn": "Under India's flexible inflation targeting framework, what is the CPI inflation target and tolerance band?",
+      "questionHi": "भारत के लचीले मुद्रास्फीति लक्ष्य ढांचे के तहत सीपीआई मुद्रास्फीति लक्ष्य और सहिष्णुता बैंड क्या है?",
+      "optionsEn": [
+        "4 percent (+/- 2 percent)",
+        "2 percent (+/- 1 percent)",
+        "5 percent (+/- 2 percent)",
+        "6 percent (+/- 1 percent)"
+      ],
+      "optionsHi": [
+        "4 percent (+/- 2 percent)",
+        "2 percent (+/- 1 percent)",
+        "5 percent (+/- 2 percent)",
+        "6 percent (+/- 1 percent)"
+      ],
+      "correctIndex": 0,
+      "trick": "4 plus-minus 2 = 2 se 6% ke beech mehangai control"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q014",
+      "ruleId": 0,
+      "topic": "CPI vs WPI",
+      "questionEn": "Which inflation index is used by RBI's MPC as the primary anchor for monetary policy?",
+      "questionHi": "RBI की MPC मौद्रिक नीति के लिए मुख्य रूप से किस मुद्रास्फीति सूचकांक का उपयोग करती है?",
+      "optionsEn": [
+        "GDP Deflator",
+        "CPI (Combined)",
+        "WPI",
+        "PPI"
+      ],
+      "optionsHi": [
+        "GDP Deflator",
+        "CPI (Combined)",
+        "WPI",
+        "PPI"
+      ],
+      "correctIndex": 1,
+      "trick": "Aam aadmi ki jeb = Consumer Price Index (CPI)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q015",
+      "ruleId": 0,
+      "topic": "Open Market Operations",
+      "questionEn": "What are Open Market Operations (OMO) conducted by the RBI?",
+      "questionHi": "RBI द्वारा किए जाने वाले ओपन मार्केट ऑपरेशंस (OMO) क्या हैं?",
+      "optionsEn": [
+        "Printing foreign currency",
+        "Buying and selling of government securities",
+        "Setting income tax slabs",
+        "Merging public sector banks"
+      ],
+      "optionsHi": [
+        "Printing foreign currency",
+        "Buying and selling of government securities",
+        "Setting income tax slabs",
+        "Merging public sector banks"
+      ],
+      "correctIndex": 1,
+      "trick": "OMO = G-sec kharidna aur bechna liquidity control ke liye"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q016",
+      "ruleId": 0,
+      "topic": "Fiscal Deficit",
+      "questionEn": "Fiscal Deficit represents which of the following?",
+      "questionHi": "राजकोषीय घाटा (Fiscal Deficit) किसे दर्शाता है?",
+      "optionsEn": [
+        "Total tax minus subsidies",
+        "Total expenditure minus total receipts excluding borrowings",
+        "Exports minus imports",
+        "Total revenue minus total expenditure"
+      ],
+      "optionsHi": [
+        "Total tax minus subsidies",
+        "Total expenditure minus total receipts excluding borrowings",
+        "Exports minus imports",
+        "Total revenue minus total expenditure"
+      ],
+      "correctIndex": 1,
+      "trick": "Fiscal Deficit = sarkar ki jeb mein kitna naya udhaar chahiye"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q017",
+      "ruleId": 0,
+      "topic": "Primary Deficit",
+      "questionEn": "Primary Deficit is calculated using which formula?",
+      "questionHi": "प्राथमिक घाटा (Primary Deficit) किस सूत्र से निकाला जाता है?",
+      "optionsEn": [
+        "Fiscal Deficit plus Interest Payments",
+        "Fiscal Deficit minus Interest Payments",
+        "Total Debt minus GDP",
+        "Revenue Deficit minus Capital Expenditure"
+      ],
+      "optionsHi": [
+        "Fiscal Deficit plus Interest Payments",
+        "Fiscal Deficit minus Interest Payments",
+        "Total Debt minus GDP",
+        "Revenue Deficit minus Capital Expenditure"
+      ],
+      "correctIndex": 1,
+      "trick": "Primary = aaj ka asli ghata, purane byaj (interest) ko hata do"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q018",
+      "ruleId": 0,
+      "topic": "Revenue Deficit",
+      "questionEn": "When does a Revenue Deficit occur in a government budget?",
+      "questionHi": "सरकारी बजट में राजस्व घाटा (Revenue Deficit) कब होता है?",
+      "optionsEn": [
+        "Capital expenditure exceeds capital receipts",
+        "Imports exceed exports",
+        "Revenue expenditure exceeds revenue receipts",
+        "Loans exceed savings"
+      ],
+      "optionsHi": [
+        "Capital expenditure exceeds capital receipts",
+        "Imports exceed exports",
+        "Revenue expenditure exceeds revenue receipts",
+        "Loans exceed savings"
+      ],
+      "correctIndex": 2,
+      "trick": "Aamdani kam, roz ka kharcha zyada = Revenue Deficit"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q019",
+      "ruleId": 0,
+      "topic": "FRBM Act",
+      "questionEn": "The FRBM Act, 2003 aims to ensure discipline in which area?",
+      "questionHi": "एफआरबीएम (FRBM) अधिनियम, 2003 किस क्षेत्र में अनुशासन सुनिश्चित करने का लक्ष्य रखता है?",
+      "optionsEn": [
+        "Cryptocurrency mining",
+        "Fiscal deficit and public debt",
+        "Foreign direct investment",
+        "Stock market margins"
+      ],
+      "optionsHi": [
+        "Cryptocurrency mining",
+        "Fiscal deficit and public debt",
+        "Foreign direct investment",
+        "Stock market margins"
+      ],
+      "correctIndex": 1,
+      "trick": "FRBM = Fiscal Responsibility and Budget Management"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q020",
+      "ruleId": 0,
+      "topic": "Direct Tax",
+      "questionEn": "Which of the following is an example of a direct tax in India?",
+      "questionHi": "निम्नलिखित में से कौन भारत में प्रत्यक्ष कर (Direct Tax) का उदाहरण है?",
+      "optionsEn": [
+        "Customs Duty",
+        "Income Tax",
+        "Excise Duty on petrol",
+        "GST"
+      ],
+      "optionsHi": [
+        "Customs Duty",
+        "Income Tax",
+        "Excise Duty on petrol",
+        "GST"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct = jo kamaye wahi bhare (Income Tax, Corporate Tax)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q021",
+      "ruleId": 0,
+      "topic": "Indirect Tax",
+      "questionEn": "GST in India is which type of tax?",
+      "questionHi": "भारत में जीएसटी (GST) किस प्रकार का कर है?",
+      "optionsEn": [
+        "Export-only customs tax",
+        "Origin-based direct tax",
+        "Destination-based indirect tax",
+        "Progressive wealth tax"
+      ],
+      "optionsHi": [
+        "Export-only customs tax",
+        "Origin-based direct tax",
+        "Destination-based indirect tax",
+        "Progressive wealth tax"
+      ],
+      "correctIndex": 2,
+      "trick": "Destination = jahan maal consume hoga wahan tax jayega"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q022",
+      "ruleId": 0,
+      "topic": "GST Rollout",
+      "questionEn": "GST was implemented across India on which date?",
+      "questionHi": "भारत में जीएसटी (GST) किस तिथि को लागू किया गया था?",
+      "optionsEn": [
+        "1 January 2018",
+        "1 July 2017",
+        "8 November 2016",
+        "1 April 2017"
+      ],
+      "optionsHi": [
+        "1 January 2018",
+        "1 July 2017",
+        "8 November 2016",
+        "1 April 2017"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek Desh Ek Tax = 1 July 2017 ki aadhi raat"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q023",
+      "ruleId": 0,
+      "topic": "GST Council",
+      "questionEn": "Who chairs the GST Council of India?",
+      "questionHi": "भारत की जीएसटी परिषद (GST Council) की अध्यक्षता कौन करता है?",
+      "optionsEn": [
+        "Union Finance Minister",
+        "NITI Aayog CEO",
+        "RBI Governor",
+        "Prime Minister"
+      ],
+      "optionsHi": [
+        "Union Finance Minister",
+        "NITI Aayog CEO",
+        "RBI Governor",
+        "Prime Minister"
+      ],
+      "correctIndex": 0,
+      "trick": "Tax ka faisla = Finance Minister chairman"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q024",
+      "ruleId": 0,
+      "topic": "GST Council Article",
+      "questionEn": "The GST Council is a constitutional body created under which Article?",
+      "questionHi": "जीएसटी परिषद किस अनुच्छेद के तहत गठित एक संवैधानिक निकाय है?",
+      "optionsEn": [
+        "Article 280",
+        "Article 265",
+        "Article 279A",
+        "Article 246"
+      ],
+      "optionsHi": [
+        "Article 280",
+        "Article 265",
+        "Article 279A",
+        "Article 246"
+      ],
+      "correctIndex": 2,
+      "trick": "280 se ek pehle = 279A mein GST Council"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q025",
+      "ruleId": 0,
+      "topic": "New Tax Regime",
+      "questionEn": "Under the revised New Income Tax Regime, what is the standard deduction limit for salaried individuals raised in Budget 2024?",
+      "questionHi": "बजट 2024 में नई आयकर व्यवस्था के तहत वेतनभोगी कर्मचारियों के लिए मानक कटौती (standard deduction) बढ़ाकर कितनी की गई?",
+      "optionsEn": [
+        "Rs 50,000",
+        "Rs 25,000",
+        "Rs 1,00,000",
+        "Rs 75,000"
+      ],
+      "optionsHi": [
+        "Rs 50,000",
+        "Rs 25,000",
+        "Rs 1,00,000",
+        "Rs 75,000"
+      ],
+      "correctIndex": 3,
+      "trick": "50k se badhkar 75k hua salaried ka standard deduction"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q026",
+      "ruleId": 0,
+      "topic": "STT",
+      "questionEn": "In Indian financial markets, STT stands for what?",
+      "questionHi": "भारतीय वित्तीय बाजारों में STT का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Short Term Treasury",
+        "State Trade Tariff",
+        "Systemic Transfer Tax",
+        "Securities Transaction Tax"
+      ],
+      "optionsHi": [
+        "Short Term Treasury",
+        "State Trade Tariff",
+        "Systemic Transfer Tax",
+        "Securities Transaction Tax"
+      ],
+      "correctIndex": 3,
+      "trick": "Share becho-kharido to lagne wala tax = STT"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q027",
+      "ruleId": 0,
+      "topic": "Capital Gains LTCG",
+      "questionEn": "In Union Budget 2024, Long-Term Capital Gains (LTCG) tax rate on listed equity was changed to what?",
+      "questionHi": "केंद्रीय बजट 2024 में सूचीबद्ध इक्विटी पर दीर्घकालिक पूंजीगत लाभ (LTCG) कर की दर कितनी कर दी गई?",
+      "optionsEn": [
+        "10 percent",
+        "20 percent",
+        "12.5 percent",
+        "15 percent"
+      ],
+      "optionsHi": [
+        "10 percent",
+        "20 percent",
+        "12.5 percent",
+        "15 percent"
+      ],
+      "correctIndex": 2,
+      "trick": "10% se badhkar 12.5% hua LTCG"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q028",
+      "ruleId": 0,
+      "topic": "STCG Rate",
+      "questionEn": "In Union Budget 2024, Short-Term Capital Gains (STCG) tax rate on listed equity was raised to what?",
+      "questionHi": "केंद्रीय बजट 2024 में सूचीबद्ध इक्विटी पर अल्पकालिक पूंजीगत लाभ (STCG) कर की दर बढ़ाकर कितनी कर दी गई?",
+      "optionsEn": [
+        "20 percent",
+        "10 percent",
+        "15 percent",
+        "25 percent"
+      ],
+      "optionsHi": [
+        "20 percent",
+        "10 percent",
+        "15 percent",
+        "25 percent"
+      ],
+      "correctIndex": 0,
+      "trick": "Jaldi share becha = 15% se 20% laga STCG"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q029",
+      "ruleId": 0,
+      "topic": "Angel Tax",
+      "questionEn": "Which tax on startup share premiums above fair market value was abolished in Budget 2024?",
+      "questionHi": "बजट 2024 में स्टार्टअप शेयर प्रीमियम पर लगने वाला कौन सा कर समाप्त कर दिया गया?",
+      "optionsEn": [
+        "Dividend Tax",
+        "Angel Tax",
+        "Fringe Benefit Tax",
+        "Wealth Tax"
+      ],
+      "optionsHi": [
+        "Dividend Tax",
+        "Angel Tax",
+        "Fringe Benefit Tax",
+        "Wealth Tax"
+      ],
+      "correctIndex": 1,
+      "trick": "Startups ko relief = Angel Tax tata bye-bye"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q030",
+      "ruleId": 0,
+      "topic": "Corporate Tax",
+      "questionEn": "What is the base domestic corporate tax rate (excluding surcharge/cess) for companies opting for Section 115BAA?",
+      "questionHi": "धारा 115BAA चुनने वाली घरेलू कंपनियों के लिए आधार कॉर्पोरेट कर दर कितनी है?",
+      "optionsEn": [
+        "30 percent",
+        "22 percent",
+        "35 percent",
+        "15 percent"
+      ],
+      "optionsHi": [
+        "30 percent",
+        "22 percent",
+        "35 percent",
+        "15 percent"
+      ],
+      "correctIndex": 1,
+      "trick": "Domestic company concessional = 22%, new manufacturing = 15%"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q031",
+      "ruleId": 0,
+      "topic": "NABARD",
+      "questionEn": "NABARD was established in 1982 on the recommendation of which committee?",
+      "questionHi": "1982 में नाबार्ड (NABARD) की स्थापना किस समिति की सिफारिश पर हुई थी?",
+      "optionsEn": [
+        "Urjit Patel Committee",
+        "Narasimham Committee",
+        "R.V. Gupta Committee",
+        "B. Sivaraman Committee"
+      ],
+      "optionsHi": [
+        "Urjit Patel Committee",
+        "Narasimham Committee",
+        "R.V. Gupta Committee",
+        "B. Sivaraman Committee"
+      ],
+      "correctIndex": 3,
+      "trick": "NABARD = gaon aur kheti = Sivaraman (CRAFICARD) Committee"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q032",
+      "ruleId": 0,
+      "topic": "NABARD HQ",
+      "questionEn": "Where is the headquarters of NABARD located?",
+      "questionHi": "नाबार्ड (NABARD) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai",
+        "Lucknow",
+        "Bengaluru",
+        "New Delhi"
+      ],
+      "optionsHi": [
+        "Mumbai",
+        "Lucknow",
+        "Bengaluru",
+        "New Delhi"
+      ],
+      "correctIndex": 0,
+      "trick": "Zyadatar financial headquarters = Mumbai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q033",
+      "ruleId": 0,
+      "topic": "SIDBI HQ",
+      "questionEn": "Where is the headquarters of SIDBI (Small Industries Development Bank of India)?",
+      "questionHi": "सिडबी (SIDBI) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New Delhi",
+        "Lucknow",
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "New Delhi",
+        "Lucknow",
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "correctIndex": 1,
+      "trick": "Chhote udyog ka bank SIDBI = Nawabon ka shehar Lucknow"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q034",
+      "ruleId": 0,
+      "topic": "SEBI",
+      "questionEn": "In which year was SEBI given statutory powers?",
+      "questionHi": "सेबी (SEBI) को वैधानिक शक्तियाँ किस वर्ष प्रदान की गईं?",
+      "optionsEn": [
+        "1995",
+        "1992",
+        "1990",
+        "1988"
+      ],
+      "optionsHi": [
+        "1995",
+        "1992",
+        "1990",
+        "1988"
+      ],
+      "correctIndex": 1,
+      "trick": "1988 mein bana, par kanooni taqat 1992 Act se mili"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q035",
+      "ruleId": 0,
+      "topic": "SEBI HQ",
+      "questionEn": "Where is the headquarters of SEBI located?",
+      "questionHi": "सेबी (SEBI) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Kolkata",
+        "Mumbai",
+        "Chennai",
+        "New Delhi"
+      ],
+      "optionsHi": [
+        "Kolkata",
+        "Mumbai",
+        "Chennai",
+        "New Delhi"
+      ],
+      "correctIndex": 1,
+      "trick": "Share bazaar Mumbai mein, to SEBI bhi Mumbai mein"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q036",
+      "ruleId": 0,
+      "topic": "IRDAI HQ",
+      "questionEn": "Where is the headquarters of the insurance regulator IRDAI located?",
+      "questionHi": "बीमा नियामक इरडा (IRDAI) का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Pune",
+        "New Delhi",
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "Pune",
+        "New Delhi",
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "correctIndex": 2,
+      "trick": "Insurance regulator = Hyderabad (Biryani aur Bima saath)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q037",
+      "ruleId": 0,
+      "topic": "PFRDA HQ",
+      "questionEn": "Where is the headquarters of Pension Fund Regulatory and Development Authority (PFRDA)?",
+      "questionHi": "पेंशन निधि नियामक और विकास प्राधिकरण (PFRDA) का मुख्यालय कहाँ है?",
+      "optionsEn": [
+        "Bengaluru",
+        "Kolkata",
+        "New Delhi",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "Bengaluru",
+        "Kolkata",
+        "New Delhi",
+        "Mumbai"
+      ],
+      "correctIndex": 2,
+      "trick": "Pension sarkari babu ki tarah = New Delhi"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q038",
+      "ruleId": 0,
+      "topic": "EXIM Bank",
+      "questionEn": "EXIM Bank of India provides financial assistance primarily for what?",
+      "questionHi": "भारतीय एक्ज़िम बैंक (EXIM Bank) मुख्य रूप से किसके लिए वित्तीय सहायता प्रदान करता है?",
+      "optionsEn": [
+        "Crop insurance",
+        "Exports and imports",
+        "Metro construction",
+        "Housing loans"
+      ],
+      "optionsHi": [
+        "Crop insurance",
+        "Exports and imports",
+        "Metro construction",
+        "Housing loans"
+      ],
+      "correctIndex": 1,
+      "trick": "EX = Export, IM = Import"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q039",
+      "ruleId": 0,
+      "topic": "NHB",
+      "questionEn": "National Housing Bank (NHB) is a wholly owned entity of whom?",
+      "questionHi": "राष्ट्रीय आवास बैंक (NHB) किसके पूर्ण स्वामित्व वाली संस्था है?",
+      "optionsEn": [
+        "State Bank of India",
+        "Government of India",
+        "SEBI",
+        "LIC"
+      ],
+      "optionsHi": [
+        "State Bank of India",
+        "Government of India",
+        "SEBI",
+        "LIC"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle RBI ke paas tha, ab seedha Govt of India"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q040",
+      "ruleId": 0,
+      "topic": "DICGC",
+      "questionEn": "Under DICGC, what is the maximum deposit insurance cover per depositor per bank?",
+      "questionHi": "डीआईसीजीसी (DICGC) के तहत प्रति जमाकर्ता प्रति बैंक अधिकतम जमा बीमा कवर कितना है?",
+      "optionsEn": [
+        "Rs 5 lakh",
+        "Rs 2 lakh",
+        "Rs 1 lakh",
+        "Rs 10 lakh"
+      ],
+      "optionsHi": [
+        "Rs 5 lakh",
+        "Rs 2 lakh",
+        "Rs 1 lakh",
+        "Rs 10 lakh"
+      ],
+      "correctIndex": 0,
+      "trick": "Bank doobe to bhi 5 lakh tak surakshit hai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q041",
+      "ruleId": 0,
+      "topic": "UPI Developer",
+      "questionEn": "Which organization developed and operates the Unified Payments Interface (UPI)?",
+      "questionHi": "यूनिफाइड पेमेंट्स इंटरफेस (UPI) को किस संस्था ने विकसित और संचालित किया है?",
+      "optionsEn": [
+        "NPCI",
+        "RBI",
+        "SBI",
+        "SEBI"
+      ],
+      "optionsHi": [
+        "NPCI",
+        "RBI",
+        "SBI",
+        "SEBI"
+      ],
+      "correctIndex": 0,
+      "trick": "UPI, RuPay, FASTag, IMPS = sabka baap NPCI"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q042",
+      "ruleId": 0,
+      "topic": "NPCI Setup",
+      "questionEn": "NPCI is an umbrella organization for operating retail payments under the guidance of RBI and which association?",
+      "questionHi": "NPCI, RBI और किस संघ के मार्गदर्शन में खुदरा भुगतान संचालन का एक छत्र संगठन है?",
+      "optionsEn": [
+        "CII",
+        "ASSOCHAM",
+        "Indian Banks' Association (IBA)",
+        "FICCI"
+      ],
+      "optionsHi": [
+        "CII",
+        "ASSOCHAM",
+        "Indian Banks' Association (IBA)",
+        "FICCI"
+      ],
+      "correctIndex": 2,
+      "trick": "RBI + IBA milkar banaye NPCI"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q043",
+      "ruleId": 0,
+      "topic": "NEFT Settlement",
+      "questionEn": "NEFT transactions in India currently operate on what basis?",
+      "questionHi": "भारत में एनईएफटी (NEFT) लेनदेन वर्तमान में किस आधार पर संचालित होते हैं?",
+      "optionsEn": [
+        "Real-time gross only",
+        "Weekdays only",
+        "24x7 half-hourly batches",
+        "9 AM to 5 PM only"
+      ],
+      "optionsHi": [
+        "Real-time gross only",
+        "Weekdays only",
+        "24x7 half-hourly batches",
+        "9 AM to 5 PM only"
+      ],
+      "correctIndex": 2,
+      "trick": "NEFT = aadhe-aadhe ghante ke batch, ab 24x7"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q044",
+      "ruleId": 0,
+      "topic": "RTGS Minimum",
+      "questionEn": "What is the minimum transaction amount for RTGS?",
+      "questionHi": "आरटीजीएस (RTGS) के लिए न्यूनतम लेनदेन राशि कितनी है?",
+      "optionsEn": [
+        "Rs 5 lakh",
+        "Rs 1 lakh",
+        "Rs 50,000",
+        "Rs 2 lakh"
+      ],
+      "optionsHi": [
+        "Rs 5 lakh",
+        "Rs 1 lakh",
+        "Rs 50,000",
+        "Rs 2 lakh"
+      ],
+      "correctIndex": 3,
+      "trick": "Bade log bada transfer = RTGS kam se kam 2 lakh"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q045",
+      "ruleId": 0,
+      "topic": "IMPS Limit",
+      "questionEn": "What is the maximum daily transaction limit for IMPS in most Indian banks?",
+      "questionHi": "अधिकांश भारतीय बैंकों में आईएमपीएस (IMPS) की अधिकतम लेनदेन सीमा क्या है?",
+      "optionsEn": [
+        "Rs 2 lakh",
+        "Rs 5 lakh",
+        "Rs 10 lakh",
+        "Rs 1 lakh"
+      ],
+      "optionsHi": [
+        "Rs 2 lakh",
+        "Rs 5 lakh",
+        "Rs 10 lakh",
+        "Rs 1 lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "2 lakh se badhkar 5 lakh hui IMPS limit"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q046",
+      "ruleId": 0,
+      "topic": "CBDC",
+      "questionEn": "What is the official name of India's Central Bank Digital Currency launched by RBI?",
+      "questionHi": "RBI द्वारा शुरू की गई भारत की सेंट्रल बैंक डिजिटल करेंसी का आधिकारिक नाम क्या है?",
+      "optionsEn": [
+        "IndiToken",
+        "e-Rupee (Digital Rupee)",
+        "BharatCoin",
+        "ModiCash"
+      ],
+      "optionsHi": [
+        "IndiToken",
+        "e-Rupee (Digital Rupee)",
+        "BharatCoin",
+        "ModiCash"
+      ],
+      "correctIndex": 1,
+      "trick": "Sarkari digital note = e-Rupee (CBDC)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q047",
+      "ruleId": 0,
+      "topic": "Prompt Corrective Action",
+      "questionEn": "RBI puts weak banks with low capital or high NPAs under which framework?",
+      "questionHi": "RBI कम पूंजी या उच्च एनपीए वाले कमजोर बैंकों को किस ढांचे के तहत रखता है?",
+      "optionsEn": [
+        "SARFAESI",
+        "Liquidity Adjustment Facility",
+        "Prompt Corrective Action (PCA)",
+        "Basel-I"
+      ],
+      "optionsHi": [
+        "SARFAESI",
+        "Liquidity Adjustment Facility",
+        "Prompt Corrective Action (PCA)",
+        "Basel-I"
+      ],
+      "correctIndex": 2,
+      "trick": "Kamzor bank ka ICU = PCA framework"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q048",
+      "ruleId": 0,
+      "topic": "NPA Days",
+      "questionEn": "A loan asset becomes a Non-Performing Asset (NPA) when interest or principal remains overdue for how many days?",
+      "questionHi": "एक ऋण संपत्ति कितने दिनों तक ब्याज या मूलधन अतिदेय रहने पर एनपीए (NPA) बन जाती है?",
+      "optionsEn": [
+        "60 days",
+        "180 days",
+        "90 days",
+        "30 days"
+      ],
+      "optionsHi": [
+        "60 days",
+        "180 days",
+        "90 days",
+        "30 days"
+      ],
+      "correctIndex": 2,
+      "trick": "3 mahine (90 din) kisht ruki = NPA ban gaya"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q049",
+      "ruleId": 0,
+      "topic": "SARFAESI Act",
+      "questionEn": "The SARFAESI Act, 2002 empowers banks to do what against defaulting borrowers?",
+      "questionHi": "सरफेसी (SARFAESI) अधिनियम, 2002 बैंकों को डिफॉल्टरों के खिलाफ क्या अधिकार देता है?",
+      "optionsEn": [
+        "Print new currency",
+        "Appoint RBI Governor",
+        "Recover NPAs without court intervention",
+        "Fix CRR rate"
+      ],
+      "optionsHi": [
+        "Print new currency",
+        "Appoint RBI Governor",
+        "Recover NPAs without court intervention",
+        "Fix CRR rate"
+      ],
+      "correctIndex": 2,
+      "trick": "SARFAESI = court gaye bina collateral bech kar vasuli"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q050",
+      "ruleId": 0,
+      "topic": "IBC 2016",
+      "questionEn": "Insolvency and Bankruptcy Code (IBC) was enacted in which year?",
+      "questionHi": "दिवाला और शोधन अक्षमता संहिता (IBC) किस वर्ष अधिनियमित की गई थी?",
+      "optionsEn": [
+        "2016",
+        "2012",
+        "2018",
+        "2014"
+      ],
+      "optionsHi": [
+        "2016",
+        "2012",
+        "2018",
+        "2014"
+      ],
+      "correctIndex": 0,
+      "trick": "2016 mein aaya IBC = band company ka time-bound hal"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q051",
+      "ruleId": 0,
+      "topic": "MCLR",
+      "questionEn": "In bank lending, MCLR stands for what?",
+      "questionHi": "बैंक ऋण में एमसीएलआर (MCLR) का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Market Capital Liquidity Ratio",
+        "Marginal Cost of Funds based Lending Rate",
+        "Monetary Cash Lending Rule",
+        "Minimum Credit Limit Rate"
+      ],
+      "optionsHi": [
+        "Market Capital Liquidity Ratio",
+        "Marginal Cost of Funds based Lending Rate",
+        "Monetary Cash Lending Rule",
+        "Minimum Credit Limit Rate"
+      ],
+      "correctIndex": 1,
+      "trick": "MCLR = bank apna loan rate cost ke hisab se set kare"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q052",
+      "ruleId": 0,
+      "topic": "Priority Sector Lending",
+      "questionEn": "Domestic commercial banks must allocate what percentage of ANBC to Priority Sector Lending (PSL)?",
+      "questionHi": "घरेलू वाणिज्यिक बैंकों को अपने एएनबीसी का कितना प्रतिशत प्राथमिकता क्षेत्र ऋण (PSL) में आवंटित करना होता है?",
+      "optionsEn": [
+        "40 percent",
+        "50 percent",
+        "20 percent",
+        "30 percent"
+      ],
+      "optionsHi": [
+        "40 percent",
+        "50 percent",
+        "20 percent",
+        "30 percent"
+      ],
+      "correctIndex": 0,
+      "trick": "Har 100 rupaye mein 40 rupaye garib/kheti/MSME ko (40% PSL)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q053",
+      "ruleId": 0,
+      "topic": "Regional Rural Banks",
+      "questionEn": "What is the shareholding pattern of Regional Rural Banks (RRBs) in India?",
+      "questionHi": "भारत में क्षेत्रीय ग्रामीण बैंकों (RRB) में हिस्सेदारी का अनुपात क्या है?",
+      "optionsEn": [
+        "50:25:25",
+        "50:35:15 (Centre:Sponsor Bank:State)",
+        "60:30:10",
+        "40:40:20"
+      ],
+      "optionsHi": [
+        "50:25:25",
+        "50:35:15 (Centre:Sponsor Bank:State)",
+        "60:30:10",
+        "40:40:20"
+      ],
+      "correctIndex": 1,
+      "trick": "Centre 50, State 15, beech mein Sponsor Bank 35"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q054",
+      "ruleId": 0,
+      "topic": "Payments Bank",
+      "questionEn": "What is the maximum balance per individual customer allowed in a Payments Bank?",
+      "questionHi": "पेमेंट्स बैंक में प्रति व्यक्तिगत ग्राहक अधिकतम कितना बैलेंस रखा जा सकता है?",
+      "optionsEn": [
+        "Rs 50,000",
+        "Rs 2 lakh",
+        "Rs 1 lakh",
+        "Rs 5 lakh"
+      ],
+      "optionsHi": [
+        "Rs 50,000",
+        "Rs 2 lakh",
+        "Rs 1 lakh",
+        "Rs 5 lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle 1 lakh tha, ab double 2 lakh limit"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q055",
+      "ruleId": 0,
+      "topic": "Payments Bank Loan",
+      "questionEn": "Can a Payments Bank in India issue credit cards or give direct loans?",
+      "questionHi": "क्या भारत में पेमेंट्स बैंक क्रेडिट कार्ड जारी कर सकते हैं या सीधे ऋण दे सकते हैं?",
+      "optionsEn": [
+        "Only credit cards",
+        "Only housing loans",
+        "No, neither loans nor credit cards",
+        "Yes, both"
+      ],
+      "optionsHi": [
+        "Only credit cards",
+        "Only housing loans",
+        "No, neither loans nor credit cards",
+        "Yes, both"
+      ],
+      "correctIndex": 2,
+      "trick": "Payments Bank = sirf jama aur payment, udhaar mana hai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q056",
+      "ruleId": 0,
+      "topic": "Small Finance Bank",
+      "questionEn": "What percentage of ANBC must Small Finance Banks lend to the priority sector?",
+      "questionHi": "लघु वित्त बैंकों (SFB) को अपने एएनबीसी का कितना प्रतिशत प्राथमिकता क्षेत्र को उधार देना होता है?",
+      "optionsEn": [
+        "40 percent",
+        "75 percent",
+        "50 percent",
+        "60 percent"
+      ],
+      "optionsHi": [
+        "40 percent",
+        "75 percent",
+        "50 percent",
+        "60 percent"
+      ],
+      "correctIndex": 1,
+      "trick": "Chhota bank bada dil = 75% PSL target"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q057",
+      "ruleId": 0,
+      "topic": "GDP Definition",
+      "questionEn": "GDP measures the total market value of what produced within a country's domestic territory in a given period?",
+      "questionHi": "जीडीपी किसी निश्चित अवधि में देश की घरेलू सीमा के भीतर उत्पादित किसके कुल बाजार मूल्य को मापता है?",
+      "optionsEn": [
+        "Used second-hand goods",
+        "Intermediate goods only",
+        "Financial stocks only",
+        "Final goods and services"
+      ],
+      "optionsHi": [
+        "Used second-hand goods",
+        "Intermediate goods only",
+        "Financial stocks only",
+        "Final goods and services"
+      ],
+      "correctIndex": 3,
+      "trick": "Sirf final maal-sewa, double counting nahi"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q058",
+      "ruleId": 0,
+      "topic": "GNP Formula",
+      "questionEn": "How is Gross National Product (GNP) derived from GDP?",
+      "questionHi": "जीडीपी से सकल राष्ट्रीय उत्पाद (GNP) कैसे निकाला जाता है?",
+      "optionsEn": [
+        "GDP - Indirect Taxes",
+        "GDP + Exports",
+        "GDP + Net Factor Income from Abroad (NFIA)",
+        "GDP - Depreciation"
+      ],
+      "optionsHi": [
+        "GDP - Indirect Taxes",
+        "GDP + Exports",
+        "GDP + Net Factor Income from Abroad (NFIA)",
+        "GDP - Depreciation"
+      ],
+      "correctIndex": 2,
+      "trick": "National = apno ki kamai (India + videsh se aaya NFIA)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q059",
+      "ruleId": 0,
+      "topic": "NNP Factor Cost",
+      "questionEn": "Which aggregate is traditionally called 'National Income' of a country?",
+      "questionHi": "किस समग्र माप को पारंपरिक रूप से किसी देश की 'राष्ट्रीय आय' कहा जाता है?",
+      "optionsEn": [
+        "Personal Income",
+        "GDP at Market Price",
+        "NNP at Factor Cost",
+        "GNP at Market Price"
+      ],
+      "optionsHi": [
+        "Personal Income",
+        "GDP at Market Price",
+        "NNP at Factor Cost",
+        "GNP at Market Price"
+      ],
+      "correctIndex": 2,
+      "trick": "Asli National Income = NNP at Factor Cost"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q060",
+      "ruleId": 0,
+      "topic": "Base Year GDP",
+      "questionEn": "What is the current base year used in India for calculating GDP (as per MoSPI series)?",
+      "questionHi": "भारत में वर्तमान में जीडीपी गणना के लिए किस आधार वर्ष का उपयोग किया जाता है?",
+      "optionsEn": [
+        "2004-05",
+        "2011-12",
+        "2017-18",
+        "2014-15"
+      ],
+      "optionsHi": [
+        "2004-05",
+        "2011-12",
+        "2017-18",
+        "2014-15"
+      ],
+      "correctIndex": 1,
+      "trick": "GDP base year = 2011-12 (Naya revision proposed hai)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q061",
+      "ruleId": 0,
+      "topic": "Nominal vs Real GDP",
+      "questionEn": "Real GDP is adjusted for what factor?",
+      "questionHi": "वास्तविक जीडीपी (Real GDP) को किस कारक के लिए समायोजित किया जाता है?",
+      "optionsEn": [
+        "Population growth",
+        "Fiscal deficit",
+        "Exchange rate only",
+        "Inflation"
+      ],
+      "optionsHi": [
+        "Population growth",
+        "Fiscal deficit",
+        "Exchange rate only",
+        "Inflation"
+      ],
+      "correctIndex": 3,
+      "trick": "Real = mehangai (inflation) hata kar asli growth"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q062",
+      "ruleId": 0,
+      "topic": "Balance of Payments",
+      "questionEn": "Which account of Balance of Payments records exports and imports of goods and services?",
+      "questionHi": "भुगतान संतुलन (BoP) का कौन सा खाता वस्तुओं और सेवाओं के निर्यात-आयात को दर्ज करता है?",
+      "optionsEn": [
+        "Current Account",
+        "Budget Account",
+        "Forex Reserves Account",
+        "Capital Account"
+      ],
+      "optionsHi": [
+        "Current Account",
+        "Budget Account",
+        "Forex Reserves Account",
+        "Capital Account"
+      ],
+      "correctIndex": 0,
+      "trick": "Roz ka len-den (goods/services) = Current Account"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q063",
+      "ruleId": 0,
+      "topic": "FDI vs FPI",
+      "questionEn": "Which foreign investment involves long-term control or significant ownership stake in a company?",
+      "questionHi": "किस विदेशी निवेश में कंपनी पर दीर्घकालिक नियंत्रण या महत्वपूर्ण स्वामित्व हिस्सेदारी शामिल होती है?",
+      "optionsEn": [
+        "Treasury Bills",
+        "Foreign Direct Investment (FDI)",
+        "External Commercial Borrowing",
+        "Foreign Portfolio Investment (FPI)"
+      ],
+      "optionsHi": [
+        "Treasury Bills",
+        "Foreign Direct Investment (FDI)",
+        "External Commercial Borrowing",
+        "Foreign Portfolio Investment (FPI)"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct = factory lagao lamba ruko (FDI); Portfolio = hot money (FPI)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q064",
+      "ruleId": 0,
+      "topic": "CRR vs SLR Tool",
+      "questionEn": "Repo Rate, CRR, SLR, and OMO are examples of which type of RBI monetary policy tools?",
+      "questionHi": "रेपो रेट, सीआरआर, एसएलआर और ओएमओ किस प्रकार के RBI मौद्रिक नीति उपकरण हैं?",
+      "optionsEn": [
+        "Fiscal tools",
+        "Quantitative (General) tools",
+        "Qualitative (Selective) tools",
+        "Trade tools"
+      ],
+      "optionsHi": [
+        "Fiscal tools",
+        "Quantitative (General) tools",
+        "Qualitative (Selective) tools",
+        "Trade tools"
+      ],
+      "correctIndex": 1,
+      "trick": "Seedha paisa ki matra (quantity) control kare = Quantitative"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q065",
+      "ruleId": 0,
+      "topic": "Moral Suasion",
+      "questionEn": "Moral suasion by RBI is classified as which type of monetary policy instrument?",
+      "questionHi": "RBI द्वारा नैतिक दबाव (Moral Suasion) को किस प्रकार के मौद्रिक नीति उपकरण में रखा जाता है?",
+      "optionsEn": [
+        "Qualitative tool",
+        "Exchange rate tool",
+        "Quantitative tool",
+        "Fiscal tool"
+      ],
+      "optionsHi": [
+        "Qualitative tool",
+        "Exchange rate tool",
+        "Quantitative tool",
+        "Fiscal tool"
+      ],
+      "correctIndex": 0,
+      "trick": "Samjha kar manwana = Qualitative tool"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q066",
+      "ruleId": 0,
+      "topic": "Stagflation",
+      "questionEn": "Stagflation is an economic condition characterized by what?",
+      "questionHi": "स्टैगफ्लेशन (Stagflation) किस आर्थिक स्थिति की विशेषता है?",
+      "optionsEn": [
+        "High inflation with slow growth and high unemployment",
+        "Falling prices with high GDP",
+        "Deflation with booming jobs",
+        "High growth with zero inflation"
+      ],
+      "optionsHi": [
+        "High inflation with slow growth and high unemployment",
+        "Falling prices with high GDP",
+        "Deflation with booming jobs",
+        "High growth with zero inflation"
+      ],
+      "correctIndex": 0,
+      "trick": "Stagnation + Inflation = Stagflation (mehangai bhi, berozgari bhi)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q067",
+      "ruleId": 0,
+      "topic": "Phillips Curve",
+      "questionEn": "The Phillips Curve shows an inverse relationship between which two variables?",
+      "questionHi": "फिलिप्स वक्र (Phillips Curve) किन दो चरों के बीच विपरीत संबंध दर्शाता है?",
+      "optionsEn": [
+        "Inflation and unemployment",
+        "Savings and investment",
+        "Inflation and GDP",
+        "Tax rate and revenue"
+      ],
+      "optionsHi": [
+        "Inflation and unemployment",
+        "Savings and investment",
+        "Inflation and GDP",
+        "Tax rate and revenue"
+      ],
+      "correctIndex": 0,
+      "trick": "Phillips = mehangai badhe to berozgari ghate"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q068",
+      "ruleId": 0,
+      "topic": "Laffer Curve",
+      "questionEn": "The Laffer Curve illustrates the relationship between which two economic variables?",
+      "questionHi": "लाफर वक्र (Laffer Curve) किन दो आर्थिक चरों के बीच संबंध दर्शाता है?",
+      "optionsEn": [
+        "Exports and imports",
+        "Inflation and interest rates",
+        "Income and consumption",
+        "Tax rates and tax revenue"
+      ],
+      "optionsHi": [
+        "Exports and imports",
+        "Inflation and interest rates",
+        "Income and consumption",
+        "Tax rates and tax revenue"
+      ],
+      "correctIndex": 3,
+      "trick": "Laffer = zyada tax rate se tax kam ho jata hai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q069",
+      "ruleId": 0,
+      "topic": "Lorenz Curve",
+      "questionEn": "The Lorenz Curve is used to measure what?",
+      "questionHi": "लॉरेंज वक्र (Lorenz Curve) का उपयोग किसे मापने के लिए किया जाता है?",
+      "optionsEn": [
+        "Fiscal deficit",
+        "Income and wealth inequality",
+        "Inflation rate",
+        "Unemployment rate"
+      ],
+      "optionsHi": [
+        "Fiscal deficit",
+        "Income and wealth inequality",
+        "Inflation rate",
+        "Unemployment rate"
+      ],
+      "correctIndex": 1,
+      "trick": "Lorenz curve aur Gini coefficient = ameer-garib ki khai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q070",
+      "ruleId": 0,
+      "topic": "Gini Coefficient",
+      "questionEn": "A Gini Coefficient of 0 indicates what economic condition?",
+      "questionHi": "0 का गिनी गुणांक (Gini Coefficient) किस आर्थिक स्थिति को दर्शाता है?",
+      "optionsEn": [
+        "Zero GDP growth",
+        "Perfect equality",
+        "Perfect inequality",
+        "Hyperinflation"
+      ],
+      "optionsHi": [
+        "Zero GDP growth",
+        "Perfect equality",
+        "Perfect inequality",
+        "Hyperinflation"
+      ],
+      "correctIndex": 1,
+      "trick": "Zero difference = sab barabar = Perfect Equality"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q071",
+      "ruleId": 0,
+      "topic": "Base Rate",
+      "questionEn": "What is the minimum interest rate below which banks cannot lend (with exceptions) before MCLR?",
+      "questionHi": "एमसीएलआर से पहले वह न्यूनतम ब्याज दर क्या थी जिसके नीचे बैंक उधार नहीं दे सकते थे?",
+      "optionsEn": [
+        "Bank Rate",
+        "Savings Rate",
+        "Call Money Rate",
+        "Base Rate"
+      ],
+      "optionsHi": [
+        "Bank Rate",
+        "Savings Rate",
+        "Call Money Rate",
+        "Base Rate"
+      ],
+      "correctIndex": 3,
+      "trick": "Base = floor rate, usse neeche loan mana"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q072",
+      "ruleId": 0,
+      "topic": "Call Money",
+      "questionEn": "Overnight inter-bank borrowing for 1 day is known as what?",
+      "questionHi": "1 दिन के लिए बैंकों के बीच ओवरनाइट उधार को क्या कहते हैं?",
+      "optionsEn": [
+        "Term Money",
+        "Notice Money",
+        "Call Money",
+        "Treasury Bill"
+      ],
+      "optionsHi": [
+        "Term Money",
+        "Notice Money",
+        "Call Money",
+        "Treasury Bill"
+      ],
+      "correctIndex": 2,
+      "trick": "Ek din = bas ek Call par paisa"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q073",
+      "ruleId": 0,
+      "topic": "Notice Money",
+      "questionEn": "Inter-bank borrowing for a period of 2 to 14 days is called what?",
+      "questionHi": "2 से 14 दिनों की अवधि के लिए अंतर-बैंक उधार को क्या कहा जाता है?",
+      "optionsEn": [
+        "Commercial Paper",
+        "Call Money",
+        "Notice Money",
+        "Term Money"
+      ],
+      "optionsHi": [
+        "Commercial Paper",
+        "Call Money",
+        "Notice Money",
+        "Term Money"
+      ],
+      "correctIndex": 2,
+      "trick": "1 din Call, 2-14 din Notice, 15+ din Term"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q074",
+      "ruleId": 0,
+      "topic": "Treasury Bills",
+      "questionEn": "Government of India issues Treasury Bills (T-Bills) with which three standard tenors?",
+      "questionHi": "भारत सरकार किन तीन मानक अवधियों के साथ ट्रेजरी बिल (T-Bills) जारी करती है?",
+      "optionsEn": [
+        "60, 120, and 180 days",
+        "1, 2, and 5 years",
+        "91, 182, and 364 days",
+        "30, 60, and 90 days"
+      ],
+      "optionsHi": [
+        "60, 120, and 180 days",
+        "1, 2, and 5 years",
+        "91, 182, and 364 days",
+        "30, 60, and 90 days"
+      ],
+      "correctIndex": 2,
+      "trick": "3 mahine (91), 6 mahine (182), 1 saal (364)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q075",
+      "ruleId": 0,
+      "topic": "Sovereign Gold Bond",
+      "questionEn": "What is the maturity period of Sovereign Gold Bonds (SGBs)?",
+      "questionHi": "सॉवरेन गोल्ड बॉन्ड (SGB) की परिपक्वता अवधि कितनी होती है?",
+      "optionsEn": [
+        "10 years",
+        "3 years",
+        "8 years",
+        "5 years"
+      ],
+      "optionsHi": [
+        "10 years",
+        "3 years",
+        "8 years",
+        "5 years"
+      ],
+      "correctIndex": 2,
+      "trick": "8 saal ka SGB, 5 saal baad exit option"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q076",
+      "ruleId": 0,
+      "topic": "Commercial Paper",
+      "questionEn": "Commercial Paper (CP) is an unsecured money market instrument issued by whom?",
+      "questionHi": "कमर्शियल पेपर (CP) किसके द्वारा जारी किया जाने वाला असुरक्षित मुद्रा बाजार उपकरण है?",
+      "optionsEn": [
+        "Gram Panchayats",
+        "State Governments",
+        "Highly rated corporates",
+        "Only RBI"
+      ],
+      "optionsHi": [
+        "Gram Panchayats",
+        "State Governments",
+        "Highly rated corporates",
+        "Only RBI"
+      ],
+      "correctIndex": 2,
+      "trick": "Corporate ki parchi = Commercial Paper"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q077",
+      "ruleId": 0,
+      "topic": "Certificates of Deposit",
+      "questionEn": "Certificates of Deposit (CDs) are issued by whom?",
+      "questionHi": "जमा प्रमाण पत्र (CDs) किसके द्वारा जारी किए जाते हैं?",
+      "optionsEn": [
+        "NGOs",
+        "Startups",
+        "Retail shops",
+        "Banks and financial institutions"
+      ],
+      "optionsHi": [
+        "NGOs",
+        "Startups",
+        "Retail shops",
+        "Banks and financial institutions"
+      ],
+      "correctIndex": 3,
+      "trick": "Bank ka jama slip = Certificate of Deposit"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q078",
+      "ruleId": 0,
+      "topic": "G-Sec Meaning",
+      "questionEn": "In Indian banking, G-Sec stands for what?",
+      "questionHi": "भारतीय बैंकिंग में जी-सेक (G-Sec) का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Government Security",
+        "Gross Savings",
+        "Global Sector",
+        "Gold Sector"
+      ],
+      "optionsHi": [
+        "Government Security",
+        "Gross Savings",
+        "Global Sector",
+        "Gold Sector"
+      ],
+      "correctIndex": 0,
+      "trick": "Sarkar ka pakka kagaz = Government Security"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q079",
+      "ruleId": 0,
+      "topic": "Capital Market Regulator",
+      "questionEn": "Which body regulates the primary and secondary capital markets in India?",
+      "questionHi": "भारत में प्राथमिक और द्वितीयक पूंजी बाजारों को कौन सी संस्था नियंत्रित करती है?",
+      "optionsEn": [
+        "NABARD",
+        "IRDAI",
+        "RBI",
+        "SEBI"
+      ],
+      "optionsHi": [
+        "NABARD",
+        "IRDAI",
+        "RBI",
+        "SEBI"
+      ],
+      "correctIndex": 3,
+      "trick": "Share market ka police = SEBI"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q080",
+      "ruleId": 0,
+      "topic": "Nifty 50",
+      "questionEn": "Nifty 50 is the benchmark index of which stock exchange?",
+      "questionHi": "निफ्टी 50 किस स्टॉक एक्सचेंज का बेंचमार्क सूचकांक है?",
+      "optionsEn": [
+        "National Stock Exchange (NSE)",
+        "MCX",
+        "Calcutta Stock Exchange",
+        "Bombay Stock Exchange (BSE)"
+      ],
+      "optionsHi": [
+        "National Stock Exchange (NSE)",
+        "MCX",
+        "Calcutta Stock Exchange",
+        "Bombay Stock Exchange (BSE)"
+      ],
+      "correctIndex": 0,
+      "trick": "N se Nifty, N se NSE (50 badi companies)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q081",
+      "ruleId": 0,
+      "topic": "Sensex",
+      "questionEn": "Sensex (S&P BSE Sensex) tracks how many major companies?",
+      "questionHi": "सेंसेक्स (BSE Sensex) कितनी प्रमुख कंपनियों को ट्रैक करता है?",
+      "optionsEn": [
+        "30 companies",
+        "50 companies",
+        "100 companies",
+        "20 companies"
+      ],
+      "optionsHi": [
+        "30 companies",
+        "50 companies",
+        "100 companies",
+        "20 companies"
+      ],
+      "correctIndex": 0,
+      "trick": "Sensex = 30, Nifty = 50"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q082",
+      "ruleId": 0,
+      "topic": "BSE HQ",
+      "questionEn": "Which is the oldest stock exchange in Asia?",
+      "questionHi": "एशिया का सबसे पुराना स्टॉक एक्सचेंज कौन सा है?",
+      "optionsEn": [
+        "Bombay Stock Exchange (BSE)",
+        "Shanghai Stock Exchange",
+        "Tokyo Stock Exchange",
+        "NSE"
+      ],
+      "optionsHi": [
+        "Bombay Stock Exchange (BSE)",
+        "Shanghai Stock Exchange",
+        "Tokyo Stock Exchange",
+        "NSE"
+      ],
+      "correctIndex": 0,
+      "trick": "1875 mein bana Dalal Street ka raja = BSE"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q083",
+      "ruleId": 0,
+      "topic": "FEMA 1999",
+      "questionEn": "Foreign Exchange Management Act (FEMA) 1999 replaced which stricter earlier law?",
+      "questionHi": "विदेशी मुद्रा प्रबंधन अधिनियम (FEMA) 1999 ने किस पुराने सख्त कानून का स्थान लिया?",
+      "optionsEn": [
+        "MRTP Act 1969",
+        "Banking Regulation Act 1949",
+        "FERA 1973",
+        "PMLA 2002"
+      ],
+      "optionsHi": [
+        "MRTP Act 1969",
+        "Banking Regulation Act 1949",
+        "FERA 1973",
+        "PMLA 2002"
+      ],
+      "correctIndex": 2,
+      "trick": "Regulation (FERA) hata, Management (FEMA) aaya"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q084",
+      "ruleId": 0,
+      "topic": "PMLA 2002",
+      "questionEn": "The Prevention of Money Laundering Act (PMLA) 2002 aims to curb what?",
+      "questionHi": "धन शोधन निवारण अधिनियम (PMLA) 2002 का उद्देश्य किसे रोकना है?",
+      "optionsEn": [
+        "Traffic violations",
+        "Cyberbullying",
+        "Copyright infringement",
+        "Money laundering and black money conversion"
+      ],
+      "optionsHi": [
+        "Traffic violations",
+        "Cyberbullying",
+        "Copyright infringement",
+        "Money laundering and black money conversion"
+      ],
+      "correctIndex": 3,
+      "trick": "Kale dhan ko safed karna = Money Laundering"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q085",
+      "ruleId": 0,
+      "topic": "Bank Nationalisation 1969",
+      "questionEn": "How many major commercial banks were nationalised in India in July 1969?",
+      "questionHi": "जुलाई 1969 में भारत में कितने प्रमुख वाणिज्यिक बैंकों का राष्ट्रीयकरण किया गया था?",
+      "optionsEn": [
+        "6 banks",
+        "10 banks",
+        "20 banks",
+        "14 banks"
+      ],
+      "optionsHi": [
+        "6 banks",
+        "10 banks",
+        "20 banks",
+        "14 banks"
+      ],
+      "correctIndex": 3,
+      "trick": "1969 mein 14 bank, phir 1980 mein 6 aur bank"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q086",
+      "ruleId": 0,
+      "topic": "SBI Foundation",
+      "questionEn": "State Bank of India (SBI) was formed in 1955 by nationalising which bank?",
+      "questionHi": "1955 में किस बैंक के राष्ट्रीयकरण से भारतीय स्टेट बैंक (SBI) बना?",
+      "optionsEn": [
+        "Bank of India",
+        "Punjab National Bank",
+        "Reserve Bank of India",
+        "Imperial Bank of India"
+      ],
+      "optionsHi": [
+        "Bank of India",
+        "Punjab National Bank",
+        "Reserve Bank of India",
+        "Imperial Bank of India"
+      ],
+      "correctIndex": 3,
+      "trick": "Imperial Bank bana SBI (1 July 1955)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q087",
+      "ruleId": 0,
+      "topic": "MICR Code",
+      "questionEn": "How many digits are there in an MICR code printed on bank cheques?",
+      "questionHi": "बैंक चेक पर मुद्रित एमआईसीआर (MICR) कोड में कितने अंक होते हैं?",
+      "optionsEn": [
+        "12 digits",
+        "16 digits",
+        "9 digits",
+        "11 digits"
+      ],
+      "optionsHi": [
+        "12 digits",
+        "16 digits",
+        "9 digits",
+        "11 digits"
+      ],
+      "correctIndex": 2,
+      "trick": "MICR = 9 digit (City-Bank-Branch 3-3-3)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q088",
+      "ruleId": 0,
+      "topic": "IFSC Code",
+      "questionEn": "How many alphanumeric characters are there in an IFSC code?",
+      "questionHi": "आईएफएससी (IFSC) कोड में कितने अल्फ़ान्यूमेरिक अक्षर होते हैं?",
+      "optionsEn": [
+        "9 characters",
+        "10 characters",
+        "12 characters",
+        "11 characters"
+      ],
+      "optionsHi": [
+        "9 characters",
+        "10 characters",
+        "12 characters",
+        "11 characters"
+      ],
+      "correctIndex": 3,
+      "trick": "IFSC = 11 character, 5th hamesha ZERO (0)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q089",
+      "ruleId": 0,
+      "topic": "SWIFT Code",
+      "questionEn": "SWIFT code is used primarily for what purpose in banking?",
+      "questionHi": "बैंकिंग में स्विफ्ट (SWIFT) कोड का उपयोग मुख्य रूप से किस उद्देश्य के लिए किया जाता है?",
+      "optionsEn": [
+        "Credit score checking",
+        "International wire transfers",
+        "Cheque clearing",
+        "Domestic ATM withdrawals"
+      ],
+      "optionsHi": [
+        "Credit score checking",
+        "International wire transfers",
+        "Cheque clearing",
+        "Domestic ATM withdrawals"
+      ],
+      "correctIndex": 1,
+      "trick": "Videsh paisa bhejna = SWIFT code"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q090",
+      "ruleId": 0,
+      "topic": "Banker's Bank",
+      "questionEn": "Which institution is known as the 'Banker to the Government' and 'Lender of Last Resort' in India?",
+      "questionHi": "भारत में किस संस्था को 'सरकार का बैंकर' और 'अंतिम ऋणदाता' कहा जाता है?",
+      "optionsEn": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "SBI"
+      ],
+      "optionsHi": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "SBI"
+      ],
+      "correctIndex": 0,
+      "trick": "Jab koi bank na bache to RBI bachaata hai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q091",
+      "ruleId": 0,
+      "topic": "Disinvestment",
+      "questionEn": "What is meant by 'Disinvestment' in the Indian budget?",
+      "questionHi": "भारतीय बजट में 'विनिवेश' (Disinvestment) से क्या तात्पर्य है?",
+      "optionsEn": [
+        "Selling government equity stake in PSUs",
+        "Printing new notes",
+        "Raising income tax",
+        "Buying foreign bonds"
+      ],
+      "optionsHi": [
+        "Selling government equity stake in PSUs",
+        "Printing new notes",
+        "Raising income tax",
+        "Buying foreign bonds"
+      ],
+      "correctIndex": 0,
+      "trick": "PSU ke shares bech kar paisa jutana = Disinvestment"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q092",
+      "ruleId": 0,
+      "topic": "Deficit Financing",
+      "questionEn": "When the government finances its deficit by printing new currency or borrowing from RBI, it is called what?",
+      "questionHi": "जब सरकार नए नोट छापकर या RBI से उधार लेकर घाटा पूरा करती है, तो इसे क्या कहते हैं?",
+      "optionsEn": [
+        "Capital formation",
+        "Disinflation",
+        "Demonetisation",
+        "Deficit financing"
+      ],
+      "optionsHi": [
+        "Capital formation",
+        "Disinflation",
+        "Demonetisation",
+        "Deficit financing"
+      ],
+      "correctIndex": 3,
+      "trick": "Ghata poora karne ka naya paisa = Deficit Financing"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q093",
+      "ruleId": 0,
+      "topic": "Core Sector Weight",
+      "questionEn": "How many core industries are included in India's Index of Eight Core Industries?",
+      "questionHi": "भारत के आठ प्रमुख उद्योगों के सूचकांक में कितने कोर उद्योग शामिल हैं?",
+      "optionsEn": [
+        "12 industries",
+        "10 industries",
+        "8 industries",
+        "6 industries"
+      ],
+      "optionsHi": [
+        "12 industries",
+        "10 industries",
+        "8 industries",
+        "6 industries"
+      ],
+      "correctIndex": 2,
+      "trick": "Naam mein hi Eight hai: Coal, Crude, Gas, Refinery, Fertilizer, Steel, Cement, Electricity"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q094",
+      "ruleId": 0,
+      "topic": "Highest Core Weight",
+      "questionEn": "Which core industry holds the highest weight in India's Index of Eight Core Industries?",
+      "questionHi": "भारत के आठ प्रमुख उद्योगों के सूचकांक में किस उद्योग का भार सबसे अधिक है?",
+      "optionsEn": [
+        "Steel",
+        "Refinery products",
+        "Coal",
+        "Cement"
+      ],
+      "optionsHi": [
+        "Steel",
+        "Refinery products",
+        "Coal",
+        "Cement"
+      ],
+      "correctIndex": 1,
+      "trick": "Petrol-diesel refine karne wale = sabse zyada weight (approx 28%)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q095",
+      "ruleId": 0,
+      "topic": "IIP Publisher",
+      "questionEn": "Which organization releases the Index of Industrial Production (IIP) in India?",
+      "questionHi": "भारत में औद्योगिक उत्पादन सूचकांक (IIP) कौन सा संगठन जारी करता है?",
+      "optionsEn": [
+        "RBI",
+        "DIPAM",
+        "NSO (MoSPI)",
+        "SEBI"
+      ],
+      "optionsHi": [
+        "RBI",
+        "DIPAM",
+        "NSO (MoSPI)",
+        "SEBI"
+      ],
+      "correctIndex": 2,
+      "trick": "Factory data = National Statistical Office (NSO)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q096",
+      "ruleId": 0,
+      "topic": "Economic Survey",
+      "questionEn": "Who traditionally presents the Economic Survey in Parliament one day before the Union Budget?",
+      "questionHi": "पारंपरिक रूप से केंद्रीय बजट से एक दिन पहले संसद में आर्थिक सर्वेक्षण कौन पेश करता है?",
+      "optionsEn": [
+        "Finance Minister (prepared by CEA)",
+        "CAG",
+        "Prime Minister",
+        "RBI Governor"
+      ],
+      "optionsHi": [
+        "Finance Minister (prepared by CEA)",
+        "CAG",
+        "Prime Minister",
+        "RBI Governor"
+      ],
+      "correctIndex": 0,
+      "trick": "Survey CEA banata hai, Parliament mein Finance Minister rakhta hai"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q097",
+      "ruleId": 0,
+      "topic": "Union Budget Date",
+      "questionEn": "Since 2017, the Union Budget of India is presented on which date?",
+      "questionHi": "2017 से भारत का केंद्रीय बजट किस तिथि को पेश किया जाता है?",
+      "optionsEn": [
+        "1 March",
+        "28 February",
+        "1 February",
+        "1 April"
+      ],
+      "optionsHi": [
+        "1 March",
+        "28 February",
+        "1 February",
+        "1 April"
+      ],
+      "correctIndex": 2,
+      "trick": "1 Feb ko budget taaki 1 April se naya financial year smooth chale"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q098",
+      "ruleId": 0,
+      "topic": "Vote on Account",
+      "questionEn": "A Vote on Account allows the government to withdraw funds from which fund for interim expenditure?",
+      "questionHi": "लेखानुदान (Vote on Account) सरकार को अंतरिम खर्च के लिए किस निधि से धन निकालने की अनुमति देता है?",
+      "optionsEn": [
+        "Public Account",
+        "Contingency Fund",
+        "PM CARES Fund",
+        "Consolidated Fund of India"
+      ],
+      "optionsHi": [
+        "Public Account",
+        "Contingency Fund",
+        "PM CARES Fund",
+        "Consolidated Fund of India"
+      ],
+      "correctIndex": 3,
+      "trick": "Sarkari khazana = Consolidated Fund (Article 266)"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q099",
+      "ruleId": 0,
+      "topic": "Contingency Fund",
+      "questionEn": "The Contingency Fund of India (Article 267) is held at the disposal of whom?",
+      "questionHi": "भारत की आकस्मिकता निधि (अनुच्छेद 267) किसके अधिकार में रहती है?",
+      "optionsEn": [
+        "Prime Minister",
+        "CAG",
+        "Finance Minister",
+        "President of India"
+      ],
+      "optionsHi": [
+        "Prime Minister",
+        "CAG",
+        "Finance Minister",
+        "President of India"
+      ],
+      "correctIndex": 3,
+      "trick": "Achanak aafat ke liye fund = Rashtrapati ke paas"
+    },
+    {
+      "id": "ca_2026_banking_eco_100_q100",
+      "ruleId": 0,
+      "topic": "Monetary Policy Objective",
+      "questionEn": "In India, maintaining price stability while keeping in mind the objective of growth is the mandate of whom?",
+      "questionHi": "भारत में विकास के उद्देश्य को ध्यान में रखते हुए मूल्य स्थिरता बनाए रखना किसका अधिदेश है?",
+      "optionsEn": [
+        "NITI Aayog",
+        "SEBI",
+        "Finance Commission",
+        "Reserve Bank of India (RBI)"
+      ],
+      "optionsHi": [
+        "NITI Aayog",
+        "SEBI",
+        "Finance Commission",
+        "Reserve Bank of India (RBI)"
+      ],
+      "correctIndex": 3,
+      "trick": "Mehangai control + growth = RBI ka asli kaam"
+    }
+  ]
+}

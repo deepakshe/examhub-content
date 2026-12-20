@@ -1,0 +1,2115 @@
+{
+  "id": "quant_number_alg_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Number System, HCF-LCM & Algebra (100 PRE PYQs)",
+  "subtitle": "Divisibility, unit digit, identities & simplification",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "quant_number_alg_100_q001",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 7^105?",
+      "questionHi": "7^105 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "4",
+        "7",
+        "1",
+        "9"
+      ],
+      "optionsHi": [
+        "4",
+        "7",
+        "1",
+        "9"
+      ],
+      "correctIndex": 1,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q002",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 3^65?",
+      "questionHi": "3^65 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "3",
+        "7",
+        "5",
+        "0"
+      ],
+      "optionsHi": [
+        "3",
+        "7",
+        "5",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q003",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 2^43?",
+      "questionHi": "2^43 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "0",
+        "2",
+        "5",
+        "8"
+      ],
+      "optionsHi": [
+        "0",
+        "2",
+        "5",
+        "8"
+      ],
+      "correctIndex": 3,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q004",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 8^57?",
+      "questionHi": "8^57 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "0",
+        "8",
+        "2",
+        "5"
+      ],
+      "optionsHi": [
+        "0",
+        "8",
+        "2",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q005",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 9^99?",
+      "questionHi": "9^99 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "9",
+        "3",
+        "1",
+        "6"
+      ],
+      "optionsHi": [
+        "9",
+        "3",
+        "1",
+        "6"
+      ],
+      "correctIndex": 0,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q006",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 4^102?",
+      "questionHi": "4^102 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "0",
+        "3",
+        "8",
+        "6"
+      ],
+      "optionsHi": [
+        "0",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctIndex": 3,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q007",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 7^95?",
+      "questionHi": "7^95 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "5",
+        "0",
+        "7",
+        "3"
+      ],
+      "optionsHi": [
+        "5",
+        "0",
+        "7",
+        "3"
+      ],
+      "correctIndex": 3,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q008",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 3^58?",
+      "questionHi": "3^58 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "3",
+        "6",
+        "1",
+        "9"
+      ],
+      "optionsHi": [
+        "3",
+        "6",
+        "1",
+        "9"
+      ],
+      "correctIndex": 3,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q009",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 6^123?",
+      "questionHi": "6^123 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "3",
+        "6",
+        "0",
+        "8"
+      ],
+      "optionsHi": [
+        "3",
+        "6",
+        "0",
+        "8"
+      ],
+      "correctIndex": 1,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q010",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the unit digit of 5^241?",
+      "questionHi": "5^241 का इकाई अंक क्या होगा?",
+      "optionsEn": [
+        "2",
+        "9",
+        "5",
+        "7"
+      ],
+      "optionsHi": [
+        "2",
+        "9",
+        "5",
+        "7"
+      ],
+      "correctIndex": 2,
+      "trick": "Power ko 4 se divide karo; rem 0 ho toh 4 lo"
+    },
+    {
+      "id": "quant_number_alg_100_q011",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 20 natural numbers.",
+      "questionHi": "प्रथम 20 प्राकृतिक संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "220",
+        "230",
+        "210",
+        "200"
+      ],
+      "optionsHi": [
+        "220",
+        "230",
+        "210",
+        "200"
+      ],
+      "correctIndex": 2,
+      "trick": "n(n+1)/2"
+    },
+    {
+      "id": "quant_number_alg_100_q012",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 50 natural numbers.",
+      "questionHi": "प्रथम 50 प्राकृतिक संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "1285",
+        "1265",
+        "1295",
+        "1275"
+      ],
+      "optionsHi": [
+        "1285",
+        "1265",
+        "1295",
+        "1275"
+      ],
+      "correctIndex": 3,
+      "trick": "n(n+1)/2"
+    },
+    {
+      "id": "quant_number_alg_100_q013",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 100 natural numbers.",
+      "questionHi": "प्रथम 100 प्राकृतिक संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "5040",
+        "5050",
+        "5070",
+        "5060"
+      ],
+      "optionsHi": [
+        "5040",
+        "5050",
+        "5070",
+        "5060"
+      ],
+      "correctIndex": 1,
+      "trick": "n(n+1)/2"
+    },
+    {
+      "id": "quant_number_alg_100_q014",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 10 even numbers.",
+      "questionHi": "प्रथम 10 सम संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "130",
+        "100",
+        "120",
+        "110"
+      ],
+      "optionsHi": [
+        "130",
+        "100",
+        "120",
+        "110"
+      ],
+      "correctIndex": 3,
+      "trick": "n(n+1)"
+    },
+    {
+      "id": "quant_number_alg_100_q015",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 20 even numbers.",
+      "questionHi": "प्रथम 20 सम संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "440",
+        "420",
+        "410",
+        "430"
+      ],
+      "optionsHi": [
+        "440",
+        "420",
+        "410",
+        "430"
+      ],
+      "correctIndex": 1,
+      "trick": "n(n+1)"
+    },
+    {
+      "id": "quant_number_alg_100_q016",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 10 odd numbers.",
+      "questionHi": "प्रथम 10 विषम संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "110",
+        "90",
+        "100",
+        "120"
+      ],
+      "optionsHi": [
+        "110",
+        "90",
+        "100",
+        "120"
+      ],
+      "correctIndex": 2,
+      "trick": "n^2"
+    },
+    {
+      "id": "quant_number_alg_100_q017",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 15 odd numbers.",
+      "questionHi": "प्रथम 15 विषम संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "225",
+        "235",
+        "215",
+        "245"
+      ],
+      "optionsHi": [
+        "225",
+        "235",
+        "215",
+        "245"
+      ],
+      "correctIndex": 0,
+      "trick": "n^2"
+    },
+    {
+      "id": "quant_number_alg_100_q018",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "Find the sum of the first 25 odd numbers.",
+      "questionHi": "प्रथम 25 विषम संख्याओं का योग ज्ञात करें।",
+      "optionsEn": [
+        "625",
+        "645",
+        "635",
+        "615"
+      ],
+      "optionsHi": [
+        "625",
+        "645",
+        "635",
+        "615"
+      ],
+      "correctIndex": 0,
+      "trick": "n^2"
+    },
+    {
+      "id": "quant_number_alg_100_q019",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many trailing zeroes are there in 25!?",
+      "questionHi": "25! के अंत में कितने शून्य होंगे?",
+      "optionsEn": [
+        "5",
+        "8",
+        "6",
+        "7"
+      ],
+      "optionsHi": [
+        "5",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctIndex": 2,
+      "trick": "n/5 + n/25 + n/125 ... (integer part)"
+    },
+    {
+      "id": "quant_number_alg_100_q020",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many trailing zeroes are there in 50!?",
+      "questionHi": "50! के अंत में कितने शून्य होंगे?",
+      "optionsEn": [
+        "11",
+        "14",
+        "13",
+        "12"
+      ],
+      "optionsHi": [
+        "11",
+        "14",
+        "13",
+        "12"
+      ],
+      "correctIndex": 3,
+      "trick": "n/5 + n/25 + n/125 ... (integer part)"
+    },
+    {
+      "id": "quant_number_alg_100_q021",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many trailing zeroes are there in 75!?",
+      "questionHi": "75! के अंत में कितने शून्य होंगे?",
+      "optionsEn": [
+        "20",
+        "18",
+        "19",
+        "17"
+      ],
+      "optionsHi": [
+        "20",
+        "18",
+        "19",
+        "17"
+      ],
+      "correctIndex": 1,
+      "trick": "n/5 + n/25 + n/125 ... (integer part)"
+    },
+    {
+      "id": "quant_number_alg_100_q022",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many trailing zeroes are there in 100!?",
+      "questionHi": "100! के अंत में कितने शून्य होंगे?",
+      "optionsEn": [
+        "25",
+        "26",
+        "24",
+        "23"
+      ],
+      "optionsHi": [
+        "25",
+        "26",
+        "24",
+        "23"
+      ],
+      "correctIndex": 2,
+      "trick": "n/5 + n/25 + n/125 ... (integer part)"
+    },
+    {
+      "id": "quant_number_alg_100_q023",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many trailing zeroes are there in 125!?",
+      "questionHi": "125! के अंत में कितने शून्य होंगे?",
+      "optionsEn": [
+        "32",
+        "31",
+        "30",
+        "33"
+      ],
+      "optionsHi": [
+        "32",
+        "31",
+        "30",
+        "33"
+      ],
+      "correctIndex": 1,
+      "trick": "n/5 + n/25 + n/125 ... (integer part)"
+    },
+    {
+      "id": "quant_number_alg_100_q024",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "How many trailing zeroes are there in 200!?",
+      "questionHi": "200! के अंत में कितने शून्य होंगे?",
+      "optionsEn": [
+        "50",
+        "48",
+        "49",
+        "51"
+      ],
+      "optionsHi": [
+        "50",
+        "48",
+        "49",
+        "51"
+      ],
+      "correctIndex": 2,
+      "trick": "n/5 + n/25 + n/125 ... (integer part)"
+    },
+    {
+      "id": "quant_number_alg_100_q025",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the remainder when 17^200 is divided by 16?",
+      "questionHi": "17^200 को 16 से भाग देने पर शेषफल क्या होगा?",
+      "optionsEn": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "optionsHi": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "correctIndex": 2,
+      "trick": "(16+1)^200 mod 16 = 1"
+    },
+    {
+      "id": "quant_number_alg_100_q026",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the remainder when 19^100 is divided by 18?",
+      "questionHi": "19^100 को 18 से भाग देने पर शेषफल क्या होगा?",
+      "optionsEn": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "optionsHi": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 0,
+      "trick": "(18+1)^100 mod 18 = 1"
+    },
+    {
+      "id": "quant_number_alg_100_q027",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the remainder when 26^51 is divided by 25?",
+      "questionHi": "26^51 को 25 से भाग देने पर शेषफल क्या होगा?",
+      "optionsEn": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "optionsHi": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "correctIndex": 1,
+      "trick": "(25+1)^51 mod 25 = 1"
+    },
+    {
+      "id": "quant_number_alg_100_q028",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the remainder when 17^200 is divided by 18?",
+      "questionHi": "17^200 को 18 से भाग देने पर शेषफल क्या होगा?",
+      "optionsEn": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "optionsHi": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "(-1)^200 = 1"
+    },
+    {
+      "id": "quant_number_alg_100_q029",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the remainder when 25^25 is divided by 26?",
+      "questionHi": "25^25 को 26 से भाग देने पर शेषफल क्या होगा?",
+      "optionsEn": [
+        "1",
+        "25",
+        "2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "25",
+        "2",
+        "0"
+      ],
+      "correctIndex": 1,
+      "trick": "(-1)^25 = -1 -> 26-1 = 25"
+    },
+    {
+      "id": "quant_number_alg_100_q030",
+      "ruleId": 0,
+      "topic": "Number System",
+      "questionEn": "What is the remainder when 7^100 is divided by 6?",
+      "questionHi": "7^100 को 6 से भाग देने पर शेषफल क्या होगा?",
+      "optionsEn": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "correctIndex": 0,
+      "trick": "(6+1)^100 mod 6 = 1"
+    },
+    {
+      "id": "quant_number_alg_100_q031",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 24 and 36.",
+      "questionHi": "24 और 36 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "12",
+        "16",
+        "10",
+        "14"
+      ],
+      "optionsHi": [
+        "12",
+        "16",
+        "10",
+        "14"
+      ],
+      "correctIndex": 0,
+      "trick": "Difference (12) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q032",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 18 and 48.",
+      "questionHi": "18 और 48 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "4",
+        "6",
+        "10",
+        "8"
+      ],
+      "optionsHi": [
+        "4",
+        "6",
+        "10",
+        "8"
+      ],
+      "correctIndex": 1,
+      "trick": "Difference (30) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q033",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 42 and 70.",
+      "questionHi": "42 और 70 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "14",
+        "12",
+        "16",
+        "18"
+      ],
+      "optionsHi": [
+        "14",
+        "12",
+        "16",
+        "18"
+      ],
+      "correctIndex": 0,
+      "trick": "Difference (28) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q034",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 54 and 90.",
+      "questionHi": "54 और 90 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "16",
+        "20",
+        "22",
+        "18"
+      ],
+      "optionsHi": [
+        "16",
+        "20",
+        "22",
+        "18"
+      ],
+      "correctIndex": 3,
+      "trick": "Difference (36) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q035",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 32 and 80.",
+      "questionHi": "32 और 80 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "20",
+        "16",
+        "18",
+        "14"
+      ],
+      "optionsHi": [
+        "20",
+        "16",
+        "18",
+        "14"
+      ],
+      "correctIndex": 1,
+      "trick": "Difference (48) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q036",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 45 and 75.",
+      "questionHi": "45 और 75 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "15",
+        "13",
+        "17",
+        "19"
+      ],
+      "optionsHi": [
+        "15",
+        "13",
+        "17",
+        "19"
+      ],
+      "correctIndex": 0,
+      "trick": "Difference (30) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q037",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 60 and 84.",
+      "questionHi": "60 और 84 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "16",
+        "10",
+        "12",
+        "14"
+      ],
+      "optionsHi": [
+        "16",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctIndex": 2,
+      "trick": "Difference (24) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q038",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the HCF of 36 and 96.",
+      "questionHi": "36 और 96 का म.स. (HCF) ज्ञात करें।",
+      "optionsEn": [
+        "16",
+        "14",
+        "10",
+        "12"
+      ],
+      "optionsHi": [
+        "16",
+        "14",
+        "10",
+        "12"
+      ],
+      "correctIndex": 3,
+      "trick": "Difference (60) ka factor dekho"
+    },
+    {
+      "id": "quant_number_alg_100_q039",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 12 and 18.",
+      "questionHi": "12 और 18 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "36",
+        "48",
+        "72",
+        "30"
+      ],
+      "optionsHi": [
+        "36",
+        "48",
+        "72",
+        "30"
+      ],
+      "correctIndex": 0,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q040",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 15 and 20.",
+      "questionHi": "15 और 20 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "60",
+        "72",
+        "120",
+        "75"
+      ],
+      "optionsHi": [
+        "60",
+        "72",
+        "120",
+        "75"
+      ],
+      "correctIndex": 0,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q041",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 8 and 12.",
+      "questionHi": "8 और 12 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "24",
+        "48",
+        "32",
+        "36"
+      ],
+      "optionsHi": [
+        "24",
+        "48",
+        "32",
+        "36"
+      ],
+      "correctIndex": 0,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q042",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 16 and 24.",
+      "questionHi": "16 और 24 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "60",
+        "64",
+        "48",
+        "96"
+      ],
+      "optionsHi": [
+        "60",
+        "64",
+        "48",
+        "96"
+      ],
+      "correctIndex": 2,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q043",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 10 and 15.",
+      "questionHi": "10 और 15 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "30",
+        "42",
+        "60",
+        "40"
+      ],
+      "optionsHi": [
+        "30",
+        "42",
+        "60",
+        "40"
+      ],
+      "correctIndex": 0,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q044",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 14 and 21.",
+      "questionHi": "14 और 21 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "84",
+        "42",
+        "54",
+        "56"
+      ],
+      "optionsHi": [
+        "84",
+        "42",
+        "54",
+        "56"
+      ],
+      "correctIndex": 1,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q045",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 18 and 24.",
+      "questionHi": "18 और 24 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "144",
+        "90",
+        "72",
+        "84"
+      ],
+      "optionsHi": [
+        "144",
+        "90",
+        "72",
+        "84"
+      ],
+      "correctIndex": 2,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q046",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "Find the LCM of 20 and 30.",
+      "questionHi": "20 और 30 का ल.स. (LCM) ज्ञात करें।",
+      "optionsEn": [
+        "80",
+        "120",
+        "72",
+        "60"
+      ],
+      "optionsHi": [
+        "80",
+        "120",
+        "72",
+        "60"
+      ],
+      "correctIndex": 3,
+      "trick": "Bade number ke multiples check karo"
+    },
+    {
+      "id": "quant_number_alg_100_q047",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "The HCF and LCM of two numbers are 6 and 72 respectively. If one number is 18, find the other number.",
+      "questionHi": "दो संख्याओं का HCF 6 और LCM 72 है। यदि एक संख्या 18 है, तो दूसरी संख्या ज्ञात करें।",
+      "optionsEn": [
+        "18",
+        "24",
+        "36",
+        "30"
+      ],
+      "optionsHi": [
+        "18",
+        "24",
+        "36",
+        "30"
+      ],
+      "correctIndex": 1,
+      "trick": "2nd = (HCF×LCM)/1st = (6×72)/18"
+    },
+    {
+      "id": "quant_number_alg_100_q048",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "The HCF and LCM of two numbers are 8 and 96 respectively. If one number is 24, find the other number.",
+      "questionHi": "दो संख्याओं का HCF 8 और LCM 96 है। यदि एक संख्या 24 है, तो दूसरी संख्या ज्ञात करें।",
+      "optionsEn": [
+        "44",
+        "32",
+        "38",
+        "26"
+      ],
+      "optionsHi": [
+        "44",
+        "32",
+        "38",
+        "26"
+      ],
+      "correctIndex": 1,
+      "trick": "2nd = (HCF×LCM)/1st = (8×96)/24"
+    },
+    {
+      "id": "quant_number_alg_100_q049",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "The HCF and LCM of two numbers are 12 and 144 respectively. If one number is 36, find the other number.",
+      "questionHi": "दो संख्याओं का HCF 12 और LCM 144 है। यदि एक संख्या 36 है, तो दूसरी संख्या ज्ञात करें।",
+      "optionsEn": [
+        "42",
+        "54",
+        "60",
+        "48"
+      ],
+      "optionsHi": [
+        "42",
+        "54",
+        "60",
+        "48"
+      ],
+      "correctIndex": 3,
+      "trick": "2nd = (HCF×LCM)/1st = (12×144)/36"
+    },
+    {
+      "id": "quant_number_alg_100_q050",
+      "ruleId": 0,
+      "topic": "HCF and LCM",
+      "questionEn": "The HCF and LCM of two numbers are 5 and 150 respectively. If one number is 25, find the other number.",
+      "questionHi": "दो संख्याओं का HCF 5 और LCM 150 है। यदि एक संख्या 25 है, तो दूसरी संख्या ज्ञात करें।",
+      "optionsEn": [
+        "30",
+        "24",
+        "42",
+        "36"
+      ],
+      "optionsHi": [
+        "30",
+        "24",
+        "42",
+        "36"
+      ],
+      "correctIndex": 0,
+      "trick": "2nd = (HCF×LCM)/1st = (5×150)/25"
+    },
+    {
+      "id": "quant_number_alg_100_q051",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 25 + 15 × 2 - 10",
+      "questionHi": "सरल करें: 25 + 15 × 2 - 10",
+      "optionsEn": [
+        "45",
+        "55",
+        "40",
+        "50"
+      ],
+      "optionsHi": [
+        "45",
+        "55",
+        "40",
+        "50"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle multiply: 15×2=30"
+    },
+    {
+      "id": "quant_number_alg_100_q052",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 48 ÷ 6 × 4 + 8",
+      "questionHi": "सरल करें: 48 ÷ 6 × 4 + 8",
+      "optionsEn": [
+        "50",
+        "40",
+        "35",
+        "45"
+      ],
+      "optionsHi": [
+        "50",
+        "40",
+        "35",
+        "45"
+      ],
+      "correctIndex": 1,
+      "trick": "Left to right: 8×4+8"
+    },
+    {
+      "id": "quant_number_alg_100_q053",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 100 - 20 × 3 + 15",
+      "questionHi": "सरल करें: 100 - 20 × 3 + 15",
+      "optionsEn": [
+        "50",
+        "60",
+        "55",
+        "65"
+      ],
+      "optionsHi": [
+        "50",
+        "60",
+        "55",
+        "65"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle multiply: 20×3=60"
+    },
+    {
+      "id": "quant_number_alg_100_q054",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 36 ÷ 9 + 12 × 3",
+      "questionHi": "सरल करें: 36 ÷ 9 + 12 × 3",
+      "optionsEn": [
+        "35",
+        "40",
+        "45",
+        "50"
+      ],
+      "optionsHi": [
+        "35",
+        "40",
+        "45",
+        "50"
+      ],
+      "correctIndex": 1,
+      "trick": "BODMAS: 4 + 36"
+    },
+    {
+      "id": "quant_number_alg_100_q055",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 72 ÷ 8 × 3 - 5",
+      "questionHi": "सरल करें: 72 ÷ 8 × 3 - 5",
+      "optionsEn": [
+        "22",
+        "17",
+        "32",
+        "27"
+      ],
+      "optionsHi": [
+        "22",
+        "17",
+        "32",
+        "27"
+      ],
+      "correctIndex": 0,
+      "trick": "Left to right: 9×3-5"
+    },
+    {
+      "id": "quant_number_alg_100_q056",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 15 × 4 - 40 ÷ 5",
+      "questionHi": "सरल करें: 15 × 4 - 40 ÷ 5",
+      "optionsEn": [
+        "47",
+        "57",
+        "52",
+        "62"
+      ],
+      "optionsHi": [
+        "47",
+        "57",
+        "52",
+        "62"
+      ],
+      "correctIndex": 2,
+      "trick": "60 - 8 = 52"
+    },
+    {
+      "id": "quant_number_alg_100_q057",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 80 ÷ 4 + 6 × 5",
+      "questionHi": "सरल करें: 80 ÷ 4 + 6 × 5",
+      "optionsEn": [
+        "60",
+        "55",
+        "45",
+        "50"
+      ],
+      "optionsHi": [
+        "60",
+        "55",
+        "45",
+        "50"
+      ],
+      "correctIndex": 3,
+      "trick": "20 + 30 = 50"
+    },
+    {
+      "id": "quant_number_alg_100_q058",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 50 - 3 × (8 + 2)",
+      "questionHi": "सरल करें: 50 - 3 × (8 + 2)",
+      "optionsEn": [
+        "30",
+        "15",
+        "25",
+        "20"
+      ],
+      "optionsHi": [
+        "30",
+        "15",
+        "25",
+        "20"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle bracket: 50-30"
+    },
+    {
+      "id": "quant_number_alg_100_q059",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: (18 + 6) ÷ 4 × 5",
+      "questionHi": "सरल करें: (18 + 6) ÷ 4 × 5",
+      "optionsEn": [
+        "40",
+        "30",
+        "25",
+        "35"
+      ],
+      "optionsHi": [
+        "40",
+        "30",
+        "25",
+        "35"
+      ],
+      "correctIndex": 1,
+      "trick": "24÷4×5 = 6×5"
+    },
+    {
+      "id": "quant_number_alg_100_q060",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 144 ÷ 12 + 11 × 2",
+      "questionHi": "सरल करें: 144 ÷ 12 + 11 × 2",
+      "optionsEn": [
+        "39",
+        "29",
+        "44",
+        "34"
+      ],
+      "optionsHi": [
+        "39",
+        "29",
+        "44",
+        "34"
+      ],
+      "correctIndex": 3,
+      "trick": "12 + 22 = 34"
+    },
+    {
+      "id": "quant_number_alg_100_q061",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 90 - 45 ÷ 9 × 6",
+      "questionHi": "सरल करें: 90 - 45 ÷ 9 × 6",
+      "optionsEn": [
+        "65",
+        "55",
+        "70",
+        "60"
+      ],
+      "optionsHi": [
+        "65",
+        "55",
+        "70",
+        "60"
+      ],
+      "correctIndex": 3,
+      "trick": "90 - 5×6 = 60"
+    },
+    {
+      "id": "quant_number_alg_100_q062",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Simplify: 64 ÷ 8 + 7 × 7",
+      "questionHi": "सरल करें: 64 ÷ 8 + 7 × 7",
+      "optionsEn": [
+        "62",
+        "67",
+        "57",
+        "52"
+      ],
+      "optionsHi": [
+        "62",
+        "67",
+        "57",
+        "52"
+      ],
+      "correctIndex": 2,
+      "trick": "8 + 49 = 57"
+    },
+    {
+      "id": "quant_number_alg_100_q063",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √144 + √81",
+      "questionHi": "√144 + √81 का मान ज्ञात करें।",
+      "optionsEn": [
+        "21",
+        "19",
+        "25",
+        "23"
+      ],
+      "optionsHi": [
+        "21",
+        "19",
+        "25",
+        "23"
+      ],
+      "correctIndex": 0,
+      "trick": "12 + 9 = 21"
+    },
+    {
+      "id": "quant_number_alg_100_q064",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √225 - √49",
+      "questionHi": "√225 - √49 का मान ज्ञात करें।",
+      "optionsEn": [
+        "8",
+        "12",
+        "10",
+        "6"
+      ],
+      "optionsHi": [
+        "8",
+        "12",
+        "10",
+        "6"
+      ],
+      "correctIndex": 0,
+      "trick": "15 - 7 = 8"
+    },
+    {
+      "id": "quant_number_alg_100_q065",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √169 + √121",
+      "questionHi": "√169 + √121 का मान ज्ञात करें।",
+      "optionsEn": [
+        "22",
+        "28",
+        "24",
+        "26"
+      ],
+      "optionsHi": [
+        "22",
+        "28",
+        "24",
+        "26"
+      ],
+      "correctIndex": 2,
+      "trick": "13 + 11 = 24"
+    },
+    {
+      "id": "quant_number_alg_100_q066",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √256 + √64",
+      "questionHi": "√256 + √64 का मान ज्ञात करें।",
+      "optionsEn": [
+        "28",
+        "26",
+        "22",
+        "24"
+      ],
+      "optionsHi": [
+        "28",
+        "26",
+        "22",
+        "24"
+      ],
+      "correctIndex": 3,
+      "trick": "16 + 8 = 24"
+    },
+    {
+      "id": "quant_number_alg_100_q067",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: √400 - √196",
+      "questionHi": "√400 - √196 का मान ज्ञात करें।",
+      "optionsEn": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "optionsHi": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctIndex": 1,
+      "trick": "20 - 14 = 6"
+    },
+    {
+      "id": "quant_number_alg_100_q068",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: ∛27 + ∛64",
+      "questionHi": "∛27 + ∛64 का मान ज्ञात करें।",
+      "optionsEn": [
+        "9",
+        "11",
+        "5",
+        "7"
+      ],
+      "optionsHi": [
+        "9",
+        "11",
+        "5",
+        "7"
+      ],
+      "correctIndex": 3,
+      "trick": "3 + 4 = 7"
+    },
+    {
+      "id": "quant_number_alg_100_q069",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: ∛125 + √100",
+      "questionHi": "∛125 + √100 का मान ज्ञात करें।",
+      "optionsEn": [
+        "13",
+        "17",
+        "19",
+        "15"
+      ],
+      "optionsHi": [
+        "13",
+        "17",
+        "19",
+        "15"
+      ],
+      "correctIndex": 3,
+      "trick": "5 + 10 = 15"
+    },
+    {
+      "id": "quant_number_alg_100_q070",
+      "ruleId": 0,
+      "topic": "Simplification",
+      "questionEn": "Find the value of: ∛216 - ∛8",
+      "questionHi": "∛216 - ∛8 का मान ज्ञात करें।",
+      "optionsEn": [
+        "2",
+        "6",
+        "8",
+        "4"
+      ],
+      "optionsHi": [
+        "2",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctIndex": 3,
+      "trick": "6 - 2 = 4"
+    },
+    {
+      "id": "quant_number_alg_100_q071",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 3, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 3 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "7",
+        "11",
+        "5",
+        "9"
+      ],
+      "optionsHi": [
+        "7",
+        "11",
+        "5",
+        "9"
+      ],
+      "correctIndex": 0,
+      "trick": "k² - 2 = 3² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q072",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 4 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "optionsHi": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctIndex": 1,
+      "trick": "k² - 2 = 4² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q073",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 5, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 5 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "23",
+        "21",
+        "27",
+        "25"
+      ],
+      "optionsHi": [
+        "23",
+        "21",
+        "27",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "k² - 2 = 5² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q074",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 6, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 6 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "34",
+        "36",
+        "38",
+        "32"
+      ],
+      "optionsHi": [
+        "34",
+        "36",
+        "38",
+        "32"
+      ],
+      "correctIndex": 0,
+      "trick": "k² - 2 = 6² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q075",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 7, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 7 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "47",
+        "49",
+        "51",
+        "45"
+      ],
+      "optionsHi": [
+        "47",
+        "49",
+        "51",
+        "45"
+      ],
+      "correctIndex": 0,
+      "trick": "k² - 2 = 7² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q076",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 8, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 8 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "64",
+        "60",
+        "66",
+        "62"
+      ],
+      "optionsHi": [
+        "64",
+        "60",
+        "66",
+        "62"
+      ],
+      "correctIndex": 3,
+      "trick": "k² - 2 = 8² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q077",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 9, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 9 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "81",
+        "79",
+        "83",
+        "77"
+      ],
+      "optionsHi": [
+        "81",
+        "79",
+        "83",
+        "77"
+      ],
+      "correctIndex": 1,
+      "trick": "k² - 2 = 9² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q078",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 10, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x + 1/x = 10 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "102",
+        "98",
+        "96",
+        "100"
+      ],
+      "optionsHi": [
+        "102",
+        "98",
+        "96",
+        "100"
+      ],
+      "correctIndex": 1,
+      "trick": "k² - 2 = 10² - 2"
+    },
+    {
+      "id": "quant_number_alg_100_q079",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 2, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x - 1/x = 2 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "6",
+        "4",
+        "2",
+        "8"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "2",
+        "8"
+      ],
+      "correctIndex": 0,
+      "trick": "k² + 2 = 2² + 2"
+    },
+    {
+      "id": "quant_number_alg_100_q080",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 3, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x - 1/x = 3 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "7",
+        "11",
+        "13",
+        "9"
+      ],
+      "optionsHi": [
+        "7",
+        "11",
+        "13",
+        "9"
+      ],
+      "correctIndex": 1,
+      "trick": "k² + 2 = 3² + 2"
+    },
+    {
+      "id": "quant_number_alg_100_q081",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 4, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x - 1/x = 4 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "16",
+        "14",
+        "20",
+        "18"
+      ],
+      "optionsHi": [
+        "16",
+        "14",
+        "20",
+        "18"
+      ],
+      "correctIndex": 3,
+      "trick": "k² + 2 = 4² + 2"
+    },
+    {
+      "id": "quant_number_alg_100_q082",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 5, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x - 1/x = 5 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "23",
+        "25",
+        "27",
+        "29"
+      ],
+      "optionsHi": [
+        "23",
+        "25",
+        "27",
+        "29"
+      ],
+      "correctIndex": 2,
+      "trick": "k² + 2 = 5² + 2"
+    },
+    {
+      "id": "quant_number_alg_100_q083",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 6, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x - 1/x = 6 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "34",
+        "38",
+        "40",
+        "36"
+      ],
+      "optionsHi": [
+        "34",
+        "38",
+        "40",
+        "36"
+      ],
+      "correctIndex": 1,
+      "trick": "k² + 2 = 6² + 2"
+    },
+    {
+      "id": "quant_number_alg_100_q084",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 7, find the value of x^2 + 1/x^2.",
+      "questionHi": "यदि x - 1/x = 7 है, तो x^2 + 1/x^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "51",
+        "53",
+        "49",
+        "47"
+      ],
+      "optionsHi": [
+        "51",
+        "53",
+        "49",
+        "47"
+      ],
+      "correctIndex": 0,
+      "trick": "k² + 2 = 7² + 2"
+    },
+    {
+      "id": "quant_number_alg_100_q085",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 2, find the value of x^3 + 1/x^3.",
+      "questionHi": "यदि x + 1/x = 2 है, तो x^3 + 1/x^3 का मान ज्ञात करें।",
+      "optionsEn": [
+        "14",
+        "2",
+        "8",
+        "5"
+      ],
+      "optionsHi": [
+        "14",
+        "2",
+        "8",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "k³ - 3k = 2³ - 3×2"
+    },
+    {
+      "id": "quant_number_alg_100_q086",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 3, find the value of x^3 + 1/x^3.",
+      "questionHi": "यदि x + 1/x = 3 है, तो x^3 + 1/x^3 का मान ज्ञात करें।",
+      "optionsEn": [
+        "18",
+        "27",
+        "36",
+        "21"
+      ],
+      "optionsHi": [
+        "18",
+        "27",
+        "36",
+        "21"
+      ],
+      "correctIndex": 0,
+      "trick": "k³ - 3k = 3³ - 3×3"
+    },
+    {
+      "id": "quant_number_alg_100_q087",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, find the value of x^3 + 1/x^3.",
+      "questionHi": "यदि x + 1/x = 4 है, तो x^3 + 1/x^3 का मान ज्ञात करें।",
+      "optionsEn": [
+        "76",
+        "52",
+        "55",
+        "64"
+      ],
+      "optionsHi": [
+        "76",
+        "52",
+        "55",
+        "64"
+      ],
+      "correctIndex": 1,
+      "trick": "k³ - 3k = 4³ - 3×4"
+    },
+    {
+      "id": "quant_number_alg_100_q088",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 5, find the value of x^3 + 1/x^3.",
+      "questionHi": "यदि x + 1/x = 5 है, तो x^3 + 1/x^3 का मान ज्ञात करें।",
+      "optionsEn": [
+        "125",
+        "113",
+        "110",
+        "140"
+      ],
+      "optionsHi": [
+        "125",
+        "113",
+        "110",
+        "140"
+      ],
+      "correctIndex": 2,
+      "trick": "k³ - 3k = 5³ - 3×5"
+    },
+    {
+      "id": "quant_number_alg_100_q089",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 6, find the value of x^3 + 1/x^3.",
+      "questionHi": "यदि x + 1/x = 6 है, तो x^3 + 1/x^3 का मान ज्ञात करें।",
+      "optionsEn": [
+        "201",
+        "216",
+        "198",
+        "234"
+      ],
+      "optionsHi": [
+        "201",
+        "216",
+        "198",
+        "234"
+      ],
+      "correctIndex": 2,
+      "trick": "k³ - 3k = 6³ - 3×6"
+    },
+    {
+      "id": "quant_number_alg_100_q090",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 7, find the value of x^3 + 1/x^3.",
+      "questionHi": "यदि x + 1/x = 7 है, तो x^3 + 1/x^3 का मान ज्ञात करें।",
+      "optionsEn": [
+        "343",
+        "322",
+        "364",
+        "325"
+      ],
+      "optionsHi": [
+        "343",
+        "322",
+        "364",
+        "325"
+      ],
+      "correctIndex": 1,
+      "trick": "k³ - 3k = 7³ - 3×7"
+    },
+    {
+      "id": "quant_number_alg_100_q091",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 5 and ab = 6, find a^2 + b^2.",
+      "questionHi": "यदि a + b = 5 और ab = 6 है, तो a^2 + b^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "25",
+        "13",
+        "37",
+        "17"
+      ],
+      "optionsHi": [
+        "25",
+        "13",
+        "37",
+        "17"
+      ],
+      "correctIndex": 1,
+      "trick": "(a+b)² - 2ab = 5² - 2×6"
+    },
+    {
+      "id": "quant_number_alg_100_q092",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 7 and ab = 10, find a^2 + b^2.",
+      "questionHi": "यदि a + b = 7 और ab = 10 है, तो a^2 + b^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "69",
+        "33",
+        "29",
+        "49"
+      ],
+      "optionsHi": [
+        "69",
+        "33",
+        "29",
+        "49"
+      ],
+      "correctIndex": 2,
+      "trick": "(a+b)² - 2ab = 7² - 2×10"
+    },
+    {
+      "id": "quant_number_alg_100_q093",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 8 and ab = 15, find a^2 + b^2.",
+      "questionHi": "यदि a + b = 8 और ab = 15 है, तो a^2 + b^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "38",
+        "94",
+        "64",
+        "34"
+      ],
+      "optionsHi": [
+        "38",
+        "94",
+        "64",
+        "34"
+      ],
+      "correctIndex": 3,
+      "trick": "(a+b)² - 2ab = 8² - 2×15"
+    },
+    {
+      "id": "quant_number_alg_100_q094",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 9 and ab = 14, find a^2 + b^2.",
+      "questionHi": "यदि a + b = 9 और ab = 14 है, तो a^2 + b^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "57",
+        "81",
+        "53",
+        "109"
+      ],
+      "optionsHi": [
+        "57",
+        "81",
+        "53",
+        "109"
+      ],
+      "correctIndex": 2,
+      "trick": "(a+b)² - 2ab = 9² - 2×14"
+    },
+    {
+      "id": "quant_number_alg_100_q095",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 10 and ab = 21, find a^2 + b^2.",
+      "questionHi": "यदि a + b = 10 और ab = 21 है, तो a^2 + b^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "58",
+        "142",
+        "100",
+        "62"
+      ],
+      "optionsHi": [
+        "58",
+        "142",
+        "100",
+        "62"
+      ],
+      "correctIndex": 0,
+      "trick": "(a+b)² - 2ab = 10² - 2×21"
+    },
+    {
+      "id": "quant_number_alg_100_q096",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If a + b = 11 and ab = 24, find a^2 + b^2.",
+      "questionHi": "यदि a + b = 11 और ab = 24 है, तो a^2 + b^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "121",
+        "169",
+        "77",
+        "73"
+      ],
+      "optionsHi": [
+        "121",
+        "169",
+        "77",
+        "73"
+      ],
+      "correctIndex": 3,
+      "trick": "(a+b)² - 2ab = 11² - 2×24"
+    },
+    {
+      "id": "quant_number_alg_100_q097",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "Find the value of (5 + 3)^2 - (5 - 3)^2.",
+      "questionHi": "(5 + 3)^2 - (5 - 3)^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "34",
+        "68",
+        "60",
+        "30"
+      ],
+      "optionsHi": [
+        "34",
+        "68",
+        "60",
+        "30"
+      ],
+      "correctIndex": 2,
+      "trick": "Identity: 4ab = 4×5×3"
+    },
+    {
+      "id": "quant_number_alg_100_q098",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "Find the value of (7 + 4)^2 - (7 - 4)^2.",
+      "questionHi": "(7 + 4)^2 - (7 - 4)^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "56",
+        "112",
+        "120",
+        "65"
+      ],
+      "optionsHi": [
+        "56",
+        "112",
+        "120",
+        "65"
+      ],
+      "correctIndex": 1,
+      "trick": "Identity: 4ab = 4×7×4"
+    },
+    {
+      "id": "quant_number_alg_100_q099",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "Find the value of (6 + 5)^2 - (6 - 5)^2.",
+      "questionHi": "(6 + 5)^2 - (6 - 5)^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "120",
+        "60",
+        "61",
+        "128"
+      ],
+      "optionsHi": [
+        "120",
+        "60",
+        "61",
+        "128"
+      ],
+      "correctIndex": 0,
+      "trick": "Identity: 4ab = 4×6×5"
+    },
+    {
+      "id": "quant_number_alg_100_q100",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "Find the value of (9 + 2)^2 - (9 - 2)^2.",
+      "questionHi": "(9 + 2)^2 - (9 - 2)^2 का मान ज्ञात करें।",
+      "optionsEn": [
+        "85",
+        "80",
+        "72",
+        "36"
+      ],
+      "optionsHi": [
+        "85",
+        "80",
+        "72",
+        "36"
+      ],
+      "correctIndex": 2,
+      "trick": "Identity: 4ab = 4×9×2"
+    }
+  ]
+}

@@ -1,0 +1,2115 @@
+{
+  "id": "reas_syllogism_venn_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Syllogism, Venn & Coded Inequality (100 PRE PYQs)",
+  "subtitle": "Either-Or rules, signs priority & Venn logic",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "reas_syllogism_venn_100_q001",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All cats are dogs. All dogs are birds. Conclusions: I. All cats are birds. II. All birds are cats.",
+      "questionHi": "कथन: सभी बिल्लियाँ कुत्ते हैं। सभी कुत्ते पक्षी हैं। निष्कर्ष: I. सभी बिल्लियाँ पक्षी हैं। II. सभी पक्षी बिल्लियाँ हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "Venn diagram: A inside B inside C -> All A are C true, reverse false."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q002",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All pens are books. All books are papers. Conclusions: I. All pens are papers. II. Some papers are pens.",
+      "questionHi": "कथन: सभी कलम किताबें हैं। सभी किताबें कागज हैं। निष्कर्ष: I. सभी कलम कागज हैं। II. कुछ कागज कलम हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Neither follows"
+      ],
+      "correctIndex": 1,
+      "trick": "All A->C aur Some C->A dono true hote hain."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q003",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All apples are fruits. Some fruits are sweet. Conclusions: I. Some apples are sweet. II. All sweet are fruits.",
+      "questionHi": "कथन: सभी सेब फल हैं। कुछ फल मीठे हैं। निष्कर्ष: I. कुछ सेब मीठे हैं। II. सभी मीठे फल हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "No direct link between Apples and Sweet -> Neither."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q004",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some boys are smart. All smart are tall. Conclusions: I. Some boys are tall. II. All boys are tall.",
+      "questionHi": "कथन: कुछ लड़के स्मार्ट हैं। सभी स्मार्ट लंबे हैं। निष्कर्ष: I. कुछ लड़के लंबे हैं। II. सभी लड़के लंबे हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Some + All = Some: Some boys are tall true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q005",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No car is a bus. All buses are trains. Conclusions: I. No car is a train. II. Some trains are buses.",
+      "questionHi": "कथन: कोई कार बस नहीं है। सभी बसें ट्रेन हैं। निष्कर्ष: I. कोई कार ट्रेन नहीं है। II. कुछ ट्रेनें बसें हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Only II follows",
+        "Neither follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Only II follows",
+        "Neither follows",
+        "Both I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "All buses are trains -> Some trains are buses pakka true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q006",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No A is B. No B is C. Conclusions: I. No A is C. II. Some A are C.",
+      "questionHi": "कथन: कोई A, B नहीं है। कोई B, C नहीं है। निष्कर्ष: I. कोई A, C नहीं है। II. कुछ A, C हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Either I or II follows",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Either I or II follows",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Complementary pair (No + Some) + no relation -> Either-Or."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q007",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All lions are tigers. No tiger is a cow. Conclusions: I. No lion is a cow. II. Some cows are lions.",
+      "questionHi": "कथन: सभी शेर बाघ हैं। कोई बाघ गाय नहीं है। निष्कर्ष: I. कोई शेर गाय नहीं है। II. कुछ गायें शेर हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Inner circle (Lion) bhi bahar wale (Cow) se door rahega."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q008",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some cups are plates. Some plates are spoons. Conclusions: I. Some cups are spoons. II. No cup is a spoon.",
+      "questionHi": "कथन: कुछ कप प्लेट हैं। कुछ प्लेट चम्मच हैं। निष्कर्ष: I. कुछ कप चम्मच हैं। II. कोई कप चम्मच नहीं है।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Only II follows",
+        "Either I or II follows",
+        "Only I follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Some + Some -> no definite relation; complementary pair = Either-Or."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q009",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All tables are chairs. All chairs are wood. Conclusions: I. All wood are tables. II. Some wood are chairs.",
+      "questionHi": "कथन: सभी मेज कुर्सियाँ हैं। सभी कुर्सियाँ लकड़ी हैं। निष्कर्ष: I. सभी लकड़ी मेज हैं। II. कुछ लकड़ी कुर्सियाँ हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Bade circle se chhote me sirf 'Some' follow karta hai."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q010",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some doctors are teachers. All teachers are honest. Conclusions: I. Some doctors are honest. II. Some honest are doctors.",
+      "questionHi": "कथन: कुछ डॉक्टर शिक्षक हैं। सभी शिक्षक ईमानदार हैं। निष्कर्ष: I. कुछ डॉक्टर ईमानदार हैं। II. कुछ ईमानदार डॉक्टर हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "Overlap banne se dono Some statements true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q011",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All roses are flowers. All flowers are plants. Conclusions: I. All roses are plants. II. Some plants are roses.",
+      "questionHi": "कथन: सभी गुलाब, फूल हैं। सभी फूल, पौधे हैं। निष्कर्ष: I. सभी गुलाब, पौधे हैं। II. कुछ पौधे, गुलाब हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "correctIndex": 3,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q012",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some dogs are animals. All animals are mammals. Conclusions: I. Some dogs are mammals. II. All dogs are mammals.",
+      "questionHi": "कथन: कुछ कुत्ते, जानवर हैं। सभी जानवर, स्तनधारी हैं। निष्कर्ष: I. कुछ कुत्ते, स्तनधारी हैं। II. सभी कुत्ते, स्तनधारी हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q013",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All cars are vehicles. No vehicles is machines. Conclusions: I. No cars is machines. II. All machines are cars.",
+      "questionHi": "कथन: सभी कारें, वाहन हैं। कोई वाहन, मशीनें नहीं है। निष्कर्ष: I. कोई कारें, मशीनें नहीं है। II. सभी मशीनें, कारें हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q014",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All mangoes are fruits. All fruits are foods. Conclusions: I. All mangoes are foods. II. Some foods are mangoes.",
+      "questionHi": "कथन: सभी आम, फल हैं। सभी फल, भोजन हैं। निष्कर्ष: I. सभी आम, भोजन हैं। II. कुछ भोजन, आम हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correctIndex": 1,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q015",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some ants are insects. All insects are creatures. Conclusions: I. Some ants are creatures. II. All ants are creatures.",
+      "questionHi": "कथन: कुछ चींटियाँ, कीट हैं। सभी कीट, जीव हैं। निष्कर्ष: I. कुछ चींटियाँ, जीव हैं। II. सभी चींटियाँ, जीव हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q016",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All rings are jewels. No jewels is items. Conclusions: I. No rings is items. II. All items are rings.",
+      "questionHi": "कथन: सभी अंगूठियाँ, गहने हैं। कोई गहने, वस्तुएं नहीं है। निष्कर्ष: I. कोई अंगूठियाँ, वस्तुएं नहीं है। II. सभी वस्तुएं, अंगूठियाँ हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q017",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All shirts are clothes. All clothes are wares. Conclusions: I. All shirts are wares. II. Some wares are shirts.",
+      "questionHi": "कथन: सभी शर्ट, कपड़े हैं। सभी कपड़े, सामान हैं। निष्कर्ष: I. सभी शर्ट, सामान हैं। II. कुछ सामान, शर्ट हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "correctIndex": 1,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q018",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some cups are utensils. All utensils are objects. Conclusions: I. Some cups are objects. II. All cups are objects.",
+      "questionHi": "कथन: कुछ कप, बर्तन हैं। सभी बर्तन, वस्तुएं हैं। निष्कर्ष: I. कुछ कप, वस्तुएं हैं। II. सभी कप, वस्तुएं हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q019",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All novels are books. No books is papers. Conclusions: I. No novels is papers. II. All papers are novels.",
+      "questionHi": "कथन: सभी उपन्यास, किताबें हैं। कोई किताबें, कागज नहीं है। निष्कर्ष: I. कोई उपन्यास, कागज नहीं है। II. सभी कागज, उपन्यास हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q020",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All triangles are polygons. All polygons are shapes. Conclusions: I. All triangles are shapes. II. Some shapes are triangles.",
+      "questionHi": "कथन: सभी त्रिभुज, बहुभुज हैं। सभी बहुभुज, आकृतियाँ हैं। निष्कर्ष: I. सभी त्रिभुज, आकृतियाँ हैं। II. कुछ आकृतियाँ, त्रिभुज हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Neither follows"
+      ],
+      "correctIndex": 1,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q021",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some eagles are birds. All birds are flyers. Conclusions: I. Some eagles are flyers. II. All eagles are flyers.",
+      "questionHi": "कथन: कुछ बाज, पक्षी हैं। सभी पक्षी, उड़ने वाले हैं। निष्कर्ष: I. कुछ बाज, उड़ने वाले हैं। II. सभी बाज, उड़ने वाले हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Neither follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Only I follows",
+        "Neither follows",
+        "Both I and II follow"
+      ],
+      "correctIndex": 1,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q022",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All gold are metals. No metals is solids. Conclusions: I. No gold is solids. II. All solids are gold.",
+      "questionHi": "कथन: सभी सोना, धातु हैं। कोई धातु, ठोस नहीं है। निष्कर्ष: I. कोई सोना, ठोस नहीं है। II. सभी ठोस, सोना हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "correctIndex": 0,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q023",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All rivers are waters. All waters are liquids. Conclusions: I. All rivers are liquids. II. Some liquids are rivers.",
+      "questionHi": "कथन: सभी नदियाँ, जल हैं। सभी जल, तरल हैं। निष्कर्ष: I. सभी नदियाँ, तरल हैं। II. कुछ तरल, नदियाँ हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "correctIndex": 0,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q024",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some pines are trees. All trees are plants. Conclusions: I. Some pines are plants. II. All pines are plants.",
+      "questionHi": "कथन: कुछ चीड़, पेड़ हैं। सभी पेड़, पौधे हैं। निष्कर्ष: I. कुछ चीड़, पौधे हैं। II. सभी चीड़, पौधे हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q025",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All violins are instruments. No instruments is tools. Conclusions: I. No violins is tools. II. All tools are violins.",
+      "questionHi": "कथन: सभी वायलिन, वाद्य हैं। कोई वाद्य, उपकरण नहीं है। निष्कर्ष: I. कोई वायलिन, उपकरण नहीं है। II. सभी उपकरण, वायलिन हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "correctIndex": 1,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q026",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All chairs are furniture. All furniture are goods. Conclusions: I. All chairs are goods. II. Some goods are chairs.",
+      "questionHi": "कथन: सभी कुर्सियाँ, फर्नीचर हैं। सभी फर्नीचर, सामान हैं। निष्कर्ष: I. सभी कुर्सियाँ, सामान हैं। II. कुछ सामान, कुर्सियाँ हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "correctIndex": 2,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q027",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some apples are fruits. All fruits are edibles. Conclusions: I. Some apples are edibles. II. All apples are edibles.",
+      "questionHi": "कथन: कुछ सेब, फल हैं। सभी फल, खाद्य हैं। निष्कर्ष: I. कुछ सेब, खाद्य हैं। II. सभी सेब, खाद्य हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "correctIndex": 0,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q028",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All buses are vehicles. No vehicles is machines. Conclusions: I. No buses is machines. II. All machines are buses.",
+      "questionHi": "कथन: सभी बसें, वाहन हैं। कोई वाहन, मशीनें नहीं है। निष्कर्ष: I. कोई बसें, मशीनें नहीं है। II. सभी मशीनें, बसें हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows",
+        "Neither follows"
+      ],
+      "correctIndex": 2,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q029",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All sparrows are birds. All birds are animals. Conclusions: I. All sparrows are animals. II. Some animals are sparrows.",
+      "questionHi": "कथन: सभी गौरैया, पक्षी हैं। सभी पक्षी, जानवर हैं। निष्कर्ष: I. सभी गौरैया, जानवर हैं। II. कुछ जानवर, गौरैया हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Neither follows",
+        "Only I follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Neither follows",
+        "Only I follows",
+        "Both I and II follow"
+      ],
+      "correctIndex": 3,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q030",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some lakes are waters. All waters are bodies. Conclusions: I. Some lakes are bodies. II. All lakes are bodies.",
+      "questionHi": "कथन: कुछ झीलें, जल हैं। सभी जल, स्रोत हैं। निष्कर्ष: I. कुछ झीलें, स्रोत हैं। II. सभी झीलें, स्रोत हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q031",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All pens are stationery. No stationery is items. Conclusions: I. No pens is items. II. All items are pens.",
+      "questionHi": "कथन: सभी कलम, स्टेशनरी हैं। कोई स्टेशनरी, वस्तुएं नहीं है। निष्कर्ष: I. कोई कलम, वस्तुएं नहीं है। II. सभी वस्तुएं, कलम हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "correctIndex": 1,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q032",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All tigers are cats. All cats are mammals. Conclusions: I. All tigers are mammals. II. Some mammals are tigers.",
+      "questionHi": "कथन: सभी बाघ, बिल्लियाँ हैं। सभी बिल्लियाँ, स्तनधारी हैं। निष्कर्ष: I. सभी बाघ, स्तनधारी हैं। II. कुछ स्तनधारी, बाघ हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Only I follows"
+      ],
+      "correctIndex": 1,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q033",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some trucks are vehicles. All vehicles are metals. Conclusions: I. Some trucks are metals. II. All trucks are metals.",
+      "questionHi": "कथन: कुछ ट्रक, वाहन हैं। सभी वाहन, धातुएं हैं। निष्कर्ष: I. कुछ ट्रक, धातुएं हैं। II. सभी ट्रक, धातुएं हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q034",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All lilies are flowers. No flowers is greens. Conclusions: I. No lilies is greens. II. All greens are lilies.",
+      "questionHi": "कथन: सभी लिली, फूल हैं। कोई फूल, पत्ते नहीं है। निष्कर्ष: I. कोई लिली, पत्ते नहीं है। II. सभी पत्ते, लिली हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q035",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All keys are metals. All metals are objects. Conclusions: I. All keys are objects. II. Some objects are keys.",
+      "questionHi": "कथन: सभी चाबियाँ, धातुएं हैं। सभी धातुएं, वस्तुएं हैं। निष्कर्ष: I. सभी चाबियाँ, वस्तुएं हैं। II. कुछ वस्तुएं, चाबियाँ हैं।",
+      "optionsEn": [
+        "Only II follows",
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Neither follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "correctIndex": 2,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q036",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some caps are hats. All hats are wearables. Conclusions: I. Some caps are wearables. II. All caps are wearables.",
+      "questionHi": "कथन: कुछ टोपियाँ, हैट्स हैं। सभी हैट्स, परिधान हैं। निष्कर्ष: I. कुछ टोपियाँ, परिधान हैं। II. सभी टोपियाँ, परिधान हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows",
+        "Neither follows"
+      ],
+      "correctIndex": 1,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q037",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All bats are tools. No tools is woods. Conclusions: I. No bats is woods. II. All woods are bats.",
+      "questionHi": "कथन: सभी बल्ले, उपकरण हैं। कोई उपकरण, लकड़ियाँ नहीं है। निष्कर्ष: I. कोई बल्ले, लकड़ियाँ नहीं है। II. सभी लकड़ियाँ, बल्ले हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "optionsHi": [
+        "Neither follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "correctIndex": 3,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q038",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All forks are utensils. All utensils are steels. Conclusions: I. All forks are steels. II. Some steels are forks.",
+      "questionHi": "कथन: सभी कांटे, बर्तन हैं। सभी बर्तन, स्टील हैं। निष्कर्ष: I. सभी कांटे, स्टील हैं। II. कुछ स्टील, कांटे हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "correctIndex": 2,
+      "trick": "A subset B subset C -> All A are C aur Some C are A dono true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q039",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some drums are instruments. All instruments are goods. Conclusions: I. Some drums are goods. II. All drums are goods.",
+      "questionHi": "कथन: कुछ ड्रम, वाद्य हैं। सभी वाद्य, सामान हैं। निष्कर्ष: I. कुछ ड्रम, सामान हैं। II. सभी ड्रम, सामान हैं।",
+      "optionsEn": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Some + All = Some (All निश्चित नहीं होता)."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q040",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All cakes are sweets. No sweets is foods. Conclusions: I. No cakes is foods. II. All foods are cakes.",
+      "questionHi": "कथन: सभी केक, मिठाइयाँ हैं। कोई मिठाइयाँ, भोजन नहीं है। निष्कर्ष: I. कोई केक, भोजन नहीं है। II. सभी भोजन, केक हैं।",
+      "optionsEn": [
+        "Only I follows",
+        "Neither follows",
+        "Both I and II follow",
+        "Only II follows"
+      ],
+      "optionsHi": [
+        "Only I follows",
+        "Neither follows",
+        "Both I and II follow",
+        "Only II follows"
+      ],
+      "correctIndex": 0,
+      "trick": "All + No = No: inner circle ka bahar se koi rishta nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q041",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Apple, Fruit, Mango?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: सेब, फल, आम?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "correctIndex": 1,
+      "trick": "दोनों अलग फल बड़े 'फल' गोले के अंदर।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q042",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Dog, Cat, Animal?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: कुत्ता, बिल्ली, जानवर?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "correctIndex": 1,
+      "trick": "दोनों अलग जानवर 'जानवर' गोले के अंदर।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q043",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Rose, Flower, Plant?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: गुलाब, फूल, पौधा?",
+      "optionsEn": [
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "optionsHi": [
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "correctIndex": 1,
+      "trick": "गुलाब -> फूल -> पौधा (एक के अंदर एक)।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q044",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Seconds, Minutes, Hours?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: सेकंड, मिनट, घंटे?",
+      "optionsEn": [
+        "Three separate circles",
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Three separate circles",
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 2,
+      "trick": "सेकंड -> मिनट -> घंटे (subset chain)।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q045",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: India, Haryana, Delhi?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: भारत, हरियाणा, दिल्ली?",
+      "optionsEn": [
+        "Three separate circles",
+        "Three concentric circles",
+        "Three mutually intersecting circles",
+        "Two separate circles inside a big circle"
+      ],
+      "optionsHi": [
+        "Three separate circles",
+        "Three concentric circles",
+        "Three mutually intersecting circles",
+        "Two separate circles inside a big circle"
+      ],
+      "correctIndex": 3,
+      "trick": "हरियाणा और दिल्ली दोनों भारत के अंदर अलग।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q046",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Doctor, Woman, Mother?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: डॉक्टर, महिला, माता?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Mother inside Woman; Doctor overlaps both",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Mother inside Woman; Doctor overlaps both",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 1,
+      "trick": "सभी माताएँ महिला हैं; डॉक्टर दोनों से overlap।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q047",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Teacher, Writer, Singer?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: शिक्षक, लेखक, गायक?",
+      "optionsEn": [
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Three separate circles",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Three separate circles",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 3,
+      "trick": "तीनों profession एक-दूसरे से partial overlap।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q048",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Tiger, Lion, Carnivore?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: बाघ, शेर, मांसाहारी?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 1,
+      "trick": "बाघ और शेर अलग हैं पर दोनों मांसाहारी।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q049",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Chair, Table, Furniture?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: मेज, कुर्सी, फर्नीचर?",
+      "optionsEn": [
+        "Three separate circles",
+        "Three mutually intersecting circles",
+        "Two separate circles inside a big circle",
+        "Three concentric circles"
+      ],
+      "optionsHi": [
+        "Three separate circles",
+        "Three mutually intersecting circles",
+        "Two separate circles inside a big circle",
+        "Three concentric circles"
+      ],
+      "correctIndex": 2,
+      "trick": "दोनों अलग पर फर्नीचर वर्ग में।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q050",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Car, Bus, Vehicle?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: कार, बस, वाहन?",
+      "optionsEn": [
+        "Three separate circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Three separate circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 2,
+      "trick": "कार और बस अलग वाहन हैं।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q051",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Sun, Moon, Star?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: सूर्य, चंद्रमा, तारा?",
+      "optionsEn": [
+        "Sun inside Star; Moon separate",
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Sun inside Star; Moon separate",
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 0,
+      "trick": "सूर्य एक तारा है; चंद्रमा उपग्रह (अलग)।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q052",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Water, Oxygen, Hydrogen?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: जल, ऑक्सीजन, हाइड्रोजन?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Three separate circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Three separate circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 1,
+      "trick": "तीनों अलग पदार्थ/तत्व हैं (या compound vs elements)।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q053",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Pen, Pencil, Eraser?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: कलम, पेंसिल, रबर?",
+      "optionsEn": [
+        "Three mutually intersecting circles",
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three concentric circles"
+      ],
+      "optionsHi": [
+        "Three mutually intersecting circles",
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three concentric circles"
+      ],
+      "correctIndex": 2,
+      "trick": "तीनों अलग-अलग stationery वस्तुएँ।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q054",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Cricket, Football, Sports?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: क्रिकेट, फुटबॉल, खेल?",
+      "optionsEn": [
+        "Three mutually intersecting circles",
+        "Three separate circles",
+        "Two separate circles inside a big circle",
+        "Three concentric circles"
+      ],
+      "optionsHi": [
+        "Three mutually intersecting circles",
+        "Three separate circles",
+        "Two separate circles inside a big circle",
+        "Three concentric circles"
+      ],
+      "correctIndex": 2,
+      "trick": "दोनों खेल वर्ग के अंदर अलग।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q055",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Mercury, Planet, Earth?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: बुध, ग्रह, पृथ्वी?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "correctIndex": 1,
+      "trick": "बुध और पृथ्वी दोनों ग्रह हैं।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q056",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Potato, Tomato, Vegetable?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: आलू, टमाटर, सब्जी?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "correctIndex": 1,
+      "trick": "दोनों अलग सब्जी श्रेणी में।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q057",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Mother, Sister, Female?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: माता, बहन, महिला?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Two intersecting circles inside Female",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Two intersecting circles inside Female",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 1,
+      "trick": "कुछ माताएँ बहन हो सकती हैं, दोनों महिला।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q058",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Boy, Student, Athlete?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: लड़का, छात्र, एथलीट?",
+      "optionsEn": [
+        "Three separate circles",
+        "Three mutually intersecting circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle"
+      ],
+      "optionsHi": [
+        "Three separate circles",
+        "Three mutually intersecting circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle"
+      ],
+      "correctIndex": 1,
+      "trick": "तीनों आपस में आंशिक रूप से मिलते हैं।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q059",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Iron, Copper, Metal?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: लोहा, तांबा, धातु?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Two separate circles inside a big circle",
+        "Three mutually intersecting circles",
+        "Three separate circles"
+      ],
+      "correctIndex": 1,
+      "trick": "दोनों अलग धातुएँ हैं।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q060",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: January, Month, Year?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: जनवरी, माह, वर्ष?",
+      "optionsEn": [
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three concentric circles",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three concentric circles",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 2,
+      "trick": "जनवरी -> माह -> वर्ष।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q061",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Cow, Dog, Mammal?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: गाय, कुत्ता, स्तनधारी?",
+      "optionsEn": [
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three concentric circles",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Two separate circles inside a big circle",
+        "Three separate circles",
+        "Three concentric circles",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 0,
+      "trick": "दोनों अलग स्तनधारी हैं।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q062",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Peacock, Pigeon, Bird?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: मोर, कबूतर, पक्षी?",
+      "optionsEn": [
+        "Three mutually intersecting circles",
+        "Three separate circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle"
+      ],
+      "optionsHi": [
+        "Three mutually intersecting circles",
+        "Three separate circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle"
+      ],
+      "correctIndex": 3,
+      "trick": "दोनों पक्षी वर्ग के अंदर अलग।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q063",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Carrot, Apple, Fruit?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: गाजर, सेब, फल?",
+      "optionsEn": [
+        "Three concentric circles",
+        "Three mutually intersecting circles",
+        "Apple inside Fruit; Carrot separate",
+        "Two separate circles inside a big circle"
+      ],
+      "optionsHi": [
+        "Three concentric circles",
+        "Three mutually intersecting circles",
+        "Apple inside Fruit; Carrot separate",
+        "Two separate circles inside a big circle"
+      ],
+      "correctIndex": 2,
+      "trick": "सेब फल है; गाजर सब्जी (अलग)।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q064",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Shirt, Pant, Clothes?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: शर्ट, पैंट, कपड़े?",
+      "optionsEn": [
+        "Three separate circles",
+        "Three mutually intersecting circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle"
+      ],
+      "optionsHi": [
+        "Three separate circles",
+        "Three mutually intersecting circles",
+        "Three concentric circles",
+        "Two separate circles inside a big circle"
+      ],
+      "correctIndex": 3,
+      "trick": "दोनों कपड़ों की श्रेणी में अलग।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q065",
+      "ruleId": 0,
+      "topic": "Venn Diagrams",
+      "questionEn": "Which Venn diagram best represents: Brother, Husband, Male?",
+      "questionHi": "निम्नलिखित का सबसे अच्छा वेन आरेख कौन दर्शाता है: भाई, पति, पुरुष?",
+      "optionsEn": [
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Two intersecting circles inside Male",
+        "Three mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "Two separate circles inside a big circle",
+        "Three concentric circles",
+        "Two intersecting circles inside Male",
+        "Three mutually intersecting circles"
+      ],
+      "correctIndex": 2,
+      "trick": "कुछ भाई पति होते हैं; दोनों पुरुष।"
+    },
+    {
+      "id": "reas_syllogism_venn_100_q066",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: A > B > C. Conclusions: I. A > C  II. C > A",
+      "questionHi": "कथन: A > B > C. निष्कर्ष: I. A > C  II. C > A",
+      "optionsEn": [
+        "Only I true",
+        "Only II true",
+        "Neither true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Only I true",
+        "Only II true",
+        "Neither true",
+        "Both true"
+      ],
+      "correctIndex": 0,
+      "trick": "Open-mouth rule: ek hi direction me > ho to A > C pakka."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q067",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: A >= B >= C. Conclusions: I. A >= C  II. A = C",
+      "questionHi": "कथन: A >= B >= C. निष्कर्ष: I. A >= C  II. A = C",
+      "optionsEn": [
+        "Both true",
+        "Only II true",
+        "Only I true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only II true",
+        "Only I true",
+        "Neither true"
+      ],
+      "correctIndex": 2,
+      "trick": "Same direction >= se >= pakka nikalta hai, sirf = nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q068",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: A < B < C. Conclusions: I. A < C  II. C > A",
+      "questionHi": "कथन: A < B < C. निष्कर्ष: I. A < C  II. C > A",
+      "optionsEn": [
+        "Only I true",
+        "Both true",
+        "Neither true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Only I true",
+        "Both true",
+        "Neither true",
+        "Only II true"
+      ],
+      "correctIndex": 1,
+      "trick": "A < C aur C > A ek hi baat hai -> Both true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q069",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: A > B = C. Conclusions: I. A > C  II. B = A",
+      "questionHi": "कथन: A > B = C. निष्कर्ष: I. A > C  II. B = A",
+      "optionsEn": [
+        "Both true",
+        "Only II true",
+        "Only I true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only II true",
+        "Only I true",
+        "Neither true"
+      ],
+      "correctIndex": 2,
+      "trick": "Equal sign ignore karo: A > C true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q070",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: A < B >= C. Conclusions: I. A < C  II. A >= C",
+      "questionHi": "कथन: A < B >= C. निष्कर्ष: I. A < C  II. A >= C",
+      "optionsEn": [
+        "Only II true",
+        "Neither true",
+        "Only I true",
+        "Either I or II true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Neither true",
+        "Only I true",
+        "Either I or II true"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite signs -> no relation; < aur >= complementary = Either-Or."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q071",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: P = Q > R. Conclusions: I. P > R  II. R < Q",
+      "questionHi": "कथन: P = Q > R. निष्कर्ष: I. P > R  II. R < Q",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Both true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Both true",
+        "Only II true"
+      ],
+      "correctIndex": 2,
+      "trick": "P=Q>R matlab P>R aur R<Q dono sahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q072",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: P >= Q > R. Conclusions: I. P > R  II. P = R",
+      "questionHi": "कथन: P >= Q > R. निष्कर्ष: I. P > R  II. P = R",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek bhi strict > mil jaye to sirf P > R pakka true, equality nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q073",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: M < N <= O. Conclusions: I. M < O  II. M = O",
+      "questionHi": "कथन: M < N <= O. निष्कर्ष: I. M < O  II. M = O",
+      "optionsEn": [
+        "Both true",
+        "Only I true",
+        "Neither true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only I true",
+        "Neither true",
+        "Only II true"
+      ],
+      "correctIndex": 1,
+      "trick": "Strict < milne par M < O pakka sahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q074",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: X > Y < Z. Conclusions: I. X > Z  II. Z > X",
+      "questionHi": "कथन: X > Y < Z. निष्कर्ष: I. X > Z  II. Z > X",
+      "optionsEn": [
+        "Only II true",
+        "Neither true",
+        "Only I true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Neither true",
+        "Only I true",
+        "Both true"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite gate (> aur <) -> X aur Z me relation nahi."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q075",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: X = Y = Z. Conclusions: I. X = Z  II. X > Z",
+      "questionHi": "कथन: X = Y = Z. निष्कर्ष: I. X = Z  II. X > Z",
+      "optionsEn": [
+        "Only II true",
+        "Both true",
+        "Neither true",
+        "Only I true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Both true",
+        "Neither true",
+        "Only I true"
+      ],
+      "correctIndex": 3,
+      "trick": "Sab barabar -> X = Z true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q076",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: D > E >= F. Conclusions: I. D > F  II. F > D",
+      "questionHi": "कथन: D > E >= F. निष्कर्ष: I. D > F  II. F > D",
+      "optionsEn": [
+        "Both true",
+        "Only I true",
+        "Neither true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only I true",
+        "Neither true",
+        "Only II true"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek bhi strict > same direction me ho to > pakka."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q077",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: G <= H < I. Conclusions: I. G < I  II. I > G",
+      "questionHi": "कथन: G <= H < I. निष्कर्ष: I. G < I  II. I > G",
+      "optionsEn": [
+        "Only II true",
+        "Neither true",
+        "Both true",
+        "Only I true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Neither true",
+        "Both true",
+        "Only I true"
+      ],
+      "correctIndex": 2,
+      "trick": "Dono same baat bol rahe hain -> Both true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q078",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: J > K < L. Conclusions: I. J > L  II. J < L",
+      "questionHi": "कथन: J > K < L. निष्कर्ष: I. J > L  II. J < L",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite signs (> aur <) -> relation break -> Neither."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q079",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: K = L >= M. Conclusions: I. K >= M  II. K < M",
+      "questionHi": "कथन: K = L >= M. निष्कर्ष: I. K >= M  II. K < M",
+      "optionsEn": [
+        "Only II true",
+        "Only I true",
+        "Neither true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Only I true",
+        "Neither true",
+        "Both true"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal ignore karke direct >= check karo."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q080",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: R >= S = T. Conclusions: I. R >= T  II. T <= R",
+      "questionHi": "कथन: R >= S = T. निष्कर्ष: I. R >= T  II. T <= R",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Both true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Both true",
+        "Only II true"
+      ],
+      "correctIndex": 2,
+      "trick": "x>=z aur z<=x ek hi inequality hai."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q081",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: U > V >= W. Conclusions: I. U > W  II. W > U",
+      "questionHi": "कथन: U > V >= W. निष्कर्ष: I. U > W  II. W > U",
+      "optionsEn": [
+        "Only II true",
+        "Neither true",
+        "Both true",
+        "Only I true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Neither true",
+        "Both true",
+        "Only I true"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek bhi strict > same direction me ho to > pakka."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q082",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: A <= D < E. Conclusions: I. A < E  II. E > A",
+      "questionHi": "कथन: A <= D < E. निष्कर्ष: I. A < E  II. E > A",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "correctIndex": 3,
+      "trick": "Dono same baat bol rahe hain -> Both true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q083",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: B > E < F. Conclusions: I. B > F  II. B < F",
+      "questionHi": "कथन: B > E < F. निष्कर्ष: I. B > F  II. B < F",
+      "optionsEn": [
+        "Only I true",
+        "Both true",
+        "Only II true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Only I true",
+        "Both true",
+        "Only II true",
+        "Neither true"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite signs (> aur <) -> relation break -> Neither."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q084",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: P = R >= S. Conclusions: I. P >= S  II. P < S",
+      "questionHi": "कथन: P = R >= S. निष्कर्ष: I. P >= S  II. P < S",
+      "optionsEn": [
+        "Both true",
+        "Neither true",
+        "Only II true",
+        "Only I true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Neither true",
+        "Only II true",
+        "Only I true"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal ignore karke direct >= check karo."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q085",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: M >= P = Q. Conclusions: I. M >= Q  II. Q <= M",
+      "questionHi": "कथन: M >= P = Q. निष्कर्ष: I. M >= Q  II. Q <= M",
+      "optionsEn": [
+        "Neither true",
+        "Both true",
+        "Only I true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Both true",
+        "Only I true",
+        "Only II true"
+      ],
+      "correctIndex": 1,
+      "trick": "x>=z aur z<=x ek hi inequality hai."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q086",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: T > U >= V. Conclusions: I. T > V  II. V > T",
+      "questionHi": "कथन: T > U >= V. निष्कर्ष: I. T > V  II. V > T",
+      "optionsEn": [
+        "Both true",
+        "Only I true",
+        "Only II true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only I true",
+        "Only II true",
+        "Neither true"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek bhi strict > same direction me ho to > pakka."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q087",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: W <= X < Y. Conclusions: I. W < Y  II. Y > W",
+      "questionHi": "कथन: W <= X < Y. निष्कर्ष: I. W < Y  II. Y > W",
+      "optionsEn": [
+        "Both true",
+        "Only II true",
+        "Only I true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only II true",
+        "Only I true",
+        "Neither true"
+      ],
+      "correctIndex": 0,
+      "trick": "Dono same baat bol rahe hain -> Both true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q088",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: C > D < E. Conclusions: I. C > E  II. C < E",
+      "questionHi": "कथन: C > D < E. निष्कर्ष: I. C > E  II. C < E",
+      "optionsEn": [
+        "Only I true",
+        "Neither true",
+        "Only II true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Only I true",
+        "Neither true",
+        "Only II true",
+        "Both true"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite signs (> aur <) -> relation break -> Neither."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q089",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: F = G >= H. Conclusions: I. F >= H  II. F < H",
+      "questionHi": "कथन: F = G >= H. निष्कर्ष: I. F >= H  II. F < H",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal ignore karke direct >= check karo."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q090",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: L >= M = N. Conclusions: I. L >= N  II. N <= L",
+      "questionHi": "कथन: L >= M = N. निष्कर्ष: I. L >= N  II. N <= L",
+      "optionsEn": [
+        "Only II true",
+        "Only I true",
+        "Both true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Only I true",
+        "Both true",
+        "Neither true"
+      ],
+      "correctIndex": 2,
+      "trick": "x>=z aur z<=x ek hi inequality hai."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q091",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: N > O >= P. Conclusions: I. N > P  II. P > N",
+      "questionHi": "कथन: N > O >= P. निष्कर्ष: I. N > P  II. P > N",
+      "optionsEn": [
+        "Both true",
+        "Only I true",
+        "Only II true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only I true",
+        "Only II true",
+        "Neither true"
+      ],
+      "correctIndex": 1,
+      "trick": "Ek bhi strict > same direction me ho to > pakka."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q092",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: Q <= R < S. Conclusions: I. Q < S  II. S > Q",
+      "questionHi": "कथन: Q <= R < S. निष्कर्ष: I. Q < S  II. S > Q",
+      "optionsEn": [
+        "Only II true",
+        "Both true",
+        "Only I true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Both true",
+        "Only I true",
+        "Neither true"
+      ],
+      "correctIndex": 1,
+      "trick": "Dono same baat bol rahe hain -> Both true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q093",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: S > T < U. Conclusions: I. S > U  II. S < U",
+      "questionHi": "कथन: S > T < U. निष्कर्ष: I. S > U  II. S < U",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Only II true",
+        "Both true"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite signs (> aur <) -> relation break -> Neither."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q094",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: V = W >= X. Conclusions: I. V >= X  II. V < X",
+      "questionHi": "कथन: V = W >= X. निष्कर्ष: I. V >= X  II. V < X",
+      "optionsEn": [
+        "Both true",
+        "Only II true",
+        "Neither true",
+        "Only I true"
+      ],
+      "optionsHi": [
+        "Both true",
+        "Only II true",
+        "Neither true",
+        "Only I true"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal ignore karke direct >= check karo."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q095",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: Y >= Z = A. Conclusions: I. Y >= A  II. A <= Y",
+      "questionHi": "कथन: Y >= Z = A. निष्कर्ष: I. Y >= A  II. A <= Y",
+      "optionsEn": [
+        "Only II true",
+        "Both true",
+        "Only I true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Both true",
+        "Only I true",
+        "Neither true"
+      ],
+      "correctIndex": 1,
+      "trick": "x>=z aur z<=x ek hi inequality hai."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q096",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: B > C >= D. Conclusions: I. B > D  II. D > B",
+      "questionHi": "कथन: B > C >= D. निष्कर्ष: I. B > D  II. D > B",
+      "optionsEn": [
+        "Neither true",
+        "Only II true",
+        "Only I true",
+        "Both true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only II true",
+        "Only I true",
+        "Both true"
+      ],
+      "correctIndex": 2,
+      "trick": "Ek bhi strict > same direction me ho to > pakka."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q097",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: E <= F < G. Conclusions: I. E < G  II. G > E",
+      "questionHi": "कथन: E <= F < G. निष्कर्ष: I. E < G  II. G > E",
+      "optionsEn": [
+        "Only I true",
+        "Both true",
+        "Neither true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Only I true",
+        "Both true",
+        "Neither true",
+        "Only II true"
+      ],
+      "correctIndex": 1,
+      "trick": "Dono same baat bol rahe hain -> Both true."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q098",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: H > I < J. Conclusions: I. H > J  II. H < J",
+      "questionHi": "कथन: H > I < J. निष्कर्ष: I. H > J  II. H < J",
+      "optionsEn": [
+        "Only II true",
+        "Both true",
+        "Only I true",
+        "Neither true"
+      ],
+      "optionsHi": [
+        "Only II true",
+        "Both true",
+        "Only I true",
+        "Neither true"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite signs (> aur <) -> relation break -> Neither."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q099",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: A = C >= E. Conclusions: I. A >= E  II. A < E",
+      "questionHi": "कथन: A = C >= E. निष्कर्ष: I. A >= E  II. A < E",
+      "optionsEn": [
+        "Neither true",
+        "Both true",
+        "Only II true",
+        "Only I true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Both true",
+        "Only II true",
+        "Only I true"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal ignore karke direct >= check karo."
+    },
+    {
+      "id": "reas_syllogism_venn_100_q100",
+      "ruleId": 0,
+      "topic": "Coded Inequality",
+      "questionEn": "Statement: B >= D = F. Conclusions: I. B >= F  II. F <= B",
+      "questionHi": "कथन: B >= D = F. निष्कर्ष: I. B >= F  II. F <= B",
+      "optionsEn": [
+        "Neither true",
+        "Only I true",
+        "Both true",
+        "Only II true"
+      ],
+      "optionsHi": [
+        "Neither true",
+        "Only I true",
+        "Both true",
+        "Only II true"
+      ],
+      "correctIndex": 2,
+      "trick": "x>=z aur z<=x ek hi inequality hai."
+    }
+  ]
+}

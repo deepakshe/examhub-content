@@ -1,0 +1,2115 @@
+{
+  "id": "quant_tsd_boats_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "TSD, Trains, Boats & Streams (100 PRE PYQs)",
+  "subtitle": "Relative speed, downstream/upstream & conversion tricks",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "quant_tsd_boats_100_q001",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 18 km/h into m/s.",
+      "questionHi": "18 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "10 m/s",
+        "5 m/s",
+        "3 m/s",
+        "7.5 m/s"
+      ],
+      "optionsHi": [
+        "10 m/s",
+        "5 m/s",
+        "3 m/s",
+        "7.5 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "km/h × 5/18 = 18×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q002",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 36 km/h into m/s.",
+      "questionHi": "36 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "12.5 m/s",
+        "15 m/s",
+        "10 m/s",
+        "8 m/s"
+      ],
+      "optionsHi": [
+        "12.5 m/s",
+        "15 m/s",
+        "10 m/s",
+        "8 m/s"
+      ],
+      "correctIndex": 2,
+      "trick": "km/h × 5/18 = 36×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q003",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 54 km/h into m/s.",
+      "questionHi": "54 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "17.5 m/s",
+        "15 m/s",
+        "13 m/s",
+        "20 m/s"
+      ],
+      "optionsHi": [
+        "17.5 m/s",
+        "15 m/s",
+        "13 m/s",
+        "20 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "km/h × 5/18 = 54×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q004",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 72 km/h into m/s.",
+      "questionHi": "72 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "20 m/s",
+        "25 m/s",
+        "22.5 m/s",
+        "18 m/s"
+      ],
+      "optionsHi": [
+        "20 m/s",
+        "25 m/s",
+        "22.5 m/s",
+        "18 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h × 5/18 = 72×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q005",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 90 km/h into m/s.",
+      "questionHi": "90 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "27.5 m/s",
+        "23 m/s",
+        "30 m/s",
+        "25 m/s"
+      ],
+      "optionsHi": [
+        "27.5 m/s",
+        "23 m/s",
+        "30 m/s",
+        "25 m/s"
+      ],
+      "correctIndex": 3,
+      "trick": "km/h × 5/18 = 90×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q006",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 108 km/h into m/s.",
+      "questionHi": "108 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "35 m/s",
+        "28 m/s",
+        "30 m/s",
+        "32.5 m/s"
+      ],
+      "optionsHi": [
+        "35 m/s",
+        "28 m/s",
+        "30 m/s",
+        "32.5 m/s"
+      ],
+      "correctIndex": 2,
+      "trick": "km/h × 5/18 = 108×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q007",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 126 km/h into m/s.",
+      "questionHi": "126 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "37.5 m/s",
+        "35 m/s",
+        "33 m/s",
+        "40 m/s"
+      ],
+      "optionsHi": [
+        "37.5 m/s",
+        "35 m/s",
+        "33 m/s",
+        "40 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "km/h × 5/18 = 126×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q008",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 144 km/h into m/s.",
+      "questionHi": "144 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "40 m/s",
+        "42.5 m/s",
+        "45 m/s",
+        "38 m/s"
+      ],
+      "optionsHi": [
+        "40 m/s",
+        "42.5 m/s",
+        "45 m/s",
+        "38 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h × 5/18 = 144×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q009",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 45 km/h into m/s.",
+      "questionHi": "45 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "10.5 m/s",
+        "17.5 m/s",
+        "12.5 m/s",
+        "15 m/s"
+      ],
+      "optionsHi": [
+        "10.5 m/s",
+        "17.5 m/s",
+        "12.5 m/s",
+        "15 m/s"
+      ],
+      "correctIndex": 2,
+      "trick": "km/h × 5/18 = 45×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q010",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 63 km/h into m/s.",
+      "questionHi": "63 किमी/घंटा की चाल को मी/से में बदलें।",
+      "optionsEn": [
+        "22.5 m/s",
+        "20 m/s",
+        "15.5 m/s",
+        "17.5 m/s"
+      ],
+      "optionsHi": [
+        "22.5 m/s",
+        "20 m/s",
+        "15.5 m/s",
+        "17.5 m/s"
+      ],
+      "correctIndex": 3,
+      "trick": "km/h × 5/18 = 63×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q011",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 5 m/s into km/h.",
+      "questionHi": "5 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "12 km/h",
+        "24 km/h",
+        "18 km/h",
+        "30 km/h"
+      ],
+      "optionsHi": [
+        "12 km/h",
+        "24 km/h",
+        "18 km/h",
+        "30 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "m/s × 18/5 = 5×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q012",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 10 m/s into km/h.",
+      "questionHi": "10 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "36 km/h",
+        "42 km/h",
+        "30 km/h",
+        "48 km/h"
+      ],
+      "optionsHi": [
+        "36 km/h",
+        "42 km/h",
+        "30 km/h",
+        "48 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "m/s × 18/5 = 10×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q013",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 15 m/s into km/h.",
+      "questionHi": "15 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "48 km/h",
+        "66 km/h",
+        "54 km/h",
+        "60 km/h"
+      ],
+      "optionsHi": [
+        "48 km/h",
+        "66 km/h",
+        "54 km/h",
+        "60 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "m/s × 18/5 = 15×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q014",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 20 m/s into km/h.",
+      "questionHi": "20 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "66 km/h",
+        "78 km/h",
+        "84 km/h",
+        "72 km/h"
+      ],
+      "optionsHi": [
+        "66 km/h",
+        "78 km/h",
+        "84 km/h",
+        "72 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "m/s × 18/5 = 20×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q015",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 25 m/s into km/h.",
+      "questionHi": "25 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "96 km/h",
+        "102 km/h",
+        "90 km/h",
+        "84 km/h"
+      ],
+      "optionsHi": [
+        "96 km/h",
+        "102 km/h",
+        "90 km/h",
+        "84 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "m/s × 18/5 = 25×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q016",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 30 m/s into km/h.",
+      "questionHi": "30 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "108 km/h",
+        "114 km/h",
+        "120 km/h",
+        "102 km/h"
+      ],
+      "optionsHi": [
+        "108 km/h",
+        "114 km/h",
+        "120 km/h",
+        "102 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "m/s × 18/5 = 30×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q017",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 35 m/s into km/h.",
+      "questionHi": "35 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "126 km/h",
+        "120 km/h",
+        "138 km/h",
+        "132 km/h"
+      ],
+      "optionsHi": [
+        "126 km/h",
+        "120 km/h",
+        "138 km/h",
+        "132 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "m/s × 18/5 = 35×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q018",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Convert a speed of 12.5 m/s into km/h.",
+      "questionHi": "12.5 मी/से की चाल को किमी/घंटा में बदलें।",
+      "optionsEn": [
+        "57 km/h",
+        "45 km/h",
+        "51 km/h",
+        "39 km/h"
+      ],
+      "optionsHi": [
+        "57 km/h",
+        "45 km/h",
+        "51 km/h",
+        "39 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "m/s × 18/5 = 12.5×18/5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q019",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 60 km/h for 4 hours. What distance does it cover?",
+      "questionHi": "एक कार 60 किमी/घंटा की स्थिर चाल से 4 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "225 km",
+        "270 km",
+        "240 km",
+        "260 km"
+      ],
+      "optionsHi": [
+        "225 km",
+        "270 km",
+        "240 km",
+        "260 km"
+      ],
+      "correctIndex": 2,
+      "trick": "D = S×T = 60×4"
+    },
+    {
+      "id": "quant_tsd_boats_100_q020",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 75 km/h for 3 hours. What distance does it cover?",
+      "questionHi": "एक कार 75 किमी/घंटा की स्थिर चाल से 3 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "255 km",
+        "210 km",
+        "245 km",
+        "225 km"
+      ],
+      "optionsHi": [
+        "255 km",
+        "210 km",
+        "245 km",
+        "225 km"
+      ],
+      "correctIndex": 3,
+      "trick": "D = S×T = 75×3"
+    },
+    {
+      "id": "quant_tsd_boats_100_q021",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 45 km/h for 6 hours. What distance does it cover?",
+      "questionHi": "एक कार 45 किमी/घंटा की स्थिर चाल से 6 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "300 km",
+        "290 km",
+        "270 km",
+        "255 km"
+      ],
+      "optionsHi": [
+        "300 km",
+        "290 km",
+        "270 km",
+        "255 km"
+      ],
+      "correctIndex": 2,
+      "trick": "D = S×T = 45×6"
+    },
+    {
+      "id": "quant_tsd_boats_100_q022",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 80 km/h for 2.5 hours. What distance does it cover?",
+      "questionHi": "एक कार 80 किमी/घंटा की स्थिर चाल से 2.5 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "220 km",
+        "200 km",
+        "230 km",
+        "185 km"
+      ],
+      "optionsHi": [
+        "220 km",
+        "200 km",
+        "230 km",
+        "185 km"
+      ],
+      "correctIndex": 1,
+      "trick": "D = S×T = 80×2.5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q023",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 54 km/h for 5 hours. What distance does it cover?",
+      "questionHi": "एक कार 54 किमी/घंटा की स्थिर चाल से 5 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "300 km",
+        "270 km",
+        "255 km",
+        "290 km"
+      ],
+      "optionsHi": [
+        "300 km",
+        "270 km",
+        "255 km",
+        "290 km"
+      ],
+      "correctIndex": 1,
+      "trick": "D = S×T = 54×5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q024",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 72 km/h for 3.5 hours. What distance does it cover?",
+      "questionHi": "एक कार 72 किमी/घंटा की स्थिर चाल से 3.5 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "237 km",
+        "252 km",
+        "272 km",
+        "282 km"
+      ],
+      "optionsHi": [
+        "237 km",
+        "252 km",
+        "272 km",
+        "282 km"
+      ],
+      "correctIndex": 1,
+      "trick": "D = S×T = 72×3.5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q025",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 90 km/h for 2 hours. What distance does it cover?",
+      "questionHi": "एक कार 90 किमी/घंटा की स्थिर चाल से 2 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "180 km",
+        "210 km",
+        "165 km",
+        "200 km"
+      ],
+      "optionsHi": [
+        "180 km",
+        "210 km",
+        "165 km",
+        "200 km"
+      ],
+      "correctIndex": 0,
+      "trick": "D = S×T = 90×2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q026",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 48 km/h for 5 hours. What distance does it cover?",
+      "questionHi": "एक कार 48 किमी/घंटा की स्थिर चाल से 5 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "240 km",
+        "270 km",
+        "260 km",
+        "225 km"
+      ],
+      "optionsHi": [
+        "240 km",
+        "270 km",
+        "260 km",
+        "225 km"
+      ],
+      "correctIndex": 0,
+      "trick": "D = S×T = 48×5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q027",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 65 km/h for 4 hours. What distance does it cover?",
+      "questionHi": "एक कार 65 किमी/घंटा की स्थिर चाल से 4 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "245 km",
+        "290 km",
+        "280 km",
+        "260 km"
+      ],
+      "optionsHi": [
+        "245 km",
+        "290 km",
+        "280 km",
+        "260 km"
+      ],
+      "correctIndex": 3,
+      "trick": "D = S×T = 65×4"
+    },
+    {
+      "id": "quant_tsd_boats_100_q028",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A car travels at a constant speed of 84 km/h for 2.5 hours. What distance does it cover?",
+      "questionHi": "एक कार 84 किमी/घंटा की स्थिर चाल से 2.5 घंटे चलती है। वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "240 km",
+        "195 km",
+        "210 km",
+        "230 km"
+      ],
+      "optionsHi": [
+        "240 km",
+        "195 km",
+        "210 km",
+        "230 km"
+      ],
+      "correctIndex": 2,
+      "trick": "D = S×T = 84×2.5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q029",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 20 km/h and returns at 30 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 20 किमी/घंटा की चाल से जाता है और 30 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "28 km/h",
+        "24 km/h",
+        "20 km/h",
+        "25 km/h"
+      ],
+      "optionsHi": [
+        "28 km/h",
+        "24 km/h",
+        "20 km/h",
+        "25 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×20×30)/(50)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q030",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 40 km/h and returns at 60 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 40 किमी/घंटा की चाल से जाता है और 60 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "48 km/h",
+        "44 km/h",
+        "52 km/h",
+        "50 km/h"
+      ],
+      "optionsHi": [
+        "48 km/h",
+        "44 km/h",
+        "52 km/h",
+        "50 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×40×60)/(100)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q031",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 30 km/h and returns at 60 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 30 किमी/घंटा की चाल से जाता है और 60 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "45 km/h",
+        "36 km/h",
+        "44 km/h",
+        "40 km/h"
+      ],
+      "optionsHi": [
+        "45 km/h",
+        "36 km/h",
+        "44 km/h",
+        "40 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×30×60)/(90)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q032",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 20 km/h and returns at 80 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 20 किमी/घंटा की चाल से जाता है और 80 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "32 km/h",
+        "28 km/h",
+        "50 km/h",
+        "36 km/h"
+      ],
+      "optionsHi": [
+        "32 km/h",
+        "28 km/h",
+        "50 km/h",
+        "36 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×20×80)/(100)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q033",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 40 km/h and returns at 120 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 40 किमी/घंटा की चाल से जाता है और 120 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "56 km/h",
+        "60 km/h",
+        "80 km/h",
+        "64 km/h"
+      ],
+      "optionsHi": [
+        "56 km/h",
+        "60 km/h",
+        "80 km/h",
+        "64 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×40×120)/(160)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q034",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 50 km/h and returns at 75 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 50 किमी/घंटा की चाल से जाता है और 75 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "64 km/h",
+        "62.5 km/h",
+        "56 km/h",
+        "60 km/h"
+      ],
+      "optionsHi": [
+        "64 km/h",
+        "62.5 km/h",
+        "56 km/h",
+        "60 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×50×75)/(125)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q035",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 36 km/h and returns at 54 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 36 किमी/घंटा की चाल से जाता है और 54 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "43.2 km/h",
+        "47.2 km/h",
+        "45 km/h",
+        "39.2 km/h"
+      ],
+      "optionsHi": [
+        "43.2 km/h",
+        "47.2 km/h",
+        "45 km/h",
+        "39.2 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×36×54)/(90)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q036",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 24 km/h and returns at 48 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 24 किमी/घंटा की चाल से जाता है और 48 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "28 km/h",
+        "36 km/h",
+        "32 km/h",
+        "40 km/h"
+      ],
+      "optionsHi": [
+        "28 km/h",
+        "36 km/h",
+        "32 km/h",
+        "40 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×24×48)/(72)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q037",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 60 km/h and returns at 90 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 60 किमी/घंटा की चाल से जाता है और 90 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "76 km/h",
+        "75 km/h",
+        "72 km/h",
+        "68 km/h"
+      ],
+      "optionsHi": [
+        "76 km/h",
+        "75 km/h",
+        "72 km/h",
+        "68 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×60×90)/(150)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q038",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A man goes from A to B at 10 km/h and returns at 40 km/h. Find his average speed for the whole journey.",
+      "questionHi": "एक व्यक्ति A से B तक 10 किमी/घंटा की चाल से जाता है और 40 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल ज्ञात करें।",
+      "optionsEn": [
+        "25 km/h",
+        "16 km/h",
+        "12 km/h",
+        "20 km/h"
+      ],
+      "optionsHi": [
+        "25 km/h",
+        "16 km/h",
+        "12 km/h",
+        "20 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal dist avg = 2ab/(a+b) = (2×10×40)/(50)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q039",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two cars start simultaneously from towns 270 km apart and move towards each other at 40 km/h and 50 km/h. After how many hours will they meet?",
+      "questionHi": "दो कारें 270 किमी दूर स्थित शहरों से एक-दूसरे की ओर क्रमशः 40 किमी/घंटा और 50 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?",
+      "optionsEn": [
+        "2.5 hours",
+        "3 hours",
+        "5 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "2.5 hours",
+        "3 hours",
+        "5 hours",
+        "4 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite: add speeds -> 270/(40+50)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q040",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two cars start simultaneously from towns 300 km apart and move towards each other at 30 km/h and 45 km/h. After how many hours will they meet?",
+      "questionHi": "दो कारें 300 किमी दूर स्थित शहरों से एक-दूसरे की ओर क्रमशः 30 किमी/घंटा और 45 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?",
+      "optionsEn": [
+        "6 hours",
+        "4 hours",
+        "5 hours",
+        "3.5 hours"
+      ],
+      "optionsHi": [
+        "6 hours",
+        "4 hours",
+        "5 hours",
+        "3.5 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite: add speeds -> 300/(30+45)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q041",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two cars start simultaneously from towns 360 km apart and move towards each other at 50 km/h and 70 km/h. After how many hours will they meet?",
+      "questionHi": "दो कारें 360 किमी दूर स्थित शहरों से एक-दूसरे की ओर क्रमशः 50 किमी/घंटा और 70 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?",
+      "optionsEn": [
+        "4 hours",
+        "2.5 hours",
+        "5 hours",
+        "3 hours"
+      ],
+      "optionsHi": [
+        "4 hours",
+        "2.5 hours",
+        "5 hours",
+        "3 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite: add speeds -> 360/(50+70)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q042",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two cars start simultaneously from towns 250 km apart and move towards each other at 60 km/h and 40 km/h. After how many hours will they meet?",
+      "questionHi": "दो कारें 250 किमी दूर स्थित शहरों से एक-दूसरे की ओर क्रमशः 60 किमी/घंटा और 40 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?",
+      "optionsEn": [
+        "2.5 hours",
+        "2 hours",
+        "3.5 hours",
+        "4.5 hours"
+      ],
+      "optionsHi": [
+        "2.5 hours",
+        "2 hours",
+        "3.5 hours",
+        "4.5 hours"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite: add speeds -> 250/(60+40)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q043",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two cars start simultaneously from towns 180 km apart and move towards each other at 35 km/h and 55 km/h. After how many hours will they meet?",
+      "questionHi": "दो कारें 180 किमी दूर स्थित शहरों से एक-दूसरे की ओर क्रमशः 35 किमी/घंटा और 55 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?",
+      "optionsEn": [
+        "4 hours",
+        "3 hours",
+        "1.5 hours",
+        "2 hours"
+      ],
+      "optionsHi": [
+        "4 hours",
+        "3 hours",
+        "1.5 hours",
+        "2 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite: add speeds -> 180/(35+55)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q044",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "Two cars start simultaneously from towns 320 km apart and move towards each other at 45 km/h and 35 km/h. After how many hours will they meet?",
+      "questionHi": "दो कारें 320 किमी दूर स्थित शहरों से एक-दूसरे की ओर क्रमशः 45 किमी/घंटा और 35 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?",
+      "optionsEn": [
+        "5 hours",
+        "3.5 hours",
+        "6 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "5 hours",
+        "3.5 hours",
+        "6 hours",
+        "4 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite: add speeds -> 320/(45+35)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q045",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A thief is 100 km ahead of a policeman. If the policeman chases at 60 km/h and the thief runs at 40 km/h, in how many hours will the policeman catch the thief?",
+      "questionHi": "एक चोर पुलिस से 100 किमी आगे है। यदि पुलिस 60 किमी/घंटा और चोर 40 किमी/घंटा से भागे, तो पुलिस चोर को कितने घंटे में पकड़ लेगी?",
+      "optionsEn": [
+        "7 hours",
+        "5 hours",
+        "4 hours",
+        "6 hours"
+      ],
+      "optionsHi": [
+        "7 hours",
+        "5 hours",
+        "4 hours",
+        "6 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "Same dir: subtract speeds -> 100/(60-40)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q046",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A thief is 150 km ahead of a policeman. If the policeman chases at 75 km/h and the thief runs at 50 km/h, in how many hours will the policeman catch the thief?",
+      "questionHi": "एक चोर पुलिस से 150 किमी आगे है। यदि पुलिस 75 किमी/घंटा और चोर 50 किमी/घंटा से भागे, तो पुलिस चोर को कितने घंटे में पकड़ लेगी?",
+      "optionsEn": [
+        "8 hours",
+        "7 hours",
+        "5 hours",
+        "6 hours"
+      ],
+      "optionsHi": [
+        "8 hours",
+        "7 hours",
+        "5 hours",
+        "6 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Same dir: subtract speeds -> 150/(75-50)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q047",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A thief is 120 km ahead of a policeman. If the policeman chases at 90 km/h and the thief runs at 60 km/h, in how many hours will the policeman catch the thief?",
+      "questionHi": "एक चोर पुलिस से 120 किमी आगे है। यदि पुलिस 90 किमी/घंटा और चोर 60 किमी/घंटा से भागे, तो पुलिस चोर को कितने घंटे में पकड़ लेगी?",
+      "optionsEn": [
+        "3 hours",
+        "5 hours",
+        "4 hours",
+        "6 hours"
+      ],
+      "optionsHi": [
+        "3 hours",
+        "5 hours",
+        "4 hours",
+        "6 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "Same dir: subtract speeds -> 120/(90-60)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q048",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A thief is 80 km ahead of a policeman. If the policeman chases at 55 km/h and the thief runs at 35 km/h, in how many hours will the policeman catch the thief?",
+      "questionHi": "एक चोर पुलिस से 80 किमी आगे है। यदि पुलिस 55 किमी/घंटा और चोर 35 किमी/घंटा से भागे, तो पुलिस चोर को कितने घंटे में पकड़ लेगी?",
+      "optionsEn": [
+        "4 hours",
+        "3 hours",
+        "5 hours",
+        "6 hours"
+      ],
+      "optionsHi": [
+        "4 hours",
+        "3 hours",
+        "5 hours",
+        "6 hours"
+      ],
+      "correctIndex": 0,
+      "trick": "Same dir: subtract speeds -> 80/(55-35)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q049",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A thief is 90 km ahead of a policeman. If the policeman chases at 80 km/h and the thief runs at 65 km/h, in how many hours will the policeman catch the thief?",
+      "questionHi": "एक चोर पुलिस से 90 किमी आगे है। यदि पुलिस 80 किमी/घंटा और चोर 65 किमी/घंटा से भागे, तो पुलिस चोर को कितने घंटे में पकड़ लेगी?",
+      "optionsEn": [
+        "7 hours",
+        "5 hours",
+        "8 hours",
+        "6 hours"
+      ],
+      "optionsHi": [
+        "7 hours",
+        "5 hours",
+        "8 hours",
+        "6 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Same dir: subtract speeds -> 90/(80-65)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q050",
+      "ruleId": 0,
+      "topic": "Time Speed Distance",
+      "questionEn": "A thief is 60 km ahead of a policeman. If the policeman chases at 48 km/h and the thief runs at 36 km/h, in how many hours will the policeman catch the thief?",
+      "questionHi": "एक चोर पुलिस से 60 किमी आगे है। यदि पुलिस 48 किमी/घंटा और चोर 36 किमी/घंटा से भागे, तो पुलिस चोर को कितने घंटे में पकड़ लेगी?",
+      "optionsEn": [
+        "5 hours",
+        "6 hours",
+        "4 hours",
+        "7 hours"
+      ],
+      "optionsHi": [
+        "5 hours",
+        "6 hours",
+        "4 hours",
+        "7 hours"
+      ],
+      "correctIndex": 0,
+      "trick": "Same dir: subtract speeds -> 60/(48-36)"
+    },
+    {
+      "id": "quant_tsd_boats_100_q051",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 150 m long is running at 54 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "150 मीटर लंबी एक ट्रेन 54 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "15 seconds",
+        "8 seconds",
+        "12 seconds",
+        "10 seconds"
+      ],
+      "optionsHi": [
+        "15 seconds",
+        "8 seconds",
+        "12 seconds",
+        "10 seconds"
+      ],
+      "correctIndex": 3,
+      "trick": "Time = L/(S×5/18) = 150/15"
+    },
+    {
+      "id": "quant_tsd_boats_100_q052",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 200 m long is running at 72 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "200 मीटर लंबी एक ट्रेन 72 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "15 seconds",
+        "10 seconds",
+        "8 seconds",
+        "12 seconds"
+      ],
+      "optionsHi": [
+        "15 seconds",
+        "10 seconds",
+        "8 seconds",
+        "12 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Time = L/(S×5/18) = 200/20"
+    },
+    {
+      "id": "quant_tsd_boats_100_q053",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 180 m long is running at 36 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "180 मीटर लंबी एक ट्रेन 36 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "23 seconds",
+        "16 seconds",
+        "20 seconds",
+        "18 seconds"
+      ],
+      "optionsHi": [
+        "23 seconds",
+        "16 seconds",
+        "20 seconds",
+        "18 seconds"
+      ],
+      "correctIndex": 3,
+      "trick": "Time = L/(S×5/18) = 180/10"
+    },
+    {
+      "id": "quant_tsd_boats_100_q054",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 250 m long is running at 90 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "250 मीटर लंबी एक ट्रेन 90 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "12 seconds",
+        "8 seconds",
+        "10 seconds",
+        "15 seconds"
+      ],
+      "optionsHi": [
+        "12 seconds",
+        "8 seconds",
+        "10 seconds",
+        "15 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Time = L/(S×5/18) = 250/25"
+    },
+    {
+      "id": "quant_tsd_boats_100_q055",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 300 m long is running at 54 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "300 मीटर लंबी एक ट्रेन 54 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "25 seconds",
+        "20 seconds",
+        "18 seconds",
+        "22 seconds"
+      ],
+      "optionsHi": [
+        "25 seconds",
+        "20 seconds",
+        "18 seconds",
+        "22 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Time = L/(S×5/18) = 300/15"
+    },
+    {
+      "id": "quant_tsd_boats_100_q056",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 120 m long is running at 72 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "120 मीटर लंबी एक ट्रेन 72 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "11 seconds",
+        "8 seconds",
+        "4 seconds",
+        "6 seconds"
+      ],
+      "optionsHi": [
+        "11 seconds",
+        "8 seconds",
+        "4 seconds",
+        "6 seconds"
+      ],
+      "correctIndex": 3,
+      "trick": "Time = L/(S×5/18) = 120/20"
+    },
+    {
+      "id": "quant_tsd_boats_100_q057",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 240 m long is running at 36 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "240 मीटर लंबी एक ट्रेन 36 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "24 seconds",
+        "26 seconds",
+        "22 seconds",
+        "29 seconds"
+      ],
+      "optionsHi": [
+        "24 seconds",
+        "26 seconds",
+        "22 seconds",
+        "29 seconds"
+      ],
+      "correctIndex": 0,
+      "trick": "Time = L/(S×5/18) = 240/10"
+    },
+    {
+      "id": "quant_tsd_boats_100_q058",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 350 m long is running at 90 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "350 मीटर लंबी एक ट्रेन 90 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "16 seconds",
+        "14 seconds",
+        "12 seconds",
+        "19 seconds"
+      ],
+      "optionsHi": [
+        "16 seconds",
+        "14 seconds",
+        "12 seconds",
+        "19 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Time = L/(S×5/18) = 350/25"
+    },
+    {
+      "id": "quant_tsd_boats_100_q059",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 400 m long is running at 72 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "400 मीटर लंबी एक ट्रेन 72 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "22 seconds",
+        "25 seconds",
+        "20 seconds",
+        "18 seconds"
+      ],
+      "optionsHi": [
+        "22 seconds",
+        "25 seconds",
+        "20 seconds",
+        "18 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Time = L/(S×5/18) = 400/20"
+    },
+    {
+      "id": "quant_tsd_boats_100_q060",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 225 m long is running at 54 km/h. How much time will it take to cross a stationary pole?",
+      "questionHi": "225 मीटर लंबी एक ट्रेन 54 किमी/घंटा की चाल से चल रही है। एक खंभे को पार करने में उसे कितना समय लगेगा?",
+      "optionsEn": [
+        "17 seconds",
+        "15 seconds",
+        "13 seconds",
+        "20 seconds"
+      ],
+      "optionsHi": [
+        "17 seconds",
+        "15 seconds",
+        "13 seconds",
+        "20 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Time = L/(S×5/18) = 225/15"
+    },
+    {
+      "id": "quant_tsd_boats_100_q061",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 150 m long running at 72 km/h crosses a platform of length 250 m. Find the time taken.",
+      "questionHi": "72 किमी/घंटा की चाल से चलती 150 मीटर लंबी ट्रेन 250 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "24 seconds",
+        "16 seconds",
+        "20 seconds",
+        "7.5 seconds"
+      ],
+      "optionsHi": [
+        "24 seconds",
+        "16 seconds",
+        "20 seconds",
+        "7.5 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Total dist = 150+250=400 m; speed = 20 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q062",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 200 m long running at 90 km/h crosses a platform of length 300 m. Find the time taken.",
+      "questionHi": "90 किमी/घंटा की चाल से चलती 200 मीटर लंबी ट्रेन 300 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "8 seconds",
+        "20 seconds",
+        "16 seconds",
+        "24 seconds"
+      ],
+      "optionsHi": [
+        "8 seconds",
+        "20 seconds",
+        "16 seconds",
+        "24 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Total dist = 200+300=500 m; speed = 25 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q063",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 180 m long running at 36 km/h crosses a platform of length 220 m. Find the time taken.",
+      "questionHi": "36 किमी/घंटा की चाल से चलती 180 मीटर लंबी ट्रेन 220 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "36 seconds",
+        "40 seconds",
+        "44 seconds",
+        "18 seconds"
+      ],
+      "optionsHi": [
+        "36 seconds",
+        "40 seconds",
+        "44 seconds",
+        "18 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Total dist = 180+220=400 m; speed = 10 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q064",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 120 m long running at 54 km/h crosses a platform of length 180 m. Find the time taken.",
+      "questionHi": "54 किमी/घंटा की चाल से चलती 120 मीटर लंबी ट्रेन 180 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "8 seconds",
+        "24 seconds",
+        "20 seconds",
+        "16 seconds"
+      ],
+      "optionsHi": [
+        "8 seconds",
+        "24 seconds",
+        "20 seconds",
+        "16 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Total dist = 120+180=300 m; speed = 15 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q065",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 250 m long running at 72 km/h crosses a platform of length 150 m. Find the time taken.",
+      "questionHi": "72 किमी/घंटा की चाल से चलती 250 मीटर लंबी ट्रेन 150 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "16 seconds",
+        "24 seconds",
+        "20 seconds",
+        "12.5 seconds"
+      ],
+      "optionsHi": [
+        "16 seconds",
+        "24 seconds",
+        "20 seconds",
+        "12.5 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Total dist = 250+150=400 m; speed = 20 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q066",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 300 m long running at 90 km/h crosses a platform of length 200 m. Find the time taken.",
+      "questionHi": "90 किमी/घंटा की चाल से चलती 300 मीटर लंबी ट्रेन 200 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "16 seconds",
+        "20 seconds",
+        "24 seconds",
+        "12 seconds"
+      ],
+      "optionsHi": [
+        "16 seconds",
+        "20 seconds",
+        "24 seconds",
+        "12 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Total dist = 300+200=500 m; speed = 25 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q067",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 160 m long running at 72 km/h crosses a platform of length 240 m. Find the time taken.",
+      "questionHi": "72 किमी/घंटा की चाल से चलती 160 मीटर लंबी ट्रेन 240 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "20 seconds",
+        "8 seconds",
+        "16 seconds",
+        "24 seconds"
+      ],
+      "optionsHi": [
+        "20 seconds",
+        "8 seconds",
+        "16 seconds",
+        "24 seconds"
+      ],
+      "correctIndex": 0,
+      "trick": "Total dist = 160+240=400 m; speed = 20 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q068",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 210 m long running at 36 km/h crosses a platform of length 190 m. Find the time taken.",
+      "questionHi": "36 किमी/घंटा की चाल से चलती 210 मीटर लंबी ट्रेन 190 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "44 seconds",
+        "21 seconds",
+        "40 seconds",
+        "36 seconds"
+      ],
+      "optionsHi": [
+        "44 seconds",
+        "21 seconds",
+        "40 seconds",
+        "36 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Total dist = 210+190=400 m; speed = 10 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q069",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 140 m long running at 54 km/h crosses a platform of length 160 m. Find the time taken.",
+      "questionHi": "54 किमी/घंटा की चाल से चलती 140 मीटर लंबी ट्रेन 160 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "9.33 seconds",
+        "20 seconds",
+        "24 seconds",
+        "16 seconds"
+      ],
+      "optionsHi": [
+        "9.33 seconds",
+        "20 seconds",
+        "24 seconds",
+        "16 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Total dist = 140+160=300 m; speed = 15 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q070",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A train 280 m long running at 90 km/h crosses a platform of length 220 m. Find the time taken.",
+      "questionHi": "90 किमी/घंटा की चाल से चलती 280 मीटर लंबी ट्रेन 220 मीटर लंबे प्लेटफॉर्म को कितने समय में पार करेगी?",
+      "optionsEn": [
+        "11.2 seconds",
+        "24 seconds",
+        "20 seconds",
+        "16 seconds"
+      ],
+      "optionsHi": [
+        "11.2 seconds",
+        "24 seconds",
+        "20 seconds",
+        "16 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Total dist = 280+220=500 m; speed = 25 m/s"
+    },
+    {
+      "id": "quant_tsd_boats_100_q071",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "Two trains of lengths 120 m and 180 m are moving in opposite directions at 54 km/h and 36 km/h. In how many seconds will they cross each other?",
+      "questionHi": "120 मी और 180 मी लंबी दो ट्रेनें क्रमशः 54 किमी/घंटा और 36 किमी/घंटा की चाल से विपरीत दिशाओं में चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "18 seconds",
+        "9 seconds",
+        "15 seconds",
+        "12 seconds"
+      ],
+      "optionsHi": [
+        "18 seconds",
+        "9 seconds",
+        "15 seconds",
+        "12 seconds"
+      ],
+      "correctIndex": 3,
+      "trick": "Dist = 300m, Rel speed = (54+36)×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q072",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "Two trains of lengths 150 m and 150 m are moving in opposite directions at 45 km/h and 27 km/h. In how many seconds will they cross each other?",
+      "questionHi": "150 मी और 150 मी लंबी दो ट्रेनें क्रमशः 45 किमी/घंटा और 27 किमी/घंटा की चाल से विपरीत दिशाओं में चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "15 seconds",
+        "21 seconds",
+        "18 seconds",
+        "12 seconds"
+      ],
+      "optionsHi": [
+        "15 seconds",
+        "21 seconds",
+        "18 seconds",
+        "12 seconds"
+      ],
+      "correctIndex": 0,
+      "trick": "Dist = 300m, Rel speed = (45+27)×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q073",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "Two trains of lengths 200 m and 160 m are moving in opposite directions at 60 km/h and 48 km/h. In how many seconds will they cross each other?",
+      "questionHi": "200 मी और 160 मी लंबी दो ट्रेनें क्रमशः 60 किमी/घंटा और 48 किमी/घंटा की चाल से विपरीत दिशाओं में चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "9 seconds",
+        "15 seconds",
+        "12 seconds",
+        "18 seconds"
+      ],
+      "optionsHi": [
+        "9 seconds",
+        "15 seconds",
+        "12 seconds",
+        "18 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Dist = 360m, Rel speed = (60+48)×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q074",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "Two trains of lengths 150 m and 150 m are moving in the same direction at 72 km/h and 36 km/h. In how many seconds will they cross each other?",
+      "questionHi": "150 मी और 150 मी लंबी दो ट्रेनें क्रमशः 72 किमी/घंटा और 36 किमी/घंटा की चाल से समान दिशा में चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "27 seconds",
+        "30 seconds",
+        "33 seconds",
+        "36 seconds"
+      ],
+      "optionsHi": [
+        "27 seconds",
+        "30 seconds",
+        "33 seconds",
+        "36 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Dist = 300m, Rel speed = (72-36)×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q075",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "Two trains of lengths 180 m and 120 m are moving in the same direction at 63 km/h and 45 km/h. In how many seconds will they cross each other?",
+      "questionHi": "180 मी और 120 मी लंबी दो ट्रेनें क्रमशः 63 किमी/घंटा और 45 किमी/घंटा की चाल से समान दिशा में चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "63 seconds",
+        "57 seconds",
+        "60 seconds",
+        "66 seconds"
+      ],
+      "optionsHi": [
+        "63 seconds",
+        "57 seconds",
+        "60 seconds",
+        "66 seconds"
+      ],
+      "correctIndex": 2,
+      "trick": "Dist = 300m, Rel speed = (63-45)×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q076",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "Two trains of lengths 200 m and 160 m are moving in the same direction at 90 km/h and 54 km/h. In how many seconds will they cross each other?",
+      "questionHi": "200 मी और 160 मी लंबी दो ट्रेनें क्रमशः 90 किमी/घंटा और 54 किमी/घंटा की चाल से समान दिशा में चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+      "optionsEn": [
+        "36 seconds",
+        "42 seconds",
+        "33 seconds",
+        "39 seconds"
+      ],
+      "optionsHi": [
+        "36 seconds",
+        "42 seconds",
+        "33 seconds",
+        "39 seconds"
+      ],
+      "correctIndex": 0,
+      "trick": "Dist = 360m, Rel speed = (90-54)×5/18"
+    },
+    {
+      "id": "quant_tsd_boats_100_q077",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. Find the downstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 12 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। धारा के अनुकूल (डाउनस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "17 km/h",
+        "15 km/h",
+        "9 km/h",
+        "13 km/h"
+      ],
+      "optionsHi": [
+        "17 km/h",
+        "15 km/h",
+        "9 km/h",
+        "13 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Downstream = B + W = 12 + 3"
+    },
+    {
+      "id": "quant_tsd_boats_100_q078",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 15 km/h and the speed of the stream is 5 km/h. Find the downstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 15 किमी/घंटा और धारा की चाल 5 किमी/घंटा है। धारा के अनुकूल (डाउनस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "20 km/h",
+        "18 km/h",
+        "10 km/h",
+        "22 km/h"
+      ],
+      "optionsHi": [
+        "20 km/h",
+        "18 km/h",
+        "10 km/h",
+        "22 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Downstream = B + W = 15 + 5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q079",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. Find the downstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 10 किमी/घंटा और धारा की चाल 2 किमी/घंटा है। धारा के अनुकूल (डाउनस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "14 km/h",
+        "12 km/h",
+        "8 km/h",
+        "10 km/h"
+      ],
+      "optionsHi": [
+        "14 km/h",
+        "12 km/h",
+        "8 km/h",
+        "10 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Downstream = B + W = 10 + 2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q080",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 18 km/h and the speed of the stream is 4 km/h. Find the downstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 18 किमी/घंटा और धारा की चाल 4 किमी/घंटा है। धारा के अनुकूल (डाउनस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "20 km/h",
+        "14 km/h",
+        "24 km/h",
+        "22 km/h"
+      ],
+      "optionsHi": [
+        "20 km/h",
+        "14 km/h",
+        "24 km/h",
+        "22 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Downstream = B + W = 18 + 4"
+    },
+    {
+      "id": "quant_tsd_boats_100_q081",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 14 km/h and the speed of the stream is 4 km/h. Find the upstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 14 किमी/घंटा और धारा की चाल 4 किमी/घंटा है। धारा के प्रतिकूल (अपस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "12 km/h",
+        "10 km/h",
+        "8 km/h",
+        "18 km/h"
+      ],
+      "optionsHi": [
+        "12 km/h",
+        "10 km/h",
+        "8 km/h",
+        "18 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Upstream = B - W = 14 - 4"
+    },
+    {
+      "id": "quant_tsd_boats_100_q082",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 16 km/h and the speed of the stream is 3 km/h. Find the upstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 16 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। धारा के प्रतिकूल (अपस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "15 km/h",
+        "19 km/h",
+        "11 km/h",
+        "13 km/h"
+      ],
+      "optionsHi": [
+        "15 km/h",
+        "19 km/h",
+        "11 km/h",
+        "13 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Upstream = B - W = 16 - 3"
+    },
+    {
+      "id": "quant_tsd_boats_100_q083",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 20 km/h and the speed of the stream is 6 km/h. Find the upstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 20 किमी/घंटा और धारा की चाल 6 किमी/घंटा है। धारा के प्रतिकूल (अपस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "12 km/h",
+        "26 km/h",
+        "14 km/h",
+        "16 km/h"
+      ],
+      "optionsHi": [
+        "12 km/h",
+        "26 km/h",
+        "14 km/h",
+        "16 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "Upstream = B - W = 20 - 6"
+    },
+    {
+      "id": "quant_tsd_boats_100_q084",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "The speed of a boat in still water is 11 km/h and the speed of the stream is 2.5 km/h. Find the upstream speed.",
+      "questionHi": "शांत जल में नाव की चाल 11 किमी/घंटा और धारा की चाल 2.5 किमी/घंटा है। धारा के प्रतिकूल (अपस्ट्रीम) चाल ज्ञात करें।",
+      "optionsEn": [
+        "10.5 km/h",
+        "8.5 km/h",
+        "13.5 km/h",
+        "6.5 km/h"
+      ],
+      "optionsHi": [
+        "10.5 km/h",
+        "8.5 km/h",
+        "13.5 km/h",
+        "6.5 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Upstream = B - W = 11 - 2.5"
+    },
+    {
+      "id": "quant_tsd_boats_100_q085",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 16 km/h and upstream at 10 km/h. Find the speed of the boat in still water.",
+      "questionHi": "एक नाव धारा के अनुकूल 16 किमी/घंटा और प्रतिकूल 10 किमी/घंटा की चाल से चलती है। शांत जल में नाव की चाल ज्ञात करें।",
+      "optionsEn": [
+        "3 km/h",
+        "11 km/h",
+        "13 km/h",
+        "15 km/h"
+      ],
+      "optionsHi": [
+        "3 km/h",
+        "11 km/h",
+        "13 km/h",
+        "15 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "Boat = (D+U)/2 = (16+10)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q086",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 20 km/h and upstream at 12 km/h. Find the speed of the boat in still water.",
+      "questionHi": "एक नाव धारा के अनुकूल 20 किमी/घंटा और प्रतिकूल 12 किमी/घंटा की चाल से चलती है। शांत जल में नाव की चाल ज्ञात करें।",
+      "optionsEn": [
+        "16 km/h",
+        "4 km/h",
+        "14 km/h",
+        "18 km/h"
+      ],
+      "optionsHi": [
+        "16 km/h",
+        "4 km/h",
+        "14 km/h",
+        "18 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Boat = (D+U)/2 = (20+12)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q087",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 18 km/h and upstream at 6 km/h. Find the speed of the boat in still water.",
+      "questionHi": "एक नाव धारा के अनुकूल 18 किमी/घंटा और प्रतिकूल 6 किमी/घंटा की चाल से चलती है। शांत जल में नाव की चाल ज्ञात करें।",
+      "optionsEn": [
+        "10 km/h",
+        "12 km/h",
+        "14 km/h",
+        "6 km/h"
+      ],
+      "optionsHi": [
+        "10 km/h",
+        "12 km/h",
+        "14 km/h",
+        "6 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Boat = (D+U)/2 = (18+6)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q088",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 14 km/h and upstream at 8 km/h. Find the speed of the boat in still water.",
+      "questionHi": "एक नाव धारा के अनुकूल 14 किमी/घंटा और प्रतिकूल 8 किमी/घंटा की चाल से चलती है। शांत जल में नाव की चाल ज्ञात करें।",
+      "optionsEn": [
+        "11 km/h",
+        "3 km/h",
+        "9 km/h",
+        "13 km/h"
+      ],
+      "optionsHi": [
+        "11 km/h",
+        "3 km/h",
+        "9 km/h",
+        "13 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Boat = (D+U)/2 = (14+8)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q089",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 22 km/h and upstream at 10 km/h. Find the speed of the boat in still water.",
+      "questionHi": "एक नाव धारा के अनुकूल 22 किमी/घंटा और प्रतिकूल 10 किमी/घंटा की चाल से चलती है। शांत जल में नाव की चाल ज्ञात करें।",
+      "optionsEn": [
+        "14 km/h",
+        "16 km/h",
+        "18 km/h",
+        "6 km/h"
+      ],
+      "optionsHi": [
+        "14 km/h",
+        "16 km/h",
+        "18 km/h",
+        "6 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Boat = (D+U)/2 = (22+10)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q090",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 16 km/h and upstream at 10 km/h. Find the speed of the stream.",
+      "questionHi": "एक नाव धारा के अनुकूल 16 किमी/घंटा और प्रतिकूल 10 किमी/घंटा की चाल से चलती है। धारा की चाल ज्ञात करें।",
+      "optionsEn": [
+        "4 km/h",
+        "13 km/h",
+        "3 km/h",
+        "5 km/h"
+      ],
+      "optionsHi": [
+        "4 km/h",
+        "13 km/h",
+        "3 km/h",
+        "5 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "Stream = (D-U)/2 = (16-10)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q091",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 20 km/h and upstream at 12 km/h. Find the speed of the stream.",
+      "questionHi": "एक नाव धारा के अनुकूल 20 किमी/घंटा और प्रतिकूल 12 किमी/घंटा की चाल से चलती है। धारा की चाल ज्ञात करें।",
+      "optionsEn": [
+        "5 km/h",
+        "16 km/h",
+        "6 km/h",
+        "4 km/h"
+      ],
+      "optionsHi": [
+        "5 km/h",
+        "16 km/h",
+        "6 km/h",
+        "4 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Stream = (D-U)/2 = (20-12)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q092",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 18 km/h and upstream at 6 km/h. Find the speed of the stream.",
+      "questionHi": "एक नाव धारा के अनुकूल 18 किमी/घंटा और प्रतिकूल 6 किमी/घंटा की चाल से चलती है। धारा की चाल ज्ञात करें।",
+      "optionsEn": [
+        "6 km/h",
+        "12 km/h",
+        "8 km/h",
+        "7 km/h"
+      ],
+      "optionsHi": [
+        "6 km/h",
+        "12 km/h",
+        "8 km/h",
+        "7 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Stream = (D-U)/2 = (18-6)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q093",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 14 km/h and upstream at 8 km/h. Find the speed of the stream.",
+      "questionHi": "एक नाव धारा के अनुकूल 14 किमी/घंटा और प्रतिकूल 8 किमी/घंटा की चाल से चलती है। धारा की चाल ज्ञात करें।",
+      "optionsEn": [
+        "4 km/h",
+        "5 km/h",
+        "11 km/h",
+        "3 km/h"
+      ],
+      "optionsHi": [
+        "4 km/h",
+        "5 km/h",
+        "11 km/h",
+        "3 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Stream = (D-U)/2 = (14-8)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q094",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat travels downstream at 24 km/h and upstream at 14 km/h. Find the speed of the stream.",
+      "questionHi": "एक नाव धारा के अनुकूल 24 किमी/घंटा और प्रतिकूल 14 किमी/घंटा की चाल से चलती है। धारा की चाल ज्ञात करें।",
+      "optionsEn": [
+        "6 km/h",
+        "5 km/h",
+        "19 km/h",
+        "7 km/h"
+      ],
+      "optionsHi": [
+        "6 km/h",
+        "5 km/h",
+        "19 km/h",
+        "7 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Stream = (D-U)/2 = (24-14)/2"
+    },
+    {
+      "id": "quant_tsd_boats_100_q095",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat has speed 12 km/h in still water and stream speed 3 km/h. How long will it take to travel 45 km downstream?",
+      "questionHi": "शांत जल में नाव की चाल 12 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। धारा के अनुकूल 45 किमी जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "3 hours",
+        "5 hours",
+        "2 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "3 hours",
+        "5 hours",
+        "2 hours",
+        "4 hours"
+      ],
+      "correctIndex": 0,
+      "trick": "Speed = 12+3=15; Time = 45/15"
+    },
+    {
+      "id": "quant_tsd_boats_100_q096",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat has speed 10 km/h in still water and stream speed 2 km/h. How long will it take to travel 36 km downstream?",
+      "questionHi": "शांत जल में नाव की चाल 10 किमी/घंटा और धारा की चाल 2 किमी/घंटा है। धारा के अनुकूल 36 किमी जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "4 hours",
+        "2 hours",
+        "3 hours",
+        "5 hours"
+      ],
+      "optionsHi": [
+        "4 hours",
+        "2 hours",
+        "3 hours",
+        "5 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "Speed = 10+2=12; Time = 36/12"
+    },
+    {
+      "id": "quant_tsd_boats_100_q097",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat has speed 15 km/h in still water and stream speed 5 km/h. How long will it take to travel 60 km downstream?",
+      "questionHi": "शांत जल में नाव की चाल 15 किमी/घंटा और धारा की चाल 5 किमी/घंटा है। धारा के अनुकूल 60 किमी जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "2 hours",
+        "4 hours",
+        "5 hours",
+        "3 hours"
+      ],
+      "optionsHi": [
+        "2 hours",
+        "4 hours",
+        "5 hours",
+        "3 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 15+5=20; Time = 60/20"
+    },
+    {
+      "id": "quant_tsd_boats_100_q098",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat has speed 14 km/h in still water and stream speed 4 km/h. How long will it take to travel 40 km upstream?",
+      "questionHi": "शांत जल में नाव की चाल 14 किमी/घंटा और धारा की चाल 4 किमी/घंटा है। धारा के प्रतिकूल 40 किमी जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "5 hours",
+        "3 hours",
+        "6 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "5 hours",
+        "3 hours",
+        "6 hours",
+        "4 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 14-4=10; Time = 40/10"
+    },
+    {
+      "id": "quant_tsd_boats_100_q099",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat has speed 16 km/h in still water and stream speed 4 km/h. How long will it take to travel 48 km upstream?",
+      "questionHi": "शांत जल में नाव की चाल 16 किमी/घंटा और धारा की चाल 4 किमी/घंटा है। धारा के प्रतिकूल 48 किमी जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "6 hours",
+        "3 hours",
+        "5 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "6 hours",
+        "3 hours",
+        "5 hours",
+        "4 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 16-4=12; Time = 48/12"
+    },
+    {
+      "id": "quant_tsd_boats_100_q100",
+      "ruleId": 0,
+      "topic": "Boats and Streams",
+      "questionEn": "A boat has speed 18 km/h in still water and stream speed 3 km/h. How long will it take to travel 60 km upstream?",
+      "questionHi": "शांत जल में नाव की चाल 18 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। धारा के प्रतिकूल 60 किमी जाने में कितना समय लगेगा?",
+      "optionsEn": [
+        "5 hours",
+        "3 hours",
+        "6 hours",
+        "4 hours"
+      ],
+      "optionsHi": [
+        "5 hours",
+        "3 hours",
+        "6 hours",
+        "4 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 18-3=15; Time = 60/15"
+    }
+  ]
+}

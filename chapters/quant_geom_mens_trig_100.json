@@ -1,0 +1,2115 @@
+{
+  "id": "quant_geom_mens_trig_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Geometry, Mensuration & Trigonometry (100 PRE PYQs)",
+  "subtitle": "PRE triplets, cyclic quads, volumes & identities",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "quant_geom_mens_trig_100_q001",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of interior angles of a polygon with 3 sides?",
+      "questionHi": "3 भुजाओं वाले बहुभुज के अंतः कोणों का योग कितना होता है?",
+      "optionsEn": [
+        "0°",
+        "360°",
+        "540°",
+        "180°"
+      ],
+      "optionsHi": [
+        "0°",
+        "360°",
+        "540°",
+        "180°"
+      ],
+      "correctIndex": 3,
+      "trick": "(n-2)×180 = (1)×180"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q002",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of interior angles of a polygon with 4 sides?",
+      "questionHi": "4 भुजाओं वाले बहुभुज के अंतः कोणों का योग कितना होता है?",
+      "optionsEn": [
+        "180°",
+        "540°",
+        "720°",
+        "360°"
+      ],
+      "optionsHi": [
+        "180°",
+        "540°",
+        "720°",
+        "360°"
+      ],
+      "correctIndex": 3,
+      "trick": "(n-2)×180 = (2)×180"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q003",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of interior angles of a polygon with 5 sides?",
+      "questionHi": "5 भुजाओं वाले बहुभुज के अंतः कोणों का योग कितना होता है?",
+      "optionsEn": [
+        "360°",
+        "540°",
+        "720°",
+        "900°"
+      ],
+      "optionsHi": [
+        "360°",
+        "540°",
+        "720°",
+        "900°"
+      ],
+      "correctIndex": 1,
+      "trick": "(n-2)×180 = (3)×180"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q004",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of interior angles of a polygon with 6 sides?",
+      "questionHi": "6 भुजाओं वाले बहुभुज के अंतः कोणों का योग कितना होता है?",
+      "optionsEn": [
+        "720°",
+        "1080°",
+        "540°",
+        "900°"
+      ],
+      "optionsHi": [
+        "720°",
+        "1080°",
+        "540°",
+        "900°"
+      ],
+      "correctIndex": 0,
+      "trick": "(n-2)×180 = (4)×180"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q005",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of interior angles of a polygon with 8 sides?",
+      "questionHi": "8 भुजाओं वाले बहुभुज के अंतः कोणों का योग कितना होता है?",
+      "optionsEn": [
+        "900°",
+        "1260°",
+        "1080°",
+        "1440°"
+      ],
+      "optionsHi": [
+        "900°",
+        "1260°",
+        "1080°",
+        "1440°"
+      ],
+      "correctIndex": 2,
+      "trick": "(n-2)×180 = (6)×180"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q006",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of interior angles of a polygon with 10 sides?",
+      "questionHi": "10 भुजाओं वाले बहुभुज के अंतः कोणों का योग कितना होता है?",
+      "optionsEn": [
+        "1260°",
+        "1800°",
+        "1620°",
+        "1440°"
+      ],
+      "optionsHi": [
+        "1260°",
+        "1800°",
+        "1620°",
+        "1440°"
+      ],
+      "correctIndex": 3,
+      "trick": "(n-2)×180 = (8)×180"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q007",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is each exterior angle of a regular polygon with 4 sides?",
+      "questionHi": "4 भुजाओं वाले सम बहुभुज का प्रत्येक बाह्य कोण कितना होता है?",
+      "optionsEn": [
+        "90°",
+        "80°",
+        "100°",
+        "110°"
+      ],
+      "optionsHi": [
+        "90°",
+        "80°",
+        "100°",
+        "110°"
+      ],
+      "correctIndex": 0,
+      "trick": "360/n = 360/4"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q008",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is each exterior angle of a regular polygon with 5 sides?",
+      "questionHi": "5 भुजाओं वाले सम बहुभुज का प्रत्येक बाह्य कोण कितना होता है?",
+      "optionsEn": [
+        "108°",
+        "82°",
+        "72°",
+        "62°"
+      ],
+      "optionsHi": [
+        "108°",
+        "82°",
+        "72°",
+        "62°"
+      ],
+      "correctIndex": 2,
+      "trick": "360/n = 360/5"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q009",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is each exterior angle of a regular polygon with 6 sides?",
+      "questionHi": "6 भुजाओं वाले सम बहुभुज का प्रत्येक बाह्य कोण कितना होता है?",
+      "optionsEn": [
+        "120°",
+        "60°",
+        "70°",
+        "50°"
+      ],
+      "optionsHi": [
+        "120°",
+        "60°",
+        "70°",
+        "50°"
+      ],
+      "correctIndex": 1,
+      "trick": "360/n = 360/6"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q010",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is each exterior angle of a regular polygon with 8 sides?",
+      "questionHi": "8 भुजाओं वाले सम बहुभुज का प्रत्येक बाह्य कोण कितना होता है?",
+      "optionsEn": [
+        "55°",
+        "45°",
+        "135°",
+        "35°"
+      ],
+      "optionsHi": [
+        "55°",
+        "45°",
+        "135°",
+        "35°"
+      ],
+      "correctIndex": 1,
+      "trick": "360/n = 360/8"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q011",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is each exterior angle of a regular polygon with 9 sides?",
+      "questionHi": "9 भुजाओं वाले सम बहुभुज का प्रत्येक बाह्य कोण कितना होता है?",
+      "optionsEn": [
+        "40°",
+        "50°",
+        "30°",
+        "140°"
+      ],
+      "optionsHi": [
+        "40°",
+        "50°",
+        "30°",
+        "140°"
+      ],
+      "correctIndex": 0,
+      "trick": "360/n = 360/9"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q012",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is each exterior angle of a regular polygon with 12 sides?",
+      "questionHi": "12 भुजाओं वाले सम बहुभुज का प्रत्येक बाह्य कोण कितना होता है?",
+      "optionsEn": [
+        "40°",
+        "20°",
+        "30°",
+        "150°"
+      ],
+      "optionsHi": [
+        "40°",
+        "20°",
+        "30°",
+        "150°"
+      ],
+      "correctIndex": 2,
+      "trick": "360/n = 360/12"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q013",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a polygon with 4 sides have?",
+      "questionHi": "4 भुजाओं वाले बहुभुज में कितने विकर्ण होते हैं?",
+      "optionsEn": [
+        "1",
+        "4",
+        "2",
+        "5"
+      ],
+      "optionsHi": [
+        "1",
+        "4",
+        "2",
+        "5"
+      ],
+      "correctIndex": 2,
+      "trick": "n(n-3)/2 = 4×1/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q014",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a polygon with 5 sides have?",
+      "questionHi": "5 भुजाओं वाले बहुभुज में कितने विकर्ण होते हैं?",
+      "optionsEn": [
+        "7",
+        "5",
+        "3",
+        "8"
+      ],
+      "optionsHi": [
+        "7",
+        "5",
+        "3",
+        "8"
+      ],
+      "correctIndex": 1,
+      "trick": "n(n-3)/2 = 5×2/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q015",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a polygon with 6 sides have?",
+      "questionHi": "6 भुजाओं वाले बहुभुज में कितने विकर्ण होते हैं?",
+      "optionsEn": [
+        "12",
+        "7",
+        "9",
+        "11"
+      ],
+      "optionsHi": [
+        "12",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctIndex": 2,
+      "trick": "n(n-3)/2 = 6×3/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q016",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a polygon with 7 sides have?",
+      "questionHi": "7 भुजाओं वाले बहुभुज में कितने विकर्ण होते हैं?",
+      "optionsEn": [
+        "17",
+        "12",
+        "14",
+        "16"
+      ],
+      "optionsHi": [
+        "17",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctIndex": 2,
+      "trick": "n(n-3)/2 = 7×4/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q017",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a polygon with 8 sides have?",
+      "questionHi": "8 भुजाओं वाले बहुभुज में कितने विकर्ण होते हैं?",
+      "optionsEn": [
+        "20",
+        "18",
+        "22",
+        "23"
+      ],
+      "optionsHi": [
+        "20",
+        "18",
+        "22",
+        "23"
+      ],
+      "correctIndex": 0,
+      "trick": "n(n-3)/2 = 8×5/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q018",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a polygon with 10 sides have?",
+      "questionHi": "10 भुजाओं वाले बहुभुज में कितने विकर्ण होते हैं?",
+      "optionsEn": [
+        "35",
+        "38",
+        "33",
+        "37"
+      ],
+      "optionsHi": [
+        "35",
+        "38",
+        "33",
+        "37"
+      ],
+      "correctIndex": 0,
+      "trick": "n(n-3)/2 = 10×7/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q019",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the complementary angle of 30°.",
+      "questionHi": "30° का पूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "60°",
+        "150°",
+        "50°",
+        "70°"
+      ],
+      "optionsHi": [
+        "60°",
+        "150°",
+        "50°",
+        "70°"
+      ],
+      "correctIndex": 0,
+      "trick": "Complement = 90 - 30"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q020",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the complementary angle of 45°.",
+      "questionHi": "45° का पूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "45°",
+        "55°",
+        "35°",
+        "135°"
+      ],
+      "optionsHi": [
+        "45°",
+        "55°",
+        "35°",
+        "135°"
+      ],
+      "correctIndex": 0,
+      "trick": "Complement = 90 - 45"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q021",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the complementary angle of 62°.",
+      "questionHi": "62° का पूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "38°",
+        "118°",
+        "18°",
+        "28°"
+      ],
+      "optionsHi": [
+        "38°",
+        "118°",
+        "18°",
+        "28°"
+      ],
+      "correctIndex": 3,
+      "trick": "Complement = 90 - 62"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q022",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the complementary angle of 25°.",
+      "questionHi": "25° का पूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "55°",
+        "75°",
+        "65°",
+        "155°"
+      ],
+      "optionsHi": [
+        "55°",
+        "75°",
+        "65°",
+        "155°"
+      ],
+      "correctIndex": 2,
+      "trick": "Complement = 90 - 25"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q023",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the supplementary angle of 60°.",
+      "questionHi": "60° का संपूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "130°",
+        "110°",
+        "120°",
+        "30°"
+      ],
+      "optionsHi": [
+        "130°",
+        "110°",
+        "120°",
+        "30°"
+      ],
+      "correctIndex": 2,
+      "trick": "Supplement = 180 - 60"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q024",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the supplementary angle of 110°.",
+      "questionHi": "110° का संपूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "70°",
+        "60°",
+        "20°",
+        "80°"
+      ],
+      "optionsHi": [
+        "70°",
+        "60°",
+        "20°",
+        "80°"
+      ],
+      "correctIndex": 0,
+      "trick": "Supplement = 180 - 110"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q025",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the supplementary angle of 75°.",
+      "questionHi": "75° का संपूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "105°",
+        "95°",
+        "15°",
+        "115°"
+      ],
+      "optionsHi": [
+        "105°",
+        "95°",
+        "15°",
+        "115°"
+      ],
+      "correctIndex": 0,
+      "trick": "Supplement = 180 - 75"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q026",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find the supplementary angle of 135°.",
+      "questionHi": "135° का संपूरक कोण ज्ञात करें।",
+      "optionsEn": [
+        "65°",
+        "45°",
+        "55°",
+        "35°"
+      ],
+      "optionsHi": [
+        "65°",
+        "45°",
+        "55°",
+        "35°"
+      ],
+      "correctIndex": 1,
+      "trick": "Supplement = 180 - 135"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q027",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Two angles of a triangle are 50° and 60°. Find the third angle.",
+      "questionHi": "एक त्रिभुज के दो कोण 50° और 60° हैं। तीसरा कोण ज्ञात करें।",
+      "optionsEn": [
+        "60°",
+        "70°",
+        "80°",
+        "90°"
+      ],
+      "optionsHi": [
+        "60°",
+        "70°",
+        "80°",
+        "90°"
+      ],
+      "correctIndex": 1,
+      "trick": "180 - (50+60)"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q028",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Two angles of a triangle are 45° and 75°. Find the third angle.",
+      "questionHi": "एक त्रिभुज के दो कोण 45° और 75° हैं। तीसरा कोण ज्ञात करें।",
+      "optionsEn": [
+        "70°",
+        "60°",
+        "50°",
+        "80°"
+      ],
+      "optionsHi": [
+        "70°",
+        "60°",
+        "50°",
+        "80°"
+      ],
+      "correctIndex": 1,
+      "trick": "180 - (45+75)"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q029",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Two angles of a triangle are 35° and 85°. Find the third angle.",
+      "questionHi": "एक त्रिभुज के दो कोण 35° और 85° हैं। तीसरा कोण ज्ञात करें।",
+      "optionsEn": [
+        "70°",
+        "60°",
+        "80°",
+        "50°"
+      ],
+      "optionsHi": [
+        "70°",
+        "60°",
+        "80°",
+        "50°"
+      ],
+      "correctIndex": 1,
+      "trick": "180 - (35+85)"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q030",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Two angles of a triangle are 40° and 90°. Find the third angle.",
+      "questionHi": "एक त्रिभुज के दो कोण 40° और 90° हैं। तीसरा कोण ज्ञात करें।",
+      "optionsEn": [
+        "70°",
+        "40°",
+        "50°",
+        "60°"
+      ],
+      "optionsHi": [
+        "70°",
+        "40°",
+        "50°",
+        "60°"
+      ],
+      "correctIndex": 2,
+      "trick": "180 - (40+90)"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q031",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "The two perpendicular sides of a right-angled triangle are 3 cm and 4 cm. Find the hypotenuse.",
+      "questionHi": "एक समकोण त्रिभुज की दो लंबवत भुजाएं 3 सेमी और 4 सेमी हैं। कर्ण ज्ञात करें।",
+      "optionsEn": [
+        "6 cm",
+        "7 cm",
+        "5 cm",
+        "4 cm"
+      ],
+      "optionsHi": [
+        "6 cm",
+        "7 cm",
+        "5 cm",
+        "4 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Triplet yaad rakho: 3-4-5"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q032",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "The two perpendicular sides of a right-angled triangle are 5 cm and 12 cm. Find the hypotenuse.",
+      "questionHi": "एक समकोण त्रिभुज की दो लंबवत भुजाएं 5 सेमी और 12 सेमी हैं। कर्ण ज्ञात करें।",
+      "optionsEn": [
+        "15 cm",
+        "13 cm",
+        "14 cm",
+        "12 cm"
+      ],
+      "optionsHi": [
+        "15 cm",
+        "13 cm",
+        "14 cm",
+        "12 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Triplet yaad rakho: 5-12-13"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q033",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "The two perpendicular sides of a right-angled triangle are 8 cm and 15 cm. Find the hypotenuse.",
+      "questionHi": "एक समकोण त्रिभुज की दो लंबवत भुजाएं 8 सेमी और 15 सेमी हैं। कर्ण ज्ञात करें।",
+      "optionsEn": [
+        "19 cm",
+        "18 cm",
+        "17 cm",
+        "16 cm"
+      ],
+      "optionsHi": [
+        "19 cm",
+        "18 cm",
+        "17 cm",
+        "16 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Triplet yaad rakho: 8-15-17"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q034",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "The two perpendicular sides of a right-angled triangle are 7 cm and 24 cm. Find the hypotenuse.",
+      "questionHi": "एक समकोण त्रिभुज की दो लंबवत भुजाएं 7 सेमी और 24 सेमी हैं। कर्ण ज्ञात करें।",
+      "optionsEn": [
+        "27 cm",
+        "25 cm",
+        "24 cm",
+        "26 cm"
+      ],
+      "optionsHi": [
+        "27 cm",
+        "25 cm",
+        "24 cm",
+        "26 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Triplet yaad rakho: 7-24-25"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q035",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a rectangle of length 12 cm and breadth 8 cm.",
+      "questionHi": "12 सेमी लंबाई और 8 सेमी चौड़ाई वाले आयत का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "76 cm²",
+        "116 cm²",
+        "40 cm²",
+        "96 cm²"
+      ],
+      "optionsHi": [
+        "76 cm²",
+        "116 cm²",
+        "40 cm²",
+        "96 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = L×B = 12×8"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q036",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a rectangle of length 15 cm and breadth 10 cm.",
+      "questionHi": "15 सेमी लंबाई और 10 सेमी चौड़ाई वाले आयत का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "50 cm²",
+        "130 cm²",
+        "170 cm²",
+        "150 cm²"
+      ],
+      "optionsHi": [
+        "50 cm²",
+        "130 cm²",
+        "170 cm²",
+        "150 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = L×B = 15×10"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q037",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a rectangle of length 20 cm and breadth 14 cm.",
+      "questionHi": "20 सेमी लंबाई और 14 सेमी चौड़ाई वाले आयत का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "260 cm²",
+        "280 cm²",
+        "68 cm²",
+        "300 cm²"
+      ],
+      "optionsHi": [
+        "260 cm²",
+        "280 cm²",
+        "68 cm²",
+        "300 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area = L×B = 20×14"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q038",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a rectangle of length 18 cm and breadth 12 cm.",
+      "questionHi": "18 सेमी लंबाई और 12 सेमी चौड़ाई वाले आयत का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "236 cm²",
+        "60 cm²",
+        "196 cm²",
+        "216 cm²"
+      ],
+      "optionsHi": [
+        "236 cm²",
+        "60 cm²",
+        "196 cm²",
+        "216 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = L×B = 18×12"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q039",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a rectangle of length 25 cm and breadth 16 cm.",
+      "questionHi": "25 सेमी लंबाई और 16 सेमी चौड़ाई वाले आयत का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "420 cm²",
+        "380 cm²",
+        "400 cm²",
+        "82 cm²"
+      ],
+      "optionsHi": [
+        "420 cm²",
+        "380 cm²",
+        "400 cm²",
+        "82 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Area = L×B = 25×16"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q040",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a square whose side is 6 cm.",
+      "questionHi": "उस वर्ग का क्षेत्रफल ज्ञात करें जिसकी भुजा 6 सेमी है।",
+      "optionsEn": [
+        "26 cm²",
+        "46 cm²",
+        "24 cm²",
+        "36 cm²"
+      ],
+      "optionsHi": [
+        "26 cm²",
+        "46 cm²",
+        "24 cm²",
+        "36 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = side² = 6²"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q041",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a square whose side is 9 cm.",
+      "questionHi": "उस वर्ग का क्षेत्रफल ज्ञात करें जिसकी भुजा 9 सेमी है।",
+      "optionsEn": [
+        "81 cm²",
+        "71 cm²",
+        "36 cm²",
+        "91 cm²"
+      ],
+      "optionsHi": [
+        "81 cm²",
+        "71 cm²",
+        "36 cm²",
+        "91 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Area = side² = 9²"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q042",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a square whose side is 12 cm.",
+      "questionHi": "उस वर्ग का क्षेत्रफल ज्ञात करें जिसकी भुजा 12 सेमी है।",
+      "optionsEn": [
+        "134 cm²",
+        "144 cm²",
+        "154 cm²",
+        "48 cm²"
+      ],
+      "optionsHi": [
+        "134 cm²",
+        "144 cm²",
+        "154 cm²",
+        "48 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area = side² = 12²"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q043",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a square whose side is 15 cm.",
+      "questionHi": "उस वर्ग का क्षेत्रफल ज्ञात करें जिसकी भुजा 15 सेमी है।",
+      "optionsEn": [
+        "215 cm²",
+        "235 cm²",
+        "60 cm²",
+        "225 cm²"
+      ],
+      "optionsHi": [
+        "215 cm²",
+        "235 cm²",
+        "60 cm²",
+        "225 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = side² = 15²"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q044",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a square whose side is 18 cm.",
+      "questionHi": "उस वर्ग का क्षेत्रफल ज्ञात करें जिसकी भुजा 18 सेमी है।",
+      "optionsEn": [
+        "72 cm²",
+        "314 cm²",
+        "334 cm²",
+        "324 cm²"
+      ],
+      "optionsHi": [
+        "72 cm²",
+        "314 cm²",
+        "334 cm²",
+        "324 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = side² = 18²"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q045",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 7 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "154 cm²",
+        "198 cm²",
+        "176 cm²",
+        "132 cm²"
+      ],
+      "optionsHi": [
+        "154 cm²",
+        "198 cm²",
+        "176 cm²",
+        "132 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "r=7 par Area=154; k guna r par k²×154"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q046",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 14 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "660 cm²",
+        "638 cm²",
+        "616 cm²",
+        "594 cm²"
+      ],
+      "optionsHi": [
+        "660 cm²",
+        "638 cm²",
+        "616 cm²",
+        "594 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "r=7 par Area=154; k guna r par k²×154"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q047",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 21 cm. (Use π = 22/7)",
+      "questionHi": "21 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "1386 cm²",
+        "1408 cm²",
+        "1430 cm²",
+        "1364 cm²"
+      ],
+      "optionsHi": [
+        "1386 cm²",
+        "1408 cm²",
+        "1430 cm²",
+        "1364 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "r=7 par Area=154; k guna r par k²×154"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q048",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 28 cm. (Use π = 22/7)",
+      "questionHi": "28 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "2508 cm²",
+        "2486 cm²",
+        "2464 cm²",
+        "2442 cm²"
+      ],
+      "optionsHi": [
+        "2508 cm²",
+        "2486 cm²",
+        "2464 cm²",
+        "2442 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "r=7 par Area=154; k guna r par k²×154"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q049",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 3.5 cm. (Use π = 22/7)",
+      "questionHi": "3.5 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "16.5 cm²",
+        "38.5 cm²",
+        "82.5 cm²",
+        "60.5 cm²"
+      ],
+      "optionsHi": [
+        "16.5 cm²",
+        "38.5 cm²",
+        "82.5 cm²",
+        "60.5 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "r=7 par Area=154; k guna r par k²×154"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q050",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the circumference of a circle of radius 7 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या वाले वृत्त की परिधि ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "44 cm",
+        "22 cm",
+        "66 cm",
+        "88 cm"
+      ],
+      "optionsHi": [
+        "44 cm",
+        "22 cm",
+        "66 cm",
+        "88 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "r=7 par Circumference=44; k guna r par k×44"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q051",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the circumference of a circle of radius 14 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या वाले वृत्त की परिधि ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "66 cm",
+        "110 cm",
+        "88 cm",
+        "132 cm"
+      ],
+      "optionsHi": [
+        "66 cm",
+        "110 cm",
+        "88 cm",
+        "132 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "r=7 par Circumference=44; k guna r par k×44"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q052",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the circumference of a circle of radius 21 cm. (Use π = 22/7)",
+      "questionHi": "21 सेमी त्रिज्या वाले वृत्त की परिधि ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "176 cm",
+        "110 cm",
+        "132 cm",
+        "154 cm"
+      ],
+      "optionsHi": [
+        "176 cm",
+        "110 cm",
+        "132 cm",
+        "154 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "r=7 par Circumference=44; k guna r par k×44"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q053",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the circumference of a circle of radius 35 cm. (Use π = 22/7)",
+      "questionHi": "35 सेमी त्रिज्या वाले वृत्त की परिधि ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "264 cm",
+        "242 cm",
+        "220 cm",
+        "198 cm"
+      ],
+      "optionsHi": [
+        "264 cm",
+        "242 cm",
+        "220 cm",
+        "198 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "r=7 par Circumference=44; k guna r par k×44"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q054",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the circumference of a circle of radius 28 cm. (Use π = 22/7)",
+      "questionHi": "28 सेमी त्रिज्या वाले वृत्त की परिधि ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "220 cm",
+        "176 cm",
+        "154 cm",
+        "198 cm"
+      ],
+      "optionsHi": [
+        "220 cm",
+        "176 cm",
+        "154 cm",
+        "198 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "r=7 par Circumference=44; k guna r par k×44"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q055",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a triangle with base 10 cm and height 8 cm.",
+      "questionHi": "आधार 10 सेमी और ऊंचाई 8 सेमी वाले त्रिभुज का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "50 cm²",
+        "40 cm²",
+        "30 cm²",
+        "80 cm²"
+      ],
+      "optionsHi": [
+        "50 cm²",
+        "40 cm²",
+        "30 cm²",
+        "80 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area = 1/2 × 10 × 8"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q056",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a triangle with base 12 cm and height 9 cm.",
+      "questionHi": "आधार 12 सेमी और ऊंचाई 9 सेमी वाले त्रिभुज का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "54 cm²",
+        "44 cm²",
+        "108 cm²",
+        "64 cm²"
+      ],
+      "optionsHi": [
+        "54 cm²",
+        "44 cm²",
+        "108 cm²",
+        "64 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Area = 1/2 × 12 × 9"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q057",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a triangle with base 16 cm and height 15 cm.",
+      "questionHi": "आधार 16 सेमी और ऊंचाई 15 सेमी वाले त्रिभुज का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "110 cm²",
+        "240 cm²",
+        "130 cm²",
+        "120 cm²"
+      ],
+      "optionsHi": [
+        "110 cm²",
+        "240 cm²",
+        "130 cm²",
+        "120 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = 1/2 × 16 × 15"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q058",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a triangle with base 20 cm and height 14 cm.",
+      "questionHi": "आधार 20 सेमी और ऊंचाई 14 सेमी वाले त्रिभुज का क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "130 cm²",
+        "150 cm²",
+        "280 cm²",
+        "140 cm²"
+      ],
+      "optionsHi": [
+        "130 cm²",
+        "150 cm²",
+        "280 cm²",
+        "140 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = 1/2 × 20 × 14"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q059",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube of edge 3 cm.",
+      "questionHi": "3 सेमी भुजा वाले घन का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "27 cm³",
+        "54 cm³",
+        "47 cm³",
+        "17 cm³"
+      ],
+      "optionsHi": [
+        "27 cm³",
+        "54 cm³",
+        "47 cm³",
+        "17 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Volume = a³ = 3³"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q060",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube of edge 4 cm.",
+      "questionHi": "4 सेमी भुजा वाले घन का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "84 cm³",
+        "96 cm³",
+        "64 cm³",
+        "54 cm³"
+      ],
+      "optionsHi": [
+        "84 cm³",
+        "96 cm³",
+        "64 cm³",
+        "54 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Volume = a³ = 4³"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q061",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube of edge 5 cm.",
+      "questionHi": "5 सेमी भुजा वाले घन का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "145 cm³",
+        "115 cm³",
+        "125 cm³",
+        "150 cm³"
+      ],
+      "optionsHi": [
+        "145 cm³",
+        "115 cm³",
+        "125 cm³",
+        "150 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Volume = a³ = 5³"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q062",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube of edge 6 cm.",
+      "questionHi": "6 सेमी भुजा वाले घन का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "216 cm³",
+        "206 cm³",
+        "246 cm³",
+        "236 cm³"
+      ],
+      "optionsHi": [
+        "216 cm³",
+        "206 cm³",
+        "246 cm³",
+        "236 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Volume = a³ = 6³"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q063",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the total surface area of a cube of edge 5 cm.",
+      "questionHi": "5 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "100 cm²",
+        "170 cm²",
+        "130 cm²",
+        "150 cm²"
+      ],
+      "optionsHi": [
+        "100 cm²",
+        "170 cm²",
+        "130 cm²",
+        "150 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "TSA = 6a² = 6×5²"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q064",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the total surface area of a cube of edge 7 cm.",
+      "questionHi": "7 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल ज्ञात करें।",
+      "optionsEn": [
+        "274 cm²",
+        "314 cm²",
+        "294 cm²",
+        "196 cm²"
+      ],
+      "optionsHi": [
+        "274 cm²",
+        "314 cm²",
+        "294 cm²",
+        "196 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "TSA = 6a² = 6×7²"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q065",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cuboid of dimensions 5 cm × 4 cm × 3 cm.",
+      "questionHi": "5 सेमी × 4 सेमी × 3 सेमी विमाओं वाले घनाभ का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "100 cm³",
+        "60 cm³",
+        "80 cm³",
+        "40 cm³"
+      ],
+      "optionsHi": [
+        "100 cm³",
+        "60 cm³",
+        "80 cm³",
+        "40 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Volume = l×b×h"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q066",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cuboid of dimensions 8 cm × 6 cm × 4 cm.",
+      "questionHi": "8 सेमी × 6 सेमी × 4 सेमी विमाओं वाले घनाभ का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "232 cm³",
+        "172 cm³",
+        "192 cm³",
+        "212 cm³"
+      ],
+      "optionsHi": [
+        "232 cm³",
+        "172 cm³",
+        "192 cm³",
+        "212 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Volume = l×b×h"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q067",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cuboid of dimensions 10 cm × 5 cm × 4 cm.",
+      "questionHi": "10 सेमी × 5 सेमी × 4 सेमी विमाओं वाले घनाभ का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "180 cm³",
+        "220 cm³",
+        "200 cm³",
+        "240 cm³"
+      ],
+      "optionsHi": [
+        "180 cm³",
+        "220 cm³",
+        "200 cm³",
+        "240 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Volume = l×b×h"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q068",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cuboid of dimensions 12 cm × 5 cm × 6 cm.",
+      "questionHi": "12 सेमी × 5 सेमी × 6 सेमी विमाओं वाले घनाभ का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "400 cm³",
+        "380 cm³",
+        "360 cm³",
+        "340 cm³"
+      ],
+      "optionsHi": [
+        "400 cm³",
+        "380 cm³",
+        "360 cm³",
+        "340 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Volume = l×b×h"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q069",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cylinder with radius 7 cm and height 10 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 10 सेमी ऊंचाई वाले बेलन का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "1540 cm³",
+        "1740 cm³",
+        "1440 cm³",
+        "1640 cm³"
+      ],
+      "optionsHi": [
+        "1540 cm³",
+        "1740 cm³",
+        "1440 cm³",
+        "1640 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "V = πr²h = 22/7 × 7² × 10"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q070",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cylinder with radius 7 cm and height 5 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 5 सेमी ऊंचाई वाले बेलन का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "670 cm³",
+        "970 cm³",
+        "870 cm³",
+        "770 cm³"
+      ],
+      "optionsHi": [
+        "670 cm³",
+        "970 cm³",
+        "870 cm³",
+        "770 cm³"
+      ],
+      "correctIndex": 3,
+      "trick": "V = πr²h = 22/7 × 7² × 5"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q071",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cylinder with radius 14 cm and height 5 cm. (Use π = 22/7)",
+      "questionHi": "14 सेमी त्रिज्या और 5 सेमी ऊंचाई वाले बेलन का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "3280 cm³",
+        "2980 cm³",
+        "3080 cm³",
+        "3180 cm³"
+      ],
+      "optionsHi": [
+        "3280 cm³",
+        "2980 cm³",
+        "3080 cm³",
+        "3180 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "V = πr²h = 22/7 × 14² × 5"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q072",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cylinder with radius 7 cm and height 12 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 12 सेमी ऊंचाई वाले बेलन का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "1848 cm³",
+        "2048 cm³",
+        "1948 cm³",
+        "1748 cm³"
+      ],
+      "optionsHi": [
+        "1848 cm³",
+        "2048 cm³",
+        "1948 cm³",
+        "1748 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "V = πr²h = 22/7 × 7² × 12"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q073",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cone with radius 7 cm and height 6 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 6 सेमी ऊंचाई वाले शंकु का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "258 cm³",
+        "924 cm³",
+        "308 cm³",
+        "358 cm³"
+      ],
+      "optionsHi": [
+        "258 cm³",
+        "924 cm³",
+        "308 cm³",
+        "358 cm³"
+      ],
+      "correctIndex": 2,
+      "trick": "Cone V = (1/3)×πr²h"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q074",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cone with radius 7 cm and height 9 cm. (Use π = 22/7)",
+      "questionHi": "7 सेमी त्रिज्या और 9 सेमी ऊंचाई वाले शंकु का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "462 cm³",
+        "1386 cm³",
+        "512 cm³",
+        "412 cm³"
+      ],
+      "optionsHi": [
+        "462 cm³",
+        "1386 cm³",
+        "512 cm³",
+        "412 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Cone V = (1/3)×πr²h"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q075",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a sphere of radius 3 cm. (Use π = 22/7)",
+      "questionHi": "3 सेमी त्रिज्या वाले गोले का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "123.14 cm³",
+        "103.14 cm³",
+        "133.14 cm³",
+        "113.14 cm³"
+      ],
+      "optionsHi": [
+        "123.14 cm³",
+        "103.14 cm³",
+        "133.14 cm³",
+        "113.14 cm³"
+      ],
+      "correctIndex": 3,
+      "trick": "Sphere V = (4/3)πr³"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q076",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a sphere of radius 6 cm. (Use π = 22/7)",
+      "questionHi": "6 सेमी त्रिज्या वाले गोले का आयतन ज्ञात करें। (π = 22/7)",
+      "optionsEn": [
+        "925.14 cm³",
+        "905.14 cm³",
+        "915.14 cm³",
+        "895.14 cm³"
+      ],
+      "optionsHi": [
+        "925.14 cm³",
+        "905.14 cm³",
+        "915.14 cm³",
+        "895.14 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Sphere V = (4/3)πr³"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q077",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 30°?",
+      "questionHi": "sin 30° का मान क्या होगा?",
+      "optionsEn": [
+        "1/√2",
+        "1",
+        "√3/2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1/√2",
+        "1",
+        "√3/2",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "trick": "Table: 0, 1/2, 1/√2, √3/2, 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q078",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 60°?",
+      "questionHi": "sin 60° का मान क्या होगा?",
+      "optionsEn": [
+        "1/2",
+        "√3",
+        "√3/2",
+        "1/√2"
+      ],
+      "optionsHi": [
+        "1/2",
+        "√3",
+        "√3/2",
+        "1/√2"
+      ],
+      "correctIndex": 2,
+      "trick": "Standard angle table"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q079",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 45°?",
+      "questionHi": "sin 45° का मान क्या होगा?",
+      "optionsEn": [
+        "1/√2",
+        "1",
+        "√3/2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1/√2",
+        "1",
+        "√3/2",
+        "1/2"
+      ],
+      "correctIndex": 0,
+      "trick": "sin45 = cos45 = 1/√2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q080",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 90°?",
+      "questionHi": "sin 90° का मान क्या होगा?",
+      "optionsEn": [
+        "0",
+        "1",
+        "√3/2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "0",
+        "1",
+        "√3/2",
+        "1/2"
+      ],
+      "correctIndex": 1,
+      "trick": "Max value of sin = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q081",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cos 0°?",
+      "questionHi": "cos 0° का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "0",
+        "√3/2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1",
+        "0",
+        "√3/2",
+        "1/2"
+      ],
+      "correctIndex": 0,
+      "trick": "cos 0 = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q082",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cos 60°?",
+      "questionHi": "cos 60° का मान क्या होगा?",
+      "optionsEn": [
+        "1/√2",
+        "0",
+        "√3/2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1/√2",
+        "0",
+        "√3/2",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "trick": "cos 60 = sin 30 = 1/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q083",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cos 30°?",
+      "questionHi": "cos 30° का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "1/√2",
+        "√3/2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1",
+        "1/√2",
+        "√3/2",
+        "1/2"
+      ],
+      "correctIndex": 2,
+      "trick": "cos 30 = sin 60 = √3/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q084",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cos 90°?",
+      "questionHi": "cos 90° का मान क्या होगा?",
+      "optionsEn": [
+        "-1",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "optionsHi": [
+        "-1",
+        "0",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 1,
+      "trick": "cos 90 = 0"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q085",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan 45°?",
+      "questionHi": "tan 45° का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "0",
+        "1/√3",
+        "√3"
+      ],
+      "optionsHi": [
+        "1",
+        "0",
+        "1/√3",
+        "√3"
+      ],
+      "correctIndex": 0,
+      "trick": "tan 45 = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q086",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan 30°?",
+      "questionHi": "tan 30° का मान क्या होगा?",
+      "optionsEn": [
+        "0",
+        "1/√3",
+        "1",
+        "√3"
+      ],
+      "optionsHi": [
+        "0",
+        "1/√3",
+        "1",
+        "√3"
+      ],
+      "correctIndex": 1,
+      "trick": "tan 30 = 1/√3"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q087",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan 60°?",
+      "questionHi": "tan 60° का मान क्या होगा?",
+      "optionsEn": [
+        "2",
+        "1",
+        "√3",
+        "1/√3"
+      ],
+      "optionsHi": [
+        "2",
+        "1",
+        "√3",
+        "1/√3"
+      ],
+      "correctIndex": 2,
+      "trick": "tan 60 = √3"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q088",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cot 45°?",
+      "questionHi": "cot 45° का मान क्या होगा?",
+      "optionsEn": [
+        "1/√3",
+        "1",
+        "√3",
+        "0"
+      ],
+      "optionsHi": [
+        "1/√3",
+        "1",
+        "√3",
+        "0"
+      ],
+      "correctIndex": 1,
+      "trick": "cot 45 = 1/tan 45 = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q089",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sec 60°?",
+      "questionHi": "sec 60° का मान क्या होगा?",
+      "optionsEn": [
+        "1/2",
+        "2/√3",
+        "√2",
+        "2"
+      ],
+      "optionsHi": [
+        "1/2",
+        "2/√3",
+        "√2",
+        "2"
+      ],
+      "correctIndex": 3,
+      "trick": "sec 60 = 1/cos 60 = 2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q090",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cosec 30°?",
+      "questionHi": "cosec 30° का मान क्या होगा?",
+      "optionsEn": [
+        "2",
+        "1/2",
+        "√2",
+        "√3"
+      ],
+      "optionsHi": [
+        "2",
+        "1/2",
+        "√2",
+        "√3"
+      ],
+      "correctIndex": 0,
+      "trick": "cosec 30 = 1/sin 30 = 2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q091",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin²θ + cos²θ?",
+      "questionHi": "sin²θ + cos²θ का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "optionsHi": [
+        "1",
+        "0",
+        "-1",
+        "2"
+      ],
+      "correctIndex": 0,
+      "trick": "Fundamental identity = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q092",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sec²θ - tan²θ?",
+      "questionHi": "sec²θ - tan²θ का मान क्या होगा?",
+      "optionsEn": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "optionsHi": [
+        "-1",
+        "0",
+        "1",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Fundamental identity = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q093",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cosec²θ - cot²θ?",
+      "questionHi": "cosec²θ - cot²θ का मान क्या होगा?",
+      "optionsEn": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "optionsHi": [
+        "2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "correctIndex": 2,
+      "trick": "Fundamental identity = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q094",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 30° + cos 60°?",
+      "questionHi": "sin 30° + cos 60° का मान क्या होगा?",
+      "optionsEn": [
+        "1/2",
+        "1",
+        "2",
+        "√3"
+      ],
+      "optionsHi": [
+        "1/2",
+        "1",
+        "2",
+        "√3"
+      ],
+      "correctIndex": 1,
+      "trick": "1/2 + 1/2 = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q095",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan 30° × tan 60°?",
+      "questionHi": "tan 30° × tan 60° का मान क्या होगा?",
+      "optionsEn": [
+        "0",
+        "1/√3",
+        "1",
+        "√3"
+      ],
+      "optionsHi": [
+        "0",
+        "1/√3",
+        "1",
+        "√3"
+      ],
+      "correctIndex": 2,
+      "trick": "tan A × tan(90-A) = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q096",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin²30° + cos²30°?",
+      "questionHi": "sin²30° + cos²30° का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "1/2",
+        "2",
+        "3/4"
+      ],
+      "optionsHi": [
+        "1",
+        "1/2",
+        "2",
+        "3/4"
+      ],
+      "correctIndex": 0,
+      "trick": "Same angle -> always 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q097",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of 2 sin 30° cos 30°?",
+      "questionHi": "2 sin 30° cos 30° का मान क्या होगा?",
+      "optionsEn": [
+        "1/2",
+        "1",
+        "√3",
+        "√3/2"
+      ],
+      "optionsHi": [
+        "1/2",
+        "1",
+        "√3",
+        "√3/2"
+      ],
+      "correctIndex": 3,
+      "trick": "sin 2θ = sin 60° = √3/2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q098",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan 45° + cot 45°?",
+      "questionHi": "tan 45° + cot 45° का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "0",
+        "√2",
+        "2"
+      ],
+      "optionsHi": [
+        "1",
+        "0",
+        "√2",
+        "2"
+      ],
+      "correctIndex": 3,
+      "trick": "1 + 1 = 2"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q099",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sec²45° - 1?",
+      "questionHi": "sec²45° - 1 का मान क्या होगा?",
+      "optionsEn": [
+        "1",
+        "2",
+        "√2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "2",
+        "√2",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "sec²θ - 1 = tan²θ = 1"
+    },
+    {
+      "id": "quant_geom_mens_trig_100_q100",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin 45° × cos 45°?",
+      "questionHi": "sin 45° × cos 45° का मान क्या होगा?",
+      "optionsEn": [
+        "1/√2",
+        "1",
+        "√2",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1/√2",
+        "1",
+        "√2",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "trick": "1/√2 × 1/√2 = 1/2"
+    }
+  ]
+}

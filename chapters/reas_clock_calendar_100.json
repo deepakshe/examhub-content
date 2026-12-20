@@ -1,0 +1,2115 @@
+{
+  "id": "reas_clock_calendar_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Clocks, Calendars & BODMAS Ops (100 PRE PYQs)",
+  "subtitle": "Angle formula, odd-days & sign-swap practice",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "reas_clock_calendar_100_q001",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 1:00?",
+      "questionHi": "1:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "30°",
+        "45°",
+        "40°",
+        "20°"
+      ],
+      "optionsHi": [
+        "30°",
+        "45°",
+        "40°",
+        "20°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: abs(30H - 5.5M) = abs(30 - 0.0) = 30.0° -> min angle 30°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q002",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 2:00?",
+      "questionHi": "2:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "75°",
+        "60°",
+        "70°",
+        "50°"
+      ],
+      "optionsHi": [
+        "75°",
+        "60°",
+        "70°",
+        "50°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(60 - 0.0) = 60.0° -> min angle 60°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q003",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 3:00?",
+      "questionHi": "3:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "90°",
+        "100°",
+        "105°",
+        "80°"
+      ],
+      "optionsHi": [
+        "90°",
+        "100°",
+        "105°",
+        "80°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: abs(30H - 5.5M) = abs(90 - 0.0) = 90.0° -> min angle 90°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q004",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 4:00?",
+      "questionHi": "4:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "120°",
+        "110°",
+        "130°",
+        "135°"
+      ],
+      "optionsHi": [
+        "120°",
+        "110°",
+        "130°",
+        "135°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: abs(30H - 5.5M) = abs(120 - 0.0) = 120.0° -> min angle 120°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q005",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 5:00?",
+      "questionHi": "5:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "165°",
+        "140°",
+        "160°",
+        "150°"
+      ],
+      "optionsHi": [
+        "165°",
+        "140°",
+        "160°",
+        "150°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: abs(30H - 5.5M) = abs(150 - 0.0) = 150.0° -> min angle 150°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q006",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 6:00?",
+      "questionHi": "6:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "195°",
+        "170°",
+        "190°",
+        "180°"
+      ],
+      "optionsHi": [
+        "195°",
+        "170°",
+        "190°",
+        "180°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: abs(30H - 5.5M) = abs(180 - 0.0) = 180.0° -> min angle 180°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q007",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 7:00?",
+      "questionHi": "7:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "150°",
+        "165°",
+        "140°",
+        "160°"
+      ],
+      "optionsHi": [
+        "150°",
+        "165°",
+        "140°",
+        "160°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: abs(30H - 5.5M) = abs(210 - 0.0) = 210.0° -> min angle 150°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q008",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 8:00?",
+      "questionHi": "8:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "130°",
+        "120°",
+        "135°",
+        "110°"
+      ],
+      "optionsHi": [
+        "130°",
+        "120°",
+        "135°",
+        "110°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(240 - 0.0) = 240.0° -> min angle 120°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q009",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 9:00?",
+      "questionHi": "9:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "80°",
+        "100°",
+        "90°",
+        "105°"
+      ],
+      "optionsHi": [
+        "80°",
+        "100°",
+        "90°",
+        "105°"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: abs(30H - 5.5M) = abs(270 - 0.0) = 270.0° -> min angle 90°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q010",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 10:00?",
+      "questionHi": "10:00 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "60°",
+        "70°",
+        "75°",
+        "50°"
+      ],
+      "optionsHi": [
+        "60°",
+        "70°",
+        "75°",
+        "50°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: abs(30H - 5.5M) = abs(300 - 0.0) = 300.0° -> min angle 60°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q011",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 1:30?",
+      "questionHi": "1:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "145°",
+        "135°",
+        "150°",
+        "125°"
+      ],
+      "optionsHi": [
+        "145°",
+        "135°",
+        "150°",
+        "125°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(30 - 165.0) = 135.0° -> min angle 135°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q012",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 2:30?",
+      "questionHi": "2:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "120°",
+        "115°",
+        "105°",
+        "95°"
+      ],
+      "optionsHi": [
+        "120°",
+        "115°",
+        "105°",
+        "95°"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: abs(30H - 5.5M) = abs(60 - 165.0) = 105.0° -> min angle 105°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q013",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 3:30?",
+      "questionHi": "3:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "65°",
+        "90°",
+        "85°",
+        "75°"
+      ],
+      "optionsHi": [
+        "65°",
+        "90°",
+        "85°",
+        "75°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: abs(30H - 5.5M) = abs(90 - 165.0) = 75.0° -> min angle 75°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q014",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 4:30?",
+      "questionHi": "4:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "45°",
+        "60°",
+        "55°",
+        "35°"
+      ],
+      "optionsHi": [
+        "45°",
+        "60°",
+        "55°",
+        "35°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: abs(30H - 5.5M) = abs(120 - 165.0) = 45.0° -> min angle 45°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q015",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 5:30?",
+      "questionHi": "5:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "30°",
+        "15°",
+        "5°",
+        "25°"
+      ],
+      "optionsHi": [
+        "30°",
+        "15°",
+        "5°",
+        "25°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(150 - 165.0) = 15.0° -> min angle 15°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q016",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 6:30?",
+      "questionHi": "6:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "5°",
+        "15°",
+        "25°",
+        "30°"
+      ],
+      "optionsHi": [
+        "5°",
+        "15°",
+        "25°",
+        "30°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(180 - 165.0) = 15.0° -> min angle 15°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q017",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 7:30?",
+      "questionHi": "7:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "55°",
+        "60°",
+        "45°",
+        "35°"
+      ],
+      "optionsHi": [
+        "55°",
+        "60°",
+        "45°",
+        "35°"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: abs(30H - 5.5M) = abs(210 - 165.0) = 45.0° -> min angle 45°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q018",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 8:30?",
+      "questionHi": "8:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "90°",
+        "85°",
+        "65°",
+        "75°"
+      ],
+      "optionsHi": [
+        "90°",
+        "85°",
+        "65°",
+        "75°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: abs(30H - 5.5M) = abs(240 - 165.0) = 75.0° -> min angle 75°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q019",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 9:30?",
+      "questionHi": "9:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "105°",
+        "115°",
+        "120°",
+        "95°"
+      ],
+      "optionsHi": [
+        "105°",
+        "115°",
+        "120°",
+        "95°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: abs(30H - 5.5M) = abs(270 - 165.0) = 105.0° -> min angle 105°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q020",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 10:30?",
+      "questionHi": "10:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "145°",
+        "125°",
+        "150°",
+        "135°"
+      ],
+      "optionsHi": [
+        "145°",
+        "125°",
+        "150°",
+        "135°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: abs(30H - 5.5M) = abs(300 - 165.0) = 135.0° -> min angle 135°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q021",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 2:20?",
+      "questionHi": "2:20 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "65°",
+        "50°",
+        "60°",
+        "40°"
+      ],
+      "optionsHi": [
+        "65°",
+        "50°",
+        "60°",
+        "40°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(60 - 110.0) = 50.0° -> min angle 50°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q022",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 4:20?",
+      "questionHi": "4:20 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "0°",
+        "10°",
+        "25°",
+        "20°"
+      ],
+      "optionsHi": [
+        "0°",
+        "10°",
+        "25°",
+        "20°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(120 - 110.0) = 10.0° -> min angle 10°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q023",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 5:10?",
+      "questionHi": "5:10 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "110°",
+        "95°",
+        "85°",
+        "105°"
+      ],
+      "optionsHi": [
+        "110°",
+        "95°",
+        "85°",
+        "105°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(150 - 55.0) = 95.0° -> min angle 95°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q024",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 8:20?",
+      "questionHi": "8:20 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "145°",
+        "130°",
+        "120°",
+        "140°"
+      ],
+      "optionsHi": [
+        "145°",
+        "130°",
+        "120°",
+        "140°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(240 - 110.0) = 130.0° -> min angle 130°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q025",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "What is the smaller angle between the hour and minute hands of a clock at 10:10?",
+      "questionHi": "10:10 बजे घड़ी की घंटे और मिनट की सुइयों के बीच छोटा कोण क्या होगा?",
+      "optionsEn": [
+        "125°",
+        "115°",
+        "130°",
+        "105°"
+      ],
+      "optionsHi": [
+        "125°",
+        "115°",
+        "130°",
+        "105°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: abs(30H - 5.5M) = abs(300 - 55.0) = 245.0° -> min angle 115°."
+    },
+    {
+      "id": "reas_clock_calendar_100_q026",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 3:00, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 3:00 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "9:00",
+        "8:00",
+        "9:10",
+        "10:00"
+      ],
+      "optionsHi": [
+        "9:00",
+        "8:00",
+        "9:10",
+        "10:00"
+      ],
+      "correctIndex": 0,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q027",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 4:20, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 4:20 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "7:40",
+        "8:40",
+        "7:50",
+        "6:40"
+      ],
+      "optionsHi": [
+        "7:40",
+        "8:40",
+        "7:50",
+        "6:40"
+      ],
+      "correctIndex": 0,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q028",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 5:40, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 5:40 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "5:20",
+        "7:20",
+        "6:30",
+        "6:20"
+      ],
+      "optionsHi": [
+        "5:20",
+        "7:20",
+        "6:30",
+        "6:20"
+      ],
+      "correctIndex": 3,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q029",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 7:15, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 7:15 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "3:45",
+        "4:55",
+        "4:45",
+        "5:45"
+      ],
+      "optionsHi": [
+        "3:45",
+        "4:55",
+        "4:45",
+        "5:45"
+      ],
+      "correctIndex": 2,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q030",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 8:35, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 8:35 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "4:25",
+        "3:35",
+        "3:25",
+        "2:25"
+      ],
+      "optionsHi": [
+        "4:25",
+        "3:35",
+        "3:25",
+        "2:25"
+      ],
+      "correctIndex": 2,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q031",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 9:50, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 9:50 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "2:10",
+        "3:10",
+        "2:20",
+        "1:10"
+      ],
+      "optionsHi": [
+        "2:10",
+        "3:10",
+        "2:20",
+        "1:10"
+      ],
+      "correctIndex": 0,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q032",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 2:10, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 2:10 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "9:00",
+        "9:50",
+        "8:50",
+        "10:50"
+      ],
+      "optionsHi": [
+        "9:00",
+        "9:50",
+        "8:50",
+        "10:50"
+      ],
+      "correctIndex": 1,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q033",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 6:30, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 6:30 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "5:30",
+        "6:30",
+        "5:40",
+        "4:30"
+      ],
+      "optionsHi": [
+        "5:30",
+        "6:30",
+        "5:40",
+        "4:30"
+      ],
+      "correctIndex": 0,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q034",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 10:25, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 10:25 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "1:35",
+        "2:35",
+        "1:45",
+        "12:35"
+      ],
+      "optionsHi": [
+        "1:35",
+        "2:35",
+        "1:45",
+        "12:35"
+      ],
+      "correctIndex": 0,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q035",
+      "ruleId": 0,
+      "topic": "Clocks",
+      "questionEn": "If a clock shows 1:45, what time will it show in a vertical mirror?",
+      "questionHi": "यदि घड़ी में 1:45 बजे हैं, तो लंबवत दर्पण में क्या समय दिखाई देगा?",
+      "optionsEn": [
+        "10:15",
+        "10:25",
+        "11:15",
+        "9:15"
+      ],
+      "optionsHi": [
+        "10:15",
+        "10:25",
+        "11:15",
+        "9:15"
+      ],
+      "correctIndex": 0,
+      "trick": "Mirror trick: 11:60 me se given time ghata do."
+    },
+    {
+      "id": "reas_clock_calendar_100_q036",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 1 January 2024?",
+      "questionHi": "1 जनवरी 2024 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Tuesday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "Tuesday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q037",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 26 January 2024?",
+      "questionHi": "26 जनवरी 2024 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Monday",
+        "Sunday",
+        "Saturday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Monday",
+        "Sunday",
+        "Saturday",
+        "Friday"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q038",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 15 August 2024?",
+      "questionHi": "15 अगस्त 2024 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Sunday",
+        "Thursday",
+        "Saturday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Sunday",
+        "Thursday",
+        "Saturday",
+        "Friday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q039",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 2 October 2024?",
+      "questionHi": "2 अक्टूबर 2024 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Wednesday",
+        "Thursday",
+        "Saturday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Wednesday",
+        "Thursday",
+        "Saturday",
+        "Friday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q040",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 25 December 2024?",
+      "questionHi": "25 दिसंबर 2024 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Thursday",
+        "Wednesday",
+        "Saturday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Thursday",
+        "Wednesday",
+        "Saturday",
+        "Friday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q041",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 1 January 2025?",
+      "questionHi": "1 जनवरी 2025 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Wednesday",
+        "Saturday",
+        "Thursday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Wednesday",
+        "Saturday",
+        "Thursday",
+        "Friday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q042",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 26 January 2025?",
+      "questionHi": "26 जनवरी 2025 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Wednesday",
+        "Monday",
+        "Tuesday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "Wednesday",
+        "Monday",
+        "Tuesday",
+        "Sunday"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q043",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 15 August 2025?",
+      "questionHi": "15 अगस्त 2025 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Friday",
+        "Monday",
+        "Sunday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Monday",
+        "Sunday",
+        "Saturday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q044",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 2 October 2025?",
+      "questionHi": "2 अक्टूबर 2025 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Thursday",
+        "Sunday",
+        "Friday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "Thursday",
+        "Sunday",
+        "Friday",
+        "Saturday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q045",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 25 December 2025?",
+      "questionHi": "25 दिसंबर 2025 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q046",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 1 January 2026?",
+      "questionHi": "1 जनवरी 2026 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Friday",
+        "Thursday",
+        "Saturday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Thursday",
+        "Saturday",
+        "Sunday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q047",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 26 January 2026?",
+      "questionHi": "26 जनवरी 2026 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Monday",
+        "Wednesday",
+        "Thursday",
+        "Tuesday"
+      ],
+      "optionsHi": [
+        "Monday",
+        "Wednesday",
+        "Thursday",
+        "Tuesday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q048",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 15 August 2026?",
+      "questionHi": "15 अगस्त 2026 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "optionsHi": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q049",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 2 October 2026?",
+      "questionHi": "2 अक्टूबर 2026 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Friday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q050",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 25 December 2026?",
+      "questionHi": "25 दिसंबर 2026 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Sunday",
+        "Monday",
+        "Friday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "Sunday",
+        "Monday",
+        "Friday",
+        "Saturday"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q051",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 15 August 2023?",
+      "questionHi": "15 अगस्त 2023 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Friday",
+        "Tuesday",
+        "Thursday",
+        "Wednesday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Tuesday",
+        "Thursday",
+        "Wednesday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q052",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 15 August 2022?",
+      "questionHi": "15 अगस्त 2022 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q053",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 1 January 2020?",
+      "questionHi": "1 जनवरी 2020 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Friday",
+        "Wednesday",
+        "Saturday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Wednesday",
+        "Saturday",
+        "Thursday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q054",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 1 January 2000?",
+      "questionHi": "1 जनवरी 2000 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Monday",
+        "Saturday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "optionsHi": [
+        "Monday",
+        "Saturday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q055",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "What day of the week was 15 August 1947?",
+      "questionHi": "15 अगस्त 1947 को सप्ताह का कौन सा दिन था?",
+      "optionsEn": [
+        "Saturday",
+        "Monday",
+        "Friday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "Saturday",
+        "Monday",
+        "Friday",
+        "Sunday"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd-days rule: total extra days mod 7 nikalo."
+    },
+    {
+      "id": "reas_clock_calendar_100_q056",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Monday, what day of the week will it be after 10 days?",
+      "questionHi": "यदि आज सोमवार है, तो 10 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Saturday",
+        "Thursday",
+        "Sunday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Saturday",
+        "Thursday",
+        "Sunday",
+        "Friday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days trick: 10 mod 7 = 3; Monday + 3 = Thursday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q057",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Tuesday, what day of the week will it be after 15 days?",
+      "questionHi": "यदि आज मंगलवार है, तो 15 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Friday",
+        "Wednesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Wednesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days trick: 15 mod 7 = 1; Tuesday + 1 = Wednesday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q058",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Wednesday, what day of the week will it be after 20 days?",
+      "questionHi": "यदि आज बुधवार है, तो 20 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Thursday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days trick: 20 mod 7 = 6; Wednesday + 6 = Tuesday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q059",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Thursday, what day of the week will it be after 25 days?",
+      "questionHi": "यदि आज गुरुवार है, तो 25 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Thursday",
+        "Wednesday",
+        "Tuesday",
+        "Monday"
+      ],
+      "optionsHi": [
+        "Thursday",
+        "Wednesday",
+        "Tuesday",
+        "Monday"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd-days trick: 25 mod 7 = 4; Thursday + 4 = Monday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q060",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Friday, what day of the week will it be after 30 days?",
+      "questionHi": "यदि आज शुक्रवार है, तो 30 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Sunday",
+        "Monday",
+        "Wednesday"
+      ],
+      "optionsHi": [
+        "Tuesday",
+        "Sunday",
+        "Monday",
+        "Wednesday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days trick: 30 mod 7 = 2; Friday + 2 = Sunday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q061",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Saturday, what day of the week will it be after 12 days?",
+      "questionHi": "यदि आज शनिवार है, तो 12 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Thursday",
+        "Saturday",
+        "Friday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "Thursday",
+        "Saturday",
+        "Friday",
+        "Sunday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days trick: 12 mod 7 = 5; Saturday + 5 = Thursday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q062",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Sunday, what day of the week will it be after 18 days?",
+      "questionHi": "यदि आज रविवार है, तो 18 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Thursday",
+        "Friday",
+        "Sunday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "Thursday",
+        "Friday",
+        "Sunday",
+        "Saturday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days trick: 18 mod 7 = 4; Sunday + 4 = Thursday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q063",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Monday, what day of the week will it be after 50 days?",
+      "questionHi": "यदि आज सोमवार है, तो 50 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Friday",
+        "Wednesday",
+        "Tuesday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Wednesday",
+        "Tuesday",
+        "Thursday"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd-days trick: 50 mod 7 = 1; Monday + 1 = Tuesday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q064",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Wednesday, what day of the week will it be after 45 days?",
+      "questionHi": "यदि आज बुधवार है, तो 45 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Monday",
+        "Sunday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "Monday",
+        "Sunday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd-days trick: 45 mod 7 = 3; Wednesday + 3 = Saturday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q065",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Friday, what day of the week will it be after 60 days?",
+      "questionHi": "यदि आज शुक्रवार है, तो 60 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Friday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days trick: 60 mod 7 = 4; Friday + 4 = Tuesday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q066",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Tuesday, what day of the week will it be after 100 days?",
+      "questionHi": "यदि आज मंगलवार है, तो 100 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Thursday",
+        "Saturday",
+        "Sunday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Thursday",
+        "Saturday",
+        "Sunday",
+        "Friday"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd-days trick: 100 mod 7 = 2; Tuesday + 2 = Thursday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q067",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Thursday, what day of the week will it be after 7 days?",
+      "questionHi": "यदि आज गुरुवार है, तो 7 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Sunday",
+        "Thursday",
+        "Saturday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "Sunday",
+        "Thursday",
+        "Saturday",
+        "Friday"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd-days trick: 7 mod 7 = 0; Thursday + 0 = Thursday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q068",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Saturday, what day of the week will it be after 14 days?",
+      "questionHi": "यदि आज शनिवार है, तो 14 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Sunday",
+        "Tuesday",
+        "Saturday",
+        "Monday"
+      ],
+      "optionsHi": [
+        "Sunday",
+        "Tuesday",
+        "Saturday",
+        "Monday"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd-days trick: 14 mod 7 = 0; Saturday + 0 = Saturday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q069",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Sunday, what day of the week will it be after 21 days?",
+      "questionHi": "यदि आज रविवार है, तो 21 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Wednesday",
+        "Tuesday",
+        "Sunday",
+        "Monday"
+      ],
+      "optionsHi": [
+        "Wednesday",
+        "Tuesday",
+        "Sunday",
+        "Monday"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd-days trick: 21 mod 7 = 0; Sunday + 0 = Sunday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q070",
+      "ruleId": 0,
+      "topic": "Calendars",
+      "questionEn": "If today is Monday, what day of the week will it be after 61 days?",
+      "questionHi": "यदि आज सोमवार है, तो 61 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "Tuesday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd-days trick: 61 mod 7 = 5; Monday + 5 = Saturday."
+    },
+    {
+      "id": "reas_clock_calendar_100_q071",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 12 + 3 - 5 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 12 + 3 - 5 = ?",
+      "optionsEn": [
+        "41",
+        "40",
+        "42",
+        "43"
+      ],
+      "optionsHi": [
+        "41",
+        "40",
+        "42",
+        "43"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q072",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 20 - 4 * 2 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 20 - 4 * 2 = ?",
+      "optionsEn": [
+        "23",
+        "24",
+        "22",
+        "21"
+      ],
+      "optionsHi": [
+        "23",
+        "24",
+        "22",
+        "21"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q073",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 18 * 3 + 4 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 18 * 3 + 4 = ?",
+      "optionsEn": [
+        "24",
+        "25",
+        "26",
+        "23"
+      ],
+      "optionsHi": [
+        "24",
+        "25",
+        "26",
+        "23"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q074",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 15 / 5 - 6 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 15 / 5 - 6 = ?",
+      "optionsEn": [
+        "15",
+        "16",
+        "18",
+        "17"
+      ],
+      "optionsHi": [
+        "15",
+        "16",
+        "18",
+        "17"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q075",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 8 + 4 / 2 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 8 + 4 / 2 = ?",
+      "optionsEn": [
+        "32",
+        "31",
+        "29",
+        "30"
+      ],
+      "optionsHi": [
+        "32",
+        "31",
+        "29",
+        "30"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q076",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 24 * 6 - 9 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 24 * 6 - 9 = ?",
+      "optionsEn": [
+        "12",
+        "15",
+        "14",
+        "13"
+      ],
+      "optionsHi": [
+        "12",
+        "15",
+        "14",
+        "13"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q077",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 10 + 5 - 3 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 10 + 5 - 3 = ?",
+      "optionsEn": [
+        "54",
+        "53",
+        "52",
+        "55"
+      ],
+      "optionsHi": [
+        "54",
+        "53",
+        "52",
+        "55"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q078",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 30 / 10 - 7 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 30 / 10 - 7 = ?",
+      "optionsEn": [
+        "29",
+        "27",
+        "26",
+        "28"
+      ],
+      "optionsHi": [
+        "29",
+        "27",
+        "26",
+        "28"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q079",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 9 + 3 / 7 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 9 + 3 / 7 = ?",
+      "optionsEn": [
+        "22",
+        "21",
+        "20",
+        "19"
+      ],
+      "optionsHi": [
+        "22",
+        "21",
+        "20",
+        "19"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q080",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 16 * 4 + 5 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 16 * 4 + 5 = ?",
+      "optionsEn": [
+        "19",
+        "20",
+        "22",
+        "21"
+      ],
+      "optionsHi": [
+        "19",
+        "20",
+        "22",
+        "21"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q081",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 14 - 8 * 2 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 14 - 8 * 2 = ?",
+      "optionsEn": [
+        "20",
+        "18",
+        "19",
+        "17"
+      ],
+      "optionsHi": [
+        "20",
+        "18",
+        "19",
+        "17"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q082",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 7 + 6 / 2 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 7 + 6 / 2 = ?",
+      "optionsEn": [
+        "42",
+        "41",
+        "39",
+        "40"
+      ],
+      "optionsHi": [
+        "42",
+        "41",
+        "39",
+        "40"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q083",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 40 * 5 - 12 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 40 * 5 - 12 = ?",
+      "optionsEn": [
+        "21",
+        "19",
+        "22",
+        "20"
+      ],
+      "optionsHi": [
+        "21",
+        "19",
+        "22",
+        "20"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q084",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 25 / 5 + 3 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 25 / 5 + 3 = ?",
+      "optionsEn": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
+      "optionsHi": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q085",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 6 + 7 - 8 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 6 + 7 - 8 = ?",
+      "optionsEn": [
+        "51",
+        "50",
+        "52",
+        "49"
+      ],
+      "optionsHi": [
+        "51",
+        "50",
+        "52",
+        "49"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q086",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 36 * 6 + 3 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 36 * 6 + 3 = ?",
+      "optionsEn": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "optionsHi": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q087",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 11 + 2 / 4 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 11 + 2 / 4 = ?",
+      "optionsEn": [
+        "20",
+        "17",
+        "19",
+        "18"
+      ],
+      "optionsHi": [
+        "20",
+        "17",
+        "19",
+        "18"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q088",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 22 - 12 * 4 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 22 - 12 * 4 = ?",
+      "optionsEn": [
+        "25",
+        "26",
+        "24",
+        "27"
+      ],
+      "optionsHi": [
+        "25",
+        "26",
+        "24",
+        "27"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q089",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 45 * 9 - 10 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 45 * 9 - 10 = ?",
+      "optionsEn": [
+        "17",
+        "14",
+        "15",
+        "16"
+      ],
+      "optionsHi": [
+        "17",
+        "14",
+        "15",
+        "16"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q090",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 19 / 4 - 5 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 19 / 4 - 5 = ?",
+      "optionsEn": [
+        "22",
+        "19",
+        "21",
+        "20"
+      ],
+      "optionsHi": [
+        "22",
+        "19",
+        "21",
+        "20"
+      ],
+      "correctIndex": 3,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q091",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 5 + 8 - 10 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 5 + 8 - 10 = ?",
+      "optionsEn": [
+        "52",
+        "50",
+        "49",
+        "51"
+      ],
+      "optionsHi": [
+        "52",
+        "50",
+        "49",
+        "51"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q092",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 28 * 7 + 6 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 28 * 7 + 6 = ?",
+      "optionsEn": [
+        "25",
+        "23",
+        "24",
+        "26"
+      ],
+      "optionsHi": [
+        "25",
+        "23",
+        "24",
+        "26"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q093",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 13 + 3 / 9 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 13 + 3 / 9 = ?",
+      "optionsEn": [
+        "30",
+        "31",
+        "32",
+        "29"
+      ],
+      "optionsHi": [
+        "30",
+        "31",
+        "32",
+        "29"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q094",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 50 - 10 * 2 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 50 - 10 * 2 = ?",
+      "optionsEn": [
+        "57",
+        "56",
+        "55",
+        "54"
+      ],
+      "optionsHi": [
+        "57",
+        "56",
+        "55",
+        "54"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q095",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 32 * 8 - 3 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 32 * 8 - 3 = ?",
+      "optionsEn": [
+        "7",
+        "6",
+        "9",
+        "8"
+      ],
+      "optionsHi": [
+        "7",
+        "6",
+        "9",
+        "8"
+      ],
+      "correctIndex": 0,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q096",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 17 / 7 - 15 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 17 / 7 - 15 = ?",
+      "optionsEn": [
+        "26",
+        "25",
+        "27",
+        "24"
+      ],
+      "optionsHi": [
+        "26",
+        "25",
+        "27",
+        "24"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q097",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 4 + 9 / 6 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 4 + 9 / 6 = ?",
+      "optionsEn": [
+        "31",
+        "30",
+        "32",
+        "29"
+      ],
+      "optionsHi": [
+        "31",
+        "30",
+        "32",
+        "29"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q098",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 60 * 6 + 2 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 60 * 6 + 2 = ?",
+      "optionsEn": [
+        "21",
+        "20",
+        "19",
+        "22"
+      ],
+      "optionsHi": [
+        "21",
+        "20",
+        "19",
+        "22"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q099",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 21 * 3 - 8 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 21 * 3 - 8 = ?",
+      "optionsEn": [
+        "17",
+        "14",
+        "15",
+        "16"
+      ],
+      "optionsHi": [
+        "17",
+        "14",
+        "15",
+        "16"
+      ],
+      "correctIndex": 2,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    },
+    {
+      "id": "reas_clock_calendar_100_q100",
+      "ruleId": 0,
+      "topic": "BODMAS",
+      "questionEn": "If '+' means '×', '-' means '+', '×' means '÷', and '÷' means '-', then solve: 15 + 2 / 5 = ?",
+      "questionHi": "यदि '+' का अर्थ '×', '-' का अर्थ '+', '×' का अर्थ '÷', और '÷' का अर्थ '-' है, तो हल करें: 15 + 2 / 5 = ?",
+      "optionsEn": [
+        "27",
+        "25",
+        "26",
+        "24"
+      ],
+      "optionsHi": [
+        "27",
+        "25",
+        "26",
+        "24"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle signs badlo, phir BODMAS (Divide -> Multiply -> Add -> Sub)."
+    }
+  ]
+}

@@ -1,0 +1,2115 @@
+{
+  "id": "quant_si_ci_time_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "SI-CI, Time & Work, Pipes & Cisterns (100 PRE PYQs)",
+  "subtitle": "LCM efficiency, 2-year/3-year CI shortcuts",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "quant_si_ci_time_100_q001",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 1000 at 5% per annum for 3 years.",
+      "questionHi": "₹1000 पर 5% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 250",
+        "Rs. 100",
+        "Rs. 200",
+        "Rs. 150"
+      ],
+      "optionsHi": [
+        "Rs. 250",
+        "Rs. 100",
+        "Rs. 200",
+        "Rs. 150"
+      ],
+      "correctIndex": 3,
+      "trick": "SI = (5×3)% of 1000"
+    },
+    {
+      "id": "quant_si_ci_time_100_q002",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 2500 at 8% per annum for 2 years.",
+      "questionHi": "₹2500 पर 8% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 500",
+        "Rs. 450",
+        "Rs. 400",
+        "Rs. 350"
+      ],
+      "optionsHi": [
+        "Rs. 500",
+        "Rs. 450",
+        "Rs. 400",
+        "Rs. 350"
+      ],
+      "correctIndex": 2,
+      "trick": "SI = (8×2)% of 2500"
+    },
+    {
+      "id": "quant_si_ci_time_100_q003",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 4000 at 6% per annum for 4 years.",
+      "questionHi": "₹4000 पर 6% वार्षिक दर से 4 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1060",
+        "Rs. 910",
+        "Rs. 960",
+        "Rs. 1010"
+      ],
+      "optionsHi": [
+        "Rs. 1060",
+        "Rs. 910",
+        "Rs. 960",
+        "Rs. 1010"
+      ],
+      "correctIndex": 2,
+      "trick": "SI = (6×4)% of 4000"
+    },
+    {
+      "id": "quant_si_ci_time_100_q004",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 5000 at 10% per annum for 3 years.",
+      "questionHi": "₹5000 पर 10% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1600",
+        "Rs. 1450",
+        "Rs. 1500",
+        "Rs. 1550"
+      ],
+      "optionsHi": [
+        "Rs. 1600",
+        "Rs. 1450",
+        "Rs. 1500",
+        "Rs. 1550"
+      ],
+      "correctIndex": 2,
+      "trick": "SI = (10×3)% of 5000"
+    },
+    {
+      "id": "quant_si_ci_time_100_q005",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 1200 at 7.5% per annum for 2 years.",
+      "questionHi": "₹1200 पर 7.5% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 280",
+        "Rs. 180",
+        "Rs. 230",
+        "Rs. 130"
+      ],
+      "optionsHi": [
+        "Rs. 280",
+        "Rs. 180",
+        "Rs. 230",
+        "Rs. 130"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (7.5×2)% of 1200"
+    },
+    {
+      "id": "quant_si_ci_time_100_q006",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 3600 at 5% per annum for 5 years.",
+      "questionHi": "₹3600 पर 5% वार्षिक दर से 5 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1000",
+        "Rs. 900",
+        "Rs. 850",
+        "Rs. 950"
+      ],
+      "optionsHi": [
+        "Rs. 1000",
+        "Rs. 900",
+        "Rs. 850",
+        "Rs. 950"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (5×5)% of 3600"
+    },
+    {
+      "id": "quant_si_ci_time_100_q007",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 8000 at 4% per annum for 3 years.",
+      "questionHi": "₹8000 पर 4% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 910",
+        "Rs. 960",
+        "Rs. 1010",
+        "Rs. 1060"
+      ],
+      "optionsHi": [
+        "Rs. 910",
+        "Rs. 960",
+        "Rs. 1010",
+        "Rs. 1060"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (4×3)% of 8000"
+    },
+    {
+      "id": "quant_si_ci_time_100_q008",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 6000 at 12% per annum for 2 years.",
+      "questionHi": "₹6000 पर 12% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1390",
+        "Rs. 1440",
+        "Rs. 1540",
+        "Rs. 1490"
+      ],
+      "optionsHi": [
+        "Rs. 1390",
+        "Rs. 1440",
+        "Rs. 1540",
+        "Rs. 1490"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (12×2)% of 6000"
+    },
+    {
+      "id": "quant_si_ci_time_100_q009",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 1500 at 8% per annum for 4 years.",
+      "questionHi": "₹1500 पर 8% वार्षिक दर से 4 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 430",
+        "Rs. 480",
+        "Rs. 580",
+        "Rs. 530"
+      ],
+      "optionsHi": [
+        "Rs. 430",
+        "Rs. 480",
+        "Rs. 580",
+        "Rs. 530"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (8×4)% of 1500"
+    },
+    {
+      "id": "quant_si_ci_time_100_q010",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the simple interest on Rs. 2000 at 9% per annum for 3 years.",
+      "questionHi": "₹2000 पर 9% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 490",
+        "Rs. 640",
+        "Rs. 540",
+        "Rs. 590"
+      ],
+      "optionsHi": [
+        "Rs. 490",
+        "Rs. 640",
+        "Rs. 540",
+        "Rs. 590"
+      ],
+      "correctIndex": 2,
+      "trick": "SI = (9×3)% of 2000"
+    },
+    {
+      "id": "quant_si_ci_time_100_q011",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "At what rate percent per annum will Rs. 2000 yield a simple interest of Rs. 400 in 4 years?",
+      "questionHi": "किस वार्षिक साधारण ब्याज दर से ₹2000 पर 4 वर्ष में ₹400 ब्याज मिलेगा?",
+      "optionsEn": [
+        "6%",
+        "4%",
+        "5%",
+        "7%"
+      ],
+      "optionsHi": [
+        "6%",
+        "4%",
+        "5%",
+        "7%"
+      ],
+      "correctIndex": 2,
+      "trick": "R = (SI×100)/(P×T) = (400×100)/(2000×4)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q012",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "At what rate percent per annum will Rs. 5000 yield a simple interest of Rs. 1500 in 5 years?",
+      "questionHi": "किस वार्षिक साधारण ब्याज दर से ₹5000 पर 5 वर्ष में ₹1500 ब्याज मिलेगा?",
+      "optionsEn": [
+        "7%",
+        "5%",
+        "8%",
+        "6%"
+      ],
+      "optionsHi": [
+        "7%",
+        "5%",
+        "8%",
+        "6%"
+      ],
+      "correctIndex": 3,
+      "trick": "R = (SI×100)/(P×T) = (1500×100)/(5000×5)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q013",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "At what rate percent per annum will Rs. 1200 yield a simple interest of Rs. 288 in 3 years?",
+      "questionHi": "किस वार्षिक साधारण ब्याज दर से ₹1200 पर 3 वर्ष में ₹288 ब्याज मिलेगा?",
+      "optionsEn": [
+        "9%",
+        "7%",
+        "8%",
+        "10%"
+      ],
+      "optionsHi": [
+        "9%",
+        "7%",
+        "8%",
+        "10%"
+      ],
+      "correctIndex": 2,
+      "trick": "R = (SI×100)/(P×T) = (288×100)/(1200×3)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q014",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "At what rate percent per annum will Rs. 3000 yield a simple interest of Rs. 900 in 6 years?",
+      "questionHi": "किस वार्षिक साधारण ब्याज दर से ₹3000 पर 6 वर्ष में ₹900 ब्याज मिलेगा?",
+      "optionsEn": [
+        "5%",
+        "7%",
+        "6%",
+        "4%"
+      ],
+      "optionsHi": [
+        "5%",
+        "7%",
+        "6%",
+        "4%"
+      ],
+      "correctIndex": 0,
+      "trick": "R = (SI×100)/(P×T) = (900×100)/(3000×6)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q015",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "In how many years will Rs. 4000 earn a simple interest of Rs. 800 at 5% per annum?",
+      "questionHi": "5% वार्षिक दर से ₹4000 पर कितने वर्षों में ₹800 साधारण ब्याज प्राप्त होगा?",
+      "optionsEn": [
+        "3 years",
+        "5 years",
+        "6 years",
+        "4 years"
+      ],
+      "optionsHi": [
+        "3 years",
+        "5 years",
+        "6 years",
+        "4 years"
+      ],
+      "correctIndex": 3,
+      "trick": "T = (SI×100)/(P×R) = (800×100)/(4000×5)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q016",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "In how many years will Rs. 2500 earn a simple interest of Rs. 750 at 10% per annum?",
+      "questionHi": "10% वार्षिक दर से ₹2500 पर कितने वर्षों में ₹750 साधारण ब्याज प्राप्त होगा?",
+      "optionsEn": [
+        "2 years",
+        "3 years",
+        "5 years",
+        "4 years"
+      ],
+      "optionsHi": [
+        "2 years",
+        "3 years",
+        "5 years",
+        "4 years"
+      ],
+      "correctIndex": 1,
+      "trick": "T = (SI×100)/(P×R) = (750×100)/(2500×10)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q017",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "In how many years will Rs. 6000 earn a simple interest of Rs. 1440 at 8% per annum?",
+      "questionHi": "8% वार्षिक दर से ₹6000 पर कितने वर्षों में ₹1440 साधारण ब्याज प्राप्त होगा?",
+      "optionsEn": [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years"
+      ],
+      "optionsHi": [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years"
+      ],
+      "correctIndex": 1,
+      "trick": "T = (SI×100)/(P×R) = (1440×100)/(6000×8)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q018",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "In how many years will Rs. 1500 earn a simple interest of Rs. 450 at 6% per annum?",
+      "questionHi": "6% वार्षिक दर से ₹1500 पर कितने वर्षों में ₹450 साधारण ब्याज प्राप्त होगा?",
+      "optionsEn": [
+        "7 years",
+        "4 years",
+        "6 years",
+        "5 years"
+      ],
+      "optionsHi": [
+        "7 years",
+        "4 years",
+        "6 years",
+        "5 years"
+      ],
+      "correctIndex": 3,
+      "trick": "T = (SI×100)/(P×R) = (450×100)/(1500×6)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q019",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "A sum of money doubles itself in 10 years at simple interest. What is the annual rate of interest?",
+      "questionHi": "साधारण ब्याज पर कोई धनराशि 10 वर्षों में दोगुना हो जाती है। वार्षिक ब्याज दर ज्ञात करें।",
+      "optionsEn": [
+        "20%",
+        "8%",
+        "12%",
+        "10%"
+      ],
+      "optionsHi": [
+        "20%",
+        "8%",
+        "12%",
+        "10%"
+      ],
+      "correctIndex": 3,
+      "trick": "R = (n-1)×100/T = (1×100)/10"
+    },
+    {
+      "id": "quant_si_ci_time_100_q020",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "A sum of money triples itself in 10 years at simple interest. What is the annual rate of interest?",
+      "questionHi": "साधारण ब्याज पर कोई धनराशि 10 वर्षों में तिगुना हो जाती है। वार्षिक ब्याज दर ज्ञात करें।",
+      "optionsEn": [
+        "20%",
+        "18%",
+        "22%",
+        "30%"
+      ],
+      "optionsHi": [
+        "20%",
+        "18%",
+        "22%",
+        "30%"
+      ],
+      "correctIndex": 0,
+      "trick": "R = (n-1)×100/T = (2×100)/10"
+    },
+    {
+      "id": "quant_si_ci_time_100_q021",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "A sum of money doubles itself in 8 years at simple interest. What is the annual rate of interest?",
+      "questionHi": "साधारण ब्याज पर कोई धनराशि 8 वर्षों में दोगुना हो जाती है। वार्षिक ब्याज दर ज्ञात करें।",
+      "optionsEn": [
+        "12.5%",
+        "25%",
+        "14.5%",
+        "10.5%"
+      ],
+      "optionsHi": [
+        "12.5%",
+        "25%",
+        "14.5%",
+        "10.5%"
+      ],
+      "correctIndex": 0,
+      "trick": "R = (n-1)×100/T = (1×100)/8"
+    },
+    {
+      "id": "quant_si_ci_time_100_q022",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "A sum of money quadruples itself in 15 years at simple interest. What is the annual rate of interest?",
+      "questionHi": "साधारण ब्याज पर कोई धनराशि 15 वर्षों में चार गुना हो जाती है। वार्षिक ब्याज दर ज्ञात करें।",
+      "optionsEn": [
+        "18%",
+        "26.67%",
+        "20%",
+        "22%"
+      ],
+      "optionsHi": [
+        "18%",
+        "26.67%",
+        "20%",
+        "22%"
+      ],
+      "correctIndex": 2,
+      "trick": "R = (n-1)×100/T = (3×100)/15"
+    },
+    {
+      "id": "quant_si_ci_time_100_q023",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "A sum of money triples itself in 8 years at simple interest. What is the annual rate of interest?",
+      "questionHi": "साधारण ब्याज पर कोई धनराशि 8 वर्षों में तिगुना हो जाती है। वार्षिक ब्याज दर ज्ञात करें।",
+      "optionsEn": [
+        "37.5%",
+        "27%",
+        "23%",
+        "25%"
+      ],
+      "optionsHi": [
+        "37.5%",
+        "27%",
+        "23%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "R = (n-1)×100/T = (2×100)/8"
+    },
+    {
+      "id": "quant_si_ci_time_100_q024",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "A sum of money doubles itself in 5 years at simple interest. What is the annual rate of interest?",
+      "questionHi": "साधारण ब्याज पर कोई धनराशि 5 वर्षों में दोगुना हो जाती है। वार्षिक ब्याज दर ज्ञात करें।",
+      "optionsEn": [
+        "18%",
+        "40%",
+        "20%",
+        "22%"
+      ],
+      "optionsHi": [
+        "18%",
+        "40%",
+        "20%",
+        "22%"
+      ],
+      "correctIndex": 2,
+      "trick": "R = (n-1)×100/T = (1×100)/5"
+    },
+    {
+      "id": "quant_si_ci_time_100_q025",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 1000 at 10% per annum for 2 years, compounded annually.",
+      "questionHi": "₹1000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 200",
+        "Rs. 190",
+        "Rs. 210",
+        "Rs. 230"
+      ],
+      "optionsHi": [
+        "Rs. 200",
+        "Rs. 190",
+        "Rs. 210",
+        "Rs. 230"
+      ],
+      "correctIndex": 2,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 21%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q026",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 2000 at 10% per annum for 2 years, compounded annually.",
+      "questionHi": "₹2000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 420",
+        "Rs. 470",
+        "Rs. 440",
+        "Rs. 400"
+      ],
+      "optionsHi": [
+        "Rs. 420",
+        "Rs. 470",
+        "Rs. 440",
+        "Rs. 400"
+      ],
+      "correctIndex": 0,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 21%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q027",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 5000 at 10% per annum for 2 years, compounded annually.",
+      "questionHi": "₹5000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 1000",
+        "Rs. 1070",
+        "Rs. 1030",
+        "Rs. 1050"
+      ],
+      "optionsHi": [
+        "Rs. 1000",
+        "Rs. 1070",
+        "Rs. 1030",
+        "Rs. 1050"
+      ],
+      "correctIndex": 3,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 21%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q028",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 4000 at 5% per annum for 2 years, compounded annually.",
+      "questionHi": "₹4000 पर 5% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 410",
+        "Rs. 400",
+        "Rs. 430",
+        "Rs. 390"
+      ],
+      "optionsHi": [
+        "Rs. 410",
+        "Rs. 400",
+        "Rs. 430",
+        "Rs. 390"
+      ],
+      "correctIndex": 0,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 10.25%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q029",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 8000 at 5% per annum for 2 years, compounded annually.",
+      "questionHi": "₹8000 पर 5% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 870",
+        "Rs. 800",
+        "Rs. 840",
+        "Rs. 820"
+      ],
+      "optionsHi": [
+        "Rs. 870",
+        "Rs. 800",
+        "Rs. 840",
+        "Rs. 820"
+      ],
+      "correctIndex": 3,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 10.25%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q030",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 10000 at 12% per annum for 2 years, compounded annually.",
+      "questionHi": "₹10000 पर 12% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 2564",
+        "Rs. 2544",
+        "Rs. 2524",
+        "Rs. 2400"
+      ],
+      "optionsHi": [
+        "Rs. 2564",
+        "Rs. 2544",
+        "Rs. 2524",
+        "Rs. 2400"
+      ],
+      "correctIndex": 1,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 25.44%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q031",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 6000 at 10% per annum for 2 years, compounded annually.",
+      "questionHi": "₹6000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 1260",
+        "Rs. 1240",
+        "Rs. 1200",
+        "Rs. 1280"
+      ],
+      "optionsHi": [
+        "Rs. 1260",
+        "Rs. 1240",
+        "Rs. 1200",
+        "Rs. 1280"
+      ],
+      "correctIndex": 0,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 21%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q032",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 2500 at 20% per annum for 2 years, compounded annually.",
+      "questionHi": "₹2500 पर 20% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 1100",
+        "Rs. 1000",
+        "Rs. 1120",
+        "Rs. 1080"
+      ],
+      "optionsHi": [
+        "Rs. 1100",
+        "Rs. 1000",
+        "Rs. 1120",
+        "Rs. 1080"
+      ],
+      "correctIndex": 0,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 44%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q033",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 3000 at 20% per annum for 2 years, compounded annually.",
+      "questionHi": "₹3000 पर 20% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 1320",
+        "Rs. 1340",
+        "Rs. 1200",
+        "Rs. 1300"
+      ],
+      "optionsHi": [
+        "Rs. 1320",
+        "Rs. 1340",
+        "Rs. 1200",
+        "Rs. 1300"
+      ],
+      "correctIndex": 0,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 44%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q034",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 5000 at 8% per annum for 2 years, compounded annually.",
+      "questionHi": "₹5000 पर 8% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 852",
+        "Rs. 812",
+        "Rs. 832",
+        "Rs. 800"
+      ],
+      "optionsHi": [
+        "Rs. 852",
+        "Rs. 812",
+        "Rs. 832",
+        "Rs. 800"
+      ],
+      "correctIndex": 2,
+      "trick": "2 yr effective rate = 2R + R^2/100 = 16.64%"
+    },
+    {
+      "id": "quant_si_ci_time_100_q035",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 1000 at 10% per annum for 3 years, compounded annually.",
+      "questionHi": "₹1000 पर 10% वार्षिक दर से 3 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 331",
+        "Rs. 281",
+        "Rs. 300",
+        "Rs. 431"
+      ],
+      "optionsHi": [
+        "Rs. 331",
+        "Rs. 281",
+        "Rs. 300",
+        "Rs. 431"
+      ],
+      "correctIndex": 0,
+      "trick": "Tree method 3:3:1 se 3 saal ka CI seedha nikalo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q036",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 2000 at 10% per annum for 3 years, compounded annually.",
+      "questionHi": "₹2000 पर 10% वार्षिक दर से 3 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 662",
+        "Rs. 600",
+        "Rs. 762",
+        "Rs. 612"
+      ],
+      "optionsHi": [
+        "Rs. 662",
+        "Rs. 600",
+        "Rs. 762",
+        "Rs. 612"
+      ],
+      "correctIndex": 0,
+      "trick": "Tree method 3:3:1 se 3 saal ka CI seedha nikalo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q037",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 8000 at 5% per annum for 3 years, compounded annually.",
+      "questionHi": "₹8000 पर 5% वार्षिक दर से 3 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 1200",
+        "Rs. 1261",
+        "Rs. 1211",
+        "Rs. 1361"
+      ],
+      "optionsHi": [
+        "Rs. 1200",
+        "Rs. 1261",
+        "Rs. 1211",
+        "Rs. 1361"
+      ],
+      "correctIndex": 1,
+      "trick": "Tree method 3:3:1 se 3 saal ka CI seedha nikalo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q038",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 5000 at 20% per annum for 3 years, compounded annually.",
+      "questionHi": "₹5000 पर 20% वार्षिक दर से 3 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें (वार्षिक संयोजित)।",
+      "optionsEn": [
+        "Rs. 3740",
+        "Rs. 3590",
+        "Rs. 3640",
+        "Rs. 3000"
+      ],
+      "optionsHi": [
+        "Rs. 3740",
+        "Rs. 3590",
+        "Rs. 3640",
+        "Rs. 3000"
+      ],
+      "correctIndex": 2,
+      "trick": "Tree method 3:3:1 se 3 saal ka CI seedha nikalo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q039",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 1000 at 10% per annum for 2 years.",
+      "questionHi": "₹1000 पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 10",
+        "Rs. 25",
+        "Rs. 20",
+        "Rs. 15"
+      ],
+      "optionsHi": [
+        "Rs. 10",
+        "Rs. 25",
+        "Rs. 20",
+        "Rs. 15"
+      ],
+      "correctIndex": 0,
+      "trick": "Diff(2 yr) = P(R/100)² = 1000×(10/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q040",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 2500 at 10% per annum for 2 years.",
+      "questionHi": "₹2500 पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 50",
+        "Rs. 30",
+        "Rs. 35",
+        "Rs. 25"
+      ],
+      "optionsHi": [
+        "Rs. 50",
+        "Rs. 30",
+        "Rs. 35",
+        "Rs. 25"
+      ],
+      "correctIndex": 3,
+      "trick": "Diff(2 yr) = P(R/100)² = 2500×(10/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q041",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 5000 at 4% per annum for 2 years.",
+      "questionHi": "₹5000 पर 4% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 16",
+        "Rs. 18",
+        "Rs. 8",
+        "Rs. 13"
+      ],
+      "optionsHi": [
+        "Rs. 16",
+        "Rs. 18",
+        "Rs. 8",
+        "Rs. 13"
+      ],
+      "correctIndex": 2,
+      "trick": "Diff(2 yr) = P(R/100)² = 5000×(4/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q042",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 4000 at 5% per annum for 2 years.",
+      "questionHi": "₹4000 पर 5% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 15",
+        "Rs. 20",
+        "Rs. 10",
+        "Rs. 25"
+      ],
+      "optionsHi": [
+        "Rs. 15",
+        "Rs. 20",
+        "Rs. 10",
+        "Rs. 25"
+      ],
+      "correctIndex": 2,
+      "trick": "Diff(2 yr) = P(R/100)² = 4000×(5/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q043",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 10000 at 8% per annum for 2 years.",
+      "questionHi": "₹10000 पर 8% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 128",
+        "Rs. 64",
+        "Rs. 69",
+        "Rs. 74"
+      ],
+      "optionsHi": [
+        "Rs. 128",
+        "Rs. 64",
+        "Rs. 69",
+        "Rs. 74"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff(2 yr) = P(R/100)² = 10000×(8/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q044",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 8000 at 5% per annum for 2 years.",
+      "questionHi": "₹8000 पर 5% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 40",
+        "Rs. 20",
+        "Rs. 30",
+        "Rs. 25"
+      ],
+      "optionsHi": [
+        "Rs. 40",
+        "Rs. 20",
+        "Rs. 30",
+        "Rs. 25"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff(2 yr) = P(R/100)² = 8000×(5/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q045",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 6000 at 10% per annum for 2 years.",
+      "questionHi": "₹6000 पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 60",
+        "Rs. 65",
+        "Rs. 120",
+        "Rs. 70"
+      ],
+      "optionsHi": [
+        "Rs. 60",
+        "Rs. 65",
+        "Rs. 120",
+        "Rs. 70"
+      ],
+      "correctIndex": 0,
+      "trick": "Diff(2 yr) = P(R/100)² = 6000×(10/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q046",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the difference between compound interest and simple interest on Rs. 12500 at 8% per annum for 2 years.",
+      "questionHi": "₹12500 पर 8% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 85",
+        "Rs. 160",
+        "Rs. 90",
+        "Rs. 80"
+      ],
+      "optionsHi": [
+        "Rs. 85",
+        "Rs. 160",
+        "Rs. 90",
+        "Rs. 80"
+      ],
+      "correctIndex": 3,
+      "trick": "Diff(2 yr) = P(R/100)² = 12500×(8/100)²"
+    },
+    {
+      "id": "quant_si_ci_time_100_q047",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 1000 at 20% per annum for 1 year, compounded half-yearly.",
+      "questionHi": "₹1000 पर 20% वार्षिक दर से 1 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें, यदि ब्याज अर्धवार्षिक संयोजित हो।",
+      "optionsEn": [
+        "Rs. 200",
+        "Rs. 220",
+        "Rs. 210",
+        "Rs. 230"
+      ],
+      "optionsHi": [
+        "Rs. 200",
+        "Rs. 220",
+        "Rs. 210",
+        "Rs. 230"
+      ],
+      "correctIndex": 2,
+      "trick": "Half-yearly: Rate aadhi (10%), Time dugna (2)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q048",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 4000 at 10% per annum for 1 year, compounded half-yearly.",
+      "questionHi": "₹4000 पर 10% वार्षिक दर से 1 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें, यदि ब्याज अर्धवार्षिक संयोजित हो।",
+      "optionsEn": [
+        "Rs. 420",
+        "Rs. 410",
+        "Rs. 400",
+        "Rs. 430"
+      ],
+      "optionsHi": [
+        "Rs. 420",
+        "Rs. 410",
+        "Rs. 400",
+        "Rs. 430"
+      ],
+      "correctIndex": 1,
+      "trick": "Half-yearly: Rate aadhi (5%), Time dugna (2)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q049",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 8000 at 10% per annum for 1 year, compounded half-yearly.",
+      "questionHi": "₹8000 पर 10% वार्षिक दर से 1 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें, यदि ब्याज अर्धवार्षिक संयोजित हो।",
+      "optionsEn": [
+        "Rs. 830",
+        "Rs. 810",
+        "Rs. 800",
+        "Rs. 820"
+      ],
+      "optionsHi": [
+        "Rs. 830",
+        "Rs. 810",
+        "Rs. 800",
+        "Rs. 820"
+      ],
+      "correctIndex": 3,
+      "trick": "Half-yearly: Rate aadhi (5%), Time dugna (2)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q050",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the compound interest on Rs. 2000 at 20% per annum for 1 year, compounded half-yearly.",
+      "questionHi": "₹2000 पर 20% वार्षिक दर से 1 वर्ष का चक्रवृद्धि ब्याज ज्ञात करें, यदि ब्याज अर्धवार्षिक संयोजित हो।",
+      "optionsEn": [
+        "Rs. 420",
+        "Rs. 410",
+        "Rs. 430",
+        "Rs. 400"
+      ],
+      "optionsHi": [
+        "Rs. 420",
+        "Rs. 410",
+        "Rs. 430",
+        "Rs. 400"
+      ],
+      "correctIndex": 0,
+      "trick": "Half-yearly: Rate aadhi (10%), Time dugna (2)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q051",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 10 days and B can do it in 15 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 10 दिनों में और B उसे 15 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "12.5 days",
+        "6 days",
+        "8 days",
+        "5 days"
+      ],
+      "optionsHi": [
+        "12.5 days",
+        "6 days",
+        "8 days",
+        "5 days"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (10×15)/(25)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q052",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 12 days and B can do it in 24 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 12 दिनों में और B उसे 24 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "18 days",
+        "10 days",
+        "8 days",
+        "7 days"
+      ],
+      "optionsHi": [
+        "18 days",
+        "10 days",
+        "8 days",
+        "7 days"
+      ],
+      "correctIndex": 2,
+      "trick": "ab/(a+b) = (12×24)/(36)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q053",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 20 days and B can do it in 30 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 20 दिनों में और B उसे 30 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "12 days",
+        "11 days",
+        "25 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "12 days",
+        "11 days",
+        "25 days",
+        "14 days"
+      ],
+      "correctIndex": 0,
+      "trick": "ab/(a+b) = (20×30)/(50)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q054",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 6 days and B can do it in 12 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 6 दिनों में और B उसे 12 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "4 days",
+        "9 days",
+        "3 days",
+        "6 days"
+      ],
+      "optionsHi": [
+        "4 days",
+        "9 days",
+        "3 days",
+        "6 days"
+      ],
+      "correctIndex": 0,
+      "trick": "ab/(a+b) = (6×12)/(18)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q055",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 15 days and B can do it in 30 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 15 दिनों में और B उसे 30 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "12 days",
+        "10 days",
+        "9 days",
+        "22.5 days"
+      ],
+      "optionsHi": [
+        "12 days",
+        "10 days",
+        "9 days",
+        "22.5 days"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (15×30)/(45)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q056",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 12 days and B can do it in 18 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 12 दिनों में और B उसे 18 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "9.2 days",
+        "7.2 days",
+        "15 days",
+        "6.2 days"
+      ],
+      "optionsHi": [
+        "9.2 days",
+        "7.2 days",
+        "15 days",
+        "6.2 days"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (12×18)/(30)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q057",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 8 days and B can do it in 24 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 8 दिनों में और B उसे 24 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "5 days",
+        "8 days",
+        "6 days",
+        "16 days"
+      ],
+      "optionsHi": [
+        "5 days",
+        "8 days",
+        "6 days",
+        "16 days"
+      ],
+      "correctIndex": 2,
+      "trick": "ab/(a+b) = (8×24)/(32)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q058",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 20 days and B can do it in 20 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 20 दिनों में और B उसे 20 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "12 days",
+        "10 days",
+        "20 days",
+        "9 days"
+      ],
+      "optionsHi": [
+        "12 days",
+        "10 days",
+        "20 days",
+        "9 days"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (20×20)/(40)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q059",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 18 days and B can do it in 36 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 18 दिनों में और B उसे 36 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "14 days",
+        "12 days",
+        "11 days",
+        "27 days"
+      ],
+      "optionsHi": [
+        "14 days",
+        "12 days",
+        "11 days",
+        "27 days"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (18×36)/(54)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q060",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 10 days and B can do it in 40 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 10 दिनों में और B उसे 40 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "25 days",
+        "7 days",
+        "10 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "25 days",
+        "7 days",
+        "10 days",
+        "8 days"
+      ],
+      "correctIndex": 3,
+      "trick": "ab/(a+b) = (10×40)/(50)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q061",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 12 days and B can do it in 36 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 12 दिनों में और B उसे 36 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "24 days",
+        "8 days",
+        "9 days",
+        "11 days"
+      ],
+      "optionsHi": [
+        "24 days",
+        "8 days",
+        "9 days",
+        "11 days"
+      ],
+      "correctIndex": 2,
+      "trick": "ab/(a+b) = (12×36)/(48)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q062",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A can complete a piece of work in 15 days and B can do it in 60 days. In how many days can they complete it working together?",
+      "questionHi": "A किसी कार्य को 15 दिनों में और B उसे 60 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "14 days",
+        "12 days",
+        "37.5 days",
+        "11 days"
+      ],
+      "optionsHi": [
+        "14 days",
+        "12 days",
+        "37.5 days",
+        "11 days"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (15×60)/(75)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q063",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A and B together can finish a work in 6 days. A alone can do it in 10 days. In how many days can B alone finish the work?",
+      "questionHi": "A और B मिलकर किसी कार्य को 6 दिनों में पूरा करते हैं। A अकेला इसे 10 दिनों में करता है। B अकेला कितने दिनों में करेगा?",
+      "optionsEn": [
+        "15 days",
+        "12 days",
+        "20 days",
+        "16 days"
+      ],
+      "optionsHi": [
+        "15 days",
+        "12 days",
+        "20 days",
+        "16 days"
+      ],
+      "correctIndex": 0,
+      "trick": "ab/(a-b) = (10×6)/(4)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q064",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A and B together can finish a work in 10 days. A alone can do it in 15 days. In how many days can B alone finish the work?",
+      "questionHi": "A और B मिलकर किसी कार्य को 10 दिनों में पूरा करते हैं। A अकेला इसे 15 दिनों में करता है। B अकेला कितने दिनों में करेगा?",
+      "optionsEn": [
+        "25 days",
+        "27 days",
+        "35 days",
+        "30 days"
+      ],
+      "optionsHi": [
+        "25 days",
+        "27 days",
+        "35 days",
+        "30 days"
+      ],
+      "correctIndex": 3,
+      "trick": "ab/(a-b) = (15×10)/(5)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q065",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A and B together can finish a work in 12 days. A alone can do it in 20 days. In how many days can B alone finish the work?",
+      "questionHi": "A और B मिलकर किसी कार्य को 12 दिनों में पूरा करते हैं। A अकेला इसे 20 दिनों में करता है। B अकेला कितने दिनों में करेगा?",
+      "optionsEn": [
+        "30 days",
+        "32 days",
+        "27 days",
+        "35 days"
+      ],
+      "optionsHi": [
+        "30 days",
+        "32 days",
+        "27 days",
+        "35 days"
+      ],
+      "correctIndex": 0,
+      "trick": "ab/(a-b) = (20×12)/(8)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q066",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A and B together can finish a work in 8 days. A alone can do it in 12 days. In how many days can B alone finish the work?",
+      "questionHi": "A और B मिलकर किसी कार्य को 8 दिनों में पूरा करते हैं। A अकेला इसे 12 दिनों में करता है। B अकेला कितने दिनों में करेगा?",
+      "optionsEn": [
+        "29 days",
+        "21 days",
+        "20 days",
+        "24 days"
+      ],
+      "optionsHi": [
+        "29 days",
+        "21 days",
+        "20 days",
+        "24 days"
+      ],
+      "correctIndex": 3,
+      "trick": "ab/(a-b) = (12×8)/(4)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q067",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A and B together can finish a work in 15 days. A alone can do it in 25 days. In how many days can B alone finish the work?",
+      "questionHi": "A और B मिलकर किसी कार्य को 15 दिनों में पूरा करते हैं। A अकेला इसे 25 दिनों में करता है। B अकेला कितने दिनों में करेगा?",
+      "optionsEn": [
+        "37.5 days",
+        "40 days",
+        "34.5 days",
+        "42.5 days"
+      ],
+      "optionsHi": [
+        "37.5 days",
+        "40 days",
+        "34.5 days",
+        "42.5 days"
+      ],
+      "correctIndex": 0,
+      "trick": "ab/(a-b) = (25×15)/(10)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q068",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A and B together can finish a work in 12 days. A alone can do it in 18 days. In how many days can B alone finish the work?",
+      "questionHi": "A और B मिलकर किसी कार्य को 12 दिनों में पूरा करते हैं। A अकेला इसे 18 दिनों में करता है। B अकेला कितने दिनों में करेगा?",
+      "optionsEn": [
+        "33 days",
+        "30 days",
+        "36 days",
+        "41 days"
+      ],
+      "optionsHi": [
+        "33 days",
+        "30 days",
+        "36 days",
+        "41 days"
+      ],
+      "correctIndex": 2,
+      "trick": "ab/(a-b) = (18×12)/(6)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q069",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A, B, and C can complete a work in 10, 12, and 15 days respectively. In how many days will they finish it working together?",
+      "questionHi": "A, B और C किसी कार्य को क्रमशः 10, 12 और 15 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "5 days",
+        "6 days",
+        "3.5 days",
+        "4 days"
+      ],
+      "optionsHi": [
+        "5 days",
+        "6 days",
+        "3.5 days",
+        "4 days"
+      ],
+      "correctIndex": 3,
+      "trick": "LCM ko Total Work maan kar efficiency add karo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q070",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A, B, and C can complete a work in 12, 15, and 20 days respectively. In how many days will they finish it working together?",
+      "questionHi": "A, B और C किसी कार्य को क्रमशः 12, 15 और 20 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "4.5 days",
+        "5 days",
+        "6 days",
+        "7 days"
+      ],
+      "optionsHi": [
+        "4.5 days",
+        "5 days",
+        "6 days",
+        "7 days"
+      ],
+      "correctIndex": 1,
+      "trick": "LCM ko Total Work maan kar efficiency add karo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q071",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A, B, and C can complete a work in 6, 12, and 24 days respectively. In how many days will they finish it working together?",
+      "questionHi": "A, B और C किसी कार्य को क्रमशः 6, 12 और 24 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "4.43 days",
+        "5.43 days",
+        "3.43 days",
+        "2.93 days"
+      ],
+      "optionsHi": [
+        "4.43 days",
+        "5.43 days",
+        "3.43 days",
+        "2.93 days"
+      ],
+      "correctIndex": 2,
+      "trick": "LCM ko Total Work maan kar efficiency add karo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q072",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A, B, and C can complete a work in 10, 20, and 60 days respectively. In how many days will they finish it working together?",
+      "questionHi": "A, B और C किसी कार्य को क्रमशः 10, 20 और 60 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "6 days",
+        "5.5 days",
+        "7 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "6 days",
+        "5.5 days",
+        "7 days",
+        "8 days"
+      ],
+      "correctIndex": 0,
+      "trick": "LCM ko Total Work maan kar efficiency add karo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q073",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A, B, and C can complete a work in 12, 24, and 24 days respectively. In how many days will they finish it working together?",
+      "questionHi": "A, B और C किसी कार्य को क्रमशः 12, 24 और 24 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "7 days",
+        "5.5 days",
+        "8 days",
+        "6 days"
+      ],
+      "optionsHi": [
+        "7 days",
+        "5.5 days",
+        "8 days",
+        "6 days"
+      ],
+      "correctIndex": 3,
+      "trick": "LCM ko Total Work maan kar efficiency add karo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q074",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "A, B, and C can complete a work in 15, 20, and 30 days respectively. In how many days will they finish it working together?",
+      "questionHi": "A, B और C किसी कार्य को क्रमशः 15, 20 और 30 दिनों में पूरा कर सकते हैं। तीनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "8.67 days",
+        "6.17 days",
+        "6.67 days",
+        "7.67 days"
+      ],
+      "optionsHi": [
+        "8.67 days",
+        "6.17 days",
+        "6.67 days",
+        "7.67 days"
+      ],
+      "correctIndex": 2,
+      "trick": "LCM ko Total Work maan kar efficiency add karo"
+    },
+    {
+      "id": "quant_si_ci_time_100_q075",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "If 12 men can complete a work in 15 days, in how many days will 18 men complete the same work?",
+      "questionHi": "यदि 12 पुरुष किसी कार्य को 15 दिनों में पूरा कर सकते हैं, तो 18 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "14 days",
+        "10 days",
+        "8 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "14 days",
+        "10 days",
+        "8 days",
+        "12 days"
+      ],
+      "correctIndex": 1,
+      "trick": "M1D1 = M2D2 => D2 = (12×15)/18"
+    },
+    {
+      "id": "quant_si_ci_time_100_q076",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "If 20 men can complete a work in 12 days, in how many days will 15 men complete the same work?",
+      "questionHi": "यदि 20 पुरुष किसी कार्य को 12 दिनों में पूरा कर सकते हैं, तो 15 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "20 days",
+        "16 days",
+        "18 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "20 days",
+        "16 days",
+        "18 days",
+        "14 days"
+      ],
+      "correctIndex": 1,
+      "trick": "M1D1 = M2D2 => D2 = (20×12)/15"
+    },
+    {
+      "id": "quant_si_ci_time_100_q077",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "If 15 men can complete a work in 24 days, in how many days will 30 men complete the same work?",
+      "questionHi": "यदि 15 पुरुष किसी कार्य को 24 दिनों में पूरा कर सकते हैं, तो 30 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "16 days",
+        "14 days",
+        "10 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "16 days",
+        "14 days",
+        "10 days",
+        "12 days"
+      ],
+      "correctIndex": 3,
+      "trick": "M1D1 = M2D2 => D2 = (15×24)/30"
+    },
+    {
+      "id": "quant_si_ci_time_100_q078",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "If 10 men can complete a work in 18 days, in how many days will 12 men complete the same work?",
+      "questionHi": "यदि 10 पुरुष किसी कार्य को 18 दिनों में पूरा कर सकते हैं, तो 12 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "13 days",
+        "17 days",
+        "19 days",
+        "15 days"
+      ],
+      "optionsHi": [
+        "13 days",
+        "17 days",
+        "19 days",
+        "15 days"
+      ],
+      "correctIndex": 3,
+      "trick": "M1D1 = M2D2 => D2 = (10×18)/12"
+    },
+    {
+      "id": "quant_si_ci_time_100_q079",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "If 24 men can complete a work in 10 days, in how many days will 16 men complete the same work?",
+      "questionHi": "यदि 24 पुरुष किसी कार्य को 10 दिनों में पूरा कर सकते हैं, तो 16 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "19 days",
+        "17 days",
+        "15 days",
+        "13 days"
+      ],
+      "optionsHi": [
+        "19 days",
+        "17 days",
+        "15 days",
+        "13 days"
+      ],
+      "correctIndex": 2,
+      "trick": "M1D1 = M2D2 => D2 = (24×10)/16"
+    },
+    {
+      "id": "quant_si_ci_time_100_q080",
+      "ruleId": 0,
+      "topic": "Time and Work",
+      "questionEn": "If 16 men can complete a work in 15 days, in how many days will 20 men complete the same work?",
+      "questionHi": "यदि 16 पुरुष किसी कार्य को 15 दिनों में पूरा कर सकते हैं, तो 20 पुरुष उसी कार्य को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "10 days",
+        "16 days",
+        "14 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "10 days",
+        "16 days",
+        "14 days",
+        "12 days"
+      ],
+      "correctIndex": 3,
+      "trick": "M1D1 = M2D2 => D2 = (16×15)/20"
+    },
+    {
+      "id": "quant_si_ci_time_100_q081",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 10 hours and Pipe B can fill it in 15 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 10 घंटे में और पाइप B उसे 15 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "8 hours",
+        "5 hours",
+        "6 hours",
+        "9 hours"
+      ],
+      "optionsHi": [
+        "8 hours",
+        "5 hours",
+        "6 hours",
+        "9 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "ab/(a+b) = (10×15)/(25)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q082",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 24 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में और पाइप B उसे 24 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "11 hours",
+        "7 hours",
+        "10 hours",
+        "8 hours"
+      ],
+      "optionsHi": [
+        "11 hours",
+        "7 hours",
+        "10 hours",
+        "8 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "ab/(a+b) = (12×24)/(36)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q083",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 20 hours and Pipe B can fill it in 30 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 20 घंटे में और पाइप B उसे 30 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "12 hours",
+        "14 hours",
+        "11 hours",
+        "15 hours"
+      ],
+      "optionsHi": [
+        "12 hours",
+        "14 hours",
+        "11 hours",
+        "15 hours"
+      ],
+      "correctIndex": 0,
+      "trick": "ab/(a+b) = (20×30)/(50)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q084",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 6 hours and Pipe B can fill it in 12 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 6 घंटे में और पाइप B उसे 12 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "6 hours",
+        "4 hours",
+        "3 hours",
+        "7 hours"
+      ],
+      "optionsHi": [
+        "6 hours",
+        "4 hours",
+        "3 hours",
+        "7 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (6×12)/(18)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q085",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 15 hours and Pipe B can fill it in 30 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 15 घंटे में और पाइप B उसे 30 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "13 hours",
+        "10 hours",
+        "9 hours",
+        "12 hours"
+      ],
+      "optionsHi": [
+        "13 hours",
+        "10 hours",
+        "9 hours",
+        "12 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "ab/(a+b) = (15×30)/(45)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q086",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 8 hours and Pipe B can fill it in 24 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 8 घंटे में और पाइप B उसे 24 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "8 hours",
+        "9 hours",
+        "5 hours",
+        "6 hours"
+      ],
+      "optionsHi": [
+        "8 hours",
+        "9 hours",
+        "5 hours",
+        "6 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "ab/(a+b) = (8×24)/(32)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q087",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 36 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में और पाइप B उसे 36 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "11 hours",
+        "12 hours",
+        "9 hours",
+        "8 hours"
+      ],
+      "optionsHi": [
+        "11 hours",
+        "12 hours",
+        "9 hours",
+        "8 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "ab/(a+b) = (12×36)/(48)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q088",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 18 hours and Pipe B can fill it in 36 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 18 घंटे में और पाइप B उसे 36 घंटे में भर सकता है। दोनों एक साथ खोलने पर टंकी कितने समय में भरेगी?",
+      "optionsEn": [
+        "15 hours",
+        "14 hours",
+        "11 hours",
+        "12 hours"
+      ],
+      "optionsHi": [
+        "15 hours",
+        "14 hours",
+        "11 hours",
+        "12 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "ab/(a+b) = (18×36)/(54)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q089",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 10 hours, while Pipe B can empty it in 15 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 10 घंटे में भर सकता है, जबकि पाइप B उसे 15 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "40 hours",
+        "25 hours",
+        "35 hours",
+        "30 hours"
+      ],
+      "optionsHi": [
+        "40 hours",
+        "25 hours",
+        "35 hours",
+        "30 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Fill-empty rule: ab/(b-a) = (10×15)/(5)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q090",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 12 hours, while Pipe B can empty it in 20 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में भर सकता है, जबकि पाइप B उसे 20 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "35 hours",
+        "25 hours",
+        "32 hours",
+        "30 hours"
+      ],
+      "optionsHi": [
+        "35 hours",
+        "25 hours",
+        "32 hours",
+        "30 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Fill-empty rule: ab/(b-a) = (12×20)/(8)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q091",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 8 hours, while Pipe B can empty it in 12 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 8 घंटे में भर सकता है, जबकि पाइप B उसे 12 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "24 hours",
+        "29 hours",
+        "20 hours",
+        "19 hours"
+      ],
+      "optionsHi": [
+        "24 hours",
+        "29 hours",
+        "20 hours",
+        "19 hours"
+      ],
+      "correctIndex": 0,
+      "trick": "Fill-empty rule: ab/(b-a) = (8×12)/(4)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q092",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 15 hours, while Pipe B can empty it in 25 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 15 घंटे में भर सकता है, जबकि पाइप B उसे 25 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "32.5 hours",
+        "40 hours",
+        "42.5 hours",
+        "37.5 hours"
+      ],
+      "optionsHi": [
+        "32.5 hours",
+        "40 hours",
+        "42.5 hours",
+        "37.5 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Fill-empty rule: ab/(b-a) = (15×25)/(10)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q093",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 6 hours, while Pipe B can empty it in 10 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 6 घंटे में भर सकता है, जबकि पाइप B उसे 10 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "20 hours",
+        "16 hours",
+        "10 hours",
+        "15 hours"
+      ],
+      "optionsHi": [
+        "20 hours",
+        "16 hours",
+        "10 hours",
+        "15 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Fill-empty rule: ab/(b-a) = (6×10)/(4)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q094",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 12 hours, while Pipe B can empty it in 18 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में भर सकता है, जबकि पाइप B उसे 18 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "30 hours",
+        "41 hours",
+        "36 hours",
+        "31 hours"
+      ],
+      "optionsHi": [
+        "30 hours",
+        "41 hours",
+        "36 hours",
+        "31 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "Fill-empty rule: ab/(b-a) = (12×18)/(6)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q095",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 10 hours, while Pipe B can empty it in 20 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 10 घंटे में भर सकता है, जबकि पाइप B उसे 20 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "25 hours",
+        "15 hours",
+        "20 hours",
+        "30 hours"
+      ],
+      "optionsHi": [
+        "25 hours",
+        "15 hours",
+        "20 hours",
+        "30 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "Fill-empty rule: ab/(b-a) = (10×20)/(10)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q096",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "Pipe A can fill a tank in 15 hours, while Pipe B can empty it in 30 hours. If both pipes are opened together, in how many hours will the tank be filled?",
+      "questionHi": "पाइप A एक टंकी को 15 घंटे में भर सकता है, जबकि पाइप B उसे 30 घंटे में खाली कर सकता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "25 hours",
+        "45 hours",
+        "30 hours",
+        "35 hours"
+      ],
+      "optionsHi": [
+        "25 hours",
+        "45 hours",
+        "30 hours",
+        "35 hours"
+      ],
+      "correctIndex": 2,
+      "trick": "Fill-empty rule: ab/(b-a) = (15×30)/(15)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q097",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "A pipe can fill a cistern in 10 hours, but due to a leak at the bottom it takes 12 hours. How long will the leak take to empty the full cistern?",
+      "questionHi": "एक पाइप टंकी को 10 घंटे में भर सकता है, लेकिन तली में रिसाव के कारण 12 घंटे लगते हैं। रिसाव भरी टंकी को कितने घंटे में खाली कर देगा?",
+      "optionsEn": [
+        "50 hours",
+        "70 hours",
+        "22 hours",
+        "60 hours"
+      ],
+      "optionsHi": [
+        "50 hours",
+        "70 hours",
+        "22 hours",
+        "60 hours"
+      ],
+      "correctIndex": 3,
+      "trick": "Leak = (10×12)/(2)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q098",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "A pipe can fill a cistern in 8 hours, but due to a leak at the bottom it takes 10 hours. How long will the leak take to empty the full cistern?",
+      "questionHi": "एक पाइप टंकी को 8 घंटे में भर सकता है, लेकिन तली में रिसाव के कारण 10 घंटे लगते हैं। रिसाव भरी टंकी को कितने घंटे में खाली कर देगा?",
+      "optionsEn": [
+        "50 hours",
+        "40 hours",
+        "30 hours",
+        "18 hours"
+      ],
+      "optionsHi": [
+        "50 hours",
+        "40 hours",
+        "30 hours",
+        "18 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "Leak = (8×10)/(2)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q099",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "A pipe can fill a cistern in 12 hours, but due to a leak at the bottom it takes 15 hours. How long will the leak take to empty the full cistern?",
+      "questionHi": "एक पाइप टंकी को 12 घंटे में भर सकता है, लेकिन तली में रिसाव के कारण 15 घंटे लगते हैं। रिसाव भरी टंकी को कितने घंटे में खाली कर देगा?",
+      "optionsEn": [
+        "70 hours",
+        "60 hours",
+        "27 hours",
+        "50 hours"
+      ],
+      "optionsHi": [
+        "70 hours",
+        "60 hours",
+        "27 hours",
+        "50 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "Leak = (12×15)/(3)"
+    },
+    {
+      "id": "quant_si_ci_time_100_q100",
+      "ruleId": 0,
+      "topic": "Pipes and Cisterns",
+      "questionEn": "A pipe can fill a cistern in 6 hours, but due to a leak at the bottom it takes 8 hours. How long will the leak take to empty the full cistern?",
+      "questionHi": "एक पाइप टंकी को 6 घंटे में भर सकता है, लेकिन तली में रिसाव के कारण 8 घंटे लगते हैं। रिसाव भरी टंकी को कितने घंटे में खाली कर देगा?",
+      "optionsEn": [
+        "29 hours",
+        "24 hours",
+        "14 hours",
+        "34 hours"
+      ],
+      "optionsHi": [
+        "29 hours",
+        "24 hours",
+        "14 hours",
+        "34 hours"
+      ],
+      "correctIndex": 1,
+      "trick": "Leak = (6×8)/(2)"
+    }
+  ]
+}

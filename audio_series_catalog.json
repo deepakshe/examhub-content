@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -116,6 +116,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_2026_banking_schemes_pack10.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "MUDRA Tarun Plus ₹20L, Ayushman 70+, PM Surya Ghar 300 units, PM Vishwakarma 18 trades, Repo/CRR/SLR/MSF."
+        },
+        {
+          "id": "audio_ca_schemes_rbi_day_pack1",
+          "packNumber": 11,
+          "title": "CA Day Pack 1: Flagship Govt Schemes & RBI MPC Tools",
+          "durationSec": 43.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_schemes_rbi_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — Repo, CRR, SLR & key schemes."
+        },
+        {
+          "id": "audio_ca_def_space_summits_day_pack2",
+          "packNumber": 12,
+          "title": "CA Day Pack 2: Defence Exercises, ISRO & Global Summits",
+          "durationSec": 48.1,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_def_space_summits_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — exercises, Chandrayaan-3 & G20."
         }
       ]
     },
@@ -1150,6 +1170,36 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_maths_geo_trig_alg_pack11.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Pythagorean triplets, circle theorems, cylinder/cone/sphere ratios, trig identities & x + 1/x shortcuts."
+        },
+        {
+          "id": "audio_quant_pct_ratio_day_pack1",
+          "packNumber": 12,
+          "title": "Quant Day Pack 1: Percentage, Profit-Loss & Ratio Shortcuts",
+          "durationSec": 46.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_quant_pct_ratio_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — fractions, CP:MP & alligation."
+        },
+        {
+          "id": "audio_quant_si_ci_tsd_day_pack2",
+          "packNumber": 13,
+          "title": "Quant Day Pack 2: SI-CI, Time-Work & Boats Shortcuts",
+          "durationSec": 46.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_quant_si_ci_tsd_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — CI diff, LCM work & relative speed."
+        },
+        {
+          "id": "audio_quant_geom_trig_day_pack3",
+          "packNumber": 14,
+          "title": "Quant Day Pack 3: Geometry, Mensuration & Trigo Formulas",
+          "durationSec": 50.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_quant_geom_trig_day_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — triplets, volumes & identities."
         }
       ]
     },
@@ -1209,6 +1259,36 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reasoning_syllogism_dice_pack5.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Standard dice sum=7, 1-common clockwise rule, Either-Or conditions & n(n+1)/2 triangle counting."
+        },
+        {
+          "id": "audio_reas_series_coding_day_pack1",
+          "packNumber": 6,
+          "title": "Reasoning Day Pack 1: Series, EJOTY & Coding-Decoding",
+          "durationSec": 44.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reas_series_coding_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — letter positions & opposite pairs."
+        },
+        {
+          "id": "audio_reas_blood_clock_day_pack2",
+          "packNumber": 7,
+          "title": "Reasoning Day Pack 2: Blood Relations, Clock & Calendar",
+          "durationSec": 47.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reas_blood_clock_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — clock angle, odd days & family trees."
+        },
+        {
+          "id": "audio_reas_syllogism_day_pack3",
+          "packNumber": 8,
+          "title": "Reasoning Day Pack 3: Syllogism, Inequality & Seating",
+          "durationSec": 46.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reas_syllogism_day_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Crisp daytime mentor revision (Orus) — either-or, sign priority & facing rules."
         }
       ]
     },
@@ -1338,6 +1418,76 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_eng_prep_voice_night_sleep_pack2.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_quant_arith_night_sleep_pack1",
+          "packNumber": 13,
+          "title": "Night Pack 13: Quant Arithmetic Shortcuts Sleep Revision",
+          "durationSec": 55.1,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_quant_arith_night_sleep_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_quant_geom_trig_night_sleep_pack2",
+          "packNumber": 14,
+          "title": "Night Pack 14: Geometry, Mensuration & Trigo Sleep Revision",
+          "durationSec": 45.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_quant_geom_trig_night_sleep_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_reas_series_night_sleep_pack1",
+          "packNumber": 15,
+          "title": "Night Pack 15: EJOTY & Opposite Pairs Sleep Revision",
+          "durationSec": 68.5,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reas_series_night_sleep_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_reas_clock_syll_night_sleep_pack2",
+          "packNumber": 16,
+          "title": "Night Pack 16: Clock, Calendar & Syllogism Sleep Revision",
+          "durationSec": 46.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reas_clock_syll_night_sleep_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_ca_schemes_rbi_night_sleep_pack1",
+          "packNumber": 17,
+          "title": "Night Pack 17: Schemes & RBI Policy Sleep Revision",
+          "durationSec": 42.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_schemes_rbi_night_sleep_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_ca_def_space_night_sleep_pack2",
+          "packNumber": 18,
+          "title": "Night Pack 18: Defence & ISRO Missions Sleep Revision",
+          "durationSec": 42.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_def_space_night_sleep_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "audio_ca_summits_night_sleep_pack3",
+          "packNumber": 19,
+          "title": "Night Pack 19: Global Summits & 10K PRE Finale Sleep Revision",
+          "durationSec": 38.9,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_ca_summits_night_sleep_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — 100% PRE seal bedtime finale."
         }
       ]
     }

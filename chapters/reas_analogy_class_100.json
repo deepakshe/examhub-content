@@ -1,0 +1,2115 @@
+{
+  "id": "reas_analogy_class_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Analogy & Odd One Out Classification (100 PRE PYQs)",
+  "subtitle": "Word, letter & number analogy speed drill",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "reas_analogy_class_100_q001",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Doctor : Hospital :: Teacher : ?",
+      "questionHi": "संबंधित शब्द चुनिए: डॉक्टर : अस्पताल :: शिक्षक : ?",
+      "optionsEn": [
+        "Bank",
+        "School",
+        "Court",
+        "Prison"
+      ],
+      "optionsHi": [
+        "Bank",
+        "School",
+        "Court",
+        "Prison"
+      ],
+      "correctIndex": 1,
+      "trick": "Workplace relation: Doctor->Hospital, waise hi Teacher->School."
+    },
+    {
+      "id": "reas_analogy_class_100_q002",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Pen : Write :: Knife : ?",
+      "questionHi": "संबंधित शब्द चुनिए: कलम : लिखना :: चाकू : ?",
+      "optionsEn": [
+        "Cut",
+        "Read",
+        "Walk",
+        "Sleep"
+      ],
+      "optionsHi": [
+        "Cut",
+        "Read",
+        "Walk",
+        "Sleep"
+      ],
+      "correctIndex": 0,
+      "trick": "Tool-function: Pen se likhte hain, knife se kaatte hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q003",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: India : New Delhi :: Japan : ?",
+      "questionHi": "संबंधित शब्द चुनिए: भारत : नई दिल्ली :: जापान : ?",
+      "optionsEn": [
+        "Beijing",
+        "Seoul",
+        "Tokyo",
+        "Bangkok"
+      ],
+      "optionsHi": [
+        "Beijing",
+        "Seoul",
+        "Tokyo",
+        "Bangkok"
+      ],
+      "correctIndex": 2,
+      "trick": "Country-Capital pair: Japan ki rajdhani Tokyo hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q004",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Bird : Fly :: Fish : ?",
+      "questionHi": "संबंधित शब्द चुनिए: पक्षी : उड़ना :: मछली : ?",
+      "optionsEn": [
+        "Crawl",
+        "Swim",
+        "Jump",
+        "Run"
+      ],
+      "optionsHi": [
+        "Crawl",
+        "Swim",
+        "Jump",
+        "Run"
+      ],
+      "correctIndex": 1,
+      "trick": "Movement relation: Bird flies, Fish swims."
+    },
+    {
+      "id": "reas_analogy_class_100_q005",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Dog : Puppy :: Cat : ?",
+      "questionHi": "संबंधित शब्द चुनिए: कुत्ता : पिल्ला :: बिल्ली : ?",
+      "optionsEn": [
+        "Calf",
+        "Cub",
+        "Kitten",
+        "Foal"
+      ],
+      "optionsHi": [
+        "Calf",
+        "Cub",
+        "Kitten",
+        "Foal"
+      ],
+      "correctIndex": 2,
+      "trick": "Young one relation: Dog ka baccha puppy, cat ka kitten."
+    },
+    {
+      "id": "reas_analogy_class_100_q006",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Book : Author :: Painting : ?",
+      "questionHi": "संबंधित शब्द चुनिए: पुस्तक : लेखक :: चित्रकला : ?",
+      "optionsEn": [
+        "Chef",
+        "Singer",
+        "Poet",
+        "Painter"
+      ],
+      "optionsHi": [
+        "Chef",
+        "Singer",
+        "Poet",
+        "Painter"
+      ],
+      "correctIndex": 3,
+      "trick": "Creator-creation: Book author likhta hai, painting painter banata hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q007",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Eye : See :: Ear : ?",
+      "questionHi": "संबंधित शब्द चुनिए: आँख : देखना :: कान : ?",
+      "optionsEn": [
+        "Touch",
+        "Hear",
+        "Taste",
+        "Smell"
+      ],
+      "optionsHi": [
+        "Touch",
+        "Hear",
+        "Taste",
+        "Smell"
+      ],
+      "correctIndex": 1,
+      "trick": "Sense organ-function: Ear sunne ke kaam aata hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q008",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Milk : Litre :: Rice : ?",
+      "questionHi": "संबंधित शब्द चुनिए: दूध : लीटर :: चावल : ?",
+      "optionsEn": [
+        "Metre",
+        "Second",
+        "Watt",
+        "Kilogram"
+      ],
+      "optionsHi": [
+        "Metre",
+        "Second",
+        "Watt",
+        "Kilogram"
+      ],
+      "correctIndex": 3,
+      "trick": "Measurement unit: Liquid litre me, solid gram/kg me."
+    },
+    {
+      "id": "reas_analogy_class_100_q009",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Day : Night :: Hot : ?",
+      "questionHi": "संबंधित शब्द चुनिए: दिन : रात :: गर्म : ?",
+      "optionsEn": [
+        "Bright",
+        "Sun",
+        "Cold",
+        "Warm"
+      ],
+      "optionsHi": [
+        "Bright",
+        "Sun",
+        "Cold",
+        "Warm"
+      ],
+      "correctIndex": 2,
+      "trick": "Antonym pair: Day ka ulta Night, Hot ka ulta Cold."
+    },
+    {
+      "id": "reas_analogy_class_100_q010",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Thermometer : Temperature :: Barometer : ?",
+      "questionHi": "संबंधित शब्द चुनिए: थर्मामीटर : तापमान :: बैरोमीटर : ?",
+      "optionsEn": [
+        "Speed",
+        "Weight",
+        "Humidity",
+        "Pressure"
+      ],
+      "optionsHi": [
+        "Speed",
+        "Weight",
+        "Humidity",
+        "Pressure"
+      ],
+      "correctIndex": 3,
+      "trick": "Measuring instrument: Barometer measures atmospheric pressure."
+    },
+    {
+      "id": "reas_analogy_class_100_q011",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Carpenter : Wood :: Blacksmith : ?",
+      "questionHi": "संबंधित शब्द चुनिए: बढ़ई : लकड़ी :: लोहार : ?",
+      "optionsEn": [
+        "Gold",
+        "Cloth",
+        "Clay",
+        "Iron"
+      ],
+      "optionsHi": [
+        "Gold",
+        "Cloth",
+        "Clay",
+        "Iron"
+      ],
+      "correctIndex": 3,
+      "trick": "Worker-material: Carpenter wood se, blacksmith iron se kaam karta hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q012",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Cow : Milk :: Bee : ?",
+      "questionHi": "संबंधित शब्द चुनिए: गाय : दूध :: मधुमक्खी : ?",
+      "optionsEn": [
+        "Egg",
+        "Honey",
+        "Wool",
+        "Silk"
+      ],
+      "optionsHi": [
+        "Egg",
+        "Honey",
+        "Wool",
+        "Silk"
+      ],
+      "correctIndex": 1,
+      "trick": "Animal-product: Bee se honey milta hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q013",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: France : Euro :: UK : ?",
+      "questionHi": "संबंधित शब्द चुनिए: फ्रांस : यूरो :: यूके : ?",
+      "optionsEn": [
+        "Dollar",
+        "Yen",
+        "Ruble",
+        "Pound"
+      ],
+      "optionsHi": [
+        "Dollar",
+        "Yen",
+        "Ruble",
+        "Pound"
+      ],
+      "correctIndex": 3,
+      "trick": "Country-Currency pair: UK ki currency Pound Sterling hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q014",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Lion : Den :: Bird : ?",
+      "questionHi": "संबंधित शब्द चुनिए: शेर : मांद :: पक्षी : ?",
+      "optionsEn": [
+        "Stable",
+        "Nest",
+        "Burrow",
+        "Hive"
+      ],
+      "optionsHi": [
+        "Stable",
+        "Nest",
+        "Burrow",
+        "Hive"
+      ],
+      "correctIndex": 1,
+      "trick": "Dwelling place: Lion den me, bird nest me rehta hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q015",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Mango : Fruit :: Potato : ?",
+      "questionHi": "संबंधित शब्द चुनिए: आम : फल :: आलू : ?",
+      "optionsEn": [
+        "Vegetable",
+        "Spice",
+        "Flower",
+        "Grain"
+      ],
+      "optionsHi": [
+        "Vegetable",
+        "Spice",
+        "Flower",
+        "Grain"
+      ],
+      "correctIndex": 0,
+      "trick": "Category relation: Mango fruit hai, potato vegetable."
+    },
+    {
+      "id": "reas_analogy_class_100_q016",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Cobbler : Shoes :: Tailor : ?",
+      "questionHi": "संबंधित शब्द चुनिए: मोची : जूते :: दर्जी : ?",
+      "optionsEn": [
+        "Jewellery",
+        "Clothes",
+        "Furniture",
+        "Food"
+      ],
+      "optionsHi": [
+        "Jewellery",
+        "Clothes",
+        "Furniture",
+        "Food"
+      ],
+      "correctIndex": 1,
+      "trick": "Profession-product: Tailor kapde silta hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q017",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Heart : Cardiology :: Kidney : ?",
+      "questionHi": "संबंधित शब्द चुनिए: हृदय : कार्डियोलॉजी :: गुर्दा : ?",
+      "optionsEn": [
+        "Nephrology",
+        "Dermatology",
+        "Neurology",
+        "Oncology"
+      ],
+      "optionsHi": [
+        "Nephrology",
+        "Dermatology",
+        "Neurology",
+        "Oncology"
+      ],
+      "correctIndex": 0,
+      "trick": "Organ-study: Kidney ka adhyayan Nephrology kehlata hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q018",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Length : Metre :: Time : ?",
+      "questionHi": "संबंधित शब्द चुनिए: लंबाई : मीटर :: समय : ?",
+      "optionsEn": [
+        "Litre",
+        "Second",
+        "Gram",
+        "Kelvin"
+      ],
+      "optionsHi": [
+        "Litre",
+        "Second",
+        "Gram",
+        "Kelvin"
+      ],
+      "correctIndex": 1,
+      "trick": "SI unit pair: Time ka SI unit Second hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q019",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Sun : Star :: Earth : ?",
+      "questionHi": "संबंधित शब्द चुनिए: सूर्य : तारा :: पृथ्वी : ?",
+      "optionsEn": [
+        "Moon",
+        "Planet",
+        "Galaxy",
+        "Comet"
+      ],
+      "optionsHi": [
+        "Moon",
+        "Planet",
+        "Galaxy",
+        "Comet"
+      ],
+      "correctIndex": 1,
+      "trick": "Classification: Sun is a star, Earth is a planet."
+    },
+    {
+      "id": "reas_analogy_class_100_q020",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: King : Throne :: Judge : ?",
+      "questionHi": "संबंधित शब्द चुनिए: राजा : सिंहासन :: न्यायाधीश : ?",
+      "optionsEn": [
+        "Desk",
+        "Bench",
+        "Stage",
+        "Field"
+      ],
+      "optionsHi": [
+        "Desk",
+        "Bench",
+        "Stage",
+        "Field"
+      ],
+      "correctIndex": 1,
+      "trick": "Seat of authority: King->Throne, Judge->Bench."
+    },
+    {
+      "id": "reas_analogy_class_100_q021",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Clock : Time :: Compass : ?",
+      "questionHi": "संबंधित शब्द चुनिए: घड़ी : समय :: कम्पास : ?",
+      "optionsEn": [
+        "Angle",
+        "Direction",
+        "Speed",
+        "Mass"
+      ],
+      "optionsHi": [
+        "Angle",
+        "Direction",
+        "Speed",
+        "Mass"
+      ],
+      "correctIndex": 1,
+      "trick": "Instrument-output: Compass disha batata hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q022",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Peacock : India :: Kangaroo : ?",
+      "questionHi": "संबंधित शब्द चुनिए: मोर : भारत :: कंगारू : ?",
+      "optionsEn": [
+        "Australia",
+        "Brazil",
+        "Kenya",
+        "Canada"
+      ],
+      "optionsHi": [
+        "Australia",
+        "Brazil",
+        "Kenya",
+        "Canada"
+      ],
+      "correctIndex": 0,
+      "trick": "National symbol: Kangaroo Australia ka rashtriya pashu hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q023",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Sheep : Wool :: Silkworm : ?",
+      "questionHi": "संबंधित शब्द चुनिए: भेड़ : ऊन :: रेशमकीट : ?",
+      "optionsEn": [
+        "Jute",
+        "Silk",
+        "Nylon",
+        "Cotton"
+      ],
+      "optionsHi": [
+        "Jute",
+        "Silk",
+        "Nylon",
+        "Cotton"
+      ],
+      "correctIndex": 1,
+      "trick": "Source-fibre: Silkworm se silk milta hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q024",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Horse : Neigh :: Dog : ?",
+      "questionHi": "संबंधित शब्द चुनिए: घोड़ा : हिनहिनाना :: कुत्ता : ?",
+      "optionsEn": [
+        "Bark",
+        "Meow",
+        "Hiss",
+        "Roar"
+      ],
+      "optionsHi": [
+        "Bark",
+        "Meow",
+        "Hiss",
+        "Roar"
+      ],
+      "correctIndex": 0,
+      "trick": "Animal-sound: Dog barks."
+    },
+    {
+      "id": "reas_analogy_class_100_q025",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Cricket : Bat :: Badminton : ?",
+      "questionHi": "संबंधित शब्द चुनिए: क्रिकेट : बल्ला :: बैडमिंटन : ?",
+      "optionsEn": [
+        "Club",
+        "Paddle",
+        "Racket",
+        "Stick"
+      ],
+      "optionsHi": [
+        "Club",
+        "Paddle",
+        "Racket",
+        "Stick"
+      ],
+      "correctIndex": 2,
+      "trick": "Sport-equipment: Badminton racket se khela jata hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q026",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Smile : Laugh :: Walk : ?",
+      "questionHi": "संबंधित शब्द चुनिए: मुस्कुराना : हंसना :: चलना : ?",
+      "optionsEn": [
+        "Sit",
+        "Stop",
+        "Run",
+        "Fall"
+      ],
+      "optionsHi": [
+        "Sit",
+        "Stop",
+        "Run",
+        "Fall"
+      ],
+      "correctIndex": 2,
+      "trick": "Intensity relation: Walk ka tez roop Run hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q027",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Doctor : Stethoscope :: Soldier : ?",
+      "questionHi": "संबंधित शब्द चुनिए: डॉक्टर : स्टेथोस्कोप :: सैनिक : ?",
+      "optionsEn": [
+        "Plough",
+        "Rifle",
+        "Brush",
+        "Scalpel"
+      ],
+      "optionsHi": [
+        "Plough",
+        "Rifle",
+        "Brush",
+        "Scalpel"
+      ],
+      "correctIndex": 1,
+      "trick": "Profession-tool: Soldier uses Rifle."
+    },
+    {
+      "id": "reas_analogy_class_100_q028",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Brick : Wall :: Page : ?",
+      "questionHi": "संबंधित शब्द चुनिए: ईंट : दीवार :: पृष्ठ : ?",
+      "optionsEn": [
+        "Paper",
+        "Tree",
+        "Book",
+        "Ink"
+      ],
+      "optionsHi": [
+        "Paper",
+        "Tree",
+        "Book",
+        "Ink"
+      ],
+      "correctIndex": 2,
+      "trick": "Part-to-whole: Kai bricks se wall, kai pages se book."
+    },
+    {
+      "id": "reas_analogy_class_100_q029",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Water : Thirst :: Food : ?",
+      "questionHi": "संबंधित शब्द चुनिए: पानी : प्यास :: भोजन : ?",
+      "optionsEn": [
+        "Fear",
+        "Hunger",
+        "Pain",
+        "Sleep"
+      ],
+      "optionsHi": [
+        "Fear",
+        "Hunger",
+        "Pain",
+        "Sleep"
+      ],
+      "correctIndex": 1,
+      "trick": "Need-solution: Water quenches thirst, food satisfies hunger."
+    },
+    {
+      "id": "reas_analogy_class_100_q030",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Virus : Influenza :: Bacteria : ?",
+      "questionHi": "संबंधित शब्द चुनिए: वायरस : इन्फ्लूएंजा :: बैक्टीरिया : ?",
+      "optionsEn": [
+        "Diabetes",
+        "Tuberculosis",
+        "Rickets",
+        "Scurvy"
+      ],
+      "optionsHi": [
+        "Diabetes",
+        "Tuberculosis",
+        "Rickets",
+        "Scurvy"
+      ],
+      "correctIndex": 1,
+      "trick": "Pathogen-disease: TB bacteria se hota hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q031",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Rupee : India :: Yen : ?",
+      "questionHi": "संबंधित शब्द चुनिए: रुपया : भारत :: येन : ?",
+      "optionsEn": [
+        "Japan",
+        "China",
+        "Korea",
+        "Vietnam"
+      ],
+      "optionsHi": [
+        "Japan",
+        "China",
+        "Korea",
+        "Vietnam"
+      ],
+      "correctIndex": 0,
+      "trick": "Currency-country: Yen Japan ki mudra hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q032",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Editor : Newspaper :: Director : ?",
+      "questionHi": "संबंधित शब्द चुनिए: संपादक : समाचार पत्र :: निर्देशक : ?",
+      "optionsEn": [
+        "Song",
+        "Novel",
+        "Film",
+        "Painting"
+      ],
+      "optionsHi": [
+        "Song",
+        "Novel",
+        "Film",
+        "Painting"
+      ],
+      "correctIndex": 2,
+      "trick": "Head role: Newspaper ka editor, film ka director."
+    },
+    {
+      "id": "reas_analogy_class_100_q033",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Odometer : Distance :: Anemometer : ?",
+      "questionHi": "संबंधित शब्द चुनिए: ओडोमीटर : दूरी :: एनीमोमीटर : ?",
+      "optionsEn": [
+        "Wind Speed",
+        "Earthquake",
+        "Rain",
+        "Blood Pressure"
+      ],
+      "optionsHi": [
+        "Wind Speed",
+        "Earthquake",
+        "Rain",
+        "Blood Pressure"
+      ],
+      "correctIndex": 0,
+      "trick": "Instrument-quantity: Anemometer hawa ki speed napta hai."
+    },
+    {
+      "id": "reas_analogy_class_100_q034",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Seed : Plant :: Egg : ?",
+      "questionHi": "संबंधित शब्द चुनिए: बीज : पौधा :: अंडा : ?",
+      "optionsEn": [
+        "Tree",
+        "Fish",
+        "Flower",
+        "Bird"
+      ],
+      "optionsHi": [
+        "Tree",
+        "Fish",
+        "Flower",
+        "Bird"
+      ],
+      "correctIndex": 3,
+      "trick": "Origin-growth: Seed se plant, egg se bird."
+    },
+    {
+      "id": "reas_analogy_class_100_q035",
+      "ruleId": 0,
+      "topic": "Word Analogy",
+      "questionEn": "Select the related word: Square : 4 :: Hexagon : ?",
+      "questionHi": "संबंधित शब्द चुनिए: वर्ग : 4 :: षट्भुज : ?",
+      "optionsEn": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "optionsHi": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Polygon-sides: Hexa matlab 6 sides."
+    },
+    {
+      "id": "reas_analogy_class_100_q036",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 3 : 9 :: 5 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 3 : 9 :: 5 : ?",
+      "optionsEn": [
+        "26",
+        "25",
+        "27",
+        "24"
+      ],
+      "optionsHi": [
+        "26",
+        "25",
+        "27",
+        "24"
+      ],
+      "correctIndex": 1,
+      "trick": "n -> n^2 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q037",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 4 : 64 :: 5 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 4 : 64 :: 5 : ?",
+      "optionsEn": [
+        "125",
+        "124",
+        "126",
+        "127"
+      ],
+      "optionsHi": [
+        "125",
+        "124",
+        "126",
+        "127"
+      ],
+      "correctIndex": 0,
+      "trick": "n -> n^3 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q038",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 6 : 42 :: 8 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 6 : 42 :: 8 : ?",
+      "optionsEn": [
+        "72",
+        "73",
+        "74",
+        "71"
+      ],
+      "optionsHi": [
+        "72",
+        "73",
+        "74",
+        "71"
+      ],
+      "correctIndex": 0,
+      "trick": "n -> n*(n+1) rule: 6*7=42, 8*9=72"
+    },
+    {
+      "id": "reas_analogy_class_100_q039",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 5 : 26 :: 7 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 5 : 26 :: 7 : ?",
+      "optionsEn": [
+        "50",
+        "52",
+        "49",
+        "51"
+      ],
+      "optionsHi": [
+        "50",
+        "52",
+        "49",
+        "51"
+      ],
+      "correctIndex": 0,
+      "trick": "n -> n^2+1 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q040",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 4 : 15 :: 6 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 4 : 15 :: 6 : ?",
+      "optionsEn": [
+        "36",
+        "37",
+        "34",
+        "35"
+      ],
+      "optionsHi": [
+        "36",
+        "37",
+        "34",
+        "35"
+      ],
+      "correctIndex": 3,
+      "trick": "n -> n^2-1 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q041",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 3 : 28 :: 4 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 3 : 28 :: 4 : ?",
+      "optionsEn": [
+        "65",
+        "66",
+        "67",
+        "64"
+      ],
+      "optionsHi": [
+        "65",
+        "66",
+        "67",
+        "64"
+      ],
+      "correctIndex": 0,
+      "trick": "n -> n^3+1 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q042",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 4 : 63 :: 3 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 4 : 63 :: 3 : ?",
+      "optionsEn": [
+        "26",
+        "28",
+        "27",
+        "25"
+      ],
+      "optionsHi": [
+        "26",
+        "28",
+        "27",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "n -> n^3-1 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q043",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 7 : 56 :: 9 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 7 : 56 :: 9 : ?",
+      "optionsEn": [
+        "91",
+        "92",
+        "90",
+        "89"
+      ],
+      "optionsHi": [
+        "91",
+        "92",
+        "90",
+        "89"
+      ],
+      "correctIndex": 2,
+      "trick": "n -> n*(n+1) rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q044",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 12 : 144 :: 15 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 12 : 144 :: 15 : ?",
+      "optionsEn": [
+        "227",
+        "224",
+        "225",
+        "226"
+      ],
+      "optionsHi": [
+        "227",
+        "224",
+        "225",
+        "226"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct square: 15^2 = 225"
+    },
+    {
+      "id": "reas_analogy_class_100_q045",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 6 : 216 :: 7 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 6 : 216 :: 7 : ?",
+      "optionsEn": [
+        "345",
+        "343",
+        "344",
+        "342"
+      ],
+      "optionsHi": [
+        "345",
+        "343",
+        "344",
+        "342"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct cube: 7^3 = 343"
+    },
+    {
+      "id": "reas_analogy_class_100_q046",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 5 : 120 :: 4 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 5 : 120 :: 4 : ?",
+      "optionsEn": [
+        "61",
+        "60",
+        "62",
+        "59"
+      ],
+      "optionsHi": [
+        "61",
+        "60",
+        "62",
+        "59"
+      ],
+      "correctIndex": 1,
+      "trick": "n^3 - n rule: 5^3-5=120, 4^3-4=60"
+    },
+    {
+      "id": "reas_analogy_class_100_q047",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 3 : 30 :: 5 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 3 : 30 :: 5 : ?",
+      "optionsEn": [
+        "129",
+        "131",
+        "130",
+        "132"
+      ],
+      "optionsHi": [
+        "129",
+        "131",
+        "130",
+        "132"
+      ],
+      "correctIndex": 2,
+      "trick": "n^3 + n rule: 3^3+3=30, 5^3+5=130"
+    },
+    {
+      "id": "reas_analogy_class_100_q048",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 11 : 132 :: 13 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 11 : 132 :: 13 : ?",
+      "optionsEn": [
+        "182",
+        "184",
+        "181",
+        "183"
+      ],
+      "optionsHi": [
+        "182",
+        "184",
+        "181",
+        "183"
+      ],
+      "correctIndex": 0,
+      "trick": "n*(n+1) rule: 13*14=182"
+    },
+    {
+      "id": "reas_analogy_class_100_q049",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 8 : 24 :: 12 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 8 : 24 :: 12 : ?",
+      "optionsEn": [
+        "38",
+        "35",
+        "36",
+        "37"
+      ],
+      "optionsHi": [
+        "38",
+        "35",
+        "36",
+        "37"
+      ],
+      "correctIndex": 2,
+      "trick": "Multiply by 3 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q050",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 9 : 45 :: 14 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 9 : 45 :: 14 : ?",
+      "optionsEn": [
+        "71",
+        "69",
+        "72",
+        "70"
+      ],
+      "optionsHi": [
+        "71",
+        "69",
+        "72",
+        "70"
+      ],
+      "correctIndex": 3,
+      "trick": "Multiply by 5 rule"
+    },
+    {
+      "id": "reas_analogy_class_100_q051",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 15 : 32 :: 21 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 15 : 32 :: 21 : ?",
+      "optionsEn": [
+        "45",
+        "43",
+        "44",
+        "46"
+      ],
+      "optionsHi": [
+        "45",
+        "43",
+        "44",
+        "46"
+      ],
+      "correctIndex": 2,
+      "trick": "2n + 2 rule: 2*21+2=44"
+    },
+    {
+      "id": "reas_analogy_class_100_q052",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 10 : 99 :: 12 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 10 : 99 :: 12 : ?",
+      "optionsEn": [
+        "143",
+        "145",
+        "142",
+        "144"
+      ],
+      "optionsHi": [
+        "143",
+        "145",
+        "142",
+        "144"
+      ],
+      "correctIndex": 0,
+      "trick": "n^2 - 1 rule: 12^2-1=143"
+    },
+    {
+      "id": "reas_analogy_class_100_q053",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 6 : 39 :: 9 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 6 : 39 :: 9 : ?",
+      "optionsEn": [
+        "86",
+        "84",
+        "85",
+        "83"
+      ],
+      "optionsHi": [
+        "86",
+        "84",
+        "85",
+        "83"
+      ],
+      "correctIndex": 1,
+      "trick": "n^2 + 3 rule: 9^2+3=84"
+    },
+    {
+      "id": "reas_analogy_class_100_q054",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 8 : 72 :: 11 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 8 : 72 :: 11 : ?",
+      "optionsEn": [
+        "134",
+        "131",
+        "133",
+        "132"
+      ],
+      "optionsHi": [
+        "134",
+        "131",
+        "133",
+        "132"
+      ],
+      "correctIndex": 3,
+      "trick": "n*(n+1) rule: 11*12=132"
+    },
+    {
+      "id": "reas_analogy_class_100_q055",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 14 : 196 :: 16 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 14 : 196 :: 16 : ?",
+      "optionsEn": [
+        "255",
+        "256",
+        "257",
+        "258"
+      ],
+      "optionsHi": [
+        "255",
+        "256",
+        "257",
+        "258"
+      ],
+      "correctIndex": 1,
+      "trick": "Square rule: 16^2=256"
+    },
+    {
+      "id": "reas_analogy_class_100_q056",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 2 : 10 :: 3 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 2 : 10 :: 3 : ?",
+      "optionsEn": [
+        "30",
+        "28",
+        "31",
+        "29"
+      ],
+      "optionsHi": [
+        "30",
+        "28",
+        "31",
+        "29"
+      ],
+      "correctIndex": 3,
+      "trick": "n^3 + 2 rule: 3^3+2=29"
+    },
+    {
+      "id": "reas_analogy_class_100_q057",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 7 : 50 :: 9 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 7 : 50 :: 9 : ?",
+      "optionsEn": [
+        "81",
+        "84",
+        "82",
+        "83"
+      ],
+      "optionsHi": [
+        "81",
+        "84",
+        "82",
+        "83"
+      ],
+      "correctIndex": 2,
+      "trick": "n^2 + 1 rule: 9^2+1=82"
+    },
+    {
+      "id": "reas_analogy_class_100_q058",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 13 : 168 :: 11 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 13 : 168 :: 11 : ?",
+      "optionsEn": [
+        "119",
+        "122",
+        "121",
+        "120"
+      ],
+      "optionsHi": [
+        "119",
+        "122",
+        "121",
+        "120"
+      ],
+      "correctIndex": 3,
+      "trick": "n^2 - 1 rule: 11^2-1=120"
+    },
+    {
+      "id": "reas_analogy_class_100_q059",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 5 : 35 :: 7 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 5 : 35 :: 7 : ?",
+      "optionsEn": [
+        "62",
+        "64",
+        "63",
+        "65"
+      ],
+      "optionsHi": [
+        "62",
+        "64",
+        "63",
+        "65"
+      ],
+      "correctIndex": 2,
+      "trick": "n*(n+2) rule: 7*9=63"
+    },
+    {
+      "id": "reas_analogy_class_100_q060",
+      "ruleId": 0,
+      "topic": "Number Analogy",
+      "questionEn": "Select the related number: 12 : 60 :: 18 : ?",
+      "questionHi": "संबंधित संख्या चुनिए: 12 : 60 :: 18 : ?",
+      "optionsEn": [
+        "92",
+        "89",
+        "90",
+        "91"
+      ],
+      "optionsHi": [
+        "92",
+        "89",
+        "90",
+        "91"
+      ],
+      "correctIndex": 2,
+      "trick": "Multiply by 5 rule: 18*5=90"
+    },
+    {
+      "id": "reas_analogy_class_100_q061",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: ABC : DEF :: GHI : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: ABC : DEF :: GHI : ?",
+      "optionsEn": [
+        "LMN",
+        "IJK",
+        "KLM",
+        "JKL"
+      ],
+      "optionsHi": [
+        "LMN",
+        "IJK",
+        "KLM",
+        "JKL"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +3 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q062",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: CAT : DBU :: DOG : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: CAT : DBU :: DOG : ?",
+      "optionsEn": [
+        "EPH",
+        "FQI",
+        "GRJ",
+        "DOG"
+      ],
+      "optionsHi": [
+        "EPH",
+        "FQI",
+        "GRJ",
+        "DOG"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q063",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: ACE : BDF :: GIK : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: ACE : BDF :: GIK : ?",
+      "optionsEn": [
+        "IKM",
+        "GIK",
+        "JLN",
+        "HJL"
+      ],
+      "optionsHi": [
+        "IKM",
+        "GIK",
+        "JLN",
+        "HJL"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q064",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: BDG : CEH :: FHK : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: BDG : CEH :: FHK : ?",
+      "optionsEn": [
+        "FHK",
+        "GIL",
+        "IKN",
+        "HJM"
+      ],
+      "optionsHi": [
+        "FHK",
+        "GIL",
+        "IKN",
+        "HJM"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q065",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: PEN : QFO :: MAP : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: PEN : QFO :: MAP : ?",
+      "optionsEn": [
+        "NBQ",
+        "PDS",
+        "MAP",
+        "OCR"
+      ],
+      "optionsHi": [
+        "NBQ",
+        "PDS",
+        "MAP",
+        "OCR"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q066",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: SUN : TVO :: HAT : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: SUN : TVO :: HAT : ?",
+      "optionsEn": [
+        "IBU",
+        "JCV",
+        "KDW",
+        "HAT"
+      ],
+      "optionsHi": [
+        "IBU",
+        "JCV",
+        "KDW",
+        "HAT"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q067",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: BOX : CPY :: JAM : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: BOX : CPY :: JAM : ?",
+      "optionsEn": [
+        "MDP",
+        "KBN",
+        "JAM",
+        "LCO"
+      ],
+      "optionsHi": [
+        "MDP",
+        "KBN",
+        "JAM",
+        "LCO"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q068",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: MAN : OCP :: RAT : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: MAN : OCP :: RAT : ?",
+      "optionsEn": [
+        "SBU",
+        "VEX",
+        "UDW",
+        "TCV"
+      ],
+      "optionsHi": [
+        "SBU",
+        "VEX",
+        "UDW",
+        "TCV"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +2 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q069",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: BCD : EFG :: HIJ : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: BCD : EFG :: HIJ : ?",
+      "optionsEn": [
+        "KLM",
+        "MNO",
+        "LMN",
+        "JKL"
+      ],
+      "optionsHi": [
+        "KLM",
+        "MNO",
+        "LMN",
+        "JKL"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +3 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q070",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: ACE : CEG :: BDF : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: ACE : CEG :: BDF : ?",
+      "optionsEn": [
+        "FHJ",
+        "DFH",
+        "CEG",
+        "EGI"
+      ],
+      "optionsHi": [
+        "FHJ",
+        "DFH",
+        "CEG",
+        "EGI"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +2 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q071",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: LION : MJPO :: DEER : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: LION : MJPO :: DEER : ?",
+      "optionsEn": [
+        "DEER",
+        "EFFS",
+        "GHHU",
+        "FGGT"
+      ],
+      "optionsHi": [
+        "DEER",
+        "EFFS",
+        "GHHU",
+        "FGGT"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q072",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: ZXY : YWX :: WVU : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: ZXY : YWX :: WVU : ?",
+      "optionsEn": [
+        "VUT",
+        "XWV",
+        "UTS",
+        "WVU"
+      ],
+      "optionsHi": [
+        "VUT",
+        "XWV",
+        "UTS",
+        "WVU"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter -1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q073",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: DEF : ABC :: JKL : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: DEF : ABC :: JKL : ?",
+      "optionsEn": [
+        "FGH",
+        "IJK",
+        "HIJ",
+        "GHI"
+      ],
+      "optionsHi": [
+        "FGH",
+        "IJK",
+        "HIJ",
+        "GHI"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter -3 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q074",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: FISH : GJTI :: BIRD : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: FISH : GJTI :: BIRD : ?",
+      "optionsEn": [
+        "CJSE",
+        "ELUG",
+        "DKTF",
+        "BIRD"
+      ],
+      "optionsHi": [
+        "CJSE",
+        "ELUG",
+        "DKTF",
+        "BIRD"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q075",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: TOP : UPQ :: FUN : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: TOP : UPQ :: FUN : ?",
+      "optionsEn": [
+        "IXQ",
+        "FUN",
+        "HWP",
+        "GVO"
+      ],
+      "optionsHi": [
+        "IXQ",
+        "FUN",
+        "HWP",
+        "GVO"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q076",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: KEY : LFZ :: RUN : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: KEY : LFZ :: RUN : ?",
+      "optionsEn": [
+        "RUN",
+        "UXQ",
+        "TWP",
+        "SVO"
+      ],
+      "optionsHi": [
+        "RUN",
+        "UXQ",
+        "TWP",
+        "SVO"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q077",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: WIN : XJO :: BUS : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: WIN : XJO :: BUS : ?",
+      "optionsEn": [
+        "EXV",
+        "CVT",
+        "BUS",
+        "DWU"
+      ],
+      "optionsHi": [
+        "EXV",
+        "CVT",
+        "BUS",
+        "DWU"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +1 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q078",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: CAR : ECT :: BUS : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: CAR : ECT :: BUS : ?",
+      "optionsEn": [
+        "FYW",
+        "DWU",
+        "CVT",
+        "EXV"
+      ],
+      "optionsHi": [
+        "FYW",
+        "DWU",
+        "CVT",
+        "EXV"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +2 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q079",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: CUP : EWR :: HAT : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: CUP : EWR :: HAT : ?",
+      "optionsEn": [
+        "JCV",
+        "KDW",
+        "IBU",
+        "LEX"
+      ],
+      "optionsHi": [
+        "JCV",
+        "KDW",
+        "IBU",
+        "LEX"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +2 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q080",
+      "ruleId": 0,
+      "topic": "Letter Analogy",
+      "questionEn": "Select the related letters: RED : TGF :: PIN : ?",
+      "questionHi": "संबंधित अक्षर समूह चुनिए: RED : TGF :: PIN : ?",
+      "optionsEn": [
+        "QJO",
+        "SLQ",
+        "RKP",
+        "TMR"
+      ],
+      "optionsHi": [
+        "QJO",
+        "SLQ",
+        "RKP",
+        "TMR"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter +2 shift."
+    },
+    {
+      "id": "reas_analogy_class_100_q081",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Apple",
+        "Tomato",
+        "Banana",
+        "Mango"
+      ],
+      "optionsHi": [
+        "Apple",
+        "Tomato",
+        "Banana",
+        "Mango"
+      ],
+      "correctIndex": 1,
+      "trick": "Tomato is a vegetable/botanically berry used in sabzi; baaki sweet fruits hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q082",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Whale",
+        "Dolphin",
+        "Seal",
+        "Shark"
+      ],
+      "optionsHi": [
+        "Whale",
+        "Dolphin",
+        "Seal",
+        "Shark"
+      ],
+      "correctIndex": 3,
+      "trick": "Shark fish hai, baaki sab mammals hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q083",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Oval",
+        "Sphere",
+        "Circle",
+        "Square"
+      ],
+      "optionsHi": [
+        "Oval",
+        "Sphere",
+        "Circle",
+        "Square"
+      ],
+      "correctIndex": 3,
+      "trick": "Square has straight sides; baaki curved shapes hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q084",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "June",
+        "September",
+        "April",
+        "January"
+      ],
+      "optionsHi": [
+        "June",
+        "September",
+        "April",
+        "January"
+      ],
+      "correctIndex": 3,
+      "trick": "January me 31 din, baaki sab me 30 din hote hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q085",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Europa",
+        "Mars",
+        "Titan",
+        "Moon"
+      ],
+      "optionsHi": [
+        "Europa",
+        "Mars",
+        "Titan",
+        "Moon"
+      ],
+      "correctIndex": 1,
+      "trick": "Mars ek planet hai, baaki sab natural satellites hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q086",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Clarinet",
+        "Guitar",
+        "Flute",
+        "Trumpet"
+      ],
+      "optionsHi": [
+        "Clarinet",
+        "Guitar",
+        "Flute",
+        "Trumpet"
+      ],
+      "correctIndex": 1,
+      "trick": "Guitar string instrument hai, baaki wind instruments hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q087",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Silver",
+        "Copper",
+        "Iron",
+        "Diamond"
+      ],
+      "optionsHi": [
+        "Silver",
+        "Copper",
+        "Iron",
+        "Diamond"
+      ],
+      "correctIndex": 3,
+      "trick": "Diamond non-metal (carbon) hai, baaki metals hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q088",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Truck",
+        "Bus",
+        "Car",
+        "Boat"
+      ],
+      "optionsHi": [
+        "Truck",
+        "Bus",
+        "Car",
+        "Boat"
+      ],
+      "correctIndex": 2,
+      "trick": "Boat paani me chalti hai, baaki sadak par."
+    },
+    {
+      "id": "reas_analogy_class_100_q089",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which word is the odd one out?",
+      "questionHi": "निम्न में से विषम शब्द चुनिए:",
+      "optionsEn": [
+        "Eagle",
+        "Sparrow",
+        "Whale",
+        "Parrot"
+      ],
+      "optionsHi": [
+        "Eagle",
+        "Sparrow",
+        "Whale",
+        "Parrot"
+      ],
+      "correctIndex": 2,
+      "trick": "Whale aquatic mammal hai, baaki birds hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q090",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which number is the odd one out?",
+      "questionHi": "निम्न में से विषम संख्या चुनिए:",
+      "optionsEn": [
+        "17",
+        "11",
+        "15",
+        "13"
+      ],
+      "optionsHi": [
+        "17",
+        "11",
+        "15",
+        "13"
+      ],
+      "correctIndex": 2,
+      "trick": "15 composite hai (3*5), baaki prime numbers hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q091",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which number is the odd one out?",
+      "questionHi": "निम्न में से विषम संख्या चुनिए:",
+      "optionsEn": [
+        "27",
+        "16",
+        "25",
+        "36"
+      ],
+      "optionsHi": [
+        "27",
+        "16",
+        "25",
+        "36"
+      ],
+      "correctIndex": 0,
+      "trick": "27 cube hai (3^3), baaki perfect squares hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q092",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which number is the odd one out?",
+      "questionHi": "निम्न में से विषम संख्या चुनिए:",
+      "optionsEn": [
+        "32",
+        "64",
+        "125",
+        "27"
+      ],
+      "optionsHi": [
+        "32",
+        "64",
+        "125",
+        "27"
+      ],
+      "correctIndex": 0,
+      "trick": "32 cube nahi hai, baaki 3^3, 4^3, 5^3 hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q093",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which number is the odd one out?",
+      "questionHi": "निम्न में से विषम संख्या चुनिए:",
+      "optionsEn": [
+        "25",
+        "64",
+        "36",
+        "50"
+      ],
+      "optionsHi": [
+        "25",
+        "64",
+        "36",
+        "50"
+      ],
+      "correctIndex": 3,
+      "trick": "50 perfect square nahi hai, baaki 5^2, 6^2, 8^2 hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q094",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which number is the odd one out?",
+      "questionHi": "निम्न में से विषम संख्या चुनिए:",
+      "optionsEn": [
+        "29",
+        "21",
+        "23",
+        "31"
+      ],
+      "optionsHi": [
+        "29",
+        "21",
+        "23",
+        "31"
+      ],
+      "correctIndex": 1,
+      "trick": "21 divisible by 3 & 7, baaki prime hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q095",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which number is the odd one out?",
+      "questionHi": "निम्न में से विषम संख्या चुनिए:",
+      "optionsEn": [
+        "65",
+        "56",
+        "45",
+        "35"
+      ],
+      "optionsHi": [
+        "65",
+        "56",
+        "45",
+        "35"
+      ],
+      "correctIndex": 1,
+      "trick": "56 5 se divisible nahi hai, baaki sab multiple of 5 hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q096",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which number is the odd one out?",
+      "questionHi": "निम्न में से विषम संख्या चुनिए:",
+      "optionsEn": [
+        "24",
+        "16",
+        "42",
+        "32"
+      ],
+      "optionsHi": [
+        "24",
+        "16",
+        "42",
+        "32"
+      ],
+      "correctIndex": 2,
+      "trick": "42 is not divisible by 8, baaki sab 8 ke multiple hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q097",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which letter group is the odd one out?",
+      "questionHi": "निम्न में से विषम अक्षर समूह चुनिए:",
+      "optionsEn": [
+        "GHI",
+        "ABC",
+        "BDF",
+        "DEF"
+      ],
+      "optionsHi": [
+        "GHI",
+        "ABC",
+        "BDF",
+        "DEF"
+      ],
+      "correctIndex": 2,
+      "trick": "BDF me +2 gap hai, baaki lagatar (+1) hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q098",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which letter group is the odd one out?",
+      "questionHi": "निम्न में से विषम अक्षर समूह चुनिए:",
+      "optionsEn": [
+        "FGH",
+        "BCD",
+        "KLM",
+        "AEI"
+      ],
+      "optionsHi": [
+        "FGH",
+        "BCD",
+        "KLM",
+        "AEI"
+      ],
+      "correctIndex": 3,
+      "trick": "AEI sirf vowels hain, baaki sirf consonants hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q099",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which letter group is the odd one out?",
+      "questionHi": "निम्न में से विषम अक्षर समूह चुनिए:",
+      "optionsEn": [
+        "IKM",
+        "MNO",
+        "ACE",
+        "EGI"
+      ],
+      "optionsHi": [
+        "IKM",
+        "MNO",
+        "ACE",
+        "EGI"
+      ],
+      "correctIndex": 1,
+      "trick": "MNO lagatar (+1) hai, baaki +2 gap wale hain."
+    },
+    {
+      "id": "reas_analogy_class_100_q100",
+      "ruleId": 0,
+      "topic": "Classification",
+      "questionEn": "Which letter group is the odd one out?",
+      "questionHi": "निम्न में से विषम अक्षर समूह चुनिए:",
+      "optionsEn": [
+        "UVX",
+        "ABC",
+        "JKL",
+        "DEF"
+      ],
+      "optionsHi": [
+        "UVX",
+        "ABC",
+        "JKL",
+        "DEF"
+      ],
+      "correctIndex": 0,
+      "trick": "UVX me V->X (+2) hai, baaki +1 lagatar hain."
+    }
+  ]
+}

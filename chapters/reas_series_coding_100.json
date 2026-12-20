@@ -1,0 +1,2115 @@
+{
+  "id": "reas_series_coding_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Number/Letter Series & Coding-Decoding (100 PRE PYQs)",
+  "subtitle": "EJOTY, opposite pairs & difference-pattern mastery",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "reas_series_coding_100_q001",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 4, 6, 8, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 4, 6, 8, ?",
+      "optionsEn": [
+        "12",
+        "10",
+        "9",
+        "11"
+      ],
+      "optionsHi": [
+        "12",
+        "10",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "trick": "Even numbers: +2 constant diff."
+    },
+    {
+      "id": "reas_series_coding_100_q002",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 6, 9, 12, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 3, 6, 9, 12, ?",
+      "optionsEn": [
+        "16",
+        "17",
+        "15",
+        "14"
+      ],
+      "optionsHi": [
+        "16",
+        "17",
+        "15",
+        "14"
+      ],
+      "correctIndex": 2,
+      "trick": "Table of 3: +3 constant diff."
+    },
+    {
+      "id": "reas_series_coding_100_q003",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 5, 10, 15, 20, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 5, 10, 15, 20, ?",
+      "optionsEn": [
+        "24",
+        "26",
+        "27",
+        "25"
+      ],
+      "optionsHi": [
+        "24",
+        "26",
+        "27",
+        "25"
+      ],
+      "correctIndex": 3,
+      "trick": "Table of 5: +5 constant diff."
+    },
+    {
+      "id": "reas_series_coding_100_q004",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 4, 9, 16, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 4, 9, 16, ?",
+      "optionsEn": [
+        "24",
+        "25",
+        "27",
+        "26"
+      ],
+      "optionsHi": [
+        "24",
+        "25",
+        "27",
+        "26"
+      ],
+      "correctIndex": 1,
+      "trick": "Squares series: 1^2, 2^2, 3^2, 4^2, 5^2."
+    },
+    {
+      "id": "reas_series_coding_100_q005",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 8, 27, 64, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 8, 27, 64, ?",
+      "optionsEn": [
+        "124",
+        "126",
+        "127",
+        "125"
+      ],
+      "optionsHi": [
+        "124",
+        "126",
+        "127",
+        "125"
+      ],
+      "correctIndex": 3,
+      "trick": "Cubes series: 1^3, 2^3, 3^3, 4^3, 5^3."
+    },
+    {
+      "id": "reas_series_coding_100_q006",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 6, 12, 20, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 12, 20, ?",
+      "optionsEn": [
+        "31",
+        "30",
+        "32",
+        "29"
+      ],
+      "optionsHi": [
+        "31",
+        "30",
+        "32",
+        "29"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff +4, +6, +8, +10 (n*(n+1))."
+    },
+    {
+      "id": "reas_series_coding_100_q007",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 6, 12, 24, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 3, 6, 12, 24, ?",
+      "optionsEn": [
+        "48",
+        "50",
+        "49",
+        "47"
+      ],
+      "optionsHi": [
+        "48",
+        "50",
+        "49",
+        "47"
+      ],
+      "correctIndex": 0,
+      "trick": "Double karo: x2 GP series."
+    },
+    {
+      "id": "reas_series_coding_100_q008",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 80, 40, 20, 10, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 80, 40, 20, 10, ?",
+      "optionsEn": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "correctIndex": 3,
+      "trick": "Half karo: /2 GP series."
+    },
+    {
+      "id": "reas_series_coding_100_q009",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 3, 5, 7, 11, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 3, 5, 7, 11, ?",
+      "optionsEn": [
+        "13",
+        "14",
+        "12",
+        "15"
+      ],
+      "optionsHi": [
+        "13",
+        "14",
+        "12",
+        "15"
+      ],
+      "correctIndex": 0,
+      "trick": "Prime numbers series."
+    },
+    {
+      "id": "reas_series_coding_100_q010",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 1, 2, 3, 5, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 1, 2, 3, 5, ?",
+      "optionsEn": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "optionsHi": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "correctIndex": 0,
+      "trick": "Fibonacci: pichhle 2 ka sum."
+    },
+    {
+      "id": "reas_series_coding_100_q011",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 4, 9, 16, 25, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 4, 9, 16, 25, ?",
+      "optionsEn": [
+        "35",
+        "37",
+        "38",
+        "36"
+      ],
+      "optionsHi": [
+        "35",
+        "37",
+        "38",
+        "36"
+      ],
+      "correctIndex": 3,
+      "trick": "Squares from 2: 6^2 = 36."
+    },
+    {
+      "id": "reas_series_coding_100_q012",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 10, 20, 30, 40, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 10, 20, 30, 40, ?",
+      "optionsEn": [
+        "52",
+        "51",
+        "49",
+        "50"
+      ],
+      "optionsHi": [
+        "52",
+        "51",
+        "49",
+        "50"
+      ],
+      "correctIndex": 3,
+      "trick": "Constant +10 diff."
+    },
+    {
+      "id": "reas_series_coding_100_q013",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 100, 95, 90, 85, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 100, 95, 90, 85, ?",
+      "optionsEn": [
+        "79",
+        "81",
+        "82",
+        "80"
+      ],
+      "optionsHi": [
+        "79",
+        "81",
+        "82",
+        "80"
+      ],
+      "correctIndex": 3,
+      "trick": "Constant -5 diff."
+    },
+    {
+      "id": "reas_series_coding_100_q014",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 7, 14, 28, 56, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 7, 14, 28, 56, ?",
+      "optionsEn": [
+        "112",
+        "113",
+        "111",
+        "114"
+      ],
+      "optionsHi": [
+        "112",
+        "113",
+        "111",
+        "114"
+      ],
+      "correctIndex": 0,
+      "trick": "x2 GP series."
+    },
+    {
+      "id": "reas_series_coding_100_q015",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 2, 4, 8, 16, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 2, 4, 8, 16, ?",
+      "optionsEn": [
+        "31",
+        "33",
+        "32",
+        "34"
+      ],
+      "optionsHi": [
+        "31",
+        "33",
+        "32",
+        "34"
+      ],
+      "correctIndex": 2,
+      "trick": "Powers of 2: x2."
+    },
+    {
+      "id": "reas_series_coding_100_q016",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 9, 27, 81, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 3, 9, 27, 81, ?",
+      "optionsEn": [
+        "245",
+        "244",
+        "243",
+        "242"
+      ],
+      "optionsHi": [
+        "245",
+        "244",
+        "243",
+        "242"
+      ],
+      "correctIndex": 2,
+      "trick": "Powers of 3: x3."
+    },
+    {
+      "id": "reas_series_coding_100_q017",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 5, 10, 17, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 5, 10, 17, ?",
+      "optionsEn": [
+        "25",
+        "27",
+        "28",
+        "26"
+      ],
+      "optionsHi": [
+        "25",
+        "27",
+        "28",
+        "26"
+      ],
+      "correctIndex": 3,
+      "trick": "n^2 + 1: 5^2 + 1 = 26."
+    },
+    {
+      "id": "reas_series_coding_100_q018",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 0, 3, 8, 15, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 0, 3, 8, 15, ?",
+      "optionsEn": [
+        "23",
+        "24",
+        "26",
+        "25"
+      ],
+      "optionsHi": [
+        "23",
+        "24",
+        "26",
+        "25"
+      ],
+      "correctIndex": 1,
+      "trick": "n^2 - 1: 5^2 - 1 = 24."
+    },
+    {
+      "id": "reas_series_coding_100_q019",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 9, 28, 65, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 9, 28, 65, ?",
+      "optionsEn": [
+        "127",
+        "128",
+        "125",
+        "126"
+      ],
+      "optionsHi": [
+        "127",
+        "128",
+        "125",
+        "126"
+      ],
+      "correctIndex": 3,
+      "trick": "n^3 + 1: 5^3 + 1 = 126."
+    },
+    {
+      "id": "reas_series_coding_100_q020",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 0, 7, 26, 63, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 0, 7, 26, 63, ?",
+      "optionsEn": [
+        "125",
+        "124",
+        "126",
+        "123"
+      ],
+      "optionsHi": [
+        "125",
+        "124",
+        "126",
+        "123"
+      ],
+      "correctIndex": 1,
+      "trick": "n^3 - 1: 5^3 - 1 = 124."
+    },
+    {
+      "id": "reas_series_coding_100_q021",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 5, 7, 11, 17, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 5, 7, 11, 17, ?",
+      "optionsEn": [
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "optionsHi": [
+        "24",
+        "25",
+        "26",
+        "27"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff +2, +4, +6, +8."
+    },
+    {
+      "id": "reas_series_coding_100_q022",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 12, 14, 18, 26, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 12, 14, 18, 26, ?",
+      "optionsEn": [
+        "44",
+        "41",
+        "43",
+        "42"
+      ],
+      "optionsHi": [
+        "44",
+        "41",
+        "43",
+        "42"
+      ],
+      "correctIndex": 3,
+      "trick": "Diff double: +2, +4, +8, +16."
+    },
+    {
+      "id": "reas_series_coding_100_q023",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 64, 57, 50, 43, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 64, 57, 50, 43, ?",
+      "optionsEn": [
+        "36",
+        "35",
+        "37",
+        "38"
+      ],
+      "optionsHi": [
+        "36",
+        "35",
+        "37",
+        "38"
+      ],
+      "correctIndex": 0,
+      "trick": "Constant -7 diff."
+    },
+    {
+      "id": "reas_series_coding_100_q024",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 13, 26, 39, 52, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 13, 26, 39, 52, ?",
+      "optionsEn": [
+        "64",
+        "65",
+        "66",
+        "67"
+      ],
+      "optionsHi": [
+        "64",
+        "65",
+        "66",
+        "67"
+      ],
+      "correctIndex": 1,
+      "trick": "Table of 13: +13."
+    },
+    {
+      "id": "reas_series_coding_100_q025",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 3, 6, 10, 15, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 3, 6, 10, 15, ?",
+      "optionsEn": [
+        "20",
+        "21",
+        "23",
+        "22"
+      ],
+      "optionsHi": [
+        "20",
+        "21",
+        "23",
+        "22"
+      ],
+      "correctIndex": 1,
+      "trick": "Triangular numbers: +2,+3,+4,+5,+6."
+    },
+    {
+      "id": "reas_series_coding_100_q026",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 6, 18, 54, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 6, 18, 54, ?",
+      "optionsEn": [
+        "161",
+        "164",
+        "162",
+        "163"
+      ],
+      "optionsHi": [
+        "161",
+        "164",
+        "162",
+        "163"
+      ],
+      "correctIndex": 2,
+      "trick": "x3 GP series."
+    },
+    {
+      "id": "reas_series_coding_100_q027",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 162, 54, 18, 6, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 162, 54, 18, 6, ?",
+      "optionsEn": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "optionsHi": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "correctIndex": 3,
+      "trick": "/3 GP series."
+    },
+    {
+      "id": "reas_series_coding_100_q028",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 11, 13, 17, 19, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 11, 13, 17, 19, ?",
+      "optionsEn": [
+        "23",
+        "22",
+        "25",
+        "24"
+      ],
+      "optionsHi": [
+        "23",
+        "22",
+        "25",
+        "24"
+      ],
+      "correctIndex": 0,
+      "trick": "Consecutive prime numbers."
+    },
+    {
+      "id": "reas_series_coding_100_q029",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 4, 7, 13, 25, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 4, 7, 13, 25, ?",
+      "optionsEn": [
+        "48",
+        "51",
+        "49",
+        "50"
+      ],
+      "optionsHi": [
+        "48",
+        "51",
+        "49",
+        "50"
+      ],
+      "correctIndex": 2,
+      "trick": "x2 - 1 pattern: 25*2-1=49."
+    },
+    {
+      "id": "reas_series_coding_100_q030",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 7, 15, 31, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 3, 7, 15, 31, ?",
+      "optionsEn": [
+        "62",
+        "64",
+        "65",
+        "63"
+      ],
+      "optionsHi": [
+        "62",
+        "64",
+        "65",
+        "63"
+      ],
+      "correctIndex": 3,
+      "trick": "x2 + 1 pattern: 31*2+1=63."
+    },
+    {
+      "id": "reas_series_coding_100_q031",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 5, 14, 30, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 5, 14, 30, ?",
+      "optionsEn": [
+        "56",
+        "54",
+        "55",
+        "57"
+      ],
+      "optionsHi": [
+        "56",
+        "54",
+        "55",
+        "57"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum of squares: +4, +9, +16, +25."
+    },
+    {
+      "id": "reas_series_coding_100_q032",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 10, 15, 25, 40, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 10, 15, 25, 40, ?",
+      "optionsEn": [
+        "59",
+        "61",
+        "62",
+        "60"
+      ],
+      "optionsHi": [
+        "59",
+        "61",
+        "62",
+        "60"
+      ],
+      "correctIndex": 3,
+      "trick": "Diff +5, +10, +15, +20."
+    },
+    {
+      "id": "reas_series_coding_100_q033",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 8, 12, 18, 26, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 8, 12, 18, 26, ?",
+      "optionsEn": [
+        "38",
+        "37",
+        "36",
+        "35"
+      ],
+      "optionsHi": [
+        "38",
+        "37",
+        "36",
+        "35"
+      ],
+      "correctIndex": 2,
+      "trick": "Diff +4, +6, +8, +10."
+    },
+    {
+      "id": "reas_series_coding_100_q034",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 25, 24, 22, 19, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 25, 24, 22, 19, ?",
+      "optionsEn": [
+        "16",
+        "17",
+        "15",
+        "14"
+      ],
+      "optionsHi": [
+        "16",
+        "17",
+        "15",
+        "14"
+      ],
+      "correctIndex": 2,
+      "trick": "Diff -1, -2, -3, -4."
+    },
+    {
+      "id": "reas_series_coding_100_q035",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 90, 81, 72, 63, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 90, 81, 72, 63, ?",
+      "optionsEn": [
+        "54",
+        "55",
+        "53",
+        "56"
+      ],
+      "optionsHi": [
+        "54",
+        "55",
+        "53",
+        "56"
+      ],
+      "correctIndex": 0,
+      "trick": "Constant -9 diff."
+    },
+    {
+      "id": "reas_series_coding_100_q036",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 6, 11, 21, 36, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 6, 11, 21, 36, ?",
+      "optionsEn": [
+        "58",
+        "56",
+        "57",
+        "55"
+      ],
+      "optionsHi": [
+        "58",
+        "56",
+        "57",
+        "55"
+      ],
+      "correctIndex": 1,
+      "trick": "Diff +5, +10, +15, +20."
+    },
+    {
+      "id": "reas_series_coding_100_q037",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 4, 13, 40, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 4, 13, 40, ?",
+      "optionsEn": [
+        "121",
+        "120",
+        "123",
+        "122"
+      ],
+      "optionsHi": [
+        "121",
+        "120",
+        "123",
+        "122"
+      ],
+      "correctIndex": 0,
+      "trick": "x3 + 1 pattern: 40*3+1=121."
+    },
+    {
+      "id": "reas_series_coding_100_q038",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 12, 36, 80, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 2, 12, 36, 80, ?",
+      "optionsEn": [
+        "151",
+        "150",
+        "152",
+        "149"
+      ],
+      "optionsHi": [
+        "151",
+        "150",
+        "152",
+        "149"
+      ],
+      "correctIndex": 1,
+      "trick": "n^3 + n^2: 5^3+5^2=150."
+    },
+    {
+      "id": "reas_series_coding_100_q039",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 4, 16, 36, 64, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 4, 16, 36, 64, ?",
+      "optionsEn": [
+        "101",
+        "99",
+        "102",
+        "100"
+      ],
+      "optionsHi": [
+        "101",
+        "99",
+        "102",
+        "100"
+      ],
+      "correctIndex": 3,
+      "trick": "Even squares: 2^2,4^2,6^2,8^2,10^2."
+    },
+    {
+      "id": "reas_series_coding_100_q040",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 9, 25, 49, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 1, 9, 25, 49, ?",
+      "optionsEn": [
+        "83",
+        "80",
+        "82",
+        "81"
+      ],
+      "optionsHi": [
+        "83",
+        "80",
+        "82",
+        "81"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd squares: 1^2,3^2,5^2,7^2,9^2."
+    },
+    {
+      "id": "reas_series_coding_100_q041",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: A, C, E, G, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, C, E, G, ?",
+      "optionsEn": [
+        "I",
+        "H",
+        "K",
+        "J"
+      ],
+      "optionsHi": [
+        "I",
+        "H",
+        "K",
+        "J"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q042",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: B, D, F, H, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, D, F, H, ?",
+      "optionsEn": [
+        "J",
+        "I",
+        "K",
+        "L"
+      ],
+      "optionsHi": [
+        "J",
+        "I",
+        "K",
+        "L"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q043",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: A, D, G, J, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, D, G, J, ?",
+      "optionsEn": [
+        "N",
+        "L",
+        "O",
+        "M"
+      ],
+      "optionsHi": [
+        "N",
+        "L",
+        "O",
+        "M"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY: +3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q044",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: B, E, H, K, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, E, H, K, ?",
+      "optionsEn": [
+        "M",
+        "P",
+        "N",
+        "O"
+      ],
+      "optionsHi": [
+        "M",
+        "P",
+        "N",
+        "O"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY: +3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q045",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: C, F, I, L, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: C, F, I, L, ?",
+      "optionsEn": [
+        "Q",
+        "O",
+        "P",
+        "N"
+      ],
+      "optionsHi": [
+        "Q",
+        "O",
+        "P",
+        "N"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY: +3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q046",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: A, E, I, M, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: A, E, I, M, ?",
+      "optionsEn": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "optionsHi": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY: +4 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q047",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: D, H, L, P, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: D, H, L, P, ?",
+      "optionsEn": [
+        "T",
+        "V",
+        "S",
+        "U"
+      ],
+      "optionsHi": [
+        "T",
+        "V",
+        "S",
+        "U"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY: +4 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q048",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: E, J, O, T, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: E, J, O, T, ?",
+      "optionsEn": [
+        "Z",
+        "A",
+        "X",
+        "Y"
+      ],
+      "optionsHi": [
+        "Z",
+        "A",
+        "X",
+        "Y"
+      ],
+      "correctIndex": 3,
+      "trick": "Direct EJOTY (+5 gap)"
+    },
+    {
+      "id": "reas_series_coding_100_q049",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: Z, X, V, T, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Z, X, V, T, ?",
+      "optionsEn": [
+        "R",
+        "T",
+        "S",
+        "Q"
+      ],
+      "optionsHi": [
+        "R",
+        "T",
+        "S",
+        "Q"
+      ],
+      "correctIndex": 0,
+      "trick": "Reverse -2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q050",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: Z, W, T, Q, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Z, W, T, Q, ?",
+      "optionsEn": [
+        "O",
+        "P",
+        "M",
+        "N"
+      ],
+      "optionsHi": [
+        "O",
+        "P",
+        "M",
+        "N"
+      ],
+      "correctIndex": 3,
+      "trick": "Reverse -3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q051",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: Y, W, U, S, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: Y, W, U, S, ?",
+      "optionsEn": [
+        "R",
+        "S",
+        "P",
+        "Q"
+      ],
+      "optionsHi": [
+        "R",
+        "S",
+        "P",
+        "Q"
+      ],
+      "correctIndex": 3,
+      "trick": "Reverse -2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q052",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: X, U, R, O, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: X, U, R, O, ?",
+      "optionsEn": [
+        "N",
+        "M",
+        "K",
+        "L"
+      ],
+      "optionsHi": [
+        "N",
+        "M",
+        "K",
+        "L"
+      ],
+      "correctIndex": 3,
+      "trick": "Reverse -3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q053",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: C, E, G, I, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: C, E, G, I, ?",
+      "optionsEn": [
+        "J",
+        "K",
+        "L",
+        "M"
+      ],
+      "optionsHi": [
+        "J",
+        "K",
+        "L",
+        "M"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q054",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: D, F, H, J, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: D, F, H, J, ?",
+      "optionsEn": [
+        "M",
+        "N",
+        "K",
+        "L"
+      ],
+      "optionsHi": [
+        "M",
+        "N",
+        "K",
+        "L"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q055",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: E, G, I, K, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: E, G, I, K, ?",
+      "optionsEn": [
+        "L",
+        "N",
+        "M",
+        "O"
+      ],
+      "optionsHi": [
+        "L",
+        "N",
+        "M",
+        "O"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q056",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: F, I, L, O, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: F, I, L, O, ?",
+      "optionsEn": [
+        "S",
+        "R",
+        "Q",
+        "T"
+      ],
+      "optionsHi": [
+        "S",
+        "R",
+        "Q",
+        "T"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY: +3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q057",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: G, J, M, P, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: G, J, M, P, ?",
+      "optionsEn": [
+        "T",
+        "S",
+        "R",
+        "U"
+      ],
+      "optionsHi": [
+        "T",
+        "S",
+        "R",
+        "U"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY: +3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q058",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: H, J, L, N, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: H, J, L, N, ?",
+      "optionsEn": [
+        "P",
+        "R",
+        "O",
+        "Q"
+      ],
+      "optionsHi": [
+        "P",
+        "R",
+        "O",
+        "Q"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q059",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: M, O, Q, S, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: M, O, Q, S, ?",
+      "optionsEn": [
+        "T",
+        "U",
+        "W",
+        "V"
+      ],
+      "optionsHi": [
+        "T",
+        "U",
+        "W",
+        "V"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q060",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: N, P, R, T, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: N, P, R, T, ?",
+      "optionsEn": [
+        "U",
+        "X",
+        "V",
+        "W"
+      ],
+      "optionsHi": [
+        "U",
+        "X",
+        "V",
+        "W"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q061",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: P, R, T, V, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: P, R, T, V, ?",
+      "optionsEn": [
+        "X",
+        "W",
+        "Z",
+        "Y"
+      ],
+      "optionsHi": [
+        "X",
+        "W",
+        "Z",
+        "Y"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q062",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: J, M, P, S, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: J, M, P, S, ?",
+      "optionsEn": [
+        "X",
+        "U",
+        "V",
+        "W"
+      ],
+      "optionsHi": [
+        "X",
+        "U",
+        "V",
+        "W"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY: +3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q063",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: K, N, Q, T, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: K, N, Q, T, ?",
+      "optionsEn": [
+        "X",
+        "V",
+        "Y",
+        "W"
+      ],
+      "optionsHi": [
+        "X",
+        "V",
+        "Y",
+        "W"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY: +3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q064",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: L, N, P, R, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: L, N, P, R, ?",
+      "optionsEn": [
+        "T",
+        "U",
+        "V",
+        "S"
+      ],
+      "optionsHi": [
+        "T",
+        "U",
+        "V",
+        "S"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY: +2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q065",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: R, P, N, L, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: R, P, N, L, ?",
+      "optionsEn": [
+        "I",
+        "L",
+        "J",
+        "K"
+      ],
+      "optionsHi": [
+        "I",
+        "L",
+        "J",
+        "K"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse -2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q066",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: W, T, Q, N, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: W, T, Q, N, ?",
+      "optionsEn": [
+        "M",
+        "K",
+        "L",
+        "J"
+      ],
+      "optionsHi": [
+        "M",
+        "K",
+        "L",
+        "J"
+      ],
+      "correctIndex": 1,
+      "trick": "Reverse -3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q067",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: V, T, R, P, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: V, T, R, P, ?",
+      "optionsEn": [
+        "O",
+        "P",
+        "N",
+        "M"
+      ],
+      "optionsHi": [
+        "O",
+        "P",
+        "N",
+        "M"
+      ],
+      "correctIndex": 2,
+      "trick": "Reverse -2 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q068",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: U, R, O, L, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: U, R, O, L, ?",
+      "optionsEn": [
+        "I",
+        "K",
+        "J",
+        "H"
+      ],
+      "optionsHi": [
+        "I",
+        "K",
+        "J",
+        "H"
+      ],
+      "correctIndex": 0,
+      "trick": "Reverse -3 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q069",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: B, F, J, N, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: B, F, J, N, ?",
+      "optionsEn": [
+        "S",
+        "Q",
+        "R",
+        "T"
+      ],
+      "optionsHi": [
+        "S",
+        "Q",
+        "R",
+        "T"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY: +4 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q070",
+      "ruleId": 0,
+      "topic": "Letter Series",
+      "questionEn": "Find the next letter in the series: C, G, K, O, ?",
+      "questionHi": "श्रृंखला में अगला अक्षर ज्ञात कीजिए: C, G, K, O, ?",
+      "optionsEn": [
+        "R",
+        "U",
+        "S",
+        "T"
+      ],
+      "optionsHi": [
+        "R",
+        "U",
+        "S",
+        "T"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY: +4 gap"
+    },
+    {
+      "id": "reas_series_coding_100_q071",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, CAT is written as DBU. How is DOG written in that code?",
+      "questionHi": "एक निश्चित कूट में CAT को DBU लिखा जाता है। उसी कूट में DOG को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "DOG",
+        "FQI",
+        "EPH",
+        "GRJ"
+      ],
+      "optionsHi": [
+        "DOG",
+        "FQI",
+        "EPH",
+        "GRJ"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter +1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q072",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, PEN is written as QFO. How is MAP written in that code?",
+      "questionHi": "एक निश्चित कूट में PEN को QFO लिखा जाता है। उसी कूट में MAP को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "MAP",
+        "PDS",
+        "OCR",
+        "NBQ"
+      ],
+      "optionsHi": [
+        "MAP",
+        "PDS",
+        "OCR",
+        "NBQ"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q073",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, SUN is written as TVO. How is HAT written in that code?",
+      "questionHi": "एक निश्चित कूट में SUN को TVO लिखा जाता है। उसी कूट में HAT को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "HAT",
+        "KDW",
+        "IBU",
+        "JCV"
+      ],
+      "optionsHi": [
+        "HAT",
+        "KDW",
+        "IBU",
+        "JCV"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter +1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q074",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, BAT is written as CBU. How is RUN written in that code?",
+      "questionHi": "एक निश्चित कूट में BAT को CBU लिखा जाता है। उसी कूट में RUN को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "SVO",
+        "RUN",
+        "UXQ",
+        "TWP"
+      ],
+      "optionsHi": [
+        "SVO",
+        "RUN",
+        "UXQ",
+        "TWP"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q075",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, BOX is written as CPY. How is FOX written in that code?",
+      "questionHi": "एक निश्चित कूट में BOX को CPY लिखा जाता है। उसी कूट में FOX को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "FOX",
+        "HQZ",
+        "GPY",
+        "IRA"
+      ],
+      "optionsHi": [
+        "FOX",
+        "HQZ",
+        "GPY",
+        "IRA"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter +1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q076",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, MAN is written as OCP. How is BOY written in that code?",
+      "questionHi": "एक निश्चित कूट में MAN को OCP लिखा जाता है। उसी कूट में BOY को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "ERB",
+        "DQA",
+        "CPZ",
+        "FSC"
+      ],
+      "optionsHi": [
+        "ERB",
+        "DQA",
+        "CPZ",
+        "FSC"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +2 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q077",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, CAR is written as ECT. How is BUS written in that code?",
+      "questionHi": "एक निश्चित कूट में CAR को ECT लिखा जाता है। उसी कूट में BUS को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "DWU",
+        "FYW",
+        "EXV",
+        "CVT"
+      ],
+      "optionsHi": [
+        "DWU",
+        "FYW",
+        "EXV",
+        "CVT"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +2 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q078",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, RED is written as TGF. How is TOP written in that code?",
+      "questionHi": "एक निश्चित कूट में RED को TGF लिखा जाता है। उसी कूट में TOP को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "VQR",
+        "XST",
+        "UPQ",
+        "WRS"
+      ],
+      "optionsHi": [
+        "VQR",
+        "XST",
+        "UPQ",
+        "WRS"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter +2 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q079",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, KEY is written as MGA. How is CUP written in that code?",
+      "questionHi": "एक निश्चित कूट में KEY को MGA लिखा जाता है। उसी कूट में CUP को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "FXS",
+        "DVQ",
+        "EWR",
+        "GYT"
+      ],
+      "optionsHi": [
+        "FXS",
+        "DVQ",
+        "EWR",
+        "GYT"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter +2 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q080",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, NET is written as PGV. How is WIN written in that code?",
+      "questionHi": "एक निश्चित कूट में NET को PGV लिखा जाता है। उसी कूट में WIN को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "XJO",
+        "ZLQ",
+        "AMR",
+        "YKP"
+      ],
+      "optionsHi": [
+        "XJO",
+        "ZLQ",
+        "AMR",
+        "YKP"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +2 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q081",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, GO is written as JR. How is TO written in that code?",
+      "questionHi": "एक निश्चित कूट में GO को JR लिखा जाता है। उसी कूट में TO को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "XS",
+        "WR",
+        "YT",
+        "VQ"
+      ],
+      "optionsHi": [
+        "XS",
+        "WR",
+        "YT",
+        "VQ"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY trick: har letter +3 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q082",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, BIG is written as ELJ. How is MAP written in that code?",
+      "questionHi": "एक निश्चित कूट में BIG को ELJ लिखा जाता है। उसी कूट में MAP को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "OCR",
+        "RFU",
+        "QET",
+        "PDS"
+      ],
+      "optionsHi": [
+        "OCR",
+        "RFU",
+        "QET",
+        "PDS"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +3 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q083",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, OLD is written as ROG. How is NEW written in that code?",
+      "questionHi": "एक निश्चित कूट में OLD को ROG लिखा जाता है। उसी कूट में NEW को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "RIA",
+        "SJB",
+        "PGY",
+        "QHZ"
+      ],
+      "optionsHi": [
+        "RIA",
+        "SJB",
+        "PGY",
+        "QHZ"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter +3 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q084",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, DAY is written as GDB. How is SKY written in that code?",
+      "questionHi": "एक निश्चित कूट में DAY को GDB लिखा जाता है। उसी कूट में SKY को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "UMA",
+        "XPD",
+        "VNB",
+        "WOC"
+      ],
+      "optionsHi": [
+        "UMA",
+        "XPD",
+        "VNB",
+        "WOC"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter +3 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q085",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, ICE is written as LFH. How is HOT written in that code?",
+      "questionHi": "एक निश्चित कूट में ICE को LFH लिखा जाता है। उसी कूट में HOT को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "JQV",
+        "LSX",
+        "KRW",
+        "MTY"
+      ],
+      "optionsHi": [
+        "JQV",
+        "LSX",
+        "KRW",
+        "MTY"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter +3 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q086",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, FAN is written as EZM. How is CAP written in that code?",
+      "questionHi": "एक निश्चित कूट में FAN को EZM लिखा जाता है। उसी कूट में CAP को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "DBQ",
+        "CAP",
+        "BZO",
+        "AYN"
+      ],
+      "optionsHi": [
+        "DBQ",
+        "CAP",
+        "BZO",
+        "AYN"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY trick: har letter -1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q087",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, GEM is written as FDL. How is JET written in that code?",
+      "questionHi": "एक निश्चित कूट में GEM को FDL लिखा जाता है। उसी कूट में JET को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "IDS",
+        "KFU",
+        "HCR",
+        "JET"
+      ],
+      "optionsHi": [
+        "IDS",
+        "KFU",
+        "HCR",
+        "JET"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter -1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q088",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, INK is written as HMJ. How is OIL written in that code?",
+      "questionHi": "एक निश्चित कूट में INK को HMJ लिखा जाता है। उसी कूट में OIL को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "NHK",
+        "MGJ",
+        "PJM",
+        "OIL"
+      ],
+      "optionsHi": [
+        "NHK",
+        "MGJ",
+        "PJM",
+        "OIL"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY trick: har letter -1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q089",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, LIP is written as KHO. How is MUD written in that code?",
+      "questionHi": "एक निश्चित कूट में LIP को KHO लिखा जाता है। उसी कूट में MUD को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "KSB",
+        "NVE",
+        "MUD",
+        "LTC"
+      ],
+      "optionsHi": [
+        "KSB",
+        "NVE",
+        "MUD",
+        "LTC"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter -1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q090",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, OWL is written as NVK. How is RAT written in that code?",
+      "questionHi": "एक निश्चित कूट में OWL को NVK लिखा जाता है। उसी कूट में RAT को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "RAT",
+        "SBU",
+        "PYR",
+        "QZS"
+      ],
+      "optionsHi": [
+        "RAT",
+        "SBU",
+        "PYR",
+        "QZS"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY trick: har letter -1 shift karo."
+    },
+    {
+      "id": "reas_series_coding_100_q091",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for CAT?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो CAT का कूट क्या होगा?",
+      "optionsEn": [
+        "26",
+        "23",
+        "24",
+        "25"
+      ],
+      "optionsHi": [
+        "26",
+        "23",
+        "24",
+        "25"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q092",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for DOG?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो DOG का कूट क्या होगा?",
+      "optionsEn": [
+        "27",
+        "28",
+        "25",
+        "26"
+      ],
+      "optionsHi": [
+        "27",
+        "28",
+        "25",
+        "26"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q093",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for BAT?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो BAT का कूट क्या होगा?",
+      "optionsEn": [
+        "24",
+        "25",
+        "23",
+        "22"
+      ],
+      "optionsHi": [
+        "24",
+        "25",
+        "23",
+        "22"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q094",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for PEN?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो PEN का कूट क्या होगा?",
+      "optionsEn": [
+        "35",
+        "34",
+        "37",
+        "36"
+      ],
+      "optionsHi": [
+        "35",
+        "34",
+        "37",
+        "36"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q095",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for SUN?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो SUN का कूट क्या होगा?",
+      "optionsEn": [
+        "54",
+        "55",
+        "56",
+        "53"
+      ],
+      "optionsHi": [
+        "54",
+        "55",
+        "56",
+        "53"
+      ],
+      "correctIndex": 0,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q096",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for MAN?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो MAN का कूट क्या होगा?",
+      "optionsEn": [
+        "30",
+        "28",
+        "27",
+        "29"
+      ],
+      "optionsHi": [
+        "30",
+        "28",
+        "27",
+        "29"
+      ],
+      "correctIndex": 1,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q097",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for BUS?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो BUS का कूट क्या होगा?",
+      "optionsEn": [
+        "44",
+        "41",
+        "42",
+        "43"
+      ],
+      "optionsHi": [
+        "44",
+        "41",
+        "42",
+        "43"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q098",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for CAR?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो CAR का कूट क्या होगा?",
+      "optionsEn": [
+        "24",
+        "21",
+        "23",
+        "22"
+      ],
+      "optionsHi": [
+        "24",
+        "21",
+        "23",
+        "22"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q099",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for BOX?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो BOX का कूट क्या होगा?",
+      "optionsEn": [
+        "42",
+        "40",
+        "43",
+        "41"
+      ],
+      "optionsHi": [
+        "42",
+        "40",
+        "43",
+        "41"
+      ],
+      "correctIndex": 3,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    },
+    {
+      "id": "reas_series_coding_100_q100",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If A=1, B=2, ..., Z=26, then what is the code for MAP?",
+      "questionHi": "यदि A=1, B=2, ..., Z=26 है, तो MAP का कूट क्या होगा?",
+      "optionsEn": [
+        "32",
+        "29",
+        "30",
+        "31"
+      ],
+      "optionsHi": [
+        "32",
+        "29",
+        "30",
+        "31"
+      ],
+      "correctIndex": 2,
+      "trick": "EJOTY se sabhi letters ki position jod do."
+    }
+  ]
+}

@@ -1,0 +1,2115 @@
+{
+  "id": "reas_blood_direction_100",
+  "section": "reasoning",
+  "subject": "Logical Reasoning",
+  "title": "Blood Relations, Direction & Ranking (100 PRE PYQs)",
+  "subtitle": "Family trees, Pythagoras turns & rank formulas",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "reas_blood_direction_100_q001",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+      "questionHi": "एक तस्वीर की ओर इशारा करते हुए एक पुरुष ने कहा, 'मेरा कोई भाई या बहन नहीं है, लेकिन उस पुरुष का पिता मेरे पिता का पुत्र है।' वह तस्वीर किसकी थी?",
+      "optionsEn": [
+        "Himself",
+        "His son",
+        "His nephew",
+        "His father"
+      ],
+      "optionsHi": [
+        "Himself",
+        "His son",
+        "His nephew",
+        "His father"
+      ],
+      "correctIndex": 1,
+      "trick": "Family tree arrow trick: 'mere pita ka putra' = khud (no sibling), to photo bete ki hai."
+    },
+    {
+      "id": "reas_blood_direction_100_q002",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is B's brother. B is C's sister. C is D's father. How is A related to D?",
+      "questionHi": "A, B का भाई है। B, C की बहन है। C, D का पिता है। A का D से क्या संबंध है?",
+      "optionsEn": [
+        "Uncle",
+        "Brother",
+        "Grandfather",
+        "Father"
+      ],
+      "optionsHi": [
+        "Uncle",
+        "Brother",
+        "Grandfather",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "trick": "A, B, C bhai-behen hain; C ka beta/beti D -> A, D ka chacha/mama (Uncle)."
+    },
+    {
+      "id": "reas_blood_direction_100_q003",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "P is the mother of Q. Q is the sister of R. R is the father of S. How is P related to S?",
+      "questionHi": "P, Q की माता है। Q, R की बहन है। R, S का पिता है। P का S से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Grandmother",
+        "Aunt",
+        "Mother"
+      ],
+      "optionsHi": [
+        "Sister",
+        "Grandmother",
+        "Aunt",
+        "Mother"
+      ],
+      "correctIndex": 1,
+      "trick": "Generation gap +2: P->R->S, isliye P dadi (Grandmother) hai."
+    },
+    {
+      "id": "reas_blood_direction_100_q004",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If A is the father of B, and B is the brother of C, how is A related to C?",
+      "questionHi": "यदि A, B का पिता है और B, C का भाई है, तो A का C से क्या संबंध है?",
+      "optionsEn": [
+        "Father",
+        "Brother",
+        "Grandfather",
+        "Uncle"
+      ],
+      "optionsHi": [
+        "Father",
+        "Brother",
+        "Grandfather",
+        "Uncle"
+      ],
+      "correctIndex": 0,
+      "trick": "B aur C siblings hain, dono ke pita A hain."
+    },
+    {
+      "id": "reas_blood_direction_100_q005",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "M is the brother of N. N is the brother of O. O is the daughter of P. How is M related to P?",
+      "questionHi": "M, N का भाई है। N, O का भाई है। O, P की पुत्री है। M का P से क्या संबंध है?",
+      "optionsEn": [
+        "Son",
+        "Brother",
+        "Nephew",
+        "Father"
+      ],
+      "optionsHi": [
+        "Son",
+        "Brother",
+        "Nephew",
+        "Father"
+      ],
+      "correctIndex": 0,
+      "trick": "M, N, O ek hi generation ke hain; M ladka hai -> P ka son."
+    },
+    {
+      "id": "reas_blood_direction_100_q006",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "R is the husband of S. T is the son of S. U is the sister of T. How is R related to U?",
+      "questionHi": "R, S का पति है। T, S का पुत्र है। U, T की बहन है। R का U से क्या संबंध है?",
+      "optionsEn": [
+        "Father",
+        "Uncle",
+        "Grandfather",
+        "Brother"
+      ],
+      "optionsHi": [
+        "Father",
+        "Uncle",
+        "Grandfather",
+        "Brother"
+      ],
+      "correctIndex": 0,
+      "trick": "R aur S couple hain; U unki beti -> R pita (Father) hai."
+    },
+    {
+      "id": "reas_blood_direction_100_q007",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "X is the sister of Y. Y is the mother of Z. How is X related to Z?",
+      "questionHi": "X, Y की बहन है। Y, Z की माता है। X का Z से क्या संबंध है?",
+      "optionsEn": [
+        "Maternal Aunt",
+        "Mother",
+        "Grandmother",
+        "Sister"
+      ],
+      "optionsHi": [
+        "Maternal Aunt",
+        "Mother",
+        "Grandmother",
+        "Sister"
+      ],
+      "correctIndex": 0,
+      "trick": "Maa ki behen = Mausi (Maternal Aunt)."
+    },
+    {
+      "id": "reas_blood_direction_100_q008",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A man said to a woman, 'Your mother's husband's sister is my aunt.' How is the woman related to the man?",
+      "questionHi": "एक पुरुष ने एक महिला से कहा, 'तुम्हारी माँ के पति की बहन मेरी बुआ है।' महिला का पुरुष से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Mother",
+        "Daughter",
+        "Aunt"
+      ],
+      "optionsHi": [
+        "Sister",
+        "Mother",
+        "Daughter",
+        "Aunt"
+      ],
+      "correctIndex": 0,
+      "trick": "Maa ka pati = pita; pita ki behen = bua. Dono ki bua same -> Sister."
+    },
+    {
+      "id": "reas_blood_direction_100_q009",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "P is the brother of Q. R is the mother of Q. S is the father of R. How is P related to S?",
+      "questionHi": "P, Q का भाई है। R, Q की माता है। S, R का पिता है। P का S से क्या संबंध है?",
+      "optionsEn": [
+        "Brother",
+        "Nephew",
+        "Grandson",
+        "Son"
+      ],
+      "optionsHi": [
+        "Brother",
+        "Nephew",
+        "Grandson",
+        "Son"
+      ],
+      "correctIndex": 2,
+      "trick": "P beti R ka beta hai -> S ka naati (Grandson)."
+    },
+    {
+      "id": "reas_blood_direction_100_q010",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "K is the daughter of L. L is the husband of M. How is M related to K?",
+      "questionHi": "K, L की पुत्री है। L, M का पति है। M का K से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Aunt",
+        "Father",
+        "Mother"
+      ],
+      "optionsHi": [
+        "Sister",
+        "Aunt",
+        "Father",
+        "Mother"
+      ],
+      "correctIndex": 3,
+      "trick": "L pati hai to M patni -> K ki maa (Mother)."
+    },
+    {
+      "id": "reas_blood_direction_100_q011",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "D is the son of E. F is the brother of E. How is F related to D?",
+      "questionHi": "D, E का पुत्र है। F, E का भाई है। F का D से क्या संबंध है?",
+      "optionsEn": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Grandfather"
+      ],
+      "optionsHi": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Grandfather"
+      ],
+      "correctIndex": 1,
+      "trick": "Parent ka bhai = Uncle (chacha/mama)."
+    },
+    {
+      "id": "reas_blood_direction_100_q012",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is the mother of B. C is the son of B. D is the brother of E. E is the daughter of C. How is A related to D?",
+      "questionHi": "A, B की माता है। C, B का पुत्र है। D, E का भाई है। E, C की पुत्री है। A का D से क्या संबंध है?",
+      "optionsEn": [
+        "Aunt",
+        "Grandmother",
+        "Great Grandmother",
+        "Mother"
+      ],
+      "optionsHi": [
+        "Aunt",
+        "Grandmother",
+        "Great Grandmother",
+        "Mother"
+      ],
+      "correctIndex": 2,
+      "trick": "3 generation upar: A->B->C->D -> Great Grandmother."
+    },
+    {
+      "id": "reas_blood_direction_100_q013",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "W is the father of X. Y is the sister of X. Z is the husband of Y. How is W related to Z?",
+      "questionHi": "W, X का पिता है। Y, X की बहन है। Z, Y का पति है। W का Z से क्या संबंध है?",
+      "optionsEn": [
+        "Father",
+        "Brother-in-law",
+        "Uncle",
+        "Father-in-law"
+      ],
+      "optionsHi": [
+        "Father",
+        "Brother-in-law",
+        "Uncle",
+        "Father-in-law"
+      ],
+      "correctIndex": 3,
+      "trick": "Beti ka pati = damad; W uska sasur (Father-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q014",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "B is the husband of C. A is the sister of B. How is A related to C?",
+      "questionHi": "B, C का पति है। A, B की बहन है। A का C से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Aunt",
+        "Mother-in-law",
+        "Sister-in-law"
+      ],
+      "optionsHi": [
+        "Sister",
+        "Aunt",
+        "Mother-in-law",
+        "Sister-in-law"
+      ],
+      "correctIndex": 3,
+      "trick": "Pati ki behen = Nanad (Sister-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q015",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "G is the sister of H. H is the son of I. I is the wife of J. How is G related to J?",
+      "questionHi": "G, H की बहन है। H, I का पुत्र है। I, J की पत्नी है। G का J से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Son",
+        "Daughter",
+        "Niece"
+      ],
+      "optionsHi": [
+        "Sister",
+        "Son",
+        "Daughter",
+        "Niece"
+      ],
+      "correctIndex": 2,
+      "trick": "I aur J couple hain; G unki beti (Daughter) hai."
+    },
+    {
+      "id": "reas_blood_direction_100_q016",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My father's only brother's wife is my ____.",
+      "questionHi": "मेरे पिता के इकलौते भाई की पत्नी मेरी ____ है।",
+      "optionsEn": [
+        "Mother",
+        "Grandmother",
+        "Aunt",
+        "Sister"
+      ],
+      "optionsHi": [
+        "Mother",
+        "Grandmother",
+        "Aunt",
+        "Sister"
+      ],
+      "correctIndex": 2,
+      "trick": "Pita ke bhai ki patni = Chachi (Aunt)."
+    },
+    {
+      "id": "reas_blood_direction_100_q017",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My mother's brother is my ____.",
+      "questionHi": "मेरी माता का भाई मेरा ____ है।",
+      "optionsEn": [
+        "Brother",
+        "Maternal Uncle",
+        "Grandfather",
+        "Father"
+      ],
+      "optionsHi": [
+        "Brother",
+        "Maternal Uncle",
+        "Grandfather",
+        "Father"
+      ],
+      "correctIndex": 1,
+      "trick": "Maa ka bhai = Mama (Maternal Uncle)."
+    },
+    {
+      "id": "reas_blood_direction_100_q018",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My brother's son is my ____.",
+      "questionHi": "मेरे भाई का पुत्र मेरा ____ है।",
+      "optionsEn": [
+        "Nephew",
+        "Niece",
+        "Cousin",
+        "Uncle"
+      ],
+      "optionsHi": [
+        "Nephew",
+        "Niece",
+        "Cousin",
+        "Uncle"
+      ],
+      "correctIndex": 0,
+      "trick": "Bhai ka beta = Bhatija (Nephew)."
+    },
+    {
+      "id": "reas_blood_direction_100_q019",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My sister's daughter is my ____.",
+      "questionHi": "मेरी बहन की पुत्री मेरी ____ है।",
+      "optionsEn": [
+        "Nephew",
+        "Niece",
+        "Cousin",
+        "Aunt"
+      ],
+      "optionsHi": [
+        "Nephew",
+        "Niece",
+        "Cousin",
+        "Aunt"
+      ],
+      "correctIndex": 1,
+      "trick": "Behen ki beti = Bhanji (Niece)."
+    },
+    {
+      "id": "reas_blood_direction_100_q020",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My father's father is my ____.",
+      "questionHi": "मेरे पिता के पिता मेरे ____ हैं।",
+      "optionsEn": [
+        "Uncle",
+        "Brother",
+        "Paternal Grandfather",
+        "Maternal Grandfather"
+      ],
+      "optionsHi": [
+        "Uncle",
+        "Brother",
+        "Paternal Grandfather",
+        "Maternal Grandfather"
+      ],
+      "correctIndex": 2,
+      "trick": "Pita ke pita = Dada (Paternal Grandfather)."
+    },
+    {
+      "id": "reas_blood_direction_100_q021",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My mother's mother is my ____.",
+      "questionHi": "मेरी माता की माता मेरी ____ हैं।",
+      "optionsEn": [
+        "Sister",
+        "Paternal Grandmother",
+        "Aunt",
+        "Maternal Grandmother"
+      ],
+      "optionsHi": [
+        "Sister",
+        "Paternal Grandmother",
+        "Aunt",
+        "Maternal Grandmother"
+      ],
+      "correctIndex": 3,
+      "trick": "Maa ki maa = Nani (Maternal Grandmother)."
+    },
+    {
+      "id": "reas_blood_direction_100_q022",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My wife's brother is my ____.",
+      "questionHi": "मेरी पत्नी का भाई मेरा ____ है।",
+      "optionsEn": [
+        "Brother",
+        "Uncle",
+        "Cousin",
+        "Brother-in-law"
+      ],
+      "optionsHi": [
+        "Brother",
+        "Uncle",
+        "Cousin",
+        "Brother-in-law"
+      ],
+      "correctIndex": 3,
+      "trick": "Patni ka bhai = Sala (Brother-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q023",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My husband's mother is my ____.",
+      "questionHi": "मेरे पति की माता मेरी ____ हैं।",
+      "optionsEn": [
+        "Mother-in-law",
+        "Aunt",
+        "Grandmother",
+        "Sister-in-law"
+      ],
+      "optionsHi": [
+        "Mother-in-law",
+        "Aunt",
+        "Grandmother",
+        "Sister-in-law"
+      ],
+      "correctIndex": 0,
+      "trick": "Pati ki maa = Saas (Mother-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q024",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My son's wife is my ____.",
+      "questionHi": "मेरे पुत्र की पत्नी मेरी ____ है।",
+      "optionsEn": [
+        "Daughter-in-law",
+        "Sister-in-law",
+        "Niece",
+        "Aunt"
+      ],
+      "optionsHi": [
+        "Daughter-in-law",
+        "Sister-in-law",
+        "Niece",
+        "Aunt"
+      ],
+      "correctIndex": 0,
+      "trick": "Bete ki patni = Bahu (Daughter-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q025",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "My daughter's husband is my ____.",
+      "questionHi": "मेरी पुत्री का पति मेरा ____ है।",
+      "optionsEn": [
+        "Son-in-law",
+        "Brother-in-law",
+        "Uncle",
+        "Nephew"
+      ],
+      "optionsHi": [
+        "Son-in-law",
+        "Brother-in-law",
+        "Uncle",
+        "Nephew"
+      ],
+      "correctIndex": 0,
+      "trick": "Beti ka pati = Damad (Son-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q026",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If P+Q means P is the father of Q, and P-Q means P is the mother of Q, what does A+B-C mean?",
+      "questionHi": "यदि P+Q का अर्थ P, Q का पिता है और P-Q का अर्थ P, Q की माता है, तो A+B-C का क्या अर्थ है?",
+      "optionsEn": [
+        "A is C's maternal grandfather",
+        "A is C's father",
+        "A is C's uncle",
+        "A is C's brother"
+      ],
+      "optionsHi": [
+        "A is C's maternal grandfather",
+        "A is C's father",
+        "A is C's uncle",
+        "A is C's brother"
+      ],
+      "correctIndex": 0,
+      "trick": "A pita hai B ka, B maa hai C ki -> A nana (maternal grandfather)."
+    },
+    {
+      "id": "reas_blood_direction_100_q027",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?",
+      "questionHi": "A, B की बहन है। C, B की माता है। D, C का पिता है। E, D की माता है। A का D से क्या संबंध है?",
+      "optionsEn": [
+        "Daughter",
+        "Granddaughter",
+        "Sister",
+        "Grandmother"
+      ],
+      "optionsHi": [
+        "Daughter",
+        "Granddaughter",
+        "Sister",
+        "Grandmother"
+      ],
+      "correctIndex": 1,
+      "trick": "D ki beti C, C ki beti A -> D ki naatin (Granddaughter)."
+    },
+    {
+      "id": "reas_blood_direction_100_q028",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "P is Q's brother. R is Q's father. S is R's sister. T is S's mother. How is P related to T?",
+      "questionHi": "P, Q का भाई है। R, Q का पिता है। S, R की बहन है। T, S की माता है। P का T से क्या संबंध है?",
+      "optionsEn": [
+        "Son",
+        "Nephew",
+        "Grandson",
+        "Brother"
+      ],
+      "optionsHi": [
+        "Son",
+        "Nephew",
+        "Grandson",
+        "Brother"
+      ],
+      "correctIndex": 2,
+      "trick": "T->R->P: 2 generation niche ladka -> Grandson."
+    },
+    {
+      "id": "reas_blood_direction_100_q029",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If X is the wife of Y and Z is the brother of X, how is Z related to Y?",
+      "questionHi": "यदि X, Y की पत्नी है और Z, X का भाई है, तो Z का Y से क्या संबंध है?",
+      "optionsEn": [
+        "Brother",
+        "Uncle",
+        "Brother-in-law",
+        "Father-in-law"
+      ],
+      "optionsHi": [
+        "Brother",
+        "Uncle",
+        "Brother-in-law",
+        "Father-in-law"
+      ],
+      "correctIndex": 2,
+      "trick": "Patni ka bhai = Sala (Brother-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q030",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is the son of B, while B and C are sisters to one another. E is the mother of C. If D is the son of E, which is true?",
+      "questionHi": "A, B का पुत्र है, जबकि B और C एक-दूसरे की बहनें हैं। E, C की माता है। यदि D, E का पुत्र है, तो क्या सही है?",
+      "optionsEn": [
+        "B and D are brothers",
+        "D is maternal uncle of A",
+        "D is cousin of A",
+        "E is brother of B"
+      ],
+      "optionsHi": [
+        "B and D are brothers",
+        "D is maternal uncle of A",
+        "D is cousin of A",
+        "E is brother of B"
+      ],
+      "correctIndex": 1,
+      "trick": "E maa hai B, C, D ki -> D, B ka bhai -> A ka mama (maternal uncle)."
+    },
+    {
+      "id": "reas_blood_direction_100_q031",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Introducing a boy, a girl said, 'He is the son of the daughter of the father of my uncle.' How is the boy related to the girl?",
+      "questionHi": "एक लड़के का परिचय कराते हुए एक लड़की ने कहा, 'वह मेरे चाचा के पिता की पुत्री का पुत्र है।' लड़का लड़की से कैसे संबंधित है?",
+      "optionsEn": [
+        "Son-in-law",
+        "Brother",
+        "Uncle",
+        "Nephew"
+      ],
+      "optionsHi": [
+        "Son-in-law",
+        "Brother",
+        "Uncle",
+        "Nephew"
+      ],
+      "correctIndex": 1,
+      "trick": "Uncle ke pita = dada; dada ki beti = maa/bua -> maa ka beta = Brother."
+    },
+    {
+      "id": "reas_blood_direction_100_q032",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a woman, Rohan said, 'She is the daughter of the only child of my grandmother.' How is the woman related to Rohan?",
+      "questionHi": "एक महिला की ओर इशारा करते हुए रोहन ने कहा, 'वह मेरी दादी के इकलौते बच्चे की पुत्री है।' महिला का रोहन से क्या संबंध है?",
+      "optionsEn": [
+        "Sister",
+        "Aunt",
+        "Mother",
+        "Daughter"
+      ],
+      "optionsHi": [
+        "Sister",
+        "Aunt",
+        "Mother",
+        "Daughter"
+      ],
+      "correctIndex": 0,
+      "trick": "Dadi ka iklauta baccha = Rohan ke pita; unki beti = Rohan ki Sister."
+    },
+    {
+      "id": "reas_blood_direction_100_q033",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A's mother is the sister of B and has a daughter C. How is B related to C?",
+      "questionHi": "A की माता, B की बहन है और उसकी एक पुत्री C है। B का C से क्या संबंध है?",
+      "optionsEn": [
+        "Brother",
+        "Father",
+        "Uncle or Aunt",
+        "Grandfather"
+      ],
+      "optionsHi": [
+        "Brother",
+        "Father",
+        "Uncle or Aunt",
+        "Grandfather"
+      ],
+      "correctIndex": 2,
+      "trick": "B ka gender diya nahi hai -> Uncle or Aunt (mama/mausi)."
+    },
+    {
+      "id": "reas_blood_direction_100_q034",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "E is the son of A. D is the son of B. E is married to C. C is B's daughter. How is D related to E?",
+      "questionHi": "E, A का पुत्र है। D, B का पुत्र है। E का विवाह C से हुआ है। C, B की पुत्री है। D का E से क्या संबंध है?",
+      "optionsEn": [
+        "Uncle",
+        "Father-in-law",
+        "Brother",
+        "Brother-in-law"
+      ],
+      "optionsHi": [
+        "Uncle",
+        "Father-in-law",
+        "Brother",
+        "Brother-in-law"
+      ],
+      "correctIndex": 3,
+      "trick": "Patni C ka bhai D -> E ka sala (Brother-in-law)."
+    },
+    {
+      "id": "reas_blood_direction_100_q035",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a boy, Meena says, 'He is the son of my grandfather's only son.' How is the boy related to Meena?",
+      "questionHi": "एक लड़के की ओर इशारा करते हुए मीना कहती है, 'वह मेरे दादा के इकलौते पुत्र का पुत्र है।' लड़का मीना से कैसे संबंधित है?",
+      "optionsEn": [
+        "Uncle",
+        "Cousin",
+        "Father",
+        "Brother"
+      ],
+      "optionsHi": [
+        "Uncle",
+        "Cousin",
+        "Father",
+        "Brother"
+      ],
+      "correctIndex": 3,
+      "trick": "Dada ka iklauta beta = pita; pita ka beta = Brother."
+    },
+    {
+      "id": "reas_blood_direction_100_q036",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing North. He turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति उत्तर की ओर मुख किए हुए है। वह दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "West",
+        "South",
+        "East",
+        "North"
+      ],
+      "optionsHi": [
+        "West",
+        "South",
+        "East",
+        "North"
+      ],
+      "correctIndex": 2,
+      "trick": "R=+90, L=-90 (R-L cancel trick): Facing North, turn right -> East."
+    },
+    {
+      "id": "reas_blood_direction_100_q037",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing North. He turns left. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति उत्तर की ओर मुख किए हुए है। वह बाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "optionsHi": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "correctIndex": 2,
+      "trick": "R=+90, L=-90 (R-L cancel trick): Facing North, turn left -> West."
+    },
+    {
+      "id": "reas_blood_direction_100_q038",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing North. He turns right, then turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति उत्तर की ओर मुख किए हुए है। वह दाएं मुड़ता है, फिर दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "West",
+        "South",
+        "East",
+        "North"
+      ],
+      "optionsHi": [
+        "West",
+        "South",
+        "East",
+        "North"
+      ],
+      "correctIndex": 1,
+      "trick": "R=+90, L=-90 (R-L cancel trick): 2 Right = opposite -> South."
+    },
+    {
+      "id": "reas_blood_direction_100_q039",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing North. He turns left, then turns left. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति उत्तर की ओर मुख किए हुए है। वह बाएं मुड़ता है, फिर बाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "optionsHi": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "correctIndex": 0,
+      "trick": "R=+90, L=-90 (R-L cancel trick): 2 Left = opposite -> South."
+    },
+    {
+      "id": "reas_blood_direction_100_q040",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing East. He turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति पूर्व की ओर मुख किए हुए है। वह दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "optionsHi": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "correctIndex": 1,
+      "trick": "R=+90, L=-90 (R-L cancel trick): East se right -> South."
+    },
+    {
+      "id": "reas_blood_direction_100_q041",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing East. He turns left. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति पूर्व की ओर मुख किए हुए है। वह बाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "optionsHi": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "correctIndex": 0,
+      "trick": "R=+90, L=-90 (R-L cancel trick): East se left -> North."
+    },
+    {
+      "id": "reas_blood_direction_100_q042",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing East. He turns right, then turns right, then turns left. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति पूर्व की ओर मुख किए हुए है। वह दाएं मुड़ता है, फिर दाएं मुड़ता है, फिर बाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "optionsHi": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "correctIndex": 0,
+      "trick": "R=+90, L=-90 (R-L cancel trick): R+R+L = 1 Right -> South."
+    },
+    {
+      "id": "reas_blood_direction_100_q043",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing South. He turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति दक्षिण की ओर मुख किए हुए है। वह दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "optionsHi": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "correctIndex": 0,
+      "trick": "R=+90, L=-90 (R-L cancel trick): South se right -> West."
+    },
+    {
+      "id": "reas_blood_direction_100_q044",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing South. He turns left. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति दक्षिण की ओर मुख किए हुए है। वह बाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North",
+        "South",
+        "West",
+        "East"
+      ],
+      "optionsHi": [
+        "North",
+        "South",
+        "West",
+        "East"
+      ],
+      "correctIndex": 3,
+      "trick": "R=+90, L=-90 (R-L cancel trick): South se left -> East."
+    },
+    {
+      "id": "reas_blood_direction_100_q045",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing South. He turns left, then turns left, then turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति दक्षिण की ओर मुख किए हुए है। वह बाएं मुड़ता है, फिर बाएं मुड़ता है, फिर दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "optionsHi": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "correctIndex": 0,
+      "trick": "R=+90, L=-90 (R-L cancel trick): L+L+R = 1 Left -> East."
+    },
+    {
+      "id": "reas_blood_direction_100_q046",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing West. He turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति पश्चिम की ओर मुख किए हुए है। वह दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "optionsHi": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ],
+      "correctIndex": 0,
+      "trick": "R=+90, L=-90 (R-L cancel trick): West se right -> North."
+    },
+    {
+      "id": "reas_blood_direction_100_q047",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing West. He turns left. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति पश्चिम की ओर मुख किए हुए है। वह बाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "North",
+        "West",
+        "South"
+      ],
+      "optionsHi": [
+        "East",
+        "North",
+        "West",
+        "South"
+      ],
+      "correctIndex": 3,
+      "trick": "R=+90, L=-90 (R-L cancel trick): West se left -> South."
+    },
+    {
+      "id": "reas_blood_direction_100_q048",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing West. He turns right, then turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति पश्चिम की ओर मुख किए हुए है। वह दाएं मुड़ता है, फिर दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "optionsHi": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "correctIndex": 0,
+      "trick": "R=+90, L=-90 (R-L cancel trick): 2 Right = opposite -> East."
+    },
+    {
+      "id": "reas_blood_direction_100_q049",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing North. He turns right, then turns left, then turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति उत्तर की ओर मुख किए हुए है। वह दाएं मुड़ता है, फिर बाएं मुड़ता है, फिर दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "optionsHi": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "correctIndex": 3,
+      "trick": "R=+90, L=-90 (R-L cancel trick): R-L cancel -> 1 Right = East."
+    },
+    {
+      "id": "reas_blood_direction_100_q050",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person is facing South. He turns right, then turns right, then turns right. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति दक्षिण की ओर मुख किए हुए है। वह दाएं मुड़ता है, फिर दाएं मुड़ता है, फिर दाएं मुड़ता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "West",
+        "East",
+        "North",
+        "South"
+      ],
+      "optionsHi": [
+        "West",
+        "East",
+        "North",
+        "South"
+      ],
+      "correctIndex": 1,
+      "trick": "R=+90, L=-90 (R-L cancel trick): 3 Right = 1 Left -> East."
+    },
+    {
+      "id": "reas_blood_direction_100_q051",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 3 km North, then turns and walks 4 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 3 किमी उत्तर चलता है, फिर मुड़कर 4 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "6 km",
+        "4 km",
+        "5 km",
+        "7 km"
+      ],
+      "optionsHi": [
+        "6 km",
+        "4 km",
+        "5 km",
+        "7 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagoras triplet (3,4,5): sqrt(3^2+4^2) = 5."
+    },
+    {
+      "id": "reas_blood_direction_100_q052",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 6 km North, then turns and walks 8 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 6 किमी उत्तर चलता है, फिर मुड़कर 8 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "9 km",
+        "14 km",
+        "10 km",
+        "11 km"
+      ],
+      "optionsHi": [
+        "9 km",
+        "14 km",
+        "10 km",
+        "11 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagoras triplet (6,8,10): sqrt(6^2+8^2) = 10."
+    },
+    {
+      "id": "reas_blood_direction_100_q053",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 5 km North, then turns and walks 12 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 5 किमी उत्तर चलता है, फिर मुड़कर 12 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "13 km",
+        "14 km",
+        "12 km",
+        "17 km"
+      ],
+      "optionsHi": [
+        "13 km",
+        "14 km",
+        "12 km",
+        "17 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagoras triplet (5,12,13): sqrt(5^2+12^2) = 13."
+    },
+    {
+      "id": "reas_blood_direction_100_q054",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 8 km North, then turns and walks 15 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 8 किमी उत्तर चलता है, फिर मुड़कर 15 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "17 km",
+        "16 km",
+        "23 km",
+        "18 km"
+      ],
+      "optionsHi": [
+        "17 km",
+        "16 km",
+        "23 km",
+        "18 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagoras triplet (8,15,17): sqrt(8^2+15^2) = 17."
+    },
+    {
+      "id": "reas_blood_direction_100_q055",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 9 km North, then turns and walks 12 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 9 किमी उत्तर चलता है, फिर मुड़कर 12 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "16 km",
+        "15 km",
+        "14 km",
+        "21 km"
+      ],
+      "optionsHi": [
+        "16 km",
+        "15 km",
+        "14 km",
+        "21 km"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras triplet (9,12,15): sqrt(9^2+12^2) = 15."
+    },
+    {
+      "id": "reas_blood_direction_100_q056",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 12 km North, then turns and walks 16 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 12 किमी उत्तर चलता है, फिर मुड़कर 16 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "21 km",
+        "28 km",
+        "20 km",
+        "19 km"
+      ],
+      "optionsHi": [
+        "21 km",
+        "28 km",
+        "20 km",
+        "19 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagoras triplet (12,16,20): sqrt(12^2+16^2) = 20."
+    },
+    {
+      "id": "reas_blood_direction_100_q057",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 15 km North, then turns and walks 20 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 15 किमी उत्तर चलता है, फिर मुड़कर 20 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "26 km",
+        "24 km",
+        "35 km",
+        "25 km"
+      ],
+      "optionsHi": [
+        "26 km",
+        "24 km",
+        "35 km",
+        "25 km"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagoras triplet (15,20,25): sqrt(15^2+20^2) = 25."
+    },
+    {
+      "id": "reas_blood_direction_100_q058",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 10 km North, then turns and walks 24 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 10 किमी उत्तर चलता है, फिर मुड़कर 24 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "27 km",
+        "25 km",
+        "34 km",
+        "26 km"
+      ],
+      "optionsHi": [
+        "27 km",
+        "25 km",
+        "34 km",
+        "26 km"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagoras triplet (10,24,26): sqrt(10^2+24^2) = 26."
+    },
+    {
+      "id": "reas_blood_direction_100_q059",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 7 km North, then turns and walks 24 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 7 किमी उत्तर चलता है, फिर मुड़कर 24 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "26 km",
+        "24 km",
+        "25 km",
+        "31 km"
+      ],
+      "optionsHi": [
+        "26 km",
+        "24 km",
+        "25 km",
+        "31 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagoras triplet (7,24,25): sqrt(7^2+24^2) = 25."
+    },
+    {
+      "id": "reas_blood_direction_100_q060",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 9 km North, then turns and walks 40 km East. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 9 किमी उत्तर चलता है, फिर मुड़कर 40 किमी पूर्व चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "40 km",
+        "42 km",
+        "49 km",
+        "41 km"
+      ],
+      "optionsHi": [
+        "40 km",
+        "42 km",
+        "49 km",
+        "41 km"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagoras triplet (9,40,41): sqrt(9^2+40^2) = 41."
+    },
+    {
+      "id": "reas_blood_direction_100_q061",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 3 km South, then turns and walks 4 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 3 किमी दक्षिण चलता है, फिर मुड़कर 4 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "6 km",
+        "5 km",
+        "7 km",
+        "4 km"
+      ],
+      "optionsHi": [
+        "6 km",
+        "5 km",
+        "7 km",
+        "4 km"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras triplet (3,4,5): sqrt(3^2+4^2) = 5."
+    },
+    {
+      "id": "reas_blood_direction_100_q062",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 6 km South, then turns and walks 8 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 6 किमी दक्षिण चलता है, फिर मुड़कर 8 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "9 km",
+        "11 km",
+        "10 km",
+        "14 km"
+      ],
+      "optionsHi": [
+        "9 km",
+        "11 km",
+        "10 km",
+        "14 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagoras triplet (6,8,10): sqrt(6^2+8^2) = 10."
+    },
+    {
+      "id": "reas_blood_direction_100_q063",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 5 km South, then turns and walks 12 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 5 किमी दक्षिण चलता है, फिर मुड़कर 12 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "17 km",
+        "12 km",
+        "14 km",
+        "13 km"
+      ],
+      "optionsHi": [
+        "17 km",
+        "12 km",
+        "14 km",
+        "13 km"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagoras triplet (5,12,13): sqrt(5^2+12^2) = 13."
+    },
+    {
+      "id": "reas_blood_direction_100_q064",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 8 km South, then turns and walks 15 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 8 किमी दक्षिण चलता है, फिर मुड़कर 15 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "17 km",
+        "23 km",
+        "18 km",
+        "16 km"
+      ],
+      "optionsHi": [
+        "17 km",
+        "23 km",
+        "18 km",
+        "16 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagoras triplet (8,15,17): sqrt(8^2+15^2) = 17."
+    },
+    {
+      "id": "reas_blood_direction_100_q065",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 9 km South, then turns and walks 12 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 9 किमी दक्षिण चलता है, फिर मुड़कर 12 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "15 km",
+        "16 km",
+        "14 km",
+        "21 km"
+      ],
+      "optionsHi": [
+        "15 km",
+        "16 km",
+        "14 km",
+        "21 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagoras triplet (9,12,15): sqrt(9^2+12^2) = 15."
+    },
+    {
+      "id": "reas_blood_direction_100_q066",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 12 km South, then turns and walks 16 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 12 किमी दक्षिण चलता है, फिर मुड़कर 16 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "21 km",
+        "20 km",
+        "19 km",
+        "28 km"
+      ],
+      "optionsHi": [
+        "21 km",
+        "20 km",
+        "19 km",
+        "28 km"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras triplet (12,16,20): sqrt(12^2+16^2) = 20."
+    },
+    {
+      "id": "reas_blood_direction_100_q067",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 15 km South, then turns and walks 20 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 15 किमी दक्षिण चलता है, फिर मुड़कर 20 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "25 km",
+        "26 km",
+        "35 km",
+        "24 km"
+      ],
+      "optionsHi": [
+        "25 km",
+        "26 km",
+        "35 km",
+        "24 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagoras triplet (15,20,25): sqrt(15^2+20^2) = 25."
+    },
+    {
+      "id": "reas_blood_direction_100_q068",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 10 km South, then turns and walks 24 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 10 किमी दक्षिण चलता है, फिर मुड़कर 24 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "27 km",
+        "26 km",
+        "34 km",
+        "25 km"
+      ],
+      "optionsHi": [
+        "27 km",
+        "26 km",
+        "34 km",
+        "25 km"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagoras triplet (10,24,26): sqrt(10^2+24^2) = 26."
+    },
+    {
+      "id": "reas_blood_direction_100_q069",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 7 km South, then turns and walks 24 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 7 किमी दक्षिण चलता है, फिर मुड़कर 24 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "26 km",
+        "24 km",
+        "31 km",
+        "25 km"
+      ],
+      "optionsHi": [
+        "26 km",
+        "24 km",
+        "31 km",
+        "25 km"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagoras triplet (7,24,25): sqrt(7^2+24^2) = 25."
+    },
+    {
+      "id": "reas_blood_direction_100_q070",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "Rahul walks 9 km South, then turns and walks 40 km West. What is the shortest distance from his starting point?",
+      "questionHi": "राहुल 9 किमी दक्षिण चलता है, फिर मुड़कर 40 किमी पश्चिम चलता है। उसके प्रारंभिक बिंदु से सबसे कम दूरी क्या है?",
+      "optionsEn": [
+        "41 km",
+        "40 km",
+        "49 km",
+        "42 km"
+      ],
+      "optionsHi": [
+        "41 km",
+        "40 km",
+        "49 km",
+        "42 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagoras triplet (9,40,41): sqrt(9^2+40^2) = 41."
+    },
+    {
+      "id": "reas_blood_direction_100_q071",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 12th from the left and 15th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 12वें और दाएं से 15वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "26",
+        "27",
+        "28",
+        "25"
+      ],
+      "optionsHi": [
+        "26",
+        "27",
+        "28",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Total = L + R - 1 = 12 + 15 - 1 = 26."
+    },
+    {
+      "id": "reas_blood_direction_100_q072",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 7th from the left and 11th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 7वें और दाएं से 11वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "16",
+        "19",
+        "17",
+        "18"
+      ],
+      "optionsHi": [
+        "16",
+        "19",
+        "17",
+        "18"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: Total = L + R - 1 = 7 + 11 - 1 = 17."
+    },
+    {
+      "id": "reas_blood_direction_100_q073",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 10th from the left and 10th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 10वें और दाएं से 10वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "19",
+        "20",
+        "21",
+        "18"
+      ],
+      "optionsHi": [
+        "19",
+        "20",
+        "21",
+        "18"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Total = L + R - 1 = 10 + 10 - 1 = 19."
+    },
+    {
+      "id": "reas_blood_direction_100_q074",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 14th from the left and 9th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 14वें और दाएं से 9वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "23",
+        "21",
+        "24",
+        "22"
+      ],
+      "optionsHi": [
+        "23",
+        "21",
+        "24",
+        "22"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: Total = L + R - 1 = 14 + 9 - 1 = 22."
+    },
+    {
+      "id": "reas_blood_direction_100_q075",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 18th from the left and 22th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 18वें और दाएं से 22वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "39",
+        "40",
+        "38",
+        "41"
+      ],
+      "optionsHi": [
+        "39",
+        "40",
+        "38",
+        "41"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Total = L + R - 1 = 18 + 22 - 1 = 39."
+    },
+    {
+      "id": "reas_blood_direction_100_q076",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 5th from the left and 16th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 5वें और दाएं से 16वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "20",
+        "22",
+        "19",
+        "21"
+      ],
+      "optionsHi": [
+        "20",
+        "22",
+        "19",
+        "21"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Total = L + R - 1 = 5 + 16 - 1 = 20."
+    },
+    {
+      "id": "reas_blood_direction_100_q077",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 25th from the left and 12th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 25वें और दाएं से 12वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "36",
+        "37",
+        "38",
+        "35"
+      ],
+      "optionsHi": [
+        "36",
+        "37",
+        "38",
+        "35"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Total = L + R - 1 = 25 + 12 - 1 = 36."
+    },
+    {
+      "id": "reas_blood_direction_100_q078",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 8th from the left and 19th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 8वें और दाएं से 19वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "27",
+        "28",
+        "26",
+        "25"
+      ],
+      "optionsHi": [
+        "27",
+        "28",
+        "26",
+        "25"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: Total = L + R - 1 = 8 + 19 - 1 = 26."
+    },
+    {
+      "id": "reas_blood_direction_100_q079",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 13th from the left and 17th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 13वें और दाएं से 17वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "30",
+        "28",
+        "29",
+        "31"
+      ],
+      "optionsHi": [
+        "30",
+        "28",
+        "29",
+        "31"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: Total = L + R - 1 = 13 + 17 - 1 = 29."
+    },
+    {
+      "id": "reas_blood_direction_100_q080",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 21th from the left and 14th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 21वें और दाएं से 14वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "35",
+        "34",
+        "36",
+        "33"
+      ],
+      "optionsHi": [
+        "35",
+        "34",
+        "36",
+        "33"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: Total = L + R - 1 = 21 + 14 - 1 = 34."
+    },
+    {
+      "id": "reas_blood_direction_100_q081",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 6th from the left and 24th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 6वें और दाएं से 24वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "29",
+        "30",
+        "28",
+        "31"
+      ],
+      "optionsHi": [
+        "29",
+        "30",
+        "28",
+        "31"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Total = L + R - 1 = 6 + 24 - 1 = 29."
+    },
+    {
+      "id": "reas_blood_direction_100_q082",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 11th from the left and 20th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 11वें और दाएं से 20वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "32",
+        "31",
+        "30",
+        "29"
+      ],
+      "optionsHi": [
+        "32",
+        "31",
+        "30",
+        "29"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: Total = L + R - 1 = 11 + 20 - 1 = 30."
+    },
+    {
+      "id": "reas_blood_direction_100_q083",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 16th from the left and 16th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 16वें और दाएं से 16वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "33",
+        "32",
+        "31",
+        "30"
+      ],
+      "optionsHi": [
+        "33",
+        "32",
+        "31",
+        "30"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: Total = L + R - 1 = 16 + 16 - 1 = 31."
+    },
+    {
+      "id": "reas_blood_direction_100_q084",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 9th from the left and 28th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 9वें और दाएं से 28वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "38",
+        "35",
+        "36",
+        "37"
+      ],
+      "optionsHi": [
+        "38",
+        "35",
+        "36",
+        "37"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: Total = L + R - 1 = 9 + 28 - 1 = 36."
+    },
+    {
+      "id": "reas_blood_direction_100_q085",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Ravi is 19th from the left and 13th from the right. How many students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में रवि बाएं से 19वें और दाएं से 13वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "32",
+        "33",
+        "30",
+        "31"
+      ],
+      "optionsHi": [
+        "32",
+        "33",
+        "30",
+        "31"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: Total = L + R - 1 = 19 + 13 - 1 = 31."
+    },
+    {
+      "id": "reas_blood_direction_100_q086",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 40 students, Priya's rank is 12th from the top. What is her rank from the bottom?",
+      "questionHi": "40 छात्रों की एक कक्षा में प्रिया ऊपर से 12वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "31",
+        "29",
+        "30",
+        "28"
+      ],
+      "optionsHi": [
+        "31",
+        "29",
+        "30",
+        "28"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: Bottom = Total - Top + 1 = 40 - 12 + 1 = 29."
+    },
+    {
+      "id": "reas_blood_direction_100_q087",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 50 students, Priya's rank is 18th from the top. What is her rank from the bottom?",
+      "questionHi": "50 छात्रों की एक कक्षा में प्रिया ऊपर से 18वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "34",
+        "33",
+        "35",
+        "32"
+      ],
+      "optionsHi": [
+        "34",
+        "33",
+        "35",
+        "32"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: Bottom = Total - Top + 1 = 50 - 18 + 1 = 33."
+    },
+    {
+      "id": "reas_blood_direction_100_q088",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 35 students, Priya's rank is 9th from the top. What is her rank from the bottom?",
+      "questionHi": "35 छात्रों की एक कक्षा में प्रिया ऊपर से 9वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "27",
+        "28",
+        "29",
+        "26"
+      ],
+      "optionsHi": [
+        "27",
+        "28",
+        "29",
+        "26"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Bottom = Total - Top + 1 = 35 - 9 + 1 = 27."
+    },
+    {
+      "id": "reas_blood_direction_100_q089",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 45 students, Priya's rank is 21th from the top. What is her rank from the bottom?",
+      "questionHi": "45 छात्रों की एक कक्षा में प्रिया ऊपर से 21वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "25",
+        "27",
+        "24",
+        "26"
+      ],
+      "optionsHi": [
+        "25",
+        "27",
+        "24",
+        "26"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Bottom = Total - Top + 1 = 45 - 21 + 1 = 25."
+    },
+    {
+      "id": "reas_blood_direction_100_q090",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 30 students, Priya's rank is 11th from the top. What is her rank from the bottom?",
+      "questionHi": "30 छात्रों की एक कक्षा में प्रिया ऊपर से 11वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "20",
+        "19",
+        "22",
+        "21"
+      ],
+      "optionsHi": [
+        "20",
+        "19",
+        "22",
+        "21"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Bottom = Total - Top + 1 = 30 - 11 + 1 = 20."
+    },
+    {
+      "id": "reas_blood_direction_100_q091",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 60 students, Priya's rank is 25th from the top. What is her rank from the bottom?",
+      "questionHi": "60 छात्रों की एक कक्षा में प्रिया ऊपर से 25वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "36",
+        "35",
+        "37",
+        "38"
+      ],
+      "optionsHi": [
+        "36",
+        "35",
+        "37",
+        "38"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Bottom = Total - Top + 1 = 60 - 25 + 1 = 36."
+    },
+    {
+      "id": "reas_blood_direction_100_q092",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 48 students, Priya's rank is 16th from the top. What is her rank from the bottom?",
+      "questionHi": "48 छात्रों की एक कक्षा में प्रिया ऊपर से 16वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "35",
+        "33",
+        "32",
+        "34"
+      ],
+      "optionsHi": [
+        "35",
+        "33",
+        "32",
+        "34"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: Bottom = Total - Top + 1 = 48 - 16 + 1 = 33."
+    },
+    {
+      "id": "reas_blood_direction_100_q093",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 55 students, Priya's rank is 19th from the top. What is her rank from the bottom?",
+      "questionHi": "55 छात्रों की एक कक्षा में प्रिया ऊपर से 19वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "37",
+        "36",
+        "38",
+        "39"
+      ],
+      "optionsHi": [
+        "37",
+        "36",
+        "38",
+        "39"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Bottom = Total - Top + 1 = 55 - 19 + 1 = 37."
+    },
+    {
+      "id": "reas_blood_direction_100_q094",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 32 students, Priya's rank is 14th from the top. What is her rank from the bottom?",
+      "questionHi": "32 छात्रों की एक कक्षा में प्रिया ऊपर से 14वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "21",
+        "18",
+        "20",
+        "19"
+      ],
+      "optionsHi": [
+        "21",
+        "18",
+        "20",
+        "19"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: Bottom = Total - Top + 1 = 32 - 14 + 1 = 19."
+    },
+    {
+      "id": "reas_blood_direction_100_q095",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 42 students, Priya's rank is 17th from the top. What is her rank from the bottom?",
+      "questionHi": "42 छात्रों की एक कक्षा में प्रिया ऊपर से 17वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "25",
+        "26",
+        "28",
+        "27"
+      ],
+      "optionsHi": [
+        "25",
+        "26",
+        "28",
+        "27"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: Bottom = Total - Top + 1 = 42 - 17 + 1 = 26."
+    },
+    {
+      "id": "reas_blood_direction_100_q096",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 38 students, Priya's rank is 10th from the top. What is her rank from the bottom?",
+      "questionHi": "38 छात्रों की एक कक्षा में प्रिया ऊपर से 10वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "29",
+        "28",
+        "30",
+        "31"
+      ],
+      "optionsHi": [
+        "29",
+        "28",
+        "30",
+        "31"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: Bottom = Total - Top + 1 = 38 - 10 + 1 = 29."
+    },
+    {
+      "id": "reas_blood_direction_100_q097",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 52 students, Priya's rank is 23th from the top. What is her rank from the bottom?",
+      "questionHi": "52 छात्रों की एक कक्षा में प्रिया ऊपर से 23वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "29",
+        "31",
+        "32",
+        "30"
+      ],
+      "optionsHi": [
+        "29",
+        "31",
+        "32",
+        "30"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: Bottom = Total - Top + 1 = 52 - 23 + 1 = 30."
+    },
+    {
+      "id": "reas_blood_direction_100_q098",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 28 students, Priya's rank is 8th from the top. What is her rank from the bottom?",
+      "questionHi": "28 छात्रों की एक कक्षा में प्रिया ऊपर से 8वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "20",
+        "22",
+        "23",
+        "21"
+      ],
+      "optionsHi": [
+        "20",
+        "22",
+        "23",
+        "21"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: Bottom = Total - Top + 1 = 28 - 8 + 1 = 21."
+    },
+    {
+      "id": "reas_blood_direction_100_q099",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 65 students, Priya's rank is 30th from the top. What is her rank from the bottom?",
+      "questionHi": "65 छात्रों की एक कक्षा में प्रिया ऊपर से 30वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "37",
+        "35",
+        "36",
+        "38"
+      ],
+      "optionsHi": [
+        "37",
+        "35",
+        "36",
+        "38"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: Bottom = Total - Top + 1 = 65 - 30 + 1 = 36."
+    },
+    {
+      "id": "reas_blood_direction_100_q100",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 44 students, Priya's rank is 15th from the top. What is her rank from the bottom?",
+      "questionHi": "44 छात्रों की एक कक्षा में प्रिया ऊपर से 15वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "31",
+        "30",
+        "29",
+        "32"
+      ],
+      "optionsHi": [
+        "31",
+        "30",
+        "29",
+        "32"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: Bottom = Total - Top + 1 = 44 - 15 + 1 = 30."
+    }
+  ]
+}

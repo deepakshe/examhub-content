@@ -1,0 +1,2115 @@
+{
+  "id": "quant_ratio_avg_mix_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Ratio, Average, Mixture & Alligation (100 PRE PYQs)",
+  "subtitle": "High-speed Banking, SSC & Railway ratio drill",
+  "tier": "pre",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "quant_ratio_avg_mix_100_q001",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 1200 is divided among A, B in the ratio 2:3. Find A's share.",
+      "questionHi": "₹1200 को A, B के बीच 2:3 के अनुपात में बांटा गया। A का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 580",
+        "Rs. 680",
+        "Rs. 380",
+        "Rs. 480"
+      ],
+      "optionsHi": [
+        "Rs. 580",
+        "Rs. 680",
+        "Rs. 380",
+        "Rs. 480"
+      ],
+      "correctIndex": 3,
+      "trick": "1 unit = 1200/5 = 240; A = 2 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q002",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 1500 is divided among A, B in the ratio 3:7. Find B's share.",
+      "questionHi": "₹1500 को A, B के बीच 3:7 के अनुपात में बांटा गया। B का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1150",
+        "Rs. 950",
+        "Rs. 1250",
+        "Rs. 1050"
+      ],
+      "optionsHi": [
+        "Rs. 1150",
+        "Rs. 950",
+        "Rs. 1250",
+        "Rs. 1050"
+      ],
+      "correctIndex": 3,
+      "trick": "1 unit = 1500/10 = 150; B = 7 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q003",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 2400 is divided among A, B, C in the ratio 1:2:3. Find C's share.",
+      "questionHi": "₹2400 को A, B, C के बीच 1:2:3 के अनुपात में बांटा गया। C का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1300",
+        "Rs. 1200",
+        "Rs. 1400",
+        "Rs. 1100"
+      ],
+      "optionsHi": [
+        "Rs. 1300",
+        "Rs. 1200",
+        "Rs. 1400",
+        "Rs. 1100"
+      ],
+      "correctIndex": 1,
+      "trick": "1 unit = 2400/6 = 400; C = 3 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q004",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 1800 is divided among A, B, C in the ratio 2:3:4. Find B's share.",
+      "questionHi": "₹1800 को A, B, C के बीच 2:3:4 के अनुपात में बांटा गया। B का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 800",
+        "Rs. 700",
+        "Rs. 600",
+        "Rs. 500"
+      ],
+      "optionsHi": [
+        "Rs. 800",
+        "Rs. 700",
+        "Rs. 600",
+        "Rs. 500"
+      ],
+      "correctIndex": 2,
+      "trick": "1 unit = 1800/9 = 200; B = 3 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q005",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 3600 is divided among A, B in the ratio 4:5. Find A's share.",
+      "questionHi": "₹3600 को A, B के बीच 4:5 के अनुपात में बांटा गया। A का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1500",
+        "Rs. 1700",
+        "Rs. 1800",
+        "Rs. 1600"
+      ],
+      "optionsHi": [
+        "Rs. 1500",
+        "Rs. 1700",
+        "Rs. 1800",
+        "Rs. 1600"
+      ],
+      "correctIndex": 3,
+      "trick": "1 unit = 3600/9 = 400; A = 4 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q006",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 2100 is divided among A, B in the ratio 2:5. Find B's share.",
+      "questionHi": "₹2100 को A, B के बीच 2:5 के अनुपात में बांटा गया। B का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1700",
+        "Rs. 1600",
+        "Rs. 1400",
+        "Rs. 1500"
+      ],
+      "optionsHi": [
+        "Rs. 1700",
+        "Rs. 1600",
+        "Rs. 1400",
+        "Rs. 1500"
+      ],
+      "correctIndex": 3,
+      "trick": "1 unit = 2100/7 = 300; B = 5 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q007",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 4500 is divided among A, B, C in the ratio 2:3:4. Find C's share.",
+      "questionHi": "₹4500 को A, B, C के बीच 2:3:4 के अनुपात में बांटा गया। C का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 2100",
+        "Rs. 2200",
+        "Rs. 2000",
+        "Rs. 1900"
+      ],
+      "optionsHi": [
+        "Rs. 2100",
+        "Rs. 2200",
+        "Rs. 2000",
+        "Rs. 1900"
+      ],
+      "correctIndex": 2,
+      "trick": "1 unit = 4500/9 = 500; C = 4 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q008",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 2800 is divided among A, B in the ratio 3:4. Find B's share.",
+      "questionHi": "₹2800 को A, B के बीच 3:4 के अनुपात में बांटा गया। B का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1600",
+        "Rs. 1700",
+        "Rs. 1800",
+        "Rs. 1500"
+      ],
+      "optionsHi": [
+        "Rs. 1600",
+        "Rs. 1700",
+        "Rs. 1800",
+        "Rs. 1500"
+      ],
+      "correctIndex": 0,
+      "trick": "1 unit = 2800/7 = 400; B = 4 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q009",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 3000 is divided among A, B, C in the ratio 1:4:5. Find B's share.",
+      "questionHi": "₹3000 को A, B, C के बीच 1:4:5 के अनुपात में बांटा गया। B का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 1300",
+        "Rs. 1200",
+        "Rs. 1400",
+        "Rs. 1100"
+      ],
+      "optionsHi": [
+        "Rs. 1300",
+        "Rs. 1200",
+        "Rs. 1400",
+        "Rs. 1100"
+      ],
+      "correctIndex": 1,
+      "trick": "1 unit = 3000/10 = 300; B = 4 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q010",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Rs. 5600 is divided among A, B in the ratio 3:5. Find A's share.",
+      "questionHi": "₹5600 को A, B के बीच 3:5 के अनुपात में बांटा गया। A का हिस्सा ज्ञात करें।",
+      "optionsEn": [
+        "Rs. 2300",
+        "Rs. 2200",
+        "Rs. 2000",
+        "Rs. 2100"
+      ],
+      "optionsHi": [
+        "Rs. 2300",
+        "Rs. 2200",
+        "Rs. 2000",
+        "Rs. 2100"
+      ],
+      "correctIndex": 3,
+      "trick": "1 unit = 5600/8 = 700; A = 3 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q011",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 2:3 and B:C = 4:5, find A:B:C.",
+      "questionHi": "यदि A:B = 2:3 और B:C = 4:5 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "9:12:15",
+        "8:13:15",
+        "15:12:8",
+        "8:12:15"
+      ],
+      "optionsHi": [
+        "9:12:15",
+        "8:13:15",
+        "15:12:8",
+        "8:12:15"
+      ],
+      "correctIndex": 3,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q012",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 1:2 and B:C = 3:4, find A:B:C.",
+      "questionHi": "यदि A:B = 1:2 और B:C = 3:4 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "8:6:3",
+        "3:7:8",
+        "4:6:8",
+        "3:6:8"
+      ],
+      "optionsHi": [
+        "8:6:3",
+        "3:7:8",
+        "4:6:8",
+        "3:6:8"
+      ],
+      "correctIndex": 3,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q013",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 3:4 and B:C = 8:9, find A:B:C.",
+      "questionHi": "यदि A:B = 3:4 और B:C = 8:9 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "6:8:9",
+        "7:8:9",
+        "9:8:6",
+        "6:9:9"
+      ],
+      "optionsHi": [
+        "6:8:9",
+        "7:8:9",
+        "9:8:6",
+        "6:9:9"
+      ],
+      "correctIndex": 0,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q014",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 2:5 and B:C = 5:7, find A:B:C.",
+      "questionHi": "यदि A:B = 2:5 और B:C = 5:7 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "2:5:7",
+        "7:5:2",
+        "2:6:7",
+        "3:5:7"
+      ],
+      "optionsHi": [
+        "2:5:7",
+        "7:5:2",
+        "2:6:7",
+        "3:5:7"
+      ],
+      "correctIndex": 0,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q015",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 3:2 and B:C = 3:5, find A:B:C.",
+      "questionHi": "यदि A:B = 3:2 और B:C = 3:5 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "9:7:10",
+        "10:6:10",
+        "10:6:9",
+        "9:6:10"
+      ],
+      "optionsHi": [
+        "9:7:10",
+        "10:6:10",
+        "10:6:9",
+        "9:6:10"
+      ],
+      "correctIndex": 3,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q016",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 4:5 and B:C = 2:3, find A:B:C.",
+      "questionHi": "यदि A:B = 4:5 और B:C = 2:3 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "9:10:15",
+        "8:11:15",
+        "15:10:8",
+        "8:10:15"
+      ],
+      "optionsHi": [
+        "9:10:15",
+        "8:11:15",
+        "15:10:8",
+        "8:10:15"
+      ],
+      "correctIndex": 3,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q017",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 5:6 and B:C = 3:4, find A:B:C.",
+      "questionHi": "यदि A:B = 5:6 और B:C = 3:4 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "5:7:8",
+        "6:6:8",
+        "8:6:5",
+        "5:6:8"
+      ],
+      "optionsHi": [
+        "5:7:8",
+        "6:6:8",
+        "8:6:5",
+        "5:6:8"
+      ],
+      "correctIndex": 3,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q018",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "If A:B = 2:3 and B:C = 6:7, find A:B:C.",
+      "questionHi": "यदि A:B = 2:3 और B:C = 6:7 है, तो A:B:C ज्ञात करें।",
+      "optionsEn": [
+        "4:6:7",
+        "5:6:7",
+        "7:6:4",
+        "4:7:7"
+      ],
+      "optionsHi": [
+        "4:6:7",
+        "5:6:7",
+        "7:6:4",
+        "4:7:7"
+      ],
+      "correctIndex": 0,
+      "trick": "Ulta N (Z) method se B ko common banao"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q019",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the fourth proportional to 4, 8, and 12.",
+      "questionHi": "4, 8 और 12 का चतुर्थानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "22",
+        "24",
+        "28",
+        "30"
+      ],
+      "optionsHi": [
+        "22",
+        "24",
+        "28",
+        "30"
+      ],
+      "correctIndex": 1,
+      "trick": "d = (b×c)/a = (8×12)/4"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q020",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the fourth proportional to 3, 6, and 9.",
+      "questionHi": "3, 6 और 9 का चतुर्थानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "18",
+        "16",
+        "22",
+        "24"
+      ],
+      "optionsHi": [
+        "18",
+        "16",
+        "22",
+        "24"
+      ],
+      "correctIndex": 0,
+      "trick": "d = (b×c)/a = (6×9)/3"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q021",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the fourth proportional to 5, 15, and 7.",
+      "questionHi": "5, 15 और 7 का चतुर्थानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "21",
+        "19",
+        "27",
+        "25"
+      ],
+      "optionsHi": [
+        "21",
+        "19",
+        "27",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "d = (b×c)/a = (15×7)/5"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q022",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the fourth proportional to 6, 10, and 18.",
+      "questionHi": "6, 10 और 18 का चतुर्थानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "34",
+        "30",
+        "28",
+        "36"
+      ],
+      "optionsHi": [
+        "34",
+        "30",
+        "28",
+        "36"
+      ],
+      "correctIndex": 1,
+      "trick": "d = (b×c)/a = (10×18)/6"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q023",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the fourth proportional to 8, 12, and 16.",
+      "questionHi": "8, 12 और 16 का चतुर्थानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "22",
+        "24",
+        "28",
+        "30"
+      ],
+      "optionsHi": [
+        "22",
+        "24",
+        "28",
+        "30"
+      ],
+      "correctIndex": 1,
+      "trick": "d = (b×c)/a = (12×16)/8"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q024",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the fourth proportional to 9, 15, and 24.",
+      "questionHi": "9, 15 और 24 का चतुर्थानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "46",
+        "40",
+        "44",
+        "38"
+      ],
+      "optionsHi": [
+        "46",
+        "40",
+        "44",
+        "38"
+      ],
+      "correctIndex": 1,
+      "trick": "d = (b×c)/a = (15×24)/9"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q025",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the third proportional to 4 and 8.",
+      "questionHi": "4 और 8 का तृतीयानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "12",
+        "24",
+        "20",
+        "16"
+      ],
+      "optionsHi": [
+        "12",
+        "24",
+        "20",
+        "16"
+      ],
+      "correctIndex": 3,
+      "trick": "c = b²/a = 8²/4"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q026",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the third proportional to 9 and 12.",
+      "questionHi": "9 और 12 का तृतीयानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "20",
+        "24",
+        "12",
+        "16"
+      ],
+      "optionsHi": [
+        "20",
+        "24",
+        "12",
+        "16"
+      ],
+      "correctIndex": 3,
+      "trick": "c = b²/a = 12²/9"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q027",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the third proportional to 16 and 24.",
+      "questionHi": "16 और 24 का तृतीयानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "32",
+        "36",
+        "44",
+        "40"
+      ],
+      "optionsHi": [
+        "32",
+        "36",
+        "44",
+        "40"
+      ],
+      "correctIndex": 1,
+      "trick": "c = b²/a = 24²/16"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q028",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the third proportional to 8 and 16.",
+      "questionHi": "8 और 16 का तृतीयानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "28",
+        "40",
+        "32",
+        "36"
+      ],
+      "optionsHi": [
+        "28",
+        "40",
+        "32",
+        "36"
+      ],
+      "correctIndex": 2,
+      "trick": "c = b²/a = 16²/8"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q029",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the third proportional to 25 and 30.",
+      "questionHi": "25 और 30 का तृतीयानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "44",
+        "36",
+        "40",
+        "32"
+      ],
+      "optionsHi": [
+        "44",
+        "36",
+        "40",
+        "32"
+      ],
+      "correctIndex": 1,
+      "trick": "c = b²/a = 30²/25"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q030",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the third proportional to 6 and 12.",
+      "questionHi": "6 और 12 का तृतीयानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "24",
+        "28",
+        "20",
+        "32"
+      ],
+      "optionsHi": [
+        "24",
+        "28",
+        "20",
+        "32"
+      ],
+      "correctIndex": 0,
+      "trick": "c = b²/a = 12²/6"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q031",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the mean proportional between 4 and 9.",
+      "questionHi": "4 और 9 के बीच मध्यानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "8",
+        "6",
+        "5",
+        "10"
+      ],
+      "optionsHi": [
+        "8",
+        "6",
+        "5",
+        "10"
+      ],
+      "correctIndex": 1,
+      "trick": "Mean = sqrt(a×b) = sqrt(36)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q032",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the mean proportional between 9 and 16.",
+      "questionHi": "9 और 16 के बीच मध्यानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "16",
+        "14",
+        "11",
+        "12"
+      ],
+      "optionsHi": [
+        "16",
+        "14",
+        "11",
+        "12"
+      ],
+      "correctIndex": 3,
+      "trick": "Mean = sqrt(a×b) = sqrt(144)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q033",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the mean proportional between 16 and 25.",
+      "questionHi": "16 और 25 के बीच मध्यानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "19",
+        "20",
+        "24",
+        "22"
+      ],
+      "optionsHi": [
+        "19",
+        "20",
+        "24",
+        "22"
+      ],
+      "correctIndex": 1,
+      "trick": "Mean = sqrt(a×b) = sqrt(400)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q034",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the mean proportional between 8 and 18.",
+      "questionHi": "8 और 18 के बीच मध्यानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "11",
+        "13",
+        "12",
+        "14"
+      ],
+      "optionsHi": [
+        "11",
+        "13",
+        "12",
+        "14"
+      ],
+      "correctIndex": 2,
+      "trick": "Mean = sqrt(a×b) = sqrt(144)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q035",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the mean proportional between 12 and 27.",
+      "questionHi": "12 और 27 के बीच मध्यानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "19",
+        "20",
+        "17",
+        "18"
+      ],
+      "optionsHi": [
+        "19",
+        "20",
+        "17",
+        "18"
+      ],
+      "correctIndex": 3,
+      "trick": "Mean = sqrt(a×b) = sqrt(324)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q036",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "Find the mean proportional between 4 and 36.",
+      "questionHi": "4 और 36 के बीच मध्यानुपाती ज्ञात करें।",
+      "optionsEn": [
+        "14",
+        "20",
+        "12",
+        "11"
+      ],
+      "optionsHi": [
+        "14",
+        "20",
+        "12",
+        "11"
+      ],
+      "correctIndex": 2,
+      "trick": "Mean = sqrt(a×b) = sqrt(144)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q037",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "The ages of A and B are in the ratio 3:5. If the sum of their ages is 48 years, find the age of the older person.",
+      "questionHi": "A और B की आयु का अनुपात 3:5 है। यदि उनकी आयु का योग 48 वर्ष है, तो बड़े व्यक्ति की आयु ज्ञात करें।",
+      "optionsEn": [
+        "18 years",
+        "34 years",
+        "26 years",
+        "30 years"
+      ],
+      "optionsHi": [
+        "18 years",
+        "34 years",
+        "26 years",
+        "30 years"
+      ],
+      "correctIndex": 3,
+      "trick": "Total = 8 unit = 48; bada = 5 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q038",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "The ages of A and B are in the ratio 2:7. If the sum of their ages is 54 years, find the age of the older person.",
+      "questionHi": "A और B की आयु का अनुपात 2:7 है। यदि उनकी आयु का योग 54 वर्ष है, तो बड़े व्यक्ति की आयु ज्ञात करें।",
+      "optionsEn": [
+        "46 years",
+        "42 years",
+        "12 years",
+        "38 years"
+      ],
+      "optionsHi": [
+        "46 years",
+        "42 years",
+        "12 years",
+        "38 years"
+      ],
+      "correctIndex": 1,
+      "trick": "Total = 9 unit = 54; bada = 7 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q039",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "The ages of A and B are in the ratio 4:5. If the sum of their ages is 72 years, find the age of the older person.",
+      "questionHi": "A और B की आयु का अनुपात 4:5 है। यदि उनकी आयु का योग 72 वर्ष है, तो बड़े व्यक्ति की आयु ज्ञात करें।",
+      "optionsEn": [
+        "40 years",
+        "36 years",
+        "44 years",
+        "32 years"
+      ],
+      "optionsHi": [
+        "40 years",
+        "36 years",
+        "44 years",
+        "32 years"
+      ],
+      "correctIndex": 0,
+      "trick": "Total = 9 unit = 72; bada = 5 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q040",
+      "ruleId": 0,
+      "topic": "Ratio and Proportion",
+      "questionEn": "The ages of A and B are in the ratio 5:7. If the sum of their ages is 60 years, find the age of the older person.",
+      "questionHi": "A और B की आयु का अनुपात 5:7 है। यदि उनकी आयु का योग 60 वर्ष है, तो बड़े व्यक्ति की आयु ज्ञात करें।",
+      "optionsEn": [
+        "39 years",
+        "31 years",
+        "25 years",
+        "35 years"
+      ],
+      "optionsHi": [
+        "39 years",
+        "31 years",
+        "25 years",
+        "35 years"
+      ],
+      "correctIndex": 3,
+      "trick": "Total = 12 unit = 60; bada = 7 unit"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q041",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 10 natural numbers.",
+      "questionHi": "प्रथम 10 प्राकृतिक संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "6.5",
+        "6",
+        "5.5",
+        "4.5"
+      ],
+      "optionsHi": [
+        "6.5",
+        "6",
+        "5.5",
+        "4.5"
+      ],
+      "correctIndex": 2,
+      "trick": "(n+1)/2"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q042",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 20 natural numbers.",
+      "questionHi": "प्रथम 20 प्राकृतिक संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "11.5",
+        "11",
+        "10.5",
+        "9.5"
+      ],
+      "optionsHi": [
+        "11.5",
+        "11",
+        "10.5",
+        "9.5"
+      ],
+      "correctIndex": 2,
+      "trick": "(n+1)/2"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q043",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 50 natural numbers.",
+      "questionHi": "प्रथम 50 प्राकृतिक संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "25.5",
+        "24.5",
+        "26.5",
+        "26"
+      ],
+      "optionsHi": [
+        "25.5",
+        "24.5",
+        "26.5",
+        "26"
+      ],
+      "correctIndex": 0,
+      "trick": "(n+1)/2"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q044",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 10 even numbers.",
+      "questionHi": "प्रथम 10 सम संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "11.5",
+        "12",
+        "10",
+        "11"
+      ],
+      "optionsHi": [
+        "11.5",
+        "12",
+        "10",
+        "11"
+      ],
+      "correctIndex": 3,
+      "trick": "n+1 formula"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q045",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 15 even numbers.",
+      "questionHi": "प्रथम 15 सम संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "16.5",
+        "15",
+        "17",
+        "16"
+      ],
+      "optionsHi": [
+        "16.5",
+        "15",
+        "17",
+        "16"
+      ],
+      "correctIndex": 3,
+      "trick": "n+1 formula"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q046",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 25 even numbers.",
+      "questionHi": "प्रथम 25 सम संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "26.5",
+        "27",
+        "25",
+        "26"
+      ],
+      "optionsHi": [
+        "26.5",
+        "27",
+        "25",
+        "26"
+      ],
+      "correctIndex": 3,
+      "trick": "n+1 formula"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q047",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 10 odd numbers.",
+      "questionHi": "प्रथम 10 विषम संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "10.5",
+        "9",
+        "10",
+        "11"
+      ],
+      "optionsHi": [
+        "10.5",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 2,
+      "trick": "First n odd ka avg = n"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q048",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 20 odd numbers.",
+      "questionHi": "प्रथम 20 विषम संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "20.5",
+        "19",
+        "20",
+        "21"
+      ],
+      "optionsHi": [
+        "20.5",
+        "19",
+        "20",
+        "21"
+      ],
+      "correctIndex": 2,
+      "trick": "First n odd ka avg = n"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q049",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 35 odd numbers.",
+      "questionHi": "प्रथम 35 विषम संख्याओं का औसत ज्ञात करें।",
+      "optionsEn": [
+        "35",
+        "36",
+        "35.5",
+        "34"
+      ],
+      "optionsHi": [
+        "35",
+        "36",
+        "35.5",
+        "34"
+      ],
+      "correctIndex": 0,
+      "trick": "First n odd ka avg = n"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q050",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "Find the average of the first 9 multiples of 3.",
+      "questionHi": "प्रथम 9 3 के गुणजों का औसत ज्ञात करें।",
+      "optionsEn": [
+        "14",
+        "15",
+        "16",
+        "15.5"
+      ],
+      "optionsHi": [
+        "14",
+        "15",
+        "16",
+        "15.5"
+      ],
+      "correctIndex": 1,
+      "trick": "First multiple + last / 2"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q051",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 5 students is 20 kg. When a teacher joins, the average increases to 22 kg. Find the teacher's weight.",
+      "questionHi": "5 छात्रों का औसत भार 20 किग्रा है। एक शिक्षक के शामिल होने पर औसत 22 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "28",
+        "32",
+        "34",
+        "36"
+      ],
+      "optionsHi": [
+        "28",
+        "32",
+        "34",
+        "36"
+      ],
+      "correctIndex": 1,
+      "trick": "New = old avg + (n+1)×increase = 20+(6×2)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q052",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 10 students is 15 kg. When a teacher joins, the average increases to 16 kg. Find the teacher's weight.",
+      "questionHi": "10 छात्रों का औसत भार 15 किग्रा है। एक शिक्षक के शामिल होने पर औसत 16 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "30",
+        "26",
+        "28",
+        "22"
+      ],
+      "optionsHi": [
+        "30",
+        "26",
+        "28",
+        "22"
+      ],
+      "correctIndex": 1,
+      "trick": "New = old avg + (n+1)×increase = 15+(11×1)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q053",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 8 students is 30 kg. When a teacher joins, the average increases to 32 kg. Find the teacher's weight.",
+      "questionHi": "8 छात्रों का औसत भार 30 किग्रा है। एक शिक्षक के शामिल होने पर औसत 32 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "50",
+        "44",
+        "52",
+        "48"
+      ],
+      "optionsHi": [
+        "50",
+        "44",
+        "52",
+        "48"
+      ],
+      "correctIndex": 3,
+      "trick": "New = old avg + (n+1)×increase = 30+(9×2)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q054",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 6 students is 25 kg. When a teacher joins, the average increases to 28 kg. Find the teacher's weight.",
+      "questionHi": "6 छात्रों का औसत भार 25 किग्रा है। एक शिक्षक के शामिल होने पर औसत 28 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "42",
+        "50",
+        "46",
+        "48"
+      ],
+      "optionsHi": [
+        "42",
+        "50",
+        "46",
+        "48"
+      ],
+      "correctIndex": 2,
+      "trick": "New = old avg + (n+1)×increase = 25+(7×3)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q055",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 12 students is 40 kg. When a teacher joins, the average increases to 41 kg. Find the teacher's weight.",
+      "questionHi": "12 छात्रों का औसत भार 40 किग्रा है। एक शिक्षक के शामिल होने पर औसत 41 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "49",
+        "55",
+        "53",
+        "57"
+      ],
+      "optionsHi": [
+        "49",
+        "55",
+        "53",
+        "57"
+      ],
+      "correctIndex": 2,
+      "trick": "New = old avg + (n+1)×increase = 40+(13×1)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q056",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 9 students is 18 kg. When a teacher joins, the average increases to 20 kg. Find the teacher's weight.",
+      "questionHi": "9 छात्रों का औसत भार 18 किग्रा है। एक शिक्षक के शामिल होने पर औसत 20 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "40",
+        "34",
+        "38",
+        "42"
+      ],
+      "optionsHi": [
+        "40",
+        "34",
+        "38",
+        "42"
+      ],
+      "correctIndex": 2,
+      "trick": "New = old avg + (n+1)×increase = 18+(10×2)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q057",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 4 students is 50 kg. When a teacher joins, the average increases to 55 kg. Find the teacher's weight.",
+      "questionHi": "4 छात्रों का औसत भार 50 किग्रा है। एक शिक्षक के शामिल होने पर औसत 55 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "79",
+        "77",
+        "75",
+        "71"
+      ],
+      "optionsHi": [
+        "79",
+        "77",
+        "75",
+        "71"
+      ],
+      "correctIndex": 2,
+      "trick": "New = old avg + (n+1)×increase = 50+(5×5)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q058",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 7 students is 24 kg. When a teacher joins, the average increases to 26 kg. Find the teacher's weight.",
+      "questionHi": "7 छात्रों का औसत भार 24 किग्रा है। एक शिक्षक के शामिल होने पर औसत 26 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "36",
+        "40",
+        "44",
+        "42"
+      ],
+      "optionsHi": [
+        "36",
+        "40",
+        "44",
+        "42"
+      ],
+      "correctIndex": 1,
+      "trick": "New = old avg + (n+1)×increase = 24+(8×2)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q059",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 11 students is 35 kg. When a teacher joins, the average increases to 36 kg. Find the teacher's weight.",
+      "questionHi": "11 छात्रों का औसत भार 35 किग्रा है। एक शिक्षक के शामिल होने पर औसत 36 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "43",
+        "51",
+        "49",
+        "47"
+      ],
+      "optionsHi": [
+        "43",
+        "51",
+        "49",
+        "47"
+      ],
+      "correctIndex": 3,
+      "trick": "New = old avg + (n+1)×increase = 35+(12×1)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q060",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 15 students is 20 kg. When a teacher joins, the average increases to 21 kg. Find the teacher's weight.",
+      "questionHi": "15 छात्रों का औसत भार 20 किग्रा है। एक शिक्षक के शामिल होने पर औसत 21 किग्रा हो जाता है। शिक्षक का भार ज्ञात करें।",
+      "optionsEn": [
+        "36",
+        "32",
+        "38",
+        "40"
+      ],
+      "optionsHi": [
+        "36",
+        "32",
+        "38",
+        "40"
+      ],
+      "correctIndex": 0,
+      "trick": "New = old avg + (n+1)×increase = 20+(16×1)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q061",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 8 men increases by 2 kg when a man weighing 50 kg is replaced by a new man. Find the new man's weight.",
+      "questionHi": "8 व्यक्तियों का औसत भार 2 किग्रा बढ़ जाता है जब 50 किग्रा के व्यक्ति को नए व्यक्ति से बदला जाता है। नए व्यक्ति का भार ज्ञात करें।",
+      "optionsEn": [
+        "61 kg",
+        "71 kg",
+        "52 kg",
+        "66 kg"
+      ],
+      "optionsHi": [
+        "61 kg",
+        "71 kg",
+        "52 kg",
+        "66 kg"
+      ],
+      "correctIndex": 3,
+      "trick": "New = 50 + (8×2)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q062",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 10 men increases by 3 kg when a man weighing 45 kg is replaced by a new man. Find the new man's weight.",
+      "questionHi": "10 व्यक्तियों का औसत भार 3 किग्रा बढ़ जाता है जब 45 किग्रा के व्यक्ति को नए व्यक्ति से बदला जाता है। नए व्यक्ति का भार ज्ञात करें।",
+      "optionsEn": [
+        "70 kg",
+        "80 kg",
+        "48 kg",
+        "75 kg"
+      ],
+      "optionsHi": [
+        "70 kg",
+        "80 kg",
+        "48 kg",
+        "75 kg"
+      ],
+      "correctIndex": 3,
+      "trick": "New = 45 + (10×3)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q063",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 6 men increases by 2.5 kg when a man weighing 60 kg is replaced by a new man. Find the new man's weight.",
+      "questionHi": "6 व्यक्तियों का औसत भार 2.5 किग्रा बढ़ जाता है जब 60 किग्रा के व्यक्ति को नए व्यक्ति से बदला जाता है। नए व्यक्ति का भार ज्ञात करें।",
+      "optionsEn": [
+        "62.5 kg",
+        "80 kg",
+        "75 kg",
+        "70 kg"
+      ],
+      "optionsHi": [
+        "62.5 kg",
+        "80 kg",
+        "75 kg",
+        "70 kg"
+      ],
+      "correctIndex": 2,
+      "trick": "New = 60 + (6×2.5)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q064",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 5 men increases by 4 kg when a man weighing 40 kg is replaced by a new man. Find the new man's weight.",
+      "questionHi": "5 व्यक्तियों का औसत भार 4 किग्रा बढ़ जाता है जब 40 किग्रा के व्यक्ति को नए व्यक्ति से बदला जाता है। नए व्यक्ति का भार ज्ञात करें।",
+      "optionsEn": [
+        "55 kg",
+        "60 kg",
+        "44 kg",
+        "65 kg"
+      ],
+      "optionsHi": [
+        "55 kg",
+        "60 kg",
+        "44 kg",
+        "65 kg"
+      ],
+      "correctIndex": 1,
+      "trick": "New = 40 + (5×4)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q065",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 12 men increases by 1.5 kg when a man weighing 55 kg is replaced by a new man. Find the new man's weight.",
+      "questionHi": "12 व्यक्तियों का औसत भार 1.5 किग्रा बढ़ जाता है जब 55 किग्रा के व्यक्ति को नए व्यक्ति से बदला जाता है। नए व्यक्ति का भार ज्ञात करें।",
+      "optionsEn": [
+        "68 kg",
+        "73 kg",
+        "56.5 kg",
+        "78 kg"
+      ],
+      "optionsHi": [
+        "68 kg",
+        "73 kg",
+        "56.5 kg",
+        "78 kg"
+      ],
+      "correctIndex": 1,
+      "trick": "New = 55 + (12×1.5)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q066",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "The average weight of 9 men increases by 2 kg when a man weighing 48 kg is replaced by a new man. Find the new man's weight.",
+      "questionHi": "9 व्यक्तियों का औसत भार 2 किग्रा बढ़ जाता है जब 48 किग्रा के व्यक्ति को नए व्यक्ति से बदला जाता है। नए व्यक्ति का भार ज्ञात करें।",
+      "optionsEn": [
+        "66 kg",
+        "50 kg",
+        "71 kg",
+        "61 kg"
+      ],
+      "optionsHi": [
+        "66 kg",
+        "50 kg",
+        "71 kg",
+        "61 kg"
+      ],
+      "correctIndex": 0,
+      "trick": "New = 48 + (9×2)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q067",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "A batsman has an average of 32 runs in 10 innings. If he scores 65 runs in the next inning, find his new average.",
+      "questionHi": "एक बल्लेबाज का 10 पारियों में औसत 32 रन है। अगली पारी में 65 रन बनाने पर उसका नया औसत क्या होगा?",
+      "optionsEn": [
+        "37",
+        "48.5",
+        "33",
+        "35"
+      ],
+      "optionsHi": [
+        "37",
+        "48.5",
+        "33",
+        "35"
+      ],
+      "correctIndex": 3,
+      "trick": "Old avg + extra/(n+1) = 32 + 33/11"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q068",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "A batsman has an average of 40 runs in 9 innings. If he scores 70 runs in the next inning, find his new average.",
+      "questionHi": "एक बल्लेबाज का 9 पारियों में औसत 40 रन है। अगली पारी में 70 रन बनाने पर उसका नया औसत क्या होगा?",
+      "optionsEn": [
+        "41",
+        "43",
+        "55",
+        "45"
+      ],
+      "optionsHi": [
+        "41",
+        "43",
+        "55",
+        "45"
+      ],
+      "correctIndex": 1,
+      "trick": "Old avg + extra/(n+1) = 40 + 30/10"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q069",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "A batsman has an average of 28 runs in 11 innings. If he scores 64 runs in the next inning, find his new average.",
+      "questionHi": "एक बल्लेबाज का 11 पारियों में औसत 28 रन है। अगली पारी में 64 रन बनाने पर उसका नया औसत क्या होगा?",
+      "optionsEn": [
+        "33",
+        "31",
+        "46",
+        "29"
+      ],
+      "optionsHi": [
+        "33",
+        "31",
+        "46",
+        "29"
+      ],
+      "correctIndex": 1,
+      "trick": "Old avg + extra/(n+1) = 28 + 36/12"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q070",
+      "ruleId": 0,
+      "topic": "Average",
+      "questionEn": "A batsman has an average of 35 runs in 14 innings. If he scores 80 runs in the next inning, find his new average.",
+      "questionHi": "एक बल्लेबाज का 14 पारियों में औसत 35 रन है। अगली पारी में 80 रन बनाने पर उसका नया औसत क्या होगा?",
+      "optionsEn": [
+        "57.5",
+        "36",
+        "38",
+        "40"
+      ],
+      "optionsHi": [
+        "57.5",
+        "36",
+        "38",
+        "40"
+      ],
+      "correctIndex": 2,
+      "trick": "Old avg + extra/(n+1) = 35 + 45/15"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q071",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 30/kg be mixed with rice at Rs. 50/kg so that the mixture costs Rs. 42/kg?",
+      "questionHi": "₹30/किग्रा वाले चावल को ₹50/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹42/किग्रा हो जाए?",
+      "optionsEn": [
+        "3:2",
+        "2:4",
+        "2:3",
+        "3:3"
+      ],
+      "optionsHi": [
+        "3:2",
+        "2:4",
+        "2:3",
+        "3:3"
+      ],
+      "correctIndex": 2,
+      "trick": "Cross diff: (50-42) : (42-30)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q072",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 20/kg be mixed with rice at Rs. 35/kg so that the mixture costs Rs. 25/kg?",
+      "questionHi": "₹20/किग्रा वाले चावल को ₹35/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹25/किग्रा हो जाए?",
+      "optionsEn": [
+        "1:2",
+        "3:1",
+        "2:1",
+        "2:2"
+      ],
+      "optionsHi": [
+        "1:2",
+        "3:1",
+        "2:1",
+        "2:2"
+      ],
+      "correctIndex": 2,
+      "trick": "Cross diff: (35-25) : (25-20)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q073",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 40/kg be mixed with rice at Rs. 60/kg so that the mixture costs Rs. 48/kg?",
+      "questionHi": "₹40/किग्रा वाले चावल को ₹60/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹48/किग्रा हो जाए?",
+      "optionsEn": [
+        "2:3",
+        "3:3",
+        "3:2",
+        "4:2"
+      ],
+      "optionsHi": [
+        "2:3",
+        "3:3",
+        "3:2",
+        "4:2"
+      ],
+      "correctIndex": 2,
+      "trick": "Cross diff: (60-48) : (48-40)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q074",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 15/kg be mixed with rice at Rs. 25/kg so that the mixture costs Rs. 19/kg?",
+      "questionHi": "₹15/किग्रा वाले चावल को ₹25/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹19/किग्रा हो जाए?",
+      "optionsEn": [
+        "3:2",
+        "4:2",
+        "2:3",
+        "3:3"
+      ],
+      "optionsHi": [
+        "3:2",
+        "4:2",
+        "2:3",
+        "3:3"
+      ],
+      "correctIndex": 0,
+      "trick": "Cross diff: (25-19) : (19-15)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q075",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 50/kg be mixed with rice at Rs. 80/kg so that the mixture costs Rs. 60/kg?",
+      "questionHi": "₹50/किग्रा वाले चावल को ₹80/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹60/किग्रा हो जाए?",
+      "optionsEn": [
+        "3:1",
+        "2:2",
+        "2:1",
+        "1:2"
+      ],
+      "optionsHi": [
+        "3:1",
+        "2:2",
+        "2:1",
+        "1:2"
+      ],
+      "correctIndex": 2,
+      "trick": "Cross diff: (80-60) : (60-50)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q076",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 12/kg be mixed with rice at Rs. 20/kg so that the mixture costs Rs. 15/kg?",
+      "questionHi": "₹12/किग्रा वाले चावल को ₹20/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹15/किग्रा हो जाए?",
+      "optionsEn": [
+        "5:3",
+        "5:4",
+        "6:3",
+        "3:5"
+      ],
+      "optionsHi": [
+        "5:3",
+        "5:4",
+        "6:3",
+        "3:5"
+      ],
+      "correctIndex": 0,
+      "trick": "Cross diff: (20-15) : (15-12)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q077",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 60/kg be mixed with rice at Rs. 90/kg so that the mixture costs Rs. 72/kg?",
+      "questionHi": "₹60/किग्रा वाले चावल को ₹90/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹72/किग्रा हो जाए?",
+      "optionsEn": [
+        "3:2",
+        "4:2",
+        "3:3",
+        "2:3"
+      ],
+      "optionsHi": [
+        "3:2",
+        "4:2",
+        "3:3",
+        "2:3"
+      ],
+      "correctIndex": 0,
+      "trick": "Cross diff: (90-72) : (72-60)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q078",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 24/kg be mixed with rice at Rs. 40/kg so that the mixture costs Rs. 30/kg?",
+      "questionHi": "₹24/किग्रा वाले चावल को ₹40/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹30/किग्रा हो जाए?",
+      "optionsEn": [
+        "6:3",
+        "5:4",
+        "3:5",
+        "5:3"
+      ],
+      "optionsHi": [
+        "6:3",
+        "5:4",
+        "3:5",
+        "5:3"
+      ],
+      "correctIndex": 3,
+      "trick": "Cross diff: (40-30) : (30-24)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q079",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 35/kg be mixed with rice at Rs. 55/kg so that the mixture costs Rs. 43/kg?",
+      "questionHi": "₹35/किग्रा वाले चावल को ₹55/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹43/किग्रा हो जाए?",
+      "optionsEn": [
+        "2:3",
+        "3:2",
+        "3:3",
+        "4:2"
+      ],
+      "optionsHi": [
+        "2:3",
+        "3:2",
+        "3:3",
+        "4:2"
+      ],
+      "correctIndex": 1,
+      "trick": "Cross diff: (55-43) : (43-35)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q080",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "In what ratio must rice at Rs. 18/kg be mixed with rice at Rs. 30/kg so that the mixture costs Rs. 22/kg?",
+      "questionHi": "₹18/किग्रा वाले चावल को ₹30/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹22/किग्रा हो जाए?",
+      "optionsEn": [
+        "2:2",
+        "3:1",
+        "2:1",
+        "1:2"
+      ],
+      "optionsHi": [
+        "2:2",
+        "3:1",
+        "2:1",
+        "1:2"
+      ],
+      "correctIndex": 2,
+      "trick": "Cross diff: (30-22) : (22-18)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q081",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 40 L mixture contains milk and water in ratio 3:1. How much water must be added to make the ratio 1:1?",
+      "questionHi": "40 लीटर मिश्रण में दूध और पानी का अनुपात 3:1 है। अनुपात 1:1 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "30 L",
+        "20 L",
+        "17 L",
+        "25 L"
+      ],
+      "optionsHi": [
+        "30 L",
+        "20 L",
+        "17 L",
+        "25 L"
+      ],
+      "correctIndex": 1,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q082",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 60 L mixture contains milk and water in ratio 2:1. How much water must be added to make the ratio 1:1?",
+      "questionHi": "60 लीटर मिश्रण में दूध और पानी का अनुपात 2:1 है। अनुपात 1:1 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "17 L",
+        "20 L",
+        "30 L",
+        "25 L"
+      ],
+      "optionsHi": [
+        "17 L",
+        "20 L",
+        "30 L",
+        "25 L"
+      ],
+      "correctIndex": 1,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q083",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 50 L mixture contains milk and water in ratio 4:1. How much water must be added to make the ratio 2:1?",
+      "questionHi": "50 लीटर मिश्रण में दूध और पानी का अनुपात 4:1 है। अनुपात 2:1 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "10 L",
+        "7 L",
+        "20 L",
+        "15 L"
+      ],
+      "optionsHi": [
+        "10 L",
+        "7 L",
+        "20 L",
+        "15 L"
+      ],
+      "correctIndex": 0,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q084",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 45 L mixture contains milk and water in ratio 7:2. How much water must be added to make the ratio 7:5?",
+      "questionHi": "45 लीटर मिश्रण में दूध और पानी का अनुपात 7:2 है। अनुपात 7:5 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "12 L",
+        "15 L",
+        "25 L",
+        "20 L"
+      ],
+      "optionsHi": [
+        "12 L",
+        "15 L",
+        "25 L",
+        "20 L"
+      ],
+      "correctIndex": 1,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q085",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 30 L mixture contains milk and water in ratio 5:1. How much water must be added to make the ratio 5:3?",
+      "questionHi": "30 लीटर मिश्रण में दूध और पानी का अनुपात 5:1 है। अनुपात 5:3 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "10 L",
+        "7 L",
+        "20 L",
+        "15 L"
+      ],
+      "optionsHi": [
+        "10 L",
+        "7 L",
+        "20 L",
+        "15 L"
+      ],
+      "correctIndex": 0,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q086",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 80 L mixture contains milk and water in ratio 3:1. How much water must be added to make the ratio 3:2?",
+      "questionHi": "80 लीटर मिश्रण में दूध और पानी का अनुपात 3:1 है। अनुपात 3:2 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "30 L",
+        "17 L",
+        "25 L",
+        "20 L"
+      ],
+      "optionsHi": [
+        "30 L",
+        "17 L",
+        "25 L",
+        "20 L"
+      ],
+      "correctIndex": 3,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q087",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 35 L mixture contains milk and water in ratio 5:2. How much water must be added to make the ratio 1:1?",
+      "questionHi": "35 लीटर मिश्रण में दूध और पानी का अनुपात 5:2 है। अनुपात 1:1 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "25 L",
+        "20 L",
+        "15 L",
+        "12 L"
+      ],
+      "optionsHi": [
+        "25 L",
+        "20 L",
+        "15 L",
+        "12 L"
+      ],
+      "correctIndex": 2,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q088",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 70 L mixture contains milk and water in ratio 5:2. How much water must be added to make the ratio 5:4?",
+      "questionHi": "70 लीटर मिश्रण में दूध और पानी का अनुपात 5:2 है। अनुपात 5:4 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "25 L",
+        "20 L",
+        "30 L",
+        "17 L"
+      ],
+      "optionsHi": [
+        "25 L",
+        "20 L",
+        "30 L",
+        "17 L"
+      ],
+      "correctIndex": 1,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q089",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 48 L mixture contains milk and water in ratio 5:3. How much water must be added to make the ratio 5:5?",
+      "questionHi": "48 लीटर मिश्रण में दूध और पानी का अनुपात 5:3 है। अनुपात 5:5 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "12 L",
+        "17 L",
+        "22 L",
+        "9 L"
+      ],
+      "optionsHi": [
+        "12 L",
+        "17 L",
+        "22 L",
+        "9 L"
+      ],
+      "correctIndex": 0,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q090",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A 54 L mixture contains milk and water in ratio 7:2. How much water must be added to make the ratio 7:3?",
+      "questionHi": "54 लीटर मिश्रण में दूध और पानी का अनुपात 7:2 है। अनुपात 7:3 बनाने के लिए कितना पानी मिलाना होगा?",
+      "optionsEn": [
+        "11 L",
+        "6 L",
+        "16 L",
+        "3 L"
+      ],
+      "optionsHi": [
+        "11 L",
+        "6 L",
+        "16 L",
+        "3 L"
+      ],
+      "correctIndex": 1,
+      "trick": "Milk constant rakho, bas water unit difference nikalo"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q091",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "If 20 kg of tea at Rs. 40/kg is mixed with 30 kg of tea at Rs. 60/kg, what is the average price per kg?",
+      "questionHi": "यदि ₹40/किग्रा वाली 20 किग्रा चाय को ₹60/किग्रा वाली 30 किग्रा चाय में मिलाया जाए, तो प्रति किग्रा औसत मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 48/kg",
+        "Rs. 50/kg",
+        "Rs. 56/kg",
+        "Rs. 52/kg"
+      ],
+      "optionsHi": [
+        "Rs. 48/kg",
+        "Rs. 50/kg",
+        "Rs. 56/kg",
+        "Rs. 52/kg"
+      ],
+      "correctIndex": 3,
+      "trick": "Weighted avg = (20×40+30×60)/(50)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q092",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "If 10 kg of tea at Rs. 50/kg is mixed with 20 kg of tea at Rs. 80/kg, what is the average price per kg?",
+      "questionHi": "यदि ₹50/किग्रा वाली 10 किग्रा चाय को ₹80/किग्रा वाली 20 किग्रा चाय में मिलाया जाए, तो प्रति किग्रा औसत मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 66/kg",
+        "Rs. 65/kg",
+        "Rs. 74/kg",
+        "Rs. 70/kg"
+      ],
+      "optionsHi": [
+        "Rs. 66/kg",
+        "Rs. 65/kg",
+        "Rs. 74/kg",
+        "Rs. 70/kg"
+      ],
+      "correctIndex": 3,
+      "trick": "Weighted avg = (10×50+20×80)/(30)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q093",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "If 15 kg of tea at Rs. 30/kg is mixed with 25 kg of tea at Rs. 50/kg, what is the average price per kg?",
+      "questionHi": "यदि ₹30/किग्रा वाली 15 किग्रा चाय को ₹50/किग्रा वाली 25 किग्रा चाय में मिलाया जाए, तो प्रति किग्रा औसत मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 46.5/kg",
+        "Rs. 38.5/kg",
+        "Rs. 42.5/kg",
+        "Rs. 40/kg"
+      ],
+      "optionsHi": [
+        "Rs. 46.5/kg",
+        "Rs. 38.5/kg",
+        "Rs. 42.5/kg",
+        "Rs. 40/kg"
+      ],
+      "correctIndex": 2,
+      "trick": "Weighted avg = (15×30+25×50)/(40)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q094",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "If 12 kg of tea at Rs. 20/kg is mixed with 18 kg of tea at Rs. 40/kg, what is the average price per kg?",
+      "questionHi": "यदि ₹20/किग्रा वाली 12 किग्रा चाय को ₹40/किग्रा वाली 18 किग्रा चाय में मिलाया जाए, तो प्रति किग्रा औसत मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 36/kg",
+        "Rs. 32/kg",
+        "Rs. 30/kg",
+        "Rs. 28/kg"
+      ],
+      "optionsHi": [
+        "Rs. 36/kg",
+        "Rs. 32/kg",
+        "Rs. 30/kg",
+        "Rs. 28/kg"
+      ],
+      "correctIndex": 1,
+      "trick": "Weighted avg = (12×20+18×40)/(30)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q095",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "If 8 kg of tea at Rs. 60/kg is mixed with 12 kg of tea at Rs. 90/kg, what is the average price per kg?",
+      "questionHi": "यदि ₹60/किग्रा वाली 8 किग्रा चाय को ₹90/किग्रा वाली 12 किग्रा चाय में मिलाया जाए, तो प्रति किग्रा औसत मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 74/kg",
+        "Rs. 82/kg",
+        "Rs. 78/kg",
+        "Rs. 75/kg"
+      ],
+      "optionsHi": [
+        "Rs. 74/kg",
+        "Rs. 82/kg",
+        "Rs. 78/kg",
+        "Rs. 75/kg"
+      ],
+      "correctIndex": 2,
+      "trick": "Weighted avg = (8×60+12×90)/(20)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q096",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "If 20 kg of tea at Rs. 25/kg is mixed with 30 kg of tea at Rs. 50/kg, what is the average price per kg?",
+      "questionHi": "यदि ₹25/किग्रा वाली 20 किग्रा चाय को ₹50/किग्रा वाली 30 किग्रा चाय में मिलाया जाए, तो प्रति किग्रा औसत मूल्य क्या होगा?",
+      "optionsEn": [
+        "Rs. 37.5/kg",
+        "Rs. 40/kg",
+        "Rs. 36/kg",
+        "Rs. 44/kg"
+      ],
+      "optionsHi": [
+        "Rs. 37.5/kg",
+        "Rs. 40/kg",
+        "Rs. 36/kg",
+        "Rs. 44/kg"
+      ],
+      "correctIndex": 1,
+      "trick": "Weighted avg = (20×25+30×50)/(50)"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q097",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A vessel contains 40 L of pure milk. 4 L of milk is taken out and replaced with water. This process is repeated 2 times. How much milk is left?",
+      "questionHi": "एक बर्तन में 40 लीटर शुद्ध दूध है। 4 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है। यह प्रक्रिया कुल 2 बार दोहराई गई। अब कितना दूध बचा है?",
+      "optionsEn": [
+        "32.4 L",
+        "30.4 L",
+        "34.4 L",
+        "32 L"
+      ],
+      "optionsHi": [
+        "32.4 L",
+        "30.4 L",
+        "34.4 L",
+        "32 L"
+      ],
+      "correctIndex": 0,
+      "trick": "Left = V(1 - x/V)^n = 40×(36/40)^2"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q098",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A vessel contains 50 L of pure milk. 5 L of milk is taken out and replaced with water. This process is repeated 2 times. How much milk is left?",
+      "questionHi": "एक बर्तन में 50 लीटर शुद्ध दूध है। 5 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है। यह प्रक्रिया कुल 2 बार दोहराई गई। अब कितना दूध बचा है?",
+      "optionsEn": [
+        "42.5 L",
+        "40.5 L",
+        "38.5 L",
+        "40 L"
+      ],
+      "optionsHi": [
+        "42.5 L",
+        "40.5 L",
+        "38.5 L",
+        "40 L"
+      ],
+      "correctIndex": 1,
+      "trick": "Left = V(1 - x/V)^n = 50×(45/50)^2"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q099",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A vessel contains 100 L of pure milk. 10 L of milk is taken out and replaced with water. This process is repeated 2 times. How much milk is left?",
+      "questionHi": "एक बर्तन में 100 लीटर शुद्ध दूध है। 10 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है। यह प्रक्रिया कुल 2 बार दोहराई गई। अब कितना दूध बचा है?",
+      "optionsEn": [
+        "80 L",
+        "79 L",
+        "81 L",
+        "83 L"
+      ],
+      "optionsHi": [
+        "80 L",
+        "79 L",
+        "81 L",
+        "83 L"
+      ],
+      "correctIndex": 2,
+      "trick": "Left = V(1 - x/V)^n = 100×(90/100)^2"
+    },
+    {
+      "id": "quant_ratio_avg_mix_100_q100",
+      "ruleId": 0,
+      "topic": "Mixture and Alligation",
+      "questionEn": "A vessel contains 80 L of pure milk. 8 L of milk is taken out and replaced with water. This process is repeated 2 times. How much milk is left?",
+      "questionHi": "एक बर्तन में 80 लीटर शुद्ध दूध है। 8 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है। यह प्रक्रिया कुल 2 बार दोहराई गई। अब कितना दूध बचा है?",
+      "optionsEn": [
+        "62.8 L",
+        "64 L",
+        "66.8 L",
+        "64.8 L"
+      ],
+      "optionsHi": [
+        "62.8 L",
+        "64 L",
+        "66.8 L",
+        "64.8 L"
+      ],
+      "correctIndex": 3,
+      "trick": "Left = V(1 - x/V)^n = 80×(72/80)^2"
+    }
+  ]
+}
