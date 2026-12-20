@@ -1,0 +1,2109 @@
+{
+  "id": "quant_percent_profit_sici_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Maths Mastery Vol-1: Percentage, Profit-Loss, Discount & SI-CI (100 PYQs)",
+  "subtitle": "Zero-x Shortcuts & Verified SSC/Banking Calculations • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_qpp_001",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 20% and then again increased by 25%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 20% और फिर 25% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "50%",
+        "45%",
+        "47%",
+        "55%"
+      ],
+      "optionsHi": [
+        "50%",
+        "45%",
+        "47%",
+        "55%"
+      ],
+      "correctIndex": 0,
+      "trick": "AB Formula: a + b + ab/100 = 20 + 25 + (20×25)/100 = 50%!"
+    },
+    {
+      "id": "q_qpp_002",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 10% and then again increased by 20%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 10% और फिर 20% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "30%",
+        "37%",
+        "32%",
+        "29%"
+      ],
+      "optionsHi": [
+        "30%",
+        "37%",
+        "32%",
+        "29%"
+      ],
+      "correctIndex": 2,
+      "trick": "AB Formula: a + b + ab/100 = 10 + 20 + (10×20)/100 = 32%!"
+    },
+    {
+      "id": "q_qpp_003",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 25% and then again increased by 20%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 25% और फिर 20% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "50%",
+        "47%",
+        "45%",
+        "55%"
+      ],
+      "optionsHi": [
+        "50%",
+        "47%",
+        "45%",
+        "55%"
+      ],
+      "correctIndex": 0,
+      "trick": "AB Formula: a + b + ab/100 = 25 + 20 + (25×20)/100 = 50%!"
+    },
+    {
+      "id": "q_qpp_004",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 15% and then again increased by 20%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 15% और फिर 20% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "43%",
+        "35%",
+        "40%",
+        "38%"
+      ],
+      "optionsHi": [
+        "43%",
+        "35%",
+        "40%",
+        "38%"
+      ],
+      "correctIndex": 3,
+      "trick": "AB Formula: a + b + ab/100 = 15 + 20 + (15×20)/100 = 38%!"
+    },
+    {
+      "id": "q_qpp_005",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 30% and then again increased by 10%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 30% और फिर 10% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "48%",
+        "40%",
+        "45%",
+        "43%"
+      ],
+      "optionsHi": [
+        "48%",
+        "40%",
+        "45%",
+        "43%"
+      ],
+      "correctIndex": 3,
+      "trick": "AB Formula: a + b + ab/100 = 30 + 10 + (30×10)/100 = 43%!"
+    },
+    {
+      "id": "q_qpp_006",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 10% and then again increased by 10%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 10% और फिर 10% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "18%",
+        "21%",
+        "26%",
+        "20%"
+      ],
+      "optionsHi": [
+        "18%",
+        "21%",
+        "26%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "trick": "AB Formula: a + b + ab/100 = 10 + 10 + (10×10)/100 = 21%!"
+    },
+    {
+      "id": "q_qpp_007",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 20% and then again increased by 20%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 20% और फिर 20% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "41%",
+        "49%",
+        "44%",
+        "40%"
+      ],
+      "optionsHi": [
+        "41%",
+        "49%",
+        "44%",
+        "40%"
+      ],
+      "correctIndex": 2,
+      "trick": "AB Formula: a + b + ab/100 = 20 + 20 + (20×20)/100 = 44%!"
+    },
+    {
+      "id": "q_qpp_008",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 25% and then again increased by 25%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 25% और फिर 25% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "50%",
+        "53.2%",
+        "56.2%",
+        "61.2%"
+      ],
+      "optionsHi": [
+        "50%",
+        "53.2%",
+        "56.2%",
+        "61.2%"
+      ],
+      "correctIndex": 2,
+      "trick": "AB Formula: a + b + ab/100 = 25 + 25 + (25×25)/100 = 56.2%!"
+    },
+    {
+      "id": "q_qpp_009",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 50% and then again increased by 20%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 50% और फिर 20% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "80%",
+        "70%",
+        "85%",
+        "77%"
+      ],
+      "optionsHi": [
+        "80%",
+        "70%",
+        "85%",
+        "77%"
+      ],
+      "correctIndex": 0,
+      "trick": "AB Formula: a + b + ab/100 = 50 + 20 + (50×20)/100 = 80%!"
+    },
+    {
+      "id": "q_qpp_010",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 40% and then again increased by 10%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 40% और फिर 10% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "50%",
+        "54%",
+        "59%",
+        "51%"
+      ],
+      "optionsHi": [
+        "50%",
+        "54%",
+        "59%",
+        "51%"
+      ],
+      "correctIndex": 1,
+      "trick": "AB Formula: a + b + ab/100 = 40 + 10 + (40×10)/100 = 54%!"
+    },
+    {
+      "id": "q_qpp_011",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 12% and then again increased by 25%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 12% और फिर 25% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "37%",
+        "45%",
+        "42%",
+        "40%"
+      ],
+      "optionsHi": [
+        "37%",
+        "45%",
+        "42%",
+        "40%"
+      ],
+      "correctIndex": 3,
+      "trick": "AB Formula: a + b + ab/100 = 12 + 25 + (12×25)/100 = 40%!"
+    },
+    {
+      "id": "q_qpp_012",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 30% and then again increased by 20%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 30% और फिर 20% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "61%",
+        "56%",
+        "53%",
+        "50%"
+      ],
+      "optionsHi": [
+        "61%",
+        "56%",
+        "53%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "trick": "AB Formula: a + b + ab/100 = 30 + 20 + (30×20)/100 = 56%!"
+    },
+    {
+      "id": "q_qpp_013",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 20% and then again increased by 15%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 20% और फिर 15% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "43%",
+        "40%",
+        "35%",
+        "38%"
+      ],
+      "optionsHi": [
+        "43%",
+        "40%",
+        "35%",
+        "38%"
+      ],
+      "correctIndex": 3,
+      "trick": "AB Formula: a + b + ab/100 = 20 + 15 + (20×15)/100 = 38%!"
+    },
+    {
+      "id": "q_qpp_014",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 40% and then again increased by 25%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 40% और फिर 25% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "65%",
+        "75%",
+        "72%",
+        "80%"
+      ],
+      "optionsHi": [
+        "65%",
+        "75%",
+        "72%",
+        "80%"
+      ],
+      "correctIndex": 1,
+      "trick": "AB Formula: a + b + ab/100 = 40 + 25 + (40×25)/100 = 75%!"
+    },
+    {
+      "id": "q_qpp_015",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "If the price of an item is increased by 10% and then again increased by 30%, what is the net percentage increase?",
+      "questionHi": "यदि किसी वस्तु के मूल्य में पहले 10% और फिर 30% की वृद्धि की जाए, तो कुल प्रतिशत वृद्धि कितनी होगी?",
+      "optionsEn": [
+        "43%",
+        "45%",
+        "48%",
+        "40%"
+      ],
+      "optionsHi": [
+        "43%",
+        "45%",
+        "48%",
+        "40%"
+      ],
+      "correctIndex": 0,
+      "trick": "AB Formula: a + b + ab/100 = 10 + 30 + (10×30)/100 = 43%!"
+    },
+    {
+      "id": "q_qpp_016",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is increased by 20% and then decreased by 20%. What is the net percentage change?",
+      "questionHi": "किसी संख्या में पहले 20% की वृद्धि और फिर 20% की कमी की गई। शुद्ध प्रतिशत परिवर्तन बताएं?",
+      "optionsEn": [
+        "4% increase",
+        "4% decrease",
+        "6% decrease",
+        "No change"
+      ],
+      "optionsHi": [
+        "4% वृद्धि",
+        "4% कमी",
+        "6% कमी",
+        "कोई परिवर्तन नहीं"
+      ],
+      "correctIndex": 1,
+      "trick": "Net = +20 - 20 - (20×20)/100 = -4% (always 4% decrease)!"
+    },
+    {
+      "id": "q_qpp_017",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is increased by 10% and then decreased by 10%. What is the net percentage change?",
+      "questionHi": "किसी संख्या में पहले 10% की वृद्धि और फिर 10% की कमी की गई। शुद्ध प्रतिशत परिवर्तन बताएं?",
+      "optionsEn": [
+        "1% decrease",
+        "3% decrease",
+        "No change",
+        "1% increase"
+      ],
+      "optionsHi": [
+        "1% कमी",
+        "3% कमी",
+        "कोई परिवर्तन नहीं",
+        "1% वृद्धि"
+      ],
+      "correctIndex": 0,
+      "trick": "Net = +10 - 10 - (10×10)/100 = -1% (always 1% decrease)!"
+    },
+    {
+      "id": "q_qpp_018",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is increased by 30% and then decreased by 30%. What is the net percentage change?",
+      "questionHi": "किसी संख्या में पहले 30% की वृद्धि और फिर 30% की कमी की गई। शुद्ध प्रतिशत परिवर्तन बताएं?",
+      "optionsEn": [
+        "No change",
+        "9% increase",
+        "9% decrease",
+        "11% decrease"
+      ],
+      "optionsHi": [
+        "कोई परिवर्तन नहीं",
+        "9% वृद्धि",
+        "9% कमी",
+        "11% कमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Net = +30 - 30 - (30×30)/100 = -9% (always 9% decrease)!"
+    },
+    {
+      "id": "q_qpp_019",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A salary is increased by 25% and then decreased by 20%. What is the net percentage change?",
+      "questionHi": "एक वेतन में पहले 25% की वृद्धि और फिर 20% की कमी की जाती है। शुद्ध प्रतिशत परिवर्तन क्या है?",
+      "optionsEn": [
+        "5% increase",
+        "2% decrease",
+        "No change (0%)",
+        "4% decrease"
+      ],
+      "optionsHi": [
+        "5% वृद्धि",
+        "2% कमी",
+        "कोई परिवर्तन नहीं (0%)",
+        "4% कमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Net = +25 - 20 - (25×20)/100 = 0% (No change)!"
+    },
+    {
+      "id": "q_qpp_020",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A price rises by 20% and then falls by 10%. Find the net percentage change.",
+      "questionHi": "किसी कीमत में 20% की वृद्धि होती है और फिर 10% की कमी। शुद्ध प्रतिशत परिवर्तन ज्ञात करें।",
+      "optionsEn": [
+        "10% increase",
+        "No change",
+        "8% decrease",
+        "8% increase"
+      ],
+      "optionsHi": [
+        "10% वृद्धि",
+        "कोई परिवर्तन नहीं",
+        "8% कमी",
+        "8% वृद्धि"
+      ],
+      "correctIndex": 3,
+      "trick": "Net = +20 - 10 - (20×10)/100 = +8% increase!"
+    },
+    {
+      "id": "q_qpp_021",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A price rises by 40% and then falls by 25%. Find the net percentage change.",
+      "questionHi": "किसी कीमत में 40% की वृद्धि होती है और फिर 25% की कमी। शुद्ध प्रतिशत परिवर्तन ज्ञात करें।",
+      "optionsEn": [
+        "No change",
+        "5% increase",
+        "15% increase",
+        "5% decrease"
+      ],
+      "optionsHi": [
+        "कोई परिवर्तन नहीं",
+        "5% वृद्धि",
+        "15% वृद्धि",
+        "5% कमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Net = +40 - 25 - (40×25)/100 = +5% increase!"
+    },
+    {
+      "id": "q_qpp_022",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A price rises by 50% and then falls by 20%. Find the net percentage change.",
+      "questionHi": "किसी कीमत में 50% की वृद्धि होती है और फिर 20% की कमी। शुद्ध प्रतिशत परिवर्तन ज्ञात करें।",
+      "optionsEn": [
+        "30% increase",
+        "20% decrease",
+        "No change",
+        "20% increase"
+      ],
+      "optionsHi": [
+        "30% वृद्धि",
+        "20% कमी",
+        "कोई परिवर्तन नहीं",
+        "20% वृद्धि"
+      ],
+      "correctIndex": 3,
+      "trick": "Net = +50 - 20 - (50×20)/100 = +20% increase!"
+    },
+    {
+      "id": "q_qpp_023",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is increased by 15% and then decreased by 15%. What is the net percentage change?",
+      "questionHi": "किसी संख्या में पहले 15% की वृद्धि और फिर 15% की कमी की गई। शुद्ध प्रतिशत परिवर्तन बताएं?",
+      "optionsEn": [
+        "No change",
+        "2.25% decrease",
+        "4% decrease",
+        "2.25% increase"
+      ],
+      "optionsHi": [
+        "कोई परिवर्तन नहीं",
+        "2.25% कमी",
+        "4% कमी",
+        "2.25% वृद्धि"
+      ],
+      "correctIndex": 1,
+      "trick": "Net = +15 - 15 - (15×15)/100 = -2.25% (always 2.25% decrease)!"
+    },
+    {
+      "id": "q_qpp_024",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is increased by 25% and then decreased by 25%. What is the net percentage change?",
+      "questionHi": "किसी संख्या में पहले 25% की वृद्धि और फिर 25% की कमी की गई। शुद्ध प्रतिशत परिवर्तन बताएं?",
+      "optionsEn": [
+        "6.25% decrease",
+        "6.25% increase",
+        "No change",
+        "8% decrease"
+      ],
+      "optionsHi": [
+        "6.25% कमी",
+        "6.25% वृद्धि",
+        "कोई परिवर्तन नहीं",
+        "8% कमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Net = +25 - 25 - (25×25)/100 = -6.25% (always 6.25% decrease)!"
+    },
+    {
+      "id": "q_qpp_025",
+      "ruleId": 0,
+      "topic": "Percentage",
+      "questionEn": "A number is increased by 40% and then decreased by 40%. What is the net percentage change?",
+      "questionHi": "किसी संख्या में पहले 40% की वृद्धि और फिर 40% की कमी की गई। शुद्ध प्रतिशत परिवर्तन बताएं?",
+      "optionsEn": [
+        "16% increase",
+        "No change",
+        "16% decrease",
+        "18% decrease"
+      ],
+      "optionsHi": [
+        "16% वृद्धि",
+        "कोई परिवर्तन नहीं",
+        "16% कमी",
+        "18% कमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Net = +40 - 40 - (40×40)/100 = -16% (always 16% decrease)!"
+    },
+    {
+      "id": "q_qpp_026",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹400 and sold for ₹500. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹400 में खरीदी गई और ₹500 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "20%",
+        "30%",
+        "35%",
+        "25%"
+      ],
+      "optionsHi": [
+        "20%",
+        "30%",
+        "35%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "Profit% = (100 / 400) × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_027",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹500 and sold for ₹650. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹500 में खरीदी गई और ₹650 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "30%",
+        "35%",
+        "40%",
+        "25%"
+      ],
+      "optionsHi": [
+        "30%",
+        "35%",
+        "40%",
+        "25%"
+      ],
+      "correctIndex": 0,
+      "trick": "Profit% = (150 / 500) × 100 = 30%!"
+    },
+    {
+      "id": "q_qpp_028",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹800 and sold for ₹1000. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹800 में खरीदी गई और ₹1000 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "35%",
+        "20%",
+        "30%",
+        "25%"
+      ],
+      "optionsHi": [
+        "35%",
+        "20%",
+        "30%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "Profit% = (200 / 800) × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_029",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹600 and sold for ₹750. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹600 में खरीदी गई और ₹750 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "35%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "optionsHi": [
+        "35%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 2,
+      "trick": "Profit% = (150 / 600) × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_030",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹1200 and sold for ₹1500. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹1200 में खरीदी गई और ₹1500 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "30%",
+        "20%",
+        "25%",
+        "35%"
+      ],
+      "optionsHi": [
+        "30%",
+        "20%",
+        "25%",
+        "35%"
+      ],
+      "correctIndex": 2,
+      "trick": "Profit% = (300 / 1200) × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_031",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹250 and sold for ₹300. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹250 में खरीदी गई और ₹300 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "30%",
+        "20%",
+        "25%",
+        "15%"
+      ],
+      "optionsHi": [
+        "30%",
+        "20%",
+        "25%",
+        "15%"
+      ],
+      "correctIndex": 1,
+      "trick": "Profit% = (50 / 250) × 100 = 20%!"
+    },
+    {
+      "id": "q_qpp_032",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹450 and sold for ₹540. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹450 में खरीदी गई और ₹540 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "20%",
+        "30%",
+        "25%",
+        "15%"
+      ],
+      "optionsHi": [
+        "20%",
+        "30%",
+        "25%",
+        "15%"
+      ],
+      "correctIndex": 0,
+      "trick": "Profit% = (90 / 450) × 100 = 20%!"
+    },
+    {
+      "id": "q_qpp_033",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹750 and sold for ₹900. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹750 में खरीदी गई और ₹900 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "25%",
+        "20%",
+        "30%",
+        "15%"
+      ],
+      "optionsHi": [
+        "25%",
+        "20%",
+        "30%",
+        "15%"
+      ],
+      "correctIndex": 1,
+      "trick": "Profit% = (150 / 750) × 100 = 20%!"
+    },
+    {
+      "id": "q_qpp_034",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹1600 and sold for ₹2000. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹1600 में खरीदी गई और ₹2000 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "25%",
+        "30%",
+        "35%",
+        "20%"
+      ],
+      "optionsHi": [
+        "25%",
+        "30%",
+        "35%",
+        "20%"
+      ],
+      "correctIndex": 0,
+      "trick": "Profit% = (400 / 1600) × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_035",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹2000 and sold for ₹2300. Find the profit percentage.",
+      "questionHi": "एक वस्तु ₹2000 में खरीदी गई और ₹2300 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "25%",
+        "15%",
+        "20%",
+        "10%"
+      ],
+      "optionsHi": [
+        "25%",
+        "15%",
+        "20%",
+        "10%"
+      ],
+      "correctIndex": 1,
+      "trick": "Profit% = (300 / 2000) × 100 = 15%!"
+    },
+    {
+      "id": "q_qpp_036",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹500 and sold for ₹425. Find the loss percentage.",
+      "questionHi": "एक वस्तु ₹500 में खरीदी गई और ₹425 में बेची गई। हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "20%",
+        "25%",
+        "15%",
+        "10%"
+      ],
+      "optionsHi": [
+        "20%",
+        "25%",
+        "15%",
+        "10%"
+      ],
+      "correctIndex": 2,
+      "trick": "Loss% = (75 / 500) × 100 = 15%!"
+    },
+    {
+      "id": "q_qpp_037",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹800 and sold for ₹680. Find the loss percentage.",
+      "questionHi": "एक वस्तु ₹800 में खरीदी गई और ₹680 में बेची गई। हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "10%",
+        "20%",
+        "15%",
+        "25%"
+      ],
+      "optionsHi": [
+        "10%",
+        "20%",
+        "15%",
+        "25%"
+      ],
+      "correctIndex": 2,
+      "trick": "Loss% = (120 / 800) × 100 = 15%!"
+    },
+    {
+      "id": "q_qpp_038",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹1000 and sold for ₹880. Find the loss percentage.",
+      "questionHi": "एक वस्तु ₹1000 में खरीदी गई और ₹880 में बेची गई। हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "22%",
+        "7%",
+        "12%",
+        "17%"
+      ],
+      "optionsHi": [
+        "22%",
+        "7%",
+        "12%",
+        "17%"
+      ],
+      "correctIndex": 2,
+      "trick": "Loss% = (120 / 1000) × 100 = 12%!"
+    },
+    {
+      "id": "q_qpp_039",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹600 and sold for ₹510. Find the loss percentage.",
+      "questionHi": "एक वस्तु ₹600 में खरीदी गई और ₹510 में बेची गई। हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "15%",
+        "10%",
+        "20%",
+        "25%"
+      ],
+      "optionsHi": [
+        "15%",
+        "10%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 0,
+      "trick": "Loss% = (90 / 600) × 100 = 15%!"
+    },
+    {
+      "id": "q_qpp_040",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "An article is bought for ₹1200 and sold for ₹1020. Find the loss percentage.",
+      "questionHi": "एक वस्तु ₹1200 में खरीदी गई और ₹1020 में बेची गई। हानि प्रतिशत ज्ञात करें।",
+      "optionsEn": [
+        "20%",
+        "10%",
+        "25%",
+        "15%"
+      ],
+      "optionsHi": [
+        "20%",
+        "10%",
+        "25%",
+        "15%"
+      ],
+      "correctIndex": 3,
+      "trick": "Loss% = (180 / 1200) × 100 = 15%!"
+    },
+    {
+      "id": "q_qpp_041",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 12 articles equals the Selling Price of 10 articles, what is the profit percentage?",
+      "questionHi": "यदि 12 वस्तुओं का क्रय मूल्य 10 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "20%",
+        "15%",
+        "25%",
+        "16%"
+      ],
+      "optionsHi": [
+        "20%",
+        "15%",
+        "25%",
+        "16%"
+      ],
+      "correctIndex": 0,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (12-10)/10 × 100 = 20%!"
+    },
+    {
+      "id": "q_qpp_042",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 15 articles equals the Selling Price of 12 articles, what is the profit percentage?",
+      "questionHi": "यदि 15 वस्तुओं का क्रय मूल्य 12 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "30%",
+        "20%",
+        "37%",
+        "25%"
+      ],
+      "optionsHi": [
+        "30%",
+        "20%",
+        "37%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (15-12)/12 × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_043",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 20 articles equals the Selling Price of 16 articles, what is the profit percentage?",
+      "questionHi": "यदि 20 वस्तुओं का क्रय मूल्य 16 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "37%",
+        "20%",
+        "30%",
+        "25%"
+      ],
+      "optionsHi": [
+        "37%",
+        "20%",
+        "30%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (20-16)/16 × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_044",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 25 articles equals the Selling Price of 20 articles, what is the profit percentage?",
+      "questionHi": "यदि 25 वस्तुओं का क्रय मूल्य 20 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "20%",
+        "30%",
+        "37%",
+        "25%"
+      ],
+      "optionsHi": [
+        "20%",
+        "30%",
+        "37%",
+        "25%"
+      ],
+      "correctIndex": 3,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (25-20)/20 × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_045",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 16 articles equals the Selling Price of 12 articles, what is the profit percentage?",
+      "questionHi": "यदि 16 वस्तुओं का क्रय मूल्य 12 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "38.33%",
+        "25%",
+        "28%",
+        "33.33%"
+      ],
+      "optionsHi": [
+        "38.33%",
+        "25%",
+        "28%",
+        "33.33%"
+      ],
+      "correctIndex": 3,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (16-12)/12 × 100 = 33.33%!"
+    },
+    {
+      "id": "q_qpp_046",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 10 articles equals the Selling Price of 8 articles, what is the profit percentage?",
+      "questionHi": "यदि 10 वस्तुओं का क्रय मूल्य 8 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "30%",
+        "20%",
+        "25%",
+        "37%"
+      ],
+      "optionsHi": [
+        "30%",
+        "20%",
+        "25%",
+        "37%"
+      ],
+      "correctIndex": 2,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (10-8)/8 × 100 = 25%!"
+    },
+    {
+      "id": "q_qpp_047",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 18 articles equals the Selling Price of 15 articles, what is the profit percentage?",
+      "questionHi": "यदि 18 वस्तुओं का क्रय मूल्य 15 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "20%",
+        "16%",
+        "15%",
+        "25%"
+      ],
+      "optionsHi": [
+        "20%",
+        "16%",
+        "15%",
+        "25%"
+      ],
+      "correctIndex": 0,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (18-15)/15 × 100 = 20%!"
+    },
+    {
+      "id": "q_qpp_048",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 30 articles equals the Selling Price of 25 articles, what is the profit percentage?",
+      "questionHi": "यदि 30 वस्तुओं का क्रय मूल्य 25 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "16%",
+        "25%",
+        "15%",
+        "20%"
+      ],
+      "optionsHi": [
+        "16%",
+        "25%",
+        "15%",
+        "20%"
+      ],
+      "correctIndex": 3,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (30-25)/25 × 100 = 20%!"
+    },
+    {
+      "id": "q_qpp_049",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 8 articles equals the Selling Price of 5 articles, what is the profit percentage?",
+      "questionHi": "यदि 8 वस्तुओं का क्रय मूल्य 5 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "55%",
+        "37%",
+        "60%",
+        "65%"
+      ],
+      "optionsHi": [
+        "55%",
+        "37%",
+        "60%",
+        "65%"
+      ],
+      "correctIndex": 2,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (8-5)/5 × 100 = 60%!"
+    },
+    {
+      "id": "q_qpp_050",
+      "ruleId": 0,
+      "topic": "Profit & Loss",
+      "questionEn": "If the Cost Price of 24 articles equals the Selling Price of 20 articles, what is the profit percentage?",
+      "questionHi": "यदि 24 वस्तुओं का क्रय मूल्य 20 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत क्या है?",
+      "optionsEn": [
+        "16%",
+        "15%",
+        "25%",
+        "20%"
+      ],
+      "optionsHi": [
+        "16%",
+        "15%",
+        "25%",
+        "20%"
+      ],
+      "correctIndex": 3,
+      "trick": "Zero-x Trick: Profit% = ((CP qty - SP qty) / SP qty) × 100 = (24-20)/20 × 100 = 20%!"
+    },
+    {
+      "id": "q_qpp_051",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 10% and 20% are equivalent to a single discount of:",
+      "questionHi": "10% और 20% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "28%",
+        "24%",
+        "30%",
+        "31%"
+      ],
+      "optionsHi": [
+        "28%",
+        "24%",
+        "30%",
+        "31%"
+      ],
+      "correctIndex": 0,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 10 + 20 - 2 = 28%!"
+    },
+    {
+      "id": "q_qpp_052",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 20% and 25% are equivalent to a single discount of:",
+      "questionHi": "20% और 25% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "43%",
+        "36%",
+        "45%",
+        "40%"
+      ],
+      "optionsHi": [
+        "43%",
+        "36%",
+        "45%",
+        "40%"
+      ],
+      "correctIndex": 3,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 20 + 25 - 5 = 40%!"
+    },
+    {
+      "id": "q_qpp_053",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 10% and 30% are equivalent to a single discount of:",
+      "questionHi": "10% और 30% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "37%",
+        "40%",
+        "33%",
+        "41%"
+      ],
+      "optionsHi": [
+        "37%",
+        "40%",
+        "33%",
+        "41%"
+      ],
+      "correctIndex": 0,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 10 + 30 - 3 = 37%!"
+    },
+    {
+      "id": "q_qpp_054",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 20% and 30% are equivalent to a single discount of:",
+      "questionHi": "20% और 30% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "47%",
+        "44%",
+        "40%",
+        "50%"
+      ],
+      "optionsHi": [
+        "47%",
+        "44%",
+        "40%",
+        "50%"
+      ],
+      "correctIndex": 1,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 20 + 30 - 6 = 44%!"
+    },
+    {
+      "id": "q_qpp_055",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 15% and 20% are equivalent to a single discount of:",
+      "questionHi": "15% और 20% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "32%",
+        "36%",
+        "35%",
+        "28%"
+      ],
+      "optionsHi": [
+        "32%",
+        "36%",
+        "35%",
+        "28%"
+      ],
+      "correctIndex": 0,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 15 + 20 - 3 = 32%!"
+    },
+    {
+      "id": "q_qpp_056",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 25% and 20% are equivalent to a single discount of:",
+      "questionHi": "25% और 20% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "45%",
+        "40%",
+        "36%",
+        "43%"
+      ],
+      "optionsHi": [
+        "45%",
+        "40%",
+        "36%",
+        "43%"
+      ],
+      "correctIndex": 1,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 25 + 20 - 5 = 40%!"
+    },
+    {
+      "id": "q_qpp_057",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 10% and 10% are equivalent to a single discount of:",
+      "questionHi": "10% और 10% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "20%",
+        "22%",
+        "19%",
+        "15%"
+      ],
+      "optionsHi": [
+        "20%",
+        "22%",
+        "19%",
+        "15%"
+      ],
+      "correctIndex": 2,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 10 + 10 - 1 = 19%!"
+    },
+    {
+      "id": "q_qpp_058",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 20% and 10% are equivalent to a single discount of:",
+      "questionHi": "20% और 10% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "24%",
+        "31%",
+        "28%",
+        "30%"
+      ],
+      "optionsHi": [
+        "24%",
+        "31%",
+        "28%",
+        "30%"
+      ],
+      "correctIndex": 2,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 20 + 10 - 2 = 28%!"
+    },
+    {
+      "id": "q_qpp_059",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 30% and 10% are equivalent to a single discount of:",
+      "questionHi": "30% और 10% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "37%",
+        "40%",
+        "41%",
+        "33%"
+      ],
+      "optionsHi": [
+        "37%",
+        "40%",
+        "41%",
+        "33%"
+      ],
+      "correctIndex": 0,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 30 + 10 - 3 = 37%!"
+    },
+    {
+      "id": "q_qpp_060",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "Two successive discounts of 50% and 20% are equivalent to a single discount of:",
+      "questionHi": "50% और 20% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?",
+      "optionsEn": [
+        "56%",
+        "70%",
+        "60%",
+        "63%"
+      ],
+      "optionsHi": [
+        "56%",
+        "70%",
+        "60%",
+        "63%"
+      ],
+      "correctIndex": 2,
+      "trick": "Single Discount = d1 + d2 - (d1×d2)/100 = 50 + 20 - 10 = 60%!"
+    },
+    {
+      "id": "q_qpp_061",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹1000 is sold at a 15% discount. What is its Selling Price?",
+      "questionHi": "₹1000 अंकित मूल्य वाली एक वस्तु 15% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹810",
+        "₹850",
+        "₹950",
+        "₹900"
+      ],
+      "optionsHi": [
+        "₹810",
+        "₹850",
+        "₹950",
+        "₹900"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = MP × (100 - 15)/100 = 1000 × 85/100 = ₹850!"
+    },
+    {
+      "id": "q_qpp_062",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹1200 is sold at a 25% discount. What is its Selling Price?",
+      "questionHi": "₹1200 अंकित मूल्य वाली एक वस्तु 25% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹1000",
+        "₹900",
+        "₹950",
+        "₹860"
+      ],
+      "optionsHi": [
+        "₹1000",
+        "₹900",
+        "₹950",
+        "₹860"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = MP × (100 - 25)/100 = 1200 × 75/100 = ₹900!"
+    },
+    {
+      "id": "q_qpp_063",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹1500 is sold at a 20% discount. What is its Selling Price?",
+      "questionHi": "₹1500 अंकित मूल्य वाली एक वस्तु 20% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹1160",
+        "₹1300",
+        "₹1250",
+        "₹1200"
+      ],
+      "optionsHi": [
+        "₹1160",
+        "₹1300",
+        "₹1250",
+        "₹1200"
+      ],
+      "correctIndex": 3,
+      "trick": "SP = MP × (100 - 20)/100 = 1500 × 80/100 = ₹1200!"
+    },
+    {
+      "id": "q_qpp_064",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹2000 is sold at a 12% discount. What is its Selling Price?",
+      "questionHi": "₹2000 अंकित मूल्य वाली एक वस्तु 12% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹1860",
+        "₹1760",
+        "₹1810",
+        "₹1720"
+      ],
+      "optionsHi": [
+        "₹1860",
+        "₹1760",
+        "₹1810",
+        "₹1720"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = MP × (100 - 12)/100 = 2000 × 88/100 = ₹1760!"
+    },
+    {
+      "id": "q_qpp_065",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹800 is sold at a 10% discount. What is its Selling Price?",
+      "questionHi": "₹800 अंकित मूल्य वाली एक वस्तु 10% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹680",
+        "₹720",
+        "₹820",
+        "₹770"
+      ],
+      "optionsHi": [
+        "₹680",
+        "₹720",
+        "₹820",
+        "₹770"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = MP × (100 - 10)/100 = 800 × 90/100 = ₹720!"
+    },
+    {
+      "id": "q_qpp_066",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹2500 is sold at a 16% discount. What is its Selling Price?",
+      "questionHi": "₹2500 अंकित मूल्य वाली एक वस्तु 16% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹2100",
+        "₹2200",
+        "₹2060",
+        "₹2150"
+      ],
+      "optionsHi": [
+        "₹2100",
+        "₹2200",
+        "₹2060",
+        "₹2150"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = MP × (100 - 16)/100 = 2500 × 84/100 = ₹2100!"
+    },
+    {
+      "id": "q_qpp_067",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹3000 is sold at a 30% discount. What is its Selling Price?",
+      "questionHi": "₹3000 अंकित मूल्य वाली एक वस्तु 30% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹2150",
+        "₹2100",
+        "₹2060",
+        "₹2200"
+      ],
+      "optionsHi": [
+        "₹2150",
+        "₹2100",
+        "₹2060",
+        "₹2200"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = MP × (100 - 30)/100 = 3000 × 70/100 = ₹2100!"
+    },
+    {
+      "id": "q_qpp_068",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹1600 is sold at a 25% discount. What is its Selling Price?",
+      "questionHi": "₹1600 अंकित मूल्य वाली एक वस्तु 25% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹1300",
+        "₹1200",
+        "₹1250",
+        "₹1160"
+      ],
+      "optionsHi": [
+        "₹1300",
+        "₹1200",
+        "₹1250",
+        "₹1160"
+      ],
+      "correctIndex": 1,
+      "trick": "SP = MP × (100 - 25)/100 = 1600 × 75/100 = ₹1200!"
+    },
+    {
+      "id": "q_qpp_069",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹4000 is sold at a 15% discount. What is its Selling Price?",
+      "questionHi": "₹4000 अंकित मूल्य वाली एक वस्तु 15% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹3400",
+        "₹3500",
+        "₹3360",
+        "₹3450"
+      ],
+      "optionsHi": [
+        "₹3400",
+        "₹3500",
+        "₹3360",
+        "₹3450"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = MP × (100 - 15)/100 = 4000 × 85/100 = ₹3400!"
+    },
+    {
+      "id": "q_qpp_070",
+      "ruleId": 0,
+      "topic": "Discount",
+      "questionEn": "An article marked at ₹500 is sold at a 18% discount. What is its Selling Price?",
+      "questionHi": "₹500 अंकित मूल्य वाली एक वस्तु 18% की छूट पर बेची जाती है। विक्रय मूल्य क्या है?",
+      "optionsEn": [
+        "₹410",
+        "₹460",
+        "₹370",
+        "₹510"
+      ],
+      "optionsHi": [
+        "₹410",
+        "₹460",
+        "₹370",
+        "₹510"
+      ],
+      "correctIndex": 0,
+      "trick": "SP = MP × (100 - 18)/100 = 500 × 82/100 = ₹410!"
+    },
+    {
+      "id": "q_qpp_071",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹2000 at 5% per annum for 3 years.",
+      "questionHi": "₹2000 पर 5% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹400",
+        "₹300",
+        "₹500",
+        "₹200"
+      ],
+      "optionsHi": [
+        "₹400",
+        "₹300",
+        "₹500",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (P × R × T)/100 = (2000 × 5 × 3)/100 = ₹300!"
+    },
+    {
+      "id": "q_qpp_072",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹4000 at 6% per annum for 4 years.",
+      "questionHi": "₹4000 पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹860",
+        "₹1060",
+        "₹960",
+        "₹1160"
+      ],
+      "optionsHi": [
+        "₹860",
+        "₹1060",
+        "₹960",
+        "₹1160"
+      ],
+      "correctIndex": 2,
+      "trick": "SI = (P × R × T)/100 = (4000 × 6 × 4)/100 = ₹960!"
+    },
+    {
+      "id": "q_qpp_073",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹5000 at 8% per annum for 2 years.",
+      "questionHi": "₹5000 पर 8% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹800",
+        "₹900",
+        "₹700",
+        "₹1000"
+      ],
+      "optionsHi": [
+        "₹800",
+        "₹900",
+        "₹700",
+        "₹1000"
+      ],
+      "correctIndex": 0,
+      "trick": "SI = (P × R × T)/100 = (5000 × 8 × 2)/100 = ₹800!"
+    },
+    {
+      "id": "q_qpp_074",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹6000 at 10% per annum for 3 years.",
+      "questionHi": "₹6000 पर 10% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1700",
+        "₹1800",
+        "₹1900",
+        "₹2000"
+      ],
+      "optionsHi": [
+        "₹1700",
+        "₹1800",
+        "₹1900",
+        "₹2000"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (P × R × T)/100 = (6000 × 10 × 3)/100 = ₹1800!"
+    },
+    {
+      "id": "q_qpp_075",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹8000 at 5% per annum for 4 years.",
+      "questionHi": "₹8000 पर 5% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1700",
+        "₹1600",
+        "₹1500",
+        "₹1800"
+      ],
+      "optionsHi": [
+        "₹1700",
+        "₹1600",
+        "₹1500",
+        "₹1800"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (P × R × T)/100 = (8000 × 5 × 4)/100 = ₹1600!"
+    },
+    {
+      "id": "q_qpp_076",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹3000 at 7% per annum for 2 years.",
+      "questionHi": "₹3000 पर 7% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹320",
+        "₹420",
+        "₹520",
+        "₹620"
+      ],
+      "optionsHi": [
+        "₹320",
+        "₹420",
+        "₹520",
+        "₹620"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (P × R × T)/100 = (3000 × 7 × 2)/100 = ₹420!"
+    },
+    {
+      "id": "q_qpp_077",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹10000 at 9% per annum for 3 years.",
+      "questionHi": "₹10000 पर 9% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹2700",
+        "₹2600",
+        "₹2900",
+        "₹2800"
+      ],
+      "optionsHi": [
+        "₹2700",
+        "₹2600",
+        "₹2900",
+        "₹2800"
+      ],
+      "correctIndex": 0,
+      "trick": "SI = (P × R × T)/100 = (10000 × 9 × 3)/100 = ₹2700!"
+    },
+    {
+      "id": "q_qpp_078",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹2500 at 8% per annum for 5 years.",
+      "questionHi": "₹2500 पर 8% वार्षिक दर से 5 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1000",
+        "₹900",
+        "₹1200",
+        "₹1100"
+      ],
+      "optionsHi": [
+        "₹1000",
+        "₹900",
+        "₹1200",
+        "₹1100"
+      ],
+      "correctIndex": 0,
+      "trick": "SI = (P × R × T)/100 = (2500 × 8 × 5)/100 = ₹1000!"
+    },
+    {
+      "id": "q_qpp_079",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹7500 at 4% per annum for 3 years.",
+      "questionHi": "₹7500 पर 4% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1100",
+        "₹900",
+        "₹800",
+        "₹1000"
+      ],
+      "optionsHi": [
+        "₹1100",
+        "₹900",
+        "₹800",
+        "₹1000"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (P × R × T)/100 = (7500 × 4 × 3)/100 = ₹900!"
+    },
+    {
+      "id": "q_qpp_080",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹12000 at 5% per annum for 2 years.",
+      "questionHi": "₹12000 पर 5% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1200",
+        "₹1400",
+        "₹1300",
+        "₹1100"
+      ],
+      "optionsHi": [
+        "₹1200",
+        "₹1400",
+        "₹1300",
+        "₹1100"
+      ],
+      "correctIndex": 0,
+      "trick": "SI = (P × R × T)/100 = (12000 × 5 × 2)/100 = ₹1200!"
+    },
+    {
+      "id": "q_qpp_081",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹4500 at 6% per annum for 3 years.",
+      "questionHi": "₹4500 पर 6% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹810",
+        "₹910",
+        "₹1010",
+        "₹710"
+      ],
+      "optionsHi": [
+        "₹810",
+        "₹910",
+        "₹1010",
+        "₹710"
+      ],
+      "correctIndex": 0,
+      "trick": "SI = (P × R × T)/100 = (4500 × 6 × 3)/100 = ₹810!"
+    },
+    {
+      "id": "q_qpp_082",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹9000 at 10% per annum for 2 years.",
+      "questionHi": "₹9000 पर 10% वार्षिक दर से 2 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1900",
+        "₹1800",
+        "₹1700",
+        "₹2000"
+      ],
+      "optionsHi": [
+        "₹1900",
+        "₹1800",
+        "₹1700",
+        "₹2000"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (P × R × T)/100 = (9000 × 10 × 2)/100 = ₹1800!"
+    },
+    {
+      "id": "q_qpp_083",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹15000 at 6% per annum for 4 years.",
+      "questionHi": "₹15000 पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹3500",
+        "₹3600",
+        "₹3800",
+        "₹3700"
+      ],
+      "optionsHi": [
+        "₹3500",
+        "₹3600",
+        "₹3800",
+        "₹3700"
+      ],
+      "correctIndex": 1,
+      "trick": "SI = (P × R × T)/100 = (15000 × 6 × 4)/100 = ₹3600!"
+    },
+    {
+      "id": "q_qpp_084",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹3500 at 10% per annum for 4 years.",
+      "questionHi": "₹3500 पर 10% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1600",
+        "₹1500",
+        "₹1300",
+        "₹1400"
+      ],
+      "optionsHi": [
+        "₹1600",
+        "₹1500",
+        "₹1300",
+        "₹1400"
+      ],
+      "correctIndex": 3,
+      "trick": "SI = (P × R × T)/100 = (3500 × 10 × 4)/100 = ₹1400!"
+    },
+    {
+      "id": "q_qpp_085",
+      "ruleId": 0,
+      "topic": "Simple Interest",
+      "questionEn": "Find the Simple Interest on ₹6400 at 5% per annum for 5 years.",
+      "questionHi": "₹6400 पर 5% वार्षिक दर से 5 वर्षों का साधारण ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1600",
+        "₹1800",
+        "₹1500",
+        "₹1700"
+      ],
+      "optionsHi": [
+        "₹1600",
+        "₹1800",
+        "₹1500",
+        "₹1700"
+      ],
+      "correctIndex": 0,
+      "trick": "SI = (P × R × T)/100 = (6400 × 5 × 5)/100 = ₹1600!"
+    },
+    {
+      "id": "q_qpp_086",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹1000 at 10% per annum compounded annually for 2 years.",
+      "questionHi": "₹1000 पर 10% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹260",
+        "₹210",
+        "₹190",
+        "₹200"
+      ],
+      "optionsHi": [
+        "₹260",
+        "₹210",
+        "₹190",
+        "₹200"
+      ],
+      "correctIndex": 1,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 21% of ₹1000 = ₹210!"
+    },
+    {
+      "id": "q_qpp_087",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹2000 at 10% per annum compounded annually for 2 years.",
+      "questionHi": "₹2000 पर 10% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹470",
+        "₹401",
+        "₹420",
+        "₹400"
+      ],
+      "optionsHi": [
+        "₹470",
+        "₹401",
+        "₹420",
+        "₹400"
+      ],
+      "correctIndex": 2,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 21% of ₹2000 = ₹420!"
+    },
+    {
+      "id": "q_qpp_088",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹5000 at 10% per annum compounded annually for 2 years.",
+      "questionHi": "₹5000 पर 10% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1030",
+        "₹1050",
+        "₹1000",
+        "₹1100"
+      ],
+      "optionsHi": [
+        "₹1030",
+        "₹1050",
+        "₹1000",
+        "₹1100"
+      ],
+      "correctIndex": 1,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 21% of ₹5000 = ₹1050!"
+    },
+    {
+      "id": "q_qpp_089",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹4000 at 5% per annum compounded annually for 2 years.",
+      "questionHi": "₹4000 पर 5% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹390",
+        "₹410",
+        "₹400",
+        "₹460"
+      ],
+      "optionsHi": [
+        "₹390",
+        "₹410",
+        "₹400",
+        "₹460"
+      ],
+      "correctIndex": 1,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 10.25% of ₹4000 = ₹410!"
+    },
+    {
+      "id": "q_qpp_090",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹8000 at 5% per annum compounded annually for 2 years.",
+      "questionHi": "₹8000 पर 5% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹801",
+        "₹820",
+        "₹800",
+        "₹870"
+      ],
+      "optionsHi": [
+        "₹801",
+        "₹820",
+        "₹800",
+        "₹870"
+      ],
+      "correctIndex": 1,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 10.25% of ₹8000 = ₹820!"
+    },
+    {
+      "id": "q_qpp_091",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹10000 at 8% per annum compounded annually for 2 years.",
+      "questionHi": "₹10000 पर 8% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹1664",
+        "₹1644",
+        "₹1600",
+        "₹1714"
+      ],
+      "optionsHi": [
+        "₹1664",
+        "₹1644",
+        "₹1600",
+        "₹1714"
+      ],
+      "correctIndex": 0,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 16.64% of ₹10000 = ₹1664!"
+    },
+    {
+      "id": "q_qpp_092",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹5000 at 20% per annum compounded annually for 2 years.",
+      "questionHi": "₹5000 पर 20% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹2000",
+        "₹2200",
+        "₹2250",
+        "₹2180"
+      ],
+      "optionsHi": [
+        "₹2000",
+        "₹2200",
+        "₹2250",
+        "₹2180"
+      ],
+      "correctIndex": 1,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 44% of ₹5000 = ₹2200!"
+    },
+    {
+      "id": "q_qpp_093",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "Find the Compound Interest on ₹2500 at 10% per annum compounded annually for 2 years.",
+      "questionHi": "₹2500 पर 10% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात करें।",
+      "optionsEn": [
+        "₹575",
+        "₹525",
+        "₹505",
+        "₹500"
+      ],
+      "optionsHi": [
+        "₹575",
+        "₹525",
+        "₹505",
+        "₹500"
+      ],
+      "correctIndex": 1,
+      "trick": "2-Year Effective CI% = 2r + r²/100 = 21% of ₹2500 = ₹525!"
+    },
+    {
+      "id": "q_qpp_094",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "What is the difference between Compound Interest and Simple Interest on ₹5000 at 10% p.a. for 2 years?",
+      "questionHi": "₹5000 पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "₹45",
+        "₹100",
+        "₹50",
+        "₹60"
+      ],
+      "optionsHi": [
+        "₹45",
+        "₹100",
+        "₹50",
+        "₹60"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden 2-Year Diff Formula: CI - SI = P × (R/100)² = 5000 × (10/100)² = ₹50!"
+    },
+    {
+      "id": "q_qpp_095",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "What is the difference between Compound Interest and Simple Interest on ₹10000 at 5% p.a. for 2 years?",
+      "questionHi": "₹10000 पर 5% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "₹20",
+        "₹25",
+        "₹35",
+        "₹50"
+      ],
+      "optionsHi": [
+        "₹20",
+        "₹25",
+        "₹35",
+        "₹50"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden 2-Year Diff Formula: CI - SI = P × (R/100)² = 10000 × (5/100)² = ₹25!"
+    },
+    {
+      "id": "q_qpp_096",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "What is the difference between Compound Interest and Simple Interest on ₹8000 at 5% p.a. for 2 years?",
+      "questionHi": "₹8000 पर 5% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "₹20",
+        "₹30",
+        "₹15",
+        "₹40"
+      ],
+      "optionsHi": [
+        "₹20",
+        "₹30",
+        "₹15",
+        "₹40"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden 2-Year Diff Formula: CI - SI = P × (R/100)² = 8000 × (5/100)² = ₹20!"
+    },
+    {
+      "id": "q_qpp_097",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "What is the difference between Compound Interest and Simple Interest on ₹4000 at 10% p.a. for 2 years?",
+      "questionHi": "₹4000 पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "₹80",
+        "₹50",
+        "₹40",
+        "₹35"
+      ],
+      "optionsHi": [
+        "₹80",
+        "₹50",
+        "₹40",
+        "₹35"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden 2-Year Diff Formula: CI - SI = P × (R/100)² = 4000 × (10/100)² = ₹40!"
+    },
+    {
+      "id": "q_qpp_098",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "What is the difference between Compound Interest and Simple Interest on ₹20000 at 6% p.a. for 2 years?",
+      "questionHi": "₹20000 पर 6% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "₹67",
+        "₹72",
+        "₹144",
+        "₹82"
+      ],
+      "optionsHi": [
+        "₹67",
+        "₹72",
+        "₹144",
+        "₹82"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden 2-Year Diff Formula: CI - SI = P × (R/100)² = 20000 × (6/100)² = ₹72!"
+    },
+    {
+      "id": "q_qpp_099",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "What is the difference between Compound Interest and Simple Interest on ₹2500 at 8% p.a. for 2 years?",
+      "questionHi": "₹2500 पर 8% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "₹16",
+        "₹26",
+        "₹11",
+        "₹32"
+      ],
+      "optionsHi": [
+        "₹16",
+        "₹26",
+        "₹11",
+        "₹32"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden 2-Year Diff Formula: CI - SI = P × (R/100)² = 2500 × (8/100)² = ₹16!"
+    },
+    {
+      "id": "q_qpp_100",
+      "ruleId": 0,
+      "topic": "Compound Interest",
+      "questionEn": "What is the difference between Compound Interest and Simple Interest on ₹15000 at 4% p.a. for 2 years?",
+      "questionHi": "₹15000 पर 4% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर क्या है?",
+      "optionsEn": [
+        "₹19",
+        "₹34",
+        "₹24",
+        "₹48"
+      ],
+      "optionsHi": [
+        "₹19",
+        "₹34",
+        "₹24",
+        "₹48"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden 2-Year Diff Formula: CI - SI = P × (R/100)² = 15000 × (4/100)² = ₹24!"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "version": 12,
+  "version": 13,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
       "id": "static_gk",
       "title": "Static GK",
-      "subtitle": "Parks, Dances, Rivers/Temples, Books/HQs, Space/Defence & Art/Culture/UNESCO",
+      "subtitle": "Parks, Dances, Rivers/Temples, Books/HQs, Space/Defence, Art/Culture, World Capitals & GI Tags (800 PYQs)",
       "chapters": [
         {
           "id": "static_national_parks",
@@ -60,13 +60,31 @@
           "questionCount": 100,
           "assetPath": "chapters/static_art_culture_unesco_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_art_culture_unesco_100.json"
+        },
+        {
+          "id": "static_world_capitals_currencies_100",
+          "subject": "Static GK (World)",
+          "title": "World Static GK: Capitals, Currencies, Parliaments, Straits & Deserts (100 PYQs)",
+          "subtitle": "Complete World GK Exam Bank • SSC/RRB/Banking • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/static_world_capitals_currencies_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_world_capitals_currencies_100.json"
+        },
+        {
+          "id": "static_states_gi_first_world_100",
+          "subject": "Static GK (India & World)",
+          "title": "Static GK Mega: City Nicknames, GI Tags, First-in-India/World & Superlatives (100 PYQs)",
+          "subtitle": "100% Exam-Repeated SSC/RRB/Banking Static Bank • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/static_states_gi_first_world_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/static_states_gi_first_world_100.json"
         }
       ]
     },
     {
       "id": "gs",
       "title": "General Studies (GS)",
-      "subtitle": "Polity (200), History (200), Science (300: Bio/Phy/Chem), Geo, Eco, Banking, Computer & Env",
+      "subtitle": "Polity (300), History (300), Science (300), Geo, Eco, Banking & Computer Vol 1-2 (1,500 PYQs)",
       "chapters": [
         {
           "id": "gs_polity_articles",
@@ -175,13 +193,40 @@
           "questionCount": 100,
           "assetPath": "chapters/gs_physics_chemistry_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_physics_chemistry_100.json"
+        },
+        {
+          "id": "gs_modern_history_vol2_100",
+          "subject": "History (GS)",
+          "title": "Modern History Vol 2: Viceroys, INC Sessions, Reformers & Press (100 PYQs)",
+          "subtitle": "Governor-Generals, All Landmark INC Sessions, Reform Movements & Freedom Press • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_modern_history_vol2_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_modern_history_vol2_100.json"
+        },
+        {
+          "id": "gs_polity_constitution_vol2_100",
+          "subject": "Polity (GS)",
+          "title": "Indian Polity Vol 2: Schedules, Parts, Amendments, Writs & Bodies (100 PYQs)",
+          "subtitle": "All 12 Schedules, Borrowed Features, 1st–106th Amendments, 5 Writs & Constitutional Bodies • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_polity_constitution_vol2_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_polity_constitution_vol2_100.json"
+        },
+        {
+          "id": "gs_computer_banking_vol2_100",
+          "subject": "Computer & Banking (GS)",
+          "title": "Computer Mastery & Banking/RBI Awareness Vol 2 (100 PYQs)",
+          "subtitle": "MS Office Shortcuts, OSI/Ports, Cyber Security + RBI, NPCI/UPI, Basel III & PSL • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/gs_computer_banking_vol2_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/gs_computer_banking_vol2_100.json"
         }
       ]
     },
     {
       "id": "ca",
       "title": "Current Affairs",
-      "subtitle": "Full Year Jan–Dec 2026 Verified CA (Budget, Awards, Sports, Summits, ISRO & Daily Dec)",
+      "subtitle": "Jan–Dec 2026 Verified CA, Budget, Schemes, Global Indices, Defence Exercises & Summits (500 PYQs)",
       "chapters": [
         {
           "id": "ca_2026_sep_dec_mega_100",
@@ -236,13 +281,22 @@
           "questionCount": 100,
           "assetPath": "chapters/ca_2026_jan_aug_mega_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_jan_aug_mega_100.json"
+        },
+        {
+          "id": "ca_2026_schemes_indices_defence_banking_130",
+          "subject": "Current Affairs 2026",
+          "title": "2026 Mega CA: Govt Schemes, Global Indices, Defence Exercises & 2026 Milestones (130 PYQs)",
+          "subtitle": "35 Schemes, 30 Global Indices, 35 Joint Military Exercises & 30 Verified 2026 CA Facts • Bilingual",
+          "questionCount": 130,
+          "assetPath": "chapters/ca_2026_schemes_indices_defence_banking_130.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/ca_2026_schemes_indices_defence_banking_130.json"
         }
       ]
     },
     {
       "id": "english",
       "title": "English Mastery",
-      "subtitle": "Vocab, Idioms, Grammar, Errors, One-Word, Phrasal/Preps & Voice/Narration/PQRS/Cloze",
+      "subtitle": "1,000 Bilingual PYQs: Vocab, Idioms Vol 1-2, OWS Vol 1-2, Grammar Rules & Error Spotting",
       "chapters": [
         {
           "id": "eng_rule_group_sva",
@@ -331,13 +385,49 @@
           "questionCount": 100,
           "assetPath": "chapters/eng_voice_narration_pqrs_cloze_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_voice_narration_pqrs_cloze_100.json"
+        },
+        {
+          "id": "eng_synonyms_antonyms_mega_100",
+          "subject": "English (Vocab)",
+          "title": "English Mega Vocab: 50 High-Freq Synonyms + 50 Antonyms (100 PYQs)",
+          "subtitle": "SSC CGL/CHSL/Bank Most-Repeated Words + Desi Tricks • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_synonyms_antonyms_mega_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_synonyms_antonyms_mega_100.json"
+        },
+        {
+          "id": "eng_idioms_vol2_100",
+          "subject": "English (Idioms)",
+          "title": "English Mega Idioms & Phrases Vol-2 (100 Repeated SSC/Bank PYQs)",
+          "subtitle": "Zero-Overlap High-Frequency Idioms • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_idioms_vol2_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_idioms_vol2_100.json"
+        },
+        {
+          "id": "eng_one_word_vol2_100",
+          "subject": "English (One-Word)",
+          "title": "English Mega One-Word Substitution Vol-2 (100 PYQs)",
+          "subtitle": "Phobias, Cracies, Cides, Specialists & Roots • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_one_word_vol2_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_one_word_vol2_100.json"
+        },
+        {
+          "id": "eng_error_spotting_mega_50",
+          "subject": "English (Error Spotting)",
+          "title": "English Golden 50 Error Spotting & Grammar Traps (50 PYQs)",
+          "subtitle": "Top 50 Repeated SSC CGL/CHSL/Bank Rules • Bilingual EN + HI",
+          "questionCount": 50,
+          "assetPath": "chapters/eng_error_spotting_mega_50.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_error_spotting_mega_50.json"
         }
       ]
     },
     {
       "id": "quant",
       "title": "Quantitative Aptitude (Maths)",
-      "subtitle": "Arithmetic, Advance Maths, Simplification, Quadratic, Probability, P&C & DI PYQs",
+      "subtitle": "600 Bilingual PYQs: Speed Maths, %, Profit-Loss, SI/CI, Time-Work, TSD, Geometry, Trig & Algebra",
       "chapters": [
         {
           "id": "quant_arithmetic_100",
@@ -365,13 +455,40 @@
           "questionCount": 100,
           "assetPath": "chapters/quant_di_simplification_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_di_simplification_100.json"
+        },
+        {
+          "id": "quant_percent_profit_sici_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Maths Mastery Vol-1: Percentage, Profit-Loss, Discount & SI-CI (100 PYQs)",
+          "subtitle": "Zero-x Shortcuts & Verified SSC/Banking Calculations • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/quant_percent_profit_sici_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_percent_profit_sici_100.json"
+        },
+        {
+          "id": "quant_time_work_tsd_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Maths Mastery Vol-2: Time & Work, Pipes, TSD, Trains & Boats (100 PYQs)",
+          "subtitle": "LCM & Direct Formula Shortcuts • SSC/RRB/Banking • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/quant_time_work_tsd_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_time_work_tsd_100.json"
+        },
+        {
+          "id": "quant_geo_mens_trig_alg_100",
+          "subject": "Quantitative Aptitude (Maths)",
+          "title": "Maths Mastery Vol-3: Algebra, Geometry, Mensuration & Trigonometry (100 PYQs)",
+          "subtitle": "SSC CGL/CHSL Advance Maths Golden Shortcuts • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/quant_geo_mens_trig_alg_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/quant_geo_mens_trig_alg_100.json"
         }
       ]
     },
     {
       "id": "reasoning",
       "title": "Logical Reasoning",
-      "subtitle": "Complete 300-PYQ Bank: Series, Coding, Blood, Syllogism, Inequality, Seating & Speed Drill",
+      "subtitle": "600 Bilingual PYQs: Syllogism, Blood Rel, Direction, Coding, Series, Analogy, Dice, Clock & Calendar",
       "chapters": [
         {
           "id": "reasoning_complete_100",
@@ -399,6 +516,33 @@
           "questionCount": 100,
           "assetPath": "chapters/reasoning_mega_mixed_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_mega_mixed_100.json"
+        },
+        {
+          "id": "reasoning_syllogism_blood_dir_100",
+          "subject": "Reasoning",
+          "title": "Reasoning Mastery Vol-1: Direction, Blood Relations, Syllogism & Inequality (100 PYQs)",
+          "subtitle": "IBPS/SBI/SSC High-Scoring Logic Pack • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/reasoning_syllogism_blood_dir_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_syllogism_blood_dir_100.json"
+        },
+        {
+          "id": "reasoning_coding_series_analogy_100",
+          "subject": "Reasoning",
+          "title": "Reasoning Mastery Vol-2: Number Series, Coding-Decoding & Analogy (100 PYQs)",
+          "subtitle": "SSC CGL/CHSL/RRB Most-Repeated Patterns • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/reasoning_coding_series_analogy_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_coding_series_analogy_100.json"
+        },
+        {
+          "id": "reasoning_dice_clock_cal_venn_100",
+          "subject": "Reasoning",
+          "title": "Reasoning Mastery Vol-3: Clock, Calendar, Dice, Cubes, Ranking & Venn (100 PYQs)",
+          "subtitle": "Zero-Error Shortcut Formulas • SSC/RRB/Banking • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/reasoning_dice_clock_cal_venn_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/reasoning_dice_clock_cal_venn_100.json"
         }
       ]
     }

@@ -1,0 +1,2109 @@
+{
+  "id": "gs_computer_banking_vol2_100",
+  "section": "gs",
+  "subject": "Computer & Banking (GS)",
+  "title": "Computer Mastery & Banking/RBI Awareness Vol 2 (100 PYQs)",
+  "subtitle": "MS Office Shortcuts, OSI/Ports, Cyber Security + RBI, NPCI/UPI, Basel III & PSL • Bilingual",
+  "questions": [
+    {
+      "id": "gs_cb2_001",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Word, which shortcut key opens the 'Font' dialog box?",
+      "questionHi": "MS Word में 'Font' डायलॉग बॉक्स खोलने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + F",
+        "Ctrl + Shift + F",
+        "Alt + F",
+        "Ctrl + D"
+      ],
+      "optionsHi": [
+        "Ctrl + F",
+        "Ctrl + Shift + F",
+        "Alt + F",
+        "Ctrl + D"
+      ],
+      "correctIndex": 3,
+      "trick": "Ctrl + D = Font Dialog in Word (Bookmark in Browser!)."
+    },
+    {
+      "id": "gs_cb2_002",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Word, which shortcut creates a 'Hyperlink'?",
+      "questionHi": "MS Word में 'Hyperlink' बनाने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + L",
+        "Ctrl + J",
+        "Ctrl + K",
+        "Ctrl + H"
+      ],
+      "optionsHi": [
+        "Ctrl + L",
+        "Ctrl + J",
+        "Ctrl + K",
+        "Ctrl + H"
+      ],
+      "correctIndex": 2,
+      "trick": "Hyperlin-K = Ctrl + K!"
+    },
+    {
+      "id": "gs_cb2_003",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Word, which shortcut applies 'Justify' alignment to text?",
+      "questionHi": "MS Word में टेक्स्ट को 'Justify' एलाइन करने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + R",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + J"
+      ],
+      "optionsHi": [
+        "Ctrl + R",
+        "Ctrl + E",
+        "Ctrl + L",
+        "Ctrl + J"
+      ],
+      "correctIndex": 3,
+      "trick": "L=Left, R=Right, E=Center, J=Justify."
+    },
+    {
+      "id": "gs_cb2_004",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Word, which shortcut applies 'Center' alignment?",
+      "questionHi": "MS Word में 'Center' एलाइनमेंट की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + M",
+        "Ctrl + C",
+        "Ctrl + E",
+        "Ctrl + J"
+      ],
+      "optionsHi": [
+        "Ctrl + M",
+        "Ctrl + C",
+        "Ctrl + E",
+        "Ctrl + J"
+      ],
+      "correctIndex": 2,
+      "trick": "Ctrl+C is Copy, so Center = Ctrl+E (middle letter of cEnter)!"
+    },
+    {
+      "id": "gs_cb2_005",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Word, which shortcut applies 'Subscript' (like H₂O)?",
+      "questionHi": "MS Word में 'Subscript' (जैसे H₂O) लगाने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + B",
+        "Ctrl + Shift + +",
+        "Ctrl + =",
+        "Ctrl + Alt + S"
+      ],
+      "optionsHi": [
+        "Ctrl + B",
+        "Ctrl + Shift + +",
+        "Ctrl + =",
+        "Ctrl + Alt + S"
+      ],
+      "correctIndex": 2,
+      "trick": "Ctrl + = is Subscript; Ctrl + Shift + + is Superscript (x²)."
+    },
+    {
+      "id": "gs_cb2_006",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Word, which shortcut applies 'Superscript' (like x²)?",
+      "questionHi": "MS Word में 'Superscript' (जैसे x²) लगाने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + =",
+        "Ctrl + Up",
+        "Ctrl + Shift + +",
+        "Alt + Shift + +"
+      ],
+      "optionsHi": [
+        "Ctrl + =",
+        "Ctrl + Up",
+        "Ctrl + Shift + +",
+        "Alt + Shift + +"
+      ],
+      "correctIndex": 2,
+      "trick": "Shift up = Superscript (Ctrl + Shift + +)."
+    },
+    {
+      "id": "gs_cb2_007",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Excel, which key is used to edit the active cell directly?",
+      "questionHi": "MS Excel में सक्रिय सेल को सीधे संपादित (edit) करने के लिए किस कुंजी का उपयोग होता है?",
+      "optionsEn": [
+        "F7",
+        "F2",
+        "F4",
+        "F5"
+      ],
+      "optionsHi": [
+        "F7",
+        "F2",
+        "F4",
+        "F5"
+      ],
+      "correctIndex": 1,
+      "trick": "F2 = Edit cell in Excel & Rename file in Windows!"
+    },
+    {
+      "id": "gs_cb2_008",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Excel, which shortcut inserts the current DATE in a cell?",
+      "questionHi": "MS Excel में सेल में वर्तमान दिनांक (Date) डालने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + ;",
+        "Ctrl + Shift + ;",
+        "Ctrl + D",
+        "Alt + D"
+      ],
+      "optionsHi": [
+        "Ctrl + ;",
+        "Ctrl + Shift + ;",
+        "Ctrl + D",
+        "Alt + D"
+      ],
+      "correctIndex": 0,
+      "trick": "Ctrl + ; = Date; Ctrl + Shift + ; = Time!"
+    },
+    {
+      "id": "gs_cb2_009",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Excel, which shortcut inserts the current TIME in a cell?",
+      "questionHi": "MS Excel में सेल में वर्तमान समय (Time) डालने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + ;",
+        "Alt + T",
+        "Ctrl + T",
+        "Ctrl + Shift + ;"
+      ],
+      "optionsHi": [
+        "Ctrl + ;",
+        "Alt + T",
+        "Ctrl + T",
+        "Ctrl + Shift + ;"
+      ],
+      "correctIndex": 3,
+      "trick": "Shift + ; gives colon (:) like 10:30 -> Time!"
+    },
+    {
+      "id": "gs_cb2_010",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Excel, which symbol makes a cell reference ABSOLUTE (e.g., $A$1)?",
+      "questionHi": "MS Excel में किस प्रतीक से सेल रेफरेंस को Absolute ($A$1) बनाया जाता है?",
+      "optionsEn": [
+        "@ (At)",
+        "& (Ampersand)",
+        "# (Hash)",
+        "$ (Dollar sign)"
+      ],
+      "optionsHi": [
+        "@ (At)",
+        "& (Ampersand)",
+        "# (Hash)",
+        "$ (Dollar sign)"
+      ],
+      "correctIndex": 3,
+      "trick": "$ locks row/column (toggle with F4 key)."
+    },
+    {
+      "id": "gs_cb2_011",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS Excel, every formula must begin with which symbol?",
+      "questionHi": "MS Excel में प्रत्येक फॉर्मूला किस चिह्न से शुरू होना चाहिए?",
+      "optionsEn": [
+        "+",
+        "@",
+        "#",
+        "= (Equals sign)"
+      ],
+      "optionsHi": [
+        "+",
+        "@",
+        "#",
+        "= (Equals sign)"
+      ],
+      "correctIndex": 3,
+      "trick": "Always starts with '='."
+    },
+    {
+      "id": "gs_cb2_012",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS PowerPoint, which key starts the slideshow from the BEGINNING?",
+      "questionHi": "MS PowerPoint में शुरुआत से स्लाइडशो शुरू करने की कुंजी क्या है?",
+      "optionsEn": [
+        "F7",
+        "Ctrl + F5",
+        "Shift + F5",
+        "F5"
+      ],
+      "optionsHi": [
+        "F7",
+        "Ctrl + F5",
+        "Shift + F5",
+        "F5"
+      ],
+      "correctIndex": 3,
+      "trick": "F5 = From Slide 1; Shift + F5 = From Current Slide."
+    },
+    {
+      "id": "gs_cb2_013",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "In MS PowerPoint, which shortcut inserts a NEW slide?",
+      "questionHi": "MS PowerPoint में नई स्लाइड जोड़ने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + S",
+        "Ctrl + M",
+        "Ctrl + N",
+        "Ctrl + D"
+      ],
+      "optionsHi": [
+        "Ctrl + S",
+        "Ctrl + M",
+        "Ctrl + N",
+        "Ctrl + D"
+      ],
+      "correctIndex": 1,
+      "trick": "Ctrl + N = New Presentation; Ctrl + M = New Slide (Most repeated PYQ!)."
+    },
+    {
+      "id": "gs_cb2_014",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "Which function key runs 'Spell Check and Grammar' in MS Office?",
+      "questionHi": "MS Office में 'Spell Check और Grammar' किस फंक्शन कुंजी से चलता है?",
+      "optionsEn": [
+        "F2",
+        "F5",
+        "F12",
+        "F7"
+      ],
+      "optionsHi": [
+        "F2",
+        "F5",
+        "F12",
+        "F7"
+      ],
+      "correctIndex": 3,
+      "trick": "F7 = Spell Check; Shift + F7 = Thesaurus."
+    },
+    {
+      "id": "gs_cb2_015",
+      "ruleId": 0,
+      "topic": "MS Office Shortcuts",
+      "questionEn": "Which function key opens the 'Save As' dialog box in MS Word/Excel?",
+      "questionHi": "MS Word/Excel में 'Save As' डायलॉग बॉक्स किस फंक्शन कुंजी से खुलता है?",
+      "optionsEn": [
+        "F12",
+        "F11",
+        "F8",
+        "F2"
+      ],
+      "optionsHi": [
+        "F12",
+        "F11",
+        "F8",
+        "F2"
+      ],
+      "correctIndex": 0,
+      "trick": "F12 = Save As; Ctrl + S = Save."
+    },
+    {
+      "id": "gs_cb2_016",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which shortcut permanently deletes a file in Windows WITHOUT sending it to Recycle Bin?",
+      "questionHi": "Windows में बिना Recycle Bin में भेजे फ़ाइल को स्थायी रूप से हटाने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + Delete",
+        "Win + Delete",
+        "Alt + Delete",
+        "Shift + Delete"
+      ],
+      "optionsHi": [
+        "Ctrl + Delete",
+        "Win + Delete",
+        "Alt + Delete",
+        "Shift + Delete"
+      ],
+      "correctIndex": 3,
+      "trick": "Shift + Delete = Permanent delete!"
+    },
+    {
+      "id": "gs_cb2_017",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which shortcut opens the Windows Task Manager directly?",
+      "questionHi": "Windows Task Manager को सीधे खोलने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Alt + F4",
+        "Win + R",
+        "Ctrl + Tab",
+        "Ctrl + Shift + Esc"
+      ],
+      "optionsHi": [
+        "Alt + F4",
+        "Win + R",
+        "Ctrl + Tab",
+        "Ctrl + Shift + Esc"
+      ],
+      "correctIndex": 3,
+      "trick": "Ctrl + Shift + Esc opens Task Manager directly."
+    },
+    {
+      "id": "gs_cb2_018",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which type of memory is fastest and sits between CPU and RAM?",
+      "questionHi": "कौन सी मेमोरी सबसे तेज़ होती है और CPU व RAM के बीच होती है?",
+      "optionsEn": [
+        "Cache Memory (SRAM)",
+        "ROM",
+        "SSD",
+        "Virtual Memory"
+      ],
+      "optionsHi": [
+        "Cache Memory (SRAM)",
+        "ROM",
+        "SSD",
+        "Virtual Memory"
+      ],
+      "correctIndex": 0,
+      "trick": "Speed order: Registers > Cache (SRAM) > RAM (DRAM) > SSD > HDD."
+    },
+    {
+      "id": "gs_cb2_019",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which memory is volatile (loses data when power is turned off)?",
+      "questionHi": "कौन सी मेमोरी अस्थायी (Volatile) होती है (बिजली जाने पर डेटा मिट जाता है)?",
+      "optionsEn": [
+        "EEPROM",
+        "PROM",
+        "ROM",
+        "RAM"
+      ],
+      "optionsHi": [
+        "EEPROM",
+        "PROM",
+        "ROM",
+        "RAM"
+      ],
+      "correctIndex": 3,
+      "trick": "RAM = Volatile; ROM/Flash/HDD/SSD = Non-volatile."
+    },
+    {
+      "id": "gs_cb2_020",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "What does 'BIOS' stand for in a computer?",
+      "questionHi": "कंप्यूटर में 'BIOS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Basic Input Output System",
+        "Boot Input Output Service",
+        "Binary Input Output Software",
+        "Basic Internal Operating System"
+      ],
+      "optionsHi": [
+        "Basic Input Output System",
+        "Boot Input Output Service",
+        "Binary Input Output Software",
+        "Basic Internal Operating System"
+      ],
+      "correctIndex": 0,
+      "trick": "BIOS is firmware stored in ROM/Flash that runs POST during booting."
+    },
+    {
+      "id": "gs_cb2_021",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "How many bits make 1 Nibble and 1 Byte respectively?",
+      "questionHi": "1 निबल (Nibble) और 1 बाइट (Byte) में क्रमशः कितने बिट होते हैं?",
+      "optionsEn": [
+        "4 bits and 8 bits",
+        "4 bits and 16 bits",
+        "8 bits and 16 bits",
+        "2 bits and 4 bits"
+      ],
+      "optionsHi": [
+        "4 bits and 8 bits",
+        "4 bits and 16 bits",
+        "8 bits and 16 bits",
+        "2 bits and 4 bits"
+      ],
+      "correctIndex": 0,
+      "trick": "1 Nibble = 4 bits; 1 Byte = 8 bits; 1 KB = 1024 Bytes."
+    },
+    {
+      "id": "gs_cb2_022",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which generation of computers introduced Microprocessors (VLSI)?",
+      "questionHi": "कंप्यूटर की किस पीढ़ी में माइक्रोप्रोसेसर (VLSI) आए?",
+      "optionsEn": [
+        "5th Generation",
+        "2nd Generation",
+        "4th Generation",
+        "3rd Generation"
+      ],
+      "optionsHi": [
+        "5th Generation",
+        "2nd Generation",
+        "4th Generation",
+        "3rd Generation"
+      ],
+      "correctIndex": 2,
+      "trick": "1st=Vacuum Tubes, 2nd=Transistors, 3rd=ICs, 4th=Microprocessors (VLSI), 5th=AI/ULSI."
+    },
+    {
+      "id": "gs_cb2_023",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which component performs arithmetic and logical operations inside the CPU?",
+      "questionHi": "CPU के अंदर अंकगणितीय और तार्किक संक्रियाएँ कौन सा भाग करता है?",
+      "optionsEn": [
+        "Bus",
+        "ALU (Arithmetic Logic Unit)",
+        "CU (Control Unit)",
+        "Cache"
+      ],
+      "optionsHi": [
+        "Bus",
+        "ALU (Arithmetic Logic Unit)",
+        "CU (Control Unit)",
+        "Cache"
+      ],
+      "correctIndex": 1,
+      "trick": "CPU = ALU + CU + Registers."
+    },
+    {
+      "id": "gs_cb2_024",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "What is the binary equivalent of decimal number 25?",
+      "questionHi": "दशमलव संख्या 25 का बाइनरी (Binary) मान क्या है?",
+      "optionsEn": [
+        "11001",
+        "10011",
+        "11011",
+        "10101"
+      ],
+      "optionsHi": [
+        "11001",
+        "10011",
+        "11011",
+        "10101"
+      ],
+      "correctIndex": 0,
+      "trick": "16 + 8 + 0 + 0 + 1 = 25 -> 11001."
+    },
+    {
+      "id": "gs_cb2_025",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "What is the decimal equivalent of binary number 10110?",
+      "questionHi": "बाइनरी संख्या 10110 का दशमलव मान क्या है?",
+      "optionsEn": [
+        "20",
+        "18",
+        "24",
+        "22"
+      ],
+      "optionsHi": [
+        "20",
+        "18",
+        "24",
+        "22"
+      ],
+      "correctIndex": 3,
+      "trick": "16 + 0 + 4 + 2 + 0 = 22."
+    },
+    {
+      "id": "gs_cb2_026",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "How many layers are there in the OSI (Open Systems Interconnection) model?",
+      "questionHi": "OSI मॉडल में कितनी परतें (Layers) होती हैं?",
+      "optionsEn": [
+        "6 layers",
+        "5 layers",
+        "7 layers",
+        "4 layers"
+      ],
+      "optionsHi": [
+        "6 layers",
+        "5 layers",
+        "7 layers",
+        "4 layers"
+      ],
+      "correctIndex": 2,
+      "trick": "7 layers: Please Do Not Throw Sausage Pizza Away (Physical, Data Link, Network, Transport, Session, Presentation, Application)."
+    },
+    {
+      "id": "gs_cb2_027",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "At which OSI layer does a 'Router' operate?",
+      "questionHi": "'राउटर' (Router) OSI मॉडल की किस परत पर कार्य करता है?",
+      "optionsEn": [
+        "Network Layer (Layer 3)",
+        "Transport Layer (Layer 4)",
+        "Data Link Layer (Layer 2)",
+        "Physical Layer (Layer 1)"
+      ],
+      "optionsHi": [
+        "Network Layer (Layer 3)",
+        "Transport Layer (Layer 4)",
+        "Data Link Layer (Layer 2)",
+        "Physical Layer (Layer 1)"
+      ],
+      "correctIndex": 0,
+      "trick": "Hub/Repeater=L1, Switch/Bridge=L2, Router=L3!"
+    },
+    {
+      "id": "gs_cb2_028",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "At which OSI layer does a 'Switch' or 'Bridge' (MAC address) operate?",
+      "questionHi": "'स्विच' या 'ब्रिज' (MAC एड्रेस) किस OSI परत पर कार्य करता है?",
+      "optionsEn": [
+        "Network Layer (Layer 3)",
+        "Transport Layer (Layer 4)",
+        "Data Link Layer (Layer 2)",
+        "Physical Layer (Layer 1)"
+      ],
+      "optionsHi": [
+        "Network Layer (Layer 3)",
+        "Transport Layer (Layer 4)",
+        "Data Link Layer (Layer 2)",
+        "Physical Layer (Layer 1)"
+      ],
+      "correctIndex": 2,
+      "trick": "Switch = Layer 2 (Frames & MAC address)."
+    },
+    {
+      "id": "gs_cb2_029",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the default port number for HTTPS?",
+      "questionHi": "HTTPS का डिफ़ॉल्ट पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "21",
+        "80",
+        "25",
+        "443"
+      ],
+      "optionsHi": [
+        "21",
+        "80",
+        "25",
+        "443"
+      ],
+      "correctIndex": 3,
+      "trick": "HTTP=80, HTTPS=443, FTP=21, SSH=22, SMTP=25, DNS=53."
+    },
+    {
+      "id": "gs_cb2_030",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the default port number for HTTP?",
+      "questionHi": "HTTP का डिफ़ॉल्ट पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "443",
+        "25",
+        "80",
+        "110"
+      ],
+      "optionsHi": [
+        "443",
+        "25",
+        "80",
+        "110"
+      ],
+      "correctIndex": 2,
+      "trick": "HTTP = 80; HTTPS = 443."
+    },
+    {
+      "id": "gs_cb2_031",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which protocol is used for SENDING emails across the internet?",
+      "questionHi": "इंटरनेट पर ईमेल भेजने (Send) के लिए किस प्रोटोकॉल का उपयोग होता है?",
+      "optionsEn": [
+        "POP3",
+        "FTP",
+        "IMAP",
+        "SMTP"
+      ],
+      "optionsHi": [
+        "POP3",
+        "FTP",
+        "IMAP",
+        "SMTP"
+      ],
+      "correctIndex": 3,
+      "trick": "SMTP = Send Mail (Simple Mail Transfer Protocol); POP3/IMAP = Receive Mail."
+    },
+    {
+      "id": "gs_cb2_032",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the bit length of an IPv4 address and an IPv6 address?",
+      "questionHi": "IPv4 और IPv6 एड्रेस की बिट लंबाई कितनी होती है?",
+      "optionsEn": [
+        "32-bit and 64-bit",
+        "32-bit and 128-bit",
+        "16-bit and 64-bit",
+        "64-bit and 128-bit"
+      ],
+      "optionsHi": [
+        "32-bit and 64-bit",
+        "32-bit and 128-bit",
+        "16-bit and 64-bit",
+        "64-bit and 128-bit"
+      ],
+      "correctIndex": 1,
+      "trick": "IPv4 = 32-bit (4 octets); IPv6 = 128-bit (hexadecimal)."
+    },
+    {
+      "id": "gs_cb2_033",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What is the bit length of a MAC (Media Access Control) address?",
+      "questionHi": "MAC एड्रेस की लंबाई कितने बिट की होती है?",
+      "optionsEn": [
+        "64 bits",
+        "48 bits (6 bytes)",
+        "32 bits",
+        "128 bits"
+      ],
+      "optionsHi": [
+        "64 bits",
+        "48 bits (6 bytes)",
+        "32 bits",
+        "128 bits"
+      ],
+      "correctIndex": 1,
+      "trick": "MAC address = 48-bit physical address burned into NIC."
+    },
+    {
+      "id": "gs_cb2_034",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "What does 'DNS' stand for in networking?",
+      "questionHi": "नेटवर्किंग में 'DNS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Digital Naming Standard",
+        "Dynamic Network Service",
+        "Domain Name System",
+        "Data Node Server"
+      ],
+      "optionsHi": [
+        "Digital Naming Standard",
+        "Dynamic Network Service",
+        "Domain Name System",
+        "Data Node Server"
+      ],
+      "correctIndex": 2,
+      "trick": "DNS = Phonebook of the Internet (maps domain names to IP addresses)."
+    },
+    {
+      "id": "gs_cb2_035",
+      "ruleId": 0,
+      "topic": "Networking",
+      "questionEn": "Which protocol is connection-oriented and reliable at the Transport Layer?",
+      "questionHi": "ट्रांसपोर्ट लेयर पर कौन सा प्रोटोकॉल कनेक्शन-ओरिएंटेड और विश्वसनीय है?",
+      "optionsEn": [
+        "UDP",
+        "TCP",
+        "IP",
+        "ICMP"
+      ],
+      "optionsHi": [
+        "UDP",
+        "TCP",
+        "IP",
+        "ICMP"
+      ],
+      "correctIndex": 1,
+      "trick": "TCP = reliable/connection-oriented; UDP = fast/connectionless (streaming/gaming)."
+    },
+    {
+      "id": "gs_cb2_036",
+      "ruleId": 0,
+      "topic": "Cyber Security",
+      "questionEn": "What is a malicious software that encrypts your files and demands money to unlock them?",
+      "questionHi": "वह मैलवेयर जो फ़ाइलों को एन्क्रिप्ट कर अनलॉक करने के लिए पैसे मांगता है, क्या कहलाता है?",
+      "optionsEn": [
+        "Spyware",
+        "Ransomware",
+        "Adware",
+        "Rootkit"
+      ],
+      "optionsHi": [
+        "Spyware",
+        "Ransomware",
+        "Adware",
+        "Rootkit"
+      ],
+      "correctIndex": 1,
+      "trick": "Ransom = फिरौती -> Ransomware (e.g., WannaCry)."
+    },
+    {
+      "id": "gs_cb2_037",
+      "ruleId": 0,
+      "topic": "Cyber Security",
+      "questionEn": "What type of malware disguises itself as legitimate software to trick users?",
+      "questionHi": "कौन सा मैलवेयर वैध सॉफ्टवेयर का रूप धारण कर उपयोगकर्ताओं को धोखा देता है?",
+      "optionsEn": [
+        "Botnet",
+        "Keylogger",
+        "Trojan Horse",
+        "Worm"
+      ],
+      "optionsHi": [
+        "Botnet",
+        "Keylogger",
+        "Trojan Horse",
+        "Worm"
+      ],
+      "correctIndex": 2,
+      "trick": "Trojan = fake gift; Worm = self-replicates across networks without host file."
+    },
+    {
+      "id": "gs_cb2_038",
+      "ruleId": 0,
+      "topic": "Cyber Security",
+      "questionEn": "What is the fraudulent practice of sending fake emails to steal passwords/bank details?",
+      "questionHi": "पासवर्ड या बैंक विवरण चुराने के लिए नकली ईमेल भेजने की धोखाधड़ी क्या कहलाती है?",
+      "optionsEn": [
+        "Spoofing",
+        "Phishing",
+        "Sniffing",
+        "DDoS"
+      ],
+      "optionsHi": [
+        "Spoofing",
+        "Phishing",
+        "Sniffing",
+        "DDoS"
+      ],
+      "correctIndex": 1,
+      "trick": "Phishing = Fishing for passwords via fake email/link."
+    },
+    {
+      "id": "gs_cb2_039",
+      "ruleId": 0,
+      "topic": "Cyber Security",
+      "questionEn": "What is a 'Firewall' used for in a computer network?",
+      "questionHi": "कंप्यूटर नेटवर्क में 'फायरवॉल' का उपयोग किसके लिए किया जाता है?",
+      "optionsEn": [
+        "Increasing RAM speed",
+        "Formatting hard disks",
+        "Compressing files",
+        "Filtering unauthorized incoming/outgoing traffic"
+      ],
+      "optionsHi": [
+        "Increasing RAM speed",
+        "Formatting hard disks",
+        "Compressing files",
+        "Filtering unauthorized incoming/outgoing traffic"
+      ],
+      "correctIndex": 3,
+      "trick": "Firewall = Security guard between trusted internal & untrusted external network."
+    },
+    {
+      "id": "gs_cb2_040",
+      "ruleId": 0,
+      "topic": "Cyber Security",
+      "questionEn": "What does 'CAPTCHA' stand for?",
+      "questionHi": "'CAPTCHA' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Controlled Access Public Turing Check Algorithm",
+        "Completely Automated Public Turing test to tell Computers and Humans Apart",
+        "Central Automated Protocol for Tracking Cyber Attacks",
+        "Computer Aided Public Test for Cyber Hacking Avoidance"
+      ],
+      "optionsHi": [
+        "Controlled Access Public Turing Check Algorithm",
+        "Completely Automated Public Turing test to tell Computers and Humans Apart",
+        "Central Automated Protocol for Tracking Cyber Attacks",
+        "Computer Aided Public Test for Cyber Hacking Avoidance"
+      ],
+      "correctIndex": 1,
+      "trick": "Turing test to separate humans from bots."
+    },
+    {
+      "id": "gs_cb2_041",
+      "ruleId": 0,
+      "topic": "DBMS & Web",
+      "questionEn": "In DBMS, which key uniquely identifies every record in a table and cannot be NULL?",
+      "questionHi": "DBMS में कौन सी कुंजी तालिका में प्रत्येक रिकॉर्ड को विशिष्ट रूप से पहचानती है और NULL नहीं हो सकती?",
+      "optionsEn": [
+        "Foreign Key",
+        "Candidate Key",
+        "Alternate Key",
+        "Primary Key"
+      ],
+      "optionsHi": [
+        "Foreign Key",
+        "Candidate Key",
+        "Alternate Key",
+        "Primary Key"
+      ],
+      "correctIndex": 3,
+      "trick": "Primary Key = Unique + NOT NULL."
+    },
+    {
+      "id": "gs_cb2_042",
+      "ruleId": 0,
+      "topic": "DBMS & Web",
+      "questionEn": "Which SQL command is used to retrieve data from a database table?",
+      "questionHi": "डेटाबेस टेबल से डेटा निकालने के लिए किस SQL कमांड का उपयोग होता है?",
+      "optionsEn": [
+        "DELETE",
+        "SELECT",
+        "INSERT",
+        "UPDATE"
+      ],
+      "optionsHi": [
+        "DELETE",
+        "SELECT",
+        "INSERT",
+        "UPDATE"
+      ],
+      "correctIndex": 1,
+      "trick": "SELECT = Read/Retrieve; DDL (CREATE/ALTER/DROP), DML (INSERT/UPDATE/DELETE)."
+    },
+    {
+      "id": "gs_cb2_043",
+      "ruleId": 0,
+      "topic": "DBMS & Web",
+      "questionEn": "What does 'HTML' stand for?",
+      "questionHi": "'HTML' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Home Tool Markup Language",
+        "High Tech Modern Language",
+        "Hyper Transfer Machine Language",
+        "HyperText Markup Language"
+      ],
+      "optionsHi": [
+        "Home Tool Markup Language",
+        "High Tech Modern Language",
+        "Hyper Transfer Machine Language",
+        "HyperText Markup Language"
+      ],
+      "correctIndex": 3,
+      "trick": "HTML = Web page structure (invented by Tim Berners-Lee)."
+    },
+    {
+      "id": "gs_cb2_044",
+      "ruleId": 0,
+      "topic": "DBMS & Web",
+      "questionEn": "What does 'URL' stand for?",
+      "questionHi": "'URL' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "User Resource Link",
+        "Universal Reference Link",
+        "Uniform Resource Locator",
+        "Unified Routing Language"
+      ],
+      "optionsHi": [
+        "User Resource Link",
+        "Universal Reference Link",
+        "Uniform Resource Locator",
+        "Unified Routing Language"
+      ],
+      "correctIndex": 2,
+      "trick": "URL = web address."
+    },
+    {
+      "id": "gs_cb2_045",
+      "ruleId": 0,
+      "topic": "DBMS & Web",
+      "questionEn": "Which device converts digital signals to analog and vice versa over telephone lines?",
+      "questionHi": "कौन सा उपकरण डिजिटल सिग्नल को एनालॉग और इसके विपरीत परिवर्तित करता है?",
+      "optionsEn": [
+        "Hub",
+        "Modem",
+        "Router",
+        "Repeater"
+      ],
+      "optionsHi": [
+        "Hub",
+        "Modem",
+        "Router",
+        "Repeater"
+      ],
+      "correctIndex": 1,
+      "trick": "MOdulator + DEModulator = MODEM."
+    },
+    {
+      "id": "gs_cb2_046",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which of the following is an Open-Source Operating System?",
+      "questionHi": "निम्नलिखित में से कौन सा एक ओपन-सोर्स ऑपरेटिंग सिस्टम है?",
+      "optionsEn": [
+        "iOS",
+        "Windows 11",
+        "Linux",
+        "macOS"
+      ],
+      "optionsHi": [
+        "iOS",
+        "Windows 11",
+        "Linux",
+        "macOS"
+      ],
+      "correctIndex": 2,
+      "trick": "Linux (Linus Torvalds, 1991) = Open-source OS."
+    },
+    {
+      "id": "gs_cb2_047",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "What is the file extension of a modern MS Excel workbook (2007 onwards)?",
+      "questionHi": "आधुनिक MS Excel वर्कबुक (2007 के बाद) का फ़ाइल एक्सटेंशन क्या है?",
+      "optionsEn": [
+        ".pptx",
+        ".xls",
+        ".xlsx",
+        ".docx"
+      ],
+      "optionsHi": [
+        ".pptx",
+        ".xls",
+        ".xlsx",
+        ".docx"
+      ],
+      "correctIndex": 2,
+      "trick": ".docx (Word), .xlsx (Excel), .pptx (PowerPoint)."
+    },
+    {
+      "id": "gs_cb2_048",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "What is the shortcut to refresh a webpage or active window?",
+      "questionHi": "वेबपेज या सक्रिय विंडो को रिफ्रेश करने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "F11",
+        "F2",
+        "F7",
+        "F5"
+      ],
+      "optionsHi": [
+        "F11",
+        "F2",
+        "F7",
+        "F5"
+      ],
+      "correctIndex": 3,
+      "trick": "F5 = Refresh; Ctrl+F5 = Hard Refresh; F11 = Full Screen."
+    },
+    {
+      "id": "gs_cb2_049",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which computer shortcut opens 'Incognito / Private' window in Chrome?",
+      "questionHi": "Chrome में 'Incognito' विंडो खोलने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + Shift + T",
+        "Ctrl + N",
+        "Ctrl + T",
+        "Ctrl + Shift + N"
+      ],
+      "optionsHi": [
+        "Ctrl + Shift + T",
+        "Ctrl + N",
+        "Ctrl + T",
+        "Ctrl + Shift + N"
+      ],
+      "correctIndex": 3,
+      "trick": "Ctrl+Shift+N = Incognito; Ctrl+Shift+T = Reopen closed tab!"
+    },
+    {
+      "id": "gs_cb2_050",
+      "ruleId": 0,
+      "topic": "OS & Hardware",
+      "questionEn": "Which shortcut reopens the last closed browser tab?",
+      "questionHi": "ब्राउज़र में आखिरी बंद टैब को फिर से खोलने की शॉर्टकट कुंजी क्या है?",
+      "optionsEn": [
+        "Ctrl + T",
+        "Ctrl + H",
+        "Ctrl + Shift + T",
+        "Ctrl + W"
+      ],
+      "optionsHi": [
+        "Ctrl + T",
+        "Ctrl + H",
+        "Ctrl + Shift + T",
+        "Ctrl + W"
+      ],
+      "correctIndex": 2,
+      "trick": "Ctrl+W closes tab; Ctrl+Shift+T resurrects it!"
+    },
+    {
+      "id": "gs_cb2_051",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "On whose recommendation was the Reserve Bank of India (RBI) established in 1935?",
+      "questionHi": "1935 में भारतीय रिजर्व बैंक (RBI) की स्थापना किसकी सिफारिश पर हुई थी?",
+      "optionsEn": [
+        "Rangarajan Committee",
+        "Urjit Patel Committee",
+        "Narasimham Committee",
+        "Hilton Young Commission"
+      ],
+      "optionsHi": [
+        "Rangarajan Committee",
+        "Urjit Patel Committee",
+        "Narasimham Committee",
+        "Hilton Young Commission"
+      ],
+      "correctIndex": 3,
+      "trick": "Hilton Young Commission (1926) -> RBI Act 1934 -> Est. 1 April 1935 -> Nationalised 1 Jan 1949."
+    },
+    {
+      "id": "gs_cb2_052",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "When was the Reserve Bank of India nationalised?",
+      "questionHi": "भारतीय रिजर्व बैंक का राष्ट्रीयकरण कब किया गया था?",
+      "optionsEn": [
+        "1 April 1935",
+        "19 July 1969",
+        "1 January 1949",
+        "15 August 1947"
+      ],
+      "optionsHi": [
+        "1 April 1935",
+        "19 July 1969",
+        "1 January 1949",
+        "15 August 1947"
+      ],
+      "correctIndex": 2,
+      "trick": "1 Jan 1949 (first Indian Governor: C.D. Deshmukh)."
+    },
+    {
+      "id": "gs_cb2_053",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "Who was the first Indian Governor of the Reserve Bank of India?",
+      "questionHi": "भारतीय रिजर्व बैंक के पहले भारतीय गवर्नर कौन थे?",
+      "optionsEn": [
+        "Benegal Rama Rau",
+        "C. D. Deshmukh",
+        "Manmohan Singh",
+        "Sir Osborne Smith"
+      ],
+      "optionsHi": [
+        "Benegal Rama Rau",
+        "C. D. Deshmukh",
+        "Manmohan Singh",
+        "Sir Osborne Smith"
+      ],
+      "correctIndex": 1,
+      "trick": "1st Governor overall = Sir Osborne Smith; 1st Indian = C.D. Deshmukh."
+    },
+    {
+      "id": "gs_cb2_054",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "How many members are there in the Monetary Policy Committee (MPC) of RBI?",
+      "questionHi": "RBI की मौद्रिक नीति समिति (MPC) में कितने सदस्य होते हैं?",
+      "optionsEn": [
+        "8 members",
+        "5 members",
+        "6 members (3 RBI + 3 Govt)",
+        "4 members"
+      ],
+      "optionsHi": [
+        "8 members",
+        "5 members",
+        "6 members (3 RBI + 3 Govt)",
+        "4 members"
+      ],
+      "correctIndex": 2,
+      "trick": "6 members; RBI Governor is ex-officio Chairperson with casting vote."
+    },
+    {
+      "id": "gs_cb2_055",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "What is the rate at which RBI lends short-term money to commercial banks against government securities?",
+      "questionHi": "वह दर जिस पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है, क्या कहलाती है?",
+      "optionsEn": [
+        "CRR",
+        "Bank Rate",
+        "Repo Rate",
+        "Reverse Repo Rate"
+      ],
+      "optionsHi": [
+        "CRR",
+        "Bank Rate",
+        "Repo Rate",
+        "Reverse Repo Rate"
+      ],
+      "correctIndex": 2,
+      "trick": "Repo = Repurchase Option (short-term RBI -> Bank lending rate)."
+    },
+    {
+      "id": "gs_cb2_056",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "What is the minimum percentage of NDTL that banks must keep as CASH with RBI (earns 0% interest)?",
+      "questionHi": "NDTL का वह न्यूनतम प्रतिशत जिसे बैंकों को RBI के पास नकद रखना होता है (0% ब्याज), क्या कहलाता है?",
+      "optionsEn": [
+        "Repo Rate",
+        "CRR (Cash Reserve Ratio)",
+        "MSF",
+        "SLR (Statutory Liquidity Ratio)"
+      ],
+      "optionsHi": [
+        "Repo Rate",
+        "CRR (Cash Reserve Ratio)",
+        "MSF",
+        "SLR (Statutory Liquidity Ratio)"
+      ],
+      "correctIndex": 1,
+      "trick": "CRR = Cash with RBI (0% interest); SLR = Cash/Gold/G-Sec with bank itself."
+    },
+    {
+      "id": "gs_cb2_057",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "Which facility allows scheduled banks to borrow overnight from RBI in emergencies (above Repo)?",
+      "questionHi": "कौन सी सुविधा बैंकों को आपात स्थिति में RBI से ओवरनाइट ऋण लेने की अनुमति देती है?",
+      "optionsEn": [
+        "OMO",
+        "MSF (Marginal Standing Facility)",
+        "LAF",
+        "SDF"
+      ],
+      "optionsHi": [
+        "OMO",
+        "MSF (Marginal Standing Facility)",
+        "LAF",
+        "SDF"
+      ],
+      "correctIndex": 1,
+      "trick": "MSF = Overnight emergency window (usually Repo + 25 bps); SDF = Standing Deposit Facility (floor, Repo - 25 bps)."
+    },
+    {
+      "id": "gs_cb2_058",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "What does 'OMO' stand for in RBI's monetary policy tools?",
+      "questionHi": "RBI के मौद्रिक नीति उपकरणों में 'OMO' का क्या अर्थ है?",
+      "optionsEn": [
+        "Official Market Obligation",
+        "Online Money Order",
+        "Operational Monetary Output",
+        "Open Market Operations"
+      ],
+      "optionsHi": [
+        "Official Market Obligation",
+        "Online Money Order",
+        "Operational Monetary Output",
+        "Open Market Operations"
+      ],
+      "correctIndex": 3,
+      "trick": "Buying/selling Govt securities in open market to manage liquidity."
+    },
+    {
+      "id": "gs_cb2_059",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "What is the maximum denomination of banknote RBI is legally permitted to print under RBI Act Sec 24?",
+      "questionHi": "RBI अधिनियम की धारा 24 के तहत RBI अधिकतम कितने मूल्य का नोट छाप सकता है?",
+      "optionsEn": [
+        "₹5,000",
+        "₹10,000",
+        "₹20,000",
+        "₹2,000"
+      ],
+      "optionsHi": [
+        "₹5,000",
+        "₹10,000",
+        "₹20,000",
+        "₹2,000"
+      ],
+      "correctIndex": 1,
+      "trick": "RBI Act Sec 24 allows max ₹10,000 note; Coins max ₹1,000 under Coinage Act."
+    },
+    {
+      "id": "gs_cb2_060",
+      "ruleId": 0,
+      "topic": "RBI Basics",
+      "questionEn": "Who signs the ₹1 currency note in India?",
+      "questionHi": "भारत में ₹1 के नोट पर किसके हस्ताक्षर होते हैं?",
+      "optionsEn": [
+        "President of India",
+        "RBI Governor",
+        "Finance Secretary of India",
+        "Finance Minister"
+      ],
+      "optionsHi": [
+        "President of India",
+        "RBI Governor",
+        "Finance Secretary of India",
+        "Finance Minister"
+      ],
+      "correctIndex": 2,
+      "trick": "₹1 note & all coins issued by Ministry of Finance (signed by Finance Secretary); ₹2+ by RBI Governor."
+    },
+    {
+      "id": "gs_cb2_061",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "What does 'NPCI' stand for?",
+      "questionHi": "'NPCI' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "National Payments Corporation of India",
+        "National Private Clearing Institution",
+        "National Public Credit Institute",
+        "New Payment Clearing Interface"
+      ],
+      "optionsHi": [
+        "National Payments Corporation of India",
+        "National Private Clearing Institution",
+        "National Public Credit Institute",
+        "New Payment Clearing Interface"
+      ],
+      "correctIndex": 0,
+      "trick": "NPCI (est. 2008, HQ Mumbai) runs UPI, RuPay, IMPS, FASTag, AePS, NACH, BBPS."
+    },
+    {
+      "id": "gs_cb2_062",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "What is the minimum transaction limit for RTGS (Real Time Gross Settlement)?",
+      "questionHi": "RTGS (रियल टाइम ग्रॉस सेटलमेंट) के लिए न्यूनतम लेनदेन सीमा क्या है?",
+      "optionsEn": [
+        "No minimum limit",
+        "₹2 lakh",
+        "₹50,000",
+        "₹1 lakh"
+      ],
+      "optionsHi": [
+        "No minimum limit",
+        "₹2 lakh",
+        "₹50,000",
+        "₹1 lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "RTGS = Min ₹2 lakh, No max limit (24×7); NEFT = No min, No max limit (24×7)."
+    },
+    {
+      "id": "gs_cb2_063",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "How many alphanumeric characters are in an IFSC code?",
+      "questionHi": "IFSC कोड में कितने अल्फ़ान्यूमेरिक अक्षर होते हैं?",
+      "optionsEn": [
+        "11 characters",
+        "9 characters",
+        "12 characters",
+        "10 characters"
+      ],
+      "optionsHi": [
+        "11 characters",
+        "9 characters",
+        "12 characters",
+        "10 characters"
+      ],
+      "correctIndex": 0,
+      "trick": "IFSC = 11 chars (First 4 = Bank, 5th = always 0, Last 6 = Branch)."
+    },
+    {
+      "id": "gs_cb2_064",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "How many digits are in a MICR code printed on cheques?",
+      "questionHi": "चेक पर मुद्रित MICR कोड में कितने अंक होते हैं?",
+      "optionsEn": [
+        "11 digits",
+        "8 digits",
+        "9 digits",
+        "12 digits"
+      ],
+      "optionsHi": [
+        "11 digits",
+        "8 digits",
+        "9 digits",
+        "12 digits"
+      ],
+      "correctIndex": 2,
+      "trick": "MICR = 9 digits (3 City + 3 Bank + 3 Branch)."
+    },
+    {
+      "id": "gs_cb2_065",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "How many characters are in a SWIFT / BIC code used for international wire transfers?",
+      "questionHi": "अंतर्राष्ट्रीय धन हस्तांतरण के लिए SWIFT कोड में कितने अक्षर होते हैं?",
+      "optionsEn": [
+        "9 or 10 characters",
+        "6 or 8 characters",
+        "8 or 11 characters",
+        "12 or 16 characters"
+      ],
+      "optionsHi": [
+        "9 or 10 characters",
+        "6 or 8 characters",
+        "8 or 11 characters",
+        "12 or 16 characters"
+      ],
+      "correctIndex": 2,
+      "trick": "SWIFT = Society for Worldwide Interbank Financial Telecommunication (8 or 11 chars)."
+    },
+    {
+      "id": "gs_cb2_066",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "What is the UPI Lite per-transaction limit and total wallet limit (revised by RBI)?",
+      "questionHi": "RBI द्वारा संशोधित UPI Lite की प्रति-लेनदेन सीमा और कुल वॉलेट सीमा क्या है?",
+      "optionsEn": [
+        "₹2,000 per txn / ₹10,000 wallet",
+        "₹500 per txn / ₹2,000 wallet",
+        "₹500 per txn / ₹5,000 wallet",
+        "₹1,000 per txn / ₹5,000 wallet"
+      ],
+      "optionsHi": [
+        "₹2,000 per txn / ₹10,000 wallet",
+        "₹500 per txn / ₹2,000 wallet",
+        "₹500 per txn / ₹5,000 wallet",
+        "₹1,000 per txn / ₹5,000 wallet"
+      ],
+      "correctIndex": 3,
+      "trick": "UPI Lite raised from ₹500/₹2,000 to ₹1,000 per txn & ₹5,000 wallet; UPI123Pay raised to ₹10,000."
+    },
+    {
+      "id": "gs_cb2_067",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "What is the per-transaction limit for UPI in Tax payments, Hospitals & Education?",
+      "questionHi": "टैक्स भुगतान, अस्पताल और शिक्षा में UPI की प्रति-लेनदेन सीमा क्या है?",
+      "optionsEn": [
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh",
+        "₹1 lakh"
+      ],
+      "optionsHi": [
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh",
+        "₹1 lakh"
+      ],
+      "correctIndex": 1,
+      "trick": "Normal UPI = ₹1 lakh; Capital markets/Insurance = ₹2 lakh; Tax/Hospitals/Education/IPO = ₹5 lakh."
+    },
+    {
+      "id": "gs_cb2_068",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "What does 'AePS' stand for in financial inclusion?",
+      "questionHi": "वित्तीय समावेशन में 'AePS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Aadhaar Easy Processing System",
+        "All-India Easy Pay System",
+        "Aadhaar Enabled Payment System",
+        "Automated Electronic Payment Service"
+      ],
+      "optionsHi": [
+        "Aadhaar Easy Processing System",
+        "All-India Easy Pay System",
+        "Aadhaar Enabled Payment System",
+        "Automated Electronic Payment Service"
+      ],
+      "correctIndex": 2,
+      "trick": "AePS lets customers transact using Aadhaar + Biometrics at micro-ATMs."
+    },
+    {
+      "id": "gs_cb2_069",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "What does 'NACH' stand for in recurring bank payments?",
+      "questionHi": "आवर्ती बैंक भुगतानों में 'NACH' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "National Annual Clearing Hub",
+        "New Automated Cheque House",
+        "National Account Credit Hub",
+        "National Automated Clearing House"
+      ],
+      "optionsHi": [
+        "National Annual Clearing Hub",
+        "New Automated Cheque House",
+        "National Account Credit Hub",
+        "National Automated Clearing House"
+      ],
+      "correctIndex": 3,
+      "trick": "NACH handles bulk subsidies, salaries, EMIs, SIPs."
+    },
+    {
+      "id": "gs_cb2_070",
+      "ruleId": 0,
+      "topic": "NPCI & Payments",
+      "questionEn": "What is the maximum deposit insurance cover provided by DICGC per depositor per bank?",
+      "questionHi": "DICGC द्वारा प्रति जमाकर्ता प्रति बैंक अधिकतम कितना जमा बीमा कवर दिया जाता है?",
+      "optionsEn": [
+        "₹1 lakh",
+        "₹10 lakh",
+        "₹5 lakh",
+        "₹2 lakh"
+      ],
+      "optionsHi": [
+        "₹1 lakh",
+        "₹10 lakh",
+        "₹5 lakh",
+        "₹2 lakh"
+      ],
+      "correctIndex": 2,
+      "trick": "DICGC (RBI wholly-owned subsidiary) insures up to ₹5 lakh (principal + interest)."
+    },
+    {
+      "id": "gs_cb2_071",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "After how many days of overdue principal/interest is a loan classified as an NPA?",
+      "questionHi": "मूलधन/ब्याज कितने दिनों तक बकाया रहने पर ऋण को NPA (गैर-निष्पादित परिसंपत्ति) माना जाता है?",
+      "optionsEn": [
+        "60 days",
+        "30 days",
+        "180 days",
+        "90 days"
+      ],
+      "optionsHi": [
+        "60 days",
+        "30 days",
+        "180 days",
+        "90 days"
+      ],
+      "correctIndex": 3,
+      "trick": "90 days overdue = NPA (Sub-standard up to 12 months -> Doubtful -> Loss)."
+    },
+    {
+      "id": "gs_cb2_072",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the validity period of a bank cheque from its date of issue?",
+      "questionHi": "जारी होने की तारीख से बैंक चेक की वैधता अवधि कितनी होती है?",
+      "optionsEn": [
+        "3 months",
+        "6 months",
+        "1 month",
+        "12 months"
+      ],
+      "optionsHi": [
+        "3 months",
+        "6 months",
+        "1 month",
+        "12 months"
+      ],
+      "correctIndex": 0,
+      "trick": "3 months (stale cheque after 3 months)."
+    },
+    {
+      "id": "gs_cb2_073",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is a 'Nostro' account in international banking?",
+      "questionHi": "अंतर्राष्ट्रीय बैंकिंग में 'Nostro' खाता क्या है?",
+      "optionsEn": [
+        "Zero-balance savings account",
+        "Our account with you (Indian bank's account in a foreign bank)",
+        "Their account with them",
+        "Your account with us"
+      ],
+      "optionsHi": [
+        "Zero-balance savings account",
+        "Our account with you (Indian bank's account in a foreign bank)",
+        "Their account with them",
+        "Your account with us"
+      ],
+      "correctIndex": 1,
+      "trick": "Nostro = 'Ours' (with foreign bank); Vostro = 'Yours' (foreign bank's account in India); Loro = 'Theirs'."
+    },
+    {
+      "id": "gs_cb2_074",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is a 'Vostro' account?",
+      "questionHi": "'Vostro' खाता क्या होता है?",
+      "optionsEn": [
+        "Joint NRI account",
+        "Your account with us (Foreign bank's account held in an Indian bank)",
+        "Escrow account",
+        "Our account with you"
+      ],
+      "optionsHi": [
+        "Joint NRI account",
+        "Your account with us (Foreign bank's account held in an Indian bank)",
+        "Escrow account",
+        "Our account with you"
+      ],
+      "correctIndex": 1,
+      "trick": "Vostro = Foreign bank's Rupee account in India (used in INR international trade)."
+    },
+    {
+      "id": "gs_cb2_075",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the Priority Sector Lending (PSL) target for Domestic Scheduled Commercial Banks?",
+      "questionHi": "घरेलू अनुसूचित वाणिज्यिक बैंकों के लिए प्राथमिकता क्षेत्र ऋण (PSL) लक्ष्य कितना है?",
+      "optionsEn": [
+        "40% of ANBC",
+        "75% of ANBC",
+        "25% of ANBC",
+        "50% of ANBC"
+      ],
+      "optionsHi": [
+        "40% of ANBC",
+        "75% of ANBC",
+        "25% of ANBC",
+        "50% of ANBC"
+      ],
+      "correctIndex": 0,
+      "trick": "Domestic banks = 40%; RRBs & Small Finance Banks = 75% of ANBC!"
+    },
+    {
+      "id": "gs_cb2_076",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the Priority Sector Lending (PSL) target for Small Finance Banks (SFBs) and RRBs?",
+      "questionHi": "लघु वित्त बैंकों (SFBs) और RRBs के लिए PSL लक्ष्य कितना है?",
+      "optionsEn": [
+        "60% of ANBC",
+        "50% of ANBC",
+        "40% of ANBC",
+        "75% of ANBC"
+      ],
+      "optionsHi": [
+        "60% of ANBC",
+        "50% of ANBC",
+        "40% of ANBC",
+        "75% of ANBC"
+      ],
+      "correctIndex": 3,
+      "trick": "SFBs & RRBs = 75% PSL (focused on inclusion)."
+    },
+    {
+      "id": "gs_cb2_077",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the maximum end-of-day balance a customer can hold in a Payments Bank account?",
+      "questionHi": "पेमेंट्स बैंक खाते में ग्राहक दिन के अंत में अधिकतम कितनी राशि रख सकता है?",
+      "optionsEn": [
+        "No limit",
+        "₹1 lakh",
+        "₹5 lakh",
+        "₹2 lakh"
+      ],
+      "optionsHi": [
+        "No limit",
+        "₹1 lakh",
+        "₹5 lakh",
+        "₹2 lakh"
+      ],
+      "correctIndex": 3,
+      "trick": "Payments Banks (Nachiket Mor Committee): Max ₹2 lakh balance, CANNOT issue loans or credit cards!"
+    },
+    {
+      "id": "gs_cb2_078",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Which Committee recommended the setting up of Payments Banks and Small Finance Banks?",
+      "questionHi": "पेमेंट्स बैंक और स्मॉल फाइनेंस बैंक की स्थापना की सिफारिश किस समिति ने की?",
+      "optionsEn": [
+        "Narasimham Committee",
+        "Usha Thorat Committee",
+        "Nachiket Mor Committee",
+        "Bimal Jalan Committee"
+      ],
+      "optionsHi": [
+        "Narasimham Committee",
+        "Usha Thorat Committee",
+        "Nachiket Mor Committee",
+        "Bimal Jalan Committee"
+      ],
+      "correctIndex": 2,
+      "trick": "Nachiket Mor = Payments Banks (financial inclusion); Usha Thorat = Small Finance Banks."
+    },
+    {
+      "id": "gs_cb2_079",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "In which year were 14 major Indian banks nationalised?",
+      "questionHi": "भारत में 14 प्रमुख बैंकों का राष्ट्रीयकरण किस वर्ष हुआ?",
+      "optionsEn": [
+        "1949",
+        "1980",
+        "1969 (19 July)",
+        "1955"
+      ],
+      "optionsHi": [
+        "1949",
+        "1980",
+        "1969 (19 July)",
+        "1955"
+      ],
+      "correctIndex": 2,
+      "trick": "19 July 1969 = 14 banks (deposits ≥ ₹50 Cr); 15 April 1980 = 6 more banks (≥ ₹200 Cr)."
+    },
+    {
+      "id": "gs_cb2_080",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "In which year was the Imperial Bank of India nationalised to form State Bank of India (SBI)?",
+      "questionHi": "इंपीरियल बैंक ऑफ इंडिया का राष्ट्रीयकरण कर SBI कब बनाया गया?",
+      "optionsEn": [
+        "1 July 1955",
+        "1 April 1935",
+        "1 January 1949",
+        "19 July 1969"
+      ],
+      "optionsHi": [
+        "1 July 1955",
+        "1 April 1935",
+        "1 January 1949",
+        "19 July 1969"
+      ],
+      "correctIndex": 0,
+      "trick": "1921 Imperial Bank (3 Presidency banks merged) -> 1 July 1955 SBI (Gorwala Committee)."
+    },
+    {
+      "id": "gs_cb2_081",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "When was NABARD established and on whose recommendation?",
+      "questionHi": "NABARD की स्थापना कब और किसकी सिफारिश पर हुई?",
+      "optionsEn": [
+        "2 April 1990 (Narasimham)",
+        "19 July 1969 (Hilton Young)",
+        "1 July 1955 (Gorwala)",
+        "12 July 1982 (B. Sivaraman Committee)"
+      ],
+      "optionsHi": [
+        "2 April 1990 (Narasimham)",
+        "19 July 1969 (Hilton Young)",
+        "1 July 1955 (Gorwala)",
+        "12 July 1982 (B. Sivaraman Committee)"
+      ],
+      "correctIndex": 3,
+      "trick": "NABARD = 12 July 1982, HQ Mumbai, B. Sivaraman Committee (CRAFICARD)."
+    },
+    {
+      "id": "gs_cb2_082",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Where is the headquarters of SIDBI (Small Industries Development Bank of India)?",
+      "questionHi": "SIDBI (भारतीय लघु उद्योग विकास बैंक) का मुख्यालय कहाँ है?",
+      "optionsEn": [
+        "Lucknow",
+        "Mumbai",
+        "Bengaluru",
+        "New Delhi"
+      ],
+      "optionsHi": [
+        "Lucknow",
+        "Mumbai",
+        "Bengaluru",
+        "New Delhi"
+      ],
+      "correctIndex": 0,
+      "trick": "Almost all banking HQs are Mumbai, EXCEPT SIDBI = Lucknow (est. 2 April 1990)!"
+    },
+    {
+      "id": "gs_cb2_083",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Where is the headquarters of IRDAI (Insurance Regulatory and Development Authority of India)?",
+      "questionHi": "IRDAI का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New Delhi",
+        "Mumbai",
+        "Chennai",
+        "Hyderabad"
+      ],
+      "optionsHi": [
+        "New Delhi",
+        "Mumbai",
+        "Chennai",
+        "Hyderabad"
+      ],
+      "correctIndex": 3,
+      "trick": "IRDAI = Hyderabad (est. 1999, Malhotra Committee)."
+    },
+    {
+      "id": "gs_cb2_084",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Where is the headquarters of SEBI (Securities and Exchange Board of India)?",
+      "questionHi": "SEBI का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "New Delhi",
+        "Ahmedabad",
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "optionsHi": [
+        "New Delhi",
+        "Ahmedabad",
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "correctIndex": 3,
+      "trick": "SEBI = Est. 1988, Statutory status 1992 (SEBI Act), HQ Mumbai."
+    },
+    {
+      "id": "gs_cb2_085",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Where is the headquarters of PFRDA (Pension Fund Regulatory and Development Authority)?",
+      "questionHi": "PFRDA का मुख्यालय कहाँ स्थित है?",
+      "optionsEn": [
+        "Mumbai",
+        "New Delhi",
+        "Hyderabad",
+        "Lucknow"
+      ],
+      "optionsHi": [
+        "Mumbai",
+        "New Delhi",
+        "Hyderabad",
+        "Lucknow"
+      ],
+      "correctIndex": 1,
+      "trick": "PFRDA (regulates NPS & APY) = New Delhi."
+    },
+    {
+      "id": "gs_cb2_086",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the ownership share pattern of Regional Rural Banks (RRBs)?",
+      "questionHi": "क्षेत्रीय ग्रामीण बैंकों (RRBs) में स्वामित्व हिस्सेदारी का अनुपात क्या है?",
+      "optionsEn": [
+        "50% Central : 35% State : 15% Sponsor",
+        "60% Central : 20% State : 20% Sponsor",
+        "40% Central : 30% State : 30% Sponsor",
+        "50% Central Govt : 15% State Govt : 35% Sponsor Bank"
+      ],
+      "optionsHi": [
+        "50% Central : 35% State : 15% Sponsor",
+        "60% Central : 20% State : 20% Sponsor",
+        "40% Central : 30% State : 30% Sponsor",
+        "50% Central Govt : 15% State Govt : 35% Sponsor Bank"
+      ],
+      "correctIndex": 3,
+      "trick": "50 : 15 : 35 (Centre 50, State 15, Sponsor Bank 35). First RRB = Prathama Bank (Moradabad, 2 Oct 1975)."
+    },
+    {
+      "id": "gs_cb2_087",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the minimum paid-up capital required to set up a Small Finance Bank (SFB)?",
+      "questionHi": "स्मॉल फाइनेंस बैंक (SFB) शुरू करने के लिए न्यूनतम चुकता पूंजी कितनी चाहिए?",
+      "optionsEn": [
+        "₹500 crore",
+        "₹200 crore",
+        "₹1,000 crore",
+        "₹100 crore"
+      ],
+      "optionsHi": [
+        "₹500 crore",
+        "₹200 crore",
+        "₹1,000 crore",
+        "₹100 crore"
+      ],
+      "correctIndex": 1,
+      "trick": "Payments Bank = ₹100 Cr; Small Finance Bank = ₹200 Cr; Universal Bank = ₹1,000 Cr."
+    },
+    {
+      "id": "gs_cb2_088",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'PCA' stand for in RBI's banking supervision framework?",
+      "questionHi": "RBI के बैंकिंग पर्यवेक्षण ढांचे में 'PCA' का क्या अर्थ है?",
+      "optionsEn": [
+        "Public Credit Audit",
+        "Primary Capital Assessment",
+        "Payment Clearing Authority",
+        "Prompt Corrective Action"
+      ],
+      "optionsHi": [
+        "Public Credit Audit",
+        "Primary Capital Assessment",
+        "Payment Clearing Authority",
+        "Prompt Corrective Action"
+      ],
+      "correctIndex": 3,
+      "trick": "PCA triggers when a bank breaches CRAR, Net NPA, or Leverage thresholds."
+    },
+    {
+      "id": "gs_cb2_089",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Under Basel III norms, what is the minimum Capital to Risk-Weighted Assets Ratio (CRAR) mandated by RBI in India?",
+      "questionHi": "बेसल III मानदंडों के तहत भारत में RBI द्वारा अनिवार्य न्यूनतम CRAR कितना है?",
+      "optionsEn": [
+        "12%",
+        "8%",
+        "9% (plus 2.5% CCB = 11.5%)",
+        "6%"
+      ],
+      "optionsHi": [
+        "12%",
+        "8%",
+        "9% (plus 2.5% CCB = 11.5%)",
+        "6%"
+      ],
+      "correctIndex": 2,
+      "trick": "Global Basel III = 8%, RBI India stricter = 9% (+ 2.5% Capital Conservation Buffer = 11.5%)."
+    },
+    {
+      "id": "gs_cb2_090",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'SARFAESI' Act (2002) empower banks to do?",
+      "questionHi": "SARFAESI अधिनियम (2002) बैंकों को क्या अधिकार देता है?",
+      "optionsEn": [
+        "Recover secured NPAs by seizing/auctioning collateral without court intervention",
+        "Issue cryptocurrency",
+        "Regulate stock exchanges",
+        "Print currency notes"
+      ],
+      "optionsHi": [
+        "Recover secured NPAs by seizing/auctioning collateral without court intervention",
+        "Issue cryptocurrency",
+        "Regulate stock exchanges",
+        "Print currency notes"
+      ],
+      "correctIndex": 0,
+      "trick": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002."
+    },
+    {
+      "id": "gs_cb2_091",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the maturity period of Treasury Bills (T-Bills) issued by the Government of India?",
+      "questionHi": "भारत सरकार द्वारा जारी ट्रेजरी बिल (T-Bills) की परिपक्वता अवधि क्या होती है?",
+      "optionsEn": [
+        "91 days, 182 days, and 364 days",
+        "7 days, 14 days, 28 days",
+        "1 year, 3 years, 5 years",
+        "30, 60, and 90 days"
+      ],
+      "optionsHi": [
+        "91 days, 182 days, and 364 days",
+        "7 days, 14 days, 28 days",
+        "1 year, 3 years, 5 years",
+        "30, 60, and 90 days"
+      ],
+      "correctIndex": 0,
+      "trick": "T-Bills = Short-term (< 1 year), zero-coupon securities (91, 182, 364 days)."
+    },
+    {
+      "id": "gs_cb2_092",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'Call Money' in the Indian Money Market?",
+      "questionHi": "भारतीय मुद्रा बाजार में 'कॉल मनी' (Call Money) क्या है?",
+      "optionsEn": [
+        "Borrowing for 2 to 14 days",
+        "Long-term corporate bond",
+        "Borrowing for 15 to 364 days",
+        "Inter-bank overnight borrowing (1 day)"
+      ],
+      "optionsHi": [
+        "Borrowing for 2 to 14 days",
+        "Long-term corporate bond",
+        "Borrowing for 15 to 364 days",
+        "Inter-bank overnight borrowing (1 day)"
+      ],
+      "correctIndex": 3,
+      "trick": "Call = 1 day; Notice = 2-14 days; Term = >14 days."
+    },
+    {
+      "id": "gs_cb2_093",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the 'Banking Ombudsman' unified scheme launched by RBI in 2021?",
+      "questionHi": "2021 में RBI द्वारा शुरू की गई एकीकृत लोकपाल योजना क्या है?",
+      "optionsEn": [
+        "Jan Dhan Grievance Portal",
+        "Reserve Bank – Integrated Ombudsman Scheme (RB-IOS)",
+        "Digital Banking Redressal Act",
+        "One Nation One Bank Scheme"
+      ],
+      "optionsHi": [
+        "Jan Dhan Grievance Portal",
+        "Reserve Bank – Integrated Ombudsman Scheme (RB-IOS)",
+        "Digital Banking Redressal Act",
+        "One Nation One Bank Scheme"
+      ],
+      "correctIndex": 1,
+      "trick": "RB-IOS (One Nation One Ombudsman), max compensation up to ₹20 lakh (+ ₹1 lakh mental agony)."
+    },
+    {
+      "id": "gs_cb2_094",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "Which Committee is famous for Banking Sector Reforms (1991 & 1998)?",
+      "questionHi": "बैंकिंग क्षेत्र के सुधारों (1991 और 1998) के लिए कौन सी समिति प्रसिद्ध है?",
+      "optionsEn": [
+        "M. Narasimham Committee",
+        "A. C. Shah Committee",
+        "Y. H. Malegam Committee",
+        "Bimal Jalan Committee"
+      ],
+      "optionsHi": [
+        "M. Narasimham Committee",
+        "A. C. Shah Committee",
+        "Y. H. Malegam Committee",
+        "Bimal Jalan Committee"
+      ],
+      "correctIndex": 0,
+      "trick": "Narasimham I (1991) & II (1998) = Father of Indian Banking Reforms."
+    },
+    {
+      "id": "gs_cb2_095",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'CASA' ratio in banking?",
+      "questionHi": "बैंकिंग में 'CASA' अनुपात क्या होता है?",
+      "optionsEn": [
+        "Credit And Savings Assessment",
+        "Cash Against Security Assets",
+        "Current Account Savings Account ratio",
+        "Capital Adequacy Savings Account"
+      ],
+      "optionsHi": [
+        "Credit And Savings Assessment",
+        "Cash Against Security Assets",
+        "Current Account Savings Account ratio",
+        "Capital Adequacy Savings Account"
+      ],
+      "correctIndex": 2,
+      "trick": "Higher CASA = cheaper funds for bank (0% on Current, low interest on Savings)."
+    },
+    {
+      "id": "gs_cb2_096",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'MCLR' stand for in bank lending rates?",
+      "questionHi": "बैंक ऋण दरों में 'MCLR' का क्या अर्थ है?",
+      "optionsEn": [
+        "Minimum Credit Limit Ratio",
+        "Marginal Cost of Funds based Lending Rate",
+        "Monetary Cash Lending Rate",
+        "Market Cost Loan Rate"
+      ],
+      "optionsHi": [
+        "Minimum Credit Limit Ratio",
+        "Marginal Cost of Funds based Lending Rate",
+        "Monetary Cash Lending Rate",
+        "Market Cost Loan Rate"
+      ],
+      "correctIndex": 1,
+      "trick": "MCLR replaced Base Rate in April 2016; now retail loans linked to EBLR (Repo)."
+    },
+    {
+      "id": "gs_cb2_097",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is the full form of 'CIBIL' (India's first credit information bureau)?",
+      "questionHi": "'CIBIL' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Commercial Credit & Interest Board Ltd",
+        "Credit Information Bureau (India) Limited",
+        "Corporate Investment Bureau of India Ltd",
+        "Central Indian Banking & Insurance Ltd"
+      ],
+      "optionsHi": [
+        "Commercial Credit & Interest Board Ltd",
+        "Credit Information Bureau (India) Limited",
+        "Corporate Investment Bureau of India Ltd",
+        "Central Indian Banking & Insurance Ltd"
+      ],
+      "correctIndex": 1,
+      "trick": "TransUnion CIBIL score ranges from 300 to 900 (750+ is good)."
+    },
+    {
+      "id": "gs_cb2_098",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'Green Shoe Option' in an IPO?",
+      "questionHi": "IPO में 'ग्रीन शू ऑप्शन' क्या होता है?",
+      "optionsEn": [
+        "Zero-brokerage listing",
+        "Over-allotment option to stabilize share price post-listing",
+        "Mandatory retail quota",
+        "Eco-friendly company IPO"
+      ],
+      "optionsHi": [
+        "Zero-brokerage listing",
+        "Over-allotment option to stabilize share price post-listing",
+        "Mandatory retail quota",
+        "Eco-friendly company IPO"
+      ],
+      "correctIndex": 1,
+      "trick": "Allows underwriters to sell up to 15% extra shares to stabilize price."
+    },
+    {
+      "id": "gs_cb2_099",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What is 'Stagflation' in economics?",
+      "questionHi": "अर्थशास्त्र में 'स्टैगफ्लेशन' (Stagflation) क्या है?",
+      "optionsEn": [
+        "Zero inflation + Full employment",
+        "Low inflation + High growth",
+        "Falling prices + Rising wages",
+        "High inflation + Stagnant economic growth + High unemployment"
+      ],
+      "optionsHi": [
+        "Zero inflation + Full employment",
+        "Low inflation + High growth",
+        "Falling prices + Rising wages",
+        "High inflation + Stagnant economic growth + High unemployment"
+      ],
+      "correctIndex": 3,
+      "trick": "Stagnation + Inflation = Stagflation."
+    },
+    {
+      "id": "gs_cb2_100",
+      "ruleId": 0,
+      "topic": "Banking Terms",
+      "questionEn": "What does 'KCC' stand for in agricultural banking (launched 1998)?",
+      "questionHi": "कृषि बैंकिंग में 'KCC' (1998 में शुरू) का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Krishi Cooperative Credit",
+        "Kisan Cash Counter",
+        "Krishi Capital Corporation",
+        "Kisan Credit Card"
+      ],
+      "optionsHi": [
+        "Krishi Cooperative Credit",
+        "Kisan Cash Counter",
+        "Krishi Capital Corporation",
+        "Kisan Credit Card"
+      ],
+      "correctIndex": 3,
+      "trick": "KCC (1998, R.V. Gupta Committee) provides timely short-term credit to farmers."
+    }
+  ]
+}

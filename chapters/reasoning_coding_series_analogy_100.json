@@ -1,0 +1,2109 @@
+{
+  "id": "reasoning_coding_series_analogy_100",
+  "section": "reasoning",
+  "subject": "Reasoning",
+  "title": "Reasoning Mastery Vol-2: Number Series, Coding-Decoding & Analogy (100 PYQs)",
+  "subtitle": "SSC CGL/CHSL/RRB Most-Repeated Patterns • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_rs2_001",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 6, 12, 20, 30, ?",
+      "optionsEn": [
+        "44",
+        "47",
+        "42",
+        "40"
+      ],
+      "optionsHi": [
+        "44",
+        "47",
+        "42",
+        "40"
+      ],
+      "correctIndex": 2,
+      "trick": "+4, +6, +8, +10, +12 (or n²+n: 6²+6 = 42)"
+    },
+    {
+      "id": "q_rs2_002",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 7, 15, 31, 63, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 3, 7, 15, 31, 63, ?",
+      "optionsEn": [
+        "132",
+        "127",
+        "125",
+        "129"
+      ],
+      "optionsHi": [
+        "132",
+        "127",
+        "125",
+        "129"
+      ],
+      "correctIndex": 1,
+      "trick": "×2 + 1 pattern: 63×2 + 1 = 127"
+    },
+    {
+      "id": "q_rs2_003",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 5, 11, 23, 47, 95, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 5, 11, 23, 47, 95, ?",
+      "optionsEn": [
+        "191",
+        "193",
+        "196",
+        "189"
+      ],
+      "optionsHi": [
+        "191",
+        "193",
+        "196",
+        "189"
+      ],
+      "correctIndex": 0,
+      "trick": "×2 + 1 pattern: 95×2 + 1 = 191"
+    },
+    {
+      "id": "q_rs2_004",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 4, 9, 16, 25, 36, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 4, 9, 16, 25, 36, ?",
+      "optionsEn": [
+        "47",
+        "49",
+        "51",
+        "54"
+      ],
+      "optionsHi": [
+        "47",
+        "49",
+        "51",
+        "54"
+      ],
+      "correctIndex": 1,
+      "trick": "Consecutive Squares: 7² = 49"
+    },
+    {
+      "id": "q_rs2_005",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 8, 27, 64, 125, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 8, 27, 64, 125, ?",
+      "optionsEn": [
+        "214",
+        "216",
+        "221",
+        "218"
+      ],
+      "optionsHi": [
+        "214",
+        "216",
+        "221",
+        "218"
+      ],
+      "correctIndex": 1,
+      "trick": "Consecutive Cubes: 6³ = 216"
+    },
+    {
+      "id": "q_rs2_006",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 9, 28, 65, 126, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 9, 28, 65, 126, ?",
+      "optionsEn": [
+        "217",
+        "215",
+        "219",
+        "222"
+      ],
+      "optionsHi": [
+        "217",
+        "215",
+        "219",
+        "222"
+      ],
+      "correctIndex": 0,
+      "trick": "n³ + 1 pattern: 6³ + 1 = 217"
+    },
+    {
+      "id": "q_rs2_007",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 0, 7, 26, 63, 124, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 0, 7, 26, 63, 124, ?",
+      "optionsEn": [
+        "217",
+        "215",
+        "213",
+        "220"
+      ],
+      "optionsHi": [
+        "217",
+        "215",
+        "213",
+        "220"
+      ],
+      "correctIndex": 1,
+      "trick": "n³ - 1 pattern: 6³ - 1 = 215"
+    },
+    {
+      "id": "q_rs2_008",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 5, 10, 17, 26, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 5, 10, 17, 26, ?",
+      "optionsEn": [
+        "37",
+        "39",
+        "35",
+        "42"
+      ],
+      "optionsHi": [
+        "37",
+        "39",
+        "35",
+        "42"
+      ],
+      "correctIndex": 0,
+      "trick": "n² + 1 pattern: 6² + 1 = 37"
+    },
+    {
+      "id": "q_rs2_009",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 0, 3, 8, 15, 24, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 0, 3, 8, 15, 24, ?",
+      "optionsEn": [
+        "33",
+        "40",
+        "37",
+        "35"
+      ],
+      "optionsHi": [
+        "33",
+        "40",
+        "37",
+        "35"
+      ],
+      "correctIndex": 3,
+      "trick": "n² - 1 pattern: 6² - 1 = 35"
+    },
+    {
+      "id": "q_rs2_010",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 3, 5, 7, 11, 13, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 3, 5, 7, 11, 13, ?",
+      "optionsEn": [
+        "19",
+        "15",
+        "22",
+        "17"
+      ],
+      "optionsHi": [
+        "19",
+        "15",
+        "22",
+        "17"
+      ],
+      "correctIndex": 3,
+      "trick": "Prime Number Series: next prime after 13 is 17"
+    },
+    {
+      "id": "q_rs2_011",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 1, 2, 3, 5, 8, 13, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 1, 2, 3, 5, 8, 13, ?",
+      "optionsEn": [
+        "23",
+        "26",
+        "21",
+        "19"
+      ],
+      "optionsHi": [
+        "23",
+        "26",
+        "21",
+        "19"
+      ],
+      "correctIndex": 2,
+      "trick": "Fibonacci Series (sum of previous two): 8 + 13 = 21"
+    },
+    {
+      "id": "q_rs2_012",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 4, 9, 19, 39, 79, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 4, 9, 19, 39, 79, ?",
+      "optionsEn": [
+        "157",
+        "159",
+        "161",
+        "164"
+      ],
+      "optionsHi": [
+        "157",
+        "159",
+        "161",
+        "164"
+      ],
+      "correctIndex": 1,
+      "trick": "×2 + 1 pattern: 79×2 + 1 = 159"
+    },
+    {
+      "id": "q_rs2_013",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 100, 96, 87, 71, 46, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 100, 96, 87, 71, 46, ?",
+      "optionsEn": [
+        "10",
+        "8",
+        "15",
+        "12"
+      ],
+      "optionsHi": [
+        "10",
+        "8",
+        "15",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "Subtract squares (-2², -3², -4², -5², -6²): 46 - 36 = 10"
+    },
+    {
+      "id": "q_rs2_014",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 7, 10, 16, 28, 52, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 7, 10, 16, 28, 52, ?",
+      "optionsEn": [
+        "98",
+        "102",
+        "100",
+        "105"
+      ],
+      "optionsHi": [
+        "98",
+        "102",
+        "100",
+        "105"
+      ],
+      "correctIndex": 2,
+      "trick": "Differences double (+3, +6, +12, +24, +48): 52 + 48 = 100"
+    },
+    {
+      "id": "q_rs2_015",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 6, 18, 72, 360, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 3, 6, 18, 72, 360, ?",
+      "optionsEn": [
+        "2160",
+        "2165",
+        "2162",
+        "2158"
+      ],
+      "optionsHi": [
+        "2160",
+        "2165",
+        "2162",
+        "2158"
+      ],
+      "correctIndex": 0,
+      "trick": "Multiply by 2, 3, 4, 5, 6: 360 × 6 = 2160"
+    },
+    {
+      "id": "q_rs2_016",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 6, 18, 54, 162, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 6, 18, 54, 162, ?",
+      "optionsEn": [
+        "488",
+        "484",
+        "486",
+        "491"
+      ],
+      "optionsHi": [
+        "488",
+        "484",
+        "486",
+        "491"
+      ],
+      "correctIndex": 2,
+      "trick": "Geometric ×3: 162 × 3 = 486"
+    },
+    {
+      "id": "q_rs2_017",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 10, 15, 25, 40, 60, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 10, 15, 25, 40, 60, ?",
+      "optionsEn": [
+        "87",
+        "85",
+        "83",
+        "90"
+      ],
+      "optionsHi": [
+        "87",
+        "85",
+        "83",
+        "90"
+      ],
+      "correctIndex": 1,
+      "trick": "Differences +5, +10, +15, +20, +25: 60 + 25 = 85"
+    },
+    {
+      "id": "q_rs2_018",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 12, 22, 42, 72, 112, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 12, 22, 42, 72, 112, ?",
+      "optionsEn": [
+        "162",
+        "167",
+        "164",
+        "160"
+      ],
+      "optionsHi": [
+        "162",
+        "167",
+        "164",
+        "160"
+      ],
+      "correctIndex": 0,
+      "trick": "Differences +10, +20, +30, +40, +50: 112 + 50 = 162"
+    },
+    {
+      "id": "q_rs2_019",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 6, 13, 27, 55, 111, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 6, 13, 27, 55, 111, ?",
+      "optionsEn": [
+        "228",
+        "221",
+        "223",
+        "225"
+      ],
+      "optionsHi": [
+        "228",
+        "221",
+        "223",
+        "225"
+      ],
+      "correctIndex": 2,
+      "trick": "×2 + 1: 111×2 + 1 = 223"
+    },
+    {
+      "id": "q_rs2_020",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 11, 13, 17, 19, 23, 29, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 11, 13, 17, 19, 23, 29, ?",
+      "optionsEn": [
+        "31",
+        "29",
+        "36",
+        "33"
+      ],
+      "optionsHi": [
+        "31",
+        "29",
+        "36",
+        "33"
+      ],
+      "correctIndex": 0,
+      "trick": "Prime numbers: next prime after 29 is 31"
+    },
+    {
+      "id": "q_rs2_021",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 80, 70, 61, 53, 46, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 80, 70, 61, 53, 46, ?",
+      "optionsEn": [
+        "45",
+        "38",
+        "42",
+        "40"
+      ],
+      "optionsHi": [
+        "45",
+        "38",
+        "42",
+        "40"
+      ],
+      "correctIndex": 3,
+      "trick": "Differences -10, -9, -8, -7, -6: 46 - 6 = 40"
+    },
+    {
+      "id": "q_rs2_022",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 5, 10, 20, 40, 80, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 5, 10, 20, 40, 80, ?",
+      "optionsEn": [
+        "165",
+        "162",
+        "160",
+        "158"
+      ],
+      "optionsHi": [
+        "165",
+        "162",
+        "160",
+        "158"
+      ],
+      "correctIndex": 2,
+      "trick": "×2 each step: 80 × 2 = 160"
+    },
+    {
+      "id": "q_rs2_023",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 2, 6, 24, 120, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 2, 6, 24, 120, ?",
+      "optionsEn": [
+        "722",
+        "725",
+        "718",
+        "720"
+      ],
+      "optionsHi": [
+        "722",
+        "725",
+        "718",
+        "720"
+      ],
+      "correctIndex": 3,
+      "trick": "Factorial Series (1!, 2!, 3!, 4!, 5!, 6!): 120 × 6 = 720"
+    },
+    {
+      "id": "q_rs2_024",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 4, 16, 36, 64, 100, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 4, 16, 36, 64, 100, ?",
+      "optionsEn": [
+        "144",
+        "142",
+        "146",
+        "149"
+      ],
+      "optionsHi": [
+        "144",
+        "142",
+        "146",
+        "149"
+      ],
+      "correctIndex": 0,
+      "trick": "Even Squares (2², 4², 6², 8², 10², 12²): 144"
+    },
+    {
+      "id": "q_rs2_025",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 9, 25, 49, 81, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 9, 25, 49, 81, ?",
+      "optionsEn": [
+        "119",
+        "126",
+        "121",
+        "123"
+      ],
+      "optionsHi": [
+        "119",
+        "126",
+        "121",
+        "123"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd Squares (1², 3², 5², 7², 9², 11²): 121"
+    },
+    {
+      "id": "q_rs2_026",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 15, 30, 45, 60, 75, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 15, 30, 45, 60, 75, ?",
+      "optionsEn": [
+        "92",
+        "95",
+        "88",
+        "90"
+      ],
+      "optionsHi": [
+        "92",
+        "95",
+        "88",
+        "90"
+      ],
+      "correctIndex": 3,
+      "trick": "+15 arithmetic progression: 75 + 15 = 90"
+    },
+    {
+      "id": "q_rs2_027",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 9, 27, 81, 243, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 3, 9, 27, 81, 243, ?",
+      "optionsEn": [
+        "727",
+        "731",
+        "734",
+        "729"
+      ],
+      "optionsHi": [
+        "727",
+        "731",
+        "734",
+        "729"
+      ],
+      "correctIndex": 3,
+      "trick": "Powers of 3 (3⁶ = 729)"
+    },
+    {
+      "id": "q_rs2_028",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 2, 4, 8, 16, 32, 64, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 2, 4, 8, 16, 32, 64, ?",
+      "optionsEn": [
+        "130",
+        "126",
+        "128",
+        "133"
+      ],
+      "optionsHi": [
+        "130",
+        "126",
+        "128",
+        "133"
+      ],
+      "correctIndex": 2,
+      "trick": "Powers of 2 (2⁷ = 128)"
+    },
+    {
+      "id": "q_rs2_029",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 19, 23, 29, 31, 37, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 19, 23, 29, 31, 37, ?",
+      "optionsEn": [
+        "39",
+        "41",
+        "46",
+        "43"
+      ],
+      "optionsHi": [
+        "39",
+        "41",
+        "46",
+        "43"
+      ],
+      "correctIndex": 1,
+      "trick": "Consecutive Prime Numbers: next after 37 is 41"
+    },
+    {
+      "id": "q_rs2_030",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 50, 48, 44, 38, 30, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 50, 48, 44, 38, 30, ?",
+      "optionsEn": [
+        "20",
+        "22",
+        "25",
+        "18"
+      ],
+      "optionsHi": [
+        "20",
+        "22",
+        "25",
+        "18"
+      ],
+      "correctIndex": 0,
+      "trick": "Subtract even numbers (-2, -4, -6, -8, -10): 30 - 10 = 20"
+    },
+    {
+      "id": "q_rs2_031",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 8, 24, 12, 36, 18, 54, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 8, 24, 12, 36, 18, 54, ?",
+      "optionsEn": [
+        "25",
+        "32",
+        "27",
+        "29"
+      ],
+      "optionsHi": [
+        "25",
+        "32",
+        "27",
+        "29"
+      ],
+      "correctIndex": 2,
+      "trick": "Alternating ×3, ÷2: 54 ÷ 2 = 27"
+    },
+    {
+      "id": "q_rs2_032",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 1, 5, 14, 30, 55, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 5, 14, 30, 55, ?",
+      "optionsEn": [
+        "91",
+        "96",
+        "93",
+        "89"
+      ],
+      "optionsHi": [
+        "91",
+        "96",
+        "93",
+        "89"
+      ],
+      "correctIndex": 0,
+      "trick": "Add squares (+2², +3², +4², +5², +6²): 55 + 36 = 91"
+    },
+    {
+      "id": "q_rs2_033",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 7, 14, 28, 56, 112, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 7, 14, 28, 56, 112, ?",
+      "optionsEn": [
+        "229",
+        "226",
+        "222",
+        "224"
+      ],
+      "optionsHi": [
+        "229",
+        "226",
+        "222",
+        "224"
+      ],
+      "correctIndex": 3,
+      "trick": "×2 each step: 112 × 2 = 224"
+    },
+    {
+      "id": "q_rs2_034",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 99, 88, 77, 66, 55, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 99, 88, 77, 66, 55, ?",
+      "optionsEn": [
+        "49",
+        "44",
+        "42",
+        "46"
+      ],
+      "optionsHi": [
+        "49",
+        "44",
+        "42",
+        "46"
+      ],
+      "correctIndex": 1,
+      "trick": "-11 each step: 55 - 11 = 44"
+    },
+    {
+      "id": "q_rs2_035",
+      "ruleId": 0,
+      "topic": "Number Series",
+      "questionEn": "Find the next number in the series: 3, 5, 9, 17, 33, ?",
+      "questionHi": "श्रृंखला में अगली संख्या ज्ञात करें: 3, 5, 9, 17, 33, ?",
+      "optionsEn": [
+        "67",
+        "65",
+        "63",
+        "70"
+      ],
+      "optionsHi": [
+        "67",
+        "65",
+        "63",
+        "70"
+      ],
+      "correctIndex": 1,
+      "trick": "×2 - 1 (or +2, +4, +8, +16, +32): 33 + 32 = 65"
+    },
+    {
+      "id": "q_rs2_036",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'CAT' is written as 'DBU'. How is 'DOG' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'CAT' को 'DBU' लिखा जाता है। उसी कूट में 'DOG' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "FQI",
+        "EPH",
+        "DOG",
+        "GRJ"
+      ],
+      "optionsHi": [
+        "FQI",
+        "EPH",
+        "DOG",
+        "GRJ"
+      ],
+      "correctIndex": 1,
+      "trick": "Uniform Shift (+1) on every letter -> DOG becomes EPH!"
+    },
+    {
+      "id": "q_rs2_037",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'PEN' is written as 'RGP'. How is 'BOOK' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'PEN' को 'RGP' लिखा जाता है। उसी कूट में 'BOOK' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "CPPL",
+        "FSSO",
+        "ERRN",
+        "DQQM"
+      ],
+      "optionsHi": [
+        "CPPL",
+        "FSSO",
+        "ERRN",
+        "DQQM"
+      ],
+      "correctIndex": 3,
+      "trick": "Uniform Shift (+2) on every letter -> BOOK becomes DQQM!"
+    },
+    {
+      "id": "q_rs2_038",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'STAR' is written as 'TUBS'. How is 'MOON' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'STAR' को 'TUBS' लिखा जाता है। उसी कूट में 'MOON' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "PRRQ",
+        "OQQP",
+        "NPPO",
+        "MOON"
+      ],
+      "optionsHi": [
+        "PRRQ",
+        "OQQP",
+        "NPPO",
+        "MOON"
+      ],
+      "correctIndex": 2,
+      "trick": "Uniform Shift (+1) on every letter -> MOON becomes NPPO!"
+    },
+    {
+      "id": "q_rs2_039",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'GOLD' is written as 'IQNF'. How is 'IRON' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'GOLD' को 'IQNF' लिखा जाता है। उसी कूट में 'IRON' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "LURQ",
+        "MVSR",
+        "JSPO",
+        "KTQP"
+      ],
+      "optionsHi": [
+        "LURQ",
+        "MVSR",
+        "JSPO",
+        "KTQP"
+      ],
+      "correctIndex": 3,
+      "trick": "Uniform Shift (+2) on every letter -> IRON becomes KTQP!"
+    },
+    {
+      "id": "q_rs2_040",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'HAND' is written as 'KDQG'. How is 'FOOT' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'HAND' को 'KDQG' लिखा जाता है। उसी कूट में 'FOOT' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "JSSX",
+        "IRRW",
+        "KTTY",
+        "HQQV"
+      ],
+      "optionsHi": [
+        "JSSX",
+        "IRRW",
+        "KTTY",
+        "HQQV"
+      ],
+      "correctIndex": 1,
+      "trick": "Uniform Shift (+3) on every letter -> FOOT becomes IRRW!"
+    },
+    {
+      "id": "q_rs2_041",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'KING' is written as 'LJOH'. How is 'LION' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'KING' को 'LJOH' लिखा जाता है। उसी कूट में 'LION' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "OLRQ",
+        "NKQP",
+        "LION",
+        "MJPO"
+      ],
+      "optionsHi": [
+        "OLRQ",
+        "NKQP",
+        "LION",
+        "MJPO"
+      ],
+      "correctIndex": 3,
+      "trick": "Uniform Shift (+1) on every letter -> LION becomes MJPO!"
+    },
+    {
+      "id": "q_rs2_042",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'FISH' is written as 'HKUJ'. How is 'BIRD' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'FISH' को 'HKUJ' लिखा जाता है। उसी कूट में 'BIRD' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "ELUG",
+        "CJSE",
+        "DKTF",
+        "FMVH"
+      ],
+      "optionsHi": [
+        "ELUG",
+        "CJSE",
+        "DKTF",
+        "FMVH"
+      ],
+      "correctIndex": 2,
+      "trick": "Uniform Shift (+2) on every letter -> BIRD becomes DKTF!"
+    },
+    {
+      "id": "q_rs2_043",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'RAIN' is written as 'SBJO'. How is 'WIND' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'RAIN' को 'SBJO' लिखा जाता है। उसी कूट में 'WIND' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "XJOE",
+        "ZLQG",
+        "WIND",
+        "YKPF"
+      ],
+      "optionsHi": [
+        "XJOE",
+        "ZLQG",
+        "WIND",
+        "YKPF"
+      ],
+      "correctIndex": 0,
+      "trick": "Uniform Shift (+1) on every letter -> WIND becomes XJOE!"
+    },
+    {
+      "id": "q_rs2_044",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'FIRE' is written as 'ILUH'. How is 'COLD' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'FIRE' को 'ILUH' लिखा जाता है। उसी कूट में 'COLD' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "EQNF",
+        "FROG",
+        "GSPH",
+        "HTQI"
+      ],
+      "optionsHi": [
+        "EQNF",
+        "FROG",
+        "GSPH",
+        "HTQI"
+      ],
+      "correctIndex": 1,
+      "trick": "Uniform Shift (+3) on every letter -> COLD becomes FROG!"
+    },
+    {
+      "id": "q_rs2_045",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'TIME' is written as 'VKOG'. How is 'DATE' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'TIME' को 'VKOG' लिखा जाता है। उसी कूट में 'DATE' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "EBUF",
+        "FCVG",
+        "HEXI",
+        "GDWH"
+      ],
+      "optionsHi": [
+        "EBUF",
+        "FCVG",
+        "HEXI",
+        "GDWH"
+      ],
+      "correctIndex": 1,
+      "trick": "Uniform Shift (+2) on every letter -> DATE becomes FCVG!"
+    },
+    {
+      "id": "q_rs2_046",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'WORK' is written as 'VNQJ'. How is 'PLAY' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'WORK' को 'VNQJ' लिखा जाता है। उसी कूट में 'PLAY' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "QMBZ",
+        "NJYW",
+        "PLAY",
+        "OKZX"
+      ],
+      "optionsHi": [
+        "QMBZ",
+        "NJYW",
+        "PLAY",
+        "OKZX"
+      ],
+      "correctIndex": 3,
+      "trick": "Uniform Shift (-1) on every letter -> PLAY becomes OKZX!"
+    },
+    {
+      "id": "q_rs2_047",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'FAST' is written as 'EZRS'. How is 'SLOW' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'FAST' को 'EZRS' लिखा जाता है। उसी कूट में 'SLOW' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "QJMU",
+        "TMPX",
+        "SLOW",
+        "RKNV"
+      ],
+      "optionsHi": [
+        "QJMU",
+        "TMPX",
+        "SLOW",
+        "RKNV"
+      ],
+      "correctIndex": 3,
+      "trick": "Uniform Shift (-1) on every letter -> SLOW becomes RKNV!"
+    },
+    {
+      "id": "q_rs2_048",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'GOOD' is written as 'EMMB'. How is 'BEST' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'GOOD' को 'EMMB' लिखा जाता है। उसी कूट में 'BEST' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "BEST",
+        "ZCQR",
+        "YBPQ",
+        "ADRS"
+      ],
+      "optionsHi": [
+        "BEST",
+        "ZCQR",
+        "YBPQ",
+        "ADRS"
+      ],
+      "correctIndex": 1,
+      "trick": "Uniform Shift (-2) on every letter -> BEST becomes ZCQR!"
+    },
+    {
+      "id": "q_rs2_049",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'MIND' is written as 'NJOE'. How is 'SOUL' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'MIND' को 'NJOE' लिखा जाता है। उसी कूट में 'SOUL' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "UQWN",
+        "SOUL",
+        "VRXO",
+        "TPVM"
+      ],
+      "optionsHi": [
+        "UQWN",
+        "SOUL",
+        "VRXO",
+        "TPVM"
+      ],
+      "correctIndex": 3,
+      "trick": "Uniform Shift (+1) on every letter -> SOUL becomes TPVM!"
+    },
+    {
+      "id": "q_rs2_050",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a certain code, 'ROAD' is written as 'TQCF'. How is 'PATH' written in that code?",
+      "questionHi": "किसी कूट भाषा में 'ROAD' को 'TQCF' लिखा जाता है। उसी कूट में 'PATH' को कैसे लिखा जाएगा?",
+      "optionsEn": [
+        "TEXL",
+        "QBUI",
+        "RCVJ",
+        "SDWK"
+      ],
+      "optionsHi": [
+        "TEXL",
+        "QBUI",
+        "RCVJ",
+        "SDWK"
+      ],
+      "correctIndex": 2,
+      "trick": "Uniform Shift (+2) on every letter -> PATH becomes RCVJ!"
+    },
+    {
+      "id": "q_rs2_051",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'CAT' is coded as 'XZG'. How will 'DOG' be coded?",
+      "questionHi": "एक कूट भाषा में 'CAT' को 'XZG' लिखा जाता है। 'DOG' का कूट क्या होगा?",
+      "optionsEn": [
+        "VKS",
+        "WLT",
+        "XMU",
+        "GOD"
+      ],
+      "optionsHi": [
+        "VKS",
+        "WLT",
+        "XMU",
+        "GOD"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> DOG becomes WLT!"
+    },
+    {
+      "id": "q_rs2_052",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'KING' is coded as 'PRMT'. How will 'LION' be coded?",
+      "questionHi": "एक कूट भाषा में 'KING' को 'PRMT' लिखा जाता है। 'LION' का कूट क्या होगा?",
+      "optionsEn": [
+        "NOIL",
+        "ORLM",
+        "PSMN",
+        "NQKL"
+      ],
+      "optionsHi": [
+        "NOIL",
+        "ORLM",
+        "PSMN",
+        "NQKL"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> LION becomes ORLM!"
+    },
+    {
+      "id": "q_rs2_053",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'MAN' is coded as 'NZM'. How will 'BOY' be coded?",
+      "questionHi": "एक कूट भाषा में 'MAN' को 'NZM' लिखा जाता है। 'BOY' का कूट क्या होगा?",
+      "optionsEn": [
+        "YLB",
+        "ZMC",
+        "YOB",
+        "XKA"
+      ],
+      "optionsHi": [
+        "YLB",
+        "ZMC",
+        "YOB",
+        "XKA"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> BOY becomes YLB!"
+    },
+    {
+      "id": "q_rs2_054",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'SUN' is coded as 'HFM'. How will 'DAY' be coded?",
+      "questionHi": "एक कूट भाषा में 'SUN' को 'HFM' लिखा जाता है। 'DAY' का कूट क्या होगा?",
+      "optionsEn": [
+        "WZB",
+        "XAC",
+        "VYA",
+        "YAD"
+      ],
+      "optionsHi": [
+        "WZB",
+        "XAC",
+        "VYA",
+        "YAD"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> DAY becomes WZB!"
+    },
+    {
+      "id": "q_rs2_055",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'PEN' is coded as 'KVM'. How will 'INK' be coded?",
+      "questionHi": "एक कूट भाषा में 'PEN' को 'KVM' लिखा जाता है। 'INK' का कूट क्या होगा?",
+      "optionsEn": [
+        "QLO",
+        "SNQ",
+        "RMP",
+        "KNI"
+      ],
+      "optionsHi": [
+        "QLO",
+        "SNQ",
+        "RMP",
+        "KNI"
+      ],
+      "correctIndex": 2,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> INK becomes RMP!"
+    },
+    {
+      "id": "q_rs2_056",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'BUS' is coded as 'YFH'. How will 'CAR' be coded?",
+      "questionHi": "एक कूट भाषा में 'BUS' को 'YFH' लिखा जाता है। 'CAR' का कूट क्या होगा?",
+      "optionsEn": [
+        "YAJ",
+        "XZI",
+        "RAC",
+        "WYH"
+      ],
+      "optionsHi": [
+        "YAJ",
+        "XZI",
+        "RAC",
+        "WYH"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> CAR becomes XZI!"
+    },
+    {
+      "id": "q_rs2_057",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'RED' is coded as 'IVW'. How will 'SKY' be coded?",
+      "questionHi": "एक कूट भाषा में 'RED' को 'IVW' लिखा जाता है। 'SKY' का कूट क्या होगा?",
+      "optionsEn": [
+        "YKS",
+        "IQC",
+        "HPB",
+        "GOA"
+      ],
+      "optionsHi": [
+        "YKS",
+        "IQC",
+        "HPB",
+        "GOA"
+      ],
+      "correctIndex": 2,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> SKY becomes HPB!"
+    },
+    {
+      "id": "q_rs2_058",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'TOP' is coded as 'GLK'. How will 'MAP' be coded?",
+      "questionHi": "एक कूट भाषा में 'TOP' को 'GLK' लिखा जाता है। 'MAP' का कूट क्या होगा?",
+      "optionsEn": [
+        "OAL",
+        "NZK",
+        "MYJ",
+        "PAM"
+      ],
+      "optionsHi": [
+        "OAL",
+        "NZK",
+        "MYJ",
+        "PAM"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> MAP becomes NZK!"
+    },
+    {
+      "id": "q_rs2_059",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'BIG' is coded as 'YRT'. How will 'OLD' be coded?",
+      "questionHi": "एक कूट भाषा में 'BIG' को 'YRT' लिखा जाता है। 'OLD' का कूट क्या होगा?",
+      "optionsEn": [
+        "MPX",
+        "DLO",
+        "KNV",
+        "LOW"
+      ],
+      "optionsHi": [
+        "MPX",
+        "DLO",
+        "KNV",
+        "LOW"
+      ],
+      "correctIndex": 3,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> OLD becomes LOW!"
+    },
+    {
+      "id": "q_rs2_060",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "In a code language, 'HAT' is coded as 'SZG'. How will 'CAP' be coded?",
+      "questionHi": "एक कूट भाषा में 'HAT' को 'SZG' लिखा जाता है। 'CAP' का कूट क्या होगा?",
+      "optionsEn": [
+        "WYJ",
+        "XZK",
+        "PAC",
+        "YAL"
+      ],
+      "optionsHi": [
+        "WYJ",
+        "XZK",
+        "PAC",
+        "YAL"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite Letter Pair (Sum=27: A↔Z, B↔Y, C↔X...) -> CAP becomes XZK!"
+    },
+    {
+      "id": "q_rs2_061",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'CAT' = 24 in a number code, what is the code for 'DOG'?",
+      "questionHi": "यदि किसी संख्या कूट में 'CAT' = 24 है, तो 'DOG' का कूट क्या होगा?",
+      "optionsEn": [
+        "26",
+        "31",
+        "24",
+        "28"
+      ],
+      "optionsHi": [
+        "26",
+        "31",
+        "24",
+        "28"
+      ],
+      "correctIndex": 0,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): DOG = 4+15+7 = 26!"
+    },
+    {
+      "id": "q_rs2_062",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'BAT' = 23 in a number code, what is the code for 'RAT'?",
+      "questionHi": "यदि किसी संख्या कूट में 'BAT' = 23 है, तो 'RAT' का कूट क्या होगा?",
+      "optionsEn": [
+        "41",
+        "37",
+        "39",
+        "44"
+      ],
+      "optionsHi": [
+        "41",
+        "37",
+        "39",
+        "44"
+      ],
+      "correctIndex": 2,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): RAT = 18+1+20 = 39!"
+    },
+    {
+      "id": "q_rs2_063",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'PEN' = 35 in a number code, what is the code for 'INK'?",
+      "questionHi": "यदि किसी संख्या कूट में 'PEN' = 35 है, तो 'INK' का कूट क्या होगा?",
+      "optionsEn": [
+        "32",
+        "34",
+        "36",
+        "39"
+      ],
+      "optionsHi": [
+        "32",
+        "34",
+        "36",
+        "39"
+      ],
+      "correctIndex": 1,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): INK = 9+14+11 = 34!"
+    },
+    {
+      "id": "q_rs2_064",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'SUN' = 54 in a number code, what is the code for 'SKY'?",
+      "questionHi": "यदि किसी संख्या कूट में 'SUN' = 54 है, तो 'SKY' का कूट क्या होगा?",
+      "optionsEn": [
+        "60",
+        "55",
+        "53",
+        "57"
+      ],
+      "optionsHi": [
+        "60",
+        "55",
+        "53",
+        "57"
+      ],
+      "correctIndex": 1,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): SKY = 19+11+25 = 55!"
+    },
+    {
+      "id": "q_rs2_065",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'MAN' = 28 in a number code, what is the code for 'BOY'?",
+      "questionHi": "यदि किसी संख्या कूट में 'MAN' = 28 है, तो 'BOY' का कूट क्या होगा?",
+      "optionsEn": [
+        "44",
+        "42",
+        "47",
+        "40"
+      ],
+      "optionsHi": [
+        "44",
+        "42",
+        "47",
+        "40"
+      ],
+      "correctIndex": 1,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): BOY = 2+15+25 = 42!"
+    },
+    {
+      "id": "q_rs2_066",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'RED' = 27 in a number code, what is the code for 'TOP'?",
+      "questionHi": "यदि किसी संख्या कूट में 'RED' = 27 है, तो 'TOP' का कूट क्या होगा?",
+      "optionsEn": [
+        "51",
+        "53",
+        "56",
+        "49"
+      ],
+      "optionsHi": [
+        "51",
+        "53",
+        "56",
+        "49"
+      ],
+      "correctIndex": 0,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): TOP = 20+15+16 = 51!"
+    },
+    {
+      "id": "q_rs2_067",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'BUS' = 42 in a number code, what is the code for 'CAR'?",
+      "questionHi": "यदि किसी संख्या कूट में 'BUS' = 42 है, तो 'CAR' का कूट क्या होगा?",
+      "optionsEn": [
+        "22",
+        "20",
+        "24",
+        "27"
+      ],
+      "optionsHi": [
+        "22",
+        "20",
+        "24",
+        "27"
+      ],
+      "correctIndex": 0,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): CAR = 3+1+18 = 22!"
+    },
+    {
+      "id": "q_rs2_068",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'HAT' = 29 in a number code, what is the code for 'MAT'?",
+      "questionHi": "यदि किसी संख्या कूट में 'HAT' = 29 है, तो 'MAT' का कूट क्या होगा?",
+      "optionsEn": [
+        "39",
+        "36",
+        "34",
+        "32"
+      ],
+      "optionsHi": [
+        "39",
+        "36",
+        "34",
+        "32"
+      ],
+      "correctIndex": 2,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): MAT = 13+1+20 = 34!"
+    },
+    {
+      "id": "q_rs2_069",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'BIG' = 18 in a number code, what is the code for 'OLD'?",
+      "questionHi": "यदि किसी संख्या कूट में 'BIG' = 18 है, तो 'OLD' का कूट क्या होगा?",
+      "optionsEn": [
+        "29",
+        "33",
+        "36",
+        "31"
+      ],
+      "optionsHi": [
+        "29",
+        "33",
+        "36",
+        "31"
+      ],
+      "correctIndex": 3,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): OLD = 15+12+4 = 31!"
+    },
+    {
+      "id": "q_rs2_070",
+      "ruleId": 0,
+      "topic": "Coding-Decoding",
+      "questionEn": "If 'RUN' = 53 in a number code, what is the code for 'FUN'?",
+      "questionHi": "यदि किसी संख्या कूट में 'RUN' = 53 है, तो 'FUN' का कूट क्या होगा?",
+      "optionsEn": [
+        "46",
+        "43",
+        "41",
+        "39"
+      ],
+      "optionsHi": [
+        "46",
+        "43",
+        "41",
+        "39"
+      ],
+      "correctIndex": 2,
+      "trick": "Alphabet Position Sum (EJOTY = 5,10,15,20,25): FUN = 6+21+14 = 41!"
+    },
+    {
+      "id": "q_rs2_071",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Doctor : Hospital :: Teacher : ?",
+      "questionHi": "डॉक्टर : अस्पताल :: शिक्षक : ?",
+      "optionsEn": [
+        "Station",
+        "Factory",
+        "School",
+        "Court"
+      ],
+      "optionsHi": [
+        "स्टेशन",
+        "फैक्ट्री",
+        "स्कूल",
+        "अदालत"
+      ],
+      "correctIndex": 2,
+      "trick": "Profession -> Workplace!"
+    },
+    {
+      "id": "q_rs2_072",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Bird : Wings :: Fish : ?",
+      "questionHi": "पक्षी : पंख :: मछली : ?",
+      "optionsEn": [
+        "Fins",
+        "Beak",
+        "Legs",
+        "Gills"
+      ],
+      "optionsHi": [
+        "पंख/फिन्स (Fins)",
+        "चोंच",
+        "पैर",
+        "गलफड़े"
+      ],
+      "correctIndex": 0,
+      "trick": "Organ of movement: Bird uses Wings, Fish uses Fins!"
+    },
+    {
+      "id": "q_rs2_073",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "India : New Delhi :: Japan : ?",
+      "questionHi": "भारत : नई दिल्ली :: जापान : ?",
+      "optionsEn": [
+        "Kyoto",
+        "Seoul",
+        "Beijing",
+        "Tokyo"
+      ],
+      "optionsHi": [
+        "क्योटो",
+        "सियोल",
+        "बीजिंग",
+        "टोक्यो"
+      ],
+      "correctIndex": 3,
+      "trick": "Country -> Capital!"
+    },
+    {
+      "id": "q_rs2_074",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Heart : Cardiology :: Kidney : ?",
+      "questionHi": "हृदय : कार्डियोलॉजी :: गुर्दा : ?",
+      "optionsEn": [
+        "Neurology",
+        "Dermatology",
+        "Nephrology",
+        "Oncology"
+      ],
+      "optionsHi": [
+        "न्यूरोलॉजी",
+        "डर्मेटोलॉजी",
+        "नेफ्रोलॉजी",
+        "ऑन्कोलॉजी"
+      ],
+      "correctIndex": 2,
+      "trick": "Kidney study = Nephrology!"
+    },
+    {
+      "id": "q_rs2_075",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Barometer : Atmospheric Pressure :: Seismograph : ?",
+      "questionHi": "बैरोमीटर : वायुमंडलीय दाब :: सीस्मोग्राफ : ?",
+      "optionsEn": [
+        "Wind Speed",
+        "Earthquake",
+        "Temperature",
+        "Humidity"
+      ],
+      "optionsHi": [
+        "हवा की गति",
+        "भूकंप",
+        "तापमान",
+        "आर्द्रता"
+      ],
+      "correctIndex": 1,
+      "trick": "Instrument -> Measured quantity!"
+    },
+    {
+      "id": "q_rs2_076",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Ammeter : Electric Current :: Hygrometer : ?",
+      "questionHi": "एमीटर : विद्युत धारा :: हाइग्रोमीटर : ?",
+      "optionsEn": [
+        "Density",
+        "Altitude",
+        "Humidity",
+        "Voltage"
+      ],
+      "optionsHi": [
+        "घनत्व",
+        "ऊंचाई",
+        "आर्द्रता (Humidity)",
+        "वोल्टेज"
+      ],
+      "correctIndex": 2,
+      "trick": "Hygrometer measures Humidity!"
+    },
+    {
+      "id": "q_rs2_077",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Lion : Pride :: Wolf : ?",
+      "questionHi": "शेर : प्राइड :: भेड़िया : ?",
+      "optionsEn": [
+        "Flock",
+        "Swarm",
+        "Pack",
+        "Herd"
+      ],
+      "optionsHi": [
+        "फ्लॉक",
+        "स्वार्म",
+        "पैक (Pack)",
+        "हर्ड"
+      ],
+      "correctIndex": 2,
+      "trick": "Collective Nouns: Lions = Pride, Wolves = Pack!"
+    },
+    {
+      "id": "q_rs2_078",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Bee : Hive :: Spider : ?",
+      "questionHi": "मधुमक्खी : छत्ता :: मकड़ी : ?",
+      "optionsEn": [
+        "Burrow",
+        "Den",
+        "Web",
+        "Nest"
+      ],
+      "optionsHi": [
+        "बिल",
+        "मांद",
+        "जाला (Web)",
+        "घोंसला"
+      ],
+      "correctIndex": 2,
+      "trick": "Animal -> Home!"
+    },
+    {
+      "id": "q_rs2_079",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Author : Book :: Sculptor : ?",
+      "questionHi": "लेखक : पुस्तक :: मूर्तिकार : ?",
+      "optionsEn": [
+        "Painting",
+        "Statue",
+        "Song",
+        "Poem"
+      ],
+      "optionsHi": [
+        "पेंटिंग",
+        "मूर्ति (Statue)",
+        "गीत",
+        "कविता"
+      ],
+      "correctIndex": 1,
+      "trick": "Creator -> Creation!"
+    },
+    {
+      "id": "q_rs2_080",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Eye : Myopia :: Teeth : ?",
+      "questionHi": "आंख : मायोपिया :: दांत : ?",
+      "optionsEn": [
+        "Cataract",
+        "Eczema",
+        "Trachoma",
+        "Pyorrhoea"
+      ],
+      "optionsHi": [
+        "मोतियाबिंद",
+        "एक्जिमा",
+        "ट्रैकोमा",
+        "पायरिया (Pyorrhoea)"
+      ],
+      "correctIndex": 3,
+      "trick": "Organ -> Disease!"
+    },
+    {
+      "id": "q_rs2_081",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Rupee : India :: Yen : ?",
+      "questionHi": "रुपया : भारत :: येन : ?",
+      "optionsEn": [
+        "Thailand",
+        "South Korea",
+        "Japan",
+        "China"
+      ],
+      "optionsHi": [
+        "थाईलैंड",
+        "दक्षिण कोरिया",
+        "जापान",
+        "चीन"
+      ],
+      "correctIndex": 2,
+      "trick": "Currency -> Country!"
+    },
+    {
+      "id": "q_rs2_082",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Courage : Bravery :: Timid : ?",
+      "questionHi": "साहस : बहादुरी :: कायर : ?",
+      "optionsEn": [
+        "Bold",
+        "Fierce",
+        "Cowardly",
+        "Strong"
+      ],
+      "optionsHi": [
+        "निडर",
+        "उग्र",
+        "डरपोक (Cowardly)",
+        "मजबूत"
+      ],
+      "correctIndex": 2,
+      "trick": "Synonym Analogy!"
+    },
+    {
+      "id": "q_rs2_083",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "6 : 36 :: 9 : ?",
+      "questionHi": "6 : 36 :: 9 : ?",
+      "optionsEn": [
+        "64",
+        "90",
+        "81",
+        "72"
+      ],
+      "optionsHi": [
+        "64",
+        "90",
+        "81",
+        "72"
+      ],
+      "correctIndex": 2,
+      "trick": "n : n² -> 9² = 81!"
+    },
+    {
+      "id": "q_rs2_084",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "4 : 64 :: 5 : ?",
+      "questionHi": "4 : 64 :: 5 : ?",
+      "optionsEn": [
+        "125",
+        "150",
+        "100",
+        "25"
+      ],
+      "optionsHi": [
+        "125",
+        "150",
+        "100",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "n : n³ -> 5³ = 125!"
+    },
+    {
+      "id": "q_rs2_085",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "7 : 50 :: 9 : ?",
+      "questionHi": "7 : 50 :: 9 : ?",
+      "optionsEn": [
+        "90",
+        "81",
+        "82",
+        "80"
+      ],
+      "optionsHi": [
+        "90",
+        "81",
+        "82",
+        "80"
+      ],
+      "correctIndex": 2,
+      "trick": "n : n² + 1 -> 9² + 1 = 82!"
+    },
+    {
+      "id": "q_rs2_086",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "5 : 30 :: 8 : ?",
+      "questionHi": "5 : 30 :: 8 : ?",
+      "optionsEn": [
+        "64",
+        "72",
+        "56",
+        "80"
+      ],
+      "optionsHi": [
+        "64",
+        "72",
+        "56",
+        "80"
+      ],
+      "correctIndex": 1,
+      "trick": "n : n(n+1) -> 8 × 9 = 72!"
+    },
+    {
+      "id": "q_rs2_087",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "3 : 28 :: 4 : ?",
+      "questionHi": "3 : 28 :: 4 : ?",
+      "optionsEn": [
+        "65",
+        "63",
+        "64",
+        "17"
+      ],
+      "optionsHi": [
+        "65",
+        "63",
+        "64",
+        "17"
+      ],
+      "correctIndex": 0,
+      "trick": "n : n³ + 1 -> 4³ + 1 = 65!"
+    },
+    {
+      "id": "q_rs2_088",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "8 : 63 :: 11 : ?",
+      "questionHi": "8 : 63 :: 11 : ?",
+      "optionsEn": [
+        "110",
+        "122",
+        "121",
+        "120"
+      ],
+      "optionsHi": [
+        "110",
+        "122",
+        "121",
+        "120"
+      ],
+      "correctIndex": 3,
+      "trick": "n : n² - 1 -> 11² - 1 = 120!"
+    },
+    {
+      "id": "q_rs2_089",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "12 : 144 :: 15 : ?",
+      "questionHi": "12 : 144 :: 15 : ?",
+      "optionsEn": [
+        "225",
+        "250",
+        "215",
+        "195"
+      ],
+      "optionsHi": [
+        "225",
+        "250",
+        "215",
+        "195"
+      ],
+      "correctIndex": 0,
+      "trick": "n : n² -> 15² = 225!"
+    },
+    {
+      "id": "q_rs2_090",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "6 : 216 :: 7 : ?",
+      "questionHi": "6 : 216 :: 7 : ?",
+      "optionsEn": [
+        "49",
+        "512",
+        "243",
+        "343"
+      ],
+      "optionsHi": [
+        "49",
+        "512",
+        "243",
+        "343"
+      ],
+      "correctIndex": 3,
+      "trick": "n : n³ -> 7³ = 343!"
+    },
+    {
+      "id": "q_rs2_091",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Thermometer : Temperature :: Odometer : ?",
+      "questionHi": "थर्मामीटर : तापमान :: ओडोमीटर : ?",
+      "optionsEn": [
+        "Pressure",
+        "Distance",
+        "Mass",
+        "Speed"
+      ],
+      "optionsHi": [
+        "दाब",
+        "दूरी (Distance)",
+        "द्रव्यमान",
+        "गति"
+      ],
+      "correctIndex": 1,
+      "trick": "Odometer = Distance; Speedometer = Speed!"
+    },
+    {
+      "id": "q_rs2_092",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Bhangra : Punjab :: Kathakali : ?",
+      "questionHi": "भांगड़ा : पंजाब :: कथकली : ?",
+      "optionsEn": [
+        "Assam",
+        "Odisha",
+        "Tamil Nadu",
+        "Kerala"
+      ],
+      "optionsHi": [
+        "असम",
+        "ओडिशा",
+        "तमिलनाडु",
+        "केरल"
+      ],
+      "correctIndex": 3,
+      "trick": "Dance -> State!"
+    },
+    {
+      "id": "q_rs2_093",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Bihu : Assam :: Pongal : ?",
+      "questionHi": "बिहू : असम :: पोंगल : ?",
+      "optionsEn": [
+        "Gujarat",
+        "Bihar",
+        "Kerala",
+        "Tamil Nadu"
+      ],
+      "optionsHi": [
+        "गुजरात",
+        "बिहार",
+        "केरल",
+        "तमिलनाडु"
+      ],
+      "correctIndex": 3,
+      "trick": "Harvest Festival -> State!"
+    },
+    {
+      "id": "q_rs2_094",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Milk : Lactometer :: Purity of Gold : ?",
+      "questionHi": "दूध : लैक्टोमीटर :: सोने की शुद्धता : ?",
+      "optionsEn": [
+        "Caratmeter",
+        "Barometer",
+        "Fathometer",
+        "Hydrometer"
+      ],
+      "optionsHi": [
+        "कैरेटमीटर",
+        "बैरोमीटर",
+        "फैदोमीटर",
+        "हाइड्रोमीटर"
+      ],
+      "correctIndex": 0,
+      "trick": "Purity of gold is measured in Carats (24K = pure)!"
+    },
+    {
+      "id": "q_rs2_095",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Pulp : Paper :: Hemp : ?",
+      "questionHi": "लुगदी : कागज :: सन (Hemp) : ?",
+      "optionsEn": [
+        "Brick",
+        "Rope",
+        "Glass",
+        "Steel"
+      ],
+      "optionsHi": [
+        "ईंट",
+        "रस्सी (Rope)",
+        "कांच",
+        "स्टील"
+      ],
+      "correctIndex": 1,
+      "trick": "Raw material -> Final product!"
+    },
+    {
+      "id": "q_rs2_096",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Marathon : Race :: Hibernation : ?",
+      "questionHi": "मैराथन : दौड़ :: हाइबरनेशन : ?",
+      "optionsEn": [
+        "Dream",
+        "Winter",
+        "Bear",
+        "Sleep"
+      ],
+      "optionsHi": [
+        "सपना",
+        "सर्दी",
+        "भालू",
+        "नींद (Sleep)"
+      ],
+      "correctIndex": 3,
+      "trick": "Marathon is a long Race; Hibernation is a long Sleep!"
+    },
+    {
+      "id": "q_rs2_097",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Optimist : Cheerful :: Pessimist : ?",
+      "questionHi": "आशावादी : प्रफुल्लित :: निराशावादी : ?",
+      "optionsEn": [
+        "Happy",
+        "Gloomy",
+        "Energetic",
+        "Helpful"
+      ],
+      "optionsHi": [
+        "खुश",
+        "उदास (Gloomy)",
+        "ऊर्जावान",
+        "मददगार"
+      ],
+      "correctIndex": 1,
+      "trick": "Trait Analogy!"
+    },
+    {
+      "id": "q_rs2_098",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "Virus : Virology :: Fungi : ?",
+      "questionHi": "वायरस : वायरोलॉजी :: कवक (Fungi) : ?",
+      "optionsEn": [
+        "Phycology",
+        "Mycology",
+        "Cytology",
+        "Entomology"
+      ],
+      "optionsHi": [
+        "फाइकोलॉजी",
+        "माइकोलॉजी (Mycology)",
+        "साइटोलॉजी",
+        "एंटोमोलॉजी"
+      ],
+      "correctIndex": 1,
+      "trick": "Fungi = Mycology; Algae = Phycology; Insects = Entomology!"
+    },
+    {
+      "id": "q_rs2_099",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "25 : 37 :: 49 : ?",
+      "questionHi": "25 : 37 :: 49 : ?",
+      "optionsEn": [
+        "64",
+        "56",
+        "65",
+        "60"
+      ],
+      "optionsHi": [
+        "64",
+        "56",
+        "65",
+        "60"
+      ],
+      "correctIndex": 2,
+      "trick": "5² : (6²+1) :: 7² : (8²+1 = 65)!"
+    },
+    {
+      "id": "q_rs2_100",
+      "ruleId": 0,
+      "topic": "Analogy",
+      "questionEn": "14 : 9 :: 26 : ?",
+      "questionHi": "14 : 9 :: 26 : ?",
+      "optionsEn": [
+        "12",
+        "15",
+        "13",
+        "18"
+      ],
+      "optionsHi": [
+        "12",
+        "15",
+        "13",
+        "18"
+      ],
+      "correctIndex": 1,
+      "trick": "(x/2) + 2: (14/2)+2 = 9 -> (26/2)+2 = 15!"
+    }
+  ]
+}

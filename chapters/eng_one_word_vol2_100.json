@@ -1,0 +1,2109 @@
+{
+  "id": "eng_one_word_vol2_100",
+  "section": "english",
+  "subject": "English (One-Word)",
+  "title": "English Mega One-Word Substitution Vol-2 (100 PYQs)",
+  "subtitle": "Phobias, Cracies, Cides, Specialists & Roots • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_eow2_001",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who does not believe in the existence of God'",
+      "questionHi": "एक शब्द चुनें: 'One who does not believe in the existence of God'",
+      "optionsEn": [
+        "Insolvent / Bankrupt",
+        "Atheist",
+        "Democracy",
+        "Autocracy"
+      ],
+      "optionsHi": [
+        "Insolvent / Bankrupt",
+        "Atheist (नास्तिक)",
+        "Democracy",
+        "Autocracy"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who does not believe in the existence of God' = Atheist (नास्तिक)!"
+    },
+    {
+      "id": "q_eow2_002",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who believes in the existence of God'",
+      "questionHi": "एक शब्द चुनें: 'One who believes in the existence of God'",
+      "optionsEn": [
+        "Theist",
+        "Archives",
+        "Entomologist",
+        "Gullible"
+      ],
+      "optionsHi": [
+        "Theist (आस्तिक)",
+        "Archives",
+        "Entomologist",
+        "Gullible"
+      ],
+      "correctIndex": 0,
+      "trick": "'One who believes in the existence of God' = Theist (आस्तिक)!"
+    },
+    {
+      "id": "q_eow2_003",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who is unsure about the existence of God'",
+      "questionHi": "एक शब्द चुनें: 'One who is unsure about the existence of God'",
+      "optionsEn": [
+        "Democracy",
+        "Somniloquist",
+        "Bureaucracy",
+        "Agnostic"
+      ],
+      "optionsHi": [
+        "Democracy",
+        "Somniloquist",
+        "Bureaucracy",
+        "Agnostic (अज्ञेयवादी)"
+      ],
+      "correctIndex": 3,
+      "trick": "'One who is unsure about the existence of God' = Agnostic (अज्ञेयवादी)!"
+    },
+    {
+      "id": "q_eow2_004",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who loves mankind'",
+      "questionHi": "एक शब्द चुनें: 'One who loves mankind'",
+      "optionsEn": [
+        "Philatelist",
+        "Philanthropist",
+        "Biannual",
+        "Numismatist"
+      ],
+      "optionsHi": [
+        "Philatelist",
+        "Philanthropist (परोपकारी/मानवप्रेमी)",
+        "Biannual",
+        "Numismatist"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who loves mankind' = Philanthropist (परोपकारी/मानवप्रेमी)!"
+    },
+    {
+      "id": "q_eow2_005",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who hates mankind'",
+      "questionHi": "एक शब्द चुनें: 'One who hates mankind'",
+      "optionsEn": [
+        "Century",
+        "Misanthrope",
+        "Echo",
+        "Pessimist"
+      ],
+      "optionsHi": [
+        "Century",
+        "Misanthrope (मानवद्वेषी)",
+        "Echo",
+        "Pessimist"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who hates mankind' = Misanthrope (मानवद्वेषी)!"
+    },
+    {
+      "id": "q_eow2_006",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who hates women'",
+      "questionHi": "एक शब्द चुनें: 'One who hates women'",
+      "optionsEn": [
+        "Misogynist",
+        "Arsenal",
+        "Anthropologist",
+        "Herbivore"
+      ],
+      "optionsHi": [
+        "Misogynist (स्त्रीद्वेषी)",
+        "Arsenal",
+        "Anthropologist",
+        "Herbivore"
+      ],
+      "correctIndex": 0,
+      "trick": "'One who hates women' = Misogynist (स्त्रीद्वेषी)!"
+    },
+    {
+      "id": "q_eow2_007",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who hates marriage'",
+      "questionHi": "एक शब्द चुनें: 'One who hates marriage'",
+      "optionsEn": [
+        "Misogamist",
+        "Veteran",
+        "Annual",
+        "Philanthropist"
+      ],
+      "optionsHi": [
+        "Misogamist (विवाहद्वेषी)",
+        "Veteran",
+        "Annual",
+        "Philanthropist"
+      ],
+      "correctIndex": 0,
+      "trick": "'One who hates marriage' = Misogamist (विवाहद्वेषी)!"
+    },
+    {
+      "id": "q_eow2_008",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who speaks many languages'",
+      "questionHi": "एक शब्द चुनें: 'A person who speaks many languages'",
+      "optionsEn": [
+        "Omniscient",
+        "Polyglot",
+        "Philanthropist",
+        "Century"
+      ],
+      "optionsHi": [
+        "Omniscient",
+        "Polyglot (बहुभाषी)",
+        "Philanthropist",
+        "Century"
+      ],
+      "correctIndex": 1,
+      "trick": "'A person who speaks many languages' = Polyglot (बहुभाषी)!"
+    },
+    {
+      "id": "q_eow2_009",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who can use both hands equally well'",
+      "questionHi": "एक शब्द चुनें: 'A person who can use both hands equally well'",
+      "optionsEn": [
+        "Agnostic",
+        "Honorary",
+        "Archives",
+        "Ambidextrous"
+      ],
+      "optionsHi": [
+        "Agnostic",
+        "Honorary",
+        "Archives",
+        "Ambidextrous (उभयहस्त)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A person who can use both hands equally well' = Ambidextrous (उभयहस्त)!"
+    },
+    {
+      "id": "q_eow2_010",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who knows everything'",
+      "questionHi": "एक शब्द चुनें: 'One who knows everything'",
+      "optionsEn": [
+        "Omniscient",
+        "Omnipresent",
+        "Dermatologist",
+        "Archaeologist"
+      ],
+      "optionsHi": [
+        "Omniscient (सर्वज्ञ)",
+        "Omnipresent",
+        "Dermatologist",
+        "Archaeologist"
+      ],
+      "correctIndex": 0,
+      "trick": "'One who knows everything' = Omniscient (सर्वज्ञ)!"
+    },
+    {
+      "id": "q_eow2_011",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who is present everywhere'",
+      "questionHi": "एक शब्द चुनें: 'One who is present everywhere'",
+      "optionsEn": [
+        "Morgue",
+        "Anthropologist",
+        "Omnipresent",
+        "Biennial"
+      ],
+      "optionsHi": [
+        "Morgue",
+        "Anthropologist",
+        "Omnipresent (सर्वव्यापी)",
+        "Biennial"
+      ],
+      "correctIndex": 2,
+      "trick": "'One who is present everywhere' = Omnipresent (सर्वव्यापी)!"
+    },
+    {
+      "id": "q_eow2_012",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who is all-powerful'",
+      "questionHi": "एक शब्द चुनें: 'One who is all-powerful'",
+      "optionsEn": [
+        "Apiary",
+        "Arsenal",
+        "Omnipotent",
+        "Miser"
+      ],
+      "optionsHi": [
+        "Apiary",
+        "Arsenal",
+        "Omnipotent (सर्वशक्तिमान)",
+        "Miser"
+      ],
+      "correctIndex": 2,
+      "trick": "'One who is all-powerful' = Omnipotent (सर्वशक्तिमान)!"
+    },
+    {
+      "id": "q_eow2_013",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A life history written by oneself'",
+      "questionHi": "एक शब्द चुनें: 'A life history written by oneself'",
+      "optionsEn": [
+        "Honorary",
+        "Autobiography",
+        "Cardiologist",
+        "Ophthalmologist"
+      ],
+      "optionsHi": [
+        "Honorary",
+        "Autobiography (आत्मकथा)",
+        "Cardiologist",
+        "Ophthalmologist"
+      ],
+      "correctIndex": 1,
+      "trick": "'A life history written by oneself' = Autobiography (आत्मकथा)!"
+    },
+    {
+      "id": "q_eow2_014",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A life history written by someone else'",
+      "questionHi": "एक शब्द चुनें: 'A life history written by someone else'",
+      "optionsEn": [
+        "Biography",
+        "Aviary",
+        "Century",
+        "Panacea"
+      ],
+      "optionsHi": [
+        "Biography (जीवनी)",
+        "Aviary",
+        "Century",
+        "Panacea"
+      ],
+      "correctIndex": 0,
+      "trick": "'A life history written by someone else' = Biography (जीवनी)!"
+    },
+    {
+      "id": "q_eow2_015",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A speech delivered without prior preparation'",
+      "questionHi": "एक शब्द चुनें: 'A speech delivered without prior preparation'",
+      "optionsEn": [
+        "Lexicographer",
+        "Platinum / Diamond Jubilee",
+        "Pediatrician",
+        "Extempore"
+      ],
+      "optionsHi": [
+        "Lexicographer",
+        "Platinum / Diamond Jubilee",
+        "Pediatrician",
+        "Extempore (बिना तैयारी का भाषण)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A speech delivered without prior preparation' = Extempore (बिना तैयारी का भाषण)!"
+    },
+    {
+      "id": "q_eow2_016",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person's first public speech'",
+      "questionHi": "एक शब्द चुनें: 'A person's first public speech'",
+      "optionsEn": [
+        "Panacea",
+        "Misogamist",
+        "Maiden speech",
+        "Immigrant"
+      ],
+      "optionsHi": [
+        "Panacea",
+        "Misogamist",
+        "Maiden speech (प्रथम भाषण)",
+        "Immigrant"
+      ],
+      "correctIndex": 2,
+      "trick": "'A person's first public speech' = Maiden speech (प्रथम भाषण)!"
+    },
+    {
+      "id": "q_eow2_017",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A remedy for all diseases'",
+      "questionHi": "एक शब्द चुनें: 'A remedy for all diseases'",
+      "optionsEn": [
+        "Pediatrician",
+        "Panacea",
+        "Xenophobia",
+        "Misogamist"
+      ],
+      "optionsHi": [
+        "Pediatrician",
+        "Panacea (रामबाण औषधि)",
+        "Xenophobia",
+        "Misogamist"
+      ],
+      "correctIndex": 1,
+      "trick": "'A remedy for all diseases' = Panacea (रामबाण औषधि)!"
+    },
+    {
+      "id": "q_eow2_018",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A disease spreading over a vast area or worldwide'",
+      "questionHi": "एक शब्द चुनें: 'A disease spreading over a vast area or worldwide'",
+      "optionsEn": [
+        "Acrophobia",
+        "Pandemic",
+        "Honorary",
+        "Extempore"
+      ],
+      "optionsHi": [
+        "Acrophobia",
+        "Pandemic (महामारी)",
+        "Honorary",
+        "Extempore"
+      ],
+      "correctIndex": 1,
+      "trick": "'A disease spreading over a vast area or worldwide' = Pandemic (महामारी)!"
+    },
+    {
+      "id": "q_eow2_019",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A disease regularly found in a particular region'",
+      "questionHi": "एक शब्द चुनें: 'A disease regularly found in a particular region'",
+      "optionsEn": [
+        "Endemic",
+        "Oligarchy",
+        "Numismatist",
+        "Emigrant"
+      ],
+      "optionsHi": [
+        "Endemic (स्थानिक रोग)",
+        "Oligarchy",
+        "Numismatist",
+        "Emigrant"
+      ],
+      "correctIndex": 0,
+      "trick": "'A disease regularly found in a particular region' = Endemic (स्थानिक रोग)!"
+    },
+    {
+      "id": "q_eow2_020",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Fear of heights'",
+      "questionHi": "एक शब्द चुनें: 'Fear of heights'",
+      "optionsEn": [
+        "Biennial",
+        "Genocide",
+        "Archives",
+        "Acrophobia"
+      ],
+      "optionsHi": [
+        "Biennial",
+        "Genocide",
+        "Archives",
+        "Acrophobia (ऊंचाई का डर)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Fear of heights' = Acrophobia (ऊंचाई का डर)!"
+    },
+    {
+      "id": "q_eow2_021",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Fear of closed or confined spaces'",
+      "questionHi": "एक शब्द चुनें: 'Fear of closed or confined spaces'",
+      "optionsEn": [
+        "Genocide",
+        "Claustrophobia",
+        "Gullible",
+        "Polyglot"
+      ],
+      "optionsHi": [
+        "Genocide",
+        "Claustrophobia (बंद जगह का डर)",
+        "Gullible",
+        "Polyglot"
+      ],
+      "correctIndex": 1,
+      "trick": "'Fear of closed or confined spaces' = Claustrophobia (बंद जगह का डर)!"
+    },
+    {
+      "id": "q_eow2_022",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Fear of water'",
+      "questionHi": "एक शब्द चुनें: 'Fear of water'",
+      "optionsEn": [
+        "Anthropologist",
+        "Inaudible",
+        "Pessimist",
+        "Hydrophobia"
+      ],
+      "optionsHi": [
+        "Anthropologist",
+        "Inaudible",
+        "Pessimist",
+        "Hydrophobia (पानी का डर)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Fear of water' = Hydrophobia (पानी का डर)!"
+    },
+    {
+      "id": "q_eow2_023",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Fear of foreigners or strangers'",
+      "questionHi": "एक शब्द चुनें: 'Fear of foreigners or strangers'",
+      "optionsEn": [
+        "Lexicographer",
+        "Century",
+        "Spendthrift / Prodigal",
+        "Xenophobia"
+      ],
+      "optionsHi": [
+        "Lexicographer",
+        "Century",
+        "Spendthrift / Prodigal",
+        "Xenophobia (विदेशियों का डर)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Fear of foreigners or strangers' = Xenophobia (विदेशियों का डर)!"
+    },
+    {
+      "id": "q_eow2_024",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Fear of open or crowded public places'",
+      "questionHi": "एक शब्द चुनें: 'Fear of open or crowded public places'",
+      "optionsEn": [
+        "Novice / Tyro",
+        "Pandemic",
+        "Biography",
+        "Agoraphobia"
+      ],
+      "optionsHi": [
+        "Novice / Tyro",
+        "Pandemic",
+        "Biography",
+        "Agoraphobia (खुले/भीड़भाड़ वाले स्थान का डर)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Fear of open or crowded public places' = Agoraphobia (खुले/भीड़भाड़ वाले स्थान का डर)!"
+    },
+    {
+      "id": "q_eow2_025",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Government by the people'",
+      "questionHi": "एक शब्द चुनें: 'Government by the people'",
+      "optionsEn": [
+        "Democracy",
+        "Philatelist",
+        "Cannibal",
+        "Century"
+      ],
+      "optionsHi": [
+        "Democracy (लोकतंत्र)",
+        "Philatelist",
+        "Cannibal",
+        "Century"
+      ],
+      "correctIndex": 0,
+      "trick": "'Government by the people' = Democracy (लोकतंत्र)!"
+    },
+    {
+      "id": "q_eow2_026",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Government by a single absolute ruler'",
+      "questionHi": "एक शब्द चुनें: 'Government by a single absolute ruler'",
+      "optionsEn": [
+        "Bureaucracy",
+        "Astronomer",
+        "Miser",
+        "Autocracy"
+      ],
+      "optionsHi": [
+        "Bureaucracy",
+        "Astronomer",
+        "Miser",
+        "Autocracy (तानाशाही)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Government by a single absolute ruler' = Autocracy (तानाशाही)!"
+    },
+    {
+      "id": "q_eow2_027",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Government by the wealthy class'",
+      "questionHi": "एक शब्द चुनें: 'Government by the wealthy class'",
+      "optionsEn": [
+        "Inflammable",
+        "Philanthropist",
+        "Patricide",
+        "Plutocracy"
+      ],
+      "optionsHi": [
+        "Inflammable",
+        "Philanthropist",
+        "Patricide",
+        "Plutocracy (धनिकतंत्र)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Government by the wealthy class' = Plutocracy (धनिकतंत्र)!"
+    },
+    {
+      "id": "q_eow2_028",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Government by officials/bureaucrats'",
+      "questionHi": "एक शब्द चुनें: 'Government by officials/bureaucrats'",
+      "optionsEn": [
+        "Bureaucracy",
+        "Xenophobia",
+        "Maiden speech",
+        "Cannibal"
+      ],
+      "optionsHi": [
+        "Bureaucracy (नौकरशाही)",
+        "Xenophobia",
+        "Maiden speech",
+        "Cannibal"
+      ],
+      "correctIndex": 0,
+      "trick": "'Government by officials/bureaucrats' = Bureaucracy (नौकरशाही)!"
+    },
+    {
+      "id": "q_eow2_029",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Government by a small group of powerful people'",
+      "questionHi": "एक शब्द चुनें: 'Government by a small group of powerful people'",
+      "optionsEn": [
+        "Sinecure",
+        "Teetotaller",
+        "Oligarchy",
+        "Panacea"
+      ],
+      "optionsHi": [
+        "Sinecure",
+        "Teetotaller",
+        "Oligarchy (अल्पतंत्र)",
+        "Panacea"
+      ],
+      "correctIndex": 2,
+      "trick": "'Government by a small group of powerful people' = Oligarchy (अल्पतंत्र)!"
+    },
+    {
+      "id": "q_eow2_030",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Government in the name of God or religious leaders'",
+      "questionHi": "एक शब्द चुनें: 'Government in the name of God or religious leaders'",
+      "optionsEn": [
+        "Golden Jubilee",
+        "Sinecure",
+        "Ornithologist",
+        "Theocracy"
+      ],
+      "optionsHi": [
+        "Golden Jubilee",
+        "Sinecure",
+        "Ornithologist",
+        "Theocracy (धर्मतंत्र)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Government in the name of God or religious leaders' = Theocracy (धर्मतंत्र)!"
+    },
+    {
+      "id": "q_eow2_031",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Absence of government and law'",
+      "questionHi": "एक शब्द चुनें: 'Absence of government and law'",
+      "optionsEn": [
+        "Philatelist",
+        "Fratricide",
+        "Incorrigible",
+        "Anarchy"
+      ],
+      "optionsHi": [
+        "Philatelist",
+        "Fratricide",
+        "Incorrigible",
+        "Anarchy (अराजकता)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Absence of government and law' = Anarchy (अराजकता)!"
+    },
+    {
+      "id": "q_eow2_032",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Murder of one's own father'",
+      "questionHi": "एक शब्द चुनें: 'Murder of one's own father'",
+      "optionsEn": [
+        "Incorrigible",
+        "Panacea",
+        "Patricide",
+        "Elegy"
+      ],
+      "optionsHi": [
+        "Incorrigible",
+        "Panacea",
+        "Patricide (पितृहत्या)",
+        "Elegy"
+      ],
+      "correctIndex": 2,
+      "trick": "'Murder of one's own father' = Patricide (पितृहत्या)!"
+    },
+    {
+      "id": "q_eow2_033",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Murder of one's own mother'",
+      "questionHi": "एक शब्द चुनें: 'Murder of one's own mother'",
+      "optionsEn": [
+        "Matricide",
+        "Ophthalmologist",
+        "Mint",
+        "Arsenal"
+      ],
+      "optionsHi": [
+        "Matricide (मातृहत्या)",
+        "Ophthalmologist",
+        "Mint",
+        "Arsenal"
+      ],
+      "correctIndex": 0,
+      "trick": "'Murder of one's own mother' = Matricide (मातृहत्या)!"
+    },
+    {
+      "id": "q_eow2_034",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Murder of one's own brother or sister'",
+      "questionHi": "एक शब्द चुनें: 'Murder of one's own brother or sister'",
+      "optionsEn": [
+        "Lexicographer",
+        "Extempore",
+        "Fratricide",
+        "Atheist"
+      ],
+      "optionsHi": [
+        "Lexicographer",
+        "Extempore",
+        "Fratricide (भ्रातृहत्या)",
+        "Atheist"
+      ],
+      "correctIndex": 2,
+      "trick": "'Murder of one's own brother or sister' = Fratricide (भ्रातृहत्या)!"
+    },
+    {
+      "id": "q_eow2_035",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Murder of a king'",
+      "questionHi": "एक शब्द चुनें: 'Murder of a king'",
+      "optionsEn": [
+        "Glutton",
+        "Epitaph",
+        "Immigrant",
+        "Regicide"
+      ],
+      "optionsHi": [
+        "Glutton",
+        "Epitaph",
+        "Immigrant",
+        "Regicide (राजहत्या)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Murder of a king' = Regicide (राजहत्या)!"
+    },
+    {
+      "id": "q_eow2_036",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Mass killing of a particular ethnic group'",
+      "questionHi": "एक शब्द चुनें: 'Mass killing of a particular ethnic group'",
+      "optionsEn": [
+        "Narcissist",
+        "Genocide",
+        "Archaeologist",
+        "Immigrant"
+      ],
+      "optionsHi": [
+        "Narcissist",
+        "Genocide (नरसंहार)",
+        "Archaeologist",
+        "Immigrant"
+      ],
+      "correctIndex": 1,
+      "trick": "'Mass killing of a particular ethnic group' = Genocide (नरसंहार)!"
+    },
+    {
+      "id": "q_eow2_037",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A place where birds are kept'",
+      "questionHi": "एक शब्द चुनें: 'A place where birds are kept'",
+      "optionsEn": [
+        "Acrophobia",
+        "Bibliophile",
+        "Archives",
+        "Aviary"
+      ],
+      "optionsHi": [
+        "Acrophobia",
+        "Bibliophile",
+        "Archives",
+        "Aviary (पक्षीशाला)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A place where birds are kept' = Aviary (पक्षीशाला)!"
+    },
+    {
+      "id": "q_eow2_038",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A place where bees are kept'",
+      "questionHi": "एक शब्द चुनें: 'A place where bees are kept'",
+      "optionsEn": [
+        "Bureaucracy",
+        "Philanthropist",
+        "Apiary",
+        "Cardiologist"
+      ],
+      "optionsHi": [
+        "Bureaucracy",
+        "Philanthropist",
+        "Apiary (मधुमक्खी पालन केंद्र)",
+        "Cardiologist"
+      ],
+      "correctIndex": 2,
+      "trick": "'A place where bees are kept' = Apiary (मधुमक्खी पालन केंद्र)!"
+    },
+    {
+      "id": "q_eow2_039",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A place where dead bodies are kept for identification'",
+      "questionHi": "एक शब्द चुनें: 'A place where dead bodies are kept for identification'",
+      "optionsEn": [
+        "Genocide",
+        "Astronomer",
+        "Morgue",
+        "Omniscient"
+      ],
+      "optionsHi": [
+        "Genocide",
+        "Astronomer",
+        "Morgue (शवगृह)",
+        "Omniscient"
+      ],
+      "correctIndex": 2,
+      "trick": "'A place where dead bodies are kept for identification' = Morgue (शवगृह)!"
+    },
+    {
+      "id": "q_eow2_040",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A place where weapons and ammunition are stored'",
+      "questionHi": "एक शब्द चुनें: 'A place where weapons and ammunition are stored'",
+      "optionsEn": [
+        "Ornithologist",
+        "Biannual",
+        "Arsenal",
+        "Somnambulist"
+      ],
+      "optionsHi": [
+        "Ornithologist",
+        "Biannual",
+        "Arsenal (शस्त्रागार)",
+        "Somnambulist"
+      ],
+      "correctIndex": 2,
+      "trick": "'A place where weapons and ammunition are stored' = Arsenal (शस्त्रागार)!"
+    },
+    {
+      "id": "q_eow2_041",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A place where historical records are kept'",
+      "questionHi": "एक शब्द चुनें: 'A place where historical records are kept'",
+      "optionsEn": [
+        "Indelible",
+        "Echo",
+        "Archives",
+        "Cardiologist"
+      ],
+      "optionsHi": [
+        "Indelible",
+        "Echo",
+        "Archives (अभिलेखागार)",
+        "Cardiologist"
+      ],
+      "correctIndex": 2,
+      "trick": "'A place where historical records are kept' = Archives (अभिलेखागार)!"
+    },
+    {
+      "id": "q_eow2_042",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A place where coins are manufactured'",
+      "questionHi": "एक शब्द चुनें: 'A place where coins are manufactured'",
+      "optionsEn": [
+        "Mint",
+        "Immigrant",
+        "Omnipresent",
+        "Cannibal"
+      ],
+      "optionsHi": [
+        "Mint (टकसाल)",
+        "Immigrant",
+        "Omnipresent",
+        "Cannibal"
+      ],
+      "correctIndex": 0,
+      "trick": "'A place where coins are manufactured' = Mint (टकसाल)!"
+    },
+    {
+      "id": "q_eow2_043",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who eats human flesh'",
+      "questionHi": "एक शब्द चुनें: 'A person who eats human flesh'",
+      "optionsEn": [
+        "Stoic",
+        "Somniloquist",
+        "Pediatrician",
+        "Cannibal"
+      ],
+      "optionsHi": [
+        "Stoic",
+        "Somniloquist",
+        "Pediatrician",
+        "Cannibal (नरभक्षी)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A person who eats human flesh' = Cannibal (नरभक्षी)!"
+    },
+    {
+      "id": "q_eow2_044",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'An animal that eats only plants'",
+      "questionHi": "एक शब्द चुनें: 'An animal that eats only plants'",
+      "optionsEn": [
+        "Sinecure",
+        "Herbivore",
+        "Genocide",
+        "Inaudible"
+      ],
+      "optionsHi": [
+        "Sinecure",
+        "Herbivore (शाकाहारी)",
+        "Genocide",
+        "Inaudible"
+      ],
+      "correctIndex": 1,
+      "trick": "'An animal that eats only plants' = Herbivore (शाकाहारी)!"
+    },
+    {
+      "id": "q_eow2_045",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'An animal that eats only meat'",
+      "questionHi": "एक शब्द चुनें: 'An animal that eats only meat'",
+      "optionsEn": [
+        "Carnivore",
+        "Immigrant",
+        "Emigrant",
+        "Claustrophobia"
+      ],
+      "optionsHi": [
+        "Carnivore (मांसाहारी)",
+        "Immigrant",
+        "Emigrant",
+        "Claustrophobia"
+      ],
+      "correctIndex": 0,
+      "trick": "'An animal that eats only meat' = Carnivore (मांसाहारी)!"
+    },
+    {
+      "id": "q_eow2_046",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'An animal that eats both plants and meat'",
+      "questionHi": "एक शब्द चुनें: 'An animal that eats both plants and meat'",
+      "optionsEn": [
+        "Omnivore",
+        "Hydrophobia",
+        "Polyglot",
+        "Emigrant"
+      ],
+      "optionsHi": [
+        "Omnivore (सर्वाहारी)",
+        "Hydrophobia",
+        "Polyglot",
+        "Emigrant"
+      ],
+      "correctIndex": 0,
+      "trick": "'An animal that eats both plants and meat' = Omnivore (सर्वाहारी)!"
+    },
+    {
+      "id": "q_eow2_047",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who walks in sleep'",
+      "questionHi": "एक शब्द चुनें: 'A person who walks in sleep'",
+      "optionsEn": [
+        "Somnambulist",
+        "Omnipresent",
+        "Autobiography",
+        "Herbivore"
+      ],
+      "optionsHi": [
+        "Somnambulist (नींद में चलने वाला)",
+        "Omnipresent",
+        "Autobiography",
+        "Herbivore"
+      ],
+      "correctIndex": 0,
+      "trick": "'A person who walks in sleep' = Somnambulist (नींद में चलने वाला)!"
+    },
+    {
+      "id": "q_eow2_048",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who talks in sleep'",
+      "questionHi": "एक शब्द चुनें: 'A person who talks in sleep'",
+      "optionsEn": [
+        "Inaudible",
+        "Millennium",
+        "Somniloquist",
+        "Dermatologist"
+      ],
+      "optionsHi": [
+        "Inaudible",
+        "Millennium",
+        "Somniloquist (नींद में बोलने वाला)",
+        "Dermatologist"
+      ],
+      "correctIndex": 2,
+      "trick": "'A person who talks in sleep' = Somniloquist (नींद में बोलने वाला)!"
+    },
+    {
+      "id": "q_eow2_049",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person unable to pay his debts'",
+      "questionHi": "एक शब्द चुनें: 'A person unable to pay his debts'",
+      "optionsEn": [
+        "Dermatologist",
+        "Millennium",
+        "Theocracy",
+        "Insolvent / Bankrupt"
+      ],
+      "optionsHi": [
+        "Dermatologist",
+        "Millennium",
+        "Theocracy",
+        "Insolvent / Bankrupt (दिवालिया)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A person unable to pay his debts' = Insolvent / Bankrupt (दिवालिया)!"
+    },
+    {
+      "id": "q_eow2_050",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who collects or studies postage stamps'",
+      "questionHi": "एक शब्द चुनें: 'A person who collects or studies postage stamps'",
+      "optionsEn": [
+        "Philatelist",
+        "Annual",
+        "Endemic",
+        "Bibliophile"
+      ],
+      "optionsHi": [
+        "Philatelist (डाक टिकट संग्राहक)",
+        "Annual",
+        "Endemic",
+        "Bibliophile"
+      ],
+      "correctIndex": 0,
+      "trick": "'A person who collects or studies postage stamps' = Philatelist (डाक टिकट संग्राहक)!"
+    },
+    {
+      "id": "q_eow2_051",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who collects or studies coins'",
+      "questionHi": "एक शब्द चुनें: 'A person who collects or studies coins'",
+      "optionsEn": [
+        "Elegy",
+        "Invincible",
+        "Theist",
+        "Numismatist"
+      ],
+      "optionsHi": [
+        "Elegy",
+        "Invincible",
+        "Theist",
+        "Numismatist (मुद्राशास्त्री)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A person who collects or studies coins' = Numismatist (मुद्राशास्त्री)!"
+    },
+    {
+      "id": "q_eow2_052",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A lover of books'",
+      "questionHi": "एक शब्द चुनें: 'A lover of books'",
+      "optionsEn": [
+        "Bibliophile",
+        "Incredible",
+        "Morgue",
+        "Entomologist"
+      ],
+      "optionsHi": [
+        "Bibliophile (पुस्तक प्रेमी)",
+        "Incredible",
+        "Morgue",
+        "Entomologist"
+      ],
+      "correctIndex": 0,
+      "trick": "'A lover of books' = Bibliophile (पुस्तक प्रेमी)!"
+    },
+    {
+      "id": "q_eow2_053",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who looks at the bright side of things'",
+      "questionHi": "एक शब्द चुनें: 'One who looks at the bright side of things'",
+      "optionsEn": [
+        "Plutocracy",
+        "Silver Jubilee",
+        "Stoic",
+        "Optimist"
+      ],
+      "optionsHi": [
+        "Plutocracy",
+        "Silver Jubilee",
+        "Stoic",
+        "Optimist (आशावादी)"
+      ],
+      "correctIndex": 3,
+      "trick": "'One who looks at the bright side of things' = Optimist (आशावादी)!"
+    },
+    {
+      "id": "q_eow2_054",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who looks at the dark side of things'",
+      "questionHi": "एक शब्द चुनें: 'One who looks at the dark side of things'",
+      "optionsEn": [
+        "Teetotaller",
+        "Pessimist",
+        "Anarchy",
+        "Regicide"
+      ],
+      "optionsHi": [
+        "Teetotaller",
+        "Pessimist (निराशावादी)",
+        "Anarchy",
+        "Regicide"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who looks at the dark side of things' = Pessimist (निराशावादी)!"
+    },
+    {
+      "id": "q_eow2_055",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who is easily deceived'",
+      "questionHi": "एक शब्द चुनें: 'One who is easily deceived'",
+      "optionsEn": [
+        "Philatelist",
+        "Panacea",
+        "Somnambulist",
+        "Gullible"
+      ],
+      "optionsHi": [
+        "Philatelist",
+        "Panacea",
+        "Somnambulist",
+        "Gullible (भोला-भाला)"
+      ],
+      "correctIndex": 3,
+      "trick": "'One who is easily deceived' = Gullible (भोला-भाला)!"
+    },
+    {
+      "id": "q_eow2_056",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who eats too much'",
+      "questionHi": "एक शब्द चुनें: 'One who eats too much'",
+      "optionsEn": [
+        "Extempore",
+        "Maiden speech",
+        "Sinecure",
+        "Glutton"
+      ],
+      "optionsHi": [
+        "Extempore",
+        "Maiden speech",
+        "Sinecure",
+        "Glutton (पेटू)"
+      ],
+      "correctIndex": 3,
+      "trick": "'One who eats too much' = Glutton (पेटू)!"
+    },
+    {
+      "id": "q_eow2_057",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who abstains completely from alcohol'",
+      "questionHi": "एक शब्द चुनें: 'One who abstains completely from alcohol'",
+      "optionsEn": [
+        "Numismatist",
+        "Ophthalmologist",
+        "Teetotaller",
+        "Autocracy"
+      ],
+      "optionsHi": [
+        "Numismatist",
+        "Ophthalmologist",
+        "Teetotaller (मद्यत्यागी)",
+        "Autocracy"
+      ],
+      "correctIndex": 2,
+      "trick": "'One who abstains completely from alcohol' = Teetotaller (मद्यत्यागी)!"
+    },
+    {
+      "id": "q_eow2_058",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who compiles a dictionary'",
+      "questionHi": "एक शब्द चुनें: 'One who compiles a dictionary'",
+      "optionsEn": [
+        "Lexicographer",
+        "Somniloquist",
+        "Ornithologist",
+        "Pandemic"
+      ],
+      "optionsHi": [
+        "Lexicographer (शब्दकोश निर्माता)",
+        "Somniloquist",
+        "Ornithologist",
+        "Pandemic"
+      ],
+      "correctIndex": 0,
+      "trick": "'One who compiles a dictionary' = Lexicographer (शब्दकोश निर्माता)!"
+    },
+    {
+      "id": "q_eow2_059",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who draws maps'",
+      "questionHi": "एक शब्द चुनें: 'One who draws maps'",
+      "optionsEn": [
+        "Cartographer",
+        "Stoic",
+        "Veteran",
+        "Philatelist"
+      ],
+      "optionsHi": [
+        "Cartographer (मानचित्रकार)",
+        "Stoic",
+        "Veteran",
+        "Philatelist"
+      ],
+      "correctIndex": 0,
+      "trick": "'One who draws maps' = Cartographer (मानचित्रकार)!"
+    },
+    {
+      "id": "q_eow2_060",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who studies stars and celestial bodies'",
+      "questionHi": "एक शब्द चुनें: 'One who studies stars and celestial bodies'",
+      "optionsEn": [
+        "Mint",
+        "Astronomer",
+        "Omnipotent",
+        "Acrophobia"
+      ],
+      "optionsHi": [
+        "Mint",
+        "Astronomer (खगोलशास्त्री)",
+        "Omnipotent",
+        "Acrophobia"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who studies stars and celestial bodies' = Astronomer (खगोलशास्त्री)!"
+    },
+    {
+      "id": "q_eow2_061",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who studies birds'",
+      "questionHi": "एक शब्द चुनें: 'One who studies birds'",
+      "optionsEn": [
+        "Archives",
+        "Biography",
+        "Omniscient",
+        "Ornithologist"
+      ],
+      "optionsHi": [
+        "Archives",
+        "Biography",
+        "Omniscient",
+        "Ornithologist (पक्षी विज्ञानी)"
+      ],
+      "correctIndex": 3,
+      "trick": "'One who studies birds' = Ornithologist (पक्षी विज्ञानी)!"
+    },
+    {
+      "id": "q_eow2_062",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who studies insects'",
+      "questionHi": "एक शब्द चुनें: 'One who studies insects'",
+      "optionsEn": [
+        "Cannibal",
+        "Democracy",
+        "Entomologist",
+        "Bureaucracy"
+      ],
+      "optionsHi": [
+        "Cannibal",
+        "Democracy",
+        "Entomologist (कीट विज्ञानी)",
+        "Bureaucracy"
+      ],
+      "correctIndex": 2,
+      "trick": "'One who studies insects' = Entomologist (कीट विज्ञानी)!"
+    },
+    {
+      "id": "q_eow2_063",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who studies ancient human societies through remains'",
+      "questionHi": "एक शब्द चुनें: 'One who studies ancient human societies through remains'",
+      "optionsEn": [
+        "Anarchy",
+        "Archaeologist",
+        "Hydrophobia",
+        "Morgue"
+      ],
+      "optionsHi": [
+        "Anarchy",
+        "Archaeologist (पुरातत्वविद्)",
+        "Hydrophobia",
+        "Morgue"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who studies ancient human societies through remains' = Archaeologist (पुरातत्वविद्)!"
+    },
+    {
+      "id": "q_eow2_064",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who studies human evolution and cultures'",
+      "questionHi": "एक शब्द चुनें: 'One who studies human evolution and cultures'",
+      "optionsEn": [
+        "Entomologist",
+        "Anthropologist",
+        "Numismatist",
+        "Maiden speech"
+      ],
+      "optionsHi": [
+        "Entomologist",
+        "Anthropologist (मानवविज्ञानी)",
+        "Numismatist",
+        "Maiden speech"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who studies human evolution and cultures' = Anthropologist (मानवविज्ञानी)!"
+    },
+    {
+      "id": "q_eow2_065",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who treats heart diseases'",
+      "questionHi": "एक शब्द चुनें: 'One who treats heart diseases'",
+      "optionsEn": [
+        "Extempore",
+        "Cardiologist",
+        "Inevitable",
+        "Atheist"
+      ],
+      "optionsHi": [
+        "Extempore",
+        "Cardiologist (हृदय रोग विशेषज्ञ)",
+        "Inevitable",
+        "Atheist"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who treats heart diseases' = Cardiologist (हृदय रोग विशेषज्ञ)!"
+    },
+    {
+      "id": "q_eow2_066",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who treats skin diseases'",
+      "questionHi": "एक शब्द चुनें: 'One who treats skin diseases'",
+      "optionsEn": [
+        "Plagiarist",
+        "Elegy",
+        "Dermatologist",
+        "Plutocracy"
+      ],
+      "optionsHi": [
+        "Plagiarist",
+        "Elegy",
+        "Dermatologist (त्वचा रोग विशेषज्ञ)",
+        "Plutocracy"
+      ],
+      "correctIndex": 2,
+      "trick": "'One who treats skin diseases' = Dermatologist (त्वचा रोग विशेषज्ञ)!"
+    },
+    {
+      "id": "q_eow2_067",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who treats eye diseases'",
+      "questionHi": "एक शब्द चुनें: 'One who treats eye diseases'",
+      "optionsEn": [
+        "Morgue",
+        "Ophthalmologist",
+        "Cardiologist",
+        "Ambidextrous"
+      ],
+      "optionsHi": [
+        "Morgue",
+        "Ophthalmologist (नेत्र रोग विशेषज्ञ)",
+        "Cardiologist",
+        "Ambidextrous"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who treats eye diseases' = Ophthalmologist (नेत्र रोग विशेषज्ञ)!"
+    },
+    {
+      "id": "q_eow2_068",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who treats children's diseases'",
+      "questionHi": "एक शब्द चुनें: 'One who treats children's diseases'",
+      "optionsEn": [
+        "Plagiarist",
+        "Omnipresent",
+        "Pediatrician",
+        "Ambidextrous"
+      ],
+      "optionsHi": [
+        "Plagiarist",
+        "Omnipresent",
+        "Pediatrician (बाल रोग विशेषज्ञ)",
+        "Ambidextrous"
+      ],
+      "correctIndex": 2,
+      "trick": "'One who treats children's diseases' = Pediatrician (बाल रोग विशेषज्ञ)!"
+    },
+    {
+      "id": "q_eow2_069",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who leaves one's own country to settle abroad'",
+      "questionHi": "एक शब्द चुनें: 'One who leaves one's own country to settle abroad'",
+      "optionsEn": [
+        "Narcissist",
+        "Emigrant",
+        "Somniloquist",
+        "Stoic"
+      ],
+      "optionsHi": [
+        "Narcissist",
+        "Emigrant (उत्प्रवासी)",
+        "Somniloquist",
+        "Stoic"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who leaves one's own country to settle abroad' = Emigrant (उत्प्रवासी)!"
+    },
+    {
+      "id": "q_eow2_070",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'One who comes into a foreign country to settle'",
+      "questionHi": "एक शब्द चुनें: 'One who comes into a foreign country to settle'",
+      "optionsEn": [
+        "Theocracy",
+        "Immigrant",
+        "Inaudible",
+        "Glutton"
+      ],
+      "optionsHi": [
+        "Theocracy",
+        "Immigrant (आप्रवासी)",
+        "Inaudible",
+        "Glutton"
+      ],
+      "correctIndex": 1,
+      "trick": "'One who comes into a foreign country to settle' = Immigrant (आप्रवासी)!"
+    },
+    {
+      "id": "q_eow2_071",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who works for free without salary'",
+      "questionHi": "एक शब्द चुनें: 'A person who works for free without salary'",
+      "optionsEn": [
+        "Autobiography",
+        "Honorary",
+        "Carnivore",
+        "Immigrant"
+      ],
+      "optionsHi": [
+        "Autobiography",
+        "Honorary (अवैतनिक)",
+        "Carnivore",
+        "Immigrant"
+      ],
+      "correctIndex": 1,
+      "trick": "'A person who works for free without salary' = Honorary (अवैतनिक)!"
+    },
+    {
+      "id": "q_eow2_072",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A job with high salary but very little work'",
+      "questionHi": "एक शब्द चुनें: 'A job with high salary but very little work'",
+      "optionsEn": [
+        "Oligarchy",
+        "Theist",
+        "Sinecure",
+        "Ophthalmologist"
+      ],
+      "optionsHi": [
+        "Oligarchy",
+        "Theist",
+        "Sinecure (आराम की नौकरी)",
+        "Ophthalmologist"
+      ],
+      "correctIndex": 2,
+      "trick": "'A job with high salary but very little work' = Sinecure (आराम की नौकरी)!"
+    },
+    {
+      "id": "q_eow2_073",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that cannot be read'",
+      "questionHi": "एक शब्द चुनें: 'Something that cannot be read'",
+      "optionsEn": [
+        "Millennium",
+        "Illegible",
+        "Elegy",
+        "Emigrant"
+      ],
+      "optionsHi": [
+        "Millennium",
+        "Illegible (अपठनीय)",
+        "Elegy",
+        "Emigrant"
+      ],
+      "correctIndex": 1,
+      "trick": "'Something that cannot be read' = Illegible (अपठनीय)!"
+    },
+    {
+      "id": "q_eow2_074",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that cannot be heard'",
+      "questionHi": "एक शब्द चुनें: 'Something that cannot be heard'",
+      "optionsEn": [
+        "Plagiarist",
+        "Maiden speech",
+        "Mint",
+        "Inaudible"
+      ],
+      "optionsHi": [
+        "Plagiarist",
+        "Maiden speech",
+        "Mint",
+        "Inaudible (अश्रव्य)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Something that cannot be heard' = Inaudible (अश्रव्य)!"
+    },
+    {
+      "id": "q_eow2_075",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that cannot be corrected'",
+      "questionHi": "एक शब्द चुनें: 'Something that cannot be corrected'",
+      "optionsEn": [
+        "Millennium",
+        "Incorrigible",
+        "Century",
+        "Narcissist"
+      ],
+      "optionsHi": [
+        "Millennium",
+        "Incorrigible (असुधार्य)",
+        "Century",
+        "Narcissist"
+      ],
+      "correctIndex": 1,
+      "trick": "'Something that cannot be corrected' = Incorrigible (असुधार्य)!"
+    },
+    {
+      "id": "q_eow2_076",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that cannot be conquered or defeated'",
+      "questionHi": "एक शब्द चुनें: 'Something that cannot be conquered or defeated'",
+      "optionsEn": [
+        "Somnambulist",
+        "Patricide",
+        "Xenophobia",
+        "Invincible"
+      ],
+      "optionsHi": [
+        "Somnambulist",
+        "Patricide",
+        "Xenophobia",
+        "Invincible (अजेय)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Something that cannot be conquered or defeated' = Invincible (अजेय)!"
+    },
+    {
+      "id": "q_eow2_077",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that cannot be avoided'",
+      "questionHi": "एक शब्द चुनें: 'Something that cannot be avoided'",
+      "optionsEn": [
+        "Miser",
+        "Century",
+        "Oligarchy",
+        "Inevitable"
+      ],
+      "optionsHi": [
+        "Miser",
+        "Century",
+        "Oligarchy",
+        "Inevitable (अपरिहार्य)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Something that cannot be avoided' = Inevitable (अपरिहार्य)!"
+    },
+    {
+      "id": "q_eow2_078",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that cannot be believed'",
+      "questionHi": "एक शब्द चुनें: 'Something that cannot be believed'",
+      "optionsEn": [
+        "Autobiography",
+        "Incredible",
+        "Polyglot",
+        "Century"
+      ],
+      "optionsHi": [
+        "Autobiography",
+        "Incredible (अविश्वसनीय)",
+        "Polyglot",
+        "Century"
+      ],
+      "correctIndex": 1,
+      "trick": "'Something that cannot be believed' = Incredible (अविश्वसनीय)!"
+    },
+    {
+      "id": "q_eow2_079",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that cannot be erased or removed'",
+      "questionHi": "एक शब्द चुनें: 'Something that cannot be erased or removed'",
+      "optionsEn": [
+        "Indelible",
+        "Fragile / Brittle",
+        "Archaeologist",
+        "Stoic"
+      ],
+      "optionsHi": [
+        "Indelible (अमिट)",
+        "Fragile / Brittle",
+        "Archaeologist",
+        "Stoic"
+      ],
+      "correctIndex": 0,
+      "trick": "'Something that cannot be erased or removed' = Indelible (अमिट)!"
+    },
+    {
+      "id": "q_eow2_080",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that is liable to catch fire easily'",
+      "questionHi": "एक शब्द चुनें: 'Something that is liable to catch fire easily'",
+      "optionsEn": [
+        "Anecdote",
+        "Narcissist",
+        "Somnambulist",
+        "Inflammable"
+      ],
+      "optionsHi": [
+        "Anecdote",
+        "Narcissist",
+        "Somnambulist",
+        "Inflammable (ज्वलनशील)"
+      ],
+      "correctIndex": 3,
+      "trick": "'Something that is liable to catch fire easily' = Inflammable (ज्वलनशील)!"
+    },
+    {
+      "id": "q_eow2_081",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Something that breaks easily'",
+      "questionHi": "एक शब्द चुनें: 'Something that breaks easily'",
+      "optionsEn": [
+        "Oligarchy",
+        "Claustrophobia",
+        "Fragile / Brittle",
+        "Silver Jubilee"
+      ],
+      "optionsHi": [
+        "Oligarchy",
+        "Claustrophobia",
+        "Fragile / Brittle (भंगुर)",
+        "Silver Jubilee"
+      ],
+      "correctIndex": 2,
+      "trick": "'Something that breaks easily' = Fragile / Brittle (भंगुर)!"
+    },
+    {
+      "id": "q_eow2_082",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Happening once every year'",
+      "questionHi": "एक शब्द चुनें: 'Happening once every year'",
+      "optionsEn": [
+        "Annual",
+        "Misogamist",
+        "Acrophobia",
+        "Autocracy"
+      ],
+      "optionsHi": [
+        "Annual (वार्षिक)",
+        "Misogamist",
+        "Acrophobia",
+        "Autocracy"
+      ],
+      "correctIndex": 0,
+      "trick": "'Happening once every year' = Annual (वार्षिक)!"
+    },
+    {
+      "id": "q_eow2_083",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Happening once every two years'",
+      "questionHi": "एक शब्द चुनें: 'Happening once every two years'",
+      "optionsEn": [
+        "Mint",
+        "Insolvent / Bankrupt",
+        "Biennial",
+        "Theist"
+      ],
+      "optionsHi": [
+        "Mint",
+        "Insolvent / Bankrupt",
+        "Biennial (द्विवार्षिक)",
+        "Theist"
+      ],
+      "correctIndex": 2,
+      "trick": "'Happening once every two years' = Biennial (द्विवार्षिक)!"
+    },
+    {
+      "id": "q_eow2_084",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Happening twice a year'",
+      "questionHi": "एक शब्द चुनें: 'Happening twice a year'",
+      "optionsEn": [
+        "Incredible",
+        "Entomologist",
+        "Biannual",
+        "Anthropologist"
+      ],
+      "optionsHi": [
+        "Incredible",
+        "Entomologist",
+        "Biannual (अर्धवार्षिक)",
+        "Anthropologist"
+      ],
+      "correctIndex": 2,
+      "trick": "'Happening twice a year' = Biannual (अर्धवार्षिक)!"
+    },
+    {
+      "id": "q_eow2_085",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A period of 100 years'",
+      "questionHi": "एक शब्द चुनें: 'A period of 100 years'",
+      "optionsEn": [
+        "Matricide",
+        "Century",
+        "Novice / Tyro",
+        "Bibliophile"
+      ],
+      "optionsHi": [
+        "Matricide",
+        "Century (शताब्दी)",
+        "Novice / Tyro",
+        "Bibliophile"
+      ],
+      "correctIndex": 1,
+      "trick": "'A period of 100 years' = Century (शताब्दी)!"
+    },
+    {
+      "id": "q_eow2_086",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A period of 1,000 years'",
+      "questionHi": "एक शब्द चुनें: 'A period of 1,000 years'",
+      "optionsEn": [
+        "Atheist",
+        "Cannibal",
+        "Theist",
+        "Millennium"
+      ],
+      "optionsHi": [
+        "Atheist",
+        "Cannibal",
+        "Theist",
+        "Millennium (सहस्राब्दी)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A period of 1,000 years' = Millennium (सहस्राब्दी)!"
+    },
+    {
+      "id": "q_eow2_087",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A celebration of 50th anniversary'",
+      "questionHi": "एक शब्द चुनें: 'A celebration of 50th anniversary'",
+      "optionsEn": [
+        "Ambidextrous",
+        "Golden Jubilee",
+        "Omniscient",
+        "Lexicographer"
+      ],
+      "optionsHi": [
+        "Ambidextrous",
+        "Golden Jubilee (स्वर्ण जयंती)",
+        "Omniscient",
+        "Lexicographer"
+      ],
+      "correctIndex": 1,
+      "trick": "'A celebration of 50th anniversary' = Golden Jubilee (स्वर्ण जयंती)!"
+    },
+    {
+      "id": "q_eow2_088",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A celebration of 25th anniversary'",
+      "questionHi": "एक शब्द चुनें: 'A celebration of 25th anniversary'",
+      "optionsEn": [
+        "Silver Jubilee",
+        "Misogynist",
+        "Golden Jubilee",
+        "Annual"
+      ],
+      "optionsHi": [
+        "Silver Jubilee (रजत जयंती)",
+        "Misogynist",
+        "Golden Jubilee",
+        "Annual"
+      ],
+      "correctIndex": 0,
+      "trick": "'A celebration of 25th anniversary' = Silver Jubilee (रजत जयंती)!"
+    },
+    {
+      "id": "q_eow2_089",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A celebration of 75th anniversary'",
+      "questionHi": "एक शब्द चुनें: 'A celebration of 75th anniversary'",
+      "optionsEn": [
+        "Inaudible",
+        "Ornithologist",
+        "Century",
+        "Platinum / Diamond Jubilee"
+      ],
+      "optionsHi": [
+        "Inaudible",
+        "Ornithologist",
+        "Century",
+        "Platinum / Diamond Jubilee (अमृत महोत्सव/प्लैटिनम जुबली)"
+      ],
+      "correctIndex": 3,
+      "trick": "'A celebration of 75th anniversary' = Platinum / Diamond Jubilee (अमृत महोत्सव/प्लैटिनम जुबली)!"
+    },
+    {
+      "id": "q_eow2_090",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'Words inscribed on a tomb in memory of the dead'",
+      "questionHi": "एक शब्द चुनें: 'Words inscribed on a tomb in memory of the dead'",
+      "optionsEn": [
+        "Omnivore",
+        "Apiary",
+        "Epitaph",
+        "Patricide"
+      ],
+      "optionsHi": [
+        "Omnivore",
+        "Apiary",
+        "Epitaph (समाधि-लेख)",
+        "Patricide"
+      ],
+      "correctIndex": 2,
+      "trick": "'Words inscribed on a tomb in memory of the dead' = Epitaph (समाधि-लेख)!"
+    },
+    {
+      "id": "q_eow2_091",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A poem of lamentation for the dead'",
+      "questionHi": "एक शब्द चुनें: 'A poem of lamentation for the dead'",
+      "optionsEn": [
+        "Elegy",
+        "Philatelist",
+        "Incorrigible",
+        "Inaudible"
+      ],
+      "optionsHi": [
+        "Elegy (शोकगीत)",
+        "Philatelist",
+        "Incorrigible",
+        "Inaudible"
+      ],
+      "correctIndex": 0,
+      "trick": "'A poem of lamentation for the dead' = Elegy (शोकगीत)!"
+    },
+    {
+      "id": "q_eow2_092",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who is new to a profession'",
+      "questionHi": "एक शब्द चुनें: 'A person who is new to a profession'",
+      "optionsEn": [
+        "Stoic",
+        "Optimist",
+        "Novice / Tyro",
+        "Immigrant"
+      ],
+      "optionsHi": [
+        "Stoic",
+        "Optimist",
+        "Novice / Tyro (नौसिखिया)",
+        "Immigrant"
+      ],
+      "correctIndex": 2,
+      "trick": "'A person who is new to a profession' = Novice / Tyro (नौसिखिया)!"
+    },
+    {
+      "id": "q_eow2_093",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person with long experience in a field'",
+      "questionHi": "एक शब्द चुनें: 'A person with long experience in a field'",
+      "optionsEn": [
+        "Spendthrift / Prodigal",
+        "Morgue",
+        "Veteran",
+        "Misogamist"
+      ],
+      "optionsHi": [
+        "Spendthrift / Prodigal",
+        "Morgue",
+        "Veteran (अनुभवी/दिग्गज)",
+        "Misogamist"
+      ],
+      "correctIndex": 2,
+      "trick": "'A person with long experience in a field' = Veteran (अनुभवी/दिग्गज)!"
+    },
+    {
+      "id": "q_eow2_094",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who copies someone else's literary work'",
+      "questionHi": "एक शब्द चुनें: 'A person who copies someone else's literary work'",
+      "optionsEn": [
+        "Plagiarist",
+        "Theocracy",
+        "Somnambulist",
+        "Invincible"
+      ],
+      "optionsHi": [
+        "Plagiarist (साहित्यिक चोर)",
+        "Theocracy",
+        "Somnambulist",
+        "Invincible"
+      ],
+      "correctIndex": 0,
+      "trick": "'A person who copies someone else's literary work' = Plagiarist (साहित्यिक चोर)!"
+    },
+    {
+      "id": "q_eow2_095",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who is indifferent to pleasure or pain'",
+      "questionHi": "एक शब्द चुनें: 'A person who is indifferent to pleasure or pain'",
+      "optionsEn": [
+        "Stoic",
+        "Pandemic",
+        "Archaeologist",
+        "Autobiography"
+      ],
+      "optionsHi": [
+        "Stoic (उदासीन/स्थितप्रज्ञ)",
+        "Pandemic",
+        "Archaeologist",
+        "Autobiography"
+      ],
+      "correctIndex": 0,
+      "trick": "'A person who is indifferent to pleasure or pain' = Stoic (उदासीन/स्थितप्रज्ञ)!"
+    },
+    {
+      "id": "q_eow2_096",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who loves himself excessively'",
+      "questionHi": "एक शब्द चुनें: 'A person who loves himself excessively'",
+      "optionsEn": [
+        "Somnambulist",
+        "Narcissist",
+        "Misogynist",
+        "Ornithologist"
+      ],
+      "optionsHi": [
+        "Somnambulist",
+        "Narcissist (आत्ममुग्ध)",
+        "Misogynist",
+        "Ornithologist"
+      ],
+      "correctIndex": 1,
+      "trick": "'A person who loves himself excessively' = Narcissist (आत्ममुग्ध)!"
+    },
+    {
+      "id": "q_eow2_097",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who spends money recklessly'",
+      "questionHi": "एक शब्द चुनें: 'A person who spends money recklessly'",
+      "optionsEn": [
+        "Morgue",
+        "Teetotaller",
+        "Spendthrift / Prodigal",
+        "Fragile / Brittle"
+      ],
+      "optionsHi": [
+        "Morgue",
+        "Teetotaller",
+        "Spendthrift / Prodigal (फिजूलखर्च)",
+        "Fragile / Brittle"
+      ],
+      "correctIndex": 2,
+      "trick": "'A person who spends money recklessly' = Spendthrift / Prodigal (फिजूलखर्च)!"
+    },
+    {
+      "id": "q_eow2_098",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A person who hoards wealth and hates spending'",
+      "questionHi": "एक शब्द चुनें: 'A person who hoards wealth and hates spending'",
+      "optionsEn": [
+        "Century",
+        "Miser",
+        "Genocide",
+        "Democracy"
+      ],
+      "optionsHi": [
+        "Century",
+        "Miser (कंजूस)",
+        "Genocide",
+        "Democracy"
+      ],
+      "correctIndex": 1,
+      "trick": "'A person who hoards wealth and hates spending' = Miser (कंजूस)!"
+    },
+    {
+      "id": "q_eow2_099",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A sound that reflects back'",
+      "questionHi": "एक शब्द चुनें: 'A sound that reflects back'",
+      "optionsEn": [
+        "Elegy",
+        "Mint",
+        "Echo",
+        "Cartographer"
+      ],
+      "optionsHi": [
+        "Elegy",
+        "Mint",
+        "Echo (प्रतिध्वनि)",
+        "Cartographer"
+      ],
+      "correctIndex": 2,
+      "trick": "'A sound that reflects back' = Echo (प्रतिध्वनि)!"
+    },
+    {
+      "id": "q_eow2_100",
+      "ruleId": 0,
+      "topic": "One-Word Substitution",
+      "questionEn": "One-Word Substitution: 'A short amusing story about a real incident'",
+      "questionHi": "एक शब्द चुनें: 'A short amusing story about a real incident'",
+      "optionsEn": [
+        "Aviary",
+        "Anecdote",
+        "Somnambulist",
+        "Numismatist"
+      ],
+      "optionsHi": [
+        "Aviary",
+        "Anecdote (किस्सा/लघुकथा)",
+        "Somnambulist",
+        "Numismatist"
+      ],
+      "correctIndex": 1,
+      "trick": "'A short amusing story about a real incident' = Anecdote (किस्सा/लघुकथा)!"
+    }
+  ]
+}

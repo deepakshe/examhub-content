@@ -1,0 +1,2109 @@
+{
+  "id": "reasoning_syllogism_blood_dir_100",
+  "section": "reasoning",
+  "subject": "Reasoning",
+  "title": "Reasoning Mastery Vol-1: Direction, Blood Relations, Syllogism & Inequality (100 PYQs)",
+  "subtitle": "IBPS/SBI/SSC High-Scoring Logic Pack • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_rs1_001",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 3 km North, then turns and walks 4 km East. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 3 किमी उत्तर की ओर चलता है, फिर मुड़कर 4 किमी पूर्व की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "5 km",
+        "3 km",
+        "8 km",
+        "7 km"
+      ],
+      "optionsHi": [
+        "5 किमी",
+        "3 किमी",
+        "8 किमी",
+        "7 किमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagorean Triplet (3, 4, 5): √(3² + 4²) = 5 km!"
+    },
+    {
+      "id": "q_rs1_002",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 6 km South, then turns and walks 8 km West. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 6 किमी दक्षिण की ओर चलता है, फिर मुड़कर 8 किमी पश्चिम की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "14 km",
+        "8 km",
+        "12 km",
+        "10 km"
+      ],
+      "optionsHi": [
+        "14 किमी",
+        "8 किमी",
+        "12 किमी",
+        "10 किमी"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagorean Triplet (6, 8, 10): √(6² + 8²) = 10 km!"
+    },
+    {
+      "id": "q_rs1_003",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 5 km East, then turns and walks 12 km North. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 5 किमी पूर्व की ओर चलता है, फिर मुड़कर 12 किमी उत्तर की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "15 km",
+        "11 km",
+        "13 km",
+        "17 km"
+      ],
+      "optionsHi": [
+        "15 किमी",
+        "11 किमी",
+        "13 किमी",
+        "17 किमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagorean Triplet (5, 12, 13): √(5² + 12²) = 13 km!"
+    },
+    {
+      "id": "q_rs1_004",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 8 km West, then turns and walks 15 km South. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 8 किमी पश्चिम की ओर चलता है, फिर मुड़कर 15 किमी दक्षिण की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "23 km",
+        "19 km",
+        "17 km",
+        "15 km"
+      ],
+      "optionsHi": [
+        "23 किमी",
+        "19 किमी",
+        "17 किमी",
+        "15 किमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagorean Triplet (8, 15, 17): √(8² + 15²) = 17 km!"
+    },
+    {
+      "id": "q_rs1_005",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 9 km North, then turns and walks 12 km West. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 9 किमी उत्तर की ओर चलता है, फिर मुड़कर 12 किमी पश्चिम की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "17 km",
+        "15 km",
+        "21 km",
+        "13 km"
+      ],
+      "optionsHi": [
+        "17 किमी",
+        "15 किमी",
+        "21 किमी",
+        "13 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (9, 12, 15): √(9² + 12²) = 15 km!"
+    },
+    {
+      "id": "q_rs1_006",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 7 km South, then turns and walks 24 km East. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 7 किमी दक्षिण की ओर चलता है, फिर मुड़कर 24 किमी पूर्व की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "31 km",
+        "23 km",
+        "25 km",
+        "27 km"
+      ],
+      "optionsHi": [
+        "31 किमी",
+        "23 किमी",
+        "25 किमी",
+        "27 किमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagorean Triplet (7, 24, 25): √(7² + 24²) = 25 km!"
+    },
+    {
+      "id": "q_rs1_007",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 12 km East, then turns and walks 16 km South. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 12 किमी पूर्व की ओर चलता है, फिर मुड़कर 16 किमी दक्षिण की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "18 km",
+        "20 km",
+        "28 km",
+        "22 km"
+      ],
+      "optionsHi": [
+        "18 किमी",
+        "20 किमी",
+        "28 किमी",
+        "22 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (12, 16, 20): √(12² + 16²) = 20 km!"
+    },
+    {
+      "id": "q_rs1_008",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 15 km West, then turns and walks 20 km North. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 15 किमी पश्चिम की ओर चलता है, फिर मुड़कर 20 किमी उत्तर की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "23 km",
+        "25 km",
+        "27 km",
+        "35 km"
+      ],
+      "optionsHi": [
+        "23 किमी",
+        "25 किमी",
+        "27 किमी",
+        "35 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (15, 20, 25): √(15² + 20²) = 25 km!"
+    },
+    {
+      "id": "q_rs1_009",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 10 km North, then turns and walks 24 km East. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 10 किमी उत्तर की ओर चलता है, फिर मुड़कर 24 किमी पूर्व की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "26 km",
+        "34 km",
+        "28 km",
+        "24 km"
+      ],
+      "optionsHi": [
+        "26 किमी",
+        "34 किमी",
+        "28 किमी",
+        "24 किमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagorean Triplet (10, 24, 26): √(10² + 24²) = 26 km!"
+    },
+    {
+      "id": "q_rs1_010",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 9 km South, then turns and walks 40 km West. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 9 किमी दक्षिण की ओर चलता है, फिर मुड़कर 40 किमी पश्चिम की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "43 km",
+        "41 km",
+        "39 km",
+        "49 km"
+      ],
+      "optionsHi": [
+        "43 किमी",
+        "41 किमी",
+        "39 किमी",
+        "49 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (9, 40, 41): √(9² + 40²) = 41 km!"
+    },
+    {
+      "id": "q_rs1_011",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 6 km East, then turns and walks 8 km North. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 6 किमी पूर्व की ओर चलता है, फिर मुड़कर 8 किमी उत्तर की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "8 km",
+        "10 km",
+        "14 km",
+        "12 km"
+      ],
+      "optionsHi": [
+        "8 किमी",
+        "10 किमी",
+        "14 किमी",
+        "12 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (6, 8, 10): √(6² + 8²) = 10 km!"
+    },
+    {
+      "id": "q_rs1_012",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 12 km West, then turns and walks 5 km South. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 12 किमी पश्चिम की ओर चलता है, फिर मुड़कर 5 किमी दक्षिण की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "17 km",
+        "13 km",
+        "15 km",
+        "11 km"
+      ],
+      "optionsHi": [
+        "17 किमी",
+        "13 किमी",
+        "15 किमी",
+        "11 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (12, 5, 13): √(12² + 5²) = 13 km!"
+    },
+    {
+      "id": "q_rs1_013",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 15 km North, then turns and walks 8 km East. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 15 किमी उत्तर की ओर चलता है, फिर मुड़कर 8 किमी पूर्व की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "19 km",
+        "17 km",
+        "23 km",
+        "15 km"
+      ],
+      "optionsHi": [
+        "19 किमी",
+        "17 किमी",
+        "23 किमी",
+        "15 किमी"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (15, 8, 17): √(15² + 8²) = 17 km!"
+    },
+    {
+      "id": "q_rs1_014",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 24 km South, then turns and walks 7 km West. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 24 किमी दक्षिण की ओर चलता है, फिर मुड़कर 7 किमी पश्चिम की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "25 km",
+        "27 km",
+        "23 km",
+        "31 km"
+      ],
+      "optionsHi": [
+        "25 किमी",
+        "27 किमी",
+        "23 किमी",
+        "31 किमी"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagorean Triplet (24, 7, 25): √(24² + 7²) = 25 km!"
+    },
+    {
+      "id": "q_rs1_015",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A person walks 16 km East, then turns and walks 12 km North. What is the shortest distance from the starting point?",
+      "questionHi": "एक व्यक्ति 16 किमी पूर्व की ओर चलता है, फिर मुड़कर 12 किमी उत्तर की ओर चलता है। प्रारंभिक बिंदु से न्यूनतम दूरी क्या है?",
+      "optionsEn": [
+        "18 km",
+        "28 km",
+        "20 km",
+        "22 km"
+      ],
+      "optionsHi": [
+        "18 किमी",
+        "28 किमी",
+        "20 किमी",
+        "22 किमी"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagorean Triplet (16, 12, 20): √(16² + 12²) = 20 km!"
+    },
+    {
+      "id": "q_rs1_016",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing North turns 90° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति North की ओर मुख करके खड़ा है और 90° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "South",
+        "North",
+        "West"
+      ],
+      "optionsHi": [
+        "East",
+        "South",
+        "North",
+        "West"
+      ],
+      "correctIndex": 0,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> East!"
+    },
+    {
+      "id": "q_rs1_017",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing North turns 90° anti-clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति North की ओर मुख करके खड़ा है और 90° anti-clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "optionsHi": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "correctIndex": 1,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> West!"
+    },
+    {
+      "id": "q_rs1_018",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing East turns 180° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति East की ओर मुख करके खड़ा है और 180° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "optionsHi": [
+        "South",
+        "North",
+        "West",
+        "East"
+      ],
+      "correctIndex": 2,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> West!"
+    },
+    {
+      "id": "q_rs1_019",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing South turns 90° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति South की ओर मुख करके खड़ा है और 90° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South",
+        "West",
+        "East",
+        "North"
+      ],
+      "optionsHi": [
+        "South",
+        "West",
+        "East",
+        "North"
+      ],
+      "correctIndex": 1,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> West!"
+    },
+    {
+      "id": "q_rs1_020",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing South turns 90° anti-clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति South की ओर मुख करके खड़ा है और 90° anti-clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "optionsHi": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "correctIndex": 0,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> East!"
+    },
+    {
+      "id": "q_rs1_021",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing West turns 90° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति West की ओर मुख करके खड़ा है और 90° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South",
+        "West",
+        "North",
+        "East"
+      ],
+      "optionsHi": [
+        "South",
+        "West",
+        "North",
+        "East"
+      ],
+      "correctIndex": 2,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> North!"
+    },
+    {
+      "id": "q_rs1_022",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing West turns 90° anti-clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति West की ओर मुख करके खड़ा है और 90° anti-clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North",
+        "South",
+        "West",
+        "East"
+      ],
+      "optionsHi": [
+        "North",
+        "South",
+        "West",
+        "East"
+      ],
+      "correctIndex": 1,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> South!"
+    },
+    {
+      "id": "q_rs1_023",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing North turns 270° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति North की ओर मुख करके खड़ा है और 270° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "optionsHi": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "correctIndex": 2,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> West!"
+    },
+    {
+      "id": "q_rs1_024",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing East turns 270° anti-clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति East की ओर मुख करके खड़ा है और 270° anti-clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South",
+        "West",
+        "North",
+        "East"
+      ],
+      "optionsHi": [
+        "South",
+        "West",
+        "North",
+        "East"
+      ],
+      "correctIndex": 0,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> South!"
+    },
+    {
+      "id": "q_rs1_025",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing South turns 180° anti-clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति South की ओर मुख करके खड़ा है और 180° anti-clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "optionsHi": [
+        "West",
+        "South",
+        "North",
+        "East"
+      ],
+      "correctIndex": 2,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> North!"
+    },
+    {
+      "id": "q_rs1_026",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing North-East turns 90° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति North-East की ओर मुख करके खड़ा है और 90° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North-West",
+        "South-East",
+        "South-West",
+        "North-East"
+      ],
+      "optionsHi": [
+        "North-West",
+        "South-East",
+        "South-West",
+        "North-East"
+      ],
+      "correctIndex": 1,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> South-East!"
+    },
+    {
+      "id": "q_rs1_027",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing South-East turns 90° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति South-East की ओर मुख करके खड़ा है और 90° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "South-West",
+        "North-West",
+        "South-East",
+        "North-East"
+      ],
+      "optionsHi": [
+        "South-West",
+        "North-West",
+        "South-East",
+        "North-East"
+      ],
+      "correctIndex": 0,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> South-West!"
+    },
+    {
+      "id": "q_rs1_028",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing South-West turns 180° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति South-West की ओर मुख करके खड़ा है और 180° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North-East",
+        "South-East",
+        "North-West",
+        "South-West"
+      ],
+      "optionsHi": [
+        "North-East",
+        "South-East",
+        "North-West",
+        "South-West"
+      ],
+      "correctIndex": 0,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> North-East!"
+    },
+    {
+      "id": "q_rs1_029",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing North-West turns 90° anti-clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति North-West की ओर मुख करके खड़ा है और 90° anti-clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "North-West",
+        "South-East",
+        "South-West",
+        "North-East"
+      ],
+      "optionsHi": [
+        "North-West",
+        "South-East",
+        "South-West",
+        "North-East"
+      ],
+      "correctIndex": 2,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> South-West!"
+    },
+    {
+      "id": "q_rs1_030",
+      "ruleId": 0,
+      "topic": "Direction Sense",
+      "questionEn": "A man facing North-East turns 135° clockwise. Which direction is he facing now?",
+      "questionHi": "एक व्यक्ति North-East की ओर मुख करके खड़ा है और 135° clockwise घूमता है। अब उसका मुख किस दिशा में है?",
+      "optionsEn": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "optionsHi": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "correctIndex": 2,
+      "trick": "90° clockwise = 1 step right (N->E->S->W); 180° = exact opposite -> South!"
+    },
+    {
+      "id": "q_rs1_031",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a photograph, Amit said, 'He is the only son of my grandfather.' How is the man related to Amit?",
+      "questionHi": "एक तस्वीर की ओर इशारा करते हुए अमित ने कहा, 'वह मेरे दादा का इकलौता बेटा है।' वह व्यक्ति अमित से कैसे संबंधित है?",
+      "optionsEn": [
+        "Uncle",
+        "Grandfather",
+        "Brother",
+        "Father"
+      ],
+      "optionsHi": [
+        "चाचा",
+        "दादा",
+        "भाई",
+        "पिता"
+      ],
+      "correctIndex": 3,
+      "trick": "Only son of grandfather = Father!"
+    },
+    {
+      "id": "q_rs1_032",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a woman, Ravi said, 'She is the daughter of my mother's only brother.' How is she related to Ravi?",
+      "questionHi": "एक महिला की ओर इशारा करते हुए रवि ने कहा, 'वह मेरी माँ के इकलौते भाई की बेटी है।' वह रवि से कैसे संबंधित है?",
+      "optionsEn": [
+        "Cousin",
+        "Aunt",
+        "Sister",
+        "Niece"
+      ],
+      "optionsHi": [
+        "कजिन (ममेरी बहन)",
+        "मौसी",
+        "बहन",
+        "भतीजी"
+      ],
+      "correctIndex": 0,
+      "trick": "Mother's brother = Maternal Uncle -> his daughter = Cousin!"
+    },
+    {
+      "id": "q_rs1_033",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is the father of B, and C is the brother of A. How is C related to B?",
+      "questionHi": "A, B का पिता है और C, A का भाई है। C, B से कैसे संबंधित है?",
+      "optionsEn": [
+        "Grandfather",
+        "Paternal Uncle",
+        "Father",
+        "Brother"
+      ],
+      "optionsHi": [
+        "दादा",
+        "चाचा/ताऊ (Uncle)",
+        "पिता",
+        "भाई"
+      ],
+      "correctIndex": 1,
+      "trick": "Father's brother = Paternal Uncle!"
+    },
+    {
+      "id": "q_rs1_034",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "P is the sister of Q. R is the mother of Q. S is the father of R. How is P related to S?",
+      "questionHi": "P, Q की बहन है। R, Q की माँ है। S, R का पिता है। P, S से कैसे संबंधित है?",
+      "optionsEn": [
+        "Niece",
+        "Sister",
+        "Granddaughter",
+        "Daughter"
+      ],
+      "optionsHi": [
+        "भतीजी",
+        "बहन",
+        "नातिन (Granddaughter)",
+        "बेटी"
+      ],
+      "correctIndex": 2,
+      "trick": "S -> daughter R -> daughter P => P is S's Granddaughter!"
+    },
+    {
+      "id": "q_rs1_035",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If X is the brother of the son of Y's son, how is X related to Y?",
+      "questionHi": "यदि X, Y के बेटे के बेटे का भाई है, तो X, Y से कैसे संबंधित है?",
+      "optionsEn": [
+        "Son",
+        "Brother",
+        "Nephew",
+        "Grandson"
+      ],
+      "optionsHi": [
+        "बेटा",
+        "भाई",
+        "भतीजा",
+        "पोता (Grandson)"
+      ],
+      "correctIndex": 3,
+      "trick": "Y's son's son's brother = Y's Grandson!"
+    },
+    {
+      "id": "q_rs1_036",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a man, Sneha said, 'His mother is the only daughter of my mother.' How is Sneha related to the man?",
+      "questionHi": "एक पुरुष की ओर इशारा करते हुए स्नेहा ने कहा, 'उसकी माँ मेरी माँ की इकलौती बेटी है।' स्नेहा उस पुरुष से कैसे संबंधित है?",
+      "optionsEn": [
+        "Grandmother",
+        "Sister",
+        "Aunt",
+        "Mother"
+      ],
+      "optionsHi": [
+        "दादी",
+        "बहन",
+        "मौसी",
+        "माँ"
+      ],
+      "correctIndex": 3,
+      "trick": "'Only daughter of my mother' = Sneha herself -> Sneha is his Mother!"
+    },
+    {
+      "id": "q_rs1_037",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A's mother is the sister of B and daughter of C. How is C related to A?",
+      "questionHi": "A की माँ B की बहन और C की बेटी है। C, A से कैसे संबंधित है?",
+      "optionsEn": [
+        "Brother",
+        "Maternal Grandparent",
+        "Father",
+        "Uncle"
+      ],
+      "optionsHi": [
+        "भाई",
+        "नाना/नानी (Maternal Grandparent)",
+        "पिता",
+        "चाचा"
+      ],
+      "correctIndex": 1,
+      "trick": "Mother's parent = Maternal Grandparent!"
+    },
+    {
+      "id": "q_rs1_038",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "M is the brother of N. K is the sister of M. P is the brother of O, and O is the daughter of N. Who is the uncle of P?",
+      "questionHi": "M, N का भाई है। K, M की बहन है। P, O का भाई है और O, N की बेटी है। P का चाचा/मामा कौन है?",
+      "optionsEn": [
+        "O",
+        "M",
+        "N",
+        "K"
+      ],
+      "optionsHi": [
+        "O",
+        "M",
+        "N",
+        "K"
+      ],
+      "correctIndex": 1,
+      "trick": "P & O are children of N; M is N's brother -> M is Uncle of P!"
+    },
+    {
+      "id": "q_rs1_039",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Introducing a boy, a girl said, 'He is the son of the daughter of the father of my uncle.' How is the boy related to the girl?",
+      "questionHi": "एक लड़के का परिचय देते हुए लड़की ने कहा, 'वह मेरे चाचा के पिता की बेटी का बेटा है।' लड़का लड़की से कैसे संबंधित है?",
+      "optionsEn": [
+        "Father",
+        "Uncle",
+        "Nephew",
+        "Cousin / Brother"
+      ],
+      "optionsHi": [
+        "पिता",
+        "चाचा",
+        "भतीजा",
+        "कजिन / भाई"
+      ],
+      "correctIndex": 3,
+      "trick": "Uncle's father = Grandfather -> Grandfather's daughter = Aunt/Mother -> her son = Cousin/Brother!"
+    },
+    {
+      "id": "q_rs1_040",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "D is the brother of B. M is the brother of B. K is the father of M. T is the wife of K. How is B related to T?",
+      "questionHi": "D, B का भाई है। M, B का भाई है। K, M का पिता है। T, K की पत्नी है। B, T से कैसे संबंधित है?",
+      "optionsEn": [
+        "Father",
+        "Husband",
+        "Sister",
+        "Son or Daughter"
+      ],
+      "optionsHi": [
+        "पिता",
+        "पति",
+        "बहन",
+        "बेटा या बेटी (लिंग अज्ञात)"
+      ],
+      "correctIndex": 3,
+      "trick": "Classic Banking Trap: B's gender is NOT stated -> Son or Daughter!"
+    },
+    {
+      "id": "q_rs1_041",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a girl, Arun said, 'She is the only daughter of my grandfather's only son.' How is the girl related to Arun?",
+      "questionHi": "एक लड़की की ओर इशारा करते हुए अरुण ने कहा, 'वह मेरे दादा के इकलौते बेटे की इकलौती बेटी है।' लड़की अरुण से कैसे संबंधित है?",
+      "optionsEn": [
+        "Niece",
+        "Mother",
+        "Sister",
+        "Cousin"
+      ],
+      "optionsHi": [
+        "भतीजी",
+        "माँ",
+        "बहन",
+        "कजिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Grandfather's only son = Father -> Father's daughter = Sister!"
+    },
+    {
+      "id": "q_rs1_042",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If A + B means A is father of B, and A - B means A is sister of B, what does P + Q - R mean?",
+      "questionHi": "यदि A + B का अर्थ A, B का पिता है और A - B का अर्थ A, B की बहन है, तो P + Q - R का क्या अर्थ है?",
+      "optionsEn": [
+        "P is father of R",
+        "P is uncle of R",
+        "Q is mother of R",
+        "P is brother of R"
+      ],
+      "optionsHi": [
+        "P, R का पिता है",
+        "P, R का चाचा है",
+        "Q, R की माँ है",
+        "P, R का भाई है"
+      ],
+      "correctIndex": 0,
+      "trick": "P is father of Q, and Q is sister of R -> P is father of R too!"
+    },
+    {
+      "id": "q_rs1_043",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If A × B means A is mother of B, and A ÷ B means A is brother of B, how is X related to Z in X × Y ÷ Z?",
+      "questionHi": "यदि A × B = A, B की माँ है और A ÷ B = A, B का भाई है, तो X × Y ÷ Z में X, Z से कैसे संबंधित है?",
+      "optionsEn": [
+        "Aunt",
+        "Grandmother",
+        "Sister",
+        "Mother"
+      ],
+      "optionsHi": [
+        "मौसी",
+        "दादी",
+        "बहन",
+        "माँ"
+      ],
+      "correctIndex": 3,
+      "trick": "X is mother of Y, Y is brother of Z -> X is Mother of Z!"
+    },
+    {
+      "id": "q_rs1_044",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Ramesh is the son of Suresh. Meena is the wife of Suresh. How is Meena related to Ramesh?",
+      "questionHi": "रमेश, सुरेश का बेटा है। मीना, सुरेश की पत्नी है। मीना, रमेश से कैसे संबंधित है?",
+      "optionsEn": [
+        "Aunt",
+        "Sister",
+        "Mother",
+        "Wife"
+      ],
+      "optionsHi": [
+        "चाची",
+        "बहन",
+        "माँ",
+        "पत्नी"
+      ],
+      "correctIndex": 2,
+      "trick": "Father's wife = Mother!"
+    },
+    {
+      "id": "q_rs1_045",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A woman introduces a man as the son of the brother of her mother. How is the man related to the woman?",
+      "questionHi": "एक महिला एक पुरुष का परिचय अपनी माँ के भाई के बेटे के रूप में कराती है। पुरुष महिला से कैसे संबंधित है?",
+      "optionsEn": [
+        "Cousin",
+        "Uncle",
+        "Brother",
+        "Nephew"
+      ],
+      "optionsHi": [
+        "कजिन (ममेरा भाई)",
+        "मामा",
+        "भाई",
+        "भतीजा"
+      ],
+      "correctIndex": 0,
+      "trick": "Mother's brother's son = Cousin!"
+    },
+    {
+      "id": "q_rs1_046",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Deepak is the brother of Ravi. Rekha is the sister of Atul. Ravi is the son of Rekha. How is Deepak related to Rekha?",
+      "questionHi": "दीपक, रवि का भाई है। रेखा, अतुल की बहन है। रवि, रेखा का बेटा है। दीपक, रेखा से कैसे संबंधित है?",
+      "optionsEn": [
+        "Brother",
+        "Son",
+        "Father",
+        "Nephew"
+      ],
+      "optionsHi": [
+        "भाई",
+        "बेटा (Son)",
+        "पिता",
+        "भतीजा"
+      ],
+      "correctIndex": 1,
+      "trick": "Deepak & Ravi are brothers; Ravi is Rekha's son -> Deepak is Rekha's Son!"
+    },
+    {
+      "id": "q_rs1_047",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "If Neha says, 'Amrita's father Raj is the only son of my father-in-law Mahipal', how is Bindu (sister of Amrita) related to Mahipal?",
+      "questionHi": "नेहा कहती है, 'अमृता के पिता राज मेरे ससुर महिपाल के इकलौते बेटे हैं।' अमृता की बहन बिंदु, महिपाल से कैसे संबंधित है?",
+      "optionsEn": [
+        "Wife",
+        "Daughter-in-law",
+        "Daughter",
+        "Granddaughter"
+      ],
+      "optionsHi": [
+        "पत्नी",
+        "बहू",
+        "बेटी",
+        "पोती (Granddaughter)"
+      ],
+      "correctIndex": 3,
+      "trick": "Raj is Mahipal's son; Amrita & Bindu are Raj's daughters -> Granddaughter!"
+    },
+    {
+      "id": "q_rs1_048",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a man on stage, Rita said, 'He is the brother of the daughter of the wife of my husband.' How is the man related to Rita?",
+      "questionHi": "मंच पर एक पुरुष की ओर इशारा करते हुए रीता ने कहा, 'वह मेरे पति की पत्नी की बेटी का भाई है।' पुरुष रीता से कैसे संबंधित है?",
+      "optionsEn": [
+        "Son",
+        "Cousin",
+        "Nephew",
+        "Husband"
+      ],
+      "optionsHi": [
+        "बेटा (Son)",
+        "कजिन",
+        "भतीजा",
+        "पति"
+      ],
+      "correctIndex": 0,
+      "trick": "Wife of my husband = Rita -> her daughter's brother = Rita's Son!"
+    },
+    {
+      "id": "q_rs1_049",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?",
+      "questionHi": "A, B की बहन है। C, B की माँ है। D, C का पिता है। E, D की माँ है। A, D से कैसे संबंधित है?",
+      "optionsEn": [
+        "Grandfather",
+        "Daughter",
+        "Grandmother",
+        "Granddaughter"
+      ],
+      "optionsHi": [
+        "दादा",
+        "बेटी",
+        "दादी",
+        "नातिन (Granddaughter)"
+      ],
+      "correctIndex": 3,
+      "trick": "D -> daughter C -> daughter A => Granddaughter!"
+    },
+    {
+      "id": "q_rs1_050",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to Ketan, Namrata said, 'He is the son of my father's only son.' How is Ketan's mother related to Namrata?",
+      "questionHi": "केतन की ओर इशारा करते हुए नम्रता ने कहा, 'वह मेरे पिता के इकलौते बेटे का बेटा है।' केतन की माँ नम्रता से कैसे संबंधित है?",
+      "optionsEn": [
+        "Sister-in-law",
+        "Mother",
+        "Aunt",
+        "Sister"
+      ],
+      "optionsHi": [
+        "भाभी (Sister-in-law)",
+        "माँ",
+        "मौसी",
+        "बहन"
+      ],
+      "correctIndex": 0,
+      "trick": "Father's only son = Namrata's brother -> his wife (Ketan's mother) = Sister-in-law!"
+    },
+    {
+      "id": "q_rs1_051",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A man said to a lady, 'Your mother's husband's sister is my aunt.' How is the lady related to the man?",
+      "questionHi": "एक पुरुष ने एक महिला से कहा, 'तुम्हारी माँ के पति की बहन मेरी बुआ है।' महिला पुरुष से कैसे संबंधित है?",
+      "optionsEn": [
+        "Mother",
+        "Aunt",
+        "Daughter",
+        "Sister"
+      ],
+      "optionsHi": [
+        "माँ",
+        "बुआ",
+        "बेटी",
+        "बहन (Sister)"
+      ],
+      "correctIndex": 3,
+      "trick": "Lady's mother's husband = Father -> Father's sister = Aunt -> Both share same father -> Sister!"
+    },
+    {
+      "id": "q_rs1_052",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "P is the brother of Q and R. S is R's mother. T is P's father. Which of the following statements CANNOT be definitely true?",
+      "questionHi": "P, Q और R का भाई है। S, R की माँ है। T, P का पिता है। इनमें से कौन सा कथन निश्चित रूप से सत्य नहीं हो सकता?",
+      "optionsEn": [
+        "T is Q's father",
+        "Q is T's son",
+        "S is P's mother",
+        "T is S's husband"
+      ],
+      "optionsHi": [
+        "T, Q का पिता है",
+        "Q, T का बेटा है (Q का लिंग अज्ञात)",
+        "S, P की माँ है",
+        "T, S का पति है"
+      ],
+      "correctIndex": 1,
+      "trick": "Q's gender is never given — Q could be a daughter!"
+    },
+    {
+      "id": "q_rs1_053",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "B is the husband of P. Q is the only grandson of E, who is wife of D and mother-in-law of P. How is B related to D?",
+      "questionHi": "B, P का पति है। Q, E का इकलौता पोता है, जो D की पत्नी और P की सास है। B, D से कैसे संबंधित है?",
+      "optionsEn": [
+        "Nephew",
+        "Cousin",
+        "Father",
+        "Son"
+      ],
+      "optionsHi": [
+        "भतीजा",
+        "कजिन",
+        "पिता",
+        "बेटा (Son)"
+      ],
+      "correctIndex": 3,
+      "trick": "E is P's mother-in-law -> E & D are parents of P's husband B -> B is D's Son!"
+    },
+    {
+      "id": "q_rs1_054",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "Pointing to a boy, Meena said, 'He is the only grandson of my father.' If Meena has no siblings, how is the boy related to Meena?",
+      "questionHi": "एक लड़के की ओर इशारा करते हुए मीना ने कहा, 'वह मेरे पिता का इकलौता नाती है।' यदि मीना का कोई भाई-बहन नहीं है, तो लड़का मीना का क्या है?",
+      "optionsEn": [
+        "Brother",
+        "Cousin",
+        "Son",
+        "Nephew"
+      ],
+      "optionsHi": [
+        "भाई",
+        "कजिन",
+        "बेटा (Son)",
+        "भतीजा"
+      ],
+      "correctIndex": 2,
+      "trick": "No siblings -> father's only grandson MUST be Meena's own Son!"
+    },
+    {
+      "id": "q_rs1_055",
+      "ruleId": 0,
+      "topic": "Blood Relations",
+      "questionEn": "A is the son of C; C and Q are sisters; Z is the mother of Q and P is the son of Z. How is P related to A?",
+      "questionHi": "A, C का बेटा है; C और Q बहनें हैं; Z, Q की माँ है और P, Z का बेटा है। P, A से कैसे संबंधित है?",
+      "optionsEn": [
+        "Maternal Uncle",
+        "Father",
+        "Grandfather",
+        "Brother"
+      ],
+      "optionsHi": [
+        "मामा (Maternal Uncle)",
+        "पिता",
+        "दादा",
+        "भाई"
+      ],
+      "correctIndex": 0,
+      "trick": "P is brother of C (A's mother) -> P is A's Maternal Uncle!"
+    },
+    {
+      "id": "q_rs1_056",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All pens are books. All books are bags. Conclusion: All pens are bags.",
+      "questionHi": "कथन: सभी पेन किताबें हैं। सभी किताबें बैग हैं। निष्कर्ष: सभी पेन बैग हैं।",
+      "optionsEn": [
+        "Definitely True",
+        "Cannot be determined",
+        "Only partially true",
+        "Definitely False"
+      ],
+      "optionsHi": [
+        "निश्चित रूप से सत्य",
+        "निर्धारित नहीं",
+        "आंशिक सत्य",
+        "निश्चित रूप से असत्य"
+      ],
+      "correctIndex": 0,
+      "trick": "All A are B + All B are C -> All A are C (100% True)!"
+    },
+    {
+      "id": "q_rs1_057",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All cats are dogs. Some dogs are rats. Conclusion: All cats are rats.",
+      "questionHi": "कथन: सभी बिल्लियाँ कुत्ते हैं। कुछ कुत्ते चूहे हैं। निष्कर्ष: सभी बिल्लियाँ चूहे हैं।",
+      "optionsEn": [
+        "Must be true",
+        "Definitely follows",
+        "Does NOT follow",
+        "Always true"
+      ],
+      "optionsHi": [
+        "अवश्य सत्य",
+        "निश्चित अनुसरण करता है",
+        "अनुसरण नहीं करता",
+        "हमेशा सत्य"
+      ],
+      "correctIndex": 2,
+      "trick": "No direct definite link between Cats and Rats -> Does NOT follow!"
+    },
+    {
+      "id": "q_rs1_058",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No apple is mango. All mangoes are sweet. Conclusion: No apple is sweet.",
+      "questionHi": "कथन: कोई सेब आम नहीं है। सभी आम मीठे हैं। निष्कर्ष: कोई सेब मीठा नहीं है।",
+      "optionsEn": [
+        "Definitely follows",
+        "Always true",
+        "Both follow",
+        "Does NOT follow"
+      ],
+      "optionsHi": [
+        "निश्चित अनुसरण करता है",
+        "हमेशा सत्य",
+        "दोनों सत्य",
+        "अनुसरण नहीं करता"
+      ],
+      "correctIndex": 3,
+      "trick": "Apples can still be sweet without being mangoes -> Does NOT follow!"
+    },
+    {
+      "id": "q_rs1_059",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All doctors are smart. No smart person is lazy. Conclusion: No doctor is lazy.",
+      "questionHi": "कथन: सभी डॉक्टर स्मार्ट हैं। कोई स्मार्ट व्यक्ति आलसी नहीं है। निष्कर्ष: कोई डॉक्टर आलसी नहीं है।",
+      "optionsEn": [
+        "Definitely follows",
+        "Only possibility",
+        "False",
+        "Does NOT follow"
+      ],
+      "optionsHi": [
+        "निश्चित अनुसरण करता है",
+        "केवल संभावना",
+        "असत्य",
+        "अनुसरण नहीं करता"
+      ],
+      "correctIndex": 0,
+      "trick": "Doctors sit completely inside Smart, and Smart has ZERO overlap with Lazy -> 100% True!"
+    },
+    {
+      "id": "q_rs1_060",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some cars are buses. Some buses are trains. Conclusion I: Some cars are trains. Conclusion II: No car is a train.",
+      "questionHi": "कथन: कुछ कारें बसें हैं। कुछ बसें ट्रेनें हैं। निष्कर्ष I: कुछ कारें ट्रेनें हैं। II: कोई कार ट्रेन नहीं है।",
+      "optionsEn": [
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Either I or II follows"
+      ],
+      "optionsHi": [
+        "केवल II",
+        "दोनों सत्य",
+        "केवल I",
+        "या तो I या II अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "Complementary Pair (Some + No) with uncertain relation -> Either I or II!"
+    },
+    {
+      "id": "q_rs1_061",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All rivers are seas. All seas are oceans. Conclusion: Some oceans are rivers.",
+      "questionHi": "कथन: सभी नदियाँ समुद्र हैं। सभी समुद्र महासागर हैं। निष्कर्ष: कुछ महासागर नदियाँ हैं।",
+      "optionsEn": [
+        "Definitely follows",
+        "Does NOT follow",
+        "Doubtful",
+        "False"
+      ],
+      "optionsHi": [
+        "निश्चित अनुसरण करता है",
+        "अनुसरण नहीं करता",
+        "संदिग्ध",
+        "असत्य"
+      ],
+      "correctIndex": 0,
+      "trick": "Outside-to-Inside in concentric circles: 'Some' is ALWAYS True!"
+    },
+    {
+      "id": "q_rs1_062",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All birds are animals. Some animals are fish. Conclusion: Some birds are fish is a POSSIBILITY.",
+      "questionHi": "कथन: सभी पक्षी जानवर हैं। कुछ जानवर मछली हैं। निष्कर्ष: कुछ पक्षियों का मछली होना एक संभावना है।",
+      "optionsEn": [
+        "None",
+        "Does NOT follow",
+        "Definitely follows",
+        "Definitely false"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "अनुसरण नहीं करता",
+        "निश्चित अनुसरण करता है",
+        "निश्चित असत्य"
+      ],
+      "correctIndex": 2,
+      "trick": "When two circles have NO negative restriction, any overlap POSSIBILITY is True!"
+    },
+    {
+      "id": "q_rs1_063",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some keys are locks. No lock is a door. Conclusion: Some keys are NOT doors.",
+      "questionHi": "कथन: कुछ चाबियाँ ताले हैं। कोई ताला दरवाजा नहीं है। निष्कर्ष: कुछ चाबियाँ दरवाजे नहीं हैं।",
+      "optionsEn": [
+        "Definitely follows",
+        "Does NOT follow",
+        "Only possibility",
+        "False"
+      ],
+      "optionsHi": [
+        "निश्चित अनुसरण करता है",
+        "अनुसरण नहीं करता",
+        "केवल संभावना",
+        "असत्य"
+      ],
+      "correctIndex": 0,
+      "trick": "The part of Keys inside Locks can NEVER be Doors -> 'Some keys are NOT doors' is 100% True!"
+    },
+    {
+      "id": "q_rs1_064",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Only a few roses are red. Conclusion: Some roses are red AND some roses are NOT red.",
+      "questionHi": "कथन: केवल कुछ गुलाब लाल हैं। निष्कर्ष: कुछ गुलाब लाल हैं और कुछ गुलाब लाल नहीं हैं।",
+      "optionsEn": [
+        "Only 'some' follows",
+        "Does NOT follow",
+        "False",
+        "Definitely follows"
+      ],
+      "optionsHi": [
+        "केवल 'कुछ'",
+        "अनुसरण नहीं करता",
+        "असत्य",
+        "निश्चित अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "IBPS/SBI Golden Rule: 'Only a few A are B' ALWAYS means BOTH 'Some A are B' AND 'Some A are NOT B'!"
+    },
+    {
+      "id": "q_rs1_065",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No star is planet. No planet is moon. Conclusion: No star is moon.",
+      "questionHi": "कथन: कोई तारा ग्रह नहीं है। कोई ग्रह चाँद नहीं है। निष्कर्ष: कोई तारा चाँद नहीं है।",
+      "optionsEn": [
+        "Definitely follows",
+        "Certain",
+        "Always true",
+        "Does NOT follow"
+      ],
+      "optionsHi": [
+        "निश्चित अनुसरण करता है",
+        "निश्चित",
+        "हमेशा सत्य",
+        "अनुसरण नहीं करता"
+      ],
+      "correctIndex": 3,
+      "trick": "Two 'No' statements give NO definite conclusion between extreme terms (Star & Moon)!"
+    },
+    {
+      "id": "q_rs1_066",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All tables are chairs. All chairs are wood. Conclusion: All wood are tables.",
+      "questionHi": "कथन: सभी मेजें कुर्सियाँ हैं। सभी कुर्सियाँ लकड़ी हैं। निष्कर्ष: सभी लकड़ी मेजें हैं।",
+      "optionsEn": [
+        "Valid",
+        "Always true",
+        "Definitely follows",
+        "Does NOT follow"
+      ],
+      "optionsHi": [
+        "मान्य",
+        "हमेशा सत्य",
+        "निश्चित अनुसरण करता है",
+        "अनुसरण नहीं करता"
+      ],
+      "correctIndex": 3,
+      "trick": "Outside-to-Inside 'All' is NEVER definite (only 'Some' is definite)!"
+    },
+    {
+      "id": "q_rs1_067",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some phones are laptops. All laptops are gadgets. Conclusion: Some phones are gadgets.",
+      "questionHi": "कथन: कुछ फोन लैपटॉप हैं। सभी लैपटॉप गैजेट हैं। निष्कर्ष: कुछ फोन गैजेट हैं।",
+      "optionsEn": [
+        "Doubtful",
+        "Does NOT follow",
+        "Definitely follows",
+        "False"
+      ],
+      "optionsHi": [
+        "संदिग्ध",
+        "अनुसरण नहीं करता",
+        "निश्चित अनुसरण करता है",
+        "असत्य"
+      ],
+      "correctIndex": 2,
+      "trick": "Some A are B + All B are C -> Some A are C (100% True)!"
+    },
+    {
+      "id": "q_rs1_068",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No ink is paper. All books are ink. Conclusion: No book is paper.",
+      "questionHi": "कथन: कोई स्याही कागज नहीं है। सभी किताबें स्याही हैं। निष्कर्ष: कोई किताब कागज नहीं है।",
+      "optionsEn": [
+        "Does NOT follow",
+        "Only possibility",
+        "False",
+        "Definitely follows"
+      ],
+      "optionsHi": [
+        "अनुसरण नहीं करता",
+        "केवल संभावना",
+        "असत्य",
+        "निश्चित अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "Books are 100% inside Ink; Ink cannot touch Paper -> Books cannot touch Paper!"
+    },
+    {
+      "id": "q_rs1_069",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All A are B. Some B are C. Conclusion I: Some B are A. Conclusion II: Some C are B.",
+      "questionHi": "कथन: सभी A, B हैं। कुछ B, C हैं। निष्कर्ष I: कुछ B, A हैं। II: कुछ C, B हैं।",
+      "optionsEn": [
+        "Neither follows",
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "optionsHi": [
+        "कोई नहीं",
+        "केवल I",
+        "केवल II",
+        "दोनों I और II अनुसरण करते हैं"
+      ],
+      "correctIndex": 3,
+      "trick": "All A are B => Some B are A (True); Some B are C => Some C are B (True)!"
+    },
+    {
+      "id": "q_rs1_070",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Only tigers are lions. What does this standard Banking Syllogism statement mean?",
+      "questionHi": "कथन: 'केवल बाघ शेर हैं' (Only tigers are lions)। इस बैंकिंग कथन का सही अर्थ क्या है?",
+      "optionsEn": [
+        "Some lions are not tigers",
+        "All lions are tigers (and lions relate to nothing else)",
+        "No tiger is lion",
+        "All tigers are lions"
+      ],
+      "optionsHi": [
+        "कुछ शेर बाघ नहीं हैं",
+        "सभी शेर बाघ हैं (और शेर का किसी अन्य से संबंध नहीं)",
+        "कोई बाघ शेर नहीं है",
+        "सभी बाघ शेर हैं"
+      ],
+      "correctIndex": 1,
+      "trick": "IBPS Classic: 'Only A are B' = 'All B are A' (with B locked exclusively inside A)!"
+    },
+    {
+      "id": "q_rs1_071",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some cups are plates. Some plates are spoons. Conclusion: All cups being spoons is a possibility.",
+      "questionHi": "कथन: कुछ कप प्लेट हैं। कुछ प्लेट चम्मच हैं। निष्कर्ष: सभी कप के चम्मच होने की संभावना है।",
+      "optionsEn": [
+        "Impossible",
+        "Definitely false",
+        "Definitely follows",
+        "Does NOT follow"
+      ],
+      "optionsHi": [
+        "असंभव",
+        "निश्चित असत्य",
+        "निश्चित अनुसरण करता है",
+        "अनुसरण नहीं करता"
+      ],
+      "correctIndex": 2,
+      "trick": "All positive statements -> ANY possibility between unrelated terms is True!"
+    },
+    {
+      "id": "q_rs1_072",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All metals are gold. No gold is silver. Conclusion: Some silver being metal is a possibility.",
+      "questionHi": "कथन: सभी धातु सोना हैं। कोई सोना चाँदी नहीं है। निष्कर्ष: कुछ चाँदी के धातु होने की संभावना है।",
+      "optionsEn": [
+        "Does NOT follow (Impossible)",
+        "True",
+        "Definitely follows",
+        "Either/Or"
+      ],
+      "optionsHi": [
+        "अनुसरण नहीं करता (असंभव)",
+        "सत्य",
+        "निश्चित अनुसरण करता है",
+        "या तो/या"
+      ],
+      "correctIndex": 0,
+      "trick": "Metals are trapped inside Gold which is banned from Silver -> Even possibility is FALSE!"
+    },
+    {
+      "id": "q_rs1_073",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some boys are tall. All tall are athletes. Conclusion: At least some athletes are boys.",
+      "questionHi": "कथन: कुछ लड़के लंबे हैं। सभी लंबे एथलीट हैं। निष्कर्ष: कम से कम कुछ एथलीट लड़के हैं।",
+      "optionsEn": [
+        "Definitely follows",
+        "False",
+        "Does NOT follow",
+        "Cannot say"
+      ],
+      "optionsHi": [
+        "निश्चित अनुसरण करता है",
+        "असत्य",
+        "अनुसरण नहीं करता",
+        "कह नहीं सकते"
+      ],
+      "correctIndex": 0,
+      "trick": "'At least some' simply means 'Some' -> Some boys are athletes -> Some athletes are boys (True)!"
+    },
+    {
+      "id": "q_rs1_074",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: No dog is cat. Some cats are mice. Conclusion: Some mice are not dogs.",
+      "questionHi": "कथन: कोई कुत्ता बिल्ली नहीं है। कुछ बिल्लियाँ चूहे हैं। निष्कर्ष: कुछ चूहे कुत्ते नहीं हैं।",
+      "optionsEn": [
+        "Definitely follows",
+        "Doubtful",
+        "False",
+        "Does NOT follow"
+      ],
+      "optionsHi": [
+        "निश्चित अनुसरण करता है",
+        "संदिग्ध",
+        "असत्य",
+        "अनुसरण नहीं करता"
+      ],
+      "correctIndex": 0,
+      "trick": "The mice that are cats can NEVER be dogs -> 100% True!"
+    },
+    {
+      "id": "q_rs1_075",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: All huts are houses. All houses are buildings. Conclusion: No hut is a building.",
+      "questionHi": "कथन: सभी झोपड़ियाँ घर हैं। सभी घर इमारतें हैं। निष्कर्ष: कोई झोपड़ी इमारत नहीं है।",
+      "optionsEn": [
+        "Definitely True",
+        "Cannot determine",
+        "Definitely False",
+        "Possibility"
+      ],
+      "optionsHi": [
+        "निश्चित रूप से सत्य",
+        "निर्धारित नहीं",
+        "निश्चित रूप से असत्य",
+        "संभावना"
+      ],
+      "correctIndex": 2,
+      "trick": "All huts are buildings -> 'No hut is building' is 100% False!"
+    },
+    {
+      "id": "q_rs1_076",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Some trees are green. Some green are fresh. Conclusion: Some trees are not green.",
+      "questionHi": "कथन: कुछ पेड़ हरे हैं। कुछ हरे ताजे हैं। निष्कर्ष: कुछ पेड़ हरे नहीं हैं।",
+      "optionsEn": [
+        "Certain",
+        "Does NOT follow",
+        "Always true",
+        "Definitely follows"
+      ],
+      "optionsHi": [
+        "निश्चित",
+        "अनुसरण नहीं करता",
+        "हमेशा सत्य",
+        "निश्चित अनुसरण करता है"
+      ],
+      "correctIndex": 1,
+      "trick": "Huge Trap: 'Some A are B' does NOT guarantee 'Some A are NOT B' (all A could be B)!"
+    },
+    {
+      "id": "q_rs1_077",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Every student is hardworking. All hardworking people succeed. Conclusion: Every student succeeds.",
+      "questionHi": "कथन: प्रत्येक छात्र मेहनती है। सभी मेहनती लोग सफल होते हैं। निष्कर्ष: प्रत्येक छात्र सफल होता है।",
+      "optionsEn": [
+        "Does NOT follow",
+        "Only some",
+        "False",
+        "Definitely follows"
+      ],
+      "optionsHi": [
+        "अनुसरण नहीं करता",
+        "केवल कुछ",
+        "असत्य",
+        "निश्चित अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "'Every / Each / 100%' = 'All'! All A are B + All B are C -> All A are C!"
+    },
+    {
+      "id": "q_rs1_078",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: 0% cars are bikes. All bikes are cycles. Conclusion: No bike is a car.",
+      "questionHi": "कथन: 0% कारें बाइक हैं। सभी बाइक साइकिल हैं। निष्कर्ष: कोई बाइक कार नहीं है।",
+      "optionsEn": [
+        "Does NOT follow",
+        "Possibility only",
+        "False",
+        "Definitely follows"
+      ],
+      "optionsHi": [
+        "अनुसरण नहीं करता",
+        "केवल संभावना",
+        "असत्य",
+        "निश्चित अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "'0%' = 'No'! No car is bike <=> No bike is car (100% True)!"
+    },
+    {
+      "id": "q_rs1_079",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Statements: Mostly rain is water. No water is fire. Conclusion: Some rain is not fire.",
+      "questionHi": "कथन: अधिकतर बारिश पानी है। कोई पानी आग नहीं है। निष्कर्ष: कुछ बारिश आग नहीं है।",
+      "optionsEn": [
+        "Does NOT follow",
+        "False",
+        "Doubtful",
+        "Definitely follows"
+      ],
+      "optionsHi": [
+        "अनुसरण नहीं करता",
+        "असत्य",
+        "संदिग्ध",
+        "निश्चित अनुसरण करता है"
+      ],
+      "correctIndex": 3,
+      "trick": "'Mostly / Many / Generally' = 'Some'! Some rain is water + No water is fire -> Some rain is NOT fire!"
+    },
+    {
+      "id": "q_rs1_080",
+      "ruleId": 0,
+      "topic": "Syllogism",
+      "questionEn": "Which pair forms a valid 'Either-Or' complementary pair when both conclusions are individually doubtful?",
+      "questionHi": "जब दोनों निष्कर्ष व्यक्तिगत रूप से संदिग्ध हों, तो कौन सा जोड़ा वैध 'Either-Or' बनाता है?",
+      "optionsEn": [
+        "All + No (same elements)",
+        "All + All (same elements)",
+        "Some + Some (same elements)",
+        "Some + No (same elements)"
+      ],
+      "optionsHi": [
+        "All + No (समान तत्व)",
+        "All + All (समान तत्व)",
+        "Some + Some (समान तत्व)",
+        "Some + No (समान तत्व)"
+      ],
+      "correctIndex": 3,
+      "trick": "Valid Either-Or Pairs: (1) Some + No, (2) All + Some Not! NEVER All + No!"
+    },
+    {
+      "id": "q_rs1_081",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A > B = C ≥ D. Conclusion: A > D.",
+      "questionHi": "कथन: A > B = C ≥ D. निष्कर्ष: A > D.",
+      "optionsEn": [
+        "Definitely True",
+        "Either/Or",
+        "Cannot say",
+        "Definitely False"
+      ],
+      "optionsHi": [
+        "Definitely True",
+        "Either/Or",
+        "Cannot say",
+        "Definitely False"
+      ],
+      "correctIndex": 0,
+      "trick": "Same direction (>, =, ≥) with at least one strict '>' -> A > D is 100% True!"
+    },
+    {
+      "id": "q_rs1_082",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: P ≥ Q > R = S. Conclusion: P > S.",
+      "questionHi": "कथन: P ≥ Q > R = S. निष्कर्ष: P > S.",
+      "optionsEn": [
+        "Definitely False",
+        "Doubtful",
+        "Neither",
+        "Definitely True"
+      ],
+      "optionsHi": [
+        "Definitely False",
+        "Doubtful",
+        "Neither",
+        "Definitely True"
+      ],
+      "correctIndex": 3,
+      "trick": "Strict '>' appears between P and S in same direction -> P > S True!"
+    },
+    {
+      "id": "q_rs1_083",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: M ≤ N < O = P. Conclusion: M < P.",
+      "questionHi": "कथन: M ≤ N < O = P. निष्कर्ष: M < P.",
+      "optionsEn": [
+        "Doubtful",
+        "Definitely True",
+        "Either",
+        "Definitely False"
+      ],
+      "optionsHi": [
+        "Doubtful",
+        "Definitely True",
+        "Either",
+        "Definitely False"
+      ],
+      "correctIndex": 1,
+      "trick": "Same direction (≤, <, =) with strict '<' -> M < P True!"
+    },
+    {
+      "id": "q_rs1_084",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A > B < C = D. Conclusion: A > D.",
+      "questionHi": "कथन: A > B < C = D. निष्कर्ष: A > D.",
+      "optionsEn": [
+        "Always valid",
+        "Does NOT follow (Opposite signs)",
+        "Equal",
+        "Definitely True"
+      ],
+      "optionsHi": [
+        "Always valid",
+        "Does NOT follow (Opposite signs)",
+        "Equal",
+        "Definitely True"
+      ],
+      "correctIndex": 1,
+      "trick": "Opposite signs (> and <) between A and D -> No definite relation!"
+    },
+    {
+      "id": "q_rs1_085",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: X ≥ Y ≥ Z. Conclusion I: X > Z. Conclusion II: X = Z.",
+      "questionHi": "कथन: X ≥ Y ≥ Z. निष्कर्ष I: X > Z. II: X = Z.",
+      "optionsEn": [
+        "Both follow",
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows"
+      ],
+      "optionsHi": [
+        "Both follow",
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follows"
+      ],
+      "correctIndex": 3,
+      "trick": "X ≥ Z splits cleanly into 'X > Z' OR 'X = Z' -> Classic Either-Or!"
+    },
+    {
+      "id": "q_rs1_086",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: K = L ≤ M ≤ N. Conclusion: K ≤ N.",
+      "questionHi": "कथन: K = L ≤ M ≤ N. निष्कर्ष: K ≤ N.",
+      "optionsEn": [
+        "Definitely True",
+        "Either/Or",
+        "Cannot say",
+        "Definitely False"
+      ],
+      "optionsHi": [
+        "Definitely True",
+        "Either/Or",
+        "Cannot say",
+        "Definitely False"
+      ],
+      "correctIndex": 0,
+      "trick": "Only '=' and '≤' in same direction -> K ≤ N is 100% True!"
+    },
+    {
+      "id": "q_rs1_087",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: W > X ≥ Y > Z. Conclusion: W > Z.",
+      "questionHi": "कथन: W > X ≥ Y > Z. निष्कर्ष: W > Z.",
+      "optionsEn": [
+        "Definitely True",
+        "Doubtful",
+        "Either",
+        "Definitely False"
+      ],
+      "optionsHi": [
+        "Definitely True",
+        "Doubtful",
+        "Either",
+        "Definitely False"
+      ],
+      "correctIndex": 0,
+      "trick": "All facing right with '>' -> W > Z True!"
+    },
+    {
+      "id": "q_rs1_088",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A < B ≤ C < D. Conclusion: D > A.",
+      "questionHi": "कथन: A < B ≤ C < D. निष्कर्ष: D > A.",
+      "optionsEn": [
+        "Definitely True",
+        "Definitely False",
+        "Neither",
+        "Doubtful"
+      ],
+      "optionsHi": [
+        "Definitely True",
+        "Definitely False",
+        "Neither",
+        "Doubtful"
+      ],
+      "correctIndex": 0,
+      "trick": "A < D is identical to D > A -> 100% True!"
+    },
+    {
+      "id": "q_rs1_089",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: R ≥ S = T ≥ U. Conclusion: R > U.",
+      "questionHi": "कथन: R ≥ S = T ≥ U. निष्कर्ष: R > U.",
+      "optionsEn": [
+        "Does NOT follow",
+        "Both",
+        "Definitely True",
+        "Always valid"
+      ],
+      "optionsHi": [
+        "Does NOT follow",
+        "Both",
+        "Definitely True",
+        "Always valid"
+      ],
+      "correctIndex": 0,
+      "trick": "No strict '>' exists — R could equal U -> Only R ≥ U is definite!"
+    },
+    {
+      "id": "q_rs1_090",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: J < K = L > M. Conclusion: J < M.",
+      "questionHi": "कथन: J < K = L > M. निष्कर्ष: J < M.",
+      "optionsEn": [
+        "Does NOT follow",
+        "Valid",
+        "Equal",
+        "Definitely True"
+      ],
+      "optionsHi": [
+        "Does NOT follow",
+        "Valid",
+        "Equal",
+        "Definitely True"
+      ],
+      "correctIndex": 0,
+      "trick": "Opposite signs (< and >) block relation between J and M!"
+    },
+    {
+      "id": "q_rs1_091",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A ≥ B > C; C = D ≥ E. Conclusion: B > E.",
+      "questionHi": "कथन: A ≥ B > C; C = D ≥ E. निष्कर्ष: B > E.",
+      "optionsEn": [
+        "Definitely False",
+        "Neither",
+        "Definitely True",
+        "Doubtful"
+      ],
+      "optionsHi": [
+        "Definitely False",
+        "Neither",
+        "Definitely True",
+        "Doubtful"
+      ],
+      "correctIndex": 2,
+      "trick": "Combine: B > C = D ≥ E -> B > E is 100% True!"
+    },
+    {
+      "id": "q_rs1_092",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: P < Q; Q ≤ R; R < S. Conclusion: P < S.",
+      "questionHi": "कथन: P < Q; Q ≤ R; R < S. निष्कर्ष: P < S.",
+      "optionsEn": [
+        "Doubtful",
+        "Either",
+        "Definitely False",
+        "Definitely True"
+      ],
+      "optionsHi": [
+        "Doubtful",
+        "Either",
+        "Definitely False",
+        "Definitely True"
+      ],
+      "correctIndex": 3,
+      "trick": "Chain: P < Q ≤ R < S -> P < S True!"
+    },
+    {
+      "id": "q_rs1_093",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: T > U; V < U; W = V. Conclusion: T > W.",
+      "questionHi": "कथन: T > U; V < U; W = V. निष्कर्ष: T > W.",
+      "optionsEn": [
+        "Definitely False",
+        "Equal",
+        "Definitely True",
+        "Cannot say"
+      ],
+      "optionsHi": [
+        "Definitely False",
+        "Equal",
+        "Definitely True",
+        "Cannot say"
+      ],
+      "correctIndex": 2,
+      "trick": "Rewrite V < U as U > V -> T > U > V = W -> T > W True!"
+    },
+    {
+      "id": "q_rs1_094",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A = B; B ≥ C; C > D. Conclusion: A > D.",
+      "questionHi": "कथन: A = B; B ≥ C; C > D. निष्कर्ष: A > D.",
+      "optionsEn": [
+        "Definitely True",
+        "Neither",
+        "Doubtful",
+        "Definitely False"
+      ],
+      "optionsHi": [
+        "Definitely True",
+        "Neither",
+        "Doubtful",
+        "Definitely False"
+      ],
+      "correctIndex": 0,
+      "trick": "A = B ≥ C > D -> A > D True!"
+    },
+    {
+      "id": "q_rs1_095",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: M > N; N < O. Conclusion I: M ≥ O. Conclusion II: M < O.",
+      "questionHi": "कथन: M > N; N < O. निष्कर्ष I: M ≥ O. II: M < O.",
+      "optionsEn": [
+        "Only II follows",
+        "Only I follows",
+        "Either I or II follows",
+        "Neither follows"
+      ],
+      "optionsHi": [
+        "Only II follows",
+        "Only I follows",
+        "Either I or II follows",
+        "Neither follows"
+      ],
+      "correctIndex": 2,
+      "trick": "Opposite signs between M & O + all 3 symbols (>, =, <) covered by (≥ and <) -> Either-Or!"
+    },
+    {
+      "id": "q_rs1_096",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: E ≤ F < G ≤ H. Conclusion: H > E.",
+      "questionHi": "कथन: E ≤ F < G ≤ H. निष्कर्ष: H > E.",
+      "optionsEn": [
+        "Definitely False",
+        "Definitely True",
+        "Doubtful",
+        "Either"
+      ],
+      "optionsHi": [
+        "Definitely False",
+        "Definitely True",
+        "Doubtful",
+        "Either"
+      ],
+      "correctIndex": 1,
+      "trick": "E < H <=> H > E -> 100% True!"
+    },
+    {
+      "id": "q_rs1_097",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: X > Y = Z; P > X. Conclusion: P > Z.",
+      "questionHi": "कथन: X > Y = Z; P > X. निष्कर्ष: P > Z.",
+      "optionsEn": [
+        "Cannot say",
+        "Definitely True",
+        "Neither",
+        "Definitely False"
+      ],
+      "optionsHi": [
+        "Cannot say",
+        "Definitely True",
+        "Neither",
+        "Definitely False"
+      ],
+      "correctIndex": 1,
+      "trick": "Chain: P > X > Y = Z -> P > Z True!"
+    },
+    {
+      "id": "q_rs1_098",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: A ≤ B; B = C; D > C. Conclusion: D > A.",
+      "questionHi": "कथन: A ≤ B; B = C; D > C. निष्कर्ष: D > A.",
+      "optionsEn": [
+        "Definitely True",
+        "Doubtful",
+        "Definitely False",
+        "Either"
+      ],
+      "optionsHi": [
+        "Definitely True",
+        "Doubtful",
+        "Definitely False",
+        "Either"
+      ],
+      "correctIndex": 0,
+      "trick": "D > C = B ≥ A -> D > A True!"
+    },
+    {
+      "id": "q_rs1_099",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: K ≥ L > M; N ≥ M. Conclusion: K > N.",
+      "questionHi": "कथन: K ≥ L > M; N ≥ M. निष्कर्ष: K > N.",
+      "optionsEn": [
+        "Does NOT follow",
+        "Always true",
+        "Definitely True",
+        "Valid"
+      ],
+      "optionsHi": [
+        "Does NOT follow",
+        "Always true",
+        "Definitely True",
+        "Valid"
+      ],
+      "correctIndex": 0,
+      "trick": "K > M and N ≥ M gives opposite signs (K > M ≤ N) -> No definite link between K & N!"
+    },
+    {
+      "id": "q_rs1_100",
+      "ruleId": 0,
+      "topic": "Inequality",
+      "questionEn": "Statement: S = T < U ≤ V. Conclusion: V > S.",
+      "questionHi": "कथन: S = T < U ≤ V. निष्कर्ष: V > S.",
+      "optionsEn": [
+        "Neither",
+        "Definitely False",
+        "Definitely True",
+        "Doubtful"
+      ],
+      "optionsHi": [
+        "Neither",
+        "Definitely False",
+        "Definitely True",
+        "Doubtful"
+      ],
+      "correctIndex": 2,
+      "trick": "S < V <=> V > S -> 100% True!"
+    }
+  ]
+}

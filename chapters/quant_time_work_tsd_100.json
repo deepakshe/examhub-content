@@ -1,0 +1,2109 @@
+{
+  "id": "quant_time_work_tsd_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Maths Mastery Vol-2: Time & Work, Pipes, TSD, Trains & Boats (100 PYQs)",
+  "subtitle": "LCM & Direct Formula Shortcuts • SSC/RRB/Banking • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_qtw_001",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 10 days and B can complete it in 15 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 10 दिन में और B उसी कार्य को 15 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "10 days",
+        "6 days",
+        "4 days"
+      ],
+      "optionsHi": [
+        "8 दिन",
+        "10 दिन",
+        "6 दिन",
+        "4 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (10 × 15)/(10+15) = 6 days!"
+    },
+    {
+      "id": "q_qtw_002",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 12 days and B can complete it in 24 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 12 दिन में और B उसी कार्य को 24 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "12 days",
+        "6 days",
+        "8 days",
+        "10 days"
+      ],
+      "optionsHi": [
+        "12 दिन",
+        "6 दिन",
+        "8 दिन",
+        "10 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (12 × 24)/(12+24) = 8 days!"
+    },
+    {
+      "id": "q_qtw_003",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 20 days and B can complete it in 30 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 20 दिन में और B उसी कार्य को 30 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "12 days",
+        "10 days",
+        "16 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "12 दिन",
+        "10 दिन",
+        "16 दिन",
+        "14 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (20 × 30)/(20+30) = 12 days!"
+    },
+    {
+      "id": "q_qtw_004",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 15 days and B can complete it in 30 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 15 दिन में और B उसी कार्य को 30 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "10 days",
+        "14 days",
+        "8 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "10 दिन",
+        "14 दिन",
+        "8 दिन",
+        "12 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (15 × 30)/(15+30) = 10 days!"
+    },
+    {
+      "id": "q_qtw_005",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 6 days and B can complete it in 12 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 6 दिन में और B उसी कार्य को 12 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "2 days",
+        "4 days",
+        "6 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "2 दिन",
+        "4 दिन",
+        "6 दिन",
+        "8 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct Formula: (A × B)/(A + B) = (6 × 12)/(6+12) = 4 days!"
+    },
+    {
+      "id": "q_qtw_006",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 8 days and B can complete it in 24 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 8 दिन में और B उसी कार्य को 24 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "4 days",
+        "6 days",
+        "10 days"
+      ],
+      "optionsHi": [
+        "8 दिन",
+        "4 दिन",
+        "6 दिन",
+        "10 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (8 × 24)/(8+24) = 6 days!"
+    },
+    {
+      "id": "q_qtw_007",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 10 days and B can complete it in 40 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 10 दिन में और B उसी कार्य को 40 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "6 days",
+        "10 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "8 दिन",
+        "6 दिन",
+        "10 दिन",
+        "12 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (10 × 40)/(10+40) = 8 days!"
+    },
+    {
+      "id": "q_qtw_008",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 12 days and B can complete it in 36 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 12 दिन में और B उसी कार्य को 36 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "11 days",
+        "7 days",
+        "13 days",
+        "9 days"
+      ],
+      "optionsHi": [
+        "11 दिन",
+        "7 दिन",
+        "13 दिन",
+        "9 दिन"
+      ],
+      "correctIndex": 3,
+      "trick": "Direct Formula: (A × B)/(A + B) = (12 × 36)/(12+36) = 9 days!"
+    },
+    {
+      "id": "q_qtw_009",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 18 days and B can complete it in 36 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 18 दिन में और B उसी कार्य को 36 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "12 days",
+        "10 days",
+        "16 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "12 दिन",
+        "10 दिन",
+        "16 दिन",
+        "14 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (18 × 36)/(18+36) = 12 days!"
+    },
+    {
+      "id": "q_qtw_010",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 15 days and B can complete it in 10 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 15 दिन में और B उसी कार्य को 10 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "6 days",
+        "10 days",
+        "4 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "6 दिन",
+        "10 दिन",
+        "4 दिन",
+        "8 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (15 × 10)/(15+10) = 6 days!"
+    },
+    {
+      "id": "q_qtw_011",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 20 days and B can complete it in 5 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 20 दिन में और B उसी कार्य को 5 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "2 days",
+        "4 days",
+        "8 days",
+        "6 days"
+      ],
+      "optionsHi": [
+        "2 दिन",
+        "4 दिन",
+        "8 दिन",
+        "6 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct Formula: (A × B)/(A + B) = (20 × 5)/(20+5) = 4 days!"
+    },
+    {
+      "id": "q_qtw_012",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 30 days and B can complete it in 60 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 30 दिन में और B उसी कार्य को 60 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "20 days",
+        "24 days",
+        "22 days",
+        "18 days"
+      ],
+      "optionsHi": [
+        "20 दिन",
+        "24 दिन",
+        "22 दिन",
+        "18 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (30 × 60)/(30+60) = 20 days!"
+    },
+    {
+      "id": "q_qtw_013",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 24 days and B can complete it in 48 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 24 दिन में और B उसी कार्य को 48 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "16 days",
+        "20 days",
+        "18 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "16 दिन",
+        "20 दिन",
+        "18 दिन",
+        "14 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (24 × 48)/(24+48) = 16 days!"
+    },
+    {
+      "id": "q_qtw_014",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 15 days and B can complete it in 60 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 15 दिन में और B उसी कार्य को 60 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "14 days",
+        "16 days",
+        "12 days",
+        "10 days"
+      ],
+      "optionsHi": [
+        "14 दिन",
+        "16 दिन",
+        "12 दिन",
+        "10 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (15 × 60)/(15+60) = 12 days!"
+    },
+    {
+      "id": "q_qtw_015",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 9 days and B can complete it in 18 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 9 दिन में और B उसी कार्य को 18 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "10 days",
+        "4 days",
+        "6 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "10 दिन",
+        "4 दिन",
+        "6 दिन",
+        "8 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (9 × 18)/(9+18) = 6 days!"
+    },
+    {
+      "id": "q_qtw_016",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 12 days and B can complete it in 60 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 12 दिन में और B उसी कार्य को 60 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "14 days",
+        "12 days",
+        "10 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "14 दिन",
+        "12 दिन",
+        "10 दिन",
+        "8 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (12 × 60)/(12+60) = 10 days!"
+    },
+    {
+      "id": "q_qtw_017",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 16 days and B can complete it in 48 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 16 दिन में और B उसी कार्य को 48 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "16 days",
+        "10 days",
+        "12 days",
+        "14 days"
+      ],
+      "optionsHi": [
+        "16 दिन",
+        "10 दिन",
+        "12 दिन",
+        "14 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (16 × 48)/(16+48) = 12 days!"
+    },
+    {
+      "id": "q_qtw_018",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 21 days and B can complete it in 42 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 21 दिन में और B उसी कार्य को 42 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "14 days",
+        "18 days",
+        "12 days",
+        "16 days"
+      ],
+      "optionsHi": [
+        "14 दिन",
+        "18 दिन",
+        "12 दिन",
+        "16 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (21 × 42)/(21+42) = 14 days!"
+    },
+    {
+      "id": "q_qtw_019",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 25 days and B can complete it in 100 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 25 दिन में और B उसी कार्य को 100 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "22 days",
+        "18 days",
+        "20 days",
+        "24 days"
+      ],
+      "optionsHi": [
+        "22 दिन",
+        "18 दिन",
+        "20 दिन",
+        "24 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct Formula: (A × B)/(A + B) = (25 × 100)/(25+100) = 20 days!"
+    },
+    {
+      "id": "q_qtw_020",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "A can complete a piece of work in 18 days and B can complete it in 9 days. In how many days will they complete it together?",
+      "questionHi": "A किसी कार्य को 18 दिन में और B उसी कार्य को 9 दिन में पूरा कर सकता है। दोनों मिलकर इसे कितने दिन में पूरा करेंगे?",
+      "optionsEn": [
+        "6 days",
+        "10 days",
+        "4 days",
+        "8 days"
+      ],
+      "optionsHi": [
+        "6 दिन",
+        "10 दिन",
+        "4 दिन",
+        "8 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "Direct Formula: (A × B)/(A + B) = (18 × 9)/(18+9) = 6 days!"
+    },
+    {
+      "id": "q_qtw_021",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 12 men can complete a job in 10 days, how many days will 15 men take to complete the same job?",
+      "questionHi": "यदि 12 पुरुष किसी काम को 10 दिनों में पूरा करते हैं, तो 15 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "13 days",
+        "10 days",
+        "8 days",
+        "6 days"
+      ],
+      "optionsHi": [
+        "13 दिन",
+        "10 दिन",
+        "8 दिन",
+        "6 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (12 × 10) / 15 = 8 days!"
+    },
+    {
+      "id": "q_qtw_022",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 15 men can complete a job in 12 days, how many days will 20 men take to complete the same job?",
+      "questionHi": "यदि 15 पुरुष किसी काम को 12 दिनों में पूरा करते हैं, तो 20 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "7 days",
+        "11 days",
+        "14 days",
+        "9 days"
+      ],
+      "optionsHi": [
+        "7 दिन",
+        "11 दिन",
+        "14 दिन",
+        "9 दिन"
+      ],
+      "correctIndex": 3,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (15 × 12) / 20 = 9 days!"
+    },
+    {
+      "id": "q_qtw_023",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 20 men can complete a job in 18 days, how many days will 30 men take to complete the same job?",
+      "questionHi": "यदि 20 पुरुष किसी काम को 18 दिनों में पूरा करते हैं, तो 30 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "17 days",
+        "14 days",
+        "12 days",
+        "10 days"
+      ],
+      "optionsHi": [
+        "17 दिन",
+        "14 दिन",
+        "12 दिन",
+        "10 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (20 × 18) / 30 = 12 days!"
+    },
+    {
+      "id": "q_qtw_024",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 16 men can complete a job in 15 days, how many days will 24 men take to complete the same job?",
+      "questionHi": "यदि 16 पुरुष किसी काम को 15 दिनों में पूरा करते हैं, तो 24 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "8 days",
+        "15 days",
+        "10 days",
+        "12 days"
+      ],
+      "optionsHi": [
+        "8 दिन",
+        "15 दिन",
+        "10 दिन",
+        "12 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (16 × 15) / 24 = 10 days!"
+    },
+    {
+      "id": "q_qtw_025",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 24 men can complete a job in 10 days, how many days will 12 men take to complete the same job?",
+      "questionHi": "यदि 24 पुरुष किसी काम को 10 दिनों में पूरा करते हैं, तो 12 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "22 days",
+        "25 days",
+        "20 days",
+        "18 days"
+      ],
+      "optionsHi": [
+        "22 दिन",
+        "25 दिन",
+        "20 दिन",
+        "18 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (24 × 10) / 12 = 20 days!"
+    },
+    {
+      "id": "q_qtw_026",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 18 men can complete a job in 20 days, how many days will 15 men take to complete the same job?",
+      "questionHi": "यदि 18 पुरुष किसी काम को 20 दिनों में पूरा करते हैं, तो 15 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "22 days",
+        "24 days",
+        "26 days",
+        "29 days"
+      ],
+      "optionsHi": [
+        "22 दिन",
+        "24 दिन",
+        "26 दिन",
+        "29 दिन"
+      ],
+      "correctIndex": 1,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (18 × 20) / 15 = 24 days!"
+    },
+    {
+      "id": "q_qtw_027",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 25 men can complete a job in 12 days, how many days will 20 men take to complete the same job?",
+      "questionHi": "यदि 25 पुरुष किसी काम को 12 दिनों में पूरा करते हैं, तो 20 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "20 days",
+        "13 days",
+        "17 days",
+        "15 days"
+      ],
+      "optionsHi": [
+        "20 दिन",
+        "13 दिन",
+        "17 दिन",
+        "15 दिन"
+      ],
+      "correctIndex": 3,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (25 × 12) / 20 = 15 days!"
+    },
+    {
+      "id": "q_qtw_028",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 30 men can complete a job in 14 days, how many days will 21 men take to complete the same job?",
+      "questionHi": "यदि 30 पुरुष किसी काम को 14 दिनों में पूरा करते हैं, तो 21 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "18 days",
+        "22 days",
+        "20 days",
+        "25 days"
+      ],
+      "optionsHi": [
+        "18 दिन",
+        "22 दिन",
+        "20 दिन",
+        "25 दिन"
+      ],
+      "correctIndex": 2,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (30 × 14) / 21 = 20 days!"
+    },
+    {
+      "id": "q_qtw_029",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 10 men can complete a job in 24 days, how many days will 16 men take to complete the same job?",
+      "questionHi": "यदि 10 पुरुष किसी काम को 24 दिनों में पूरा करते हैं, तो 16 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "15 days",
+        "17 days",
+        "20 days",
+        "13 days"
+      ],
+      "optionsHi": [
+        "15 दिन",
+        "17 दिन",
+        "20 दिन",
+        "13 दिन"
+      ],
+      "correctIndex": 0,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (10 × 24) / 16 = 15 days!"
+    },
+    {
+      "id": "q_qtw_030",
+      "ruleId": 0,
+      "topic": "Time & Work",
+      "questionEn": "If 36 men can complete a job in 15 days, how many days will 27 men take to complete the same job?",
+      "questionHi": "यदि 36 पुरुष किसी काम को 15 दिनों में पूरा करते हैं, तो 27 पुरुष उसी काम को कितने दिनों में पूरा करेंगे?",
+      "optionsEn": [
+        "18 days",
+        "25 days",
+        "22 days",
+        "20 days"
+      ],
+      "optionsHi": [
+        "18 दिन",
+        "25 दिन",
+        "22 दिन",
+        "20 दिन"
+      ],
+      "correctIndex": 3,
+      "trick": "MDH Rule: M1 × D1 = M2 × D2 -> (36 × 15) / 27 = 20 days!"
+    },
+    {
+      "id": "q_qtw_031",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 24 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में और पाइप B उसे 24 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "12 hours",
+        "8 hours",
+        "10 hours",
+        "6 hours"
+      ],
+      "optionsHi": [
+        "12 घंटे",
+        "8 घंटे",
+        "10 घंटे",
+        "6 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "Fill Together = (A × B)/(A + B) = (12×24)/(12+24) = 8 hours!"
+    },
+    {
+      "id": "q_qtw_032",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 15 hours and Pipe B can fill it in 30 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 15 घंटे में और पाइप B उसे 30 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "14 hours",
+        "10 hours",
+        "12 hours",
+        "8 hours"
+      ],
+      "optionsHi": [
+        "14 घंटे",
+        "10 घंटे",
+        "12 घंटे",
+        "8 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "Fill Together = (A × B)/(A + B) = (15×30)/(15+30) = 10 hours!"
+    },
+    {
+      "id": "q_qtw_033",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 20 hours and Pipe B can fill it in 30 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 20 घंटे में और पाइप B उसे 30 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "16 hours",
+        "10 hours",
+        "12 hours",
+        "14 hours"
+      ],
+      "optionsHi": [
+        "16 घंटे",
+        "10 घंटे",
+        "12 घंटे",
+        "14 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Fill Together = (A × B)/(A + B) = (20×30)/(20+30) = 12 hours!"
+    },
+    {
+      "id": "q_qtw_034",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 10 hours and Pipe B can fill it in 15 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 10 घंटे में और पाइप B उसे 15 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "6 hours",
+        "4 hours",
+        "10 hours",
+        "8 hours"
+      ],
+      "optionsHi": [
+        "6 घंटे",
+        "4 घंटे",
+        "10 घंटे",
+        "8 घंटे"
+      ],
+      "correctIndex": 0,
+      "trick": "Fill Together = (A × B)/(A + B) = (10×15)/(10+15) = 6 hours!"
+    },
+    {
+      "id": "q_qtw_035",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 8 hours and Pipe B can fill it in 24 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 8 घंटे में और पाइप B उसे 24 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "6 hours",
+        "8 hours",
+        "4 hours",
+        "10 hours"
+      ],
+      "optionsHi": [
+        "6 घंटे",
+        "8 घंटे",
+        "4 घंटे",
+        "10 घंटे"
+      ],
+      "correctIndex": 0,
+      "trick": "Fill Together = (A × B)/(A + B) = (8×24)/(8+24) = 6 hours!"
+    },
+    {
+      "id": "q_qtw_036",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 6 hours and Pipe B can fill it in 12 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 6 घंटे में और पाइप B उसे 12 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "6 hours",
+        "4 hours",
+        "8 hours",
+        "2 hours"
+      ],
+      "optionsHi": [
+        "6 घंटे",
+        "4 घंटे",
+        "8 घंटे",
+        "2 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "Fill Together = (A × B)/(A + B) = (6×12)/(6+12) = 4 hours!"
+    },
+    {
+      "id": "q_qtw_037",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 18 hours and Pipe B can fill it in 36 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 18 घंटे में और पाइप B उसे 36 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "16 hours",
+        "12 hours",
+        "10 hours",
+        "14 hours"
+      ],
+      "optionsHi": [
+        "16 घंटे",
+        "12 घंटे",
+        "10 घंटे",
+        "14 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "Fill Together = (A × B)/(A + B) = (18×36)/(18+36) = 12 hours!"
+    },
+    {
+      "id": "q_qtw_038",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 36 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 12 घंटे में और पाइप B उसे 36 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "11 hours",
+        "9 hours",
+        "13 hours",
+        "7 hours"
+      ],
+      "optionsHi": [
+        "11 घंटे",
+        "9 घंटे",
+        "13 घंटे",
+        "7 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "Fill Together = (A × B)/(A + B) = (12×36)/(12+36) = 9 hours!"
+    },
+    {
+      "id": "q_qtw_039",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 30 hours and Pipe B can fill it in 60 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 30 घंटे में और पाइप B उसे 60 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "18 hours",
+        "20 hours",
+        "24 hours",
+        "22 hours"
+      ],
+      "optionsHi": [
+        "18 घंटे",
+        "20 घंटे",
+        "24 घंटे",
+        "22 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "Fill Together = (A × B)/(A + B) = (30×60)/(30+60) = 20 hours!"
+    },
+    {
+      "id": "q_qtw_040",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "Pipe A can fill a tank in 24 hours and Pipe B can fill it in 48 hours. If both are opened together, how long will it take to fill the tank?",
+      "questionHi": "पाइप A एक टंकी को 24 घंटे में और पाइप B उसे 48 घंटे में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "14 hours",
+        "18 hours",
+        "20 hours",
+        "16 hours"
+      ],
+      "optionsHi": [
+        "14 घंटे",
+        "18 घंटे",
+        "20 घंटे",
+        "16 घंटे"
+      ],
+      "correctIndex": 3,
+      "trick": "Fill Together = (A × B)/(A + B) = (24×48)/(24+48) = 16 hours!"
+    },
+    {
+      "id": "q_qtw_041",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 10 hours while an outlet pipe empties it in 15 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 10 घंटे में भरता है जबकि आउटलेट पाइप इसे 15 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "35 hours",
+        "25 hours",
+        "30 hours",
+        "40 hours"
+      ],
+      "optionsHi": [
+        "35 घंटे",
+        "25 घंटे",
+        "30 घंटे",
+        "40 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (10×15)/(15-10) = 30 hours!"
+    },
+    {
+      "id": "q_qtw_042",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 12 hours while an outlet pipe empties it in 24 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 12 घंटे में भरता है जबकि आउटलेट पाइप इसे 24 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "29 hours",
+        "19 hours",
+        "24 hours",
+        "34 hours"
+      ],
+      "optionsHi": [
+        "29 घंटे",
+        "19 घंटे",
+        "24 घंटे",
+        "34 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (12×24)/(24-12) = 24 hours!"
+    },
+    {
+      "id": "q_qtw_043",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 15 hours while an outlet pipe empties it in 30 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 15 घंटे में भरता है जबकि आउटलेट पाइप इसे 30 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "40 hours",
+        "25 hours",
+        "30 hours",
+        "35 hours"
+      ],
+      "optionsHi": [
+        "40 घंटे",
+        "25 घंटे",
+        "30 घंटे",
+        "35 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (15×30)/(30-15) = 30 hours!"
+    },
+    {
+      "id": "q_qtw_044",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 20 hours while an outlet pipe empties it in 30 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 20 घंटे में भरता है जबकि आउटलेट पाइप इसे 30 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "70 hours",
+        "55 hours",
+        "60 hours",
+        "65 hours"
+      ],
+      "optionsHi": [
+        "70 घंटे",
+        "55 घंटे",
+        "60 घंटे",
+        "65 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (20×30)/(30-20) = 60 hours!"
+    },
+    {
+      "id": "q_qtw_045",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 8 hours while an outlet pipe empties it in 24 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 8 घंटे में भरता है जबकि आउटलेट पाइप इसे 24 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "17 hours",
+        "7 hours",
+        "22 hours",
+        "12 hours"
+      ],
+      "optionsHi": [
+        "17 घंटे",
+        "7 घंटे",
+        "22 घंटे",
+        "12 घंटे"
+      ],
+      "correctIndex": 3,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (8×24)/(24-8) = 12 hours!"
+    },
+    {
+      "id": "q_qtw_046",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 6 hours while an outlet pipe empties it in 12 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 6 घंटे में भरता है जबकि आउटलेट पाइप इसे 12 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "7 hours",
+        "17 hours",
+        "12 hours",
+        "22 hours"
+      ],
+      "optionsHi": [
+        "7 घंटे",
+        "17 घंटे",
+        "12 घंटे",
+        "22 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (6×12)/(12-6) = 12 hours!"
+    },
+    {
+      "id": "q_qtw_047",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 10 hours while an outlet pipe empties it in 20 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 10 घंटे में भरता है जबकि आउटलेट पाइप इसे 20 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "20 hours",
+        "25 hours",
+        "30 hours",
+        "15 hours"
+      ],
+      "optionsHi": [
+        "20 घंटे",
+        "25 घंटे",
+        "30 घंटे",
+        "15 घंटे"
+      ],
+      "correctIndex": 0,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (10×20)/(20-10) = 20 hours!"
+    },
+    {
+      "id": "q_qtw_048",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 12 hours while an outlet pipe empties it in 36 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 12 घंटे में भरता है जबकि आउटलेट पाइप इसे 36 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "13 hours",
+        "18 hours",
+        "28 hours",
+        "23 hours"
+      ],
+      "optionsHi": [
+        "13 घंटे",
+        "18 घंटे",
+        "28 घंटे",
+        "23 घंटे"
+      ],
+      "correctIndex": 1,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (12×36)/(36-12) = 18 hours!"
+    },
+    {
+      "id": "q_qtw_049",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 15 hours while an outlet pipe empties it in 20 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 15 घंटे में भरता है जबकि आउटलेट पाइप इसे 20 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "70 hours",
+        "55 hours",
+        "60 hours",
+        "65 hours"
+      ],
+      "optionsHi": [
+        "70 घंटे",
+        "55 घंटे",
+        "60 घंटे",
+        "65 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (15×20)/(20-15) = 60 hours!"
+    },
+    {
+      "id": "q_qtw_050",
+      "ruleId": 0,
+      "topic": "Pipes & Cisterns",
+      "questionEn": "An inlet pipe fills a tank in 18 hours while an outlet pipe empties it in 36 hours. If both are opened together, the tank fills in:",
+      "questionHi": "एक इनलेट पाइप टंकी को 18 घंटे में भरता है जबकि आउटलेट पाइप इसे 36 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+      "optionsEn": [
+        "46 hours",
+        "31 hours",
+        "36 hours",
+        "41 hours"
+      ],
+      "optionsHi": [
+        "46 घंटे",
+        "31 घंटे",
+        "36 घंटे",
+        "41 घंटे"
+      ],
+      "correctIndex": 2,
+      "trick": "Inlet + Outlet Trick: (A × B)/(B - A) = (18×36)/(36-18) = 36 hours!"
+    },
+    {
+      "id": "q_qtw_051",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 18 km/h into metres per second (m/s).",
+      "questionHi": "18 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "10 m/s",
+        "15 m/s",
+        "2 m/s",
+        "5 m/s"
+      ],
+      "optionsHi": [
+        "10 m/s",
+        "15 m/s",
+        "2 m/s",
+        "5 m/s"
+      ],
+      "correctIndex": 3,
+      "trick": "km/h -> m/s: Multiply by 5/18! 18 × 5/18 = 5 m/s!"
+    },
+    {
+      "id": "q_qtw_052",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 36 km/h into metres per second (m/s).",
+      "questionHi": "36 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "10 m/s",
+        "15 m/s",
+        "20 m/s",
+        "7 m/s"
+      ],
+      "optionsHi": [
+        "10 m/s",
+        "15 m/s",
+        "20 m/s",
+        "7 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h -> m/s: Multiply by 5/18! 36 × 5/18 = 10 m/s!"
+    },
+    {
+      "id": "q_qtw_053",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 54 km/h into metres per second (m/s).",
+      "questionHi": "54 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "15 m/s",
+        "20 m/s",
+        "12 m/s",
+        "25 m/s"
+      ],
+      "optionsHi": [
+        "15 m/s",
+        "20 m/s",
+        "12 m/s",
+        "25 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h -> m/s: Multiply by 5/18! 54 × 5/18 = 15 m/s!"
+    },
+    {
+      "id": "q_qtw_054",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 72 km/h into metres per second (m/s).",
+      "questionHi": "72 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "25 m/s",
+        "20 m/s",
+        "30 m/s",
+        "17 m/s"
+      ],
+      "optionsHi": [
+        "25 m/s",
+        "20 m/s",
+        "30 m/s",
+        "17 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "km/h -> m/s: Multiply by 5/18! 72 × 5/18 = 20 m/s!"
+    },
+    {
+      "id": "q_qtw_055",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 90 km/h into metres per second (m/s).",
+      "questionHi": "90 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "25 m/s",
+        "35 m/s",
+        "30 m/s",
+        "22 m/s"
+      ],
+      "optionsHi": [
+        "25 m/s",
+        "35 m/s",
+        "30 m/s",
+        "22 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h -> m/s: Multiply by 5/18! 90 × 5/18 = 25 m/s!"
+    },
+    {
+      "id": "q_qtw_056",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 108 km/h into metres per second (m/s).",
+      "questionHi": "108 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "30 m/s",
+        "27 m/s",
+        "40 m/s",
+        "35 m/s"
+      ],
+      "optionsHi": [
+        "30 m/s",
+        "27 m/s",
+        "40 m/s",
+        "35 m/s"
+      ],
+      "correctIndex": 0,
+      "trick": "km/h -> m/s: Multiply by 5/18! 108 × 5/18 = 30 m/s!"
+    },
+    {
+      "id": "q_qtw_057",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 126 km/h into metres per second (m/s).",
+      "questionHi": "126 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "45 m/s",
+        "35 m/s",
+        "40 m/s",
+        "32 m/s"
+      ],
+      "optionsHi": [
+        "45 m/s",
+        "35 m/s",
+        "40 m/s",
+        "32 m/s"
+      ],
+      "correctIndex": 1,
+      "trick": "km/h -> m/s: Multiply by 5/18! 126 × 5/18 = 35 m/s!"
+    },
+    {
+      "id": "q_qtw_058",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 144 km/h into metres per second (m/s).",
+      "questionHi": "144 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "45 m/s",
+        "37 m/s",
+        "40 m/s",
+        "50 m/s"
+      ],
+      "optionsHi": [
+        "45 m/s",
+        "37 m/s",
+        "40 m/s",
+        "50 m/s"
+      ],
+      "correctIndex": 2,
+      "trick": "km/h -> m/s: Multiply by 5/18! 144 × 5/18 = 40 m/s!"
+    },
+    {
+      "id": "q_qtw_059",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 162 km/h into metres per second (m/s).",
+      "questionHi": "162 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "50 m/s",
+        "55 m/s",
+        "42 m/s",
+        "45 m/s"
+      ],
+      "optionsHi": [
+        "50 m/s",
+        "55 m/s",
+        "42 m/s",
+        "45 m/s"
+      ],
+      "correctIndex": 3,
+      "trick": "km/h -> m/s: Multiply by 5/18! 162 × 5/18 = 45 m/s!"
+    },
+    {
+      "id": "q_qtw_060",
+      "ruleId": 0,
+      "topic": "Speed Conversion",
+      "questionEn": "Convert a speed of 180 km/h into metres per second (m/s).",
+      "questionHi": "180 किमी/घंटा की गति को मीटर/सेकंड (m/s) में बदलें।",
+      "optionsEn": [
+        "55 m/s",
+        "47 m/s",
+        "60 m/s",
+        "50 m/s"
+      ],
+      "optionsHi": [
+        "55 m/s",
+        "47 m/s",
+        "60 m/s",
+        "50 m/s"
+      ],
+      "correctIndex": 3,
+      "trick": "km/h -> m/s: Multiply by 5/18! 180 × 5/18 = 50 m/s!"
+    },
+    {
+      "id": "q_qtw_061",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 150-metre long train runs at 54 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "150 मीटर लंबी एक ट्रेन 54 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "16 sec",
+        "10 sec",
+        "8 sec",
+        "13 sec"
+      ],
+      "optionsHi": [
+        "16 sec",
+        "10 sec",
+        "8 sec",
+        "13 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "Speed = 54×5/18 = 15 m/s -> Time = Length/Speed = 150/15 = 10 sec!"
+    },
+    {
+      "id": "q_qtw_062",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 200-metre long train runs at 72 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "200 मीटर लंबी एक ट्रेन 72 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "10 sec",
+        "8 sec",
+        "13 sec",
+        "16 sec"
+      ],
+      "optionsHi": [
+        "10 sec",
+        "8 sec",
+        "13 sec",
+        "16 sec"
+      ],
+      "correctIndex": 0,
+      "trick": "Speed = 72×5/18 = 20 m/s -> Time = Length/Speed = 200/20 = 10 sec!"
+    },
+    {
+      "id": "q_qtw_063",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 250-metre long train runs at 90 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "250 मीटर लंबी एक ट्रेन 90 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "13 sec",
+        "8 sec",
+        "16 sec",
+        "10 sec"
+      ],
+      "optionsHi": [
+        "13 sec",
+        "8 sec",
+        "16 sec",
+        "10 sec"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 90×5/18 = 25 m/s -> Time = Length/Speed = 250/25 = 10 sec!"
+    },
+    {
+      "id": "q_qtw_064",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 300-metre long train runs at 108 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "300 मीटर लंबी एक ट्रेन 108 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "8 sec",
+        "13 sec",
+        "10 sec",
+        "16 sec"
+      ],
+      "optionsHi": [
+        "8 sec",
+        "13 sec",
+        "10 sec",
+        "16 sec"
+      ],
+      "correctIndex": 2,
+      "trick": "Speed = 108×5/18 = 30 m/s -> Time = Length/Speed = 300/30 = 10 sec!"
+    },
+    {
+      "id": "q_qtw_065",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 180-metre long train runs at 36 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "180 मीटर लंबी एक ट्रेन 36 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "16 sec",
+        "24 sec",
+        "21 sec",
+        "18 sec"
+      ],
+      "optionsHi": [
+        "16 sec",
+        "24 sec",
+        "21 sec",
+        "18 sec"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 36×5/18 = 10 m/s -> Time = Length/Speed = 180/10 = 18 sec!"
+    },
+    {
+      "id": "q_qtw_066",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 120-metre long train runs at 54 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "120 मीटर लंबी एक ट्रेन 54 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "6 sec",
+        "8 sec",
+        "11 sec",
+        "14 sec"
+      ],
+      "optionsHi": [
+        "6 sec",
+        "8 sec",
+        "11 sec",
+        "14 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "Speed = 54×5/18 = 15 m/s -> Time = Length/Speed = 120/15 = 8 sec!"
+    },
+    {
+      "id": "q_qtw_067",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 300-metre long train runs at 72 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "300 मीटर लंबी एक ट्रेन 72 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "18 sec",
+        "21 sec",
+        "13 sec",
+        "15 sec"
+      ],
+      "optionsHi": [
+        "18 sec",
+        "21 sec",
+        "13 sec",
+        "15 sec"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 72×5/18 = 20 m/s -> Time = Length/Speed = 300/20 = 15 sec!"
+    },
+    {
+      "id": "q_qtw_068",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 400-metre long train runs at 72 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "400 मीटर लंबी एक ट्रेन 72 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "26 sec",
+        "23 sec",
+        "18 sec",
+        "20 sec"
+      ],
+      "optionsHi": [
+        "26 sec",
+        "23 sec",
+        "18 sec",
+        "20 sec"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 72×5/18 = 20 m/s -> Time = Length/Speed = 400/20 = 20 sec!"
+    },
+    {
+      "id": "q_qtw_069",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 350-metre long train runs at 90 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "350 मीटर लंबी एक ट्रेन 90 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "20 sec",
+        "14 sec",
+        "12 sec",
+        "17 sec"
+      ],
+      "optionsHi": [
+        "20 sec",
+        "14 sec",
+        "12 sec",
+        "17 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "Speed = 90×5/18 = 25 m/s -> Time = Length/Speed = 350/25 = 14 sec!"
+    },
+    {
+      "id": "q_qtw_070",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 240-metre long train runs at 72 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "240 मीटर लंबी एक ट्रेन 72 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "10 sec",
+        "12 sec",
+        "15 sec",
+        "18 sec"
+      ],
+      "optionsHi": [
+        "10 sec",
+        "12 sec",
+        "15 sec",
+        "18 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "Speed = 72×5/18 = 20 m/s -> Time = Length/Speed = 240/20 = 12 sec!"
+    },
+    {
+      "id": "q_qtw_071",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 160-metre long train runs at 36 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "160 मीटर लंबी एक ट्रेन 36 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "22 sec",
+        "19 sec",
+        "14 sec",
+        "16 sec"
+      ],
+      "optionsHi": [
+        "22 sec",
+        "19 sec",
+        "14 sec",
+        "16 sec"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 36×5/18 = 10 m/s -> Time = Length/Speed = 160/10 = 16 sec!"
+    },
+    {
+      "id": "q_qtw_072",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 450-metre long train runs at 90 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "450 मीटर लंबी एक ट्रेन 90 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "24 sec",
+        "16 sec",
+        "21 sec",
+        "18 sec"
+      ],
+      "optionsHi": [
+        "24 sec",
+        "16 sec",
+        "21 sec",
+        "18 sec"
+      ],
+      "correctIndex": 3,
+      "trick": "Speed = 90×5/18 = 25 m/s -> Time = Length/Speed = 450/25 = 18 sec!"
+    },
+    {
+      "id": "q_qtw_073",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 210-metre long train runs at 54 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "210 मीटर लंबी एक ट्रेन 54 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "12 sec",
+        "14 sec",
+        "17 sec",
+        "20 sec"
+      ],
+      "optionsHi": [
+        "12 sec",
+        "14 sec",
+        "17 sec",
+        "20 sec"
+      ],
+      "correctIndex": 1,
+      "trick": "Speed = 54×5/18 = 15 m/s -> Time = Length/Speed = 210/15 = 14 sec!"
+    },
+    {
+      "id": "q_qtw_074",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 270-metre long train runs at 54 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "270 मीटर लंबी एक ट्रेन 54 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "21 sec",
+        "24 sec",
+        "18 sec",
+        "16 sec"
+      ],
+      "optionsHi": [
+        "21 sec",
+        "24 sec",
+        "18 sec",
+        "16 sec"
+      ],
+      "correctIndex": 2,
+      "trick": "Speed = 54×5/18 = 15 m/s -> Time = Length/Speed = 270/15 = 18 sec!"
+    },
+    {
+      "id": "q_qtw_075",
+      "ruleId": 0,
+      "topic": "Trains",
+      "questionEn": "A 360-metre long train runs at 108 km/h. How long will it take to cross a standing electric pole?",
+      "questionHi": "360 मीटर लंबी एक ट्रेन 108 किमी/घंटा की गति से चल रही है। यह एक खड़े खंभे को कितने सेकंड में पार करेगी?",
+      "optionsEn": [
+        "15 sec",
+        "10 sec",
+        "12 sec",
+        "18 sec"
+      ],
+      "optionsHi": [
+        "15 sec",
+        "10 sec",
+        "12 sec",
+        "18 sec"
+      ],
+      "correctIndex": 2,
+      "trick": "Speed = 108×5/18 = 30 m/s -> Time = Length/Speed = 360/30 = 12 sec!"
+    },
+    {
+      "id": "q_qtw_076",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 20 km/h and returns from B to A at 30 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 20 किमी/घंटा की गति से जाती है और 30 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "25 km/h",
+        "28 km/h",
+        "20 km/h",
+        "24 km/h"
+      ],
+      "optionsHi": [
+        "25 km/h",
+        "28 km/h",
+        "20 km/h",
+        "24 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×20×30)/(20+30) = 24 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_077",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 40 km/h and returns from B to A at 60 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 40 किमी/घंटा की गति से जाती है और 60 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "52 km/h",
+        "50 km/h",
+        "48 km/h",
+        "44 km/h"
+      ],
+      "optionsHi": [
+        "52 km/h",
+        "50 km/h",
+        "48 km/h",
+        "44 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×40×60)/(40+60) = 48 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_078",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 30 km/h and returns from B to A at 60 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 30 किमी/घंटा की गति से जाती है और 60 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "40 km/h",
+        "44 km/h",
+        "45 km/h",
+        "36 km/h"
+      ],
+      "optionsHi": [
+        "40 km/h",
+        "44 km/h",
+        "45 km/h",
+        "36 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×30×60)/(30+60) = 40 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_079",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 10 km/h and returns from B to A at 15 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 10 किमी/घंटा की गति से जाती है और 15 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "13 km/h",
+        "16 km/h",
+        "12 km/h",
+        "8 km/h"
+      ],
+      "optionsHi": [
+        "13 km/h",
+        "16 km/h",
+        "12 km/h",
+        "8 km/h"
+      ],
+      "correctIndex": 2,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×10×15)/(10+15) = 12 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_080",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 60 km/h and returns from B to A at 90 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 60 किमी/घंटा की गति से जाती है और 90 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "68 km/h",
+        "72 km/h",
+        "75 km/h",
+        "76 km/h"
+      ],
+      "optionsHi": [
+        "68 km/h",
+        "72 km/h",
+        "75 km/h",
+        "76 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×60×90)/(60+90) = 72 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_081",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 12 km/h and returns from B to A at 24 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 12 किमी/घंटा की गति से जाती है और 24 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "12 km/h",
+        "16 km/h",
+        "18 km/h",
+        "20 km/h"
+      ],
+      "optionsHi": [
+        "12 km/h",
+        "16 km/h",
+        "18 km/h",
+        "20 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×12×24)/(12+24) = 16 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_082",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 15 km/h and returns from B to A at 30 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 15 किमी/घंटा की गति से जाती है और 30 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "20 km/h",
+        "22 km/h",
+        "16 km/h",
+        "24 km/h"
+      ],
+      "optionsHi": [
+        "20 km/h",
+        "22 km/h",
+        "16 km/h",
+        "24 km/h"
+      ],
+      "correctIndex": 0,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×15×30)/(15+30) = 20 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_083",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 24 km/h and returns from B to A at 48 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 24 किमी/घंटा की गति से जाती है और 48 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "28 km/h",
+        "36 km/h",
+        "37 km/h",
+        "32 km/h"
+      ],
+      "optionsHi": [
+        "28 km/h",
+        "36 km/h",
+        "37 km/h",
+        "32 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×24×48)/(24+48) = 32 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_084",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 45 km/h and returns from B to A at 90 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 45 किमी/घंटा की गति से जाती है और 90 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "64 km/h",
+        "67 km/h",
+        "56 km/h",
+        "60 km/h"
+      ],
+      "optionsHi": [
+        "64 km/h",
+        "67 km/h",
+        "56 km/h",
+        "60 km/h"
+      ],
+      "correctIndex": 3,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×45×90)/(45+90) = 60 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_085",
+      "ruleId": 0,
+      "topic": "Average Speed",
+      "questionEn": "A car travels from A to B at 20 km/h and returns from B to A at 60 km/h. Find the average speed for the whole journey.",
+      "questionHi": "एक कार A से B तक 20 किमी/घंटा की गति से जाती है और 60 किमी/घंटा से लौटती है। पूरी यात्रा की औसत गति ज्ञात करें।",
+      "optionsEn": [
+        "40 km/h",
+        "30 km/h",
+        "26 km/h",
+        "34 km/h"
+      ],
+      "optionsHi": [
+        "40 km/h",
+        "30 km/h",
+        "26 km/h",
+        "34 km/h"
+      ],
+      "correctIndex": 1,
+      "trick": "Equal Distance Avg Speed = 2xy/(x+y) = (2×20×60)/(20+60) = 30 km/h! (NEVER take simple average (x+y)/2!)."
+    },
+    {
+      "id": "q_qtw_086",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 12 km/h and the stream speed is 4 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 12 किमी/घंटा और धारा की गति 4 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "54 km",
+        "24 km",
+        "48 km",
+        "42 km"
+      ],
+      "optionsHi": [
+        "54 km",
+        "24 km",
+        "48 km",
+        "42 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Downstream Speed = B + S = 12+4 = 16 km/h -> Distance in 3h = 16×3 = 48 km!"
+    },
+    {
+      "id": "q_qtw_087",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 15 km/h and stream speed is 3 km/h. How far will it go UPSTREAM in 4 hours?",
+      "questionHi": "शांत जल में नाव की गति 15 किमी/घंटा और धारा की गति 3 किमी/घंटा है। धारा के प्रतिकूल (Upstream) 4 घंटे में यह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "48 km",
+        "72 km",
+        "44 km",
+        "56 km"
+      ],
+      "optionsHi": [
+        "48 km",
+        "72 km",
+        "44 km",
+        "56 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Upstream Speed = B - S = 15-3 = 12 km/h -> Distance in 4h = 12×4 = 48 km!"
+    },
+    {
+      "id": "q_qtw_088",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 10 km/h and the stream speed is 2 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 10 किमी/घंटा और धारा की गति 2 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "42 km",
+        "30 km",
+        "36 km",
+        "24 km"
+      ],
+      "optionsHi": [
+        "42 km",
+        "30 km",
+        "36 km",
+        "24 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Downstream Speed = B + S = 10+2 = 12 km/h -> Distance in 3h = 12×3 = 36 km!"
+    },
+    {
+      "id": "q_qtw_089",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 18 km/h and stream speed is 6 km/h. How far will it go UPSTREAM in 4 hours?",
+      "questionHi": "शांत जल में नाव की गति 18 किमी/घंटा और धारा की गति 6 किमी/घंटा है। धारा के प्रतिकूल (Upstream) 4 घंटे में यह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "48 km",
+        "56 km",
+        "44 km",
+        "96 km"
+      ],
+      "optionsHi": [
+        "48 km",
+        "56 km",
+        "44 km",
+        "96 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Upstream Speed = B - S = 18-6 = 12 km/h -> Distance in 4h = 12×4 = 48 km!"
+    },
+    {
+      "id": "q_qtw_090",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 20 km/h and the stream speed is 4 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 20 किमी/घंटा और धारा की गति 4 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "66 km",
+        "72 km",
+        "48 km",
+        "78 km"
+      ],
+      "optionsHi": [
+        "66 km",
+        "72 km",
+        "48 km",
+        "78 km"
+      ],
+      "correctIndex": 1,
+      "trick": "Downstream Speed = B + S = 20+4 = 24 km/h -> Distance in 3h = 24×3 = 72 km!"
+    },
+    {
+      "id": "q_qtw_091",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 14 km/h and stream speed is 2 km/h. How far will it go UPSTREAM in 4 hours?",
+      "questionHi": "शांत जल में नाव की गति 14 किमी/घंटा और धारा की गति 2 किमी/घंटा है। धारा के प्रतिकूल (Upstream) 4 घंटे में यह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "44 km",
+        "64 km",
+        "48 km",
+        "56 km"
+      ],
+      "optionsHi": [
+        "44 km",
+        "64 km",
+        "48 km",
+        "56 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Upstream Speed = B - S = 14-2 = 12 km/h -> Distance in 4h = 12×4 = 48 km!"
+    },
+    {
+      "id": "q_qtw_092",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 16 km/h and the stream speed is 4 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 16 किमी/घंटा और धारा की गति 4 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "66 km",
+        "60 km",
+        "54 km",
+        "36 km"
+      ],
+      "optionsHi": [
+        "66 km",
+        "60 km",
+        "54 km",
+        "36 km"
+      ],
+      "correctIndex": 1,
+      "trick": "Downstream Speed = B + S = 16+4 = 20 km/h -> Distance in 3h = 20×3 = 60 km!"
+    },
+    {
+      "id": "q_qtw_093",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 24 km/h and stream speed is 6 km/h. How far will it go UPSTREAM in 4 hours?",
+      "questionHi": "शांत जल में नाव की गति 24 किमी/घंटा और धारा की गति 6 किमी/घंटा है। धारा के प्रतिकूल (Upstream) 4 घंटे में यह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "72 km",
+        "68 km",
+        "80 km",
+        "120 km"
+      ],
+      "optionsHi": [
+        "72 km",
+        "68 km",
+        "80 km",
+        "120 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Upstream Speed = B - S = 24-6 = 18 km/h -> Distance in 4h = 18×4 = 72 km!"
+    },
+    {
+      "id": "q_qtw_094",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 11 km/h and the stream speed is 3 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 11 किमी/घंटा और धारा की गति 3 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "42 km",
+        "24 km",
+        "36 km",
+        "48 km"
+      ],
+      "optionsHi": [
+        "42 km",
+        "24 km",
+        "36 km",
+        "48 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Downstream Speed = B + S = 11+3 = 14 km/h -> Distance in 3h = 14×3 = 42 km!"
+    },
+    {
+      "id": "q_qtw_095",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 13 km/h and stream speed is 5 km/h. How far will it go UPSTREAM in 4 hours?",
+      "questionHi": "शांत जल में नाव की गति 13 किमी/घंटा और धारा की गति 5 किमी/घंटा है। धारा के प्रतिकूल (Upstream) 4 घंटे में यह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "32 km",
+        "28 km",
+        "72 km",
+        "40 km"
+      ],
+      "optionsHi": [
+        "32 km",
+        "28 km",
+        "72 km",
+        "40 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Upstream Speed = B - S = 13-5 = 8 km/h -> Distance in 4h = 8×4 = 32 km!"
+    },
+    {
+      "id": "q_qtw_096",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 9 km/h and the stream speed is 3 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 9 किमी/घंटा और धारा की गति 3 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "30 km",
+        "18 km",
+        "42 km",
+        "36 km"
+      ],
+      "optionsHi": [
+        "30 km",
+        "18 km",
+        "42 km",
+        "36 km"
+      ],
+      "correctIndex": 3,
+      "trick": "Downstream Speed = B + S = 9+3 = 12 km/h -> Distance in 3h = 12×3 = 36 km!"
+    },
+    {
+      "id": "q_qtw_097",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 22 km/h and stream speed is 2 km/h. How far will it go UPSTREAM in 4 hours?",
+      "questionHi": "शांत जल में नाव की गति 22 किमी/घंटा और धारा की गति 2 किमी/घंटा है। धारा के प्रतिकूल (Upstream) 4 घंटे में यह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "76 km",
+        "88 km",
+        "80 km",
+        "96 km"
+      ],
+      "optionsHi": [
+        "76 km",
+        "88 km",
+        "80 km",
+        "96 km"
+      ],
+      "correctIndex": 2,
+      "trick": "Upstream Speed = B - S = 22-2 = 20 km/h -> Distance in 4h = 20×4 = 80 km!"
+    },
+    {
+      "id": "q_qtw_098",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 17 km/h and the stream speed is 3 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 17 किमी/घंटा और धारा की गति 3 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "60 km",
+        "54 km",
+        "42 km",
+        "66 km"
+      ],
+      "optionsHi": [
+        "60 km",
+        "54 km",
+        "42 km",
+        "66 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Downstream Speed = B + S = 17+3 = 20 km/h -> Distance in 3h = 20×3 = 60 km!"
+    },
+    {
+      "id": "q_qtw_099",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 25 km/h and stream speed is 5 km/h. How far will it go UPSTREAM in 4 hours?",
+      "questionHi": "शांत जल में नाव की गति 25 किमी/घंटा और धारा की गति 5 किमी/घंटा है। धारा के प्रतिकूल (Upstream) 4 घंटे में यह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "80 km",
+        "120 km",
+        "88 km",
+        "76 km"
+      ],
+      "optionsHi": [
+        "80 km",
+        "120 km",
+        "88 km",
+        "76 km"
+      ],
+      "correctIndex": 0,
+      "trick": "Upstream Speed = B - S = 25-5 = 20 km/h -> Distance in 4h = 20×4 = 80 km!"
+    },
+    {
+      "id": "q_qtw_100",
+      "ruleId": 0,
+      "topic": "Boats & Streams",
+      "questionEn": "A boat's speed in still water is 30 km/h and the stream speed is 6 km/h. How far will it travel DOWNSTREAM in 3 hours?",
+      "questionHi": "शांत जल में नाव की गति 30 किमी/घंटा और धारा की गति 6 किमी/घंटा है। धारा के अनुकूल (Downstream) 3 घंटे में वह कितनी दूरी तय करेगी?",
+      "optionsEn": [
+        "114 km",
+        "108 km",
+        "102 km",
+        "72 km"
+      ],
+      "optionsHi": [
+        "114 km",
+        "108 km",
+        "102 km",
+        "72 km"
+      ],
+      "correctIndex": 1,
+      "trick": "Downstream Speed = B + S = 30+6 = 36 km/h -> Distance in 3h = 36×3 = 108 km!"
+    }
+  ]
+}

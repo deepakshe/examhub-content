@@ -1,0 +1,2109 @@
+{
+  "id": "quant_geo_mens_trig_alg_100",
+  "section": "quant",
+  "subject": "Quantitative Aptitude (Maths)",
+  "title": "Maths Mastery Vol-3: Algebra, Geometry, Mensuration & Trigonometry (100 PYQs)",
+  "subtitle": "SSC CGL/CHSL Advance Maths Golden Shortcuts • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_qga_001",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 3, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 3 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "7",
+        "9",
+        "5",
+        "11"
+      ],
+      "optionsHi": [
+        "7",
+        "9",
+        "5",
+        "11"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 3² - 2 = 7!"
+    },
+    {
+      "id": "q_qga_002",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 4 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "14",
+        "18",
+        "16",
+        "12"
+      ],
+      "optionsHi": [
+        "14",
+        "18",
+        "16",
+        "12"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 4² - 2 = 14!"
+    },
+    {
+      "id": "q_qga_003",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 5, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 5 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "23",
+        "27",
+        "21",
+        "25"
+      ],
+      "optionsHi": [
+        "23",
+        "27",
+        "21",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 5² - 2 = 23!"
+    },
+    {
+      "id": "q_qga_004",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 6, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 6 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "38",
+        "34",
+        "32",
+        "36"
+      ],
+      "optionsHi": [
+        "38",
+        "34",
+        "32",
+        "36"
+      ],
+      "correctIndex": 1,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 6² - 2 = 34!"
+    },
+    {
+      "id": "q_qga_005",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 7, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 7 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "51",
+        "45",
+        "49",
+        "47"
+      ],
+      "optionsHi": [
+        "51",
+        "45",
+        "49",
+        "47"
+      ],
+      "correctIndex": 3,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 7² - 2 = 47!"
+    },
+    {
+      "id": "q_qga_006",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 8, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 8 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "66",
+        "62",
+        "60",
+        "64"
+      ],
+      "optionsHi": [
+        "66",
+        "62",
+        "60",
+        "64"
+      ],
+      "correctIndex": 1,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 8² - 2 = 62!"
+    },
+    {
+      "id": "q_qga_007",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 9, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 9 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "83",
+        "77",
+        "81",
+        "79"
+      ],
+      "optionsHi": [
+        "83",
+        "77",
+        "81",
+        "79"
+      ],
+      "correctIndex": 3,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 9² - 2 = 79!"
+    },
+    {
+      "id": "q_qga_008",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 10, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 10 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "100",
+        "96",
+        "98",
+        "102"
+      ],
+      "optionsHi": [
+        "100",
+        "96",
+        "98",
+        "102"
+      ],
+      "correctIndex": 2,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 10² - 2 = 98!"
+    },
+    {
+      "id": "q_qga_009",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 11, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 11 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "123",
+        "121",
+        "119",
+        "117"
+      ],
+      "optionsHi": [
+        "123",
+        "121",
+        "119",
+        "117"
+      ],
+      "correctIndex": 2,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 11² - 2 = 119!"
+    },
+    {
+      "id": "q_qga_010",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 12, then find the value of x² + 1/x².",
+      "questionHi": "यदि x + 1/x = 12 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "142",
+        "146",
+        "140",
+        "144"
+      ],
+      "optionsHi": [
+        "142",
+        "146",
+        "140",
+        "144"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x² + 1/x² = k² - 2 = 12² - 2 = 142!"
+    },
+    {
+      "id": "q_qga_011",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 3, then find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 3 हो, तो x³ + 1/x³ का मान ज्ञात करें।",
+      "optionsEn": [
+        "18",
+        "27",
+        "12",
+        "36"
+      ],
+      "optionsHi": [
+        "18",
+        "27",
+        "12",
+        "36"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x³ + 1/x³ = k³ - 3k = 3³ - 9 = 18!"
+    },
+    {
+      "id": "q_qga_012",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 4, then find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 4 हो, तो x³ + 1/x³ का मान ज्ञात करें।",
+      "optionsEn": [
+        "64",
+        "52",
+        "46",
+        "76"
+      ],
+      "optionsHi": [
+        "64",
+        "52",
+        "46",
+        "76"
+      ],
+      "correctIndex": 1,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x³ + 1/x³ = k³ - 3k = 4³ - 12 = 52!"
+    },
+    {
+      "id": "q_qga_013",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 5, then find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 5 हो, तो x³ + 1/x³ का मान ज्ञात करें।",
+      "optionsEn": [
+        "110",
+        "125",
+        "140",
+        "104"
+      ],
+      "optionsHi": [
+        "110",
+        "125",
+        "140",
+        "104"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x³ + 1/x³ = k³ - 3k = 5³ - 15 = 110!"
+    },
+    {
+      "id": "q_qga_014",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 6, then find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 6 हो, तो x³ + 1/x³ का मान ज्ञात करें।",
+      "optionsEn": [
+        "234",
+        "198",
+        "216",
+        "192"
+      ],
+      "optionsHi": [
+        "234",
+        "198",
+        "216",
+        "192"
+      ],
+      "correctIndex": 1,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x³ + 1/x³ = k³ - 3k = 6³ - 18 = 198!"
+    },
+    {
+      "id": "q_qga_015",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x + 1/x = 7, then find the value of x³ + 1/x³.",
+      "questionHi": "यदि x + 1/x = 7 हो, तो x³ + 1/x³ का मान ज्ञात करें।",
+      "optionsEn": [
+        "322",
+        "316",
+        "343",
+        "364"
+      ],
+      "optionsHi": [
+        "322",
+        "316",
+        "343",
+        "364"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Golden Shortcut: x + 1/x = k -> x³ + 1/x³ = k³ - 3k = 7³ - 21 = 322!"
+    },
+    {
+      "id": "q_qga_016",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 3, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 3 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "13",
+        "9",
+        "7",
+        "11"
+      ],
+      "optionsHi": [
+        "13",
+        "9",
+        "7",
+        "11"
+      ],
+      "correctIndex": 3,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 3² + 2 = 11!"
+    },
+    {
+      "id": "q_qga_017",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 4, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 4 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "16",
+        "14",
+        "18",
+        "20"
+      ],
+      "optionsHi": [
+        "16",
+        "14",
+        "18",
+        "20"
+      ],
+      "correctIndex": 2,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 4² + 2 = 18!"
+    },
+    {
+      "id": "q_qga_018",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 5, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 5 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "29",
+        "27",
+        "23",
+        "25"
+      ],
+      "optionsHi": [
+        "29",
+        "27",
+        "23",
+        "25"
+      ],
+      "correctIndex": 1,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 5² + 2 = 27!"
+    },
+    {
+      "id": "q_qga_019",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 6, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 6 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "38",
+        "40",
+        "34",
+        "36"
+      ],
+      "optionsHi": [
+        "38",
+        "40",
+        "34",
+        "36"
+      ],
+      "correctIndex": 0,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 6² + 2 = 38!"
+    },
+    {
+      "id": "q_qga_020",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 7, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 7 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "51",
+        "49",
+        "47",
+        "53"
+      ],
+      "optionsHi": [
+        "51",
+        "49",
+        "47",
+        "53"
+      ],
+      "correctIndex": 0,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 7² + 2 = 51!"
+    },
+    {
+      "id": "q_qga_021",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 8, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 8 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "66",
+        "64",
+        "68",
+        "62"
+      ],
+      "optionsHi": [
+        "66",
+        "64",
+        "68",
+        "62"
+      ],
+      "correctIndex": 0,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 8² + 2 = 66!"
+    },
+    {
+      "id": "q_qga_022",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 9, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 9 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "81",
+        "85",
+        "83",
+        "79"
+      ],
+      "optionsHi": [
+        "81",
+        "85",
+        "83",
+        "79"
+      ],
+      "correctIndex": 2,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 9² + 2 = 83!"
+    },
+    {
+      "id": "q_qga_023",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 10, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 10 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "98",
+        "100",
+        "104",
+        "102"
+      ],
+      "optionsHi": [
+        "98",
+        "100",
+        "104",
+        "102"
+      ],
+      "correctIndex": 3,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 10² + 2 = 102!"
+    },
+    {
+      "id": "q_qga_024",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 11, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 11 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "119",
+        "121",
+        "125",
+        "123"
+      ],
+      "optionsHi": [
+        "119",
+        "121",
+        "125",
+        "123"
+      ],
+      "correctIndex": 3,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 11² + 2 = 123!"
+    },
+    {
+      "id": "q_qga_025",
+      "ruleId": 0,
+      "topic": "Algebra",
+      "questionEn": "If x - 1/x = 12, then find the value of x² + 1/x².",
+      "questionHi": "यदि x - 1/x = 12 हो, तो x² + 1/x² का मान ज्ञात करें।",
+      "optionsEn": [
+        "146",
+        "148",
+        "142",
+        "144"
+      ],
+      "optionsHi": [
+        "146",
+        "148",
+        "142",
+        "144"
+      ],
+      "correctIndex": 0,
+      "trick": "Shortcut: x - 1/x = k -> x² + 1/x² = k² + 2 = 12² + 2 = 146!"
+    },
+    {
+      "id": "q_qga_026",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 7 cm (use π = 22/7).",
+      "questionHi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें (π = 22/7)।",
+      "optionsEn": [
+        "44 cm²",
+        "132 cm²",
+        "154 cm²",
+        "198 cm²"
+      ],
+      "optionsHi": [
+        "44 cm²",
+        "132 cm²",
+        "154 cm²",
+        "198 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "Area = πr² = (22/7) × 7 × 7 = 154 cm²! (Remember r=7 -> Area=154, scales by k²!)"
+    },
+    {
+      "id": "q_qga_027",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 14 cm (use π = 22/7).",
+      "questionHi": "14 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें (π = 22/7)।",
+      "optionsEn": [
+        "594 cm²",
+        "616 cm²",
+        "88 cm²",
+        "660 cm²"
+      ],
+      "optionsHi": [
+        "594 cm²",
+        "616 cm²",
+        "88 cm²",
+        "660 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area = πr² = (22/7) × 14 × 14 = 616 cm²! (Remember r=7 -> Area=154, scales by k²!)"
+    },
+    {
+      "id": "q_qga_028",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 21 cm (use π = 22/7).",
+      "questionHi": "21 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें (π = 22/7)।",
+      "optionsEn": [
+        "132 cm²",
+        "1386 cm²",
+        "1430 cm²",
+        "1364 cm²"
+      ],
+      "optionsHi": [
+        "132 cm²",
+        "1386 cm²",
+        "1430 cm²",
+        "1364 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area = πr² = (22/7) × 21 × 21 = 1386 cm²! (Remember r=7 -> Area=154, scales by k²!)"
+    },
+    {
+      "id": "q_qga_029",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 28 cm (use π = 22/7).",
+      "questionHi": "28 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें (π = 22/7)।",
+      "optionsEn": [
+        "2508 cm²",
+        "2442 cm²",
+        "176 cm²",
+        "2464 cm²"
+      ],
+      "optionsHi": [
+        "2508 cm²",
+        "2442 cm²",
+        "176 cm²",
+        "2464 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "Area = πr² = (22/7) × 28 × 28 = 2464 cm²! (Remember r=7 -> Area=154, scales by k²!)"
+    },
+    {
+      "id": "q_qga_030",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 35 cm (use π = 22/7).",
+      "questionHi": "35 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें (π = 22/7)।",
+      "optionsEn": [
+        "3894 cm²",
+        "3850 cm²",
+        "3828 cm²",
+        "220 cm²"
+      ],
+      "optionsHi": [
+        "3894 cm²",
+        "3850 cm²",
+        "3828 cm²",
+        "220 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "Area = πr² = (22/7) × 35 × 35 = 3850 cm²! (Remember r=7 -> Area=154, scales by k²!)"
+    },
+    {
+      "id": "q_qga_031",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "Find the area of a circle of radius 42 cm (use π = 22/7).",
+      "questionHi": "42 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात करें (π = 22/7)।",
+      "optionsEn": [
+        "5544 cm²",
+        "264 cm²",
+        "5588 cm²",
+        "5522 cm²"
+      ],
+      "optionsHi": [
+        "5544 cm²",
+        "264 cm²",
+        "5588 cm²",
+        "5522 cm²"
+      ],
+      "correctIndex": 0,
+      "trick": "Area = πr² = (22/7) × 42 × 42 = 5544 cm²! (Remember r=7 -> Area=154, scales by k²!)"
+    },
+    {
+      "id": "q_qga_032",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 12 cm and breadth 5 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 12 सेमी और चौड़ाई 5 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "11 cm",
+        "13 cm",
+        "17 cm",
+        "15 cm"
+      ],
+      "optionsHi": [
+        "11 cm",
+        "13 cm",
+        "17 cm",
+        "15 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (12, 5, 13): Diagonal = √(12² + 5²) = 13 cm!"
+    },
+    {
+      "id": "q_qga_033",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 15 cm and breadth 8 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 15 सेमी और चौड़ाई 8 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "17 cm",
+        "19 cm",
+        "23 cm",
+        "15 cm"
+      ],
+      "optionsHi": [
+        "17 cm",
+        "19 cm",
+        "23 cm",
+        "15 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagorean Triplet (15, 8, 17): Diagonal = √(15² + 8²) = 17 cm!"
+    },
+    {
+      "id": "q_qga_034",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 24 cm and breadth 7 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 24 सेमी और चौड़ाई 7 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "27 cm",
+        "31 cm",
+        "25 cm",
+        "23 cm"
+      ],
+      "optionsHi": [
+        "27 cm",
+        "31 cm",
+        "25 cm",
+        "23 cm"
+      ],
+      "correctIndex": 2,
+      "trick": "Pythagorean Triplet (24, 7, 25): Diagonal = √(24² + 7²) = 25 cm!"
+    },
+    {
+      "id": "q_qga_035",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 40 cm and breadth 9 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 40 सेमी और चौड़ाई 9 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "41 cm",
+        "49 cm",
+        "43 cm",
+        "39 cm"
+      ],
+      "optionsHi": [
+        "41 cm",
+        "49 cm",
+        "43 cm",
+        "39 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagorean Triplet (40, 9, 41): Diagonal = √(40² + 9²) = 41 cm!"
+    },
+    {
+      "id": "q_qga_036",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 8 cm and breadth 6 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 8 सेमी और चौड़ाई 6 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "8 cm",
+        "10 cm",
+        "12 cm",
+        "14 cm"
+      ],
+      "optionsHi": [
+        "8 cm",
+        "10 cm",
+        "12 cm",
+        "14 cm"
+      ],
+      "correctIndex": 1,
+      "trick": "Pythagorean Triplet (8, 6, 10): Diagonal = √(8² + 6²) = 10 cm!"
+    },
+    {
+      "id": "q_qga_037",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 16 cm and breadth 12 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 16 सेमी और चौड़ाई 12 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "28 cm",
+        "22 cm",
+        "18 cm",
+        "20 cm"
+      ],
+      "optionsHi": [
+        "28 cm",
+        "22 cm",
+        "18 cm",
+        "20 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagorean Triplet (16, 12, 20): Diagonal = √(16² + 12²) = 20 cm!"
+    },
+    {
+      "id": "q_qga_038",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 20 cm and breadth 15 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 20 सेमी और चौड़ाई 15 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "35 cm",
+        "23 cm",
+        "27 cm",
+        "25 cm"
+      ],
+      "optionsHi": [
+        "35 cm",
+        "23 cm",
+        "27 cm",
+        "25 cm"
+      ],
+      "correctIndex": 3,
+      "trick": "Pythagorean Triplet (20, 15, 25): Diagonal = √(20² + 15²) = 25 cm!"
+    },
+    {
+      "id": "q_qga_039",
+      "ruleId": 0,
+      "topic": "Mensuration 2D",
+      "questionEn": "A rectangle has length 9 cm and breadth 12 cm. Find the length of its diagonal.",
+      "questionHi": "एक आयत की लंबाई 9 सेमी और चौड़ाई 12 सेमी है। इसके विकर्ण (diagonal) की लंबाई ज्ञात करें।",
+      "optionsEn": [
+        "15 cm",
+        "17 cm",
+        "21 cm",
+        "13 cm"
+      ],
+      "optionsHi": [
+        "15 cm",
+        "17 cm",
+        "21 cm",
+        "13 cm"
+      ],
+      "correctIndex": 0,
+      "trick": "Pythagorean Triplet (9, 12, 15): Diagonal = √(9² + 12²) = 15 cm!"
+    },
+    {
+      "id": "q_qga_040",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube whose side length is 4 cm.",
+      "questionHi": "4 सेमी भुजा वाले घन (cube) का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "96 cm³",
+        "64 cm³",
+        "56 cm³",
+        "80 cm³"
+      ],
+      "optionsHi": [
+        "96 cm³",
+        "64 cm³",
+        "56 cm³",
+        "80 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Volume of Cube = a³ = 4³ = 64 cm³!"
+    },
+    {
+      "id": "q_qga_041",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Total Surface Area (TSA) of a cube of side 5 cm.",
+      "questionHi": "5 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात करें।",
+      "optionsEn": [
+        "125 cm²",
+        "150 cm²",
+        "174 cm²",
+        "100 cm²"
+      ],
+      "optionsHi": [
+        "125 cm²",
+        "150 cm²",
+        "174 cm²",
+        "100 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "TSA of Cube = 6a² = 6 × 5² = 150 cm²! (LSA = 4a²)."
+    },
+    {
+      "id": "q_qga_042",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube whose side length is 6 cm.",
+      "questionHi": "6 सेमी भुजा वाले घन (cube) का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "216 cm³",
+        "252 cm³",
+        "217 cm³",
+        "204 cm³"
+      ],
+      "optionsHi": [
+        "216 cm³",
+        "252 cm³",
+        "217 cm³",
+        "204 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Volume of Cube = a³ = 6³ = 216 cm³!"
+    },
+    {
+      "id": "q_qga_043",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Total Surface Area (TSA) of a cube of side 7 cm.",
+      "questionHi": "7 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात करें।",
+      "optionsEn": [
+        "318 cm²",
+        "294 cm²",
+        "196 cm²",
+        "343 cm²"
+      ],
+      "optionsHi": [
+        "318 cm²",
+        "294 cm²",
+        "196 cm²",
+        "343 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "TSA of Cube = 6a² = 6 × 7² = 294 cm²! (LSA = 4a²)."
+    },
+    {
+      "id": "q_qga_044",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube whose side length is 8 cm.",
+      "questionHi": "8 सेमी भुजा वाले घन (cube) का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "496 cm³",
+        "512 cm³",
+        "384 cm³",
+        "576 cm³"
+      ],
+      "optionsHi": [
+        "496 cm³",
+        "512 cm³",
+        "384 cm³",
+        "576 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Volume of Cube = a³ = 8³ = 512 cm³!"
+    },
+    {
+      "id": "q_qga_045",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Total Surface Area (TSA) of a cube of side 9 cm.",
+      "questionHi": "9 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात करें।",
+      "optionsEn": [
+        "510 cm²",
+        "486 cm²",
+        "324 cm²",
+        "729 cm²"
+      ],
+      "optionsHi": [
+        "510 cm²",
+        "486 cm²",
+        "324 cm²",
+        "729 cm²"
+      ],
+      "correctIndex": 1,
+      "trick": "TSA of Cube = 6a² = 6 × 9² = 486 cm²! (LSA = 4a²)."
+    },
+    {
+      "id": "q_qga_046",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube whose side length is 10 cm.",
+      "questionHi": "10 सेमी भुजा वाले घन (cube) का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "1000 cm³",
+        "600 cm³",
+        "1100 cm³",
+        "980 cm³"
+      ],
+      "optionsHi": [
+        "1000 cm³",
+        "600 cm³",
+        "1100 cm³",
+        "980 cm³"
+      ],
+      "correctIndex": 0,
+      "trick": "Volume of Cube = a³ = 10³ = 1000 cm³!"
+    },
+    {
+      "id": "q_qga_047",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Total Surface Area (TSA) of a cube of side 11 cm.",
+      "questionHi": "11 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात करें।",
+      "optionsEn": [
+        "1331 cm²",
+        "750 cm²",
+        "484 cm²",
+        "726 cm²"
+      ],
+      "optionsHi": [
+        "1331 cm²",
+        "750 cm²",
+        "484 cm²",
+        "726 cm²"
+      ],
+      "correctIndex": 3,
+      "trick": "TSA of Cube = 6a² = 6 × 11² = 726 cm²! (LSA = 4a²)."
+    },
+    {
+      "id": "q_qga_048",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube whose side length is 12 cm.",
+      "questionHi": "12 सेमी भुजा वाले घन (cube) का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "864 cm³",
+        "1728 cm³",
+        "1704 cm³",
+        "1872 cm³"
+      ],
+      "optionsHi": [
+        "864 cm³",
+        "1728 cm³",
+        "1704 cm³",
+        "1872 cm³"
+      ],
+      "correctIndex": 1,
+      "trick": "Volume of Cube = a³ = 12³ = 1728 cm³!"
+    },
+    {
+      "id": "q_qga_049",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the Total Surface Area (TSA) of a cube of side 15 cm.",
+      "questionHi": "15 सेमी भुजा वाले घन का कुल पृष्ठीय क्षेत्रफल (TSA) ज्ञात करें।",
+      "optionsEn": [
+        "3375 cm²",
+        "900 cm²",
+        "1350 cm²",
+        "1374 cm²"
+      ],
+      "optionsHi": [
+        "3375 cm²",
+        "900 cm²",
+        "1350 cm²",
+        "1374 cm²"
+      ],
+      "correctIndex": 2,
+      "trick": "TSA of Cube = 6a² = 6 × 15² = 1350 cm²! (LSA = 4a²)."
+    },
+    {
+      "id": "q_qga_050",
+      "ruleId": 0,
+      "topic": "Mensuration 3D",
+      "questionEn": "Find the volume of a cube whose side length is 20 cm.",
+      "questionHi": "20 सेमी भुजा वाले घन (cube) का आयतन ज्ञात करें।",
+      "optionsEn": [
+        "8400 cm³",
+        "2400 cm³",
+        "7960 cm³",
+        "8000 cm³"
+      ],
+      "optionsHi": [
+        "8400 cm³",
+        "2400 cm³",
+        "7960 cm³",
+        "8000 cm³"
+      ],
+      "correctIndex": 3,
+      "trick": "Volume of Cube = a³ = 20³ = 8000 cm³!"
+    },
+    {
+      "id": "q_qga_051",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a polygon with 5 sides?",
+      "questionHi": "5 भुजाओं वाले बहुभुज (polygon) के सभी अंतःकोणों का योग कितना होता है?",
+      "optionsEn": [
+        "630°",
+        "540°",
+        "900°",
+        "360°"
+      ],
+      "optionsHi": [
+        "630°",
+        "540°",
+        "900°",
+        "360°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: (n - 2) × 180° = (5 - 2) × 180° = 540°!"
+    },
+    {
+      "id": "q_qga_052",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a polygon with 6 sides?",
+      "questionHi": "6 भुजाओं वाले बहुभुज (polygon) के सभी अंतःकोणों का योग कितना होता है?",
+      "optionsEn": [
+        "720°",
+        "540°",
+        "810°",
+        "1080°"
+      ],
+      "optionsHi": [
+        "720°",
+        "540°",
+        "810°",
+        "1080°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: (n - 2) × 180° = (6 - 2) × 180° = 720°!"
+    },
+    {
+      "id": "q_qga_053",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a polygon with 7 sides?",
+      "questionHi": "7 भुजाओं वाले बहुभुज (polygon) के सभी अंतःकोणों का योग कितना होता है?",
+      "optionsEn": [
+        "900°",
+        "1260°",
+        "720°",
+        "990°"
+      ],
+      "optionsHi": [
+        "900°",
+        "1260°",
+        "720°",
+        "990°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: (n - 2) × 180° = (7 - 2) × 180° = 900°!"
+    },
+    {
+      "id": "q_qga_054",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a polygon with 8 sides?",
+      "questionHi": "8 भुजाओं वाले बहुभुज (polygon) के सभी अंतःकोणों का योग कितना होता है?",
+      "optionsEn": [
+        "1440°",
+        "1170°",
+        "1080°",
+        "900°"
+      ],
+      "optionsHi": [
+        "1440°",
+        "1170°",
+        "1080°",
+        "900°"
+      ],
+      "correctIndex": 2,
+      "trick": "Formula: (n - 2) × 180° = (8 - 2) × 180° = 1080°!"
+    },
+    {
+      "id": "q_qga_055",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a polygon with 9 sides?",
+      "questionHi": "9 भुजाओं वाले बहुभुज (polygon) के सभी अंतःकोणों का योग कितना होता है?",
+      "optionsEn": [
+        "1350°",
+        "1260°",
+        "1080°",
+        "1620°"
+      ],
+      "optionsHi": [
+        "1350°",
+        "1260°",
+        "1080°",
+        "1620°"
+      ],
+      "correctIndex": 1,
+      "trick": "Formula: (n - 2) × 180° = (9 - 2) × 180° = 1260°!"
+    },
+    {
+      "id": "q_qga_056",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a polygon with 10 sides?",
+      "questionHi": "10 भुजाओं वाले बहुभुज (polygon) के सभी अंतःकोणों का योग कितना होता है?",
+      "optionsEn": [
+        "1440°",
+        "1260°",
+        "1800°",
+        "1530°"
+      ],
+      "optionsHi": [
+        "1440°",
+        "1260°",
+        "1800°",
+        "1530°"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: (n - 2) × 180° = (10 - 2) × 180° = 1440°!"
+    },
+    {
+      "id": "q_qga_057",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "What is the sum of all interior angles of a polygon with 12 sides?",
+      "questionHi": "12 भुजाओं वाले बहुभुज (polygon) के सभी अंतःकोणों का योग कितना होता है?",
+      "optionsEn": [
+        "1620°",
+        "2160°",
+        "1890°",
+        "1800°"
+      ],
+      "optionsHi": [
+        "1620°",
+        "2160°",
+        "1890°",
+        "1800°"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: (n - 2) × 180° = (12 - 2) × 180° = 1800°!"
+    },
+    {
+      "id": "q_qga_058",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a 5-sided convex polygon have?",
+      "questionHi": "5 भुजाओं वाले उत्तल बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "11",
+        "10",
+        "5",
+        "2"
+      ],
+      "optionsHi": [
+        "11",
+        "10",
+        "5",
+        "2"
+      ],
+      "correctIndex": 2,
+      "trick": "Diagonals Formula: n(n - 3)/2 = 5×2/2 = 5!"
+    },
+    {
+      "id": "q_qga_059",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a 6-sided convex polygon have?",
+      "questionHi": "6 भुजाओं वाले उत्तल बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "15",
+        "6",
+        "9",
+        "16"
+      ],
+      "optionsHi": [
+        "15",
+        "6",
+        "9",
+        "16"
+      ],
+      "correctIndex": 2,
+      "trick": "Diagonals Formula: n(n - 3)/2 = 6×3/2 = 9!"
+    },
+    {
+      "id": "q_qga_060",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a 8-sided convex polygon have?",
+      "questionHi": "8 भुजाओं वाले उत्तल बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "28",
+        "17",
+        "20",
+        "29"
+      ],
+      "optionsHi": [
+        "28",
+        "17",
+        "20",
+        "29"
+      ],
+      "correctIndex": 2,
+      "trick": "Diagonals Formula: n(n - 3)/2 = 8×5/2 = 20!"
+    },
+    {
+      "id": "q_qga_061",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a 9-sided convex polygon have?",
+      "questionHi": "9 भुजाओं वाले उत्तल बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "37",
+        "27",
+        "36",
+        "24"
+      ],
+      "optionsHi": [
+        "37",
+        "27",
+        "36",
+        "24"
+      ],
+      "correctIndex": 1,
+      "trick": "Diagonals Formula: n(n - 3)/2 = 9×6/2 = 27!"
+    },
+    {
+      "id": "q_qga_062",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a 10-sided convex polygon have?",
+      "questionHi": "10 भुजाओं वाले उत्तल बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "32",
+        "45",
+        "35",
+        "46"
+      ],
+      "optionsHi": [
+        "32",
+        "45",
+        "35",
+        "46"
+      ],
+      "correctIndex": 2,
+      "trick": "Diagonals Formula: n(n - 3)/2 = 10×7/2 = 35!"
+    },
+    {
+      "id": "q_qga_063",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a 12-sided convex polygon have?",
+      "questionHi": "12 भुजाओं वाले उत्तल बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "54",
+        "67",
+        "51",
+        "66"
+      ],
+      "optionsHi": [
+        "54",
+        "67",
+        "51",
+        "66"
+      ],
+      "correctIndex": 0,
+      "trick": "Diagonals Formula: n(n - 3)/2 = 12×9/2 = 54!"
+    },
+    {
+      "id": "q_qga_064",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "How many diagonals does a 15-sided convex polygon have?",
+      "questionHi": "15 भुजाओं वाले उत्तल बहुभुज में कितने विकर्ण (diagonals) होते हैं?",
+      "optionsEn": [
+        "105",
+        "106",
+        "87",
+        "90"
+      ],
+      "optionsHi": [
+        "105",
+        "106",
+        "87",
+        "90"
+      ],
+      "correctIndex": 3,
+      "trick": "Diagonals Formula: n(n - 3)/2 = 15×12/2 = 90!"
+    },
+    {
+      "id": "q_qga_065",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find each exterior angle of a regular polygon with 5 sides.",
+      "questionHi": "5 भुजाओं वाले समबहुभुज (regular polygon) का प्रत्येक बाह्य कोण ज्ञात करें।",
+      "optionsEn": [
+        "108°",
+        "82°",
+        "72°",
+        "62°"
+      ],
+      "optionsHi": [
+        "108°",
+        "82°",
+        "72°",
+        "62°"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum of exterior angles is ALWAYS 360° -> Each exterior angle = 360°/5 = 72°!"
+    },
+    {
+      "id": "q_qga_066",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find each exterior angle of a regular polygon with 6 sides.",
+      "questionHi": "6 भुजाओं वाले समबहुभुज (regular polygon) का प्रत्येक बाह्य कोण ज्ञात करें।",
+      "optionsEn": [
+        "60°",
+        "70°",
+        "120°",
+        "50°"
+      ],
+      "optionsHi": [
+        "60°",
+        "70°",
+        "120°",
+        "50°"
+      ],
+      "correctIndex": 0,
+      "trick": "Sum of exterior angles is ALWAYS 360° -> Each exterior angle = 360°/6 = 60°!"
+    },
+    {
+      "id": "q_qga_067",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find each exterior angle of a regular polygon with 8 sides.",
+      "questionHi": "8 भुजाओं वाले समबहुभुज (regular polygon) का प्रत्येक बाह्य कोण ज्ञात करें।",
+      "optionsEn": [
+        "35°",
+        "135°",
+        "55°",
+        "45°"
+      ],
+      "optionsHi": [
+        "35°",
+        "135°",
+        "55°",
+        "45°"
+      ],
+      "correctIndex": 3,
+      "trick": "Sum of exterior angles is ALWAYS 360° -> Each exterior angle = 360°/8 = 45°!"
+    },
+    {
+      "id": "q_qga_068",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find each exterior angle of a regular polygon with 9 sides.",
+      "questionHi": "9 भुजाओं वाले समबहुभुज (regular polygon) का प्रत्येक बाह्य कोण ज्ञात करें।",
+      "optionsEn": [
+        "140°",
+        "50°",
+        "40°",
+        "30°"
+      ],
+      "optionsHi": [
+        "140°",
+        "50°",
+        "40°",
+        "30°"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum of exterior angles is ALWAYS 360° -> Each exterior angle = 360°/9 = 40°!"
+    },
+    {
+      "id": "q_qga_069",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find each exterior angle of a regular polygon with 10 sides.",
+      "questionHi": "10 भुजाओं वाले समबहुभुज (regular polygon) का प्रत्येक बाह्य कोण ज्ञात करें।",
+      "optionsEn": [
+        "144°",
+        "46°",
+        "36°",
+        "26°"
+      ],
+      "optionsHi": [
+        "144°",
+        "46°",
+        "36°",
+        "26°"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum of exterior angles is ALWAYS 360° -> Each exterior angle = 360°/10 = 36°!"
+    },
+    {
+      "id": "q_qga_070",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "Find each exterior angle of a regular polygon with 12 sides.",
+      "questionHi": "12 भुजाओं वाले समबहुभुज (regular polygon) का प्रत्येक बाह्य कोण ज्ञात करें।",
+      "optionsEn": [
+        "30°",
+        "20°",
+        "40°",
+        "150°"
+      ],
+      "optionsHi": [
+        "30°",
+        "20°",
+        "40°",
+        "150°"
+      ],
+      "correctIndex": 0,
+      "trick": "Sum of exterior angles is ALWAYS 360° -> Each exterior angle = 360°/12 = 30°!"
+    },
+    {
+      "id": "q_qga_071",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "An arc subtends an angle of 40° at a point on the circumference of a circle. What angle does it subtend at the center?",
+      "questionHi": "एक चाप वृत्त की परिधि पर 40° का कोण बनाता है। यह वृत्त के केंद्र पर कितना कोण बनाएगा?",
+      "optionsEn": [
+        "20°",
+        "140°",
+        "40°",
+        "80°"
+      ],
+      "optionsHi": [
+        "20°",
+        "140°",
+        "40°",
+        "80°"
+      ],
+      "correctIndex": 3,
+      "trick": "Circle Theorem: Angle at Center = 2 × Angle at Circumference = 2 × 40° = 80°!"
+    },
+    {
+      "id": "q_qga_072",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "An arc subtends an angle of 50° at a point on the circumference of a circle. What angle does it subtend at the center?",
+      "questionHi": "एक चाप वृत्त की परिधि पर 50° का कोण बनाता है। यह वृत्त के केंद्र पर कितना कोण बनाएगा?",
+      "optionsEn": [
+        "25°",
+        "100°",
+        "130°",
+        "50°"
+      ],
+      "optionsHi": [
+        "25°",
+        "100°",
+        "130°",
+        "50°"
+      ],
+      "correctIndex": 1,
+      "trick": "Circle Theorem: Angle at Center = 2 × Angle at Circumference = 2 × 50° = 100°!"
+    },
+    {
+      "id": "q_qga_073",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "An arc subtends an angle of 60° at a point on the circumference of a circle. What angle does it subtend at the center?",
+      "questionHi": "एक चाप वृत्त की परिधि पर 60° का कोण बनाता है। यह वृत्त के केंद्र पर कितना कोण बनाएगा?",
+      "optionsEn": [
+        "30°",
+        "60°",
+        "120°",
+        "121°"
+      ],
+      "optionsHi": [
+        "30°",
+        "60°",
+        "120°",
+        "121°"
+      ],
+      "correctIndex": 2,
+      "trick": "Circle Theorem: Angle at Center = 2 × Angle at Circumference = 2 × 60° = 120°!"
+    },
+    {
+      "id": "q_qga_074",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "An arc subtends an angle of 70° at a point on the circumference of a circle. What angle does it subtend at the center?",
+      "questionHi": "एक चाप वृत्त की परिधि पर 70° का कोण बनाता है। यह वृत्त के केंद्र पर कितना कोण बनाएगा?",
+      "optionsEn": [
+        "70°",
+        "35°",
+        "140°",
+        "110°"
+      ],
+      "optionsHi": [
+        "70°",
+        "35°",
+        "140°",
+        "110°"
+      ],
+      "correctIndex": 2,
+      "trick": "Circle Theorem: Angle at Center = 2 × Angle at Circumference = 2 × 70° = 140°!"
+    },
+    {
+      "id": "q_qga_075",
+      "ruleId": 0,
+      "topic": "Geometry",
+      "questionEn": "An arc subtends an angle of 80° at a point on the circumference of a circle. What angle does it subtend at the center?",
+      "questionHi": "एक चाप वृत्त की परिधि पर 80° का कोण बनाता है। यह वृत्त के केंद्र पर कितना कोण बनाएगा?",
+      "optionsEn": [
+        "160°",
+        "100°",
+        "80°",
+        "40°"
+      ],
+      "optionsHi": [
+        "160°",
+        "100°",
+        "80°",
+        "40°"
+      ],
+      "correctIndex": 0,
+      "trick": "Circle Theorem: Angle at Center = 2 × Angle at Circumference = 2 × 80° = 160°!"
+    },
+    {
+      "id": "q_qga_076",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin²35° + cos²35°?",
+      "questionHi": "sin²35° + cos²35° का मान क्या है?",
+      "optionsEn": [
+        "1",
+        "1/2",
+        "√3/2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "1/2",
+        "√3/2",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "Fundamental Identity: sin²θ + cos²θ = 1 for ANY angle θ!"
+    },
+    {
+      "id": "q_qga_077",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin30° + cos60°?",
+      "questionHi": "sin30° + cos60° का मान क्या है?",
+      "optionsEn": [
+        "√3",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "optionsHi": [
+        "√3",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "correctIndex": 1,
+      "trick": "sin30° = 1/2, cos60° = 1/2 -> 1/2 + 1/2 = 1!"
+    },
+    {
+      "id": "q_qga_078",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan45° + sec²45°?",
+      "questionHi": "tan45° + sec²45° का मान क्या है?",
+      "optionsEn": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "optionsHi": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "correctIndex": 0,
+      "trick": "tan45° = 1, sec45° = √2 (sec²45° = 2) -> 1 + 2 = 3!"
+    },
+    {
+      "id": "q_qga_079",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sinθ = 3/5 (acute angle), find the value of cosθ.",
+      "questionHi": "यदि sinθ = 3/5 (न्यून कोण), तो cosθ का मान ज्ञात करें।",
+      "optionsEn": [
+        "5/4",
+        "2/5",
+        "3/4",
+        "4/5"
+      ],
+      "optionsHi": [
+        "5/4",
+        "2/5",
+        "3/4",
+        "4/5"
+      ],
+      "correctIndex": 3,
+      "trick": "3-4-5 Triplet: P=3, H=5 -> B=4 -> cosθ = B/H = 4/5!"
+    },
+    {
+      "id": "q_qga_080",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If cosθ = 5/13 (acute angle), find tanθ.",
+      "questionHi": "यदि cosθ = 5/13 (न्यून कोण), तो tanθ का मान ज्ञात करें।",
+      "optionsEn": [
+        "12/13",
+        "5/12",
+        "13/5",
+        "12/5"
+      ],
+      "optionsHi": [
+        "12/13",
+        "5/12",
+        "13/5",
+        "12/5"
+      ],
+      "correctIndex": 3,
+      "trick": "5-12-13 Triplet: B=5, H=13 -> P=12 -> tanθ = P/B = 12/5!"
+    },
+    {
+      "id": "q_qga_081",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If tanθ = 8/15 (acute angle), find sinθ.",
+      "questionHi": "यदि tanθ = 8/15 (न्यून कोण), तो sinθ का मान ज्ञात करें।",
+      "optionsEn": [
+        "8/15",
+        "15/17",
+        "8/17",
+        "17/8"
+      ],
+      "optionsHi": [
+        "8/15",
+        "15/17",
+        "8/17",
+        "17/8"
+      ],
+      "correctIndex": 2,
+      "trick": "8-15-17 Triplet: P=8, B=15 -> H=17 -> sinθ = 8/17!"
+    },
+    {
+      "id": "q_qga_082",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan15° × tan75°?",
+      "questionHi": "tan15° × tan75° का मान क्या है?",
+      "optionsEn": [
+        "1",
+        "√3",
+        "1/2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "√3",
+        "1/2",
+        "0"
+      ],
+      "correctIndex": 0,
+      "trick": "Complementary Rule: If A + B = 90°, then tanA × tanB = 1! (15°+75°=90°)."
+    },
+    {
+      "id": "q_qga_083",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of tan1° × tan2° × tan3° ... × tan89°?",
+      "questionHi": "tan1° × tan2° × tan3° ... × tan89° का मान क्या है?",
+      "optionsEn": [
+        "1",
+        "∞",
+        "0",
+        "45"
+      ],
+      "optionsHi": [
+        "1",
+        "∞",
+        "0",
+        "45"
+      ],
+      "correctIndex": 0,
+      "trick": "SSC Classic: Pairs (tan1°·tan89°)=1 ... and middle tan45°=1 -> Product = 1!"
+    },
+    {
+      "id": "q_qga_084",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin²20° + sin²70°?",
+      "questionHi": "sin²20° + sin²70° का मान क्या है?",
+      "optionsEn": [
+        "1/2",
+        "2",
+        "0",
+        "1"
+      ],
+      "optionsHi": [
+        "1/2",
+        "2",
+        "0",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "If A + B = 90°, sin²A + sin²B = 1! (20°+70°=90°)."
+    },
+    {
+      "id": "q_qga_085",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If secθ + tanθ = 4, find the value of secθ - tanθ.",
+      "questionHi": "यदि secθ + tanθ = 4 हो, तो secθ - tanθ का मान क्या होगा?",
+      "optionsEn": [
+        "1/2",
+        "2",
+        "4",
+        "1/4 (0.25)"
+      ],
+      "optionsHi": [
+        "1/2",
+        "2",
+        "4",
+        "1/4 (0.25)"
+      ],
+      "correctIndex": 3,
+      "trick": "Identity: sec²θ - tan²θ = 1 -> (secθ - tanθ) = 1 / (secθ + tanθ) = 1/4!"
+    },
+    {
+      "id": "q_qga_086",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If cosecθ - cotθ = 1/5, find the value of cosecθ + cotθ.",
+      "questionHi": "यदि cosecθ - cotθ = 1/5 हो, तो cosecθ + cotθ का मान क्या होगा?",
+      "optionsEn": [
+        "1/5",
+        "5",
+        "25",
+        "10"
+      ],
+      "optionsHi": [
+        "1/5",
+        "5",
+        "25",
+        "10"
+      ],
+      "correctIndex": 1,
+      "trick": "Identity: cosec²θ - cot²θ = 1 -> Reciprocal of 1/5 is 5!"
+    },
+    {
+      "id": "q_qga_087",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the maximum value of 3sinθ + 4cosθ?",
+      "questionHi": "3sinθ + 4cosθ का अधिकतम मान क्या है?",
+      "optionsEn": [
+        "4",
+        "1",
+        "5",
+        "7"
+      ],
+      "optionsHi": [
+        "4",
+        "1",
+        "5",
+        "7"
+      ],
+      "correctIndex": 2,
+      "trick": "Max of (a·sinθ + b·cosθ) = √(a² + b²) = √(3² + 4²) = 5!"
+    },
+    {
+      "id": "q_qga_088",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the maximum value of 5sinθ + 12cosθ?",
+      "questionHi": "5sinθ + 12cosθ का अधिकतम मान क्या है?",
+      "optionsEn": [
+        "12",
+        "7",
+        "13",
+        "17"
+      ],
+      "optionsHi": [
+        "12",
+        "7",
+        "13",
+        "17"
+      ],
+      "correctIndex": 2,
+      "trick": "√(5² + 12²) = 13 (5-12-13 Triplet)!"
+    },
+    {
+      "id": "q_qga_089",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the minimum value of 7sinθ + 24cosθ?",
+      "questionHi": "7sinθ + 24cosθ का न्यूनतम मान क्या है?",
+      "optionsEn": [
+        "-31",
+        "0",
+        "-25",
+        "-7"
+      ],
+      "optionsHi": [
+        "-31",
+        "0",
+        "-25",
+        "-7"
+      ],
+      "correctIndex": 2,
+      "trick": "Min of (a·sinθ + b·cosθ) = -√(a² + b²) = -√(7²+24²) = -25!"
+    },
+    {
+      "id": "q_qga_090",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sin60°·cos30° + cos60°·sin30°?",
+      "questionHi": "sin60°·cos30° + cos60°·sin30° का मान क्या है?",
+      "optionsEn": [
+        "1",
+        "√3/2",
+        "0",
+        "1/2"
+      ],
+      "optionsHi": [
+        "1",
+        "√3/2",
+        "0",
+        "1/2"
+      ],
+      "correctIndex": 0,
+      "trick": "Formula: sin(A + B) = sin(60° + 30°) = sin90° = 1!"
+    },
+    {
+      "id": "q_qga_091",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of cos60°·cos30° - sin60°·sin30°?",
+      "questionHi": "cos60°·cos30° - sin60°·sin30° का मान क्या है?",
+      "optionsEn": [
+        "1",
+        "√3/2",
+        "1/2",
+        "0"
+      ],
+      "optionsHi": [
+        "1",
+        "√3/2",
+        "1/2",
+        "0"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula: cos(A + B) = cos(60° + 30°) = cos90° = 0!"
+    },
+    {
+      "id": "q_qga_092",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If tanθ = 1 (acute angle), find the value of sinθ + cosθ.",
+      "questionHi": "यदि tanθ = 1 (न्यून कोण), तो sinθ + cosθ का मान ज्ञात करें।",
+      "optionsEn": [
+        "1",
+        "√2",
+        "1/√2",
+        "2"
+      ],
+      "optionsHi": [
+        "1",
+        "√2",
+        "1/√2",
+        "2"
+      ],
+      "correctIndex": 1,
+      "trick": "θ = 45° -> 1/√2 + 1/√2 = 2/√2 = √2!"
+    },
+    {
+      "id": "q_qga_093",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sin(A) = cos(2A) where A and 2A are acute, find angle A.",
+      "questionHi": "यदि sin(A) = cos(2A) (जहाँ A और 2A न्यून कोण हैं), तो कोण A ज्ञात करें।",
+      "optionsEn": [
+        "15°",
+        "30°",
+        "45°",
+        "60°"
+      ],
+      "optionsHi": [
+        "15°",
+        "30°",
+        "45°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "trick": "sinX = cosY -> X + Y = 90° -> A + 2A = 90° -> 3A = 90° -> A = 30°!"
+    },
+    {
+      "id": "q_qga_094",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If tan(2θ) = cot(θ + 15°), find the acute angle θ.",
+      "questionHi": "यदि tan(2θ) = cot(θ + 15°), तो न्यून कोण θ ज्ञात करें।",
+      "optionsEn": [
+        "30°",
+        "25°",
+        "20°",
+        "15°"
+      ],
+      "optionsHi": [
+        "30°",
+        "25°",
+        "20°",
+        "15°"
+      ],
+      "correctIndex": 1,
+      "trick": "tanX = cotY -> X + Y = 90° -> 2θ + θ + 15° = 90° -> 3θ = 75° -> θ = 25°!"
+    },
+    {
+      "id": "q_qga_095",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "A vertical pole of height 20 m casts a shadow of 20 m. What is the angle of elevation of the Sun?",
+      "questionHi": "20 मीटर ऊंचा एक खंभा 20 मीटर लंबी छाया बनाता है। सूर्य का उन्नयन कोण क्या है?",
+      "optionsEn": [
+        "30°",
+        "60°",
+        "90°",
+        "45°"
+      ],
+      "optionsHi": [
+        "30°",
+        "60°",
+        "90°",
+        "45°"
+      ],
+      "correctIndex": 3,
+      "trick": "tanθ = Height/Shadow = 20/20 = 1 -> θ = 45°!"
+    },
+    {
+      "id": "q_qga_096",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "A tower of height 10√3 m casts a shadow of 10 m. Find the angle of elevation of the Sun.",
+      "questionHi": "10√3 मीटर ऊंचे टावर की छाया 10 मीटर है। सूर्य का उन्नयन कोण ज्ञात करें।",
+      "optionsEn": [
+        "75°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "optionsHi": [
+        "75°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "correctIndex": 2,
+      "trick": "tanθ = (10√3)/10 = √3 -> θ = 60°!"
+    },
+    {
+      "id": "q_qga_097",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "From a point 30 m away from the foot of a tower, the angle of elevation is 45°. Find the height of the tower.",
+      "questionHi": "टावर के पाद से 30 मीटर दूर एक बिंदु से उन्नयन कोण 45° है। टावर की ऊंचाई ज्ञात करें।",
+      "optionsEn": [
+        "30 m",
+        "15 m",
+        "30√3 m",
+        "60 m"
+      ],
+      "optionsHi": [
+        "30 m",
+        "15 m",
+        "30√3 m",
+        "60 m"
+      ],
+      "correctIndex": 0,
+      "trick": "At 45°, Height = Base = 30 m!"
+    },
+    {
+      "id": "q_qga_098",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the value of sec²60° - tan²60°?",
+      "questionHi": "sec²60° - tan²60° का मान क्या है?",
+      "optionsEn": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "optionsHi": [
+        "2",
+        "3",
+        "0",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "Identity: sec²θ - tan²θ = 1 for any angle!"
+    },
+    {
+      "id": "q_qga_099",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "What is the minimum value of 4tan²θ + 9cot²θ?",
+      "questionHi": "4tan²θ + 9cot²θ का न्यूनतम मान क्या है?",
+      "optionsEn": [
+        "36",
+        "12",
+        "6",
+        "13"
+      ],
+      "optionsHi": [
+        "36",
+        "12",
+        "6",
+        "13"
+      ],
+      "correctIndex": 1,
+      "trick": "AM ≥ GM Trick: Min of (a·tan²θ + b·cot²θ) = 2√(ab) = 2√(4×9) = 12!"
+    },
+    {
+      "id": "q_qga_100",
+      "ruleId": 0,
+      "topic": "Trigonometry",
+      "questionEn": "If sinθ + cosecθ = 2, then find sin¹⁰⁰θ + cosec¹⁰⁰θ.",
+      "questionHi": "यदि sinθ + cosecθ = 2 हो, तो sin¹⁰⁰θ + cosec¹⁰⁰θ का मान क्या होगा?",
+      "optionsEn": [
+        "0",
+        "2",
+        "100",
+        "1"
+      ],
+      "optionsHi": [
+        "0",
+        "2",
+        "100",
+        "1"
+      ],
+      "correctIndex": 1,
+      "trick": "x + 1/x = 2 ALWAYS means x = 1! So 1¹⁰⁰ + 1¹⁰⁰ = 2!"
+    }
+  ]
+}

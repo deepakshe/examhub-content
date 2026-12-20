@@ -1,0 +1,2109 @@
+{
+  "id": "reasoning_dice_clock_cal_venn_100",
+  "section": "reasoning",
+  "subject": "Reasoning",
+  "title": "Reasoning Mastery Vol-3: Clock, Calendar, Dice, Cubes, Ranking & Venn (100 PYQs)",
+  "subtitle": "Zero-Error Shortcut Formulas • SSC/RRB/Banking • Bilingual EN + HI",
+  "questions": [
+    {
+      "id": "q_rs3_001",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 3:00?",
+      "questionHi": "3:00 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "120°",
+        "80°",
+        "105°",
+        "90°"
+      ],
+      "optionsHi": [
+        "120°",
+        "80°",
+        "105°",
+        "90°"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×3 - 5.5×0| = 90°!"
+    },
+    {
+      "id": "q_rs3_002",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 4:00?",
+      "questionHi": "4:00 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "120°",
+        "110°",
+        "150°",
+        "135°"
+      ],
+      "optionsHi": [
+        "120°",
+        "110°",
+        "150°",
+        "135°"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×4 - 5.5×0| = 120°!"
+    },
+    {
+      "id": "q_rs3_003",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 5:00?",
+      "questionHi": "5:00 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "140°",
+        "180°",
+        "150°",
+        "165°"
+      ],
+      "optionsHi": [
+        "140°",
+        "180°",
+        "150°",
+        "165°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×5 - 5.5×0| = 150°!"
+    },
+    {
+      "id": "q_rs3_004",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 2:30?",
+      "questionHi": "2:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "105°",
+        "120°",
+        "95°",
+        "135°"
+      ],
+      "optionsHi": [
+        "105°",
+        "120°",
+        "95°",
+        "135°"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×2 - 5.5×30| = 105°!"
+    },
+    {
+      "id": "q_rs3_005",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 3:30?",
+      "questionHi": "3:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "105°",
+        "75°",
+        "90°",
+        "65°"
+      ],
+      "optionsHi": [
+        "105°",
+        "75°",
+        "90°",
+        "65°"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×3 - 5.5×30| = 75°!"
+    },
+    {
+      "id": "q_rs3_006",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 4:20?",
+      "questionHi": "4:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "40°",
+        "5°",
+        "10°",
+        "25°"
+      ],
+      "optionsHi": [
+        "40°",
+        "5°",
+        "10°",
+        "25°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×4 - 5.5×20| = 10°!"
+    },
+    {
+      "id": "q_rs3_007",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 5:10?",
+      "questionHi": "5:10 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "125°",
+        "85°",
+        "110°",
+        "95°"
+      ],
+      "optionsHi": [
+        "125°",
+        "85°",
+        "110°",
+        "95°"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×5 - 5.5×10| = 95°!"
+    },
+    {
+      "id": "q_rs3_008",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 6:30?",
+      "questionHi": "6:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "30°",
+        "5°",
+        "45°",
+        "15°"
+      ],
+      "optionsHi": [
+        "30°",
+        "5°",
+        "45°",
+        "15°"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×6 - 5.5×30| = 15°!"
+    },
+    {
+      "id": "q_rs3_009",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 7:20?",
+      "questionHi": "7:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "90°",
+        "130°",
+        "115°",
+        "100°"
+      ],
+      "optionsHi": [
+        "90°",
+        "130°",
+        "115°",
+        "100°"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×7 - 5.5×20| = 100°!"
+    },
+    {
+      "id": "q_rs3_010",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 8:20?",
+      "questionHi": "8:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "145°",
+        "160°",
+        "130°",
+        "120°"
+      ],
+      "optionsHi": [
+        "145°",
+        "160°",
+        "130°",
+        "120°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×8 - 5.5×20| = 130°!"
+    },
+    {
+      "id": "q_rs3_011",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 9:30?",
+      "questionHi": "9:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "105°",
+        "95°",
+        "120°",
+        "135°"
+      ],
+      "optionsHi": [
+        "105°",
+        "95°",
+        "120°",
+        "135°"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×9 - 5.5×30| = 105°!"
+    },
+    {
+      "id": "q_rs3_012",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 10:10?",
+      "questionHi": "10:10 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "105°",
+        "115°",
+        "145°",
+        "130°"
+      ],
+      "optionsHi": [
+        "105°",
+        "115°",
+        "145°",
+        "130°"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×10 - 5.5×10| = 115°!"
+    },
+    {
+      "id": "q_rs3_013",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 1:30?",
+      "questionHi": "1:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "125°",
+        "165°",
+        "135°",
+        "150°"
+      ],
+      "optionsHi": [
+        "125°",
+        "165°",
+        "135°",
+        "150°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×1 - 5.5×30| = 135°!"
+    },
+    {
+      "id": "q_rs3_014",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 2:20?",
+      "questionHi": "2:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "40°",
+        "65°",
+        "80°",
+        "50°"
+      ],
+      "optionsHi": [
+        "40°",
+        "65°",
+        "80°",
+        "50°"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×2 - 5.5×20| = 50°!"
+    },
+    {
+      "id": "q_rs3_015",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 3:40?",
+      "questionHi": "3:40 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "130°",
+        "120°",
+        "160°",
+        "145°"
+      ],
+      "optionsHi": [
+        "130°",
+        "120°",
+        "160°",
+        "145°"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×3 - 5.5×40| = 130°!"
+    },
+    {
+      "id": "q_rs3_016",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 4:40?",
+      "questionHi": "4:40 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "90°",
+        "130°",
+        "100°",
+        "115°"
+      ],
+      "optionsHi": [
+        "90°",
+        "130°",
+        "100°",
+        "115°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×4 - 5.5×40| = 100°!"
+    },
+    {
+      "id": "q_rs3_017",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 5:40?",
+      "questionHi": "5:40 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "85°",
+        "70°",
+        "100°",
+        "60°"
+      ],
+      "optionsHi": [
+        "85°",
+        "70°",
+        "100°",
+        "60°"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×5 - 5.5×40| = 70°!"
+    },
+    {
+      "id": "q_rs3_018",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 7:30?",
+      "questionHi": "7:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "35°",
+        "60°",
+        "45°",
+        "75°"
+      ],
+      "optionsHi": [
+        "35°",
+        "60°",
+        "45°",
+        "75°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×7 - 5.5×30| = 45°!"
+    },
+    {
+      "id": "q_rs3_019",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 8:30?",
+      "questionHi": "8:30 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "90°",
+        "105°",
+        "65°",
+        "75°"
+      ],
+      "optionsHi": [
+        "90°",
+        "105°",
+        "65°",
+        "75°"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×8 - 5.5×30| = 75°!"
+    },
+    {
+      "id": "q_rs3_020",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 10:20?",
+      "questionHi": "10:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "185°",
+        "160°",
+        "170°",
+        "200°"
+      ],
+      "optionsHi": [
+        "185°",
+        "160°",
+        "170°",
+        "200°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×10 - 5.5×20| = 170°!"
+    },
+    {
+      "id": "q_rs3_021",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 11:10?",
+      "questionHi": "11:10 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "85°",
+        "75°",
+        "115°",
+        "100°"
+      ],
+      "optionsHi": [
+        "85°",
+        "75°",
+        "115°",
+        "100°"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×11 - 5.5×10| = 85°!"
+    },
+    {
+      "id": "q_rs3_022",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 12:20?",
+      "questionHi": "12:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "125°",
+        "140°",
+        "100°",
+        "110°"
+      ],
+      "optionsHi": [
+        "125°",
+        "140°",
+        "100°",
+        "110°"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×12 - 5.5×20| = 110°!"
+    },
+    {
+      "id": "q_rs3_023",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 6:10?",
+      "questionHi": "6:10 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "115°",
+        "140°",
+        "125°",
+        "155°"
+      ],
+      "optionsHi": [
+        "115°",
+        "140°",
+        "125°",
+        "155°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×6 - 5.5×10| = 125°!"
+    },
+    {
+      "id": "q_rs3_024",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 9:20?",
+      "questionHi": "9:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "150°",
+        "190°",
+        "160°",
+        "175°"
+      ],
+      "optionsHi": [
+        "150°",
+        "190°",
+        "160°",
+        "175°"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×9 - 5.5×20| = 160°!"
+    },
+    {
+      "id": "q_rs3_025",
+      "ruleId": 0,
+      "topic": "Clock",
+      "questionEn": "What is the acute/smaller angle between the hour hand and minute hand of a clock at 5:20?",
+      "questionHi": "5:20 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+      "optionsEn": [
+        "55°",
+        "40°",
+        "70°",
+        "30°"
+      ],
+      "optionsHi": [
+        "55°",
+        "40°",
+        "70°",
+        "30°"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Clock Formula: |30H - 5.5M| = |30×5 - 5.5×20| = 40°!"
+    },
+    {
+      "id": "q_rs3_026",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Monday, what day of the week will it be after 15 days?",
+      "questionHi": "यदि आज सोमवार है, तो 15 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "मंगलवार",
+        "बुधवार",
+        "गुरुवार",
+        "शुक्रवार"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd Days = 15 mod 7 = 1 -> Monday + 1 = Tuesday!"
+    },
+    {
+      "id": "q_rs3_027",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Tuesday, what day of the week will it be after 25 days?",
+      "questionHi": "यदि आज मंगलवार है, तो 25 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "मंगलवार",
+        "सोमवार",
+        "शनिवार",
+        "रविवार"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd Days = 25 mod 7 = 4 -> Tuesday + 4 = Saturday!"
+    },
+    {
+      "id": "q_rs3_028",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Wednesday, what day of the week will it be after 30 days?",
+      "questionHi": "यदि आज बुधवार है, तो 30 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Friday",
+        "Monday",
+        "Saturday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "शुक्रवार",
+        "सोमवार",
+        "शनिवार",
+        "रविवार"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd Days = 30 mod 7 = 2 -> Wednesday + 2 = Friday!"
+    },
+    {
+      "id": "q_rs3_029",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Thursday, what day of the week will it be after 45 days?",
+      "questionHi": "यदि आज गुरुवार है, तो 45 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Sunday",
+        "Monday",
+        "Wednesday"
+      ],
+      "optionsHi": [
+        "मंगलवार",
+        "रविवार",
+        "सोमवार",
+        "बुधवार"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd Days = 45 mod 7 = 3 -> Thursday + 3 = Sunday!"
+    },
+    {
+      "id": "q_rs3_030",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Friday, what day of the week will it be after 61 days?",
+      "questionHi": "यदि आज शुक्रवार है, तो 61 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Wednesday",
+        "Saturday",
+        "Thursday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "बुधवार",
+        "शनिवार",
+        "गुरुवार",
+        "शुक्रवार"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd Days = 61 mod 7 = 5 -> Friday + 5 = Wednesday!"
+    },
+    {
+      "id": "q_rs3_031",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Saturday, what day of the week will it be after 72 days?",
+      "questionHi": "यदि आज शनिवार है, तो 72 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Thursday",
+        "Wednesday",
+        "Tuesday",
+        "Monday"
+      ],
+      "optionsHi": [
+        "गुरुवार",
+        "बुधवार",
+        "मंगलवार",
+        "सोमवार"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd Days = 72 mod 7 = 2 -> Saturday + 2 = Monday!"
+    },
+    {
+      "id": "q_rs3_032",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Sunday, what day of the week will it be after 100 days?",
+      "questionHi": "यदि आज रविवार है, तो 100 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Friday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "optionsHi": [
+        "मंगलवार",
+        "शुक्रवार",
+        "बुधवार",
+        "गुरुवार"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd Days = 100 mod 7 = 2 -> Sunday + 2 = Tuesday!"
+    },
+    {
+      "id": "q_rs3_033",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Monday, what day of the week will it be after 50 days?",
+      "questionHi": "यदि आज सोमवार है, तो 50 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Wednesday",
+        "Thursday",
+        "Tuesday",
+        "Friday"
+      ],
+      "optionsHi": [
+        "बुधवार",
+        "गुरुवार",
+        "मंगलवार",
+        "शुक्रवार"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd Days = 50 mod 7 = 1 -> Monday + 1 = Tuesday!"
+    },
+    {
+      "id": "q_rs3_034",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Tuesday, what day of the week will it be after 40 days?",
+      "questionHi": "यदि आज मंगलवार है, तो 40 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Sunday",
+        "Tuesday",
+        "Monday",
+        "Wednesday"
+      ],
+      "optionsHi": [
+        "रविवार",
+        "मंगलवार",
+        "सोमवार",
+        "बुधवार"
+      ],
+      "correctIndex": 0,
+      "trick": "Odd Days = 40 mod 7 = 5 -> Tuesday + 5 = Sunday!"
+    },
+    {
+      "id": "q_rs3_035",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Wednesday, what day of the week will it be after 20 days?",
+      "questionHi": "यदि आज बुधवार है, तो 20 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Friday",
+        "Wednesday",
+        "Thursday",
+        "Tuesday"
+      ],
+      "optionsHi": [
+        "शुक्रवार",
+        "बुधवार",
+        "गुरुवार",
+        "मंगलवार"
+      ],
+      "correctIndex": 3,
+      "trick": "Odd Days = 20 mod 7 = 6 -> Wednesday + 6 = Tuesday!"
+    },
+    {
+      "id": "q_rs3_036",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Thursday, what day of the week will it be after 36 days?",
+      "questionHi": "यदि आज गुरुवार है, तो 36 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Saturday",
+        "Friday",
+        "Monday",
+        "Sunday"
+      ],
+      "optionsHi": [
+        "शनिवार",
+        "शुक्रवार",
+        "सोमवार",
+        "रविवार"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd Days = 36 mod 7 = 1 -> Thursday + 1 = Friday!"
+    },
+    {
+      "id": "q_rs3_037",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Friday, what day of the week will it be after 80 days?",
+      "questionHi": "यदि आज शुक्रवार है, तो 80 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Thursday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "optionsHi": [
+        "गुरुवार",
+        "सोमवार",
+        "मंगलवार",
+        "बुधवार"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd Days = 80 mod 7 = 3 -> Friday + 3 = Monday!"
+    },
+    {
+      "id": "q_rs3_038",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Saturday, what day of the week will it be after 29 days?",
+      "questionHi": "यदि आज शनिवार है, तो 29 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Monday",
+        "Wednesday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "optionsHi": [
+        "सोमवार",
+        "बुधवार",
+        "रविवार",
+        "मंगलवार"
+      ],
+      "correctIndex": 2,
+      "trick": "Odd Days = 29 mod 7 = 1 -> Saturday + 1 = Sunday!"
+    },
+    {
+      "id": "q_rs3_039",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Sunday, what day of the week will it be after 64 days?",
+      "questionHi": "यदि आज रविवार है, तो 64 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Tuesday",
+        "Monday",
+        "Thursday",
+        "Wednesday"
+      ],
+      "optionsHi": [
+        "मंगलवार",
+        "सोमवार",
+        "गुरुवार",
+        "बुधवार"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd Days = 64 mod 7 = 1 -> Sunday + 1 = Monday!"
+    },
+    {
+      "id": "q_rs3_040",
+      "ruleId": 0,
+      "topic": "Calendar",
+      "questionEn": "If today is Monday, what day of the week will it be after 10 days?",
+      "questionHi": "यदि आज सोमवार है, तो 10 दिनों के बाद सप्ताह का कौन सा दिन होगा?",
+      "optionsEn": [
+        "Sunday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "रविवार",
+        "गुरुवार",
+        "शुक्रवार",
+        "शनिवार"
+      ],
+      "correctIndex": 1,
+      "trick": "Odd Days = 10 mod 7 = 3 -> Monday + 3 = Thursday!"
+    },
+    {
+      "id": "q_rs3_041",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "Which of the following century years is a LEAP YEAR?",
+      "questionHi": "निम्नलिखित में से कौन सा शताब्दी वर्ष एक लीप वर्ष (Leap Year) है?",
+      "optionsEn": [
+        "2100",
+        "1800",
+        "2000",
+        "1900"
+      ],
+      "optionsHi": [
+        "2100",
+        "1800",
+        "2000",
+        "1900"
+      ],
+      "correctIndex": 2,
+      "trick": "Century year MUST be divisible by 400 to be a Leap Year! (2000 ÷ 400 = 5)."
+    },
+    {
+      "id": "q_rs3_042",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "How many odd days are there in 100 consecutive years?",
+      "questionHi": "100 वर्षों में कितने विषम दिन (odd days) होते हैं?",
+      "optionsEn": [
+        "5",
+        "3",
+        "0",
+        "1"
+      ],
+      "optionsHi": [
+        "5",
+        "3",
+        "0",
+        "1"
+      ],
+      "correctIndex": 0,
+      "trick": "Memorize Century Odd Days: 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0!"
+    },
+    {
+      "id": "q_rs3_043",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "How many odd days are there in 400 consecutive years?",
+      "questionHi": "400 वर्षों में कितने विषम दिन (odd days) होते हैं?",
+      "optionsEn": [
+        "1",
+        "5",
+        "0",
+        "3"
+      ],
+      "optionsHi": [
+        "1",
+        "5",
+        "0",
+        "3"
+      ],
+      "correctIndex": 2,
+      "trick": "400 years = 0 odd days!"
+    },
+    {
+      "id": "q_rs3_044",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "How many times does the 29th of February occur in 400 consecutive years?",
+      "questionHi": "लगातार 400 वर्षों में 29 फरवरी कितनी बार आती है?",
+      "optionsEn": [
+        "96 times",
+        "97 times",
+        "100 times",
+        "98 times"
+      ],
+      "optionsHi": [
+        "96 times",
+        "97 times",
+        "100 times",
+        "98 times"
+      ],
+      "correctIndex": 1,
+      "trick": "97 leap years in 400 years (100, 200, 300 are NOT leap, 400 IS leap)!"
+    },
+    {
+      "id": "q_rs3_045",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "How many times do the hands of a clock COINCIDE (0°) in a full 24-hour day?",
+      "questionHi": "एक पूरे 24 घंटे के दिन में घड़ी की दोनों सुइयाँ कितनी बार एक-दूसरे से मिलती (0°) हैं?",
+      "optionsEn": [
+        "22 times",
+        "12 times",
+        "24 times",
+        "44 times"
+      ],
+      "optionsHi": [
+        "22 times",
+        "12 times",
+        "24 times",
+        "44 times"
+      ],
+      "correctIndex": 0,
+      "trick": "11 times in 12 hours -> 22 times in 24 hours! (Right angles 90° = 44 times/day)."
+    },
+    {
+      "id": "q_rs3_046",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "How many times are the hands of a clock at RIGHT ANGLES (90°) in 24 hours?",
+      "questionHi": "24 घंटे में घड़ी की सुइयाँ कितनी बार समकोण (90°) बनाती हैं?",
+      "optionsEn": [
+        "44 times",
+        "48 times",
+        "24 times",
+        "22 times"
+      ],
+      "optionsHi": [
+        "44 times",
+        "48 times",
+        "24 times",
+        "22 times"
+      ],
+      "correctIndex": 0,
+      "trick": "22 times in 12 hours -> 44 times in 24 hours!"
+    },
+    {
+      "id": "q_rs3_047",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "If 1st January of a normal (non-leap) year is Monday, what day is 31st December of the same year?",
+      "questionHi": "यदि किसी सामान्य वर्ष का 1 जनवरी सोमवार है, तो उसी वर्ष का 31 दिसंबर कौन सा दिन होगा?",
+      "optionsEn": [
+        "Wednesday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "optionsHi": [
+        "Wednesday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "correctIndex": 2,
+      "trick": "In a NON-leap year, 1st Jan and 31st Dec are ALWAYS the SAME day!"
+    },
+    {
+      "id": "q_rs3_048",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "If 1st January of a LEAP year is Friday, what day is 31st December of that leap year?",
+      "questionHi": "यदि किसी लीप वर्ष का 1 जनवरी शुक्रवार है, तो उस वर्ष का 31 दिसंबर कौन सा दिन होगा?",
+      "optionsEn": [
+        "Friday",
+        "Thursday",
+        "Sunday",
+        "Saturday"
+      ],
+      "optionsHi": [
+        "Friday",
+        "Thursday",
+        "Sunday",
+        "Saturday"
+      ],
+      "correctIndex": 3,
+      "trick": "In a LEAP year, 31st Dec is +1 day ahead of 1st Jan (Friday -> Saturday)!"
+    },
+    {
+      "id": "q_rs3_049",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "What is the mirror image time of 3:20 on an analog clock?",
+      "questionHi": "एनालॉग घड़ी में 3:20 का दर्पण प्रतिबिंब (Mirror Image) समय क्या होगा?",
+      "optionsEn": [
+        "9:40",
+        "8:40",
+        "7:40",
+        "8:20"
+      ],
+      "optionsHi": [
+        "9:40",
+        "8:40",
+        "7:40",
+        "8:20"
+      ],
+      "correctIndex": 1,
+      "trick": "Mirror Time Shortcut: Subtract from 11:60 -> 11:60 - 3:20 = 8:40!"
+    },
+    {
+      "id": "q_rs3_050",
+      "ruleId": 0,
+      "topic": "Calendar & Clock",
+      "questionEn": "What is the mirror image time of 7:45 on an analog clock?",
+      "questionHi": "एनालॉग घड़ी में 7:45 का दर्पण प्रतिबिंब समय क्या होगा?",
+      "optionsEn": [
+        "4:15",
+        "5:15",
+        "4:45",
+        "3:15"
+      ],
+      "optionsHi": [
+        "4:15",
+        "5:15",
+        "4:45",
+        "3:15"
+      ],
+      "correctIndex": 0,
+      "trick": "11:60 - 7:45 = 4:15!"
+    },
+    {
+      "id": "q_rs3_051",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 12th from the left and 18th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 12वें और दाएँ से 18वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "29",
+        "28",
+        "31",
+        "30"
+      ],
+      "optionsHi": [
+        "29",
+        "28",
+        "31",
+        "30"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 12 + 18 - 1 = 29!"
+    },
+    {
+      "id": "q_rs3_052",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 15th from the left and 22th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 15वें और दाएँ से 22वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "36",
+        "37",
+        "38",
+        "35"
+      ],
+      "optionsHi": [
+        "36",
+        "37",
+        "38",
+        "35"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 15 + 22 - 1 = 36!"
+    },
+    {
+      "id": "q_rs3_053",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 7th from the left and 28th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 7वें और दाएँ से 28वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "36",
+        "34",
+        "35",
+        "33"
+      ],
+      "optionsHi": [
+        "36",
+        "34",
+        "35",
+        "33"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 7 + 28 - 1 = 34!"
+    },
+    {
+      "id": "q_rs3_054",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 19th from the left and 14th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 19वें और दाएँ से 14वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "34",
+        "31",
+        "33",
+        "32"
+      ],
+      "optionsHi": [
+        "34",
+        "31",
+        "33",
+        "32"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 19 + 14 - 1 = 32!"
+    },
+    {
+      "id": "q_rs3_055",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 25th from the left and 16th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 25वें और दाएँ से 16वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "40",
+        "42",
+        "39",
+        "41"
+      ],
+      "optionsHi": [
+        "40",
+        "42",
+        "39",
+        "41"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 25 + 16 - 1 = 40!"
+    },
+    {
+      "id": "q_rs3_056",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 11th from the left and 31th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 11वें और दाएँ से 31वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "42",
+        "43",
+        "41",
+        "40"
+      ],
+      "optionsHi": [
+        "42",
+        "43",
+        "41",
+        "40"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 11 + 31 - 1 = 41!"
+    },
+    {
+      "id": "q_rs3_057",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 8th from the left and 17th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 8वें और दाएँ से 17वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "24",
+        "25",
+        "26",
+        "23"
+      ],
+      "optionsHi": [
+        "24",
+        "25",
+        "26",
+        "23"
+      ],
+      "correctIndex": 0,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 8 + 17 - 1 = 24!"
+    },
+    {
+      "id": "q_rs3_058",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 21th from the left and 19th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 21वें और दाएँ से 19वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "40",
+        "38",
+        "41",
+        "39"
+      ],
+      "optionsHi": [
+        "40",
+        "38",
+        "41",
+        "39"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 21 + 19 - 1 = 39!"
+    },
+    {
+      "id": "q_rs3_059",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 14th from the left and 26th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 14वें और दाएँ से 26वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "38",
+        "40",
+        "39",
+        "41"
+      ],
+      "optionsHi": [
+        "38",
+        "40",
+        "39",
+        "41"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 14 + 26 - 1 = 39!"
+    },
+    {
+      "id": "q_rs3_060",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 9th from the left and 23th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 9वें और दाएँ से 23वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "32",
+        "31",
+        "33",
+        "30"
+      ],
+      "optionsHi": [
+        "32",
+        "31",
+        "33",
+        "30"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 9 + 23 - 1 = 31!"
+    },
+    {
+      "id": "q_rs3_061",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 16th from the left and 16th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 16वें और दाएँ से 16वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "30",
+        "33",
+        "32",
+        "31"
+      ],
+      "optionsHi": [
+        "30",
+        "33",
+        "32",
+        "31"
+      ],
+      "correctIndex": 3,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 16 + 16 - 1 = 31!"
+    },
+    {
+      "id": "q_rs3_062",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 20th from the left and 25th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 20वें और दाएँ से 25वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "optionsHi": [
+        "43",
+        "44",
+        "45",
+        "46"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 20 + 25 - 1 = 44!"
+    },
+    {
+      "id": "q_rs3_063",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 13th from the left and 27th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 13वें और दाएँ से 27वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "41",
+        "39",
+        "40",
+        "38"
+      ],
+      "optionsHi": [
+        "41",
+        "39",
+        "40",
+        "38"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 13 + 27 - 1 = 39!"
+    },
+    {
+      "id": "q_rs3_064",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 10th from the left and 35th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 10वें और दाएँ से 35वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "45",
+        "44",
+        "43",
+        "46"
+      ],
+      "optionsHi": [
+        "45",
+        "44",
+        "43",
+        "46"
+      ],
+      "correctIndex": 1,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 10 + 35 - 1 = 44!"
+    },
+    {
+      "id": "q_rs3_065",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a row of students, Rahul is 18th from the left and 22th from the right. How many total students are in the row?",
+      "questionHi": "छात्रों की एक पंक्ति में राहुल बाएँ से 18वें और दाएँ से 22वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+      "optionsEn": [
+        "41",
+        "38",
+        "39",
+        "40"
+      ],
+      "optionsHi": [
+        "41",
+        "38",
+        "39",
+        "40"
+      ],
+      "correctIndex": 2,
+      "trick": "Golden Ranking Formula: Total = Left + Right - 1 = 18 + 22 - 1 = 39!"
+    },
+    {
+      "id": "q_rs3_066",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 40 students, Priya ranks 14th from the top. What is her rank from the bottom?",
+      "questionHi": "40 छात्रों की एक कक्षा में प्रिया ऊपर से 14वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "28th",
+        "25th",
+        "26th",
+        "27th"
+      ],
+      "optionsHi": [
+        "28th",
+        "25th",
+        "26th",
+        "27th"
+      ],
+      "correctIndex": 3,
+      "trick": "Bottom = Total - Top + 1 = 40 - 14 + 1 = 27th!"
+    },
+    {
+      "id": "q_rs3_067",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 50 students, Priya ranks 19th from the top. What is her rank from the bottom?",
+      "questionHi": "50 छात्रों की एक कक्षा में प्रिया ऊपर से 19वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "31th",
+        "32th",
+        "33th",
+        "30th"
+      ],
+      "optionsHi": [
+        "31th",
+        "32th",
+        "33th",
+        "30th"
+      ],
+      "correctIndex": 1,
+      "trick": "Bottom = Total - Top + 1 = 50 - 19 + 1 = 32th!"
+    },
+    {
+      "id": "q_rs3_068",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 35 students, Priya ranks 12th from the top. What is her rank from the bottom?",
+      "questionHi": "35 छात्रों की एक कक्षा में प्रिया ऊपर से 12वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "22th",
+        "25th",
+        "24th",
+        "23th"
+      ],
+      "optionsHi": [
+        "22th",
+        "25th",
+        "24th",
+        "23th"
+      ],
+      "correctIndex": 2,
+      "trick": "Bottom = Total - Top + 1 = 35 - 12 + 1 = 24th!"
+    },
+    {
+      "id": "q_rs3_069",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 45 students, Priya ranks 21th from the top. What is her rank from the bottom?",
+      "questionHi": "45 छात्रों की एक कक्षा में प्रिया ऊपर से 21वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "24th",
+        "26th",
+        "23th",
+        "25th"
+      ],
+      "optionsHi": [
+        "24th",
+        "26th",
+        "23th",
+        "25th"
+      ],
+      "correctIndex": 3,
+      "trick": "Bottom = Total - Top + 1 = 45 - 21 + 1 = 25th!"
+    },
+    {
+      "id": "q_rs3_070",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 60 students, Priya ranks 27th from the top. What is her rank from the bottom?",
+      "questionHi": "60 छात्रों की एक कक्षा में प्रिया ऊपर से 27वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "35th",
+        "32th",
+        "33th",
+        "34th"
+      ],
+      "optionsHi": [
+        "35th",
+        "32th",
+        "33th",
+        "34th"
+      ],
+      "correctIndex": 3,
+      "trick": "Bottom = Total - Top + 1 = 60 - 27 + 1 = 34th!"
+    },
+    {
+      "id": "q_rs3_071",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 30 students, Priya ranks 11th from the top. What is her rank from the bottom?",
+      "questionHi": "30 छात्रों की एक कक्षा में प्रिया ऊपर से 11वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "20th",
+        "19th",
+        "21th",
+        "18th"
+      ],
+      "optionsHi": [
+        "20th",
+        "19th",
+        "21th",
+        "18th"
+      ],
+      "correctIndex": 0,
+      "trick": "Bottom = Total - Top + 1 = 30 - 11 + 1 = 20th!"
+    },
+    {
+      "id": "q_rs3_072",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 55 students, Priya ranks 23th from the top. What is her rank from the bottom?",
+      "questionHi": "55 छात्रों की एक कक्षा में प्रिया ऊपर से 23वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "32th",
+        "33th",
+        "34th",
+        "31th"
+      ],
+      "optionsHi": [
+        "32th",
+        "33th",
+        "34th",
+        "31th"
+      ],
+      "correctIndex": 1,
+      "trick": "Bottom = Total - Top + 1 = 55 - 23 + 1 = 33th!"
+    },
+    {
+      "id": "q_rs3_073",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 42 students, Priya ranks 18th from the top. What is her rank from the bottom?",
+      "questionHi": "42 छात्रों की एक कक्षा में प्रिया ऊपर से 18वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "25th",
+        "24th",
+        "26th",
+        "23th"
+      ],
+      "optionsHi": [
+        "25th",
+        "24th",
+        "26th",
+        "23th"
+      ],
+      "correctIndex": 0,
+      "trick": "Bottom = Total - Top + 1 = 42 - 18 + 1 = 25th!"
+    },
+    {
+      "id": "q_rs3_074",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 38 students, Priya ranks 15th from the top. What is her rank from the bottom?",
+      "questionHi": "38 छात्रों की एक कक्षा में प्रिया ऊपर से 15वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "25th",
+        "23th",
+        "22th",
+        "24th"
+      ],
+      "optionsHi": [
+        "25th",
+        "23th",
+        "22th",
+        "24th"
+      ],
+      "correctIndex": 3,
+      "trick": "Bottom = Total - Top + 1 = 38 - 15 + 1 = 24th!"
+    },
+    {
+      "id": "q_rs3_075",
+      "ruleId": 0,
+      "topic": "Order & Ranking",
+      "questionEn": "In a class of 48 students, Priya ranks 20th from the top. What is her rank from the bottom?",
+      "questionHi": "48 छात्रों की एक कक्षा में प्रिया ऊपर से 20वें स्थान पर है। नीचे से उसका स्थान क्या है?",
+      "optionsEn": [
+        "29th",
+        "28th",
+        "27th",
+        "30th"
+      ],
+      "optionsHi": [
+        "29th",
+        "28th",
+        "27th",
+        "30th"
+      ],
+      "correctIndex": 0,
+      "trick": "Bottom = Total - Top + 1 = 48 - 20 + 1 = 29th!"
+    },
+    {
+      "id": "q_rs3_076",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a STANDARD dice, what number is opposite to 2?",
+      "questionHi": "एक मानक पासे (Standard Dice) में 2 के विपरीत कौन सी संख्या होती है?",
+      "optionsEn": [
+        "4",
+        "1",
+        "6",
+        "5"
+      ],
+      "optionsHi": [
+        "4",
+        "1",
+        "6",
+        "5"
+      ],
+      "correctIndex": 3,
+      "trick": "Standard Dice Rule: Sum of opposite faces is ALWAYS 7! (7 - 2 = 5)."
+    },
+    {
+      "id": "q_rs3_077",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a STANDARD dice, what number is opposite to 1?",
+      "questionHi": "एक मानक पासे में 1 के विपरीत कौन सी संख्या होती है?",
+      "optionsEn": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "correctIndex": 0,
+      "trick": "7 - 1 = 6!"
+    },
+    {
+      "id": "q_rs3_078",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a STANDARD dice, what number is opposite to 3?",
+      "questionHi": "एक मानक पासे में 3 के विपरीत कौन सी संख्या होती है?",
+      "optionsEn": [
+        "6",
+        "5",
+        "2",
+        "4"
+      ],
+      "optionsHi": [
+        "6",
+        "5",
+        "2",
+        "4"
+      ],
+      "correctIndex": 3,
+      "trick": "7 - 3 = 4!"
+    },
+    {
+      "id": "q_rs3_079",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Two positions of a dice show faces (1, 2, 3) and (1, 4, 5). Which number is opposite to 1?",
+      "questionHi": "एक पासे की दो स्थितियों में (1, 2, 3) और (1, 4, 5) दिखते हैं। 1 के विपरीत कौन सी संख्या है?",
+      "optionsEn": [
+        "4",
+        "2",
+        "5",
+        "6"
+      ],
+      "optionsHi": [
+        "4",
+        "2",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "trick": "One-Common-Face Rule: The missing number (6) is opposite to the common face (1)!"
+    },
+    {
+      "id": "q_rs3_080",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Two positions of a dice show (2, 3, 5) and (2, 3, 6). Which number is opposite to 5?",
+      "questionHi": "एक पासे की दो स्थितियों में (2, 3, 5) और (2, 3, 6) दिखते हैं। 5 के विपरीत कौन सी संख्या है?",
+      "optionsEn": [
+        "6",
+        "2",
+        "3",
+        "1"
+      ],
+      "optionsHi": [
+        "6",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctIndex": 0,
+      "trick": "Two-Common-Face Rule: The two uncommon faces (5 and 6) are ALWAYS opposite to each other!"
+    },
+    {
+      "id": "q_rs3_081",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "A large painted cube is cut into 27 smaller identical cubes (3×3×3). How many small cubes have 3 faces painted?",
+      "questionHi": "एक बड़े रंगे हुए घन को 27 छोटे घनों (3×3×3) में काटा गया। कितने छोटे घनों की 3 सतहें रंगी होंगी?",
+      "optionsEn": [
+        "6",
+        "12",
+        "8",
+        "1"
+      ],
+      "optionsHi": [
+        "6",
+        "12",
+        "8",
+        "1"
+      ],
+      "correctIndex": 2,
+      "trick": "Corner cubes ALWAYS have 3 faces painted -> ALWAYS 8 (for any n ≥ 2)!"
+    },
+    {
+      "id": "q_rs3_082",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "A painted 4×4×4 cube (64 small cubes) is cut. How many small cubes have ZERO faces painted (inner core)?",
+      "questionHi": "एक रंगे हुए 4×4×4 घन को काटा गया। कितने छोटे घनों की एक भी सतह रंगी नहीं होगी?",
+      "optionsEn": [
+        "27",
+        "24",
+        "8",
+        "16"
+      ],
+      "optionsHi": [
+        "27",
+        "24",
+        "8",
+        "16"
+      ],
+      "correctIndex": 2,
+      "trick": "0-Face Painted Formula: (n - 2)³ = (4 - 2)³ = 2³ = 8!"
+    },
+    {
+      "id": "q_rs3_083",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a painted 5×5×5 cube (125 small cubes), how many small cubes have ZERO faces painted?",
+      "questionHi": "एक रंगे हुए 5×5×5 घन में कितने छोटे घनों की कोई भी सतह रंगी नहीं होगी?",
+      "optionsEn": [
+        "12",
+        "27",
+        "8",
+        "64"
+      ],
+      "optionsHi": [
+        "12",
+        "27",
+        "8",
+        "64"
+      ],
+      "correctIndex": 1,
+      "trick": "(n - 2)³ = (5 - 2)³ = 3³ = 27!"
+    },
+    {
+      "id": "q_rs3_084",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a painted 4×4×4 cube, how many small cubes have EXACTLY 2 faces painted (edges)?",
+      "questionHi": "एक रंगे हुए 4×4×4 घन में कितने छोटे घनों की ठीक 2 सतहें रंगी होंगी?",
+      "optionsEn": [
+        "8",
+        "12",
+        "36",
+        "24"
+      ],
+      "optionsHi": [
+        "8",
+        "12",
+        "36",
+        "24"
+      ],
+      "correctIndex": 3,
+      "trick": "2-Face Painted Formula: 12(n - 2) = 12 × (4 - 2) = 24!"
+    },
+    {
+      "id": "q_rs3_085",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a painted 5×5×5 cube, how many small cubes have EXACTLY 1 face painted (face centers)?",
+      "questionHi": "एक रंगे हुए 5×5×5 घन में कितने छोटे घनों की ठीक 1 सतह रंगी होगी?",
+      "optionsEn": [
+        "27",
+        "36",
+        "54",
+        "24"
+      ],
+      "optionsHi": [
+        "27",
+        "36",
+        "54",
+        "24"
+      ],
+      "correctIndex": 2,
+      "trick": "1-Face Painted Formula: 6(n - 2)² = 6 × 3² = 54!"
+    },
+    {
+      "id": "q_rs3_086",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "How many minimum cuts are required to divide a cube into 64 identical smaller cubes (4×4×4)?",
+      "questionHi": "एक घन को 64 बराबर छोटे घनों (4×4×4) में काटने के लिए न्यूनतम कितने कट चाहिए?",
+      "optionsEn": [
+        "16 cuts",
+        "9 cuts",
+        "6 cuts",
+        "12 cuts"
+      ],
+      "optionsHi": [
+        "16 cuts",
+        "9 cuts",
+        "6 cuts",
+        "12 cuts"
+      ],
+      "correctIndex": 1,
+      "trick": "Minimum cuts for n×n×n = 3(n - 1) = 3 × (4 - 1) = 9 cuts!"
+    },
+    {
+      "id": "q_rs3_087",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "How many total triangles are there in a square with both its diagonals drawn?",
+      "questionHi": "दोनों विकर्ण खींचे हुए एक वर्ग में कुल कितने त्रिभुज होते हैं?",
+      "optionsEn": [
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      "optionsHi": [
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      "correctIndex": 0,
+      "trick": "Square with 2 diagonals: 4 parts × 2 = 8 triangles!"
+    },
+    {
+      "id": "q_rs3_088",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "How many total squares are there in a 3×3 grid?",
+      "questionHi": "एक 3×3 ग्रिड में कुल कितने वर्ग (squares) होते हैं?",
+      "optionsEn": [
+        "12",
+        "9",
+        "14",
+        "16"
+      ],
+      "optionsHi": [
+        "12",
+        "9",
+        "14",
+        "16"
+      ],
+      "correctIndex": 2,
+      "trick": "Sum of squares: 1² + 2² + 3² = 1 + 4 + 9 = 14!"
+    },
+    {
+      "id": "q_rs3_089",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "How many total squares are there in a 4×4 grid?",
+      "questionHi": "एक 4×4 ग्रिड में कुल कितने वर्ग होते हैं?",
+      "optionsEn": [
+        "25",
+        "30",
+        "20",
+        "16"
+      ],
+      "optionsHi": [
+        "25",
+        "30",
+        "20",
+        "16"
+      ],
+      "correctIndex": 1,
+      "trick": "1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30!"
+    },
+    {
+      "id": "q_rs3_090",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Which Venn Diagram best represents: 'India, Haryana, Asia'?",
+      "questionHi": "कौन सा वेन आरेख 'भारत, हरियाणा, एशिया' को सही दर्शाता है?",
+      "optionsEn": [
+        "2 inside 1",
+        "3 Concentric Circles (Haryana inside India inside Asia)",
+        "3 Separate Circles",
+        "3 Intersecting Circles"
+      ],
+      "optionsHi": [
+        "2 inside 1",
+        "3 Concentric Circles (Haryana inside India inside Asia)",
+        "3 Separate Circles",
+        "3 Intersecting Circles"
+      ],
+      "correctIndex": 1,
+      "trick": "Haryana ⊂ India ⊂ Asia -> 3 Concentric Circles!"
+    },
+    {
+      "id": "q_rs3_091",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Which Venn Diagram best represents: 'Apple, Mango, Fruit'?",
+      "questionHi": "कौन सा वेन आरेख 'सेब, आम, फल' को सही दर्शाता है?",
+      "optionsEn": [
+        "3 separate circles",
+        "3 concentric circles",
+        "2 separate circles inside 1 big circle",
+        "3 overlapping circles"
+      ],
+      "optionsHi": [
+        "3 separate circles",
+        "3 concentric circles",
+        "2 separate circles inside 1 big circle",
+        "3 overlapping circles"
+      ],
+      "correctIndex": 2,
+      "trick": "Apple and Mango are distinct, both completely inside Fruit!"
+    },
+    {
+      "id": "q_rs3_092",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Which Venn Diagram best represents: 'Doctor, Male, Teacher'?",
+      "questionHi": "कौन सा वेन आरेख 'डॉक्टर, पुरुष, शिक्षक' को सही दर्शाता है?",
+      "optionsEn": [
+        "3 concentric circles",
+        "3 separate circles",
+        "2 inside 1",
+        "3 mutually intersecting circles"
+      ],
+      "optionsHi": [
+        "3 concentric circles",
+        "3 separate circles",
+        "2 inside 1",
+        "3 mutually intersecting circles"
+      ],
+      "correctIndex": 3,
+      "trick": "A person can be Male + Doctor + Teacher simultaneously -> 3 intersecting circles!"
+    },
+    {
+      "id": "q_rs3_093",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Which Venn Diagram best represents: 'Dog, Cat, Table'?",
+      "questionHi": "कौन सा वेन आरेख 'कुत्ता, बिल्ली, मेज' को सही दर्शाता है?",
+      "optionsEn": [
+        "3 concentric circles",
+        "2 inside 1",
+        "3 overlapping circles",
+        "3 completely separate circles"
+      ],
+      "optionsHi": [
+        "3 concentric circles",
+        "2 inside 1",
+        "3 overlapping circles",
+        "3 completely separate circles"
+      ],
+      "correctIndex": 3,
+      "trick": "Zero overlap among Dog, Cat, and Table!"
+    },
+    {
+      "id": "q_rs3_094",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a class of 50 students, 30 play Cricket, 25 play Football, and 10 play both. How many play AT LEAST one game?",
+      "questionHi": "50 छात्रों की कक्षा में 30 क्रिकेट, 25 फुटबॉल और 10 दोनों खेलते हैं। कितने छात्र कम से कम एक खेल खेलते हैं?",
+      "optionsEn": [
+        "50",
+        "55",
+        "35",
+        "45"
+      ],
+      "optionsHi": [
+        "50",
+        "55",
+        "35",
+        "45"
+      ],
+      "correctIndex": 3,
+      "trick": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B) = 30 + 25 - 10 = 45!"
+    },
+    {
+      "id": "q_rs3_095",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "In a group of 60 people, 35 drink Tea, 30 drink Coffee, and 15 drink both. How many drink NEITHER?",
+      "questionHi": "60 लोगों के समूह में 35 चाय, 30 कॉफी और 15 दोनों पीते हैं। कितने लोग कुछ भी नहीं पीते?",
+      "optionsEn": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "optionsHi": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "correctIndex": 1,
+      "trick": "Tea or Coffee = 35 + 30 - 15 = 50 -> Neither = 60 - 50 = 10!"
+    },
+    {
+      "id": "q_rs3_096",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "If '+' means '×', '×' means '-', '-' means '÷', and '÷' means '+', find: 16 - 4 + 3 ÷ 2 × 5.",
+      "questionHi": "यदि '+' का अर्थ '×', '×' का अर्थ '-', '-' का अर्थ '÷', और '÷' का अर्थ '+' है, तो 16 - 4 + 3 ÷ 2 × 5 = ?",
+      "optionsEn": [
+        "11",
+        "7",
+        "14",
+        "9"
+      ],
+      "optionsHi": [
+        "11",
+        "7",
+        "14",
+        "9"
+      ],
+      "correctIndex": 3,
+      "trick": "Rewrite: 16 ÷ 4 × 3 + 2 - 5 = 4 × 3 + 2 - 5 = 12 + 2 - 5 = 9!"
+    },
+    {
+      "id": "q_rs3_097",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Find the odd one out: 27, 64, 125, 144.",
+      "questionHi": "विषम चुनें: 27, 64, 125, 144.",
+      "optionsEn": [
+        "64",
+        "125",
+        "27",
+        "144"
+      ],
+      "optionsHi": [
+        "64",
+        "125",
+        "27",
+        "144"
+      ],
+      "correctIndex": 3,
+      "trick": "27(3³), 64(4³), 125(5³) are perfect cubes; 144(12²) is a square!"
+    },
+    {
+      "id": "q_rs3_098",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Find the odd one out: Iron, Copper, Mercury, Aluminium.",
+      "questionHi": "विषम चुनें: लोहा, तांबा, पारा, एल्युमीनियम।",
+      "optionsEn": [
+        "Iron",
+        "Mercury",
+        "Aluminium",
+        "Copper"
+      ],
+      "optionsHi": [
+        "Iron",
+        "Mercury",
+        "Aluminium",
+        "Copper"
+      ],
+      "correctIndex": 1,
+      "trick": "Mercury is the ONLY liquid metal at room temperature!"
+    },
+    {
+      "id": "q_rs3_099",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "Find the odd one out: Triangle, Square, Circle, Cube.",
+      "questionHi": "विषम चुनें: त्रिभुज, वर्ग, वृत्त, घन।",
+      "optionsEn": [
+        "Cube",
+        "Triangle",
+        "Circle",
+        "Square"
+      ],
+      "optionsHi": [
+        "Cube",
+        "Triangle",
+        "Circle",
+        "Square"
+      ],
+      "correctIndex": 0,
+      "trick": "Cube is 3D; all others are 2D shapes!"
+    },
+    {
+      "id": "q_rs3_100",
+      "ruleId": 0,
+      "topic": "Dice, Cubes & Venn",
+      "questionEn": "If 5 cats catch 5 mice in 5 minutes, how many minutes will 100 cats take to catch 100 mice?",
+      "questionHi": "यदि 5 बिल्लियाँ 5 मिनट में 5 चूहे पकड़ती हैं, तो 100 बिल्लियाँ 100 चूहे कितने मिनट में पकड़ेंगी?",
+      "optionsEn": [
+        "20 minutes",
+        "1 minute",
+        "100 minutes",
+        "5 minutes"
+      ],
+      "optionsHi": [
+        "20 minutes",
+        "1 minute",
+        "100 minutes",
+        "5 minutes"
+      ],
+      "correctIndex": 3,
+      "trick": "Classic Brain-Teaser: 1 cat catches 1 mouse in 5 min -> 100 cats work in parallel -> still 5 minutes!"
+    }
+  ]
+}
