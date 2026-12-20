@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -285,6 +285,36 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_mnemonics_pack16.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Most repeated Phobias, Manias, Governments & One-Word Substitutions."
+        },
+        {
+          "id": "vocab_desi_day_1",
+          "packNumber": 17,
+          "title": "Pack 17 (Desi Daily-Life): Abate to Amorphous (10 Tricks)",
+          "durationSec": 98.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_desi_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Real Indian daily-life word-break mnemonics (Orus crisp daytime voice)."
+        },
+        {
+          "id": "vocab_desi_day_2",
+          "packNumber": 18,
+          "title": "Pack 18 (Desi Daily-Life): Nadir to Parsimonious (10 Tricks)",
+          "durationSec": 102.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_desi_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ghar, chai, shaadi & office Desi mnemonics (Orus crisp daytime voice)."
+        },
+        {
+          "id": "vocab_desi_day_3",
+          "packNumber": 19,
+          "title": "Pack 19 (Desi Daily-Life): Pragmatic to Camaraderie (10 Tricks)",
+          "durationSec": 102.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_desi_day_pack3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "High-repeat SSC/IBPS words with unforgettable Desi hooks (Orus daytime voice)."
         }
       ]
     },
@@ -623,6 +653,26 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_pack14.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "High-scoring Phrasal Verbs & Idioms audio drill."
+        },
+        {
+          "id": "idioms_desi_day_1",
+          "packNumber": 15,
+          "title": "Pack 15 (Desi Story): Blue Moon to Arm & Leg (12 Idioms)",
+          "durationSec": 101.1,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_desi_day_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Top 12 SSC Blackbook idioms with real-life Desi stories (Orus daytime voice)."
+        },
+        {
+          "id": "idioms_desi_day_2",
+          "packNumber": 16,
+          "title": "Pack 16 (Desi Story): Skin of Teeth to Cat Out of Bag (12 Idioms)",
+          "durationSec": 87.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_desi_day_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "12 more high-frequency idioms with instant Hindi life hooks (Orus daytime voice)."
         }
       ]
     },
@@ -1079,6 +1129,65 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_reasoning_syllogism_dice_pack5.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Standard dice sum=7, 1-common clockwise rule, Either-Or conditions & n(n+1)/2 triangle counting."
+        }
+      ]
+    },
+    {
+      "id": "series_night_sleep",
+      "title": "Night Sleepy Revision 🌙",
+      "subtitle": "Calm, Slow & Soothing Bedtime Voice (Aoede)",
+      "category": "Sleep Revision",
+      "accentHex": "#4F46E5",
+      "episodes": [
+        {
+          "id": "night_vocab_sleep_1",
+          "packNumber": 1,
+          "title": "Night Pack 1: Desi Vocab Soothing Bedtime Audio (Abate–Capricious)",
+          "durationSec": 123.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_desi_night_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Ultra-calm, slow, soothing bedtime voice (Aoede) — close eyes and revise."
+        },
+        {
+          "id": "night_vocab_sleep_2",
+          "packNumber": 2,
+          "title": "Night Pack 2: Desi Vocab Soothing Bedtime Audio (Nadir–Pristine)",
+          "durationSec": 119.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_vocab_desi_night_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Gentle, unhurried sleep revision with warm pauses (Aoede)."
+        },
+        {
+          "id": "night_idioms_sleep_1",
+          "packNumber": 3,
+          "title": "Night Pack 3: Top Idioms Calm Sleep Audio (Blue Moon–Flying Colours)",
+          "durationSec": 123.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_idioms_desi_night_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Peaceful bedtime idiom stories for stress-free night revision (Aoede)."
+        },
+        {
+          "id": "night_polity_sleep_1",
+          "packNumber": 4,
+          "title": "Night Pack 4: Polity Golden Articles Soothing Bedtime Audio",
+          "durationSec": 99.1,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_polity_night_sleep_pack1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Art 14, 17, 21, 21A, 32, 40, 44, 50, 51A, 110, 280 & 324 in calm sleep voice."
+        },
+        {
+          "id": "night_static_sleep_2",
+          "packNumber": 5,
+          "title": "Night Pack 5: World Superlatives Calm Bedtime Audio",
+          "durationSec": 95.2,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_static_night_sleep_pack2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Nile, Amazon, Baikal, Superior, Angel Falls, Everest & Mariana Trench (Aoede)."
         }
       ]
     }

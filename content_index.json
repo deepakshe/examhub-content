@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -296,7 +296,7 @@
     {
       "id": "english",
       "title": "English Mastery",
-      "subtitle": "1,000 Bilingual PYQs: Vocab, Idioms Vol 1-2, OWS Vol 1-2, Grammar Rules & Error Spotting",
+      "subtitle": "2,500 Bilingual PYQs: Full 1,000 Desi Vocab + 500 Desi Idioms + OWS + Grammar Rules + Error Spotting",
       "chapters": [
         {
           "id": "eng_rule_group_sva",
@@ -421,6 +421,141 @@
           "questionCount": 50,
           "assetPath": "chapters/eng_error_spotting_mega_50.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_error_spotting_mega_50.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch01_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 1: Abase to Beckon (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch01_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch01_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch02_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 2: Bedlam to Contiguous (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch02_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch02_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch03_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 3: Contrite to Egregious (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch03_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch03_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch04_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 4: Egress to Glut (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch04_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch04_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch05_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 5: Grandiose to Mollify (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch05_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch05_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch06_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 6: Nadir to Pertinacious (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch06_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch06_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch07_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 7: Pervasive to Refute (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch07_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch07_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch08_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 8: Regale to Succinct (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch08_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch08_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch09_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 9: Succor to Virtuoso (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch09_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch09_100.json"
+        },
+        {
+          "id": "eng_vocab_desi_ch10_100",
+          "subject": "English (Vocab 1000)",
+          "title": "Desi Vocab 1000 — Set 10: Virulent to Rejuvenate (100 PYQs)",
+          "subtitle": "Daily-Life Word-Break Desi Hinglish Mnemonics + Syn/Ant • Bilingual EN + HI",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_vocab_desi_ch10_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_vocab_desi_ch10_100.json"
+        },
+        {
+          "id": "eng_idioms_desi_ch01_100",
+          "subject": "English (Idioms 500)",
+          "title": "Desi Idioms 500 — Set 1 (1–100 PYQs)",
+          "subtitle": "Daily-Life Story Hooks • SSC CGL/CHSL/CPO & Banking Mains • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_idioms_desi_ch01_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_idioms_desi_ch01_100.json"
+        },
+        {
+          "id": "eng_idioms_desi_ch02_100",
+          "subject": "English (Idioms 500)",
+          "title": "Desi Idioms 500 — Set 2 (101–200 PYQs)",
+          "subtitle": "Daily-Life Story Hooks • SSC CGL/CHSL/CPO & Banking Mains • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_idioms_desi_ch02_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_idioms_desi_ch02_100.json"
+        },
+        {
+          "id": "eng_idioms_desi_ch03_100",
+          "subject": "English (Idioms 500)",
+          "title": "Desi Idioms 500 — Set 3 (201–300 PYQs)",
+          "subtitle": "Daily-Life Story Hooks • SSC CGL/CHSL/CPO & Banking Mains • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_idioms_desi_ch03_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_idioms_desi_ch03_100.json"
+        },
+        {
+          "id": "eng_idioms_desi_ch04_100",
+          "subject": "English (Idioms 500)",
+          "title": "Desi Idioms 500 — Set 4 (301–400 PYQs)",
+          "subtitle": "Daily-Life Story Hooks • SSC CGL/CHSL/CPO & Banking Mains • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_idioms_desi_ch04_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_idioms_desi_ch04_100.json"
+        },
+        {
+          "id": "eng_idioms_desi_ch05_100",
+          "subject": "English (Idioms 500)",
+          "title": "Desi Idioms 500 — Set 5 (401–500 PYQs)",
+          "subtitle": "Daily-Life Story Hooks • SSC CGL/CHSL/CPO & Banking Mains • Bilingual",
+          "questionCount": 100,
+          "assetPath": "chapters/eng_idioms_desi_ch05_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/eng_idioms_desi_ch05_100.json"
         }
       ]
     },
