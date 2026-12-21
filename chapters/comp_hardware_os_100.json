@@ -1,0 +1,2592 @@
+{
+  "id": "comp_hardware_os_100",
+  "section": "computer",
+  "subject": "Computer Awareness",
+  "title": "Hardware, CPU, Memory & Operating Systems (100 Qs)",
+  "subtitle": "Registers, Cache/RAM/ROM, I/O, Generations & OS",
+  "tier": "mains",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "comp_hardware_os_100_q001",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which component of the CPU is responsible for executing arithmetic and logical operations?",
+      "questionHi": "CPU का कौन सा घटक अंकगणितीय और तार्किक संक्रियाओं को निष्पादित करने के लिए जिम्मेदार है?",
+      "optionsEn": [
+        "FPU (Floating Point Unit)",
+        "MU (Memory Unit)",
+        "CU (Control Unit)",
+        "ALU (Arithmetic Logic Unit)"
+      ],
+      "optionsHi": [
+        "FPU (Floating Point Unit)",
+        "MU (Memory Unit)",
+        "CU (Control Unit)",
+        "ALU (Arithmetic Logic Unit)"
+      ],
+      "correctIndex": 3,
+      "trick": "ALU matlab Aajao Calculation & Logic Unlock karein",
+      "solutionSteps": [
+        "ALU performs math like +, - and logic like AND, OR, >",
+        "CU only directs and coordinates operations"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q002",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which register holds the memory address of the next instruction to be fetched from main memory?",
+      "questionHi": "कौन सा रजिस्टर मुख्य मेमोरी से लाए जाने वाले अगले निर्देश का मेमोरी पता रखता है?",
+      "optionsEn": [
+        "Memory Data Register (MDR)",
+        "Instruction Register (IR)",
+        "Program Counter (PC)",
+        "Accumulator (AC)"
+      ],
+      "optionsHi": [
+        "Memory Data Register (MDR)",
+        "Instruction Register (IR)",
+        "Program Counter (PC)",
+        "Accumulator (AC)"
+      ],
+      "correctIndex": 2,
+      "trick": "PC matlab agla Page Count (next instruction ka address)",
+      "solutionSteps": [
+        "PC tracks the address of the upcoming instruction",
+        "After fetch, PC increments to the next instruction address"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q003",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which CPU register temporarily stores the actual instruction currently being executed?",
+      "questionHi": "कौन सा CPU रजिस्टर वर्तमान में निष्पादित हो रहे वास्तविक निर्देश को अस्थायी रूप से संग्रहीत करता है?",
+      "optionsEn": [
+        "Base Register (BR)",
+        "Stack Pointer (SP)",
+        "Instruction Register (IR)",
+        "Program Counter (PC)"
+      ],
+      "optionsHi": [
+        "Base Register (BR)",
+        "Stack Pointer (SP)",
+        "Instruction Register (IR)",
+        "Program Counter (PC)"
+      ],
+      "correctIndex": 2,
+      "trick": "IR matlab abhi running Instruction ka Room",
+      "solutionSteps": [
+        "Control Unit decodes the instruction stored inside IR",
+        "It holds the opcode and operands of the active instruction"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q004",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which register acts as the primary working register to store intermediate arithmetic and logic results?",
+      "questionHi": "मध्यवर्ती अंकगणितीय और तार्किक परिणामों को संग्रहीत करने के लिए कौन सा रजिस्टर प्राथमिक कार्य रजिस्टर के रूप में काम करता है?",
+      "optionsEn": [
+        "Index Register (IX)",
+        "Memory Address Register (MAR)",
+        "Accumulator (AC)",
+        "Program Counter (PC)"
+      ],
+      "optionsHi": [
+        "Index Register (IX)",
+        "Memory Address Register (MAR)",
+        "Accumulator (AC)",
+        "Program Counter (PC)"
+      ],
+      "correctIndex": 2,
+      "trick": "Accumulator matlab calculation ka temporary adda",
+      "solutionSteps": [
+        "ALU takes one operand from AC and puts result back in AC",
+        "It speeds up repeated math operations without RAM access"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q005",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which register holds the address of the memory location that the CPU wants to read from or write to?",
+      "questionHi": "कौन सा रजिस्टर उस मेमोरी स्थान का पता रखता है जिसे CPU पढ़ना या लिखना चाहता है?",
+      "optionsEn": [
+        "Accumulator (AC)",
+        "Memory Address Register (MAR)",
+        "Memory Buffer Register (MBR)",
+        "Instruction Register (IR)"
+      ],
+      "optionsHi": [
+        "Accumulator (AC)",
+        "Memory Address Register (MAR)",
+        "Memory Buffer Register (MBR)",
+        "Instruction Register (IR)"
+      ],
+      "correctIndex": 1,
+      "trick": "MAR matlab Memory ka Address Register",
+      "solutionSteps": [
+        "MAR sends the target location address on the address bus",
+        "MBR/MDR holds the actual data transferred"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q006",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which register holds the data value that is being transferred to or from main memory?",
+      "questionHi": "कौन सा रजिस्टर उस डेटा मान को रखता है जो मुख्य मेमोरी में भेजा जा रहा है या वहां से लाया जा रहा है?",
+      "optionsEn": [
+        "Flag Register",
+        "Memory Data Register (MDR / MBR)",
+        "Program Counter (PC)",
+        "Memory Address Register (MAR)"
+      ],
+      "optionsHi": [
+        "Flag Register",
+        "Memory Data Register (MDR / MBR)",
+        "Program Counter (PC)",
+        "Memory Address Register (MAR)"
+      ],
+      "correctIndex": 1,
+      "trick": "MDR matlab Memory ka Data/Buffer rakhne wala",
+      "solutionSteps": [
+        "MDR temporarily buffers data traveling on the data bus",
+        "MAR stores where that data lives"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q007",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does the Status/Flag Register in a CPU indicate?",
+      "questionHi": "CPU में स्टेटस/फ्लैग रजिस्टर क्या दर्शाता है?",
+      "optionsEn": [
+        "Speed of the CPU cooling fan",
+        "Condition of the last ALU result (Carry, Zero, Sign, Overflow)",
+        "Total size of installed RAM",
+        "IP address of the active network card"
+      ],
+      "optionsHi": [
+        "Speed of the CPU cooling fan",
+        "Condition of the last ALU result (Carry, Zero, Sign, Overflow)",
+        "Total size of installed RAM",
+        "IP address of the active network card"
+      ],
+      "correctIndex": 1,
+      "trick": "Flag register matlab cricket umpire ke signals jaise Zero, Carry",
+      "solutionSteps": [
+        "ALU sets bits like Zero (Z) or Carry (C) after an operation",
+        "Conditional jump instructions check these flags"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q008",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the standard instruction cycle sequence in a Von Neumann CPU?",
+      "questionHi": "वॉन न्यूमैन CPU में मानक निर्देश चक्र का क्रम क्या है?",
+      "optionsEn": [
+        "Execute -> Fetch -> Decode -> Store",
+        "Fetch -> Decode -> Execute -> Store",
+        "Fetch -> Execute -> Decode -> Store",
+        "Decode -> Fetch -> Store -> Execute"
+      ],
+      "optionsHi": [
+        "Execute -> Fetch -> Decode -> Store",
+        "Fetch -> Decode -> Execute -> Store",
+        "Fetch -> Execute -> Decode -> Store",
+        "Decode -> Fetch -> Store -> Execute"
+      ],
+      "correctIndex": 1,
+      "trick": "FD-ES yaad rakho: Pehle Fetch, phir Decode, phir Execute, phir Store",
+      "solutionSteps": [
+        "CPU fetches instruction from memory using PC and decodes it in CU",
+        "ALU executes it and result is stored back"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q009",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which system bus is strictly unidirectional (flows only from CPU to memory/I/O)?",
+      "questionHi": "कौन सी सिस्टम बस पूरी तरह से एकदिशीय होती है (केवल CPU से मेमोरी/I/O की ओर बहती है)?",
+      "optionsEn": [
+        "Control Bus",
+        "Address Bus",
+        "USB Bus",
+        "Data Bus"
+      ],
+      "optionsHi": [
+        "Control Bus",
+        "Address Bus",
+        "USB Bus",
+        "Data Bus"
+      ],
+      "correctIndex": 1,
+      "trick": "CPU Address sirf batata hai, poochta nahi (unidirectional)",
+      "solutionSteps": [
+        "Address bus carries memory locations from CPU to RAM or I/O",
+        "Data bus is bidirectional for reading and writing"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q010",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the unit commonly used to measure CPU clock speed in modern processors?",
+      "questionHi": "आधुनिक प्रोसेसर में CPU क्लॉक स्पीड मापने के लिए सामान्यतः किस इकाई का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Megabits per second (Mbps)",
+        "Dots Per Inch (DPI)",
+        "Gigahertz (GHz)",
+        "Gigabytes (GB)"
+      ],
+      "optionsHi": [
+        "Megabits per second (Mbps)",
+        "Dots Per Inch (DPI)",
+        "Gigahertz (GHz)",
+        "Gigabytes (GB)"
+      ],
+      "correctIndex": 2,
+      "trick": "GHz matlab dil ki dhadkan (billions of cycles per second)",
+      "solutionSteps": [
+        "1 GHz equals 1 billion clock cycles per second",
+        "Higher clock speed means more cycles processed per second"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q011",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which architecture allows separate memory and buses for instructions and data simultaneously?",
+      "questionHi": "कौन सा आर्किटेक्चर निर्देशों और डेटा के लिए एक साथ अलग-अलग मेमोरी और बसों की अनुमति देता है?",
+      "optionsEn": [
+        "Von Neumann Architecture",
+        "CISC Architecture",
+        "Harvard Architecture",
+        "Ring Architecture"
+      ],
+      "optionsHi": [
+        "Von Neumann Architecture",
+        "CISC Architecture",
+        "Harvard Architecture",
+        "Ring Architecture"
+      ],
+      "correctIndex": 2,
+      "trick": "Harvard ne padhai (instructions) aur kaam (data) ko alag room diya",
+      "solutionSteps": [
+        "Separate instruction and data buses avoid fetch/data bottlenecks",
+        "Von Neumann shares a single bus for both"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q012",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does the term 'pipelining' in CPU design refer to?",
+      "questionHi": "CPU डिज़ाइन में 'पाइपलाइनिंग' शब्द का क्या अर्थ है?",
+      "optionsEn": [
+        "Adding extra cooling pipes to the motherboard",
+        "Connecting two monitors to one GPU",
+        "Compressing files on a hard drive",
+        "Overlapping execution of multiple instructions in stages"
+      ],
+      "optionsHi": [
+        "Adding extra cooling pipes to the motherboard",
+        "Connecting two monitors to one GPU",
+        "Compressing files on a hard drive",
+        "Overlapping execution of multiple instructions in stages"
+      ],
+      "correctIndex": 3,
+      "trick": "Assembly line factory jaise ek car paint ho rahi, dusri assemble",
+      "solutionSteps": [
+        "Instruction stages (Fetch, Decode, Execute) run in parallel for different instructions",
+        "It increases overall instruction throughput"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q013",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which component synchronizes all internal operations of the CPU with timing pulses?",
+      "questionHi": "कौन सा घटक टाइमिंग पल्स के साथ CPU के सभी आंतरिक कार्यों को सिंक्रनाइज़ करता है?",
+      "optionsEn": [
+        "SMPS",
+        "CMOS Battery",
+        "System Clock (Quartz Oscillator)",
+        "Heat Sink"
+      ],
+      "optionsHi": [
+        "SMPS",
+        "CMOS Battery",
+        "System Clock (Quartz Oscillator)",
+        "Heat Sink"
+      ],
+      "correctIndex": 2,
+      "trick": "Clock matlab PT teacher ka whistle (1-2-3 sab saath chalein)",
+      "solutionSteps": [
+        "Quartz clock generates regular electrical pulses",
+        "Each pulse triggers the next micro-operation step"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q014",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the role of the CMOS battery on a motherboard?",
+      "questionHi": "मदरबोर्ड पर CMOS बैटरी की क्या भूमिका है?",
+      "optionsEn": [
+        "Powers CMOS RAM to retain BIOS settings and system date/time",
+        "Boosts CPU gaming performance",
+        "Runs the entire PC during power cuts",
+        "Charges the laptop main battery"
+      ],
+      "optionsHi": [
+        "Powers CMOS RAM to retain BIOS settings and system date/time",
+        "Boosts CPU gaming performance",
+        "Runs the entire PC during power cuts",
+        "Charges the laptop main battery"
+      ],
+      "correctIndex": 0,
+      "trick": "CMOS battery chhota button cell jo computer ki ghadi zinda rakhta hai",
+      "solutionSteps": [
+        "It keeps BIOS configuration and RTC alive when power is off",
+        "Dead CMOS causes date/time reset on every boot"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q015",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does MIPS stand for in measuring processor performance?",
+      "questionHi": "प्रोसेसर प्रदर्शन मापने में MIPS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Multiple Input Processing Stream",
+        "Mega Integrated Processing System",
+        "Memory Index Per Sector",
+        "Million Instructions Per Second"
+      ],
+      "optionsHi": [
+        "Multiple Input Processing Stream",
+        "Mega Integrated Processing System",
+        "Memory Index Per Sector",
+        "Million Instructions Per Second"
+      ],
+      "correctIndex": 3,
+      "trick": "MIPS matlab ek second mein lakhon instructions",
+      "solutionSteps": [
+        "MIPS counts how many million instructions a CPU completes per second",
+        "It is an older benchmark metric for speed"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q016",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which of the following is the FASTEST memory type in the standard memory hierarchy?",
+      "questionHi": "मानक मेमोरी पदानुक्रम में निम्नलिखित में से कौन सा सबसे तेज़ मेमोरी प्रकार है?",
+      "optionsEn": [
+        "RAM (DRAM)",
+        "CPU Registers",
+        "SSD (NVMe)",
+        "L1 Cache"
+      ],
+      "optionsHi": [
+        "RAM (DRAM)",
+        "CPU Registers",
+        "SSD (NVMe)",
+        "L1 Cache"
+      ],
+      "correctIndex": 1,
+      "trick": "Speed order: Register > Cache > RAM > SSD > HDD",
+      "solutionSteps": [
+        "Registers sit directly inside the CPU core with zero bus delay",
+        "Cache and RAM sit progressively farther from the ALU"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q017",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which type of memory bridges the speed gap between the fast CPU and slower main memory (RAM)?",
+      "questionHi": "कौन सी मेमोरी तेज़ CPU और धीमी मुख्य मेमोरी (RAM) के बीच गति के अंतर को पाटती है?",
+      "optionsEn": [
+        "ROM",
+        "Cache Memory",
+        "Virtual Memory",
+        "Hard Disk Drive"
+      ],
+      "optionsHi": [
+        "ROM",
+        "Cache Memory",
+        "Virtual Memory",
+        "Hard Disk Drive"
+      ],
+      "correctIndex": 1,
+      "trick": "Cache matlab kitchen counter jo fridge (RAM) se pehle rakha hai",
+      "solutionSteps": [
+        "Frequently used data/instructions are cached in fast SRAM",
+        "It reduces CPU idle wait cycles during execution"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q018",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What type of semiconductor memory is typically used to build CPU Cache memory?",
+      "questionHi": "CPU कैश मेमोरी बनाने के लिए सामान्यतः किस प्रकार की सेमीकंडक्टर मेमोरी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Flash NAND",
+        "EEPROM",
+        "DRAM (Dynamic RAM)",
+        "SRAM (Static RAM)"
+      ],
+      "optionsHi": [
+        "Flash NAND",
+        "EEPROM",
+        "DRAM (Dynamic RAM)",
+        "SRAM (Static RAM)"
+      ],
+      "correctIndex": 3,
+      "trick": "SRAM = Static/Speedy (Cache), DRAM = Dynamic/Refresh (Main RAM)",
+      "solutionSteps": [
+        "SRAM uses flip-flops and needs no periodic refreshing",
+        "DRAM uses capacitors that must be refreshed continuously"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q019",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Why does DRAM need to be refreshed thousands of times per second?",
+      "questionHi": "DRAM को प्रति सेकंड हजारों बार रिफ्रेश करने की आवश्यकता क्यों होती है?",
+      "optionsEn": [
+        "It connects directly to the hard drive",
+        "It stores permanent OS files",
+        "Its transistors overheat without refreshing",
+        "Its tiny capacitors gradually leak electrical charge"
+      ],
+      "optionsHi": [
+        "It connects directly to the hard drive",
+        "It stores permanent OS files",
+        "Its transistors overheat without refreshing",
+        "Its tiny capacitors gradually leak electrical charge"
+      ],
+      "correctIndex": 3,
+      "trick": "DRAM ka charge balti ke chhed jaisa leak hota hai, baar-baar bharna padta hai",
+      "solutionSteps": [
+        "DRAM stores each bit as a charge in a capacitor",
+        "Refresh cycles restore charge before data is lost"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q020",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which level of cache memory is the smallest, fastest, and located directly inside each CPU core?",
+      "questionHi": "कौन से स्तर की कैश मेमोरी सबसे छोटी, सबसे तेज़ और सीधे प्रत्येक CPU कोर के अंदर स्थित होती है?",
+      "optionsEn": [
+        "L1 Cache",
+        "L3 Cache",
+        "L2 Cache",
+        "RAM Cache"
+      ],
+      "optionsHi": [
+        "L1 Cache",
+        "L3 Cache",
+        "L2 Cache",
+        "RAM Cache"
+      ],
+      "correctIndex": 0,
+      "trick": "L1 = Level 1 First class inside core, L3 = Shared lobby",
+      "solutionSteps": [
+        "L1 is split into L1i (instructions) and L1d (data) inside the core",
+        "L2 and L3 are larger, slower, and often shared"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q021",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which of the following memory types is volatile (loses contents when power is turned off)?",
+      "questionHi": "निम्नलिखित में से कौन सी मेमोरी वोलाटाइल है (बिजली बंद होने पर डेटा खो देती है)?",
+      "optionsEn": [
+        "RAM",
+        "Hard Disk Drive",
+        "ROM",
+        "SSD"
+      ],
+      "optionsHi": [
+        "RAM",
+        "Hard Disk Drive",
+        "ROM",
+        "SSD"
+      ],
+      "correctIndex": 0,
+      "trick": "RAM = Raat gayi baat gayi (bijli gayi data gaya)",
+      "solutionSteps": [
+        "RAM requires continuous power to retain stored bits",
+        "Non-volatile storage keeps data even without power"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q022",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which type of ROM can be erased by exposing it to ultraviolet (UV) light?",
+      "questionHi": "किस प्रकार की ROM को पराबैंगनी (UV) प्रकाश के संपर्क में लाकर मिटाया जा सकता है?",
+      "optionsEn": [
+        "EEPROM",
+        "Mask ROM",
+        "EPROM",
+        "PROM"
+      ],
+      "optionsHi": [
+        "EEPROM",
+        "Mask ROM",
+        "EPROM",
+        "PROM"
+      ],
+      "correctIndex": 2,
+      "trick": "EPROM matlab E-rase karne ke liye P-arabangni (UV) light",
+      "solutionSteps": [
+        "EPROM chips have a quartz window to accept UV light for erasing",
+        "EEPROM is erased electrically instead"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q023",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which type of ROM can be erased and reprogrammed electrically byte-by-byte without removing it from the board?",
+      "questionHi": "किस प्रकार की ROM को बोर्ड से हटाए बिना विद्युत रूप से बाइट-दर-बाइट मिटाया और पुनः प्रोग्राम किया जा सकता है?",
+      "optionsEn": [
+        "CD-ROM",
+        "EPROM",
+        "PROM",
+        "EEPROM"
+      ],
+      "optionsHi": [
+        "CD-ROM",
+        "EPROM",
+        "PROM",
+        "EEPROM"
+      ],
+      "correctIndex": 3,
+      "trick": "EEPROM = E for Electrical, easy update jaise BIOS flash",
+      "solutionSteps": [
+        "Electrical signals erase and rewrite specific bytes in place",
+        "Modern motherboards use Flash memory, a type of EEPROM"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q024",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the key difference between RAM and Virtual Memory?",
+      "questionHi": "RAM और वर्चुअल मेमोरी के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Virtual memory is stored inside CPU registers",
+        "RAM is slower than Virtual memory",
+        "Virtual memory uses a portion of secondary storage (HDD/SSD) as an extension of RAM",
+        "Virtual memory is faster than L1 Cache"
+      ],
+      "optionsHi": [
+        "Virtual memory is stored inside CPU registers",
+        "RAM is slower than Virtual memory",
+        "Virtual memory uses a portion of secondary storage (HDD/SSD) as an extension of RAM",
+        "Virtual memory is faster than L1 Cache"
+      ],
+      "correctIndex": 2,
+      "trick": "Virtual memory matlab udhaar ka room jab RAM full ho jaye",
+      "solutionSteps": [
+        "OS swaps inactive memory pages to a page file on disk",
+        "Frequent swapping causes slow performance called thrashing"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q025",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is 'Thrashing' in an Operating System?",
+      "questionHi": "ऑपरेटिंग सिस्टम में 'थ्रैशिंग' क्या है?",
+      "optionsEn": [
+        "Physical damage to a hard disk platter",
+        "Running an antivirus scan at boot",
+        "Excessive swapping/paging between RAM and disk that severely degrades performance",
+        "Deleting temporary internet files"
+      ],
+      "optionsHi": [
+        "Physical damage to a hard disk platter",
+        "Running an antivirus scan at boot",
+        "Excessive swapping/paging between RAM and disk that severely degrades performance",
+        "Deleting temporary internet files"
+      ],
+      "correctIndex": 2,
+      "trick": "Thrashing matlab kaam kam aur RAM-disk ke beech bhag-daud zyada",
+      "solutionSteps": [
+        "When RAM is overcommitted, CPU spends more time paging than executing",
+        "Increasing RAM or closing apps fixes thrashing"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q026",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does the principle of 'Locality of Reference' explain in cache memory?",
+      "questionHi": "कैश मेमोरी में 'लोकैलिटी ऑफ रेफरेंस' का सिद्धांत क्या समझाता है?",
+      "optionsEn": [
+        "Programs repeatedly access the same or nearby memory addresses",
+        "Memory addresses are always stored alphabetically",
+        "CPU fetches data only from the internet",
+        "Programs access random disk sectors equally"
+      ],
+      "optionsHi": [
+        "Programs repeatedly access the same or nearby memory addresses",
+        "Memory addresses are always stored alphabetically",
+        "CPU fetches data only from the internet",
+        "Programs access random disk sectors equally"
+      ],
+      "correctIndex": 0,
+      "trick": "Chai peete waqt cup aur biscuit paas hi rakhte hain (nearby & repeated)",
+      "solutionSteps": [
+        "Temporal locality means recently used data is reused soon",
+        "Spatial locality means adjacent memory locations are accessed next"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q027",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which memory unit equals 4 bits (half a byte)?",
+      "questionHi": "कौन सी मेमोरी इकाई 4 बिट्स (आधे बाइट) के बराबर होती है?",
+      "optionsEn": [
+        "Byte",
+        "Word",
+        "Kilobit",
+        "Nibble"
+      ],
+      "optionsHi": [
+        "Byte",
+        "Word",
+        "Kilobit",
+        "Nibble"
+      ],
+      "correctIndex": 3,
+      "trick": "Nibble matlab chhota bite (half byte = 4 bits)",
+      "solutionSteps": [
+        "1 Byte = 8 bits, so half a byte is 4 bits (1 nibble)",
+        "One hexadecimal digit maps neatly to 1 nibble"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q028",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "How many bytes are there in 1 Kilobyte (KB) in standard binary memory measurement?",
+      "questionHi": "मानक बाइनरी मेमोरी माप में 1 किलोबाइट (KB) में कितने बाइट्स होते हैं?",
+      "optionsEn": [
+        "1024 Bytes",
+        "1000 Bytes",
+        "512 Bytes",
+        "2048 Bytes"
+      ],
+      "optionsHi": [
+        "1024 Bytes",
+        "1000 Bytes",
+        "512 Bytes",
+        "2048 Bytes"
+      ],
+      "correctIndex": 0,
+      "trick": "Computer 2 ki power samajhta hai: 2^10 = 1024",
+      "solutionSteps": [
+        "Binary prefix KiB/KB in OS memory equals 2^10 = 1024 bytes",
+        "Storage vendors often use decimal 1000 bytes (SI)"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q029",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the correct ascending order of data storage units?",
+      "questionHi": "डेटा स्टोरेज इकाइयों का सही आरोही (बढ़ता हुआ) क्रम क्या है?",
+      "optionsEn": [
+        "KB < MB < TB < GB < PB",
+        "KB < GB < MB < TB < PB",
+        "MB < KB < GB < TB < PB",
+        "KB < MB < GB < TB < PB"
+      ],
+      "optionsHi": [
+        "KB < MB < TB < GB < PB",
+        "KB < GB < MB < TB < PB",
+        "MB < KB < GB < TB < PB",
+        "KB < MB < GB < TB < PB"
+      ],
+      "correctIndex": 3,
+      "trick": "Koi Mera Gana Tez Bajao (KB MB GB TB PB)",
+      "solutionSteps": [
+        "Each step multiplies by 1024 in binary units",
+        "After Petabyte (PB) come Exabyte (EB), Zettabyte (ZB), Yottabyte (YB)"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q030",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which storage device uses NAND Flash memory and has no moving mechanical parts?",
+      "questionHi": "कौन सा स्टोरेज डिवाइस NAND फ्लैश मेमोरी का उपयोग करता है और इसमें कोई हिलने वाला यांत्रिक भाग नहीं होता है?",
+      "optionsEn": [
+        "Magnetic Tape",
+        "SSD (Solid State Drive)",
+        "Floppy Disk",
+        "HDD (Hard Disk Drive)"
+      ],
+      "optionsHi": [
+        "Magnetic Tape",
+        "SSD (Solid State Drive)",
+        "Floppy Disk",
+        "HDD (Hard Disk Drive)"
+      ],
+      "correctIndex": 1,
+      "trick": "SSD matlab Silent Speed Drive, koi ghoomne wali plate nahi",
+      "solutionSteps": [
+        "SSDs store data electronically in flash memory cells",
+        "Lack of spinning platters makes SSDs much faster and shock-resistant"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q031",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which interface is faster for connecting an SSD to a modern motherboard?",
+      "questionHi": "आधुनिक मदरबोर्ड पर SSD को जोड़ने के लिए कौन सा इंटरफ़ेस अधिक तेज़ है?",
+      "optionsEn": [
+        "NVMe (over PCIe)",
+        "USB 2.0",
+        "SATA III",
+        "IDE / PATA"
+      ],
+      "optionsHi": [
+        "NVMe (over PCIe)",
+        "USB 2.0",
+        "SATA III",
+        "IDE / PATA"
+      ],
+      "correctIndex": 0,
+      "trick": "NVMe matlab highway express lane directly to CPU via PCIe",
+      "solutionSteps": [
+        "NVMe uses multiple parallel PCIe lanes for ultra-low latency",
+        "SATA III is capped at roughly 600 MB/s"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q032",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the circular track divided into smaller pie-shaped storage units on a hard disk called?",
+      "questionHi": "हार्ड डिस्क पर छोटे पाई-आकार की स्टोरेज इकाइयों में विभाजित गोलाकार ट्रैक को क्या कहते हैं?",
+      "optionsEn": [
+        "Sectors",
+        "Clusters",
+        "Cylinders",
+        "Pages"
+      ],
+      "optionsHi": [
+        "Sectors",
+        "Clusters",
+        "Cylinders",
+        "Pages"
+      ],
+      "correctIndex": 0,
+      "trick": "Pizza ke slices = Sectors, Pizza rings = Tracks",
+      "solutionSteps": [
+        "Tracks are concentric circles on the platter surface",
+        "Each track is subdivided into sectors (typically 512 bytes or 4 KB)"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q033",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which term describes the time taken by a hard disk's read/write head to move to the required track?",
+      "questionHi": "हार्ड डिस्क के रीड/राइट हेड को आवश्यक ट्रैक तक पहुँचने में लगने वाले समय को क्या कहते हैं?",
+      "optionsEn": [
+        "Seek Time",
+        "Transfer Time",
+        "Rotational Latency",
+        "Access Delay"
+      ],
+      "optionsHi": [
+        "Seek Time",
+        "Transfer Time",
+        "Rotational Latency",
+        "Access Delay"
+      ],
+      "correctIndex": 0,
+      "trick": "Seek matlab track ko dhoondhna (search/seek)",
+      "solutionSteps": [
+        "Seek time moves the actuator arm radially to the target track",
+        "Rotational latency waits for the right sector to spin underneath"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q034",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which optical disc has the highest standard storage capacity among CD, DVD, and Blu-ray?",
+      "questionHi": "CD, DVD और ब्लू-रे में से किस ऑप्टिकल डिस्क की मानक स्टोरेज क्षमता सबसे अधिक है?",
+      "optionsEn": [
+        "DVD (4.7 GB)",
+        "Floppy Disk (1.44 MB)",
+        "Blu-ray Disc (25 GB single-layer)",
+        "CD (700 MB)"
+      ],
+      "optionsHi": [
+        "DVD (4.7 GB)",
+        "Floppy Disk (1.44 MB)",
+        "Blu-ray Disc (25 GB single-layer)",
+        "CD (700 MB)"
+      ],
+      "correctIndex": 2,
+      "trick": "CD chhota, DVD medium, Blu-ray HD bada bhai (25/50 GB)",
+      "solutionSteps": [
+        "Blu-ray uses a shorter-wavelength blue-violet laser for denser pits",
+        "Single-layer holds 25 GB and dual-layer holds 50 GB"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q035",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which device is used primarily for sequential access of large archival backup data?",
+      "questionHi": "बड़े आर्काइवल बैकअप डेटा की क्रमिक पहुँच (sequential access) के लिए मुख्य रूप से किस डिवाइस का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Magnetic Tape",
+        "Cache Memory",
+        "SSD",
+        "RAM"
+      ],
+      "optionsHi": [
+        "Magnetic Tape",
+        "Cache Memory",
+        "SSD",
+        "RAM"
+      ],
+      "correctIndex": 0,
+      "trick": "Purani audio cassette jaisa aage-peeche badha kar sunna (sequential)",
+      "solutionSteps": [
+        "Magnetic tape reads/writes data linearly from start to end",
+        "It is cheap per TB for cold backups despite slow random access"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q036",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which volatile storage holds the basic boot instructions required when a computer first powers on? (Trick check: which is non-volatile?)",
+      "questionHi": "कंप्यूटर चालू होने पर आवश्यक बुनियादी बूट निर्देश किस नॉन-वोलाटाइल मेमोरी में संग्रहीत होते हैं?",
+      "optionsEn": [
+        "ROM (BIOS/UEFI Firmware)",
+        "RAM",
+        "Cache",
+        "ALU"
+      ],
+      "optionsHi": [
+        "ROM (BIOS/UEFI Firmware)",
+        "RAM",
+        "Cache",
+        "ALU"
+      ],
+      "correctIndex": 0,
+      "trick": "ROM matlab Read-Only permanent guidebook for waking up PC",
+      "solutionSteps": [
+        "BIOS/UEFI resides on non-volatile ROM/Flash chip on the motherboard",
+        "Power-on self-test (POST) runs from this firmware"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q037",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does POST stand for during the computer booting process?",
+      "questionHi": "कंप्यूटर बूटिंग प्रक्रिया के दौरान POST का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Program Output System Transfer",
+        "Power-On Self-Test",
+        "Pre-Order System Task",
+        "Peripheral Operating System Test"
+      ],
+      "optionsHi": [
+        "Program Output System Transfer",
+        "Power-On Self-Test",
+        "Pre-Order System Task",
+        "Peripheral Operating System Test"
+      ],
+      "correctIndex": 1,
+      "trick": "POST matlab PC uthte hi apna morning health check karta hai",
+      "solutionSteps": [
+        "BIOS runs POST to verify RAM, keyboard, CPU, and display",
+        "Beep codes signal hardware failures found during POST"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q038",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the difference between Cold Booting and Warm Booting?",
+      "questionHi": "कोल्ड बूटिंग और वॉर्म बूटिंग के बीच क्या अंतर है?",
+      "optionsEn": [
+        "Cold boot uses Linux; Warm boot uses Windows",
+        "Cold boot is faster than warm boot",
+        "Cold boot starts from powered-off state; Warm boot restarts an already powered-on PC",
+        "Cold boot happens only in winter; Warm boot in summer"
+      ],
+      "optionsHi": [
+        "Cold boot uses Linux; Warm boot uses Windows",
+        "Cold boot is faster than warm boot",
+        "Cold boot starts from powered-off state; Warm boot restarts an already powered-on PC",
+        "Cold boot happens only in winter; Warm boot in summer"
+      ],
+      "correctIndex": 2,
+      "trick": "Thanda TV switch se on = Cold boot, Restart button = Warm boot",
+      "solutionSteps": [
+        "Cold boot runs full power-on hardware initialization",
+        "Warm boot (Ctrl+Alt+Del / Restart) reloads OS without cutting power"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q039",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which modern firmware standard replaced legacy BIOS to support drives larger than 2 TB and faster boot times?",
+      "questionHi": "2 TB से बड़े ड्राइव और तेज़ बूट समय का समर्थन करने के लिए किस आधुनिक फ़र्मवेयर मानक ने पुराने BIOS की जगह ली?",
+      "optionsEn": [
+        "UEFI (Unified Extensible Firmware Interface)",
+        "CMOS",
+        "POST",
+        "MBR"
+      ],
+      "optionsHi": [
+        "UEFI (Unified Extensible Firmware Interface)",
+        "CMOS",
+        "POST",
+        "MBR"
+      ],
+      "correctIndex": 0,
+      "trick": "UEFI = BIOS ka smart modern avatar with GPT support",
+      "solutionSteps": [
+        "UEFI supports GPT partitioning (>2 TB drives) and Secure Boot",
+        "Legacy BIOS used 16-bit mode and MBR (<2 TB limit)"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q040",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does MBR stand for in disk partitioning and booting?",
+      "questionHi": "डिस्क पार्टीशनिंग और बूटिंग में MBR का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Memory Backup Routine",
+        "Main Binary Register",
+        "Multiple Bus Relay",
+        "Master Boot Record"
+      ],
+      "optionsHi": [
+        "Memory Backup Routine",
+        "Main Binary Register",
+        "Multiple Bus Relay",
+        "Master Boot Record"
+      ],
+      "correctIndex": 3,
+      "trick": "MBR disk ka pehla sector jo OS ko bulata hai",
+      "solutionSteps": [
+        "MBR lives at sector 0 of legacy disks and holds partition table and bootloader",
+        "It supports up to 4 primary partitions and 2 TB max"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q041",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which input device reads special magnetic-ink printed characters at the bottom of bank cheques?",
+      "questionHi": "बैंक चेक के नीचे छपे विशेष चुंबकीय स्याही वाले अक्षरों को कौन सा इनपुट डिवाइस पढ़ता है?",
+      "optionsEn": [
+        "OMR",
+        "Barcode Reader",
+        "MICR (Magnetic Ink Character Recognition)",
+        "OCR"
+      ],
+      "optionsHi": [
+        "OMR",
+        "Barcode Reader",
+        "MICR (Magnetic Ink Character Recognition)",
+        "OCR"
+      ],
+      "correctIndex": 2,
+      "trick": "MICR matlab Bank cheque ka iron-ink scanner",
+      "solutionSteps": [
+        "MICR detects unique magnetic waveforms of iron-oxide ink characters",
+        "It prevents cheque fraud and speeds up bank clearing"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q042",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which input device is specifically used to evaluate multiple-choice exam answer sheets with darkened bubbles?",
+      "questionHi": "गहरे गोले वाली बहुविकल्पीय परीक्षा उत्तर पुस्तिकाओं के मूल्यांकन के लिए विशेष रूप से किस इनपुट डिवाइस का उपयोग किया जाता है?",
+      "optionsEn": [
+        "OCR",
+        "MICR",
+        "OMR (Optical Mark Recognition)",
+        "Plotter"
+      ],
+      "optionsHi": [
+        "OCR",
+        "MICR",
+        "OMR (Optical Mark Recognition)",
+        "Plotter"
+      ],
+      "correctIndex": 2,
+      "trick": "OMR = Optical Mark, exam mein gol-gol bubble bharne wala",
+      "solutionSteps": [
+        "OMR detects light reflection differences between marked and blank bubbles",
+        "It accurately grades thousands of MCQ sheets quickly"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q043",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which input device converts printed or handwritten text images into editable digital text?",
+      "questionHi": "कौन सा इनपुट डिवाइस मुद्रित या हस्तलिखित टेक्स्ट छवियों को संपादन योग्य डिजिटल टेक्स्ट में बदलता है?",
+      "optionsEn": [
+        "MICR",
+        "OCR (Optical Character Recognition)",
+        "OMR",
+        "Digitizer"
+      ],
+      "optionsHi": [
+        "MICR",
+        "OCR (Optical Character Recognition)",
+        "OMR",
+        "Digitizer"
+      ],
+      "correctIndex": 1,
+      "trick": "OCR matlab photo ko copy-paste layak Word text banana",
+      "solutionSteps": [
+        "OCR analyzes character shapes in scanned images using pattern matching",
+        "Output can be searched, edited, and copied"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q044",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which of the following is a NON-IMPACT printer?",
+      "questionHi": "निम्नलिखित में से कौन सा एक नॉन-इम्पैक्ट प्रिंटर है?",
+      "optionsEn": [
+        "Daisy Wheel Printer",
+        "Laser Printer",
+        "Line Printer",
+        "Dot Matrix Printer"
+      ],
+      "optionsHi": [
+        "Daisy Wheel Printer",
+        "Laser Printer",
+        "Line Printer",
+        "Dot Matrix Printer"
+      ],
+      "correctIndex": 1,
+      "trick": "Laser aur Inkjet bina thok-peet (non-impact) print karte hain",
+      "solutionSteps": [
+        "Laser printers fuse toner powder onto paper using heat and light",
+        "Impact printers physically strike an ink ribbon against paper"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q045",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Why are Dot Matrix printers still widely used in banks and railway ticket counters?",
+      "questionHi": "बैंकों और रेलवे टिकट काउंटरों में डॉट मैट्रिक्स प्रिंटर अभी भी व्यापक रूप से क्यों उपयोग किए जाते हैं?",
+      "optionsEn": [
+        "They can print multiple carbon copies simultaneously and have low running cost",
+        "They print the highest photo quality",
+        "They are completely silent",
+        "They support wireless 3D printing"
+      ],
+      "optionsHi": [
+        "They can print multiple carbon copies simultaneously and have low running cost",
+        "They print the highest photo quality",
+        "They are completely silent",
+        "They support wireless 3D printing"
+      ],
+      "correctIndex": 0,
+      "trick": "Impact printer pressure se carbon copy ek baar mein 2-3 nikal deta hai",
+      "solutionSteps": [
+        "Physical pins strike ribbon + multi-part NCR paper",
+        "Ribbon cartridges are very inexpensive for high-volume text receipts"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q046",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does DPI stand for in measuring printer and scanner resolution?",
+      "questionHi": "प्रिंटर और स्कैनर के रिज़ॉल्यूशन को मापने में DPI का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Data Per Instruction",
+        "Digital Print Interface",
+        "Display Pixel Index",
+        "Dots Per Inch"
+      ],
+      "optionsHi": [
+        "Data Per Instruction",
+        "Digital Print Interface",
+        "Display Pixel Index",
+        "Dots Per Inch"
+      ],
+      "correctIndex": 3,
+      "trick": "DPI zyada toh print zyada sharp aur saaf",
+      "solutionSteps": [
+        "DPI counts how many tiny ink dots fit linearly in one inch",
+        "Higher DPI produces sharper text and finer image detail"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q047",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which output device is specifically designed to produce large, precise vector engineering drawings like CAD blueprints?",
+      "questionHi": "CAD ब्लूप्रिंट जैसे बड़े, सटीक वेक्टर इंजीनियरिंग चित्र बनाने के लिए विशेष रूप से किस आउटपुट डिवाइस को डिज़ाइन किया गया है?",
+      "optionsEn": [
+        "Dot Matrix Printer",
+        "Barcode Reader",
+        "Plotter",
+        "Touchscreen"
+      ],
+      "optionsHi": [
+        "Dot Matrix Printer",
+        "Barcode Reader",
+        "Plotter",
+        "Touchscreen"
+      ],
+      "correctIndex": 2,
+      "trick": "Plotter matlab engineer ka bada naksha banane wala pen printer",
+      "solutionSteps": [
+        "Plotters draw continuous vector lines on large paper rolls",
+        "Used heavily by architects and civil engineers"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q048",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which type of monitor uses organic light-emitting diodes so each pixel produces its own light without a backlight?",
+      "questionHi": "किस प्रकार के मॉनिटर में ऑर्गेनिक लाइट-एमिटिंग डायोड का उपयोग होता है जिससे प्रत्येक पिक्सेल बिना बैकलाइट के अपनी रोशनी पैदा करता है?",
+      "optionsEn": [
+        "CRT",
+        "OLED",
+        "LCD",
+        "Plasma TV"
+      ],
+      "optionsHi": [
+        "CRT",
+        "OLED",
+        "LCD",
+        "Plasma TV"
+      ],
+      "correctIndex": 1,
+      "trick": "OLED mein har pixel khud ka bulb hai, isliye true black",
+      "solutionSteps": [
+        "Individual pixels turn completely off for true blacks and infinite contrast",
+        "LCD requires a separate LED/CCFL backlight panel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q049",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the key difference between a Trackball and a traditional Optical Mouse?",
+      "questionHi": "ट्रैकबॉल और पारंपरिक ऑप्टिकल माउस के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Trackball uses laser beams in mid-air",
+        "Optical mouse cannot click right button",
+        "Trackball is an output device",
+        "Trackball stays stationary while the user rolls the exposed ball with fingers"
+      ],
+      "optionsHi": [
+        "Trackball uses laser beams in mid-air",
+        "Optical mouse cannot click right button",
+        "Trackball is an output device",
+        "Trackball stays stationary while the user rolls the exposed ball with fingers"
+      ],
+      "correctIndex": 3,
+      "trick": "Trackball aalsi mouse hai jo ek jagah baith kar ball ghumwata hai",
+      "solutionSteps": [
+        "Stationary footprint makes trackballs useful on small desks and medical consoles",
+        "Optical mouse moves across a surface tracking light reflections"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q050",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which connector standard carries both high-definition uncompressed digital video and multi-channel audio over a single cable?",
+      "questionHi": "कौन सा कनेक्टर मानक एक ही केबल पर हाई-डेफिनिशन डिजिटल वीडियो और मल्टी-चैनल ऑडियो दोनों ले जाता है?",
+      "optionsEn": [
+        "HDMI",
+        "Ethernet (RJ-45)",
+        "PS/2",
+        "VGA"
+      ],
+      "optionsHi": [
+        "HDMI",
+        "Ethernet (RJ-45)",
+        "PS/2",
+        "VGA"
+      ],
+      "correctIndex": 0,
+      "trick": "HDMI = Video + Audio ek hi wire mein shaadi",
+      "solutionSteps": [
+        "HDMI transmits digital video and audio signals together",
+        "VGA carries only analog video without audio"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q051",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which hardware port was traditionally used to connect wired keyboards (purple) and mice (green) on older PCs?",
+      "questionHi": "पुराने PC पर वायर्ड कीबोर्ड (बैंगनी) और माउस (हरा) जोड़ने के लिए पारंपरिक रूप से किस पोर्ट का उपयोग किया जाता था?",
+      "optionsEn": [
+        "HDMI Port",
+        "PS/2 Port",
+        "Parallel Port (LPT)",
+        "VGA Port"
+      ],
+      "optionsHi": [
+        "HDMI Port",
+        "PS/2 Port",
+        "Parallel Port (LPT)",
+        "VGA Port"
+      ],
+      "correctIndex": 1,
+      "trick": "Purple = Keyboard, Green = Mouse (purana gol PS/2 pin)",
+      "solutionSteps": [
+        "PS/2 is a 6-pin mini-DIN serial interface replaced by USB",
+        "PS/2 devices are generally not hot-swappable"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q052",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which port is known as the Parallel Port historically used for printers?",
+      "questionHi": "कौन सा पोर्ट समानांतर पोर्ट (Parallel Port) के रूप में जाना जाता है जिसका उपयोग ऐतिहासिक रूप से प्रिंटर के लिए किया जाता था?",
+      "optionsEn": [
+        "Audio Jack",
+        "COM Port (Serial)",
+        "LPT Port (25-pin)",
+        "RJ-45 Port"
+      ],
+      "optionsHi": [
+        "Audio Jack",
+        "COM Port (Serial)",
+        "LPT Port (25-pin)",
+        "RJ-45 Port"
+      ],
+      "correctIndex": 2,
+      "trick": "LPT = Line Print Terminal (chauda 25-pin printer port)",
+      "solutionSteps": [
+        "Parallel ports send 8 bits simultaneously over parallel wires",
+        "Serial COM ports send 1 bit at a time"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q053",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What does USB stand for?",
+      "questionHi": "USB का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Universal Serial Bus",
+        "Ultra Speed Bandwidth",
+        "Universal Storage Board",
+        "Unified System Buffer"
+      ],
+      "optionsHi": [
+        "Universal Serial Bus",
+        "Ultra Speed Bandwidth",
+        "Universal Storage Board",
+        "Unified System Buffer"
+      ],
+      "correctIndex": 0,
+      "trick": "USB matlab sabka saathi (Universal Serial Bus)",
+      "solutionSteps": [
+        "USB replaced multiple legacy serial/parallel ports with one hot-swappable standard",
+        "It delivers both data and electrical power"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q054",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which device converts digital signals into analog for display on older CRT monitors via a VGA cable?",
+      "questionHi": "कौन सा डिवाइस VGA केबल के माध्यम से पुराने CRT मॉनिटर पर डिस्प्ले के लिए डिजिटल सिग्नल को एनालॉग में बदलता है?",
+      "optionsEn": [
+        "DAC (RAMDAC on GPU)",
+        "CMOS",
+        "SMPS",
+        "ADC"
+      ],
+      "optionsHi": [
+        "DAC (RAMDAC on GPU)",
+        "CMOS",
+        "SMPS",
+        "ADC"
+      ],
+      "correctIndex": 0,
+      "trick": "D se Digital, A se Analog Converter (GPU ke andar)",
+      "solutionSteps": [
+        "GPUs convert framebuffer digital values into analog RGB voltages for VGA",
+        "Modern HDMI/DisplayPort keep the signal fully digital"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q055",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which hardware component converts AC mains electricity into regulated DC voltages required by PC components?",
+      "questionHi": "कौन सा हार्डवेयर घटक AC मुख्य बिजली को PC घटकों के लिए आवश्यक विनियमित DC वोल्टेज में बदलता है?",
+      "optionsEn": [
+        "UPS",
+        "SMPS (Switched-Mode Power Supply)",
+        "Motherboard",
+        "Heatsink"
+      ],
+      "optionsHi": [
+        "UPS",
+        "SMPS (Switched-Mode Power Supply)",
+        "Motherboard",
+        "Heatsink"
+      ],
+      "correctIndex": 1,
+      "trick": "SMPS ghar ki AC bijli ko PC layak DC bana deta hai",
+      "solutionSteps": [
+        "SMPS outputs +3.3V, +5V, and +12V DC rails",
+        "UPS provides external battery backup during power failure"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q056",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What is the main function of a UPS (Uninterruptible Power Supply)?",
+      "questionHi": "UPS (अनइंटरप्टिबल पावर सप्लाई) का मुख्य कार्य क्या है?",
+      "optionsEn": [
+        "Converts analog sound to digital",
+        "Provides temporary battery backup and surge protection during power outages",
+        "Replaces the CPU cooling fan",
+        "Increases internet download speed"
+      ],
+      "optionsHi": [
+        "Converts analog sound to digital",
+        "Provides temporary battery backup and surge protection during power outages",
+        "Replaces the CPU cooling fan",
+        "Increases internet download speed"
+      ],
+      "correctIndex": 1,
+      "trick": "UPS bijli jaate hi computer ko emergency oxygen deta hai",
+      "solutionSteps": [
+        "It gives users time to save work and shut down safely",
+        "It also guards against voltage spikes and brownouts"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q057",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which chip on a motherboard connects high-speed components like CPU, RAM, and PCIe graphics card in older chipsets?",
+      "questionHi": "पुराने चिपसेट में मदरबोर्ड पर कौन सी चिप CPU, RAM और PCIe ग्राफिक्स कार्ड जैसे उच्च-गति घटकों को जोड़ती थी?",
+      "optionsEn": [
+        "CMOS",
+        "Southbridge",
+        "Northbridge",
+        "BIOS"
+      ],
+      "optionsHi": [
+        "CMOS",
+        "Southbridge",
+        "Northbridge",
+        "BIOS"
+      ],
+      "correctIndex": 2,
+      "trick": "North = Upar ke VIPs (CPU, RAM, GPU), South = Neeche ke I/O (USB, Audio)",
+      "solutionSteps": [
+        "Northbridge handled high-bandwidth memory and graphics traffic",
+        "Southbridge handled slower I/O like USB, SATA, and audio"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q058",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which generation of computers used Vacuum Tubes as the primary switching component?",
+      "questionHi": "कंप्यूटर की किस पीढ़ी ने प्राथमिक स्विचिंग घटक के रूप में वैक्यूम ट्यूब का उपयोग किया था?",
+      "optionsEn": [
+        "Second Generation",
+        "First Generation (1940-1956)",
+        "Fourth Generation",
+        "Third Generation"
+      ],
+      "optionsHi": [
+        "Second Generation",
+        "First Generation (1940-1956)",
+        "Fourth Generation",
+        "Third Generation"
+      ],
+      "correctIndex": 1,
+      "trick": "Generation code: V-T-I-M-A (Vacuum, Transistor, IC, Microprocessor, AI)",
+      "solutionSteps": [
+        "ENIAC and UNIVAC used bulky, heat-producing vacuum tubes",
+        "They were programmed in machine language using punched cards"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q059",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which generation of computers introduced Transistors, replacing vacuum tubes?",
+      "questionHi": "कंप्यूटर की किस पीढ़ी ने वैक्यूम ट्यूब की जगह ट्रांजिस्टर की शुरुआत की?",
+      "optionsEn": [
+        "First Generation",
+        "Second Generation (1956-1963)",
+        "Third Generation",
+        "Fourth Generation"
+      ],
+      "optionsHi": [
+        "First Generation",
+        "Second Generation (1956-1963)",
+        "Third Generation",
+        "Fourth Generation"
+      ],
+      "correctIndex": 1,
+      "trick": "2nd Gen = Transistors (chhote, kam garmi, assembly language)",
+      "solutionSteps": [
+        "Transistors made computers smaller, faster, and more reliable",
+        "High-level languages like COBOL and FORTRAN emerged here"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q060",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which generation of computers introduced Integrated Circuits (ICs) made of silicon?",
+      "questionHi": "कंप्यूटर की किस पीढ़ी ने सिलिकॉन से बने इंटीग्रेटेड सर्किट (IC) की शुरुआत की?",
+      "optionsEn": [
+        "Fourth Generation",
+        "Second Generation",
+        "First Generation",
+        "Third Generation (1964-1971)"
+      ],
+      "optionsHi": [
+        "Fourth Generation",
+        "Second Generation",
+        "First Generation",
+        "Third Generation (1964-1971)"
+      ],
+      "correctIndex": 3,
+      "trick": "3rd Gen = IC chips (Kilby & Noyce ne banaya)",
+      "solutionSteps": [
+        "ICs packed multiple transistors onto a single silicon chip",
+        "Keyboards, monitors, and early OS multitasking appeared"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q061",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Who invented the Integrated Circuit (IC) in 1958?",
+      "questionHi": "1958 में इंटीग्रेटेड सर्किट (IC) का आविष्कार किसने किया था?",
+      "optionsEn": [
+        "John von Neumann",
+        "Alan Turing",
+        "Jack Kilby (and Robert Noyce)",
+        "Charles Babbage"
+      ],
+      "optionsHi": [
+        "John von Neumann",
+        "Alan Turing",
+        "Jack Kilby (and Robert Noyce)",
+        "Charles Babbage"
+      ],
+      "correctIndex": 2,
+      "trick": "IC yaad rakho: Kilby aur Noyce ne silicon pe duniya basayi",
+      "solutionSteps": [
+        "Jack Kilby built the first working IC at Texas Instruments",
+        "Robert Noyce developed the monolithic planar IC at Fairchild"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q062",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which generation of computers is characterized by VLSI (Very Large Scale Integration) microprocessors?",
+      "questionHi": "कंप्यूटर की किस पीढ़ी की विशेषता VLSI (वेरी लार्ज स्केल इंटीग्रेशन) माइक्रोप्रोसेसर है?",
+      "optionsEn": [
+        "First Generation",
+        "Fourth Generation (1971-Present)",
+        "Third Generation",
+        "Second Generation"
+      ],
+      "optionsHi": [
+        "First Generation",
+        "Fourth Generation (1971-Present)",
+        "Third Generation",
+        "Second Generation"
+      ],
+      "correctIndex": 1,
+      "trick": "4th Gen = VLSI Microprocessor (PC aur laptop ka zamana)",
+      "solutionSteps": [
+        "Millions of transistors fit on one microprocessor chip (e.g., Intel 4004 onward)",
+        "Personal computers and GUI operating systems boomed"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q063",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which was the world's first commercially available single-chip microprocessor introduced in 1971?",
+      "questionHi": "1971 में पेश किया गया विश्व का पहला व्यावसायिक रूप से उपलब्ध सिंगल-चिप माइक्रोप्रोसेसर कौन सा था?",
+      "optionsEn": [
+        "Intel 4004",
+        "AMD Ryzen",
+        "Intel 8086",
+        "Pentium I"
+      ],
+      "optionsHi": [
+        "Intel 4004",
+        "AMD Ryzen",
+        "Intel 8086",
+        "Pentium I"
+      ],
+      "correctIndex": 0,
+      "trick": "4004 = 4-bit ka pehla micro-brain Intel ne banaya",
+      "solutionSteps": [
+        "Intel 4004 was a 4-bit CPU designed for a desktop calculator",
+        "It launched the entire microprocessor revolution"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q064",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which generation of computers focuses on ULSI (Ultra Large Scale Integration) and Artificial Intelligence (AI)?",
+      "questionHi": "कंप्यूटर की किस पीढ़ी का ध्यान ULSI (अल्ट्रा लार्ज स्केल इंटीग्रेशन) और आर्टिफिशियल इंटेलिजेंस (AI) पर केंद्रित है?",
+      "optionsEn": [
+        "Fourth Generation",
+        "Third Generation",
+        "Second Generation",
+        "Fifth Generation"
+      ],
+      "optionsHi": [
+        "Fourth Generation",
+        "Third Generation",
+        "Second Generation",
+        "Fifth Generation"
+      ],
+      "correctIndex": 3,
+      "trick": "5th Gen = Future AI, Robotics & Quantum computing",
+      "solutionSteps": [
+        "Fifth-gen systems leverage parallel processing, NLP, and machine learning",
+        "ULSI places tens of millions to billions of transistors per chip"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q065",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Who is widely regarded as the 'Father of the Computer' for designing the Analytical Engine?",
+      "questionHi": "एनालिटिकल इंजन डिजाइन करने के लिए किसे व्यापक रूप से 'कंप्यूटर का जनक' माना जाता है?",
+      "optionsEn": [
+        "Charles Babbage",
+        "Blaise Pascal",
+        "Ada Lovelace",
+        "Alan Turing"
+      ],
+      "optionsHi": [
+        "Charles Babbage",
+        "Blaise Pascal",
+        "Ada Lovelace",
+        "Alan Turing"
+      ],
+      "correctIndex": 0,
+      "trick": "Babbage ne Blueprint (Analytical Engine) banaya = Father",
+      "solutionSteps": [
+        "Analytical Engine had concepts of ALU (mill), memory (store), and punched cards",
+        "Ada Lovelace wrote the first algorithm for it"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q066",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Who is considered the world's first computer programmer?",
+      "questionHi": "विश्व की पहली कंप्यूटर प्रोग्रामर किसे माना जाता है?",
+      "optionsEn": [
+        "Grace Hopper",
+        "Alan Turing",
+        "Herman Hollerith",
+        "Ada Lovelace"
+      ],
+      "optionsHi": [
+        "Grace Hopper",
+        "Alan Turing",
+        "Herman Hollerith",
+        "Ada Lovelace"
+      ],
+      "correctIndex": 3,
+      "trick": "Ada ne pehla algorithm likha = Lady Programmer #1",
+      "solutionSteps": [
+        "She wrote notes with an algorithm to compute Bernoulli numbers on Babbage's machine",
+        "The Ada programming language is named in her honor"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q067",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which iconic first-generation general-purpose electronic computer was developed by Eckert and Mauchly?",
+      "questionHi": "एकर्ट और मौचली द्वारा विकसित पहला प्रसिद्ध सामान्य-उद्देश्य वाला इलेक्ट्रॉनिक कंप्यूटर कौन सा था?",
+      "optionsEn": [
+        "ENIAC",
+        "Apple I",
+        "IBM 360",
+        "UNIVAC"
+      ],
+      "optionsHi": [
+        "ENIAC",
+        "Apple I",
+        "IBM 360",
+        "UNIVAC"
+      ],
+      "correctIndex": 0,
+      "trick": "ENIAC = Electronic Numerical Integrator And Computer (1946)",
+      "solutionSteps": [
+        "ENIAC used over 17,000 vacuum tubes for artillery calculations",
+        "UNIVAC I (1951) became the first commercially sold computer in the US"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q068",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "What was the first commercial computer delivered to a business client (US Census Bureau) in 1951?",
+      "questionHi": "1951 में व्यावसायिक ग्राहक (अमेरिकी जनगणना ब्यूरो) को दिया गया पहला व्यावसायिक कंप्यूटर कौन सा था?",
+      "optionsEn": [
+        "EDSAC",
+        "EDVAC",
+        "UNIVAC I",
+        "ENIAC"
+      ],
+      "optionsHi": [
+        "EDSAC",
+        "EDVAC",
+        "UNIVAC I",
+        "ENIAC"
+      ],
+      "correctIndex": 2,
+      "trick": "UNIVAC matlab Universal Automatic = Business ke liye pehla",
+      "solutionSteps": [
+        "Built by Eckert-Mauchly, it successfully predicted the 1952 US election",
+        "Used magnetic tape instead of only punched cards"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q069",
+      "ruleId": 0,
+      "topic": "CPU",
+      "questionEn": "Which concept of storing both program instructions and data in the same memory is credited to John von Neumann?",
+      "questionHi": "एक ही मेमोरी में प्रोग्राम निर्देश और डेटा दोनों को संग्रहीत करने की अवधारणा का श्रेय किसे दिया जाता है?",
+      "optionsEn": [
+        "Time-Sharing Concept",
+        "Batch Processing",
+        "Cloud Virtualization",
+        "Stored-Program Concept (EDVAC)"
+      ],
+      "optionsHi": [
+        "Time-Sharing Concept",
+        "Batch Processing",
+        "Cloud Virtualization",
+        "Stored-Program Concept (EDVAC)"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek hi almirah (memory) mein recipe (program) aur saamaan (data)",
+      "solutionSteps": [
+        "EDVAC applied Von Neumann's stored-program architecture",
+        "Most modern general-purpose CPUs follow this principle"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q070",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What is the core component of an Operating System that directly manages CPU, memory, and hardware resources?",
+      "questionHi": "ऑपरेटिंग सिस्टम का वह मुख्य घटक कौन सा है जो सीधे CPU, मेमोरी और हार्डवेयर संसाधनों का प्रबंधन करता है?",
+      "optionsEn": [
+        "Assembler",
+        "Kernel",
+        "Shell",
+        "Compiler"
+      ],
+      "optionsHi": [
+        "Assembler",
+        "Kernel",
+        "Shell",
+        "Compiler"
+      ],
+      "correctIndex": 1,
+      "trick": "Kernel matlab OS ka aam/guthli (core brain), Shell matlab chilka (UI)",
+      "solutionSteps": [
+        "Kernel runs in privileged mode handling scheduling and drivers",
+        "Shell provides the user command/GUI interface above the kernel"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q071",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which operating system structure puts minimal services in the kernel and runs drivers/filesystems in user space?",
+      "questionHi": "कौन सी ऑपरेटिंग सिस्टम संरचना कर्नेल में न्यूनतम सेवाएं रखती है और ड्राइवर्स/फ़ाइलसिस्टम को यूज़र स्पेस में चलाती है?",
+      "optionsEn": [
+        "Monolithic Kernel",
+        "Batch OS",
+        "Microkernel",
+        "BIOS"
+      ],
+      "optionsHi": [
+        "Monolithic Kernel",
+        "Batch OS",
+        "Microkernel",
+        "BIOS"
+      ],
+      "correctIndex": 2,
+      "trick": "Microkernel matlab chhota boss jo kaam alag staff (user space) ko baanta hai",
+      "solutionSteps": [
+        "Message passing coordinates user-space servers safely",
+        "A crashed driver is less likely to bring down the whole OS"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q072",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which OS type groups similar jobs together and executes them without user interaction?",
+      "questionHi": "कौन सा OS प्रकार समान कार्यों को एक साथ समूहीकृत करता है और उपयोगकर्ता के हस्तक्षेप के बिना उन्हें निष्पादित करता है?",
+      "optionsEn": [
+        "Batch Operating System",
+        "Mobile OS",
+        "Real-Time OS",
+        "Time-Sharing OS"
+      ],
+      "optionsHi": [
+        "Batch Operating System",
+        "Mobile OS",
+        "Real-Time OS",
+        "Time-Sharing OS"
+      ],
+      "correctIndex": 0,
+      "trick": "Batch matlab laundry mein ek jaise kapde ek saath dhona",
+      "solutionSteps": [
+        "Jobs on punched cards/scripts were queued and run sequentially",
+        "Turnaround time was long with zero interactive control"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q073",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which OS type guarantees task completion within strict, deterministic time deadlines (e.g., airbag, aircraft control)?",
+      "questionHi": "कौन सा OS प्रकार सख्त समय सीमा (जैसे एयरबैग, विमान नियंत्रण) के भीतर कार्य पूरा होने की गारंटी देता है?",
+      "optionsEn": [
+        "Batch OS",
+        "Desktop OS",
+        "Time-Sharing OS",
+        "Real-Time Operating System (RTOS)"
+      ],
+      "optionsHi": [
+        "Batch OS",
+        "Desktop OS",
+        "Time-Sharing OS",
+        "Real-Time Operating System (RTOS)"
+      ],
+      "correctIndex": 3,
+      "trick": "RTOS matlab Airbag: 1 second late hua toh game over",
+      "solutionSteps": [
+        "Hard RTOS never misses deadlines; Soft RTOS tolerates rare delays",
+        "Used in robotics, medical gear, and aerospace"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q074",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which CPU scheduling algorithm can lead to the 'Convoy Effect' when a long job arrives before short jobs?",
+      "questionHi": "जब कोई लंबा कार्य छोटे कार्यों से पहले आ जाता है, तो कौन सा CPU शेड्यूलिंग एल्गोरिदम 'कन्वॉय इफ़ेक्ट' का कारण बन सकता है?",
+      "optionsEn": [
+        "SRTF (Shortest Remaining Time First)",
+        "Priority Preemptive",
+        "FCFS (First Come First Served)",
+        "Round Robin"
+      ],
+      "optionsHi": [
+        "SRTF (Shortest Remaining Time First)",
+        "Priority Preemptive",
+        "FCFS (First Come First Served)",
+        "Round Robin"
+      ],
+      "correctIndex": 2,
+      "trick": "Ek slow truck ke peeche saari fast cars phans gayi = Convoy Effect",
+      "solutionSteps": [
+        "FCFS is non-preemptive so short jobs wait behind one long CPU burst",
+        "Average waiting time rises dramatically"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q075",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which CPU scheduling algorithm is specifically designed for time-sharing systems using a fixed 'Time Quantum'?",
+      "questionHi": "निश्चित 'टाइम क्वांटम' का उपयोग करके टाइम-शेयरिंग सिस्टम के लिए विशेष रूप से कौन सा CPU शेड्यूलिंग एल्गोरिदम डिज़ाइन किया गया है?",
+      "optionsEn": [
+        "LIFO",
+        "Round Robin (RR)",
+        "SJF (Non-preemptive)",
+        "FCFS"
+      ],
+      "optionsHi": [
+        "LIFO",
+        "Round Robin (RR)",
+        "SJF (Non-preemptive)",
+        "FCFS"
+      ],
+      "correctIndex": 1,
+      "trick": "Round Robin matlab musical chairs: sabko barabar 2-2 minute mauka",
+      "solutionSteps": [
+        "Each process runs for one time slice, then goes to the back of the ready queue",
+        "Guarantees fairness and good response time"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q076",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which CPU scheduling algorithm is provably optimal for minimizing average waiting time?",
+      "questionHi": "औसत प्रतीक्षा समय को न्यूनतम करने के लिए कौन सा CPU शेड्यूलिंग एल्गोरिदम सिद्ध रूप से सर्वोत्तम है?",
+      "optionsEn": [
+        "FIFO",
+        "SJF (Shortest Job First)",
+        "FCFS",
+        "Round Robin"
+      ],
+      "optionsHi": [
+        "FIFO",
+        "SJF (Shortest Job First)",
+        "FCFS",
+        "Round Robin"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle chhote-chhote bill nipatao toh line jaldi khaali hoti hai",
+      "solutionSteps": [
+        "Running shortest bursts first reduces waiting time for all remaining jobs",
+        "Hard to implement strictly because exact burst length is unknown beforehand"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q077",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What problem occurs when a low-priority process waits indefinitely because high-priority jobs keep arriving?",
+      "questionHi": "जब उच्च-प्राथमिकता वाले कार्य लगातार आते रहते हैं और कम-प्राथमिकता वाली प्रक्रिया अनिश्चित काल तक प्रतीक्षा करती है, तो कौन सी समस्या होती है?",
+      "optionsEn": [
+        "Fragmentation",
+        "Thrashing",
+        "Spooling",
+        "Starvation (Indefinite Blocking)"
+      ],
+      "optionsHi": [
+        "Fragmentation",
+        "Thrashing",
+        "Spooling",
+        "Starvation (Indefinite Blocking)"
+      ],
+      "correctIndex": 3,
+      "trick": "VIP entry chalti rahi toh aam aadmi bhookha reh gaya = Starvation",
+      "solutionSteps": [
+        "Starvation happens in priority scheduling without fairness controls",
+        "Aging fixes it by gradually raising waiting process priority"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q078",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which technique solves starvation by gradually increasing the priority of processes that wait for a long time?",
+      "questionHi": "लंबे समय से प्रतीक्षा कर रही प्रक्रियाओं की प्राथमिकता को धीरे-धीरे बढ़ाकर कौन सी तकनीक स्टार्वेशन को हल करती है?",
+      "optionsEn": [
+        "Paging",
+        "Swapping",
+        "Spooling",
+        "Aging"
+      ],
+      "optionsHi": [
+        "Paging",
+        "Swapping",
+        "Spooling",
+        "Aging"
+      ],
+      "correctIndex": 3,
+      "trick": "Line mein jo uncle zyada der khade hain unhe senior citizen priority (Aging)",
+      "solutionSteps": [
+        "Priority increases incrementally as waiting time grows",
+        "Guarantees every waiting process eventually executes"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q079",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which of the following is NOT one of the four necessary Coffman conditions for a Deadlock?",
+      "questionHi": "निम्नलिखित में से कौन सी डेडलॉक के लिए चार आवश्यक कॉफ़मैन स्थितियों में से एक नहीं है?",
+      "optionsEn": [
+        "Circular Wait",
+        "Mutual Exclusion",
+        "Preemption",
+        "Hold and Wait"
+      ],
+      "optionsHi": [
+        "Circular Wait",
+        "Mutual Exclusion",
+        "Preemption",
+        "Hold and Wait"
+      ],
+      "correctIndex": 2,
+      "trick": "Deadlock 4 yaar: Mutual Exclusion, Hold & Wait, NO Preemption, Circular Wait",
+      "solutionSteps": [
+        "Preemption breaks deadlock because resources can be forcibly taken back",
+        "Deadlock requires NO preemption alongside the other three"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q080",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What is the famous deadlock avoidance algorithm introduced by Edsger Dijkstra?",
+      "questionHi": "एड्सगर डाइक्स्ट्रा द्वारा प्रस्तुत प्रसिद्ध डेडलॉक अवॉइडेंस एल्गोरिदम कौन सा है?",
+      "optionsEn": [
+        "Bubble Sort",
+        "Huffman Coding",
+        "Round Robin Algorithm",
+        "Banker's Algorithm"
+      ],
+      "optionsHi": [
+        "Bubble Sort",
+        "Huffman Coding",
+        "Round Robin Algorithm",
+        "Banker's Algorithm"
+      ],
+      "correctIndex": 3,
+      "trick": "Banker check karta hai loan dene ke baad bhi safe state bachegi ya nahi",
+      "solutionSteps": [
+        "It checks whether granting a resource request keeps the system in a safe state",
+        "If unsafe, the process must wait"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q081",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "In an OS, what is the process of switching the CPU from one process to another by saving and loading its state (PCB)?",
+      "questionHi": "OS में एक प्रक्रिया की स्थिति (PCB) को सहेजकर और लोड करके CPU को दूसरी प्रक्रिया पर स्विच करने की प्रक्रिया क्या है?",
+      "optionsEn": [
+        "Spooling",
+        "Deadlock",
+        "Context Switching",
+        "Booting"
+      ],
+      "optionsHi": [
+        "Spooling",
+        "Deadlock",
+        "Context Switching",
+        "Booting"
+      ],
+      "correctIndex": 2,
+      "trick": "Kitaab mein bookmark lagao (save PCB) aur dusri kholo (load PCB)",
+      "solutionSteps": [
+        "OS saves registers/PC of outgoing process into its PCB",
+        "Context switch adds small pure overhead with no user work done"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_cpu_architecture.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q082",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What does PCB stand for in Operating System process management?",
+      "questionHi": "ऑपरेटिंग सिस्टम प्रक्रिया प्रबंधन में PCB का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Primary Cache Buffer",
+        "Program Counter Bus",
+        "Printed Circuit Board",
+        "Process Control Block"
+      ],
+      "optionsHi": [
+        "Primary Cache Buffer",
+        "Program Counter Bus",
+        "Printed Circuit Board",
+        "Process Control Block"
+      ],
+      "correctIndex": 3,
+      "trick": "PCB = Process ki janam-patri (ID, state, registers, memory info)",
+      "solutionSteps": [
+        "OS maintains one PCB per active process to track its lifecycle",
+        "In hardware, PCB means Printed Circuit Board; in OS, Process Control Block"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q083",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What is the difference between a Process and a Thread?",
+      "questionHi": "प्रोसेस और थ्रेड के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Threads of the same process share memory space, while separate processes do not",
+        "Threads are slower to create than processes",
+        "Processes share the same address space automatically",
+        "A process cannot contain multiple threads"
+      ],
+      "optionsHi": [
+        "Threads of the same process share memory space, while separate processes do not",
+        "Threads are slower to create than processes",
+        "Processes share the same address space automatically",
+        "A process cannot contain multiple threads"
+      ],
+      "correctIndex": 0,
+      "trick": "Process = alag ghar, Thread = ek ghar mein alag-alag kaam karne wale bhai",
+      "solutionSteps": [
+        "Threads share code, data, and open files within their parent process",
+        "Context switching between threads is much lighter/faster"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q084",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What is 'Spooling' commonly used for in Operating Systems (e.g., printing)?",
+      "questionHi": "ऑपरेटिंग सिस्टम में सामान्यतः उपयोग की जाने वाली 'स्पूलिंग' (जैसे प्रिंटिंग) क्या है?",
+      "optionsEn": [
+        "Deleting duplicate files on a disk",
+        "Buffering jobs on disk so slow peripherals process them sequentially while CPU works ahead",
+        "Encrypting hard drive partitions",
+        "Cooling down the printer motor"
+      ],
+      "optionsHi": [
+        "Deleting duplicate files on a disk",
+        "Buffering jobs on disk so slow peripherals process them sequentially while CPU works ahead",
+        "Encrypting hard drive partitions",
+        "Cooling down the printer motor"
+      ],
+      "correctIndex": 1,
+      "trick": "Spool = SPOOL line mein ticket rakho, print baad mein aaram se aayega",
+      "solutionSteps": [
+        "Simultaneous Peripheral Operations On-Line decouples fast CPU from slow printer",
+        "Multiple users can send print jobs concurrently"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q085",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which memory management issue wastes space INSIDE an allocated memory block?",
+      "questionHi": "कौन सी मेमोरी प्रबंधन समस्या आवंटित मेमोरी ब्लॉक के अंदर स्थान बर्बाद करती है?",
+      "optionsEn": [
+        "Deadlock",
+        "Internal Fragmentation",
+        "Thrashing",
+        "External Fragmentation"
+      ],
+      "optionsHi": [
+        "Deadlock",
+        "Internal Fragmentation",
+        "Thrashing",
+        "External Fragmentation"
+      ],
+      "correctIndex": 1,
+      "trick": "10 liter ke dabbe mein 7 liter paani: andar 3 liter khaali = Internal",
+      "solutionSteps": [
+        "Fixed-size partitions leave unused leftover bytes inside each block",
+        "External fragmentation leaves unusable gaps BETWEEN blocks"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q086",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which memory management technique divides physical memory into fixed-size 'frames' and logical memory into equal-sized 'pages'?",
+      "questionHi": "कौन सी मेमोरी प्रबंधन तकनीक भौतिक मेमोरी को निश्चित आकार के 'फ़्रेम' और लॉजिकल मेमोरी को समान आकार के 'पेज' में विभाजित करती है?",
+      "optionsEn": [
+        "Segmentation",
+        "Spooling",
+        "Swapping",
+        "Paging"
+      ],
+      "optionsHi": [
+        "Segmentation",
+        "Spooling",
+        "Swapping",
+        "Paging"
+      ],
+      "correctIndex": 3,
+      "trick": "Pages book ke panne, Frames photo frames — dono exact same size",
+      "solutionSteps": [
+        "Paging eliminates external fragmentation using non-contiguous allocation",
+        "Page Table maps logical pages to physical frames"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q087",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which special hardware cache speeds up virtual-to-physical address translation in paging?",
+      "questionHi": "पेजिंग में वर्चुअल-से-फिजिकल एड्रेस अनुवाद को कौन सा विशेष हार्डवेयर कैश तेज़ करता है?",
+      "optionsEn": [
+        "ALU",
+        "CMOS",
+        "TLB (Translation Lookaside Buffer)",
+        "MAR"
+      ],
+      "optionsHi": [
+        "ALU",
+        "CMOS",
+        "TLB (Translation Lookaside Buffer)",
+        "MAR"
+      ],
+      "correctIndex": 2,
+      "trick": "TLB matlab phone ka speed-dial jo seedhe address nikaal de",
+      "solutionSteps": [
+        "TLB caches recent page-to-frame mappings inside the MMU",
+        "Avoids reading the page table from main RAM on every access"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q088",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "In a Unix/Linux system, which command changes file access permissions?",
+      "questionHi": "यूनिक्स/लिनक्स सिस्टम में कौन सा कमांड फ़ाइल एक्सेस अनुमतियाँ (permissions) बदलता है?",
+      "optionsEn": [
+        "mkdir",
+        "ls",
+        "cd",
+        "chmod"
+      ],
+      "optionsHi": [
+        "mkdir",
+        "ls",
+        "cd",
+        "chmod"
+      ],
+      "correctIndex": 3,
+      "trick": "chmod = Change Mode (755, 644 wali permissions)",
+      "solutionSteps": [
+        "chmod modifies read (r=4), write (w=2), and execute (x=1) bits",
+        "Applies to Owner, Group, and Others"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q089",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "In Linux, what does the command `chmod 755 file.sh` grant?",
+      "questionHi": "लिनक्स में `chmod 755 file.sh` कमांड क्या अनुमति देता है?",
+      "optionsEn": [
+        "Owner: r--, Group: r--, Others: r--",
+        "Owner: rwx, Group: rwx, Others: rwx",
+        "Owner: rw-, Group: rw-, Others: r--",
+        "Owner: rwx, Group: r-x, Others: r-x"
+      ],
+      "optionsHi": [
+        "Owner: r--, Group: r--, Others: r--",
+        "Owner: rwx, Group: rwx, Others: rwx",
+        "Owner: rw-, Group: rw-, Others: r--",
+        "Owner: rwx, Group: r-x, Others: r-x"
+      ],
+      "correctIndex": 3,
+      "trick": "7=4+2+1 (rwx), 5=4+0+1 (r-x): Owner ko full power, baaki padho aur chalao",
+      "solutionSteps": [
+        "Each octal digit sums r(4), w(2), x(1)",
+        "755 is standard for executable scripts and directories"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q090",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which Windows file system supports large files (>4 GB), encryption (EFS), and file-level permissions?",
+      "questionHi": "कौन सा विंडोज़ फ़ाइल सिस्टम बड़ी फ़ाइलों (>4 GB), एन्क्रिप्शन (EFS) और फ़ाइल-स्तरीय अनुमतियों का समर्थन करता है?",
+      "optionsEn": [
+        "FAT16",
+        "FAT32",
+        "exFAT",
+        "NTFS (New Technology File System)"
+      ],
+      "optionsHi": [
+        "FAT16",
+        "FAT32",
+        "exFAT",
+        "NTFS (New Technology File System)"
+      ],
+      "correctIndex": 3,
+      "trick": "NTFS = New, Trusted & Full Security (4GB limit khatam)",
+      "solutionSteps": [
+        "NTFS supports journaling, ACL permissions, and compression",
+        "FAT32 has a strict 4 GB maximum single file size limit"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q091",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What is the maximum single file size supported by the FAT32 file system?",
+      "questionHi": "FAT32 फ़ाइल सिस्टम द्वारा समर्थित अधिकतम एकल फ़ाइल आकार क्या है?",
+      "optionsEn": [
+        "4 GB (minus 1 byte)",
+        "2 GB",
+        "1 TB",
+        "16 GB"
+      ],
+      "optionsHi": [
+        "4 GB (minus 1 byte)",
+        "2 GB",
+        "1 TB",
+        "16 GB"
+      ],
+      "correctIndex": 0,
+      "trick": "FAT32 matlab 4 GB se badi movie copy nahi hogi",
+      "solutionSteps": [
+        "FAT32 stores file sizes in a 32-bit unsigned integer",
+        "exFAT or NTFS must be used for files larger than 4 GB"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q092",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which type of software acts as a bridge allowing an OS to communicate with a specific piece of hardware (like a printer or GPU)?",
+      "questionHi": "कौन सा सॉफ्टवेयर एक पुल के रूप में कार्य करता है जो OS को किसी विशिष्ट हार्डवेयर (जैसे प्रिंटर या GPU) से संवाद करने की अनुमति देता है?",
+      "optionsEn": [
+        "Compiler",
+        "Web Browser",
+        "Assembler",
+        "Device Driver"
+      ],
+      "optionsHi": [
+        "Compiler",
+        "Web Browser",
+        "Assembler",
+        "Device Driver"
+      ],
+      "correctIndex": 3,
+      "trick": "Driver bina gaadi (printer/GPU) chalana OS ke bas ka nahi",
+      "solutionSteps": [
+        "Drivers translate generic OS requests into device-specific instructions",
+        "Missing drivers prevent hardware from working properly"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q093",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What is the difference between a Compiler and an Interpreter?",
+      "questionHi": "कंपाइलर और इंटरप्रेटर के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Compiler is slower at execution",
+        "Compiler cannot detect syntax errors",
+        "Interpreter generates a standalone .exe file",
+        "Compiler translates the entire program at once; Interpreter translates line-by-line"
+      ],
+      "optionsHi": [
+        "Compiler is slower at execution",
+        "Compiler cannot detect syntax errors",
+        "Interpreter generates a standalone .exe file",
+        "Compiler translates the entire program at once; Interpreter translates line-by-line"
+      ],
+      "correctIndex": 3,
+      "trick": "Compiler poora paper check karke ek saath marks, Interpreter ek-ek line",
+      "solutionSteps": [
+        "Compiled code runs faster once translated (e.g., C/C++)",
+        "Interpreters execute immediately line-by-line (e.g., Python)"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q094",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which language translator converts Assembly language mnemonics (like ADD, MOV) into machine code?",
+      "questionHi": "कौन सा भाषा अनुवादक असेंबली भाषा के न्यूमोनिक्स (जैसे ADD, MOV) को मशीन कोड में बदलता है?",
+      "optionsEn": [
+        "Linker",
+        "Compiler",
+        "Assembler",
+        "Interpreter"
+      ],
+      "optionsHi": [
+        "Linker",
+        "Compiler",
+        "Assembler",
+        "Interpreter"
+      ],
+      "correctIndex": 2,
+      "trick": "Assembler = Assembly ko 0/1 machine code mein jodne wala",
+      "solutionSteps": [
+        "Assembly is a low-level human-readable form of machine instructions",
+        "Each assembly mnemonic maps closely to one CPU opcode"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q095",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which program combines multiple compiled object files and libraries into a single executable file?",
+      "questionHi": "कौन सा प्रोग्राम कई कंपाइल की गई ऑब्जेक्ट फ़ाइलों और लाइब्रेरीज़ को एक एकल निष्पादन योग्य फ़ाइल में जोड़ता है?",
+      "optionsEn": [
+        "Loader",
+        "Assembler",
+        "Linker",
+        "Debugger"
+      ],
+      "optionsHi": [
+        "Loader",
+        "Assembler",
+        "Linker",
+        "Debugger"
+      ],
+      "correctIndex": 2,
+      "trick": "Linker alag-alag tukde (object files) jodkar final .exe banata hai",
+      "solutionSteps": [
+        "Linker resolves external symbol references across modules",
+        "Loader then places that executable into RAM to run"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_memory_hierarchy.png"
+    },
+    {
+      "id": "comp_hardware_os_100_q096",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which open-source operating system kernel was created by Linus Torvalds in 1991?",
+      "questionHi": "1991 में लिनस टोरवाल्ड्स द्वारा बनाया गया कौन सा ओपन-सोर्स ऑपरेटिंग सिस्टम कर्नेल है?",
+      "optionsEn": [
+        "macOS",
+        "MS-DOS",
+        "Linux",
+        "Windows NT"
+      ],
+      "optionsHi": [
+        "macOS",
+        "MS-DOS",
+        "Linux",
+        "Windows NT"
+      ],
+      "correctIndex": 2,
+      "trick": "Linus ne banaya Linux — muft aur open-source ka raja",
+      "solutionSteps": [
+        "Linux kernel powers Android, servers, cloud platforms, and supercomputers",
+        "Released under the GNU General Public License (GPL)"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q097",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "Which OS feature enables a user to run a complete second operating system inside a software window on the host machine?",
+      "questionHi": "कौन सी OS सुविधा उपयोगकर्ता को होस्ट मशीन पर एक सॉफ्टवेयर विंडो के अंदर पूरा दूसरा ऑपरेटिंग सिस्टम चलाने में सक्षम बनाती है?",
+      "optionsEn": [
+        "Defragmentation",
+        "Spooling",
+        "Multiplexing",
+        "Virtualization (Hypervisor)"
+      ],
+      "optionsHi": [
+        "Defragmentation",
+        "Spooling",
+        "Multiplexing",
+        "Virtualization (Hypervisor)"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek laptop ke andar doosra fake computer = Virtual Machine",
+      "solutionSteps": [
+        "Type-1 hypervisors run directly on hardware (e.g., ESXi); Type-2 run on a host OS (e.g., VirtualBox)",
+        "Maximizes hardware utilization in data centers"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q098",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What is the purpose of Disk Defragmentation on a traditional mechanical HDD?",
+      "questionHi": "पारंपरिक मैकेनिकल HDD पर डिस्क डीफ़्रैग्मेंटेशन का उद्देश्य क्या है?",
+      "optionsEn": [
+        "Deletes viruses from the RAM",
+        "Consolidates fragmented file pieces into contiguous sectors to speed up reading",
+        "Increases physical hard drive capacity",
+        "Upgrades Windows to a newer version"
+      ],
+      "optionsHi": [
+        "Deletes viruses from the RAM",
+        "Consolidates fragmented file pieces into contiguous sectors to speed up reading",
+        "Increases physical hard drive capacity",
+        "Upgrades Windows to a newer version"
+      ],
+      "correctIndex": 1,
+      "trick": "Bikhre hue kapde ek shelf mein rakhna = Defragmentation",
+      "solutionSteps": [
+        "Contiguous storage reduces mechanical head seek time on HDDs",
+        "Not needed (and discouraged) on SSDs due to wear and zero seek time"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q099",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "What does the acronym GUI stand for in operating systems?",
+      "questionHi": "ऑपरेटिंग सिस्टम में संक्षिप्त नाम GUI का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "General Utility Index",
+        "Graphical User Interface",
+        "Graphics Unit Integration",
+        "Global User Interaction"
+      ],
+      "optionsHi": [
+        "General Utility Index",
+        "Graphical User Interface",
+        "Graphics Unit Integration",
+        "Global User Interaction"
+      ],
+      "correctIndex": 1,
+      "trick": "GUI = Mouse se icons click karo, CLI = black screen pe command type karo",
+      "solutionSteps": [
+        "Windows and macOS use GUI with icons, windows, and menus",
+        "Early MS-DOS used Command Line Interface (CLI)"
+      ]
+    },
+    {
+      "id": "comp_hardware_os_100_q100",
+      "ruleId": 0,
+      "topic": "OS",
+      "questionEn": "In a multi-user OS, what is the role of a 'Semaphore'?",
+      "questionHi": "मल्टी-यूज़र OS में 'सेमाफोर' की क्या भूमिका है?",
+      "optionsEn": [
+        "Display brightness controller",
+        "Synchronization variable to control concurrent access to shared resources",
+        "Tool for compressing video files",
+        "Hardware port for connecting speakers"
+      ],
+      "optionsHi": [
+        "Display brightness controller",
+        "Synchronization variable to control concurrent access to shared resources",
+        "Tool for compressing video files",
+        "Hardware port for connecting speakers"
+      ],
+      "correctIndex": 1,
+      "trick": "Semaphore = Train track ka signal light (ek waqt mein ek hi train)",
+      "solutionSteps": [
+        "Binary semaphores (mutex) allow 1 thread; counting semaphores allow N",
+        "Prevents race conditions in critical sections"
+      ]
+    }
+  ]
+}

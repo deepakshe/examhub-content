@@ -1,0 +1,2515 @@
+{
+  "id": "comp_cyber_ai_modern_100",
+  "section": "computer",
+  "subject": "Computer Awareness",
+  "title": "Cyber Security, AI & Supercomputers (100 Qs)",
+  "subtitle": "Malware, Firewalls, Encryption, Cloud & PARAM",
+  "tier": "mains",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "comp_cyber_ai_modern_100_q001",
+      "ruleId": 0,
+      "topic": "CYBER",
+      "questionEn": "Which security principle ensures that sensitive data is accessible only to authorized users?",
+      "questionHi": "कौन सा सुरक्षा सिद्धांत सुनिश्चित करता है कि संवेदनशील डेटा केवल अधिकृत उपयोगकर्ताओं के लिए सुलभ है?",
+      "optionsEn": [
+        "Availability",
+        "Confidentiality",
+        "Integrity",
+        "Non-repudiation"
+      ],
+      "optionsHi": [
+        "Availability",
+        "Confidentiality",
+        "Integrity",
+        "Non-repudiation"
+      ],
+      "correctIndex": 1,
+      "trick": "CIA triad: C = Chhupa ke rakho (Confidentiality), I = Sahi salamat, A = Hamesha available",
+      "solutionSteps": [
+        "Encryption and access controls enforce Confidentiality",
+        "Integrity prevents unauthorized alteration; Availability ensures uptime"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q002",
+      "ruleId": 0,
+      "topic": "CYBER",
+      "questionEn": "In the CIA triad of cybersecurity, what does 'Integrity' guarantee?",
+      "questionHi": "साइबर सुरक्षा के CIA ट्रायड में 'इंटीग्रिटी' (अखंडता) क्या सुनिश्चित करती है?",
+      "optionsEn": [
+        "Data has not been altered or tampered with during storage or transit",
+        "Data is hidden from everyone",
+        "Data is backed up on two clouds",
+        "Data never expires"
+      ],
+      "optionsHi": [
+        "Data has not been altered or tampered with during storage or transit",
+        "Data is hidden from everyone",
+        "Data is backed up on two clouds",
+        "Data never expires"
+      ],
+      "correctIndex": 0,
+      "trick": "Integrity = Biscuit packet ka seal toota nahi hona chahiye",
+      "solutionSteps": [
+        "Hashing (SHA-256) and checksums verify data Integrity",
+        "Guarantees accuracy and trustworthiness of records"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q003",
+      "ruleId": 0,
+      "topic": "CYBER",
+      "questionEn": "In the CIA triad, a DDoS attack primarily targets which pillar?",
+      "questionHi": "CIA ट्रायड में DDoS हमला मुख्य रूप से किस स्तंभ को निशाना बनाता है?",
+      "optionsEn": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Authentication"
+      ],
+      "optionsHi": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Authentication"
+      ],
+      "correctIndex": 2,
+      "trick": "DDoS = Bank ke darwaze par itni bheed bhej do ki asli grahak na ghus sake",
+      "solutionSteps": [
+        "Flooding servers with fake requests makes services unavailable",
+        "Overwhelms bandwidth, CPU, or memory capacity"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q004",
+      "ruleId": 0,
+      "topic": "CYBER",
+      "questionEn": "What does DDoS stand for?",
+      "questionHi": "DDoS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Dual Device Online Service",
+        "Distributed Denial of Service",
+        "Dynamic Digital Operating Security",
+        "Direct Data Output System"
+      ],
+      "optionsHi": [
+        "Dual Device Online Service",
+        "Distributed Denial of Service",
+        "Dynamic Digital Operating Security",
+        "Direct Data Output System"
+      ],
+      "correctIndex": 1,
+      "trick": "D = Dher saare zombie PCs (Distributed) milkar seva band kar dein",
+      "solutionSteps": [
+        "Uses a botnet of hijacked devices to flood one target",
+        "Much harder to block than single-source DoS"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q005",
+      "ruleId": 0,
+      "topic": "CYBER",
+      "questionEn": "What is a network of malware-infected computers secretly controlled by an attacker called?",
+      "questionHi": "मैलवेयर से संक्रमित कंप्यूटरों का एक नेटवर्क जिसे हमलावर गुप्त रूप से नियंत्रित करता है, क्या कहलाता है?",
+      "optionsEn": [
+        "Intranet",
+        "Firewall",
+        "Botnet",
+        "Honeywell"
+      ],
+      "optionsHi": [
+        "Intranet",
+        "Firewall",
+        "Botnet",
+        "Honeywell"
+      ],
+      "correctIndex": 2,
+      "trick": "Botnet = Attackers ki gupt zombie sena (Bots + Network)",
+      "solutionSteps": [
+        "Each infected machine is called a 'bot' or 'zombie'",
+        "Used for DDoS attacks, spam waves, and crypto-mining"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q006",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "Which type of malware disguises itself as legitimate, useful software to trick users into installing it?",
+      "questionHi": "कौन सा मैलवेयर उपयोगकर्ताओं को इसे इंस्टॉल करने के लिए धोखा देने के लिए खुद को वैध, उपयोगी सॉफ्टवेयर के रूप में छिपाता है?",
+      "optionsEn": [
+        "Adware",
+        "Ransomware",
+        "Worm",
+        "Trojan Horse"
+      ],
+      "optionsHi": [
+        "Adware",
+        "Ransomware",
+        "Worm",
+        "Trojan Horse"
+      ],
+      "correctIndex": 3,
+      "trick": "Trojan = Nakli mithai ka dibba (Greek horse story)",
+      "solutionSteps": [
+        "Unlike viruses, Trojans do not self-replicate automatically",
+        "Opens backdoors or steals credentials once executed"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q007",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "Which type of malware is standalone and spreads automatically across networks WITHOUT needing a host file or human action?",
+      "questionHi": "कौन सा मैलवेयर स्वतंत्र होता है और होस्ट फ़ाइल या मानव क्रिया के बिना ही नेटवर्क में स्वचालित रूप से फैलता है?",
+      "optionsEn": [
+        "Spyware",
+        "Worm",
+        "Virus",
+        "Trojan Horse"
+      ],
+      "optionsHi": [
+        "Spyware",
+        "Worm",
+        "Virus",
+        "Trojan Horse"
+      ],
+      "correctIndex": 1,
+      "trick": "Worm = Keeda jo khud reng kar dusre PC mein ghus jaye",
+      "solutionSteps": [
+        "Exploits network vulnerabilities to replicate across hosts",
+        "Consumes bandwidth and slows networks rapidly"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q008",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "How does a classic Computer Virus differ from a Worm?",
+      "questionHi": "एक क्लासिक कंप्यूटर वायरस एक वर्म (Worm) से कैसे भिन्न होता है?",
+      "optionsEn": [
+        "A worm cannot damage data",
+        "A virus only infects mobile phones",
+        "Both require USB drives only",
+        "A virus attaches to a host file and needs user execution to spread; a worm self-replicates standalone"
+      ],
+      "optionsHi": [
+        "A worm cannot damage data",
+        "A virus only infects mobile phones",
+        "Both require USB drives only",
+        "A virus attaches to a host file and needs user execution to spread; a worm self-replicates standalone"
+      ],
+      "correctIndex": 3,
+      "trick": "Virus = Chipakne wala (needs host), Worm = Azaad panchi (self-spreads)",
+      "solutionSteps": [
+        "Virus embeds malicious code inside executables or Office macros",
+        "Spreads when users open or share the infected host"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q009",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "Which type of malware encrypts a victim's files and demands payment (usually in cryptocurrency) to restore access?",
+      "questionHi": "कौन सा मैलवेयर पीड़ित की फ़ाइलों को एन्क्रिप्ट करता है और एक्सेस बहाल करने के लिए भुगतान (आमतौर पर क्रिप्टोकरेंसी में) की मांग करता है?",
+      "optionsEn": [
+        "Adware",
+        "Keylogger",
+        "Ransomware",
+        "Spyware"
+      ],
+      "optionsHi": [
+        "Adware",
+        "Keylogger",
+        "Ransomware",
+        "Spyware"
+      ],
+      "correctIndex": 2,
+      "trick": "Ransom = Firauti (taala lagao, paise do tab chaabi milegi)",
+      "solutionSteps": [
+        "WannaCry and LockBit are infamous ransomware families",
+        "Best defense is offline, immutable 3-2-1 backups"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q010",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "What was the infamous 2017 global ransomware attack that exploited the Windows SMB EternalBlue vulnerability?",
+      "questionHi": "2017 का वह कुख्यात वैश्विक रैनसमवेयर हमला कौन सा था जिसने विंडोज़ SMB EternalBlue भेद्यता का फायदा उठाया?",
+      "optionsEn": [
+        "Stuxnet",
+        "Morris Worm",
+        "ILOVEYOU",
+        "WannaCry"
+      ],
+      "optionsHi": [
+        "Stuxnet",
+        "Morris Worm",
+        "ILOVEYOU",
+        "WannaCry"
+      ],
+      "correctIndex": 3,
+      "trick": "WannaCry = 2017 mein puri duniya ko rulane wala ransomware",
+      "solutionSteps": [
+        "Used NSA-leaked EternalBlue exploit to spread like a worm",
+        "Microsoft released patch MS17-010 to stop it"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q011",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "Which malware silently records every keystroke a user types to steal passwords and card numbers?",
+      "questionHi": "कौन सा मैलवेयर पासवर्ड और कार्ड नंबर चुराने के लिए उपयोगकर्ता द्वारा टाइप किए गए हर कीस्ट्रोक्स को चुपचाप रिकॉर्ड करता है?",
+      "optionsEn": [
+        "Ransomware",
+        "Adware",
+        "Worm",
+        "Keylogger"
+      ],
+      "optionsHi": [
+        "Ransomware",
+        "Adware",
+        "Worm",
+        "Keylogger"
+      ],
+      "correctIndex": 3,
+      "trick": "Keylogger = Chhupkar keyboard ke button note karne wala jasoos",
+      "solutionSteps": [
+        "Captures logins even on encrypted HTTPS banking sites",
+        "Virtual on-screen keyboards partially mitigate basic keyloggers"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q012",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "Which stealthy malware hides deep inside the OS kernel or firmware to evade detection and grant admin access?",
+      "questionHi": "कौन सा गुप्त मैलवेयर पता लगाने से बचने और एडमिन एक्सेस देने के लिए OS कर्नेल या फ़र्मवेयर के भीतर छिप जाता है?",
+      "optionsEn": [
+        "Cookie",
+        "Rootkit",
+        "Logic Bomb",
+        "Adware"
+      ],
+      "optionsHi": [
+        "Cookie",
+        "Rootkit",
+        "Logic Bomb",
+        "Adware"
+      ],
+      "correctIndex": 1,
+      "trick": "Root = OS ki jad (admin root), Kit = Chhupne ka samaan",
+      "solutionSteps": [
+        "Alters system tools so antivirus cannot see its files or processes",
+        "Often requires full OS wipe and clean reinstall"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q013",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "What is a 'Logic Bomb' in cybersecurity?",
+      "questionHi": "साइबर सुरक्षा में 'लॉजिक बॉम्ब' क्या है?",
+      "optionsEn": [
+        "A physical explosive near a server",
+        "A pop-up advertisement",
+        "A password hashing tool",
+        "Malicious code that stays dormant until a specific date, time, or event triggers it"
+      ],
+      "optionsHi": [
+        "A physical explosive near a server",
+        "A pop-up advertisement",
+        "A password hashing tool",
+        "Malicious code that stays dormant until a specific date, time, or event triggers it"
+      ],
+      "correctIndex": 3,
+      "trick": "Time bomb jaisa set karke chhod do, fix date par phatega",
+      "solutionSteps": [
+        "Often planted by disgruntled insiders (e.g., if employee is fired)",
+        "Harder to detect before the trigger condition fires"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q014",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "What is a 'Zero-Day Vulnerability'?",
+      "questionHi": "साइबर सुरक्षा में 'ज़ीरो-डे भेद्यता' (Zero-Day Vulnerability) क्या है?",
+      "optionsEn": [
+        "A bug fixed 0 days ago",
+        "A security flaw unknown to the software vendor with NO official patch available yet",
+        "An expired antivirus subscription",
+        "A virus that deletes files in 0 seconds"
+      ],
+      "optionsHi": [
+        "A bug fixed 0 days ago",
+        "A security flaw unknown to the software vendor with NO official patch available yet",
+        "An expired antivirus subscription",
+        "A virus that deletes files in 0 seconds"
+      ],
+      "correctIndex": 1,
+      "trick": "Vendor ko 0 din mile fix karne ke liye — chor ko pehle pata chal gaya",
+      "solutionSteps": [
+        "Attackers exploit it before developers can issue a fix",
+        "Defense relies on behavior monitoring and least privilege"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q015",
+      "ruleId": 0,
+      "topic": "MALWARE",
+      "questionEn": "What is 'Spyware'?",
+      "questionHi": "'स्पाइवेयर' क्या है?",
+      "optionsEn": [
+        "Software that secretly monitors user activity and collects data without consent",
+        "Encrypted VPN app",
+        "Hardware camera lens cover",
+        "Antivirus quarantine folder"
+      ],
+      "optionsHi": [
+        "Software that secretly monitors user activity and collects data without consent",
+        "Encrypted VPN app",
+        "Hardware camera lens cover",
+        "Antivirus quarantine folder"
+      ],
+      "correctIndex": 0,
+      "trick": "Spy = Jasoos jo chhupkar jaankari bahar bheje",
+      "solutionSteps": [
+        "Includes keyloggers, screen-scrapers, and tracking Trojans",
+        "Slows PCs and violates user privacy"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q016",
+      "ruleId": 0,
+      "topic": "SOCIAL",
+      "questionEn": "What is 'Phishing'?",
+      "questionHi": "'फ़िशिंग' (Phishing) क्या है?",
+      "optionsEn": [
+        "Scanning PDFs for viruses",
+        "Deceptive emails/messages impersonating trusted organizations to steal credentials",
+        "Testing firewall speed",
+        "Fishing for Wi-Fi signals outdoors"
+      ],
+      "optionsHi": [
+        "Scanning PDFs for viruses",
+        "Deceptive emails/messages impersonating trusted organizations to steal credentials",
+        "Testing firewall speed",
+        "Fishing for Wi-Fi signals outdoors"
+      ],
+      "correctIndex": 1,
+      "trick": "Jaal phenk kar (email/link) machhli (OTP/password) fasana",
+      "solutionSteps": [
+        "Uses fake urgency (\"Account suspended!\") and lookalike domains",
+        "Always verify sender address and URL before clicking"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q017",
+      "ruleId": 0,
+      "topic": "SOCIAL",
+      "questionEn": "What is 'Spear Phishing'?",
+      "questionHi": "'स्पीयर फ़िशिंग' (Spear Phishing) क्या है?",
+      "optionsEn": [
+        "Targeted phishing aimed at a specific individual, executive, or organization using personalized details",
+        "SMS phishing",
+        "Random mass spam sent to millions",
+        "Phishing over voice calls"
+      ],
+      "optionsHi": [
+        "Targeted phishing aimed at a specific individual, executive, or organization using personalized details",
+        "SMS phishing",
+        "Random mass spam sent to millions",
+        "Phishing over voice calls"
+      ],
+      "correctIndex": 0,
+      "trick": "Bhaala (Spear) seedhe ek shikar par nishana lagana",
+      "solutionSteps": [
+        "Attackers research targets on LinkedIn/news first",
+        "Far more convincing than generic bulk phishing"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q018",
+      "ruleId": 0,
+      "topic": "SOCIAL",
+      "questionEn": "What is 'Smishing'?",
+      "questionHi": "'स्मिशिंग' (Smishing) क्या है?",
+      "optionsEn": [
+        "Phishing via landline phone calls",
+        "Phishing attacks carried out via SMS text messages",
+        "Email attachment malware",
+        "Wi-Fi hacking"
+      ],
+      "optionsHi": [
+        "Phishing via landline phone calls",
+        "Phishing attacks carried out via SMS text messages",
+        "Email attachment malware",
+        "Wi-Fi hacking"
+      ],
+      "correctIndex": 1,
+      "trick": "SM + phISHING = SMISHING (SMS wali thagi)",
+      "solutionSteps": [
+        "Fake bank KYC/electricity bill SMS urging urgent clicks",
+        "Never click unknown shortened URLs in SMS"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q019",
+      "ruleId": 0,
+      "topic": "SOCIAL",
+      "questionEn": "What is 'Vishing'?",
+      "questionHi": "'विशिंग' (Vishing) क्या है?",
+      "optionsEn": [
+        "Visual captcha attack",
+        "Phishing attacks conducted over voice phone calls",
+        "Phishing via USB drives",
+        "Phishing via video games"
+      ],
+      "optionsHi": [
+        "Visual captcha attack",
+        "Phishing attacks conducted over voice phone calls",
+        "Phishing via USB drives",
+        "Phishing via video games"
+      ],
+      "correctIndex": 1,
+      "trick": "V + phISHING = VISHING (Voice call wali thagi)",
+      "solutionSteps": [
+        "Scammers pose as bank staff/police to extract OTPs",
+        "Real banks never ask for OTP or PIN over phone"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q020",
+      "ruleId": 0,
+      "topic": "SOCIAL",
+      "questionEn": "What is 'Whaling' in cyberattacks?",
+      "questionHi": "साइबर हमलों में 'व्हेलिंग' (Whaling) क्या है?",
+      "optionsEn": [
+        "Mining Bitcoin secretly",
+        "High-profile phishing targeting top executives like CEOs, CFOs, or board members",
+        "Targeting home Wi-Fi routers",
+        "Overloading cloud storage"
+      ],
+      "optionsHi": [
+        "Mining Bitcoin secretly",
+        "High-profile phishing targeting top executives like CEOs, CFOs, or board members",
+        "Targeting home Wi-Fi routers",
+        "Overloading cloud storage"
+      ],
+      "correctIndex": 1,
+      "trick": "Badi machhli (Whale = CEO/CFO) ko phasana",
+      "solutionSteps": [
+        "Often involves fake wire transfers or urgent legal notices",
+        "Known as Business Email Compromise (BEC) when email-based"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q021",
+      "ruleId": 0,
+      "topic": "DEFENSE",
+      "questionEn": "What is the primary purpose of a 'Firewall' in a network?",
+      "questionHi": "नेटवर्क में 'फ़ायरवॉल' का प्राथमिक उद्देश्य क्या है?",
+      "optionsEn": [
+        "Increases broadband speed",
+        "Monitors and filters incoming/outgoing network traffic based on security rules",
+        "Cools down server hardware",
+        "Encrypts database tables"
+      ],
+      "optionsHi": [
+        "Increases broadband speed",
+        "Monitors and filters incoming/outgoing network traffic based on security rules",
+        "Cools down server hardware",
+        "Encrypts database tables"
+      ],
+      "correctIndex": 1,
+      "trick": "Firewall = Building ka security guard jo rule list dekhkar entry de",
+      "solutionSteps": [
+        "Can be hardware appliance or software (e.g., Windows Defender Firewall)",
+        "Blocks unauthorized ports and suspicious IP addresses"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q022",
+      "ruleId": 0,
+      "topic": "DEFENSE",
+      "questionEn": "What is the key difference between IDS (Intrusion Detection System) and IPS (Intrusion Prevention System)?",
+      "questionHi": "IDS और IPS के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "IDS detects and alerts on threats; IPS actively blocks/drops malicious traffic inline",
+        "IPS only works offline",
+        "Both are types of malware",
+        "IDS is faster than IPS"
+      ],
+      "optionsHi": [
+        "IDS detects and alerts on threats; IPS actively blocks/drops malicious traffic inline",
+        "IPS only works offline",
+        "Both are types of malware",
+        "IDS is faster than IPS"
+      ],
+      "correctIndex": 0,
+      "trick": "IDS = CCTV jo alarm bajaye; IPS = Security guard jo chor ko pakad le",
+      "solutionSteps": [
+        "IDS sits passively monitoring copied traffic",
+        "IPS sits inline in the traffic path to stop attacks immediately"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q023",
+      "ruleId": 0,
+      "topic": "DEFENSE",
+      "questionEn": "What is a 'Honeypot' in cybersecurity?",
+      "questionHi": "साइबर सुरक्षा में 'हनीपॉट' (Honeypot) क्या है?",
+      "optionsEn": [
+        "An email spam folder",
+        "A decoy system set up to attract, trap, and study attackers' methods",
+        "A wireless router antenna",
+        "A high-security bank vault"
+      ],
+      "optionsHi": [
+        "An email spam folder",
+        "A decoy system set up to attract, trap, and study attackers' methods",
+        "A wireless router antenna",
+        "A high-security bank vault"
+      ],
+      "correctIndex": 1,
+      "trick": "Shahad (honey) rakhkar makkhion (hackers) ko phansao aur unki chaal dekho",
+      "solutionSteps": [
+        "Appears vulnerable but contains fake data isolated from production",
+        "Gives security teams early warning intelligence"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q024",
+      "ruleId": 0,
+      "topic": "DEFENSE",
+      "questionEn": "What is the 'DMZ' (Demilitarized Zone) in enterprise network architecture?",
+      "questionHi": "एंटरप्राइज नेटवर्क आर्किटेक्चर में 'DMZ' (डीमिलिटराइज्ड ज़ोन) क्या है?",
+      "optionsEn": [
+        "A buffer subnet hosting public-facing servers (web/email) separated from the internal private LAN",
+        "An employee break area",
+        "A public Wi-Fi cafe",
+        "A room with no electricity"
+      ],
+      "optionsHi": [
+        "A buffer subnet hosting public-facing servers (web/email) separated from the internal private LAN",
+        "An employee break area",
+        "A public Wi-Fi cafe",
+        "A room with no electricity"
+      ],
+      "correctIndex": 0,
+      "trick": "Desh ke border ka buffer zone: bahar se web server accessible, andar ka LAN safe",
+      "solutionSteps": [
+        "If a public web server is hacked, attackers cannot easily reach internal databases",
+        "Placed between outer and inner firewalls"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q025",
+      "ruleId": 0,
+      "topic": "DEFENSE",
+      "questionEn": "What is '2FA / MFA' (Multi-Factor Authentication)?",
+      "questionHi": "'2FA / MFA' (मल्टी-फ़ैक्टर ऑथेंटिकेशन) क्या है?",
+      "optionsEn": [
+        "Using two different browsers",
+        "Changing password weekly",
+        "Requiring two or more independent verification factors (Know, Have, Are) to log in",
+        "Entering the same password twice"
+      ],
+      "optionsHi": [
+        "Using two different browsers",
+        "Changing password weekly",
+        "Requiring two or more independent verification factors (Know, Have, Are) to log in",
+        "Entering the same password twice"
+      ],
+      "correctIndex": 2,
+      "trick": "Do taale: Password (Know) + OTP/Phone (Have) + Fingerprint (Are)",
+      "solutionSteps": [
+        "Three factor types: Knowledge, Possession, Inherence (biometric)",
+        "Blocks over 99% of simple password-theft attacks"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q026",
+      "ruleId": 0,
+      "topic": "DEFENSE",
+      "questionEn": "What is the difference between Authentication and Authorization?",
+      "questionHi": "ऑथेंटिकेशन (Authentication) और ऑथोराइजेशन (Authorization) के बीच क्या अंतर है?",
+      "optionsEn": [
+        "Both mean entering a password",
+        "Authorization runs before Authentication",
+        "Authentication verifies WHO you are; Authorization verifies WHAT you are allowed to access",
+        "Authentication assigns IP addresses"
+      ],
+      "optionsHi": [
+        "Both mean entering a password",
+        "Authorization runs before Authentication",
+        "Authentication verifies WHO you are; Authorization verifies WHAT you are allowed to access",
+        "Authentication assigns IP addresses"
+      ],
+      "correctIndex": 2,
+      "trick": "Gate pe ID card dikhana = Authentication; kaunse kamre mein ja sakte ho = Authorization",
+      "solutionSteps": [
+        "Login with password/OTP authenticates identity",
+        "Role-based permissions authorize actions (read/write/admin)"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q027",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is the difference between Symmetric and Asymmetric encryption?",
+      "questionHi": "सिमेट्रिक और एसिमेट्रिक एन्क्रिप्शन के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Asymmetric uses no keys",
+        "Symmetric uses 1 shared key; Asymmetric uses a Public Key and Private Key pair",
+        "Symmetric is slower than Asymmetric",
+        "Symmetric is used only for images"
+      ],
+      "optionsHi": [
+        "Asymmetric uses no keys",
+        "Symmetric uses 1 shared key; Asymmetric uses a Public Key and Private Key pair",
+        "Symmetric is slower than Asymmetric",
+        "Symmetric is used only for images"
+      ],
+      "correctIndex": 1,
+      "trick": "Symmetric = Ek hi chaabi (lock & unlock); Asymmetric = 2 chaabi (Public lock, Private unlock)",
+      "solutionSteps": [
+        "AES is classic symmetric encryption (fast for bulk data)",
+        "RSA and ECC are asymmetric (used for key exchange & signatures)"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q028",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "Which of the following is the widely used Symmetric encryption standard adopted globally?",
+      "questionHi": "निम्नलिखित में से कौन सा विश्व स्तर पर अपनाया गया व्यापक सिमेट्रिक एन्क्रिप्शन मानक है?",
+      "optionsEn": [
+        "Diffie-Hellman",
+        "RSA",
+        "AES (Advanced Encryption Standard)",
+        "ECC"
+      ],
+      "optionsHi": [
+        "Diffie-Hellman",
+        "RSA",
+        "AES (Advanced Encryption Standard)",
+        "ECC"
+      ],
+      "correctIndex": 2,
+      "trick": "AES = Aajkaal ka top Symmetric standard (128/192/256-bit)",
+      "solutionSteps": [
+        "Replaced weaker DES (56-bit) cipher",
+        "Fast enough to encrypt disks, Wi-Fi (WPA2/WPA3), and HTTPS streams"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q029",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "Which famous Asymmetric encryption algorithm relies on the mathematical difficulty of factoring huge prime numbers?",
+      "questionHi": "कौन सा प्रसिद्ध एसिमेट्रिक एन्क्रिप्शन एल्गोरिदम बड़ी अभाज्य संख्याओं (prime numbers) के गुणनखंडन की कठिनाई पर निर्भर करता है?",
+      "optionsEn": [
+        "SHA-256",
+        "RSA (Rivest-Shamir-Adleman)",
+        "MD5",
+        "AES"
+      ],
+      "optionsHi": [
+        "SHA-256",
+        "RSA (Rivest-Shamir-Adleman)",
+        "MD5",
+        "AES"
+      ],
+      "correctIndex": 1,
+      "trick": "RSA = Rivest, Shamir, Adleman (Prime numbers ka jaadu)",
+      "solutionSteps": [
+        "Public key encrypts; only paired private key decrypts",
+        "Widely used in TLS certificates and digital signatures"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q030",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is a key property of a cryptographic Hash function (like SHA-256)?",
+      "questionHi": "क्रिप्टोग्राफ़िक हैश फ़ंक्शन (जैसे SHA-256) का एक प्रमुख गुण क्या है?",
+      "optionsEn": [
+        "Easy to decrypt with a password",
+        "One-way fixed-length output; infeasible to reverse back to original input",
+        "Produces different hash every time for same input",
+        "Output grows longer as input grows"
+      ],
+      "optionsHi": [
+        "Easy to decrypt with a password",
+        "One-way fixed-length output; infeasible to reverse back to original input",
+        "Produces different hash every time for same input",
+        "Output grows longer as input grows"
+      ],
+      "correctIndex": 1,
+      "trick": "Mixer mein fruit dalo toh juice (Hash) banta hai, wapas fruit nahi ban sakta",
+      "solutionSteps": [
+        "SHA-256 always outputs 256 bits (64 hex chars)",
+        "Even a 1-bit input change produces a completely different hash (avalanche effect)"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q031",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "Why are MD5 and SHA-1 no longer recommended for modern password security or digital certificates?",
+      "questionHi": "आधुनिक पासवर्ड सुरक्षा या डिजिटल प्रमाणपत्रों के लिए MD5 और SHA-1 की अनुशंसा क्यों नहीं की जाती है?",
+      "optionsEn": [
+        "They suffer from known collision vulnerabilities (two inputs producing same hash)",
+        "They are too slow",
+        "They output excessively long strings",
+        "They cannot hash letters"
+      ],
+      "optionsHi": [
+        "They suffer from known collision vulnerabilities (two inputs producing same hash)",
+        "They are too slow",
+        "They output excessively long strings",
+        "They cannot hash letters"
+      ],
+      "correctIndex": 0,
+      "trick": "2 alag chaabi se ek hi taala khul gaya (Collision) = Khatra",
+      "solutionSteps": [
+        "Attackers can craft colliding fake documents/certificates",
+        "Replaced by SHA-256 and bcrypt/Argon2 for passwords"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q032",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is a 'Digital Signature' used for?",
+      "questionHi": "'डिजिटल सिग्नेचर' का उपयोग किस लिए किया जाता है?",
+      "optionsEn": [
+        "Compresses PDF files",
+        "Replaces an image watermark",
+        "Proves authenticity, integrity, and non-repudiation of a digital document",
+        "Increases email speed"
+      ],
+      "optionsHi": [
+        "Compresses PDF files",
+        "Replaces an image watermark",
+        "Proves authenticity, integrity, and non-repudiation of a digital document",
+        "Increases email speed"
+      ],
+      "correctIndex": 2,
+      "trick": "Digital Signature = Sign karne wala mukar nahi sakta (Non-repudiation)",
+      "solutionSteps": [
+        "Sender hashes the doc and encrypts the hash with sender's PRIVATE key",
+        "Receiver verifies using sender's PUBLIC key"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q033",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What does 'Non-Repudiation' mean in digital security?",
+      "questionHi": "डिजिटल सुरक्षा में 'नॉन-रिपुडिएशन' (अस्वीकार्यता न होना) का क्या अर्थ है?",
+      "optionsEn": [
+        "The sender cannot later deny having sent or signed a message/transaction",
+        "The file is encrypted forever",
+        "The email cannot be forwarded",
+        "The user gets anonymous browsing"
+      ],
+      "optionsHi": [
+        "The sender cannot later deny having sent or signed a message/transaction",
+        "The file is encrypted forever",
+        "The email cannot be forwarded",
+        "The user gets anonymous browsing"
+      ],
+      "correctIndex": 0,
+      "trick": "Receipt par pakka sign hai, ab 'maine nahi bheja' nahi chalega",
+      "solutionSteps": [
+        "Enforced via asymmetric Digital Signatures",
+        "Essential for legal e-contracts and financial transactions"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q034",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What does 'SSL/TLS' stand for, securing HTTPS websites?",
+      "questionHi": "HTTPS वेबसाइटों को सुरक्षित करने वाले 'SSL/TLS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Safe Server Link / Trusted LAN System",
+        "System Security Lock / Transfer Line Service",
+        "Secure Script Language / Token Login Service",
+        "Secure Sockets Layer / Transport Layer Security"
+      ],
+      "optionsHi": [
+        "Safe Server Link / Trusted LAN System",
+        "System Security Lock / Transfer Line Service",
+        "Secure Script Language / Token Login Service",
+        "Secure Sockets Layer / Transport Layer Security"
+      ],
+      "correctIndex": 3,
+      "trick": "TLS = SSL ka naya powerful version (lock icon on browser)",
+      "solutionSteps": [
+        "TLS 1.3 is the modern standard encrypting web traffic",
+        "Uses asymmetric handshake to agree on fast symmetric AES keys"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q035",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What does 'CAPTCHA' stand for?",
+      "questionHi": "'CAPTCHA' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Computer Assisted Public Traffic Check Algorithm",
+        "Completely Automated Public Turing test to tell Computers and Humans Apart",
+        "Certified Automated Protection Tool",
+        "Central Access Password Token Check Header App"
+      ],
+      "optionsHi": [
+        "Computer Assisted Public Traffic Check Algorithm",
+        "Completely Automated Public Turing test to tell Computers and Humans Apart",
+        "Certified Automated Protection Tool",
+        "Central Access Password Token Check Header App"
+      ],
+      "correctIndex": 1,
+      "trick": "Bot nahi insaan hoon, traffic light wale dabbe chuno",
+      "solutionSteps": [
+        "Distinguishes humans from automated spam bots",
+        "Modern versions like reCAPTCHA v3 analyze behavior silently"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q036",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is a 'Man-in-the-Middle' (MitM) attack?",
+      "questionHi": "'मैन-इन-द-मिडिल' (MitM) हमला क्या है?",
+      "optionsEn": [
+        "A server runs out of disk space",
+        "An attacker secretly intercepts and possibly alters communication between two parties",
+        "A printer jams midway",
+        "A user forgets their password"
+      ],
+      "optionsHi": [
+        "A server runs out of disk space",
+        "An attacker secretly intercepts and possibly alters communication between two parties",
+        "A printer jams midway",
+        "A user forgets their password"
+      ],
+      "correctIndex": 1,
+      "trick": "Do doston ki phone call beech mein koi teesra sun aur badal raha hai",
+      "solutionSteps": [
+        "Common on unencrypted public Wi-Fi hotspots",
+        "Prevented by HTTPS (TLS) and VPNs"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q037",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is 'SQL Injection' (SQLi)?",
+      "questionHi": "'SQL इंजेक्शन' (SQLi) क्या है?",
+      "optionsEn": [
+        "Injecting malicious SQL statements into user input fields to manipulate or dump a database",
+        "Injecting viruses into JPEG images",
+        "Installing SQL Server via USB",
+        "Sending huge ping packets"
+      ],
+      "optionsHi": [
+        "Injecting malicious SQL statements into user input fields to manipulate or dump a database",
+        "Injecting viruses into JPEG images",
+        "Installing SQL Server via USB",
+        "Sending huge ping packets"
+      ],
+      "correctIndex": 0,
+      "trick": "Login box mein password ki jagah `' OR '1'='1` daal kar tala todna",
+      "solutionSteps": [
+        "Exploits unvalidated input concatenated into SQL queries",
+        "Prevented by parameterized queries / prepared statements"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q038",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is 'Cross-Site Scripting' (XSS)?",
+      "questionHi": "'क्रॉस-साइट स्क्रिप्टिंग' (XSS) क्या है?",
+      "optionsEn": [
+        "Injecting malicious scripts (usually JavaScript) into trusted websites viewed by other users",
+        "Blocking a site using firewall",
+        "Copying CSS files",
+        "Switching between two Wi-Fi bands"
+      ],
+      "optionsHi": [
+        "Injecting malicious scripts (usually JavaScript) into trusted websites viewed by other users",
+        "Blocking a site using firewall",
+        "Copying CSS files",
+        "Switching between two Wi-Fi bands"
+      ],
+      "correctIndex": 0,
+      "trick": "Website ke comment box mein chhupakar JavaScript dal dena",
+      "solutionSteps": [
+        "Can steal session cookies or redirect victims to fake pages",
+        "Prevented by output encoding and Content Security Policy (CSP)"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q039",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is 'Steganography'?",
+      "questionHi": "'स्टेगनोग्राफी' क्या है?",
+      "optionsEn": [
+        "Hiding secret data/messages inside ordinary cover files (like images or audio)",
+        "Scanning barcode labels",
+        "Encrypting Wi-Fi routers",
+        "Deleting files permanently"
+      ],
+      "optionsHi": [
+        "Hiding secret data/messages inside ordinary cover files (like images or audio)",
+        "Scanning barcode labels",
+        "Encrypting Wi-Fi routers",
+        "Deleting files permanently"
+      ],
+      "correctIndex": 0,
+      "trick": "Chhupi hui chithhi photo ke pixel ke andar (koi shak na ho)",
+      "solutionSteps": [
+        "Unlike cryptography (which scrambles text visibly), steganography hides the message's existence",
+        "Often used together with encryption"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q040",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "Which organization is India's national nodal agency for responding to cybersecurity incidents and issuing alerts?",
+      "questionHi": "साइबर सुरक्षा घटनाओं का जवाब देने और अलर्ट जारी करने के लिए भारत की राष्ट्रीय नोडल एजेंसी कौन सी है?",
+      "optionsEn": [
+        "ISRO",
+        "NPCI",
+        "SEBI",
+        "CERT-In (Indian Computer Emergency Response Team)"
+      ],
+      "optionsHi": [
+        "ISRO",
+        "NPCI",
+        "SEBI",
+        "CERT-In (Indian Computer Emergency Response Team)"
+      ],
+      "correctIndex": 3,
+      "trick": "CERT-In = Bharat ka Cyber Fire Brigade (MeitY ke andar)",
+      "solutionSteps": [
+        "Operates under the Ministry of Electronics and IT (MeitY)",
+        "Mandates organizations report major cyber incidents promptly"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q041",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "Which Indian law primarily governs electronic commerce, cybercrime, and digital signatures in India?",
+      "questionHi": "भारत में ई-कॉमर्स, साइबर अपराध और डिजिटल हस्ताक्षर को मुख्य रूप से कौन सा भारतीय कानून नियंत्रित करता है?",
+      "optionsEn": [
+        "Information Technology (IT) Act, 2000",
+        "Cyber Safety Act, 2015",
+        "Telecom Act, 1990",
+        "Digital India Act, 1998"
+      ],
+      "optionsHi": [
+        "Information Technology (IT) Act, 2000",
+        "Cyber Safety Act, 2015",
+        "Telecom Act, 1990",
+        "Digital India Act, 1998"
+      ],
+      "correctIndex": 0,
+      "trick": "IT Act 2000 (baad mein 2008 mein amend hua)",
+      "solutionSteps": [
+        "Provides legal recognition to electronic records and digital signatures",
+        "Defines penalties for hacking, identity theft, and cyber terrorism"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q042",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is India's national helpline number to report financial cyber fraud immediately?",
+      "questionHi": "वित्तीय साइबर धोखाधड़ी की तुरंत रिपोर्ट करने के लिए भारत का राष्ट्रीय हेल्पलाइन नंबर क्या है?",
+      "optionsEn": [
+        "1930",
+        "112",
+        "100",
+        "1098"
+      ],
+      "optionsHi": [
+        "1930",
+        "112",
+        "100",
+        "1098"
+      ],
+      "correctIndex": 0,
+      "trick": "Online fraud hua? Turant 1930 dial karo (golden hour mein paisa freeze)",
+      "solutionSteps": [
+        "Linked with `cybercrime.gov.in` National Cyber Crime Reporting Portal",
+        "Quick reporting helps freeze defrauded funds before withdrawal"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q043",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What is the latest and most secure standard for home/enterprise Wi-Fi encryption?",
+      "questionHi": "घर/एंटरप्राइज Wi-Fi एन्क्रिप्शन के लिए नवीनतम और सबसे सुरक्षित मानक कौन सा है?",
+      "optionsEn": [
+        "WEP",
+        "WPA2-TKIP",
+        "WPA3",
+        "WPA"
+      ],
+      "optionsHi": [
+        "WEP",
+        "WPA2-TKIP",
+        "WPA3",
+        "WPA"
+      ],
+      "correctIndex": 2,
+      "trick": "Order: WEP (kamzor) < WPA < WPA2 < WPA3 (sabse majboot)",
+      "solutionSteps": [
+        "WPA3 uses SAE handshake resisting offline brute-force attacks",
+        "WEP is completely broken and should never be used"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q044",
+      "ruleId": 0,
+      "topic": "CRYPTO",
+      "questionEn": "What does 'VPN' primarily protect when connected to an untrusted café Wi-Fi?",
+      "questionHi": "किसी अविश्वसनीय कैफे Wi-Fi से कनेक्ट होने पर 'VPN' मुख्य रूप से क्या सुरक्षा करता है?",
+      "optionsEn": [
+        "Blocks physical screen shoulder-surfing",
+        "Prevents laptop battery drain",
+        "Encrypts your internet traffic inside a secure tunnel and hides your real IP address",
+        "Makes your Wi-Fi speed 10x faster"
+      ],
+      "optionsHi": [
+        "Blocks physical screen shoulder-surfing",
+        "Prevents laptop battery drain",
+        "Encrypts your internet traffic inside a secure tunnel and hides your real IP address",
+        "Makes your Wi-Fi speed 10x faster"
+      ],
+      "correctIndex": 2,
+      "trick": "Public Wi-Fi pe kaali tinted window wali gaadi = VPN",
+      "solutionSteps": [
+        "Local network snooper sees only encrypted packets",
+        "Does NOT protect against downloading malware voluntarily"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q045",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What does 'IaaS' stand for in Cloud Computing (e.g., AWS EC2, Azure VMs)?",
+      "questionHi": "क्लाउड कंप्यूटिंग में 'IaaS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Interface as a Software",
+        "Infrastructure as a Service",
+        "Internet as a System",
+        "Integration as a Solution"
+      ],
+      "optionsHi": [
+        "Interface as a Software",
+        "Infrastructure as a Service",
+        "Internet as a System",
+        "Integration as a Solution"
+      ],
+      "correctIndex": 1,
+      "trick": "IaaS = Kiraye ki khaali zameen aur bijli (VM, storage, network)",
+      "solutionSteps": [
+        "Cloud provider manages physical servers; customer manages OS, apps, data",
+        "Highest flexibility among the 3 core models"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q046",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What does 'PaaS' stand for in Cloud Computing (e.g., Google App Engine, Heroku)?",
+      "questionHi": "क्लाउड कंप्यूटिंग में 'PaaS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Program as a System",
+        "Platform as a Service",
+        "Processor as a Solution",
+        "Privacy as a Service"
+      ],
+      "optionsHi": [
+        "Program as a System",
+        "Platform as a Service",
+        "Processor as a Solution",
+        "Privacy as a Service"
+      ],
+      "correctIndex": 1,
+      "trick": "PaaS = Ready-made kitchen, bas apna khana (code) pakao",
+      "solutionSteps": [
+        "Provider manages OS and runtime; developer focuses only on code and data",
+        "Speeds up application deployment"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q047",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What does 'SaaS' stand for in Cloud Computing (e.g., Gmail, Google Docs, Microsoft 365)?",
+      "questionHi": "क्लाउड कंप्यूटिंग में 'SaaS' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Storage as a System",
+        "Server as a Service",
+        "Software as a Service",
+        "Security as a Solution"
+      ],
+      "optionsHi": [
+        "Storage as a System",
+        "Server as a Service",
+        "Software as a Service",
+        "Security as a Solution"
+      ],
+      "correctIndex": 2,
+      "trick": "SaaS = Swiggy se bana-banaya pizza khao (seedhe browser mein app)",
+      "solutionSteps": [
+        "End-users just log in and use the ready software over the web",
+        "Zero local server or software maintenance required"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q048",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "Which cloud deployment model combines an on-premises Private Cloud with a third-party Public Cloud?",
+      "questionHi": "कौन सा क्लाउड डिप्लॉयमेंट मॉडल ऑन-प्रिमाइसेस प्राइवेट क्लाउड को थर्ड-पार्टी पब्लिक क्लाउड के साथ जोड़ता है?",
+      "optionsEn": [
+        "Hybrid Cloud",
+        "Personal Cloud",
+        "Edge Cloud",
+        "Community Cloud"
+      ],
+      "optionsHi": [
+        "Hybrid Cloud",
+        "Personal Cloud",
+        "Edge Cloud",
+        "Community Cloud"
+      ],
+      "correctIndex": 0,
+      "trick": "Hybrid = Ghar ki tijori (sensitive data) + kiraye ka godam (burst traffic)",
+      "solutionSteps": [
+        "Organizations keep regulated data privately and burst traffic to public cloud",
+        "Offers balance of security and scalability"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q049",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "Which cloud deployment model is shared exclusively by several organizations with similar compliance/security needs (e.g., banks or universities)?",
+      "questionHi": "कौन सा क्लाउड डिप्लॉयमेंट मॉडल समान सुरक्षा आवश्यकताओं वाले कई संगठनों (जैसे बैंक या विश्वविद्यालय) द्वारा विशेष रूप से साझा किया जाता है?",
+      "optionsEn": [
+        "Single Cloud",
+        "Private Cloud",
+        "Community Cloud",
+        "Public Cloud"
+      ],
+      "optionsHi": [
+        "Single Cloud",
+        "Private Cloud",
+        "Community Cloud",
+        "Public Cloud"
+      ],
+      "correctIndex": 2,
+      "trick": "Community = Ek society ke sabhi banks milkar ek private clubhouse share karein",
+      "solutionSteps": [
+        "Costs are split across member organizations",
+        "Meets shared regulatory standards"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q050",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What is 'Edge Computing'?",
+      "questionHi": "'एज कंप्यूटिंग' (Edge Computing) क्या है?",
+      "optionsEn": [
+        "Browsing on Microsoft Edge only",
+        "Storing backups on tape drives",
+        "Adding extra edges to a chart",
+        "Processing data close to where it is generated (IoT devices) rather than sending everything to a distant cloud"
+      ],
+      "optionsHi": [
+        "Browsing on Microsoft Edge only",
+        "Storing backups on tape drives",
+        "Adding extra edges to a chart",
+        "Processing data close to where it is generated (IoT devices) rather than sending everything to a distant cloud"
+      ],
+      "correctIndex": 3,
+      "trick": "Dimag ko sensor ke paas rakhna (traffic camera wahin number padh le)",
+      "solutionSteps": [
+        "Reduces latency and saves backbone bandwidth",
+        "Critical for autonomous cars, smart factories, and drones"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q051",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What does 'IoT' stand for?",
+      "questionHi": "'IoT' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Index of Technology",
+        "Input Output Terminal",
+        "Internet of Things",
+        "Internal Optical Transfer"
+      ],
+      "optionsHi": [
+        "Index of Technology",
+        "Input Output Terminal",
+        "Internet of Things",
+        "Internal Optical Transfer"
+      ],
+      "correctIndex": 2,
+      "trick": "AC, bulb, smartwatch sabko Internet se jod do = IoT",
+      "solutionSteps": [
+        "Physical devices embedded with sensors, software, and connectivity",
+        "Examples: smart watches, smart meters, CCTV cams"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q052",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What is 'Docker / Containerization' mainly used for in modern cloud software?",
+      "questionHi": "आधुनिक क्लाउड सॉफ्टवेयर में 'डॉकटर / कंटेनराइजेशन' का मुख्य उपयोग क्या है?",
+      "optionsEn": [
+        "Packages an app with all its dependencies so it runs identically anywhere without full VM overhead",
+        "Draws UI graphics",
+        "Blocks phishing emails",
+        "Formats hard disks"
+      ],
+      "optionsHi": [
+        "Packages an app with all its dependencies so it runs identically anywhere without full VM overhead",
+        "Draws UI graphics",
+        "Blocks phishing emails",
+        "Formats hard disks"
+      ],
+      "correctIndex": 0,
+      "trick": "Tiffin box mein sabzi-roti saath pack: jahan kholo wahi exact swaad",
+      "solutionSteps": [
+        "Containers share the host OS kernel, making them much lighter than full VMs",
+        "Boot in milliseconds vs minutes for traditional VMs"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q053",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What is 'Big Data' traditionally characterized by (the core 3 Vs)?",
+      "questionHi": "पारंपरिक रूप से 'बिग डेटा' को किससे पहचाना जाता है (मुख्य 3 V)?",
+      "optionsEn": [
+        "Virtual, Valid, Visible",
+        "Volume, Velocity, and Variety",
+        "Value, Version, Vision",
+        "Voltage, Vector, Voice"
+      ],
+      "optionsHi": [
+        "Virtual, Valid, Visible",
+        "Volume, Velocity, and Variety",
+        "Value, Version, Vision",
+        "Voltage, Vector, Voice"
+      ],
+      "correctIndex": 1,
+      "trick": "3 V yaad rakho: Bahut bada (Volume), Tez (Velocity), Alag-alag roop (Variety)",
+      "solutionSteps": [
+        "Often expanded to 5 Vs adding Veracity and Value",
+        "Requires distributed tools like Hadoop or Apache Spark"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q054",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "Which open-source framework uses HDFS and MapReduce to store and process Big Data across clusters?",
+      "questionHi": "कौन सा ओपन-सोर्स फ़्रेमवर्क क्लस्टरों में बिग डेटा को संग्रहीत और संसाधित करने के लिए HDFS और MapReduce का उपयोग करता है?",
+      "optionsEn": [
+        "Notepad++",
+        "MS Access",
+        "MySQL",
+        "Apache Hadoop"
+      ],
+      "optionsHi": [
+        "Notepad++",
+        "MS Access",
+        "MySQL",
+        "Apache Hadoop"
+      ],
+      "correctIndex": 3,
+      "trick": "Haathi (Hadoop yellow elephant) bada data uthane mein expert",
+      "solutionSteps": [
+        "HDFS splits huge files across commodity servers",
+        "MapReduce processes chunks in parallel"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q055",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What is 'Serverless Computing' (FaaS)?",
+      "questionHi": "'सर्वरलेस कंप्यूटिंग' (FaaS) क्या है?",
+      "optionsEn": [
+        "Using Excel macros offline",
+        "Developers run event-driven functions without provisioning servers; billed only for execution time",
+        "Running code without any hardware anywhere",
+        "Turning off internet routers"
+      ],
+      "optionsHi": [
+        "Using Excel macros offline",
+        "Developers run event-driven functions without provisioning servers; billed only for execution time",
+        "Running code without any hardware anywhere",
+        "Turning off internet routers"
+      ],
+      "correctIndex": 1,
+      "trick": "Server zaroor hai, bas manage karna cloud company ki tension hai",
+      "solutionSteps": [
+        "Example: AWS Lambda, Google Cloud Functions",
+        "Auto-scales to zero when idle"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q056",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What is 'Blockchain' fundamentally?",
+      "questionHi": "'ब्लॉकचेन' मूल रूप से क्या है?",
+      "optionsEn": [
+        "A centralized bank Excel sheet",
+        "A type of antivirus",
+        "A high-speed Wi-Fi router",
+        "A decentralized, immutable distributed ledger of cryptographically linked blocks"
+      ],
+      "optionsHi": [
+        "A centralized bank Excel sheet",
+        "A type of antivirus",
+        "A high-speed Wi-Fi router",
+        "A decentralized, immutable distributed ledger of cryptographically linked blocks"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek register ki copy sabke paas, pichhla panna koi badal nahi sakta",
+      "solutionSteps": [
+        "Each block contains a cryptographic hash of the previous block",
+        "Powers cryptocurrencies, smart contracts, and supply-chain tracking"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q057",
+      "ruleId": 0,
+      "topic": "CLOUD",
+      "questionEn": "What is 'Virtual Reality (VR)' vs 'Augmented Reality (AR)'?",
+      "questionHi": "'वर्चुअल रियलिटी (VR)' और 'ऑगमेंटेड रियलिटी (AR)' में क्या अंतर है?",
+      "optionsEn": [
+        "VR uses only sound",
+        "Both mean the same",
+        "VR immerses you in a fully digital world; AR overlays digital elements onto the real world",
+        "AR blocks the real world completely"
+      ],
+      "optionsHi": [
+        "VR uses only sound",
+        "Both mean the same",
+        "VR immerses you in a fully digital world; AR overlays digital elements onto the real world",
+        "AR blocks the real world completely"
+      ],
+      "correctIndex": 2,
+      "trick": "VR = Headset pehen kar nayi duniya; AR = Asli kamre mein fake sofa dekho (Pokemon Go)",
+      "solutionSteps": [
+        "VR replaces reality (e.g., Meta Quest)",
+        "AR enhances reality (e.g., smartphone camera overlays)"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q058",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "Who is widely regarded as the 'Father of Artificial Intelligence' for coining the term in 1956?",
+      "questionHi": "1956 में 'आर्टिफिशियल इंटेलिजेंस' शब्द गढ़ने के लिए किसे व्यापक रूप से 'AI का जनक' माना जाता है?",
+      "optionsEn": [
+        "Charles Babbage",
+        "Geoffrey Hinton",
+        "Alan Turing",
+        "John McCarthy"
+      ],
+      "optionsHi": [
+        "Charles Babbage",
+        "Geoffrey Hinton",
+        "Alan Turing",
+        "John McCarthy"
+      ],
+      "correctIndex": 3,
+      "trick": "McCarthy ne naam rakha 'AI' (Dartmouth 1956)",
+      "solutionSteps": [
+        "Organized the 1956 Dartmouth Conference launching AI as a field",
+        "Also invented the Lisp programming language"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q059",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is the 'Turing Test' proposed by Alan Turing in 1950 designed to evaluate?",
+      "questionHi": "1950 में एलन ट्यूरिंग द्वारा प्रस्तावित 'ट्यूरिंग टेस्ट' क्या मूल्यांकन करने के लिए डिज़ाइन किया गया है?",
+      "optionsEn": [
+        "Encryption strength of RSA",
+        "Maximum clock speed of a CPU",
+        "Whether a machine can exhibit human-like intelligence indistinguishable from a human in text conversation",
+        "Storage speed of an SSD"
+      ],
+      "optionsHi": [
+        "Encryption strength of RSA",
+        "Maximum clock speed of a CPU",
+        "Whether a machine can exhibit human-like intelligence indistinguishable from a human in text conversation",
+        "Storage speed of an SSD"
+      ],
+      "correctIndex": 2,
+      "trick": "Parde ke peeche insaan hai ya machine? Pehchan na pao toh AI pass",
+      "solutionSteps": [
+        "If a human judge cannot reliably tell machine from human responses, it passes",
+        "Milestone concept in AI philosophy"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q060",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "Which subfield of AI enables computers to learn patterns from data without being explicitly programmed with hard-coded rules?",
+      "questionHi": "AI का कौन सा उपक्षेत्र कंप्यूटरों को स्पष्ट नियमों के बिना डेटा से पैटर्न सीखने में सक्षम बनाता है?",
+      "optionsEn": [
+        "Data Compression",
+        "Firewalling",
+        "Machine Learning (ML)",
+        "Cloud Storage"
+      ],
+      "optionsHi": [
+        "Data Compression",
+        "Firewalling",
+        "Machine Learning (ML)",
+        "Cloud Storage"
+      ],
+      "correctIndex": 2,
+      "trick": "Bacche ko photo dikhakar billi sikhana (rules ratta nahi, patterns seekho)",
+      "solutionSteps": [
+        "Includes Supervised, Unsupervised, and Reinforcement Learning",
+        "Improves accuracy as more quality training data is fed"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q061",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'Supervised Learning' in Machine Learning?",
+      "questionHi": "मशीन लर्निंग में 'सुपरवाइज्ड लर्निंग' क्या है?",
+      "optionsEn": [
+        "Storing files in SQL",
+        "Learning only by trial and error penalties",
+        "Training without any labels",
+        "Training a model using labeled data (both input features and known correct answers)"
+      ],
+      "optionsHi": [
+        "Storing files in SQL",
+        "Learning only by trial and error penalties",
+        "Training without any labels",
+        "Training a model using labeled data (both input features and known correct answers)"
+      ],
+      "correctIndex": 3,
+      "trick": "Teacher ke saath answer sheet (Labels) dekhkar padhai = Supervised",
+      "solutionSteps": [
+        "Used for classification (spam/not spam) and regression (house price)",
+        "Contrast with Unsupervised Learning (unlabeled clustering)"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q062",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'Unsupervised Learning' in Machine Learning?",
+      "questionHi": "मशीन लर्निंग में 'अनसुपरवाइज्ड लर्निंग' क्या है?",
+      "optionsEn": [
+        "Finding hidden patterns or groupings (clusters) in unlabeled data",
+        "Training with exact answer keys",
+        "Running SQL DELETE commands",
+        "Copying human voice directly"
+      ],
+      "optionsHi": [
+        "Finding hidden patterns or groupings (clusters) in unlabeled data",
+        "Training with exact answer keys",
+        "Running SQL DELETE commands",
+        "Copying human voice directly"
+      ],
+      "correctIndex": 0,
+      "trick": "Bina label ke kapde rang ke hisaab se alag dher banana = Clustering",
+      "solutionSteps": [
+        "Classic example: K-Means customer segmentation",
+        "No pre-assigned target outputs are given during training"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q063",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'Reinforcement Learning' (RL)?",
+      "questionHi": "'रीइन्फोर्समेंट लर्निंग' (RL) क्या है?",
+      "optionsEn": [
+        "Sorting emails alphabetically",
+        "Translating words with a dictionary",
+        "Drawing vector lines",
+        "An agent learns optimal actions through trial and error using rewards and penalties"
+      ],
+      "optionsHi": [
+        "Sorting emails alphabetically",
+        "Translating words with a dictionary",
+        "Drawing vector lines",
+        "An agent learns optimal actions through trial and error using rewards and penalties"
+      ],
+      "correctIndex": 3,
+      "trick": "Kutte ko sahi trick pe biscuit (reward), galat pe NO (penalty)",
+      "solutionSteps": [
+        "Used in game-playing AI (AlphaGo) and robotics control",
+        "Maximizes cumulative reward over time"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q064",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What does 'NLP' stand for in Artificial Intelligence?",
+      "questionHi": "आर्टिफिशियल इंटेलिजेंस में 'NLP' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Numeric Logic Program",
+        "Natural Language Processing",
+        "Node Link Path",
+        "Network Layer Protocol"
+      ],
+      "optionsHi": [
+        "Numeric Logic Program",
+        "Natural Language Processing",
+        "Node Link Path",
+        "Network Layer Protocol"
+      ],
+      "correctIndex": 1,
+      "trick": "Computer ko apni aam bol-chal bhasha (Hindi/English) samjhana = NLP",
+      "solutionSteps": [
+        "Powers chatbots, translation, sentiment analysis, and voice assistants",
+        "Careful: in networking, NLP is not used; here it means language AI"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q065",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What does 'LLM' stand for in modern generative AI (e.g., Gemini, GPT, Claude)?",
+      "questionHi": "आधुनिक जनरेटिव AI में 'LLM' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Large Language Model",
+        "Low Latency Memory",
+        "Linear Logic Matrix",
+        "Local Link Manager"
+      ],
+      "optionsHi": [
+        "Large Language Model",
+        "Low Latency Memory",
+        "Linear Logic Matrix",
+        "Local Link Manager"
+      ],
+      "correctIndex": 0,
+      "trick": "Lakhon kitabein padhkar bolne wala bada dimag = LLM",
+      "solutionSteps": [
+        "Built primarily on the Transformer deep-learning architecture",
+        "Trained to predict context-aware next tokens across vast text"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q066",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "Which neural network architecture introduced in Google's 2017 paper 'Attention Is All You Need' powers modern LLMs?",
+      "questionHi": "Google के 2017 पेपर 'Attention Is All You Need' में प्रस्तुत कौन सा न्यूरल नेटवर्क आर्किटेक्चर आधुनिक LLM को शक्ति देता है?",
+      "optionsEn": [
+        "Transformer",
+        "Perceptron",
+        "K-Means",
+        "Decision Tree"
+      ],
+      "optionsHi": [
+        "Transformer",
+        "Perceptron",
+        "K-Means",
+        "Decision Tree"
+      ],
+      "correctIndex": 0,
+      "trick": "Transformer = Self-attention se poora sentence ek saath samjho",
+      "solutionSteps": [
+        "Self-attention weighs importance of every word relative to others",
+        "Replaced slower sequential RNN/LSTM bottlenecks for scaling"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q067",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'Deep Learning' (DL)?",
+      "questionHi": "'डीप लर्निंग' (DL) क्या है?",
+      "optionsEn": [
+        "Searching deep web websites",
+        "A subset of Machine Learning using multi-layered Artificial Neural Networks",
+        "Encrypting folders 10 times",
+        "Storing data deep underground"
+      ],
+      "optionsHi": [
+        "Searching deep web websites",
+        "A subset of Machine Learning using multi-layered Artificial Neural Networks",
+        "Encrypting folders 10 times",
+        "Storing data deep underground"
+      ],
+      "correctIndex": 1,
+      "trick": "AI ke andar ML, ML ke andar Deep Learning (kai hidden layers)",
+      "solutionSteps": [
+        "Layers extract hierarchical features (edges -> shapes -> faces)",
+        "Excels at images, speech, video, and language tasks"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q068",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'AI Hallucination'?",
+      "questionHi": "'AI हैलुसिनेशन' क्या है?",
+      "optionsEn": [
+        "When a robot loses battery",
+        "When a hard disk fails",
+        "When a monitor flickers",
+        "When an AI model confidently generates false, fabricated, or unsupported information"
+      ],
+      "optionsHi": [
+        "When a robot loses battery",
+        "When a hard disk fails",
+        "When a monitor flickers",
+        "When an AI model confidently generates false, fabricated, or unsupported information"
+      ],
+      "correctIndex": 3,
+      "trick": "AI ne bina jaane poore confidence se galat gappa maar diya",
+      "solutionSteps": [
+        "Happens because LLMs predict plausible text rather than querying truth directly",
+        "Grounding with verified search/citations mitigates it"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q069",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'Computer Vision' in AI?",
+      "questionHi": "AI में 'कंप्यूटर विज़न' क्या है?",
+      "optionsEn": [
+        "Enabling computers to interpret and understand visual information from images and videos",
+        "Connecting HDMI cables",
+        "Increasing screen brightness",
+        "Fixing blurry glasses"
+      ],
+      "optionsHi": [
+        "Enabling computers to interpret and understand visual information from images and videos",
+        "Connecting HDMI cables",
+        "Increasing screen brightness",
+        "Fixing blurry glasses"
+      ],
+      "correctIndex": 0,
+      "trick": "Computer ki aankhein (face unlock, number plate reader)",
+      "solutionSteps": [
+        "Uses Convolutional Neural Networks (CNNs) or Vision Transformers",
+        "Applications include medical imaging, OCR, and autonomous driving"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q070",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'Overfitting' in Machine Learning?",
+      "questionHi": "मशीन लर्निंग में 'ओवरफिटिंग' क्या है?",
+      "optionsEn": [
+        "When RAM is full",
+        "When a model memorizes training data too closely and performs poorly on unseen test data",
+        "When a CPU gets too hot",
+        "When a file exceeds disk size"
+      ],
+      "optionsHi": [
+        "When RAM is full",
+        "When a model memorizes training data too closely and performs poorly on unseen test data",
+        "When a CPU gets too hot",
+        "When a file exceeds disk size"
+      ],
+      "correctIndex": 1,
+      "trick": "Exam ke sample paper ratta maar liye, par naye sawal par phans gaye = Overfitting",
+      "solutionSteps": [
+        "High accuracy on training set, low accuracy on real-world data",
+        "Fixed with more data, regularization, or simpler models"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q071",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What is 'RAG' (Retrieval-Augmented Generation) in modern AI apps?",
+      "questionHi": "आधुनिक AI ऐप्स में 'RAG' (रिट्रीवल-ऑगमेंटेड जनरेशन) क्या है?",
+      "optionsEn": [
+        "Generating random passwords",
+        "Fetching verified external documents at query time to ground an LLM's response",
+        "Removing graphics cards",
+        "Compressing audio files"
+      ],
+      "optionsHi": [
+        "Generating random passwords",
+        "Fetching verified external documents at query time to ground an LLM's response",
+        "Removing graphics cards",
+        "Compressing audio files"
+      ],
+      "correctIndex": 1,
+      "trick": "Open-book exam: pehle sahi panna dhoondho (Retrieve), phir jawab likho (Generate)",
+      "solutionSteps": [
+        "Reduces hallucinations and adds up-to-date private knowledge",
+        "Avoids constantly retraining the entire LLM"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q072",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What specialized processor is widely preferred over CPUs for training large AI neural networks due to massive parallel cores?",
+      "questionHi": "बड़े पैमाने पर समानांतर कोर के कारण बड़े AI न्यूरल नेटवर्क के प्रशिक्षण के लिए CPU की तुलना में किस विशेष प्रोसेसर को प्राथमिकता दी जाती है?",
+      "optionsEn": [
+        "GPU (Graphics Processing Unit) / TPU",
+        "Southbridge",
+        "Sound Card",
+        "SMPS"
+      ],
+      "optionsHi": [
+        "GPU (Graphics Processing Unit) / TPU",
+        "Southbridge",
+        "Sound Card",
+        "SMPS"
+      ],
+      "correctIndex": 0,
+      "trick": "CPU = 4 smart doctors; GPU = 5000 workers ek saath matrix math karo",
+      "solutionSteps": [
+        "Matrix multiplications dominate deep learning workloads",
+        "TPUs (Tensor Processing Units) are Google's custom AI accelerators"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q073",
+      "ruleId": 0,
+      "topic": "AI",
+      "questionEn": "What was IBM's historic supercomputer/AI system that defeated world chess champion Garry Kasparov in 1997?",
+      "questionHi": "1997 में विश्व शतरंज चैंपियन गैरी कास्परोव को हराने वाला IBM का ऐतिहासिक सुपरकंप्यूटर/AI सिस्टम कौन सा था?",
+      "optionsEn": [
+        "AlphaGo",
+        "ELIZA",
+        "Watson",
+        "Deep Blue"
+      ],
+      "optionsHi": [
+        "AlphaGo",
+        "ELIZA",
+        "Watson",
+        "Deep Blue"
+      ],
+      "correctIndex": 3,
+      "trick": "Deep Blue ne Chess (1997) jeeta; AlphaGo ne Go jeeta",
+      "solutionSteps": [
+        "IBM Watson later won Jeopardy! in 2011",
+        "DeepMind's AlphaGo beat Lee Sedol in Go in 2016"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q074",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Which was India's FIRST indigenously built supercomputer, unveiled in 1991 by C-DAC?",
+      "questionHi": "1991 में C-DAC द्वारा अनावरण किया गया भारत का पहला स्वदेशी रूप से निर्मित सुपरकंप्यूटर कौन सा था?",
+      "optionsEn": [
+        "PARAM 8000",
+        "AIRAWAT",
+        "PARAM Shivay",
+        "Pratyush"
+      ],
+      "optionsHi": [
+        "PARAM 8000",
+        "AIRAWAT",
+        "PARAM Shivay",
+        "Pratyush"
+      ],
+      "correctIndex": 0,
+      "trick": "PARAM 8000 = Bharat ka pehla shaktishali supercomputer (1991, Pune)",
+      "solutionSteps": [
+        "Built by C-DAC under leadership of Dr. Vijay Bhatkar",
+        "Triggered after US denied export of Cray supercomputers"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q075",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Who is famously honored as the 'Father of Indian Supercomputing' for leading the PARAM 8000 project?",
+      "questionHi": "PARAM 8000 परियोजना का नेतृत्व करने के लिए किसे 'भारतीय सुपरकंप्यूटिंग का जनक' कहा जाता है?",
+      "optionsEn": [
+        "Nandan Nilekani",
+        "Narayana Murthy",
+        "Dr. A.P.J. Abdul Kalam",
+        "Dr. Vijay Bhatkar"
+      ],
+      "optionsHi": [
+        "Nandan Nilekani",
+        "Narayana Murthy",
+        "Dr. A.P.J. Abdul Kalam",
+        "Dr. Vijay Bhatkar"
+      ],
+      "correctIndex": 3,
+      "trick": "PARAM ke peeche dimag = Dr. Vijay Bhatkar",
+      "solutionSteps": [
+        "Led C-DAC Pune in developing India's first parallel supercomputer",
+        "Awarded Padma Bhushan for pioneering computing work"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q076",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Which organization developed the PARAM series of supercomputers in India?",
+      "questionHi": "भारत में सुपरकंप्यूटर की PARAM श्रृंखला किस संगठन ने विकसित की?",
+      "optionsEn": [
+        "DRDO",
+        "NIC",
+        "ISRO",
+        "C-DAC (Centre for Development of Advanced Computing)"
+      ],
+      "optionsHi": [
+        "DRDO",
+        "NIC",
+        "ISRO",
+        "C-DAC (Centre for Development of Advanced Computing)"
+      ],
+      "correctIndex": 3,
+      "trick": "PARAM = C-DAC Pune (MeitY ke andar)",
+      "solutionSteps": [
+        "Headquartered in Pune, Maharashtra",
+        "Also leads the National Supercomputing Mission (NSM) with IISc Bengaluru"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q077",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Which unit is universally used to measure the computing performance/speed of Supercomputers?",
+      "questionHi": "सुपरकंप्यूटर की कंप्यूटिंग क्षमता/गति को मापने के लिए सार्वभौमिक रूप से किस इकाई का उपयोग किया जाता है?",
+      "optionsEn": [
+        "GHz",
+        "FLOPS (Floating Point Operations Per Second)",
+        "DPI",
+        "MIPS"
+      ],
+      "optionsHi": [
+        "GHz",
+        "FLOPS (Floating Point Operations Per Second)",
+        "DPI",
+        "MIPS"
+      ],
+      "correctIndex": 1,
+      "trick": "Supercomputer ka meter = FLOPS (PetaFLOPS / ExaFLOPS)",
+      "solutionSteps": [
+        "Modern top supercomputers operate at ExaFLOPS (10^18 ops/sec)",
+        "PC CPUs are usually quoted in GHz instead"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q078",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Which Indian AI supercomputer installed at C-DAC Pune topped India's rankings in the TOP500 list in 2023?",
+      "questionHi": "C-DAC पुणे में स्थापित किस भारतीय AI सुपरकंप्यूटर ने 2023 में TOP500 सूची में भारत में शीर्ष स्थान प्राप्त किया?",
+      "optionsEn": [
+        "Anupam",
+        "AIRAWAT",
+        "EKA",
+        "PARAM 8000"
+      ],
+      "optionsHi": [
+        "Anupam",
+        "AIRAWAT",
+        "EKA",
+        "PARAM 8000"
+      ],
+      "correctIndex": 1,
+      "trick": "Indra ka hathi = AIRAWAT (Bharat ka bada AI supercomputer)",
+      "solutionSteps": [
+        "AIRAWAT-PSAI ranked #75 globally on the TOP500 list in May 2023",
+        "Purpose-built for India's National AI Mission workloads"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q079",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Which was India's first supercomputer deployed under the National Supercomputing Mission (NSM) at IIT (BHU) Varanasi in 2019?",
+      "questionHi": "2019 में IIT (BHU) वाराणसी में राष्ट्रीय सुपरकंप्यूटिंग मिशन (NSM) के तहत तैनात भारत का पहला सुपरकंप्यूटर कौन सा था?",
+      "optionsEn": [
+        "PARAM Shivay",
+        "PARAM Siddhi",
+        "PARAM Ganga",
+        "PARAM Ananta"
+      ],
+      "optionsHi": [
+        "PARAM Shivay",
+        "PARAM Siddhi",
+        "PARAM Ganga",
+        "PARAM Ananta"
+      ],
+      "correctIndex": 0,
+      "trick": "Kashi (Varanasi) mein pehla NSM = PARAM Shivay",
+      "solutionSteps": [
+        "Built indigenously by C-DAC at 838 TeraFLOPS capacity",
+        "Followed by PARAM Shakti (IIT Kharagpur), PARAM Brahma (IISER Pune), etc."
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q080",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Which supercomputer built by C-DAC at IISc Bengaluru is among India's largest academic supercomputers under NSM?",
+      "questionHi": "NSM के तहत IISc बेंगलुरु में स्थापित भारत के सबसे बड़े शैक्षणिक सुपरकंप्यूटरों में से कौन सा है?",
+      "optionsEn": [
+        "PARAM Yuva",
+        "PARAM 8000",
+        "PARAM Pravega",
+        "SAGA-220"
+      ],
+      "optionsHi": [
+        "PARAM Yuva",
+        "PARAM 8000",
+        "PARAM Pravega",
+        "SAGA-220"
+      ],
+      "correctIndex": 2,
+      "trick": "IISc Bengaluru = PARAM Pravega (3.3 PetaFLOPS)",
+      "solutionSteps": [
+        "Installed in 2022 with peak speed of 3.3 PetaFLOPS",
+        "Powers aerospace, genomics, and climate modeling research"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q081",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Where is 'PARAM Ganga' supercomputer installed?",
+      "questionHi": "'PARAM गंगा' सुपरकंप्यूटर कहाँ स्थापित है?",
+      "optionsEn": [
+        "IIT Delhi",
+        "IIT Roorkee",
+        "IIT Madras",
+        "IIT Bombay"
+      ],
+      "optionsHi": [
+        "IIT Delhi",
+        "IIT Roorkee",
+        "IIT Madras",
+        "IIT Bombay"
+      ],
+      "correctIndex": 1,
+      "trick": "Ganga ke paas wala IIT = IIT Roorkee",
+      "solutionSteps": [
+        "1.66 PetaFLOPS system commissioned under NSM in 2022",
+        "Note: PARAM Kamrupa is at IIT Guwahati; PARAM Porul at NIT Tiruchirappalli"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q082",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Which Indian supercomputer series is installed at IITM Pune primarily for weather and monsoon forecasting?",
+      "questionHi": "मौसम और मानसून के पूर्वानुमान के लिए मुख्य रूप से IITM पुणे में कौन सी भारतीय सुपरकंप्यूटर श्रृंखला स्थापित की गई है?",
+      "optionsEn": [
+        "PARAM 8000",
+        "EKA",
+        "Shakti",
+        "Pratyush (and Arka)"
+      ],
+      "optionsHi": [
+        "PARAM 8000",
+        "EKA",
+        "Shakti",
+        "Pratyush (and Arka)"
+      ],
+      "correctIndex": 3,
+      "trick": "Pratyush = Surya (Mausam/Monsoon forecast ka supercomputer)",
+      "solutionSteps": [
+        "Ministry of Earth Sciences uses Pratyush (IITM Pune) and Mihir (NCMRWF Noida)",
+        "In 2024, Arka & Arunika HPC upgrades were unveiled for weather modeling"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q083",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "What is the name of the first supercomputer in the world built by Seymour Cray in 1964/1976?",
+      "questionHi": "विश्व के पहले सुपरकंप्यूटर के रूप में प्रसिद्ध और सेमूर क्रे द्वारा निर्मित सिस्टम कौन सा है?",
+      "optionsEn": [
+        "UNIVAC",
+        "IBM 701",
+        "ENIAC",
+        "CDC 6600 (1964) / Cray-1 (1976)"
+      ],
+      "optionsHi": [
+        "UNIVAC",
+        "IBM 701",
+        "ENIAC",
+        "CDC 6600 (1964) / Cray-1 (1976)"
+      ],
+      "correctIndex": 3,
+      "trick": "Cray = Father of Supercomputing globally",
+      "solutionSteps": [
+        "Seymour Cray designed CDC 6600 (widely called first supercomputer)",
+        "Cray-1 introduced vector processing iconically"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q084",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "Who is globally known as the 'Father of Supercomputing'?",
+      "questionHi": "वैश्विक स्तर पर किसे 'सुपरकंप्यूटिंग का जनक' कहा जाता है?",
+      "optionsEn": [
+        "Alan Turing",
+        "Vint Cerf",
+        "Charles Babbage",
+        "Seymour Cray"
+      ],
+      "optionsHi": [
+        "Alan Turing",
+        "Vint Cerf",
+        "Charles Babbage",
+        "Seymour Cray"
+      ],
+      "correctIndex": 3,
+      "trick": "Bharat mein Bhatkar, Duniya mein Seymour Cray",
+      "solutionSteps": [
+        "Designed pioneering CDC and Cray vector supercomputers",
+        "Transformed high-performance scientific computing"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q085",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "What does 'HPC' stand for in the context of supercomputers like Arka and PARAM?",
+      "questionHi": "अर्क और परम जैसे सुपरकंप्यूटर के संदर्भ में 'HPC' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Hybrid Personal Computer",
+        "High-Performance Computing",
+        "Hardware Port Controller",
+        "High-Power Circuit"
+      ],
+      "optionsHi": [
+        "Hybrid Personal Computer",
+        "High-Performance Computing",
+        "Hardware Port Controller",
+        "High-Power Circuit"
+      ],
+      "correctIndex": 1,
+      "trick": "HPC = High-Performance Computing (bade scientists ka kaam)",
+      "solutionSteps": [
+        "Clusters thousands of CPU/GPU nodes in parallel",
+        "Used for weather, drug discovery, astrophysics, and AI"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q086",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "What is 'Quantum Computing's' basic unit of information (analogous to a classical bit)?",
+      "questionHi": "'क्वांटम कंप्यूटिंग' की मूल सूचना इकाई (क्लासिकल बिट के समान) क्या है?",
+      "optionsEn": [
+        "Pixel",
+        "Qubit (Quantum Bit)",
+        "Nibble",
+        "Byte"
+      ],
+      "optionsHi": [
+        "Pixel",
+        "Qubit (Quantum Bit)",
+        "Nibble",
+        "Byte"
+      ],
+      "correctIndex": 1,
+      "trick": "Normal bit = 0 ya 1; Qubit = dono ek saath (Superposition)",
+      "solutionSteps": [
+        "Superposition and entanglement let Qubits explore many states simultaneously",
+        "Promising for chemistry simulation and cryptography"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q087",
+      "ruleId": 0,
+      "topic": "INDIA_SC",
+      "questionEn": "What is India's National Mission focused on developing quantum computers, communication, and sensors?",
+      "questionHi": "क्वांटम कंप्यूटर, संचार और सेंसर विकसित करने पर केंद्रित भारत का राष्ट्रीय मिशन कौन सा है?",
+      "optionsEn": [
+        "BharatNet",
+        "Make in India",
+        "Digital India",
+        "National Quantum Mission (NQM)"
+      ],
+      "optionsHi": [
+        "BharatNet",
+        "Make in India",
+        "Digital India",
+        "National Quantum Mission (NQM)"
+      ],
+      "correctIndex": 3,
+      "trick": "NQM = 2023 mein approved ₹6003 crore quantum mission (DST)",
+      "solutionSteps": [
+        "Run by Department of Science and Technology (DST) from 2023-2031",
+        "Aims to build intermediate-scale quantum computers of 50-1000 physical qubits"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q088",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What is India's digital payment instant inter-bank system launched by NPCI in 2016?",
+      "questionHi": "2016 में NPCI द्वारा लॉन्च की गई भारत की त्वरित अंतर-बैंक डिजिटल भुगतान प्रणाली कौन सी है?",
+      "optionsEn": [
+        "RTGS",
+        "NEFT",
+        "UPI (Unified Payments Interface)",
+        "IMPS"
+      ],
+      "optionsHi": [
+        "RTGS",
+        "NEFT",
+        "UPI (Unified Payments Interface)",
+        "IMPS"
+      ],
+      "correctIndex": 2,
+      "trick": "UPI = Phone pe scan karo, turant paisa pahuncho (24x7 free)",
+      "solutionSteps": [
+        "Real-time mobile payment system linking multiple bank accounts",
+        "Built by National Payments Corporation of India (NPCI)"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q089",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What is India's indigenous digital locker service launched under Digital India to store authentic e-documents (DL, Aadhaar, marksheets)?",
+      "questionHi": "प्रामाणिक ई-दस्तावेज़ (DL, आधार, मार्कशीट) संग्रहीत करने के लिए डिजिटल इंडिया के तहत लॉन्च की गई भारत की स्वदेशी डिजिटल लॉकर सेवा कौन सी है?",
+      "optionsEn": [
+        "Google Drive",
+        "OneDrive",
+        "DigiLocker",
+        "Dropbox"
+      ],
+      "optionsHi": [
+        "Google Drive",
+        "OneDrive",
+        "DigiLocker",
+        "Dropbox"
+      ],
+      "correctIndex": 2,
+      "trick": "DigiLocker = Sarkari mobile almari (original papers valid under IT Act)",
+      "solutionSteps": [
+        "Issued documents are legally equivalent to physical originals",
+        "Linked directly with Aadhaar for identity verification"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q090",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What is the name of India's indigenous 64-bit RISC-V microprocessor developed by IIT Madras?",
+      "questionHi": "IIT मद्रास द्वारा विकसित भारत के स्वदेशी 64-bit RISC-V माइक्रोप्रोसेसर का नाम क्या है?",
+      "optionsEn": [
+        "BHIM",
+        "VIKRAM",
+        "SHAKTI",
+        "ARYA"
+      ],
+      "optionsHi": [
+        "BHIM",
+        "VIKRAM",
+        "SHAKTI",
+        "ARYA"
+      ],
+      "correctIndex": 2,
+      "trick": "Shakti = IIT Madras ka Desi Chip; VEGA = C-DAC ka chip",
+      "solutionSteps": [
+        "Open-source RISC-V architecture reduces foreign chip dependence",
+        "Suitable for IoT, defense, and embedded systems"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q091",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What does '5G' primarily improve over '4G LTE' in mobile networks?",
+      "questionHi": "मोबाइल नेटवर्क में '5G' मुख्य रूप से '4G LTE' की तुलना में क्या सुधार करता है?",
+      "optionsEn": [
+        "Ultra-low latency, much higher peak speeds, and massive device density",
+        "Only phone battery life",
+        "Removes need for antennas",
+        "Eliminates SIM cards"
+      ],
+      "optionsHi": [
+        "Ultra-low latency, much higher peak speeds, and massive device density",
+        "Only phone battery life",
+        "Removes need for antennas",
+        "Eliminates SIM cards"
+      ],
+      "correctIndex": 0,
+      "trick": "5G = Instant response (1 ms latency) + gigabit speed",
+      "solutionSteps": [
+        "Enables remote surgery, self-driving cars, and dense smart cities",
+        "Uses wider spectrum including mmWave and mid-band frequencies"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q092",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What is 'Green Computing'?",
+      "questionHi": "'ग्रीन कंप्यूटिंग' क्या है?",
+      "optionsEn": [
+        "Environmentally sustainable design, manufacture, use, and disposal of computers and e-waste",
+        "Printing on green paper",
+        "Using Linux instead of Windows",
+        "Using only green desktop wallpapers"
+      ],
+      "optionsHi": [
+        "Environmentally sustainable design, manufacture, use, and disposal of computers and e-waste",
+        "Printing on green paper",
+        "Using Linux instead of Windows",
+        "Using only green desktop wallpapers"
+      ],
+      "correctIndex": 0,
+      "trick": "Kam bijli kharcha + sahi e-waste recycling = Green Computing",
+      "solutionSteps": [
+        "Involves energy-efficient chips, sleep modes, and responsible recycling",
+        "Reduces data-center carbon footprint"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q093",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "Which phenomenon describes unwanted discarded electronics (old phones, monitors, batteries) posing toxic hazards if improperly dumped?",
+      "questionHi": "कौन सी घटना अनुचित तरीके से फेंके गए पुराने इलेक्ट्रॉनिक्स (फ़ोन, मॉनिटर, बैटरी) से उत्पन्न विषाक्त खतरों का वर्णन करती है?",
+      "optionsEn": [
+        "Spooling",
+        "Phishing",
+        "Fragmentation",
+        "E-Waste (Electronic Waste)"
+      ],
+      "optionsHi": [
+        "Spooling",
+        "Phishing",
+        "Fragmentation",
+        "E-Waste (Electronic Waste)"
+      ],
+      "correctIndex": 3,
+      "trick": "E-Waste = Lead, mercury wale purane gadgets",
+      "solutionSteps": [
+        "Must be recycled at authorized e-waste dismantlers",
+        "Improper burning releases toxic heavy metals into soil and air"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q094",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What does 'RFID' (used in Indian FASTag highway tolls) stand for?",
+      "questionHi": "भारतीय FASTag हाईवे टोल में उपयोग किए जाने वाले 'RFID' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Rapid Fiber Internet Device",
+        "Radio Frequency Identification",
+        "Remote File Index Data",
+        "Regional Fast ID"
+      ],
+      "optionsHi": [
+        "Rapid Fiber Internet Device",
+        "Radio Frequency Identification",
+        "Remote File Index Data",
+        "Regional Fast ID"
+      ],
+      "correctIndex": 1,
+      "trick": "FASTag = Gaadi ke sheeshe se radio signal padhkar auto toll",
+      "solutionSteps": [
+        "Uses passive tag (no battery) activated by overhead reader's radio waves",
+        "Eliminates stopping at toll plazas"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q095",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What does 'QR' in QR Code (used widely in UPI payments) stand for?",
+      "questionHi": "UPI भुगतान में व्यापक रूप से उपयोग किए जाने वाले QR कोड में 'QR' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Query Register",
+        "Quick Response",
+        "Quantum Reader",
+        "Quality Record"
+      ],
+      "optionsHi": [
+        "Query Register",
+        "Quick Response",
+        "Quantum Reader",
+        "Quality Record"
+      ],
+      "correctIndex": 1,
+      "trick": "QR = Quick Response (ek second mein scan)",
+      "solutionSteps": [
+        "2D matrix barcode invented by Denso Wave in Japan (1994)",
+        "Stores far more data than traditional 1D vertical barcodes"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q096",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What does 'NFC' (used in tap-to-pay cards and smartphones) stand for?",
+      "questionHi": "टैप-टू-पे कार्ड और स्मार्टफोन में उपयोग किए जाने वाले 'NFC' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Next Frequency Channel",
+        "Network File Control",
+        "Near Field Communication",
+        "Node Frame Check"
+      ],
+      "optionsHi": [
+        "Next Frequency Channel",
+        "Network File Control",
+        "Near Field Communication",
+        "Node Frame Check"
+      ],
+      "correctIndex": 2,
+      "trick": "NFC = Phone satakar pay karo (~4 cm range)",
+      "solutionSteps": [
+        "Short-range high-frequency (13.56 MHz) wireless tech",
+        "Powering Google Pay Tap, Metro smart cards, and Apple Pay"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q097",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What is 'Biometric Authentication'?",
+      "questionHi": "'बायोमेट्रिक ऑथेंटिकेशन' क्या है?",
+      "optionsEn": [
+        "Scanning a paper ID card",
+        "Using a two-word password",
+        "Verifying identity using unique physical or behavioral traits like fingerprints, iris, or face",
+        "Receiving an SMS OTP"
+      ],
+      "optionsHi": [
+        "Scanning a paper ID card",
+        "Using a two-word password",
+        "Verifying identity using unique physical or behavioral traits like fingerprints, iris, or face",
+        "Receiving an SMS OTP"
+      ],
+      "correctIndex": 2,
+      "trick": "Sharir ke unique nishan (Aadhaar fingerprint/iris) = Biometric",
+      "solutionSteps": [
+        "Falls under the 'Something You Are' factor in MFA",
+        "Cannot be forgotten, though harder to reset if compromised"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q098",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What is 'Zero Trust Architecture' in modern cybersecurity?",
+      "questionHi": "आधुनिक साइबर सुरक्षा में 'ज़ीरो ट्रस्ट आर्किटेक्चर' क्या है?",
+      "optionsEn": [
+        "Deleting all passwords",
+        "Blocking all internet access permanently",
+        "Using only free antivirus",
+        "Security model following 'Never Trust, Always Verify' for every user and device inside or outside the network"
+      ],
+      "optionsHi": [
+        "Deleting all passwords",
+        "Blocking all internet access permanently",
+        "Using only free antivirus",
+        "Security model following 'Never Trust, Always Verify' for every user and device inside or outside the network"
+      ],
+      "correctIndex": 3,
+      "trick": "Ghar ke andar wale par bhi bharosa nahi — har baar ID check karo",
+      "solutionSteps": [
+        "Requires continuous authentication, least privilege, and micro-segmentation",
+        "Eliminates implicit trust inside corporate LANs"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q099",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "What is 'Cloud Elasticity' vs 'Scalability'?",
+      "questionHi": "क्लाउड कंप्यूटिंग में 'इलास्टिसिटी' क्या दर्शाती है?",
+      "optionsEn": [
+        "Moving data to tape drives",
+        "Automatically expanding AND shrinking computing resources dynamically as real-time demand changes",
+        "Permanently buying bigger servers",
+        "Deleting unused cloud accounts"
+      ],
+      "optionsHi": [
+        "Moving data to tape drives",
+        "Automatically expanding AND shrinking computing resources dynamically as real-time demand changes",
+        "Permanently buying bigger servers",
+        "Deleting unused cloud accounts"
+      ],
+      "correctIndex": 1,
+      "trick": "Rubber band (Elasticity) = Diwali sale pe bada, sale khatam toh chhota",
+      "solutionSteps": [
+        "Saves cost by releasing idle capacity automatically",
+        "Scalability covers handling growth smoothly over time"
+      ]
+    },
+    {
+      "id": "comp_cyber_ai_modern_100_q100",
+      "ruleId": 0,
+      "topic": "MODERN",
+      "questionEn": "Which Indian government portal lets citizens report cybercrime complaints online 24x7?",
+      "questionHi": "कौन सा भारतीय सरकारी पोर्टल नागरिकों को 24x7 ऑनलाइन साइबर अपराध की शिकायत दर्ज करने की सुविधा देता है?",
+      "optionsEn": [
+        "cybercrime.gov.in",
+        "india.gov.in",
+        "digilocker.gov.in",
+        "nic.in"
+      ],
+      "optionsHi": [
+        "cybercrime.gov.in",
+        "india.gov.in",
+        "digilocker.gov.in",
+        "nic.in"
+      ],
+      "correctIndex": 0,
+      "trick": "Report karna ho online thagi? cybercrime.gov.in + helpline 1930",
+      "solutionSteps": [
+        "Managed by Ministry of Home Affairs (I4C)",
+        "Dedicated fast-track section for financial fraud and women/child safety"
+      ]
+    }
+  ]
+}

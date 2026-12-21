@@ -1,0 +1,2515 @@
+{
+  "id": "comp_msoffice_shortcuts_100",
+  "section": "computer",
+  "subject": "Computer Awareness",
+  "title": "MS Office, Excel Formulas & Shortcuts (100 Qs)",
+  "subtitle": "Word, Excel, PowerPoint, F1-F12 & Extensions",
+  "tier": "mains",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "comp_msoffice_shortcuts_100_q001",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "In MS Word, what is the keyboard shortcut to open the 'Find and Replace' dialog box directly on the Replace tab?",
+      "questionHi": "MS Word में 'Find and Replace' डायलॉग बॉक्स को सीधे Replace टैब पर खोलने का कीबोर्ड शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + F",
+        "Ctrl + H",
+        "Ctrl + R",
+        "Ctrl + G"
+      ],
+      "optionsHi": [
+        "Ctrl + F",
+        "Ctrl + H",
+        "Ctrl + R",
+        "Ctrl + G"
+      ],
+      "correctIndex": 1,
+      "trick": "H for Hatao aur naya lagao (Replace)",
+      "solutionSteps": [
+        "Ctrl + H opens Find and Replace on the Replace tab",
+        "Ctrl + F opens Find navigation pane; Ctrl + G opens Go To"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q002",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which keyboard shortcut aligns selected text to 'Justify' (even left and right edges) in MS Word?",
+      "questionHi": "MS Word में चयनित टेक्स्ट को 'जस्टिफाई' (बाएँ और दाएँ दोनों किनारों को बराबर) करने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + R",
+        "Ctrl + L",
+        "Ctrl + J",
+        "Ctrl + E"
+      ],
+      "optionsHi": [
+        "Ctrl + R",
+        "Ctrl + L",
+        "Ctrl + J",
+        "Ctrl + E"
+      ],
+      "correctIndex": 2,
+      "trick": "J = Justify, E = Center, L = Left, R = Right",
+      "solutionSteps": [
+        "Ctrl + J evenly distributes text between left and right margins",
+        "Ctrl + E centers text because Ctrl + C is reserved for Copy"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q003",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut to insert a manual Page Break in MS Word?",
+      "questionHi": "MS Word में मैन्युअल पेज ब्रेक डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + Shift + Enter",
+        "Ctrl + Enter",
+        "Alt + Enter",
+        "Shift + Enter"
+      ],
+      "optionsHi": [
+        "Ctrl + Shift + Enter",
+        "Ctrl + Enter",
+        "Alt + Enter",
+        "Shift + Enter"
+      ],
+      "correctIndex": 1,
+      "trick": "Ctrl + Enter = Naye page par entry maro",
+      "solutionSteps": [
+        "Ctrl + Enter forces text after cursor onto the next page",
+        "Shift + Enter creates only a soft line break in the same paragraph"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q004",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "In MS Word, what does pressing the F7 key do?",
+      "questionHi": "MS Word में F7 कुंजी दबाने से क्या होता है?",
+      "optionsEn": [
+        "Opens Spelling and Grammar check",
+        "Opens Save As dialog",
+        "Repeats last action",
+        "Opens Help menu"
+      ],
+      "optionsHi": [
+        "Opens Spelling and Grammar check",
+        "Opens Save As dialog",
+        "Repeats last action",
+        "Opens Help menu"
+      ],
+      "correctIndex": 0,
+      "trick": "F7 matlab 7 din ki galtiyan pakdo (Spelling check)",
+      "solutionSteps": [
+        "F7 launches Editor/Spelling & Grammar review",
+        "Shift + F7 opens the Thesaurus"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q005",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which shortcut opens the Thesaurus (synonyms and antonyms) in MS Word?",
+      "questionHi": "MS Word में थिसॉरस (समानार्थी और विलोम शब्द) खोलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "F7",
+        "Alt + F7",
+        "Ctrl + F7",
+        "Shift + F7"
+      ],
+      "optionsHi": [
+        "F7",
+        "Alt + F7",
+        "Ctrl + F7",
+        "Shift + F7"
+      ],
+      "correctIndex": 3,
+      "trick": "F7 Spelling, Shift lagao toh Synonym (Thesaurus)",
+      "solutionSteps": [
+        "Shift + F7 looks up synonyms for the selected word",
+        "F7 alone checks spelling and grammar"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q006",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "In MS Word, what does selecting text and pressing Ctrl + Shift + > do?",
+      "questionHi": "MS Word में टेक्स्ट चुनकर Ctrl + Shift + > दबाने से क्या होता है?",
+      "optionsEn": [
+        "Decreases font size",
+        "Makes text subscript",
+        "Increases font size to the next preset size in the list",
+        "Opens Font dialog box"
+      ],
+      "optionsHi": [
+        "Decreases font size",
+        "Makes text subscript",
+        "Increases font size to the next preset size in the list",
+        "Opens Font dialog box"
+      ],
+      "correctIndex": 2,
+      "trick": "> matlab bada karo, < matlab chhota karo",
+      "solutionSteps": [
+        "Ctrl + Shift + > steps up through font dropdown sizes",
+        "Ctrl + ] increases font size by exactly 1 point"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q007",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut in MS Word to increase font size by exactly 1 point?",
+      "questionHi": "MS Word में फ़ॉन्ट आकार को ठीक 1 पॉइंट बढ़ाने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + Up",
+        "Ctrl + ]",
+        "Ctrl + +",
+        "Ctrl + ["
+      ],
+      "optionsHi": [
+        "Ctrl + Up",
+        "Ctrl + ]",
+        "Ctrl + +",
+        "Ctrl + ["
+      ],
+      "correctIndex": 1,
+      "trick": "Right bracket ] aage badhaye (+1pt), Left [ peeche ghataaye (-1pt)",
+      "solutionSteps": [
+        "Ctrl + ] bumps font size +1 pt precisely",
+        "Ctrl + [ lowers font size by 1 pt"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q008",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "In MS Word, what is 'Gutter Margin'?",
+      "questionHi": "MS Word में 'गटर मार्जिन' क्या होता है?",
+      "optionsEn": [
+        "Extra margin space added to the side or top edge for book binding",
+        "Margin reserved for page numbers only",
+        "Empty space at the bottom footer",
+        "Space between two columns of text"
+      ],
+      "optionsHi": [
+        "Extra margin space added to the side or top edge for book binding",
+        "Margin reserved for page numbers only",
+        "Empty space at the bottom footer",
+        "Space between two columns of text"
+      ],
+      "correctIndex": 0,
+      "trick": "Gutter matlab kitab ki silai/binding ke liye extra jagah",
+      "solutionSteps": [
+        "Gutter ensures binding/stapling does not hide printed text",
+        "It can be positioned on the Left or Top edge"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q009",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which MS Word feature lets you copy formatting (font, color, size) from one piece of text and apply it to another?",
+      "questionHi": "MS Word की कौन सी सुविधा एक टेक्स्ट की फ़ॉर्मेटिंग (फ़ॉन्ट, रंग, आकार) को कॉपी करके दूसरे पर लागू करती है?",
+      "optionsEn": [
+        "Mail Merge",
+        "Track Changes",
+        "Format Painter",
+        "Macro"
+      ],
+      "optionsHi": [
+        "Mail Merge",
+        "Track Changes",
+        "Format Painter",
+        "Macro"
+      ],
+      "correctIndex": 2,
+      "trick": "Brush jaise ek rang uthao, dusre par paint karo",
+      "solutionSteps": [
+        "Click Format Painter once to apply once; double-click to apply repeatedly",
+        "Shortcuts: Ctrl+Shift+C (copy format) and Ctrl+Shift+V (paste format)"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q010",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the default file extension of a modern MS Word document (Office 2007 and later)?",
+      "questionHi": "आधुनिक MS Word दस्तावेज़ (Office 2007 और उसके बाद) का डिफ़ॉल्ट फ़ाइल एक्सटेंशन क्या है?",
+      "optionsEn": [
+        ".doc",
+        ".docm",
+        ".dotx",
+        ".docx"
+      ],
+      "optionsHi": [
+        ".doc",
+        ".docm",
+        ".dotx",
+        ".docx"
+      ],
+      "correctIndex": 3,
+      "trick": "x = XML based modern format (2007+), m = Macro-enabled",
+      "solutionSteps": [
+        ".docx is default standard Word document",
+        ".doc was used in Word 97-2003; .docm allows macros"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q011",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the file extension for a macro-enabled MS Word document?",
+      "questionHi": "मैक्रो-सक्षम MS Word दस्तावेज़ का फ़ाइल एक्सटेंशन क्या है?",
+      "optionsEn": [
+        ".dotm",
+        ".docx",
+        ".docm",
+        ".rtf"
+      ],
+      "optionsHi": [
+        ".dotm",
+        ".docx",
+        ".docm",
+        ".rtf"
+      ],
+      "correctIndex": 2,
+      "trick": "Last mein 'm' matlab Macro chalu hai",
+      "solutionSteps": [
+        ".docm stores VBA macros safely separated from .docx",
+        ".dotm is a macro-enabled Word template"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q012",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which keyboard shortcut creates a Hanging Indent in MS Word?",
+      "questionHi": "MS Word में हैंगिंग इंडेंट बनाने का कीबोर्ड शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + T",
+        "Ctrl + M",
+        "Ctrl + Tab",
+        "Ctrl + Q"
+      ],
+      "optionsHi": [
+        "Ctrl + T",
+        "Ctrl + M",
+        "Ctrl + Tab",
+        "Ctrl + Q"
+      ],
+      "correctIndex": 0,
+      "trick": "T matlab latka hua (Hanging): pehli line bahar, baaki andar",
+      "solutionSteps": [
+        "Ctrl + T keeps line 1 flush left and indents subsequent lines",
+        "Ctrl + M indents the entire paragraph together"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q013",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What does pressing Ctrl + K do in MS Word, Excel, and PowerPoint?",
+      "questionHi": "MS Word, Excel और PowerPoint में Ctrl + K दबाने से क्या होता है?",
+      "optionsEn": [
+        "Opens Keep Notes",
+        "Clears formatting",
+        "Inserts a Hyperlink",
+        "Kills/deletes the current line"
+      ],
+      "optionsHi": [
+        "Opens Keep Notes",
+        "Clears formatting",
+        "Inserts a Hyperlink",
+        "Kills/deletes the current line"
+      ],
+      "correctIndex": 2,
+      "trick": "K for link ka aakhiri letter (Hyperlink)",
+      "solutionSteps": [
+        "Ctrl + K opens the Insert Hyperlink dialog box",
+        "Lets you link to URLs, files, or bookmarks"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q014",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut to insert Subscript (like H2O) in MS Word?",
+      "questionHi": "MS Word में सबस्क्रिप्ट (जैसे H₂O) डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + -",
+        "Ctrl + Shift + +",
+        "Alt + =",
+        "Ctrl + ="
+      ],
+      "optionsHi": [
+        "Ctrl + -",
+        "Ctrl + Shift + +",
+        "Alt + =",
+        "Ctrl + ="
+      ],
+      "correctIndex": 3,
+      "trick": "Neeche (=) Subscript, Upar Shift (+) Superscript",
+      "solutionSteps": [
+        "Ctrl + = lowers selected text slightly below baseline",
+        "Ctrl + Shift + + raises text as Superscript (e.g., x²)"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q015",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut to insert Superscript (like x²) in MS Word?",
+      "questionHi": "MS Word में सुपरस्क्रिप्ट (जैसे x²) डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + =",
+        "Alt + Shift + +",
+        "Ctrl + Shift + +",
+        "Ctrl + ^"
+      ],
+      "optionsHi": [
+        "Ctrl + =",
+        "Alt + Shift + +",
+        "Ctrl + Shift + +",
+        "Ctrl + ^"
+      ],
+      "correctIndex": 2,
+      "trick": "Shift dabao toh text upar udd gaya (Superscript)",
+      "solutionSteps": [
+        "Ctrl + Shift + + raises selected characters above baseline",
+        "Ctrl + = returns text to normal or applies Subscript"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q016",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut for Double Line Spacing in MS Word?",
+      "questionHi": "MS Word में डबल लाइन स्पेसिंग का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + 2",
+        "Ctrl + 1",
+        "Ctrl + D",
+        "Ctrl + 5"
+      ],
+      "optionsHi": [
+        "Ctrl + 2",
+        "Ctrl + 1",
+        "Ctrl + D",
+        "Ctrl + 5"
+      ],
+      "correctIndex": 0,
+      "trick": "1 = Single, 2 = Double, 5 = 1.5 line spacing",
+      "solutionSteps": [
+        "Ctrl + 2 applies double spacing to selected paragraph",
+        "Ctrl + 5 applies 1.5 line spacing"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q017",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut for 1.5 Line Spacing in MS Word?",
+      "questionHi": "MS Word में 1.5 लाइन स्पेसिंग का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + 5",
+        "Ctrl + 2",
+        "Alt + 5",
+        "Ctrl + 1.5"
+      ],
+      "optionsHi": [
+        "Ctrl + 5",
+        "Ctrl + 2",
+        "Alt + 5",
+        "Ctrl + 1.5"
+      ],
+      "correctIndex": 0,
+      "trick": "5 matlab 1.5 line spacing, 2 matlab double",
+      "solutionSteps": [
+        "Press Ctrl + 1 for single, Ctrl + 2 for double, Ctrl + 5 for 1.5",
+        "Very frequently asked in SSC and RRB exams"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q018",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "In MS Word, what happens when you click the left mouse button three times rapidly on a paragraph?",
+      "questionHi": "MS Word में किसी पैराग्राफ पर बाएँ माउस बटन को तेज़ी से तीन बार क्लिक करने पर क्या होता है?",
+      "optionsEn": [
+        "Deletes the sentence",
+        "Selects the entire paragraph",
+        "Selects one word",
+        "Selects the entire document"
+      ],
+      "optionsHi": [
+        "Deletes the sentence",
+        "Selects the entire paragraph",
+        "Selects one word",
+        "Selects the entire document"
+      ],
+      "correctIndex": 1,
+      "trick": "1=Cursor, 2=Word, 3=Paragraph (3 baar click matlab poora para)",
+      "solutionSteps": [
+        "Double-click selects a single word",
+        "Triple-click inside text selects the entire paragraph"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q019",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which MS Word feature is used to create personalized letters or envelopes for hundreds of recipients using one template and a data list?",
+      "questionHi": "एक टेम्पलेट और डेटा सूची का उपयोग करके सैकड़ों प्राप्तकर्ताओं के लिए व्यक्तिगत पत्र या लिफाफे बनाने के लिए किस MS Word सुविधा का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Track Changes",
+        "Cross-reference",
+        "Mail Merge",
+        "Macro"
+      ],
+      "optionsHi": [
+        "Track Changes",
+        "Cross-reference",
+        "Mail Merge",
+        "Macro"
+      ],
+      "correctIndex": 2,
+      "trick": "Ek shaadi ka card template + 500 guests ki Excel list = Mail Merge",
+      "solutionSteps": [
+        "Mail Merge combines a main document with a recipient data source",
+        "Generates customized letters, labels, or emails automatically"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q020",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut to open the Font dialog box in MS Word?",
+      "questionHi": "MS Word में फ़ॉन्ट डायलॉग बॉक्स खोलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + T",
+        "Ctrl + Shift + P",
+        "Ctrl + F",
+        "Ctrl + D"
+      ],
+      "optionsHi": [
+        "Ctrl + T",
+        "Ctrl + Shift + P",
+        "Ctrl + F",
+        "Ctrl + D"
+      ],
+      "correctIndex": 3,
+      "trick": "D matlab Design/Font Dialog box",
+      "solutionSteps": [
+        "Ctrl + D opens Font formatting options (size, effects, spacing)",
+        "In browsers, Ctrl + D bookmarks a page instead"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q021",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the minimum and maximum font size selectable from the MS Word font dropdown list?",
+      "questionHi": "MS Word के फ़ॉन्ट ड्रॉपडाउन सूची से चयन करने योग्य न्यूनतम और अधिकतम फ़ॉन्ट आकार क्या है?",
+      "optionsEn": [
+        "10 to 96",
+        "1 to 100",
+        "8 to 72",
+        "6 to 64"
+      ],
+      "optionsHi": [
+        "10 to 96",
+        "1 to 100",
+        "8 to 72",
+        "6 to 64"
+      ],
+      "correctIndex": 2,
+      "trick": "Dropdown list 8 se 72, par type karke 1 se 1638 tak jaa sakte ho",
+      "solutionSteps": [
+        "Dropdown menu displays 8 pt minimum and 72 pt maximum",
+        "Manually typing accepts sizes from 1 pt to 1638 pt"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q022",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the minimum and maximum zoom percentage in MS Word?",
+      "questionHi": "MS Word में न्यूनतम और अधिकतम ज़ूम प्रतिशत क्या है?",
+      "optionsEn": [
+        "10% to 400%",
+        "10% to 500%",
+        "50% to 200%",
+        "25% to 500%"
+      ],
+      "optionsHi": [
+        "10% to 400%",
+        "10% to 500%",
+        "50% to 200%",
+        "25% to 500%"
+      ],
+      "correctIndex": 1,
+      "trick": "Word bada zoom (500%), Excel aur PPT max 400%",
+      "solutionSteps": [
+        "MS Word supports 10% min to 500% max zoom",
+        "Excel and PowerPoint support 10% to 400%"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q023",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is 'Drop Cap' in MS Word?",
+      "questionHi": "MS Word में 'ड्रॉप कैप' क्या होता है?",
+      "optionsEn": [
+        "Reducing font size automatically",
+        "A large decorative capital letter at the beginning of a paragraph",
+        "Lowering text as subscript",
+        "Making all letters lowercase"
+      ],
+      "optionsHi": [
+        "Reducing font size automatically",
+        "A large decorative capital letter at the beginning of a paragraph",
+        "Lowering text as subscript",
+        "Making all letters lowercase"
+      ],
+      "correctIndex": 1,
+      "trick": "Akhbar ke pehle paragraph ka bada design wala letter = Drop Cap",
+      "solutionSteps": [
+        "Drop Cap drops across multiple lines (default 3 lines, max 10)",
+        "Found under the Insert tab"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q024",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which shortcut cycles selected text through UPPERCASE, lowercase, and Capitalize Each Word in MS Word?",
+      "questionHi": "MS Word में चयनित टेक्स्ट को UPPERCASE, lowercase और Capitalize Each Word के बीच बदलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Alt + F3",
+        "Shift + F3",
+        "Ctrl + F3",
+        "Ctrl + Shift + A"
+      ],
+      "optionsHi": [
+        "Alt + F3",
+        "Shift + F3",
+        "Ctrl + F3",
+        "Ctrl + Shift + A"
+      ],
+      "correctIndex": 1,
+      "trick": "Shift + F3 matlab teen rang (case) badlo",
+      "solutionSteps": [
+        "Each press toggles case: lowercase -> Capitalize -> UPPERCASE",
+        "Note: Ctrl + Shift + A toggles All Caps only"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q025",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut to insert the current Date in MS Word?",
+      "questionHi": "MS Word में वर्तमान तिथि (Date) डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Alt + Shift + D",
+        "Ctrl + ;",
+        "Alt + D",
+        "Ctrl + D"
+      ],
+      "optionsHi": [
+        "Alt + Shift + D",
+        "Ctrl + ;",
+        "Alt + D",
+        "Ctrl + D"
+      ],
+      "correctIndex": 0,
+      "trick": "Word mein Alt + Shift + D (Date) / T (Time); Excel mein Ctrl + ;",
+      "solutionSteps": [
+        "Alt + Shift + D inserts a dynamic Date field in Word",
+        "Excel uses Ctrl + ; for static date"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q026",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the default orientation of a new blank page in MS Word?",
+      "questionHi": "MS Word में एक नए खाली पेज का डिफ़ॉल्ट ओरिएंटेशन क्या होता है?",
+      "optionsEn": [
+        "Portrait",
+        "A3 Horizontal",
+        "Landscape",
+        "Square"
+      ],
+      "optionsHi": [
+        "Portrait",
+        "A3 Horizontal",
+        "Landscape",
+        "Square"
+      ],
+      "correctIndex": 0,
+      "trick": "Khada page Portrait (Word), Leta page Landscape (PowerPoint)",
+      "solutionSteps": [
+        "Portrait means height is greater than width",
+        "Landscape means width is greater than height"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q027",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which shortcut copies only the formatting without changing the text itself in MS Word?",
+      "questionHi": "MS Word में केवल फ़ॉर्मेटिंग को कॉपी करने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Alt + Shift + C",
+        "Ctrl + Alt + C",
+        "Ctrl + C",
+        "Ctrl + Shift + C"
+      ],
+      "optionsHi": [
+        "Alt + Shift + C",
+        "Ctrl + Alt + C",
+        "Ctrl + C",
+        "Ctrl + Shift + C"
+      ],
+      "correctIndex": 3,
+      "trick": "Copy mein Shift lagao = sirf style/rang copy (Format Painter)",
+      "solutionSteps": [
+        "Ctrl + Shift + C copies formatting",
+        "Ctrl + Shift + V pastes that formatting onto target text"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q028",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut to clear all formatting from selected text in MS Word?",
+      "questionHi": "MS Word में चयनित टेक्स्ट से सभी फ़ॉर्मेटिंग हटाने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Shift + Spacebar",
+        "Ctrl + Delete",
+        "Ctrl + Spacebar",
+        "Ctrl + Backspace"
+      ],
+      "optionsHi": [
+        "Shift + Spacebar",
+        "Ctrl + Delete",
+        "Ctrl + Spacebar",
+        "Ctrl + Backspace"
+      ],
+      "correctIndex": 2,
+      "trick": "Spacebar dabao, sab style saaf (normal plain text)",
+      "solutionSteps": [
+        "Ctrl + Spacebar removes character formatting like bold/color/size",
+        "Ctrl + Q clears paragraph formatting"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q029",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "Which shortcut toggles 'Track Changes' on or off in MS Word?",
+      "questionHi": "MS Word में 'ट्रैक चेंजेस' को चालू या बंद करने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + E",
+        "Ctrl + Shift + E",
+        "Alt + E",
+        "Ctrl + Shift + T"
+      ],
+      "optionsHi": [
+        "Ctrl + E",
+        "Ctrl + Shift + E",
+        "Alt + E",
+        "Ctrl + Shift + T"
+      ],
+      "correctIndex": 1,
+      "trick": "E matlab Edit track karo (Track Changes)",
+      "solutionSteps": [
+        "Track Changes records insertions, deletions, and formatting edits",
+        "Useful for collaborative document reviews"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q030",
+      "ruleId": 0,
+      "topic": "MS_WORD",
+      "questionEn": "What is the shortcut to print preview / Print menu in MS Word?",
+      "questionHi": "MS Word में प्रिंट प्रीव्यू / प्रिंट मेन्यू खोलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + P",
+        "F12",
+        "Alt + P",
+        "Ctrl + Shift + P"
+      ],
+      "optionsHi": [
+        "Ctrl + P",
+        "F12",
+        "Alt + P",
+        "Ctrl + Shift + P"
+      ],
+      "correctIndex": 0,
+      "trick": "P for Print aur Print Preview (dono saath modern Office mein)",
+      "solutionSteps": [
+        "Ctrl + P opens the backstage Print tab with live preview",
+        "Ctrl + F2 also opens Print Preview"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q031",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "In MS Excel, what is the intersection of a row and a column called?",
+      "questionHi": "MS Excel में एक पंक्ति (row) और एक स्तंभ (column) के प्रतिच्छेदन को क्या कहते हैं?",
+      "optionsEn": [
+        "Range",
+        "Field",
+        "Sheet",
+        "Cell"
+      ],
+      "optionsHi": [
+        "Range",
+        "Field",
+        "Sheet",
+        "Cell"
+      ],
+      "correctIndex": 3,
+      "trick": "Row aur Column mile toh ek dibba (Cell) bana jaise A1",
+      "solutionSteps": [
+        "Each cell has a unique address combining column letter and row number",
+        "Active cell has a thick green border"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q032",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Every formula or function in MS Excel MUST begin with which symbol?",
+      "questionHi": "MS Excel में प्रत्येक फ़ॉर्मूला या फ़ंक्शन किस प्रतीक से शुरू होना चाहिए?",
+      "optionsEn": [
+        "= (Equals)",
+        "@ (At)",
+        "+ (Plus)",
+        "$ (Dollar)"
+      ],
+      "optionsHi": [
+        "= (Equals)",
+        "@ (At)",
+        "+ (Plus)",
+        "$ (Dollar)"
+      ],
+      "correctIndex": 0,
+      "trick": "Excel ko jagao '=' lagao",
+      "solutionSteps": [
+        "= tells Excel to evaluate the following expression as a formula",
+        "Without =, Excel treats it as plain text"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q033",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What is the maximum number of rows and columns in an MS Excel worksheet (2007 and later)?",
+      "questionHi": "MS Excel वर्कशीट (2007 और उसके बाद) में पंक्तियों (rows) और स्तंभों (columns) की अधिकतम संख्या क्या है?",
+      "optionsEn": [
+        "1,000,000 rows and 16,000 columns",
+        "1,048,576 rows and 16,384 columns",
+        "65,536 rows and 256 columns",
+        "100,000 rows and 10,000 columns"
+      ],
+      "optionsHi": [
+        "1,000,000 rows and 16,000 columns",
+        "1,048,576 rows and 16,384 columns",
+        "65,536 rows and 256 columns",
+        "100,000 rows and 10,000 columns"
+      ],
+      "correctIndex": 1,
+      "trick": "Last cell XFD1048576: 2^20 rows, 2^14 columns",
+      "solutionSteps": [
+        "Excel 2007+ (.xlsx) ends at row 1,048,576 and column XFD",
+        "Older .xls had 65,536 rows and 256 columns (IV)"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q034",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What is the address of the very last (bottom-right) cell in a modern MS Excel worksheet?",
+      "questionHi": "आधुनिक MS Excel वर्कशीट में अंतिम (सबसे नीचे-दाएँ) सेल का पता क्या है?",
+      "optionsEn": [
+        "ZZ1000000",
+        "IV65536",
+        "XFE1048576",
+        "XFD1048576"
+      ],
+      "optionsHi": [
+        "ZZ1000000",
+        "IV65536",
+        "XFE1048576",
+        "XFD1048576"
+      ],
+      "correctIndex": 3,
+      "trick": "Last column XFD (16,384), Last row 1048576",
+      "solutionSteps": [
+        "Columns go A-Z, AA-ZZ, AAA-XFD",
+        "Old .xls ended at IV65536"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q035",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel cell reference `$A$1` represent?",
+      "questionHi": "Excel सेल संदर्भ `$A$1` क्या दर्शाता है?",
+      "optionsEn": [
+        "Absolute Cell Reference",
+        "Mixed Cell Reference",
+        "Relative Cell Reference",
+        "Circular Reference"
+      ],
+      "optionsHi": [
+        "Absolute Cell Reference",
+        "Mixed Cell Reference",
+        "Relative Cell Reference",
+        "Circular Reference"
+      ],
+      "correctIndex": 0,
+      "trick": "Dollar ($) lag gaya matlab tala (lock) lag gaya, hilna mana hai",
+      "solutionSteps": [
+        "$A$1 locks both column A and row 1 when dragged/copied",
+        "A$1 or $A1 are Mixed References; A1 is Relative"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q036",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which function key toggles through Relative, Absolute, and Mixed cell references while editing a formula in Excel?",
+      "questionHi": "Excel में फ़ॉर्मूला संपादित करते समय कौन सी फ़ंक्शन कुंजी Relative, Absolute और Mixed सेल संदर्भों के बीच टॉगल करती है?",
+      "optionsEn": [
+        "F9",
+        "F2",
+        "F4",
+        "F11"
+      ],
+      "optionsHi": [
+        "F9",
+        "F2",
+        "F4",
+        "F11"
+      ],
+      "correctIndex": 2,
+      "trick": "F4 = Four-way dollar lock (A1 -> $A$1 -> A$1 -> $A1)",
+      "solutionSteps": [
+        "Select reference in formula bar and press F4 repeatedly",
+        "Outside edit mode, F4 repeats the last action"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q037",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What will the Excel formula `=SUM(10, 20, \"30\", TRUE)` evaluate to?",
+      "questionHi": "Excel फ़ॉर्मूला `=SUM(10, 20, \"30\", TRUE)` का परिणाम क्या होगा?",
+      "optionsEn": [
+        "30",
+        "60",
+        "61",
+        "#VALUE!"
+      ],
+      "optionsHi": [
+        "30",
+        "60",
+        "61",
+        "#VALUE!"
+      ],
+      "correctIndex": 2,
+      "trick": "Direct arguments mein \"30\" aur TRUE (1) bhi jood jaate hain",
+      "solutionSteps": [
+        "In SUM's direct argument list, numeric strings (\"30\") and TRUE (1) coerce to numbers",
+        "10 + 20 + 30 + 1 = 61 (cell ranges ignore text/booleans)"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q038",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What will the Excel formula `=AVERAGE(10, 20, 30, 40)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=AVERAGE(10, 20, 30, 40)` का परिणाम क्या होगा?",
+      "optionsEn": [
+        "20",
+        "25",
+        "100",
+        "30"
+      ],
+      "optionsHi": [
+        "20",
+        "25",
+        "100",
+        "30"
+      ],
+      "correctIndex": 1,
+      "trick": "Sum 100 / 4 numbers = 25",
+      "solutionSteps": [
+        "AVERAGE adds numeric values (10+20+30+40=100)",
+        "Divides by count of numeric values (4) = 25"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q039",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=ROUND(123.456, 2)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=ROUND(123.456, 2)` क्या लौटाएगा?",
+      "optionsEn": [
+        "123.4",
+        "123.46",
+        "123.5",
+        "123.45"
+      ],
+      "optionsHi": [
+        "123.4",
+        "123.46",
+        "123.5",
+        "123.45"
+      ],
+      "correctIndex": 1,
+      "trick": "2 decimal tak rakhna, teesra digit 6 (>=5) toh aage badhao",
+      "solutionSteps": [
+        "Looks at the 3rd decimal digit (6 >= 5) and rounds up 5 to 6",
+        "Result is 123.46"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q040",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=ROUND(1234, -2)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=ROUND(1234, -2)` क्या लौटाएगा?",
+      "optionsEn": [
+        "1000",
+        "1200",
+        "1230",
+        "1300"
+      ],
+      "optionsHi": [
+        "1000",
+        "1200",
+        "1230",
+        "1300"
+      ],
+      "correctIndex": 1,
+      "trick": "-2 matlab last 2 digits ko zero karke nearest 100 pe round karo",
+      "solutionSteps": [
+        "Negative num_digits rounds to the left of the decimal point",
+        "1234 is closer to 1200 than 1300"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q041",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=CEILING(17, 5)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=CEILING(17, 5)` क्या लौटाएगा?",
+      "optionsEn": [
+        "15",
+        "17",
+        "25",
+        "20"
+      ],
+      "optionsHi": [
+        "15",
+        "17",
+        "25",
+        "20"
+      ],
+      "correctIndex": 3,
+      "trick": "Ceiling matlab upar ki chhat (17 ke upar 5 ka next multiple = 20)",
+      "solutionSteps": [
+        "CEILING rounds up away from zero to nearest multiple of significance (5)",
+        "Multiples of 5 are 15, 20... so next up is 20"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q042",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=FLOOR(17, 5)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=FLOOR(17, 5)` क्या लौटाएगा?",
+      "optionsEn": [
+        "15",
+        "17",
+        "20",
+        "10"
+      ],
+      "optionsHi": [
+        "15",
+        "17",
+        "20",
+        "10"
+      ],
+      "correctIndex": 0,
+      "trick": "Floor matlab neeche ka farsh (17 ke neeche 5 ka multiple = 15)",
+      "solutionSteps": [
+        "FLOOR rounds down toward zero to nearest multiple of significance (5)",
+        "Below 17, nearest multiple of 5 is 15"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q043",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=MOD(17, 5)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=MOD(17, 5)` क्या लौटाएगा?",
+      "optionsEn": [
+        "5",
+        "3",
+        "3.4",
+        "2"
+      ],
+      "optionsHi": [
+        "5",
+        "3",
+        "3.4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "trick": "MOD matlab bhag dene ke baad bacha hua sheshphal (remainder)",
+      "solutionSteps": [
+        "17 divided by 5 gives quotient 3 and remainder 2",
+        "MOD always returns the remainder"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q044",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=FACT(5)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=FACT(5)` क्या लौटाएगा?",
+      "optionsEn": [
+        "25",
+        "60",
+        "720",
+        "120"
+      ],
+      "optionsHi": [
+        "25",
+        "60",
+        "720",
+        "120"
+      ],
+      "correctIndex": 3,
+      "trick": "5! = 5 x 4 x 3 x 2 x 1 = 120",
+      "solutionSteps": [
+        "FACT calculates the factorial of a non-negative integer",
+        "5*4*3*2*1 = 120"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q045",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=POWER(2, 5)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=POWER(2, 5)` क्या लौटाएगा?",
+      "optionsEn": [
+        "64",
+        "32",
+        "16",
+        "10"
+      ],
+      "optionsHi": [
+        "64",
+        "32",
+        "16",
+        "10"
+      ],
+      "correctIndex": 1,
+      "trick": "2 ki power 5: 2x2x2x2x2 = 32",
+      "solutionSteps": [
+        "POWER(number, power) raises number to the exponent",
+        "Equivalent to writing `=2^5`"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q046",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=LEN(\"RRB PO 2026\")` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=LEN(\"RRB PO 2026\")` क्या लौटाएगा?",
+      "optionsEn": [
+        "12",
+        "9",
+        "10",
+        "11"
+      ],
+      "optionsHi": [
+        "12",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctIndex": 3,
+      "trick": "LEN har letter + SPACE sab ginta hai: R-R-B- -P-O- -2-0-2-6 = 11",
+      "solutionSteps": [
+        "LEN counts all characters including spaces and digits",
+        "3 + 1(space) + 2 + 1(space) + 4 = 11"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q047",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=LEFT(\"COMPUTER\", 4)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=LEFT(\"COMPUTER\", 4)` क्या लौटाएगा?",
+      "optionsEn": [
+        "MPUT",
+        "UTER",
+        "COMP",
+        "COM"
+      ],
+      "optionsHi": [
+        "MPUT",
+        "UTER",
+        "COMP",
+        "COM"
+      ],
+      "correctIndex": 2,
+      "trick": "Left side se pehle 4 akshar nikaalo: C-O-M-P",
+      "solutionSteps": [
+        "LEFT(text, n) extracts n characters from the start",
+        "RIGHT extracts from the end"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q048",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=MID(\"BANKING\", 2, 3)` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=MID(\"BANKING\", 2, 3)` क्या लौटाएगा?",
+      "optionsEn": [
+        "ANK",
+        "NKI",
+        "BAN",
+        "ING"
+      ],
+      "optionsHi": [
+        "ANK",
+        "NKI",
+        "BAN",
+        "ING"
+      ],
+      "correctIndex": 0,
+      "trick": "2nd letter 'A' se shuru hokar 3 letter uthao: A-N-K",
+      "solutionSteps": [
+        "MID(text, start_num, num_chars) uses 1-based indexing",
+        "Characters 2, 3, and 4 are A, N, K"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q049",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What is the difference between `COUNT` and `COUNTA` in MS Excel?",
+      "questionHi": "MS Excel में `COUNT` और `COUNTA` के बीच क्या अंतर है?",
+      "optionsEn": [
+        "COUNT counts text only",
+        "COUNTA counts only blank cells",
+        "Both work identically",
+        "COUNT counts only numeric cells; COUNTA counts all non-empty cells"
+      ],
+      "optionsHi": [
+        "COUNT counts text only",
+        "COUNTA counts only blank cells",
+        "Both work identically",
+        "COUNT counts only numeric cells; COUNTA counts all non-empty cells"
+      ],
+      "correctIndex": 3,
+      "trick": "COUNTA mein A = All (numbers + text sab gino, sirf blank chhodo)",
+      "solutionSteps": [
+        "COUNT ignores text, blanks, and logical values in ranges",
+        "COUNTBLANK counts only empty cells"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q050",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel error appears when you try to divide a number by zero or an empty cell?",
+      "questionHi": "जब आप किसी संख्या को शून्य या खाली सेल से विभाजित करने का प्रयास करते हैं तो कौन सी Excel त्रुटि दिखाई देती है?",
+      "optionsEn": [
+        "#DIV/0!",
+        "#VALUE!",
+        "#REF!",
+        "#N/A"
+      ],
+      "optionsHi": [
+        "#DIV/0!",
+        "#VALUE!",
+        "#REF!",
+        "#N/A"
+      ],
+      "correctIndex": 0,
+      "trick": "Zero se bhag dene par Excel bolta hai #DIV/0!",
+      "solutionSteps": [
+        "Empty cells evaluate as 0 in division",
+        "Check denominator with IFERROR or IF before dividing"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q051",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel error occurs when a formula references a cell that has been deleted?",
+      "questionHi": "जब कोई फ़ॉर्मूला किसी हटाए गए सेल को संदर्भित करता है, तो कौन सी Excel त्रुटि होती है?",
+      "optionsEn": [
+        "#NUM!",
+        "#N/A",
+        "#NAME?",
+        "#REF!"
+      ],
+      "optionsHi": [
+        "#NUM!",
+        "#N/A",
+        "#NAME?",
+        "#REF!"
+      ],
+      "correctIndex": 3,
+      "trick": "REF matlab reference hi delete ho gaya",
+      "solutionSteps": [
+        "#REF! signals an invalid cell reference",
+        "Occurs after deleting referenced rows, columns, or sheets"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q052",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel error occurs when Excel does not recognize a misspelled function name (e.g., `=SMU(A1:A5)`)?",
+      "questionHi": "जब Excel किसी गलत वर्तनी वाले फ़ंक्शन नाम (जैसे `=SMU(A1:A5)`) को पहचान नहीं पाता है, तो कौन सी त्रुटि होती है?",
+      "optionsEn": [
+        "#NULL!",
+        "#NAME?",
+        "#REF!",
+        "#VALUE!"
+      ],
+      "optionsHi": [
+        "#NULL!",
+        "#NAME?",
+        "#REF!",
+        "#VALUE!"
+      ],
+      "correctIndex": 1,
+      "trick": "Function ka NAAM galat likha toh #NAME?",
+      "solutionSteps": [
+        "Excel cannot match the unknown identifier to a built-in function",
+        "Also happens if text isn't wrapped in double quotes"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q053",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does `#####` displayed inside an Excel cell mean?",
+      "questionHi": "Excel सेल के अंदर `#####` दिखने का क्या अर्थ है?",
+      "optionsEn": [
+        "Cell is password protected",
+        "Circular reference detected",
+        "Formula syntax error",
+        "The column is too narrow to display the numeric/date value"
+      ],
+      "optionsHi": [
+        "Cell is password protected",
+        "Circular reference detected",
+        "Formula syntax error",
+        "The column is too narrow to display the numeric/date value"
+      ],
+      "correctIndex": 3,
+      "trick": "Column chhota hai aur number bada — column chaudha karo",
+      "solutionSteps": [
+        "Widen the column or double-click the column header border",
+        "Also appears for negative date/time values"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q054",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel shortcut inserts the current static Date into a cell?",
+      "questionHi": "Excel सेल में वर्तमान स्थिर तिथि (Date) डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Alt + Shift + D",
+        "Ctrl + D",
+        "Ctrl + ;",
+        "Ctrl + Shift + ;"
+      ],
+      "optionsHi": [
+        "Alt + Shift + D",
+        "Ctrl + D",
+        "Ctrl + ;",
+        "Ctrl + Shift + ;"
+      ],
+      "correctIndex": 2,
+      "trick": "Excel mein Semi-colon (;) se Date, Colon (:) se Time",
+      "solutionSteps": [
+        "Ctrl + ; enters today's date as a static value",
+        "Ctrl + Shift + ; enters the current time"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q055",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel shortcut inserts the current static Time into a cell?",
+      "questionHi": "Excel सेल में वर्तमान स्थिर समय (Time) डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + ;",
+        "Ctrl + Shift + ;",
+        "Ctrl + T",
+        "Alt + Shift + T"
+      ],
+      "optionsHi": [
+        "Ctrl + ;",
+        "Ctrl + Shift + ;",
+        "Ctrl + T",
+        "Alt + Shift + T"
+      ],
+      "correctIndex": 1,
+      "trick": "Shift dabao aur ; (colon :) se ghadi ka Time dalo",
+      "solutionSteps": [
+        "Ctrl + Shift + ; enters current time stamp",
+        "Unlike NOW(), it does not update automatically"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q056",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which shortcut applies AutoSum (`=SUM(...)`) to selected cells in MS Excel?",
+      "questionHi": "MS Excel में चयनित सेल पर AutoSum (`=SUM(...)`) लागू करने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + S",
+        "Ctrl + =",
+        "Shift + =",
+        "Alt + ="
+      ],
+      "optionsHi": [
+        "Ctrl + S",
+        "Ctrl + =",
+        "Shift + =",
+        "Alt + ="
+      ],
+      "correctIndex": 3,
+      "trick": "Alt + = matlab turant sabka total nikaalo",
+      "solutionSteps": [
+        "Excel automatically selects the adjacent numeric column/row",
+        "Press Enter to confirm the generated SUM formula"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q057",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which function key activates 'Edit Mode' inside the active Excel cell without deleting its contents?",
+      "questionHi": "सक्रिय Excel सेल की सामग्री को हटाए बिना 'एडिट मोड' सक्रिय करने के लिए कौन सी फ़ंक्शन कुंजी दबाई जाती है?",
+      "optionsEn": [
+        "F2",
+        "F4",
+        "F7",
+        "F1"
+      ],
+      "optionsHi": [
+        "F2",
+        "F4",
+        "F7",
+        "F1"
+      ],
+      "correctIndex": 0,
+      "trick": "F2 dabao, cell ke andar jaao (Rename aur Edit dono ka hero)",
+      "solutionSteps": [
+        "F2 places the cursor at the end of the active cell's content",
+        "Double-clicking the cell achieves the same result"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q058",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which shortcut creates a default Chart on a new sheet from selected data in MS Excel?",
+      "questionHi": "MS Excel में चयनित डेटा से नई शीट पर डिफ़ॉल्ट चार्ट बनाने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Alt + F1",
+        "F11",
+        "F7",
+        "F9"
+      ],
+      "optionsHi": [
+        "Alt + F1",
+        "F11",
+        "F7",
+        "F9"
+      ],
+      "correctIndex": 1,
+      "trick": "F11 = Alag sheet pe Chart; Alt + F1 = Usi sheet pe Chart",
+      "solutionSteps": [
+        "F11 creates a dedicated chart sheet immediately",
+        "Alt + F1 embeds a chart right on the current worksheet"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q059",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which shortcut switches between multiple open workbooks or windows, vs switching worksheet tabs inside Excel?",
+      "questionHi": "Excel के अंदर एक ही वर्कबुक की वर्कशीट टैब बदलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Alt + Tab",
+        "F6",
+        "Ctrl + Page Up / Page Down",
+        "Ctrl + Tab"
+      ],
+      "optionsHi": [
+        "Alt + Tab",
+        "F6",
+        "Ctrl + Page Up / Page Down",
+        "Ctrl + Tab"
+      ],
+      "correctIndex": 2,
+      "trick": "Page Down = agli sheet, Page Up = pichhli sheet",
+      "solutionSteps": [
+        "Ctrl + Page Down moves to the next worksheet tab to the right",
+        "Ctrl + Page Up moves to the previous tab to the left"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q060",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What is the default file extension of a modern MS Excel workbook (2007 and later)?",
+      "questionHi": "आधुनिक MS Excel वर्कबुक (2007 और उसके बाद) का डिफ़ॉल्ट फ़ाइल एक्सटेंशन क्या है?",
+      "optionsEn": [
+        ".xls",
+        ".xlsx",
+        ".xlsm",
+        ".csv"
+      ],
+      "optionsHi": [
+        ".xls",
+        ".xlsx",
+        ".xlsm",
+        ".csv"
+      ],
+      "correctIndex": 1,
+      "trick": "Excel mein 'x' = modern XML workbook (.xlsx)",
+      "solutionSteps": [
+        ".xlsx supports >1 million rows and XML compression",
+        ".xls was legacy Excel 97-2003; .csv is plain comma-separated text"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q061",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel function looks up a value in the first column of a table and returns a matching value from another column to the right?",
+      "questionHi": "कौन सा Excel फ़ंक्शन किसी तालिका के पहले कॉलम में मान खोजता है और दाईं ओर के दूसरे कॉलम से मेल खाने वाला मान लौटाता है?",
+      "optionsEn": [
+        "HLOOKUP",
+        "COUNTIF",
+        "VLOOKUP",
+        "SUMIF"
+      ],
+      "optionsHi": [
+        "HLOOKUP",
+        "COUNTIF",
+        "VLOOKUP",
+        "SUMIF"
+      ],
+      "correctIndex": 2,
+      "trick": "V = Vertical (upar se neeche column mein dhoondho)",
+      "solutionSteps": [
+        "VLOOKUP(lookup_value, table_array, col_index, range_lookup)",
+        "HLOOKUP searches horizontally across the top row"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q062",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "In Excel, what does the 4th argument `FALSE` (or `0`) mean in `=VLOOKUP(A1, B1:D10, 3, FALSE)`?",
+      "questionHi": "Excel में `=VLOOKUP(A1, B1:D10, 3, FALSE)` में चौथा तर्क `FALSE` (या `0`) क्या दर्शाता है?",
+      "optionsEn": [
+        "Reverse lookup",
+        "Exact Match lookup",
+        "Case-sensitive lookup",
+        "Approximate Match lookup"
+      ],
+      "optionsHi": [
+        "Reverse lookup",
+        "Exact Match lookup",
+        "Case-sensitive lookup",
+        "Approximate Match lookup"
+      ],
+      "correctIndex": 1,
+      "trick": "FALSE/0 matlab pakka exact match chahiye, andaaza nahi",
+      "solutionSteps": [
+        "TRUE/1 returns approximate match requiring sorted data",
+        "FALSE/0 works on unsorted data and returns #N/A if not found"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q063",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which shortcut inserts a new blank worksheet into an Excel workbook?",
+      "questionHi": "Excel वर्कबुक में एक नई खाली वर्कशीट डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + T",
+        "Shift + F11",
+        "Ctrl + N",
+        "F12"
+      ],
+      "optionsHi": [
+        "Ctrl + T",
+        "Shift + F11",
+        "Ctrl + N",
+        "F12"
+      ],
+      "correctIndex": 1,
+      "trick": "Shift + F11 = Nayi sheet lao, Ctrl + N = Nayi poori workbook",
+      "solutionSteps": [
+        "Shift + F11 inserts a blank worksheet immediately before the active sheet",
+        "Ctrl + N creates a brand-new Excel file"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q064",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel feature keeps specific top rows or left columns visible while scrolling through a large sheet?",
+      "questionHi": "कौन सी Excel सुविधा बड़ी शीट में स्क्रॉल करते समय विशिष्ट शीर्ष पंक्तियों या बाएँ कॉलम को दृश्यमान रखती है?",
+      "optionsEn": [
+        "Filter",
+        "Split Window",
+        "Freeze Panes",
+        "Hide Rows"
+      ],
+      "optionsHi": [
+        "Filter",
+        "Split Window",
+        "Freeze Panes",
+        "Hide Rows"
+      ],
+      "correctIndex": 2,
+      "trick": "Heading ko baraf (Freeze) bana do taaki scroll mein na ghayab ho",
+      "solutionSteps": [
+        "Found under View tab -> Freeze Panes",
+        "Can freeze top row, first column, or custom selection"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q065",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What is the shortcut to format selected cells as Currency (e.g., ₹ / $) in MS Excel?",
+      "questionHi": "MS Excel में चयनित सेल को मुद्रा (Currency) के रूप में फ़ॉर्मेट करने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + Shift + #",
+        "Ctrl + Shift + %",
+        "Ctrl + Shift + $",
+        "Ctrl + Shift + !"
+      ],
+      "optionsHi": [
+        "Ctrl + Shift + #",
+        "Ctrl + Shift + %",
+        "Ctrl + Shift + $",
+        "Ctrl + Shift + !"
+      ],
+      "correctIndex": 2,
+      "trick": "$ se Currency, % se Percentage, # se Date",
+      "solutionSteps": [
+        "Ctrl + Shift + $ applies currency with 2 decimal places",
+        "Ctrl + Shift + 1 (!) applies general number format with commas"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q066",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the shortcut `Ctrl + Shift + %` apply to selected Excel cells?",
+      "questionHi": "शॉर्टकट `Ctrl + Shift + %` चयनित Excel सेल पर क्या लागू करता है?",
+      "optionsEn": [
+        "Date format",
+        "Percentage format (no decimal places)",
+        "Currency format",
+        "Scientific notation"
+      ],
+      "optionsHi": [
+        "Date format",
+        "Percentage format (no decimal places)",
+        "Currency format",
+        "Scientific notation"
+      ],
+      "correctIndex": 1,
+      "trick": "% key seedhe Percent format laga degi",
+      "solutionSteps": [
+        "Multiplies underlying decimal (e.g., 0.25) by 100 and displays 25%",
+        "Remember: store 0.25, not 25, before applying %"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q067",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "Which Excel shortcut opens the 'Format Cells' dialog box?",
+      "questionHi": "MS Excel में 'फ़ॉर्मेट सेल्स' डायलॉग बॉक्स खोलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + 1",
+        "Shift + 1",
+        "Alt + 1",
+        "Ctrl + F"
+      ],
+      "optionsHi": [
+        "Ctrl + 1",
+        "Shift + 1",
+        "Alt + 1",
+        "Ctrl + F"
+      ],
+      "correctIndex": 0,
+      "trick": "Number 1 formatting menu: Ctrl + 1",
+      "solutionSteps": [
+        "Ctrl + 1 opens Number, Alignment, Font, Border, Fill, Protection tabs",
+        "One of the most useful Excel shortcuts"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q068",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=IF(50>=40, \"Pass\", \"Fail\")` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=IF(50>=40, \"Pass\", \"Fail\")` का परिणाम क्या होगा?",
+      "optionsEn": [
+        "Fail",
+        "50",
+        "Pass",
+        "TRUE"
+      ],
+      "optionsHi": [
+        "Fail",
+        "50",
+        "Pass",
+        "TRUE"
+      ],
+      "correctIndex": 2,
+      "trick": "Condition sahi toh pehla option (Pass), galat toh dusra (Fail)",
+      "solutionSteps": [
+        "IF(logical_test, value_if_true, value_if_false)",
+        "50>=40 is TRUE, so it returns \"Pass\""
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q069",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "What does the Excel formula `=CONCAT(\"RRB\", \" \", \"2026\")` return?",
+      "questionHi": "Excel फ़ॉर्मूला `=CONCAT(\"RRB\", \" \", \"2026\")` का परिणाम क्या होगा?",
+      "optionsEn": [
+        "#NAME?",
+        "RRB 2026",
+        "RRB2026",
+        "RRB_2026"
+      ],
+      "optionsHi": [
+        "#NAME?",
+        "RRB 2026",
+        "RRB2026",
+        "RRB_2026"
+      ],
+      "correctIndex": 1,
+      "trick": "CONCAT = sabko fevicol se chipka do",
+      "solutionSteps": [
+        "Joins multiple strings into one continuous text string",
+        "Same effect can be written with `&` operator"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q070",
+      "ruleId": 0,
+      "topic": "MS_EXCEL",
+      "questionEn": "In MS Excel, which operator is used for text concatenation (joining strings)?",
+      "questionHi": "MS Excel में टेक्स्ट संयोजन (स्ट्रिंग जोड़ने) के लिए किस ऑपरेटर का उपयोग किया जाता है?",
+      "optionsEn": [
+        ": (Colon)",
+        "+ (Plus)",
+        "& (Ampersand)",
+        "* (Asterisk)"
+      ],
+      "optionsHi": [
+        ": (Colon)",
+        "+ (Plus)",
+        "& (Ampersand)",
+        "* (Asterisk)"
+      ],
+      "correctIndex": 2,
+      "trick": "Excel mein jodna hai text toh '&' lagao, '+' nahi",
+      "solutionSteps": [
+        "Example: `=\"A\"&\"B\"` produces `\"AB\"`",
+        "Using `+` on text strings causes a `#VALUE!` error"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q071",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "In MS PowerPoint, which function key starts the Slide Show from the FIRST slide?",
+      "questionHi": "MS PowerPoint में पहली स्लाइड से स्लाइड शो शुरू करने के लिए कौन सी फ़ंक्शन कुंजी दबाई जाती है?",
+      "optionsEn": [
+        "F1",
+        "F7",
+        "Shift + F5",
+        "F5"
+      ],
+      "optionsHi": [
+        "F1",
+        "F7",
+        "Shift + F5",
+        "F5"
+      ],
+      "correctIndex": 3,
+      "trick": "F5 = First slide se show, Shift + F5 = Current slide se show",
+      "solutionSteps": [
+        "F5 launches fullscreen presentation from Slide 1",
+        "Press Esc to exit Slide Show mode"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q072",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "Which shortcut starts the Slide Show from the CURRENT slide in MS PowerPoint?",
+      "questionHi": "MS PowerPoint में वर्तमान स्लाइड से स्लाइड शो शुरू करने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Shift + F5",
+        "Alt + F5",
+        "F5",
+        "Ctrl + F5"
+      ],
+      "optionsHi": [
+        "Shift + F5",
+        "Alt + F5",
+        "F5",
+        "Ctrl + F5"
+      ],
+      "correctIndex": 0,
+      "trick": "Jahan khade ho wahin se chalu = Shift + F5",
+      "solutionSteps": [
+        "Useful for testing just the slide you are editing",
+        "F5 always jumps back to Slide 1"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q073",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "In MS PowerPoint, what is the shortcut to insert a NEW blank slide?",
+      "questionHi": "MS PowerPoint में एक नई खाली स्लाइड डालने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + S",
+        "Ctrl + N",
+        "Ctrl + M",
+        "Ctrl + I"
+      ],
+      "optionsHi": [
+        "Ctrl + S",
+        "Ctrl + N",
+        "Ctrl + M",
+        "Ctrl + I"
+      ],
+      "correctIndex": 2,
+      "trick": "Ctrl + N = Naya Presentation, Ctrl + M = More Slide (ek aur slide)",
+      "solutionSteps": [
+        "Ctrl + M adds a new slide inside the current deck",
+        "Ctrl + N creates an entire new presentation file"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q074",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "In MS PowerPoint, what is the difference between a 'Slide Transition' and an 'Animation'?",
+      "questionHi": "MS PowerPoint में 'स्लाइड ट्रांज़िशन' और 'एनीमेशन' के बीच क्या अंतर है?",
+      "optionsEn": [
+        "Animation moves between whole slides",
+        "Transition applies between slides; Animation applies to objects/text on a slide",
+        "Transition is only for audio",
+        "Both are identical"
+      ],
+      "optionsHi": [
+        "Animation moves between whole slides",
+        "Transition applies between slides; Animation applies to objects/text on a slide",
+        "Transition is only for audio",
+        "Both are identical"
+      ],
+      "correctIndex": 1,
+      "trick": "Transition = parda badalna (slide-to-slide), Animation = stage pe actor ka naachna",
+      "solutionSteps": [
+        "Each slide can have one transition effect",
+        "Individual shapes/bullets on a slide can have multiple animations"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q075",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "Which MS PowerPoint view lets you arrange, reorder, and delete multiple slides easily as thumbnails?",
+      "questionHi": "कौन सा MS PowerPoint व्यू आपको थंबनेल के रूप में कई स्लाइड को आसानी से व्यवस्थित, पुनर्व्यवस्थित और हटाने देता है?",
+      "optionsEn": [
+        "Slide Master View",
+        "Notes Page View",
+        "Slide Sorter View",
+        "Reading View"
+      ],
+      "optionsHi": [
+        "Slide Master View",
+        "Notes Page View",
+        "Slide Sorter View",
+        "Reading View"
+      ],
+      "correctIndex": 2,
+      "trick": "Cards ki tarah saari slides table pe bicha do = Slide Sorter",
+      "solutionSteps": [
+        "Shows all slides in a grid layout with transition stars",
+        "Ideal for drag-and-drop reordering"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q076",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "What is the purpose of 'Slide Master' in MS PowerPoint?",
+      "questionHi": "MS PowerPoint में 'स्लाइड मास्टर' का उद्देश्य क्या है?",
+      "optionsEn": [
+        "Applies consistent logos, fonts, colors, and layouts across all slides at once",
+        "Checks grammar across speakers",
+        "Records voice narration only",
+        "Converts slides into Excel spreadsheets"
+      ],
+      "optionsHi": [
+        "Applies consistent logos, fonts, colors, and layouts across all slides at once",
+        "Checks grammar across speakers",
+        "Records voice narration only",
+        "Converts slides into Excel spreadsheets"
+      ],
+      "correctIndex": 0,
+      "trick": "Ek baap (Master) pe logo lagao, saare bachchon (slides) pe aa jayega",
+      "solutionSteps": [
+        "Found under View -> Slide Master",
+        "Saves huge effort editing deck-wide styling"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q077",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "During a live PowerPoint Slide Show, pressing which key turns the screen completely BLACK (to focus audience attention on the speaker)?",
+      "questionHi": "लाइव PowerPoint स्लाइड शो के दौरान कौन सी कुंजी दबाने से स्क्रीन पूरी तरह काली हो जाती है?",
+      "optionsEn": [
+        "Esc",
+        "B (or Period .)",
+        "W",
+        "F5"
+      ],
+      "optionsHi": [
+        "Esc",
+        "B (or Period .)",
+        "W",
+        "F5"
+      ],
+      "correctIndex": 1,
+      "trick": "B = Black screen, W = White screen (pause presentation)",
+      "solutionSteps": [
+        "Pressing B again resumes the visible slide",
+        "W toggles a blank white screen"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q078",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "What is the default file extension of a modern MS PowerPoint presentation (2007 and later)?",
+      "questionHi": "आधुनिक MS PowerPoint प्रेजेंटेशन (2007 और उसके बाद) का डिफ़ॉल्ट फ़ाइल एक्सटेंशन क्या है?",
+      "optionsEn": [
+        ".pptx",
+        ".potx",
+        ".ppt",
+        ".ppsx"
+      ],
+      "optionsHi": [
+        ".pptx",
+        ".potx",
+        ".ppt",
+        ".ppsx"
+      ],
+      "correctIndex": 0,
+      "trick": ".pptx editable presentation, .ppsx seedhe Slide Show kholne wala",
+      "solutionSteps": [
+        ".ppsx opens directly in fullscreen Slide Show mode",
+        ".potx is a PowerPoint template"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q079",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "What is the file extension for a PowerPoint Slide Show file that launches directly into fullscreen playback?",
+      "questionHi": "PowerPoint स्लाइड शो फ़ाइल का फ़ाइल एक्सटेंशन क्या है जो सीधे फुलस्क्रीन प्लेबैक में खुलती है?",
+      "optionsEn": [
+        ".pptm",
+        ".ppsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "optionsHi": [
+        ".pptm",
+        ".ppsx",
+        ".pptx",
+        ".pdf"
+      ],
+      "correctIndex": 1,
+      "trick": "S for Show: .ppSx",
+      "solutionSteps": [
+        "Double-clicking a .ppsx skips edit view and starts presenting",
+        "Ideal for sharing final presentations"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q080",
+      "ruleId": 0,
+      "topic": "MS_PPT",
+      "questionEn": "What is the default slide aspect ratio in modern MS PowerPoint (2013 and later)?",
+      "questionHi": "आधुनिक MS PowerPoint (2013 और उसके बाद) में डिफ़ॉल्ट स्लाइड आस्पेक्ट रेशियो क्या है?",
+      "optionsEn": [
+        "21:9 (Ultrawide)",
+        "4:3 (Standard)",
+        "1:1 (Square)",
+        "16:9 (Widescreen)"
+      ],
+      "optionsHi": [
+        "21:9 (Ultrawide)",
+        "4:3 (Standard)",
+        "1:1 (Square)",
+        "16:9 (Widescreen)"
+      ],
+      "correctIndex": 3,
+      "trick": "TV aur YouTube wala widescreen 16:9 hi ab PowerPoint ka default hai",
+      "solutionSteps": [
+        "Older PowerPoint 2007/2010 defaulted to 4:3",
+        "16:9 matches modern projectors and monitors"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q081",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In Windows, which keyboard shortcut opens Task Manager directly?",
+      "questionHi": "विंडोज़ में कौन सा कीबोर्ड शॉर्टकट सीधे टास्क मैनेजर खोलता है?",
+      "optionsEn": [
+        "Alt + Tab",
+        "Ctrl + Shift + Esc",
+        "Win + R",
+        "Ctrl + Alt + Del"
+      ],
+      "optionsHi": [
+        "Alt + Tab",
+        "Ctrl + Shift + Esc",
+        "Win + R",
+        "Ctrl + Alt + Del"
+      ],
+      "correctIndex": 1,
+      "trick": "Direct shortcut Ctrl+Shift+Esc; Alt+Del wala pehle blue screen deta hai",
+      "solutionSteps": [
+        "Task Manager lets you monitor CPU/RAM usage and end frozen apps",
+        "Ctrl + Alt + Del opens a security menu first"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q082",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In Windows, which shortcut immediately locks your computer screen?",
+      "questionHi": "विंडोज़ में कौन सा शॉर्टकट तुरंत आपकी कंप्यूटर स्क्रीन को लॉक कर देता है?",
+      "optionsEn": [
+        "Alt + L",
+        "Ctrl + L",
+        "Win + D",
+        "Win + L"
+      ],
+      "optionsHi": [
+        "Alt + L",
+        "Ctrl + L",
+        "Win + D",
+        "Win + L"
+      ],
+      "correctIndex": 3,
+      "trick": "Chair se utho aur Win + L dabao (Lock karo)",
+      "solutionSteps": [
+        "Prevents unauthorized access when stepping away from the desk",
+        "Win + D minimizes all windows to show Desktop"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q083",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In Windows, which shortcut minimizes all open windows to show the Desktop?",
+      "questionHi": "विंडोज़ में सभी खुली विंडो को छोटा करके डेस्कटॉप दिखाने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Win + E",
+        "Win + M",
+        "Win + D",
+        "Win + L"
+      ],
+      "optionsHi": [
+        "Win + E",
+        "Win + M",
+        "Win + D",
+        "Win + L"
+      ],
+      "correctIndex": 2,
+      "trick": "D = Desktop dikhao (dubara dabao toh sab wapas aa jayega)",
+      "solutionSteps": [
+        "Win + D toggles between Desktop and open apps",
+        "Win + E opens File Explorer"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q084",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In Windows, which shortcut opens File Explorer (This PC)?",
+      "questionHi": "विंडोज़ में फ़ाइल एक्सप्लोरर (This PC) खोलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Win + F",
+        "Win + E",
+        "Win + R",
+        "Win + X"
+      ],
+      "optionsHi": [
+        "Win + F",
+        "Win + E",
+        "Win + R",
+        "Win + X"
+      ],
+      "correctIndex": 1,
+      "trick": "E = Explorer (files aur folders dhoondhne jao)",
+      "solutionSteps": [
+        "Quickly launches Windows File Explorer",
+        "Win + R opens the Run command dialog"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q085",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In Windows, which shortcut opens the 'Run' command dialog box (e.g., for cmd, notepad, calc)?",
+      "questionHi": "विंडोज़ में 'Run' कमांड डायलॉग बॉक्स खोलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Win + E",
+        "Alt + R",
+        "Win + R",
+        "Ctrl + R"
+      ],
+      "optionsHi": [
+        "Win + E",
+        "Alt + R",
+        "Win + R",
+        "Ctrl + R"
+      ],
+      "correctIndex": 2,
+      "trick": "R = Run command (notepad, cmd seedhe kholo)",
+      "solutionSteps": [
+        "Lets power users launch programs or system tools quickly",
+        "Win + S opens Windows Search"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q086",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In Windows, which shortcut permanently deletes a selected file bypassing the Recycle Bin?",
+      "questionHi": "विंडोज़ में कौन सा शॉर्टकट रीसायकल बिन को बायपास करके किसी चयनित फ़ाइल को स्थायी रूप से हटा देता है?",
+      "optionsEn": [
+        "Shift + Delete",
+        "Ctrl + Delete",
+        "Delete",
+        "Alt + Delete"
+      ],
+      "optionsHi": [
+        "Shift + Delete",
+        "Ctrl + Delete",
+        "Delete",
+        "Alt + Delete"
+      ],
+      "correctIndex": 0,
+      "trick": "Shift + Delete = Seedhe shamsaan, Recycle Bin se bhi gayab",
+      "solutionSteps": [
+        "Delete alone moves items to Recycle Bin",
+        "Shift + Delete triggers a permanent deletion prompt"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q087",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "Which function key is universally used to Rename a selected file or folder in Windows?",
+      "questionHi": "विंडोज़ में किसी चयनित फ़ाइल या फ़ोल्डर का नाम बदलने (Rename) के लिए सार्वभौमिक रूप से किस फ़ंक्शन कुंजी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "F12",
+        "F2",
+        "F1",
+        "F5"
+      ],
+      "optionsHi": [
+        "F12",
+        "F2",
+        "F1",
+        "F5"
+      ],
+      "correctIndex": 1,
+      "trick": "F2 = Naam badlo (Windows) ya Cell edit karo (Excel)",
+      "solutionSteps": [
+        "Works in Windows Explorer and across Office file lists",
+        "Saves right-clicking and choosing Rename"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q088",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "Which function key universally opens the 'Help' window in most Windows applications and MS Office?",
+      "questionHi": "अधिकांश विंडोज़ एप्लिकेशन और MS Office में 'Help' विंडो खोलने के लिए सार्वभौमिक रूप से किस फ़ंक्शन कुंजी का उपयोग किया जाता है?",
+      "optionsEn": [
+        "F1",
+        "F2",
+        "F12",
+        "F10"
+      ],
+      "optionsHi": [
+        "F1",
+        "F2",
+        "F12",
+        "F10"
+      ],
+      "correctIndex": 0,
+      "trick": "F1 = First aid (madad/Help chahiye)",
+      "solutionSteps": [
+        "Context-sensitive help opens for the active application",
+        "F12 opens Save As in MS Office"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q089",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "Which function key opens the 'Save As' dialog box in MS Word, Excel, and PowerPoint?",
+      "questionHi": "MS Word, Excel और PowerPoint में 'Save As' डायलॉग बॉक्स खोलने के लिए कौन सी फ़ंक्शन कुंजी दबाई जाती है?",
+      "optionsEn": [
+        "Ctrl + S",
+        "F12",
+        "F10",
+        "F11"
+      ],
+      "optionsHi": [
+        "Ctrl + S",
+        "F12",
+        "F10",
+        "F11"
+      ],
+      "correctIndex": 1,
+      "trick": "S se Save (Ctrl+S), F12 se naya naam dekar Save As",
+      "solutionSteps": [
+        "Save As lets you change filename, folder, or file format (like PDF)",
+        "F5 refreshes web browsers or starts PPT show"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q090",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "Which shortcut switches between currently open applications on the taskbar in Windows?",
+      "questionHi": "विंडोज़ में टास्कबार पर वर्तमान में खुले एप्लिकेशन के बीच स्विच करने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Win + Tab",
+        "Ctrl + Tab",
+        "Alt + Tab",
+        "Shift + Tab"
+      ],
+      "optionsHi": [
+        "Win + Tab",
+        "Ctrl + Tab",
+        "Alt + Tab",
+        "Shift + Tab"
+      ],
+      "correctIndex": 2,
+      "trick": "Alt + Tab = Ek app se dusre app pe jump maro",
+      "solutionSteps": [
+        "Hold Alt and tap Tab to cycle through active apps",
+        "Ctrl + Tab switches tabs inside the SAME browser/app"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q091",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In web browsers (Chrome/Edge), which shortcut reopens the most recently closed tab?",
+      "questionHi": "वेब ब्राउज़र (Chrome/Edge) में सबसे हाल ही में बंद किए गए टैब को फिर से खोलने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Ctrl + W",
+        "Ctrl + T",
+        "Ctrl + H",
+        "Ctrl + Shift + T"
+      ],
+      "optionsHi": [
+        "Ctrl + W",
+        "Ctrl + T",
+        "Ctrl + H",
+        "Ctrl + Shift + T"
+      ],
+      "correctIndex": 3,
+      "trick": "Galti se tab band ho gaya? Ctrl + Shift + T = Tab Wapas lao",
+      "solutionSteps": [
+        "Ctrl + T opens a new blank tab; Ctrl + W closes active tab",
+        "Ctrl + Shift + T resurrects closed tabs in order"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q092",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "In Windows and browsers, what is the difference between Ctrl + Z and Ctrl + Y?",
+      "questionHi": "विंडोज़ और ब्राउज़र में Ctrl + Z और Ctrl + Y के बीच क्या अंतर है?",
+      "optionsEn": [
+        "Ctrl + Z performs Undo; Ctrl + Y performs Redo",
+        "Ctrl + Z saves; Ctrl + Y deletes",
+        "Both perform Undo",
+        "Ctrl + Z cuts; Ctrl + Y pastes"
+      ],
+      "optionsHi": [
+        "Ctrl + Z performs Undo; Ctrl + Y performs Redo",
+        "Ctrl + Z saves; Ctrl + Y deletes",
+        "Both perform Undo",
+        "Ctrl + Z cuts; Ctrl + Y pastes"
+      ],
+      "correctIndex": 0,
+      "trick": "Z = Galti sudharo (Undo), Y = Wapas wahi karo (Redo)",
+      "solutionSteps": [
+        "Undo steps backward through recent actions",
+        "Redo reapplies an undone action"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q093",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "Which key combination closes the active window or shuts down a program in Windows?",
+      "questionHi": "विंडोज़ में सक्रिय विंडो को बंद करने या प्रोग्राम को समाप्त करने के लिए किस कुंजी संयोजन का उपयोग किया जाता है?",
+      "optionsEn": [
+        "Ctrl + W",
+        "Alt + Esc",
+        "Ctrl + F4",
+        "Alt + F4"
+      ],
+      "optionsHi": [
+        "Ctrl + W",
+        "Alt + Esc",
+        "Ctrl + F4",
+        "Alt + F4"
+      ],
+      "correctIndex": 3,
+      "trick": "Alt + F4 = Tata bye-bye (band karo program)",
+      "solutionSteps": [
+        "Ctrl + F4 / Ctrl + W closes only the current tab/document inside the app",
+        "Alt + F4 exits the entire program"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q094",
+      "ruleId": 0,
+      "topic": "SHORTCUT",
+      "questionEn": "Which shortcut captures a selected region screenshot directly to clipboard in Windows 10/11?",
+      "questionHi": "विंडोज़ 10/11 में किसी चयनित क्षेत्र का स्क्रीनशॉट सीधे क्लिपबोर्ड पर लेने का शॉर्टकट क्या है?",
+      "optionsEn": [
+        "Alt + S",
+        "Win + Shift + S",
+        "Ctrl + P",
+        "Win + P"
+      ],
+      "optionsHi": [
+        "Alt + S",
+        "Win + Shift + S",
+        "Ctrl + P",
+        "Win + P"
+      ],
+      "correctIndex": 1,
+      "trick": "S = Snipping tool (area cut karke photo lo)",
+      "solutionSteps": [
+        "Launches Snip & Sketch overlay for rectangle, window, or full screen",
+        "Print Screen captures the full display"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q095",
+      "ruleId": 0,
+      "topic": "EXTENSION",
+      "questionEn": "Which file extension represents a rich formatted text file compatible across many word processors?",
+      "questionHi": "कौन सा फ़ाइल एक्सटेंशन कई वर्ड प्रोसेसर के साथ संगत रिच फ़ॉर्मेटेड टेक्स्ट फ़ाइल का प्रतिनिधित्व करता है?",
+      "optionsEn": [
+        ".rtf",
+        ".exe",
+        ".csv",
+        ".txt"
+      ],
+      "optionsHi": [
+        ".rtf",
+        ".exe",
+        ".csv",
+        ".txt"
+      ],
+      "correctIndex": 0,
+      "trick": "RTF = Rich Text Format (bold/italic wala Notepad)",
+      "solutionSteps": [
+        "Supports basic fonts, bold, italics, and colors",
+        ".txt stores only unformatted plain text"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q096",
+      "ruleId": 0,
+      "topic": "EXTENSION",
+      "questionEn": "Which file extension stands for plain text data separated by commas, widely used for importing/exporting spreadsheet tables?",
+      "questionHi": "स्प्रेडशीट तालिकाओं को आयात/निर्यात करने के लिए व्यापक रूप से उपयोग किया जाने वाला कौन सा फ़ाइल एक्सटेंशन अल्पविराम से अलग सादा टेक्स्ट डेटा दर्शाता है?",
+      "optionsEn": [
+        ".xlsx",
+        ".pdf",
+        ".csv",
+        ".bmp"
+      ],
+      "optionsHi": [
+        ".xlsx",
+        ".pdf",
+        ".csv",
+        ".bmp"
+      ],
+      "correctIndex": 2,
+      "trick": "CSV = Comma Separated Values",
+      "solutionSteps": [
+        "Each line is one row and commas separate columns",
+        "Opens cleanly in Excel, databases, and Python"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q097",
+      "ruleId": 0,
+      "topic": "EXTENSION",
+      "questionEn": "Which image file format supports lossless compression AND transparent backgrounds for web graphics?",
+      "questionHi": "कौन सा छवि फ़ाइल फ़ॉर्मेट वेब ग्राफ़िक्स के लिए लॉसलेस संपीड़न (compression) और पारदर्शी (transparent) पृष्ठभूमि दोनों का समर्थन करता है?",
+      "optionsEn": [
+        ".bmp",
+        ".jpg",
+        ".gif",
+        ".png"
+      ],
+      "optionsHi": [
+        ".bmp",
+        ".jpg",
+        ".gif",
+        ".png"
+      ],
+      "correctIndex": 3,
+      "trick": "PNG = Transparent background (logo ke liye best)",
+      "solutionSteps": [
+        "JPEG/JPG is lossy with no transparency support",
+        "PNG preserves crisp edges and alpha transparency"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q098",
+      "ruleId": 0,
+      "topic": "EXTENSION",
+      "questionEn": "Which image format is commonly used for simple short looping animations on the web?",
+      "questionHi": "वेब पर सरल छोटे लूपिंग एनीमेशन के लिए सामान्यतः किस छवि फ़ॉर्मेट का उपयोग किया जाता है?",
+      "optionsEn": [
+        ".png",
+        ".jpg",
+        ".tiff",
+        ".gif"
+      ],
+      "optionsHi": [
+        ".png",
+        ".jpg",
+        ".tiff",
+        ".gif"
+      ],
+      "correctIndex": 3,
+      "trick": "WhatsApp ke chalte-phirte memes = .GIF",
+      "solutionSteps": [
+        "Graphics Interchange Format supports up to 256 colors per frame",
+        "Supports basic animation frames and transparency"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q099",
+      "ruleId": 0,
+      "topic": "EXTENSION",
+      "questionEn": "What does the file extension `.pdf` stand for?",
+      "questionHi": "फ़ाइल एक्सटेंशन `.pdf` का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Public Digital Format",
+        "Printable Document Frame",
+        "Personal Data File",
+        "Portable Document Format"
+      ],
+      "optionsHi": [
+        "Public Digital Format",
+        "Printable Document Frame",
+        "Personal Data File",
+        "Portable Document Format"
+      ],
+      "correctIndex": 3,
+      "trick": "Adobe ne banaya PDF jo har phone/PC pe exact same dikhta hai",
+      "solutionSteps": [
+        "Preserves fonts, layout, and images identically across operating systems",
+        "Ideal for official forms, resumes, and e-books"
+      ]
+    },
+    {
+      "id": "comp_msoffice_shortcuts_100_q100",
+      "ruleId": 0,
+      "topic": "EXTENSION",
+      "questionEn": "Which file extension represents an executable installation/program file in Microsoft Windows?",
+      "questionHi": "माइक्रोसॉफ्ट विंडोज़ में कौन सा फ़ाइल एक्सटेंशन एक निष्पादन योग्य (executable) प्रोग्राम फ़ाइल का प्रतिनिधित्व करता है?",
+      "optionsEn": [
+        ".sys",
+        ".dll",
+        ".zip",
+        ".exe"
+      ],
+      "optionsHi": [
+        ".sys",
+        ".dll",
+        ".zip",
+        ".exe"
+      ],
+      "correctIndex": 3,
+      "trick": "EXE = Execute hone wali application file",
+      "solutionSteps": [
+        ".dll (Dynamic Link Library) holds shared code called by .exe files",
+        ".bat holds batch command scripts"
+      ]
+    }
+  ]
+}

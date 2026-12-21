@@ -1,0 +1,2558 @@
+{
+  "id": "comp_networking_internet_100",
+  "section": "computer",
+  "subject": "Computer Awareness",
+  "title": "Networking, OSI Layers, Ports & Internet (100 Qs)",
+  "subtitle": "TCP/IP, HTTP/HTTPS, Topologies, Routers & Web",
+  "tier": "mains",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "comp_networking_internet_100_q001",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "How many layers are there in the OSI (Open Systems Interconnection) reference model?",
+      "questionHi": "OSI (ओपन सिस्टम्स इंटरकनेक्शन) रेफरेंस मॉडल में कुल कितनी परतें होती हैं?",
+      "optionsEn": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "optionsHi": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "trick": "Please Do Not Throw Sausage Pizza Away (P-D-N-T-S-P-A = 7)",
+      "solutionSteps": [
+        "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+        "Developed by ISO for standardized network communication"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q002",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "Which is the lowest layer (Layer 1) of the OSI model that deals with raw bits, cables, and voltages?",
+      "questionHi": "OSI मॉडल की सबसे निचली परत (लेयर 1) कौन सी है जो कच्चे बिट्स, केबल और वोल्टेज से संबंधित है?",
+      "optionsEn": [
+        "Physical Layer",
+        "Network Layer",
+        "Data Link Layer",
+        "Transport Layer"
+      ],
+      "optionsHi": [
+        "Physical Layer",
+        "Network Layer",
+        "Data Link Layer",
+        "Transport Layer"
+      ],
+      "correctIndex": 0,
+      "trick": "Layer 1 = Physical (taar, bijli, 0 aur 1)",
+      "solutionSteps": [
+        "Handles mechanical, electrical, and optical bit transmission",
+        "Hubs and Repeaters operate at Layer 1"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q003",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "What is the PDU (Protocol Data Unit) at the Data Link Layer (Layer 2) of the OSI model?",
+      "questionHi": "OSI मॉडल की डेटा लिंक लेयर (लेयर 2) पर PDU (प्रोटोकॉल डेटा यूनिट) क्या होता है?",
+      "optionsEn": [
+        "Packet",
+        "Segment",
+        "Bit",
+        "Frame"
+      ],
+      "optionsHi": [
+        "Packet",
+        "Segment",
+        "Bit",
+        "Frame"
+      ],
+      "correctIndex": 3,
+      "trick": "Order: Bit (L1) -> Frame (L2) -> Packet (L3) -> Segment (L4) -> Data (L5-7)",
+      "solutionSteps": [
+        "Data Link wraps network packets with MAC header and trailer (FCS)",
+        "Switches and Bridges forward Frames"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q004",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "What is the PDU (Protocol Data Unit) at the Network Layer (Layer 3) of the OSI model?",
+      "questionHi": "OSI मॉडल की नेटवर्क लेयर (लेयर 3) पर PDU (प्रोटोकॉल डेटा यूनिट) क्या होता है?",
+      "optionsEn": [
+        "Frame",
+        "Packet",
+        "Segment",
+        "Bit"
+      ],
+      "optionsHi": [
+        "Frame",
+        "Packet",
+        "Segment",
+        "Bit"
+      ],
+      "correctIndex": 1,
+      "trick": "L3 Network = IP Packet le jaane wali layer",
+      "solutionSteps": [
+        "Packets carry source and destination IP addresses",
+        "Routers route Packets between different networks"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q005",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "What is the PDU (Protocol Data Unit) at the Transport Layer (Layer 4) of the OSI model?",
+      "questionHi": "OSI मॉडल की ट्रांसपोर्ट लेयर (लेयर 4) पर PDU (प्रोटोकॉल डेटा यूनिट) क्या होता है?",
+      "optionsEn": [
+        "Segment (TCP) / Datagram (UDP)",
+        "Frame",
+        "Packet",
+        "Bit"
+      ],
+      "optionsHi": [
+        "Segment (TCP) / Datagram (UDP)",
+        "Frame",
+        "Packet",
+        "Bit"
+      ],
+      "correctIndex": 0,
+      "trick": "Transport tukde (Segments) banakar safe pahunchata hai",
+      "solutionSteps": [
+        "TCP splits application data into numbered segments",
+        "Ensures end-to-end delivery, error recovery, and flow control"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q006",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "Which OSI layer is responsible for logical addressing (IP addressing) and routing across networks?",
+      "questionHi": "कौन सी OSI लेयर लॉजिकल एड्रेसिंग (IP एड्रेसिंग) और नेटवर्कों के बीच रूटिंग के लिए जिम्मेदार है?",
+      "optionsEn": [
+        "Transport Layer (Layer 4)",
+        "Session Layer (Layer 5)",
+        "Data Link Layer (Layer 2)",
+        "Network Layer (Layer 3)"
+      ],
+      "optionsHi": [
+        "Transport Layer (Layer 4)",
+        "Session Layer (Layer 5)",
+        "Data Link Layer (Layer 2)",
+        "Network Layer (Layer 3)"
+      ],
+      "correctIndex": 3,
+      "trick": "IP aur Router dono Layer 3 (Network) ke dost hain",
+      "solutionSteps": [
+        "Determines optimal path from source to destination network",
+        "IP, ICMP, and OSPF operate here"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q007",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "Which OSI layer handles physical addressing (MAC address) and error detection (CRC) on a local link?",
+      "questionHi": "कौन सी OSI लेयर लोकल लिंक पर फिजिकल एड्रेसिंग (MAC एड्रेस) और त्रुटि का पता लगाने (CRC) का काम संभालती है?",
+      "optionsEn": [
+        "Physical Layer (Layer 1)",
+        "Presentation Layer (Layer 6)",
+        "Network Layer (Layer 3)",
+        "Data Link Layer (Layer 2)"
+      ],
+      "optionsHi": [
+        "Physical Layer (Layer 1)",
+        "Presentation Layer (Layer 6)",
+        "Network Layer (Layer 3)",
+        "Data Link Layer (Layer 2)"
+      ],
+      "correctIndex": 3,
+      "trick": "MAC address = Ghar ka pakka naam (Layer 2)",
+      "solutionSteps": [
+        "Divided into LLC (Logical Link Control) and MAC sublayers",
+        "Switches learn MAC addresses to forward frames"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q008",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "Which OSI layer is responsible for encryption, decryption, compression, and data format translation?",
+      "questionHi": "कौन सी OSI लेयर एन्क्रिप्शन, डिक्रिप्शन, संपीड़न और डेटा फ़ॉर्मेट अनुवाद के लिए जिम्मेदार है?",
+      "optionsEn": [
+        "Application Layer (Layer 7)",
+        "Transport Layer (Layer 4)",
+        "Session Layer (Layer 5)",
+        "Presentation Layer (Layer 6)"
+      ],
+      "optionsHi": [
+        "Application Layer (Layer 7)",
+        "Transport Layer (Layer 4)",
+        "Session Layer (Layer 5)",
+        "Presentation Layer (Layer 6)"
+      ],
+      "correctIndex": 3,
+      "trick": "Presentation matlab gift packing (encrypt, compress, format)",
+      "solutionSteps": [
+        "Acts as the translator between network format and application format",
+        "Handles JPEG, MPEG, ASCII, and TLS/SSL encryption"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q009",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "Which OSI layer establishes, manages, and terminates communication dialogues/sessions between two hosts?",
+      "questionHi": "कौन सी OSI लेयर दो होस्ट के बीच संचार संवाद/सत्र (sessions) स्थापित, प्रबंधित और समाप्त करती है?",
+      "optionsEn": [
+        "Network Layer (Layer 3)",
+        "Session Layer (Layer 5)",
+        "Transport Layer (Layer 4)",
+        "Presentation Layer (Layer 6)"
+      ],
+      "optionsHi": [
+        "Network Layer (Layer 3)",
+        "Session Layer (Layer 5)",
+        "Transport Layer (Layer 4)",
+        "Presentation Layer (Layer 6)"
+      ],
+      "correctIndex": 1,
+      "trick": "Session matlab phone call lagana, hold karna aur katna",
+      "solutionSteps": [
+        "Maintains synchronization checkpoints for long transfers",
+        "Allows resuming without starting over if dropped"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q010",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "Which OSI layer sits closest to the end user and provides protocols like HTTP, FTP, SMTP, and DNS?",
+      "questionHi": "कौन सी OSI लेयर अंतिम उपयोगकर्ता के सबसे करीब होती है और HTTP, FTP, SMTP और DNS जैसे प्रोटोकॉल प्रदान करती है?",
+      "optionsEn": [
+        "Physical Layer (Layer 1)",
+        "Transport Layer (Layer 4)",
+        "Application Layer (Layer 7)",
+        "Presentation Layer (Layer 6)"
+      ],
+      "optionsHi": [
+        "Physical Layer (Layer 1)",
+        "Transport Layer (Layer 4)",
+        "Application Layer (Layer 7)",
+        "Presentation Layer (Layer 6)"
+      ],
+      "correctIndex": 2,
+      "trick": "Top layer 7 = User ke saamne wali app (browser, email)",
+      "solutionSteps": [
+        "Interfaces directly with user software applications",
+        "Not the app itself, but the network service protocols used by it"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q011",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "In the OSI model, which layer provides reliable end-to-end delivery, flow control, and port addressing?",
+      "questionHi": "OSI मॉडल में कौन सी लेयर विश्वसनीय एंड-टू-एंड डिलीवरी, फ़्लो कंट्रोल और पोर्ट एड्रेसिंग प्रदान करती है?",
+      "optionsEn": [
+        "Network Layer (Layer 3)",
+        "Session Layer (Layer 5)",
+        "Transport Layer (Layer 4)",
+        "Data Link Layer (Layer 2)"
+      ],
+      "optionsHi": [
+        "Network Layer (Layer 3)",
+        "Session Layer (Layer 5)",
+        "Transport Layer (Layer 4)",
+        "Data Link Layer (Layer 2)"
+      ],
+      "correctIndex": 2,
+      "trick": "Transport = Courier boy jo port number dekhkar safe parcel de",
+      "solutionSteps": [
+        "Uses port numbers to distinguish different apps on one machine",
+        "TCP guarantees reliability; UDP prioritizes speed"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q012",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "How many layers are in the standard TCP/IP (DoD) model?",
+      "questionHi": "मानक TCP/IP (DoD) मॉडल में कितनी परतें होती हैं?",
+      "optionsEn": [
+        "7",
+        "6",
+        "3",
+        "4"
+      ],
+      "optionsHi": [
+        "7",
+        "6",
+        "3",
+        "4"
+      ],
+      "correctIndex": 3,
+      "trick": "TCP/IP chhota bhai hai: 4 layers (Network Access, Internet, Transport, Application)",
+      "solutionSteps": [
+        "Combines OSI L1-L2 into Network Access and L5-L7 into Application",
+        "Updated 5-layer textbook model splits Physical and Data Link"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q013",
+      "ruleId": 0,
+      "topic": "OSI",
+      "questionEn": "Which TCP/IP layer corresponds to the Network Layer (Layer 3) of the OSI model?",
+      "questionHi": "TCP/IP मॉडल की कौन सी लेयर OSI मॉडल की नेटवर्क लेयर (लेयर 3) से मेल खाती है?",
+      "optionsEn": [
+        "Application Layer",
+        "Internet Layer",
+        "Network Access Layer",
+        "Transport Layer"
+      ],
+      "optionsHi": [
+        "Application Layer",
+        "Internet Layer",
+        "Network Access Layer",
+        "Transport Layer"
+      ],
+      "correctIndex": 1,
+      "trick": "OSI mein Network, TCP/IP mein Internet Layer",
+      "solutionSteps": [
+        "Carries IPv4, IPv6, ICMP, and routing logic",
+        "Equivalent function to OSI Layer 3"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q014",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "What is the key difference between TCP and UDP protocols?",
+      "questionHi": "TCP और UDP प्रोटोकॉल के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "UDP uses 3-way handshake",
+        "TCP has no error checking",
+        "UDP guarantees delivery order",
+        "TCP is connection-oriented and reliable; UDP is connectionless and faster"
+      ],
+      "optionsHi": [
+        "UDP uses 3-way handshake",
+        "TCP has no error checking",
+        "UDP guarantees delivery order",
+        "TCP is connection-oriented and reliable; UDP is connectionless and faster"
+      ],
+      "correctIndex": 3,
+      "trick": "TCP = Registered Post (receipt milegi), UDP = Broadcast/Live stream (fast)",
+      "solutionSteps": [
+        "TCP uses ACK, retransmission, and 3-way handshake",
+        "UDP skips handshakes making it ideal for DNS, video calls, and gaming"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q015",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "What is the exact sequence of messages in a TCP 3-way handshake?",
+      "questionHi": "TCP 3-वे हैंडशेक में संदेशों का सही क्रम क्या है?",
+      "optionsEn": [
+        "SYN-ACK -> SYN -> ACK",
+        "SYN -> SYN-ACK -> ACK",
+        "SYN -> ACK -> FIN",
+        "ACK -> SYN -> SYN-ACK"
+      ],
+      "optionsHi": [
+        "SYN-ACK -> SYN -> ACK",
+        "SYN -> SYN-ACK -> ACK",
+        "SYN -> ACK -> FIN",
+        "ACK -> SYN -> SYN-ACK"
+      ],
+      "correctIndex": 1,
+      "trick": "Client: Hi (SYN) -> Server: Hi-OK (SYN-ACK) -> Client: OK (ACK)",
+      "solutionSteps": [
+        "Establishes a reliable bidirectional TCP session before data moves",
+        "Termination uses a 4-way FIN/ACK exchange"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q016",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which protocol translates human-readable domain names (like google.com) into IP addresses?",
+      "questionHi": "कौन सा प्रोटोकॉल मानव-पठनीय डोमेन नामों (जैसे google.com) को IP पतों में अनुवाद करता है?",
+      "optionsEn": [
+        "DHCP",
+        "ARP",
+        "DNS (Domain Name System)",
+        "HTTP"
+      ],
+      "optionsHi": [
+        "DHCP",
+        "ARP",
+        "DNS (Domain Name System)",
+        "HTTP"
+      ],
+      "correctIndex": 2,
+      "trick": "DNS = Internet ka phonebook (naam batao, number pao)",
+      "solutionSteps": [
+        "Resolves names like example.com to IPv4/IPv6 addresses",
+        "Uses UDP port 53 for queries and TCP 53 for zone transfers"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q017",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which protocol automatically assigns IP addresses, subnet masks, and default gateways to devices joining a network?",
+      "questionHi": "कौन सा प्रोटोकॉल नेटवर्क से जुड़ने वाले उपकरणों को स्वचालित रूप से IP पते, सबनेट मास्क और डिफ़ॉल्ट गेटवे असाइन करता है?",
+      "optionsEn": [
+        "DHCP (Dynamic Host Configuration Protocol)",
+        "DNS",
+        "ARP",
+        "ICMP"
+      ],
+      "optionsHi": [
+        "DHCP (Dynamic Host Configuration Protocol)",
+        "DNS",
+        "ARP",
+        "ICMP"
+      ],
+      "correctIndex": 0,
+      "trick": "DHCP = Hotel receptionist jo naye guest ko room (IP) allocate kare",
+      "solutionSteps": [
+        "Follows DORA process: Discover, Offer, Request, Acknowledge",
+        "Saves admins from manually typing static IPs"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q018",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "What does the DORA acronym stand for in DHCP?",
+      "questionHi": "DHCP में संक्षिप्त नाम DORA का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Discover, Offer, Request, Acknowledge",
+        "Download, Order, Return, Apply",
+        "Delete, Open, Read, Accept",
+        "Data, Output, Route, Access"
+      ],
+      "optionsHi": [
+        "Discover, Offer, Request, Acknowledge",
+        "Download, Order, Return, Apply",
+        "Delete, Open, Read, Accept",
+        "Data, Output, Route, Access"
+      ],
+      "correctIndex": 0,
+      "trick": "D-O-R-A: Doraemon IP maangne gaya -> Discover, Offer, Request, Acknowledge",
+      "solutionSteps": [
+        "Client broadcasts Discover; Server replies Offer",
+        "Client sends Request; Server confirms Acknowledge"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q019",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which protocol resolves a known IP address to its corresponding physical MAC address inside a LAN?",
+      "questionHi": "कौन सा प्रोटोकॉल LAN के अंदर ज्ञात IP पते को उसके संबंधित भौतिक MAC पते में बदलता है?",
+      "optionsEn": [
+        "DNS",
+        "DHCP",
+        "ARP (Address Resolution Protocol)",
+        "RARP"
+      ],
+      "optionsHi": [
+        "DNS",
+        "DHCP",
+        "ARP (Address Resolution Protocol)",
+        "RARP"
+      ],
+      "correctIndex": 2,
+      "trick": "ARP = IP pata hai, MAC dhoondho (RARP iska ulta)",
+      "solutionSteps": [
+        "ARP broadcasts a request asking who owns a given IPv4 address",
+        "Owner replies with its 48-bit MAC address"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q020",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which protocol is used by the `ping` utility to test network reachability and report errors?",
+      "questionHi": "नेटवर्क पहुँच का परीक्षण करने और त्रुटियों की रिपोर्ट करने के लिए `ping` यूटिलिटी किस प्रोटोकॉल का उपयोग करती है?",
+      "optionsEn": [
+        "UDP",
+        "SNMP",
+        "TCP",
+        "ICMP (Internet Control Message Protocol)"
+      ],
+      "optionsHi": [
+        "UDP",
+        "SNMP",
+        "TCP",
+        "ICMP (Internet Control Message Protocol)"
+      ],
+      "correctIndex": 3,
+      "trick": "ICMP = Network ka doctor jo Echo bhejkar pulse check kare",
+      "solutionSteps": [
+        "ping sends ICMP Echo Request and waits for Echo Reply",
+        "Traceroute also relies on ICMP Time Exceeded messages"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q021",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which protocol is used for sending emails from a client to a mail server or between mail servers?",
+      "questionHi": "क्लाइंट से मेल सर्वर तक या मेल सर्वरों के बीच ईमेल भेजने के लिए किस प्रोटोकॉल का उपयोग किया जाता है?",
+      "optionsEn": [
+        "FTP",
+        "SMTP (Simple Mail Transfer Protocol)",
+        "POP3",
+        "IMAP"
+      ],
+      "optionsHi": [
+        "FTP",
+        "SMTP (Simple Mail Transfer Protocol)",
+        "POP3",
+        "IMAP"
+      ],
+      "correctIndex": 1,
+      "trick": "SMTP = Send Mail (bhejne wala), POP3/IMAP = Receive (laane wala)",
+      "solutionSteps": [
+        "Uses port 25 (relay) or 587 (secure submission)",
+        "Cannot pull emails into a client inbox"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q022",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which protocol downloads emails from a server and by default deletes them from the server after download?",
+      "questionHi": "कौन सा प्रोटोकॉल सर्वर से ईमेल डाउनलोड करता है और डिफ़ॉल्ट रूप से डाउनलोड के बाद उन्हें सर्वर से हटा देता है?",
+      "optionsEn": [
+        "IMAP",
+        "HTTP",
+        "POP3 (Post Office Protocol v3)",
+        "SMTP"
+      ],
+      "optionsHi": [
+        "IMAP",
+        "HTTP",
+        "POP3 (Post Office Protocol v3)",
+        "SMTP"
+      ],
+      "correctIndex": 2,
+      "trick": "POP3 = Postbox se khat nikal kar ghar le aaye (server pe khali)",
+      "solutionSteps": [
+        "Uses port 110 (plain) or 995 (SSL/TLS)",
+        "Not ideal for syncing across phone and laptop"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q023",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which email retrieval protocol synchronizes messages across multiple devices by keeping them stored on the mail server?",
+      "questionHi": "कौन सा ईमेल प्राप्ति प्रोटोकॉल संदेशों को मेल सर्वर पर रखकर कई उपकरणों में सिंक्रनाइज़ करता है?",
+      "optionsEn": [
+        "POP3",
+        "IMAP (Internet Message Access Protocol)",
+        "SMTP",
+        "FTP"
+      ],
+      "optionsHi": [
+        "POP3",
+        "IMAP (Internet Message Access Protocol)",
+        "SMTP",
+        "FTP"
+      ],
+      "correctIndex": 1,
+      "trick": "IMAP = Mail server pe hi rehta hai, phone-laptop sab pe sync",
+      "solutionSteps": [
+        "Uses port 143 (plain) or 993 (SSL/TLS)",
+        "Allows folder management and read-status sync"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q024",
+      "ruleId": 0,
+      "topic": "TCPIP",
+      "questionEn": "Which protocol is a secure, encrypted replacement for Telnet for remote command-line access to servers?",
+      "questionHi": "सर्वरों तक रिमोट कमांड-लाइन पहुँच के लिए Telnet का सुरक्षित, एन्क्रिप्टेड विकल्प कौन सा प्रोटोकॉल है?",
+      "optionsEn": [
+        "FTP",
+        "HTTP",
+        "SSH (Secure Shell)",
+        "SMTP"
+      ],
+      "optionsHi": [
+        "FTP",
+        "HTTP",
+        "SSH (Secure Shell)",
+        "SMTP"
+      ],
+      "correctIndex": 2,
+      "trick": "Telnet khula taala (Port 23 plain text), SSH pakka taala (Port 22 encrypted)",
+      "solutionSteps": [
+        "SSH encrypts credentials and terminal commands end-to-end",
+        "Runs on TCP port 22"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q025",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for HTTP?",
+      "questionHi": "HTTP का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "25",
+        "443",
+        "80",
+        "21"
+      ],
+      "optionsHi": [
+        "25",
+        "443",
+        "80",
+        "21"
+      ],
+      "correctIndex": 2,
+      "trick": "HTTP = 80, HTTPS = 443 (Secure wala bada number)",
+      "solutionSteps": [
+        "Plaintext web traffic uses port 80",
+        "Offers no encryption for passwords or cookies"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q026",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for HTTPS (HTTP Secure)?",
+      "questionHi": "HTTPS (HTTP सिक्योर) का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "443",
+        "80",
+        "8080",
+        "22"
+      ],
+      "optionsHi": [
+        "443",
+        "80",
+        "8080",
+        "22"
+      ],
+      "correctIndex": 0,
+      "trick": "HTTPS = 443 (Lock lagao, safe web chalao)",
+      "solutionSteps": [
+        "Uses TLS/SSL to encrypt browser-to-server traffic",
+        "Essential for banking and login portals"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q027",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What are the default TCP port numbers for FTP (Control and Data)?",
+      "questionHi": "FTP (कंट्रोल और डेटा) के लिए डिफ़ॉल्ट TCP पोर्ट नंबर क्या हैं?",
+      "optionsEn": [
+        "25 and 110",
+        "21 (Control) and 20 (Data)",
+        "80 and 443",
+        "22 and 23"
+      ],
+      "optionsHi": [
+        "25 and 110",
+        "21 (Control) and 20 (Data)",
+        "80 and 443",
+        "22 and 23"
+      ],
+      "correctIndex": 1,
+      "trick": "FTP: 21 se baatein (Control), 20 se saamaan (Data)",
+      "solutionSteps": [
+        "Port 21 handles commands/authentication",
+        "Port 20 transfers file payload in active mode"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q028",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for SSH (Secure Shell)?",
+      "questionHi": "SSH (सिक्योर शेल) का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "23",
+        "25",
+        "21",
+        "22"
+      ],
+      "optionsHi": [
+        "23",
+        "25",
+        "21",
+        "22"
+      ],
+      "correctIndex": 3,
+      "trick": "SSH = 22 (Two secure locks)",
+      "solutionSteps": [
+        "Encrypted remote login replacing insecure Telnet (23)",
+        "Also powers SFTP secure file transfers"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q029",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for Telnet (unencrypted remote login)?",
+      "questionHi": "Telnet (अनएन्क्रिप्टेड रिमोट लॉगिन) का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "21",
+        "23",
+        "53",
+        "22"
+      ],
+      "optionsHi": [
+        "21",
+        "23",
+        "53",
+        "22"
+      ],
+      "correctIndex": 1,
+      "trick": "Telnet = 23 (SSH 22 ke turant baad, bina taala)",
+      "solutionSteps": [
+        "Sends usernames and passwords in plain text",
+        "Deprecated in favor of SSH on modern networks"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q030",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for SMTP (unencrypted email sending)?",
+      "questionHi": "SMTP (अनएन्क्रिप्टेड ईमेल भेजने) का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "25",
+        "80",
+        "143",
+        "110"
+      ],
+      "optionsHi": [
+        "25",
+        "80",
+        "143",
+        "110"
+      ],
+      "correctIndex": 0,
+      "trick": "SMTP = 25 (25 rupaye ka courier stamp mail bhejne ko)",
+      "solutionSteps": [
+        "Modern secure client submission uses port 587 (STARTTLS) or 465 (SMTPS)",
+        "Server-to-server relay uses port 25"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q031",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default port number for DNS (Domain Name System)?",
+      "questionHi": "DNS (डोमेन नेम सिस्टम) का डिफ़ॉल्ट पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "53",
+        "80",
+        "110",
+        "67"
+      ],
+      "optionsHi": [
+        "53",
+        "80",
+        "110",
+        "67"
+      ],
+      "correctIndex": 0,
+      "trick": "DNS = 53 (Phonebook page 53)",
+      "solutionSteps": [
+        "Uses UDP 53 for fast standard lookups",
+        "Uses TCP 53 for large responses and zone transfers"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q032",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What are the default UDP port numbers used by DHCP?",
+      "questionHi": "DHCP द्वारा उपयोग किए जाने वाले डिफ़ॉल्ट UDP पोर्ट नंबर क्या हैं?",
+      "optionsEn": [
+        "20 and 21",
+        "67 (Server) and 68 (Client)",
+        "80 and 443",
+        "53 and 54"
+      ],
+      "optionsHi": [
+        "20 and 21",
+        "67 (Server) and 68 (Client)",
+        "80 and 443",
+        "53 and 54"
+      ],
+      "correctIndex": 1,
+      "trick": "DHCP: 67 Server, 68 Client (67-68 padosi)",
+      "solutionSteps": [
+        "Server listens on UDP port 67",
+        "Client receives responses on UDP port 68"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q033",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for unencrypted POP3?",
+      "questionHi": "अनएन्क्रिप्टेड POP3 का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "110",
+        "995",
+        "143",
+        "25"
+      ],
+      "optionsHi": [
+        "110",
+        "995",
+        "143",
+        "25"
+      ],
+      "correctIndex": 0,
+      "trick": "POP3 = 110 (SSL lagao toh 995)",
+      "solutionSteps": [
+        "POP3 downloads email messages to client",
+        "Encrypted POP3S uses port 995"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q034",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for unencrypted IMAP?",
+      "questionHi": "अनएन्क्रिप्टेड IMAP का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "25",
+        "110",
+        "993",
+        "143"
+      ],
+      "optionsHi": [
+        "25",
+        "110",
+        "993",
+        "143"
+      ],
+      "correctIndex": 3,
+      "trick": "IMAP = 143 (I Love You code 143, SSL lagao toh 993)",
+      "solutionSteps": [
+        "IMAP keeps mail synced on the server",
+        "Encrypted IMAPS uses port 993"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q035",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for POP3 over SSL/TLS (POP3S)?",
+      "questionHi": "SSL/TLS पर POP3 (POP3S) का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "993",
+        "995",
+        "110",
+        "465"
+      ],
+      "optionsHi": [
+        "993",
+        "995",
+        "110",
+        "465"
+      ],
+      "correctIndex": 1,
+      "trick": "POP3S = 995, IMAPS = 993 (99x = Secure mail)",
+      "solutionSteps": [
+        "Encrypts POP3 login and message transfer",
+        "Safer alternative to plain port 110"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q036",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for IMAP over SSL/TLS (IMAPS)?",
+      "questionHi": "SSL/TLS पर IMAP (IMAPS) का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "993",
+        "587",
+        "143",
+        "995"
+      ],
+      "optionsHi": [
+        "993",
+        "587",
+        "143",
+        "995"
+      ],
+      "correctIndex": 0,
+      "trick": "IMAPS = 993 (Safe sync mailbox)",
+      "solutionSteps": [
+        "Encrypts IMAP traffic between mail app and server",
+        "Replaces insecure plain port 143"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q037",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default TCP port number for RDP (Remote Desktop Protocol) on Windows?",
+      "questionHi": "विंडोज़ पर RDP (रिमोट डेस्कटॉप प्रोटोकॉल) का डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+      "optionsEn": [
+        "22",
+        "445",
+        "3389",
+        "8080"
+      ],
+      "optionsHi": [
+        "22",
+        "445",
+        "3389",
+        "8080"
+      ],
+      "correctIndex": 2,
+      "trick": "Windows Remote screen dekhna hai? Port 3389 dial karo",
+      "solutionSteps": [
+        "Allows graphical remote control of Windows computers",
+        "Frequently targeted by ransomware if exposed publicly"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q038",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "What is the default port range for 'Well-Known Ports' assigned by IANA?",
+      "questionHi": "IANA द्वारा निर्दिष्ट 'वेल-नोन पोर्ट्स' की डिफ़ॉल्ट सीमा क्या है?",
+      "optionsEn": [
+        "49152 to 65535",
+        "1024 to 49151",
+        "0 to 65535",
+        "0 to 1023"
+      ],
+      "optionsHi": [
+        "49152 to 65535",
+        "1024 to 49151",
+        "0 to 65535",
+        "0 to 1023"
+      ],
+      "correctIndex": 3,
+      "trick": "Total 65536 ports: 0-1023 VIP Well-known ports",
+      "solutionSteps": [
+        "Ports 1024-49151 are Registered ports",
+        "Ports 49152-65535 are Dynamic/Ephemeral ports"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q039",
+      "ruleId": 0,
+      "topic": "PORTS",
+      "questionEn": "How many total port numbers exist in TCP/UDP (16-bit field)?",
+      "questionHi": "TCP/UDP (16-बिट फ़ील्ड) में कुल कितने पोर्ट नंबर मौजूद हैं?",
+      "optionsEn": [
+        "65,536 (0 to 65535)",
+        "1024",
+        "32,768",
+        "4,096"
+      ],
+      "optionsHi": [
+        "65,536 (0 to 65535)",
+        "1024",
+        "32,768",
+        "4,096"
+      ],
+      "correctIndex": 0,
+      "trick": "2^16 = 65,536 (0 se 65535 tak)",
+      "solutionSteps": [
+        "Port field in TCP/UDP header is 16 bits wide",
+        "Valid range spans 0 through 65535"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q040",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "How many bits long is an IPv4 address?",
+      "questionHi": "IPv4 पता कितने बिट लंबा होता है?",
+      "optionsEn": [
+        "32 bits (4 bytes)",
+        "128 bits",
+        "64 bits",
+        "48 bits"
+      ],
+      "optionsHi": [
+        "32 bits (4 bytes)",
+        "128 bits",
+        "64 bits",
+        "48 bits"
+      ],
+      "correctIndex": 0,
+      "trick": "IPv4 = 32 bits (4 octets), IPv6 = 128 bits, MAC = 48 bits",
+      "solutionSteps": [
+        "Written in dotted-decimal format (e.g., 192.168.1.1)",
+        "Each octet ranges from 0 to 255"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q041",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "How many bits long is an IPv6 address?",
+      "questionHi": "IPv6 पता कितने बिट लंबा होता है?",
+      "optionsEn": [
+        "128 bits (16 bytes)",
+        "64 bits",
+        "48 bits",
+        "32 bits"
+      ],
+      "optionsHi": [
+        "128 bits (16 bytes)",
+        "64 bits",
+        "48 bits",
+        "32 bits"
+      ],
+      "correctIndex": 0,
+      "trick": "IPv4 ka 4 guna bada bhai = IPv6 (128 bits)",
+      "solutionSteps": [
+        "Written as 8 groups of 4 hexadecimal digits separated by colons",
+        "Virtually eliminates IP address exhaustion"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q042",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "How many bits long is a physical MAC (Media Access Control) address?",
+      "questionHi": "भौतिक MAC (मीडिया एक्सेस कंट्रोल) पता कितने बिट लंबा होता है?",
+      "optionsEn": [
+        "32 bits",
+        "64 bits",
+        "48 bits (6 bytes)",
+        "128 bits"
+      ],
+      "optionsHi": [
+        "32 bits",
+        "64 bits",
+        "48 bits (6 bytes)",
+        "128 bits"
+      ],
+      "correctIndex": 2,
+      "trick": "MAC address = 6 jode Hex digits (48 bits)",
+      "solutionSteps": [
+        "Burned into the Network Interface Card (NIC)",
+        "First 24 bits identify vendor (OUI); last 24 bits identify device"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q043",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "Which IPv4 address range is reserved as the Loopback address for testing the local host?",
+      "questionHi": "लोकल होस्ट का परीक्षण करने के लिए कौन सी IPv4 पता सीमा लूपबैक पते के रूप में आरक्षित है?",
+      "optionsEn": [
+        "127.0.0.0 to 127.255.255.255 (commonly 127.0.0.1)",
+        "192.168.0.0/16",
+        "169.254.0.0/16",
+        "10.0.0.0/8"
+      ],
+      "optionsHi": [
+        "127.0.0.0 to 127.255.255.255 (commonly 127.0.0.1)",
+        "192.168.0.0/16",
+        "169.254.0.0/16",
+        "10.0.0.0/8"
+      ],
+      "correctIndex": 0,
+      "trick": "127.0.0.1 = Ghar (localhost), ping karke khud ko check karo",
+      "solutionSteps": [
+        "Packets sent to 127.0.0.1 never leave the local network stack",
+        "IPv6 loopback equivalent is `::1`"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q044",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "Which of the following is the valid first-octet range for a Class C IPv4 address?",
+      "questionHi": "निम्नलिखित में से कौन सी क्लास C IPv4 पते के लिए मान्य प्रथम-ऑक्टेट सीमा है?",
+      "optionsEn": [
+        "224 to 239",
+        "192 to 223",
+        "1 to 126",
+        "128 to 191"
+      ],
+      "optionsHi": [
+        "224 to 239",
+        "192 to 223",
+        "1 to 126",
+        "128 to 191"
+      ],
+      "correctIndex": 1,
+      "trick": "A: 1-126, B: 128-191, C: 192-223, D: 224-239, E: 240-255",
+      "solutionSteps": [
+        "127 is reserved for loopback between Class A and B",
+        "Class D is used for Multicasting; Class E for Experimental"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q045",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "What is the default Subnet Mask for a Class C IPv4 network?",
+      "questionHi": "क्लास C IPv4 नेटवर्क के लिए डिफ़ॉल्ट सबनेट मास्क क्या है?",
+      "optionsEn": [
+        "255.255.255.255 (/32)",
+        "255.255.0.0 (/16)",
+        "255.255.255.0 (/24)",
+        "255.0.0.0 (/8)"
+      ],
+      "optionsHi": [
+        "255.255.255.255 (/32)",
+        "255.255.0.0 (/16)",
+        "255.255.255.0 (/24)",
+        "255.0.0.0 (/8)"
+      ],
+      "correctIndex": 2,
+      "trick": "A=1 octet (255), B=2 octets, C=3 octets (255.255.255.0)",
+      "solutionSteps": [
+        "Class C gives 254 usable host addresses per network (2^8 - 2)",
+        "Two addresses are reserved for Network ID and Broadcast"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q046",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "What is the default Subnet Mask for a Class B IPv4 network?",
+      "questionHi": "क्लास B IPv4 नेटवर्क के लिए डिफ़ॉल्ट सबनेट मास्क क्या है?",
+      "optionsEn": [
+        "255.255.255.0 (/24)",
+        "255.255.255.128 (/25)",
+        "255.0.0.0 (/8)",
+        "255.255.0.0 (/16)"
+      ],
+      "optionsHi": [
+        "255.255.255.0 (/24)",
+        "255.255.255.128 (/25)",
+        "255.0.0.0 (/8)",
+        "255.255.0.0 (/16)"
+      ],
+      "correctIndex": 3,
+      "trick": "Class B = 2 bar 255 (/16)",
+      "solutionSteps": [
+        "Provides 16 bits for Network ID and 16 bits for Host ID",
+        "Allows 65,534 usable hosts per network"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q047",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "Which IPv4 address range belongs to Class A private IP addresses (RFC 1918)?",
+      "questionHi": "कौन सी IPv4 पता सीमा क्लास A निजी IP पतों (RFC 1918) से संबंधित है?",
+      "optionsEn": [
+        "192.168.0.0 to 192.168.255.255",
+        "10.0.0.0 to 10.255.255.255",
+        "127.0.0.0 to 127.255.255.255",
+        "172.16.0.0 to 172.31.255.255"
+      ],
+      "optionsHi": [
+        "192.168.0.0 to 192.168.255.255",
+        "10.0.0.0 to 10.255.255.255",
+        "127.0.0.0 to 127.255.255.255",
+        "172.16.0.0 to 172.31.255.255"
+      ],
+      "correctIndex": 1,
+      "trick": "Private IPs: 10.x (A), 172.16-31.x (B), 192.168.x (C)",
+      "solutionSteps": [
+        "Private IPs are not routable on the public Internet",
+        "NAT translates them to a public IP at the router"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q048",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "Which IPv4 address range is automatically assigned by Windows (APIPA) when a DHCP server cannot be reached?",
+      "questionHi": "जब DHCP सर्वर तक नहीं पहुँचा जा सकता, तो विंडोज़ (APIPA) द्वारा स्वचालित रूप से कौन सी IPv4 पता सीमा असाइन की जाती है?",
+      "optionsEn": [
+        "127.0.0.1",
+        "169.254.0.0 to 169.254.255.255",
+        "192.168.1.0 to 192.168.1.255",
+        "10.0.0.0 to 10.0.0.255"
+      ],
+      "optionsHi": [
+        "127.0.0.1",
+        "169.254.0.0 to 169.254.255.255",
+        "192.168.1.0 to 192.168.1.255",
+        "10.0.0.0 to 10.0.0.255"
+      ],
+      "correctIndex": 1,
+      "trick": "DHCP so gaya toh Windows deta hai 169.254.x.x (no internet)",
+      "solutionSteps": [
+        "Automatic Private IP Addressing allows local link-only communication",
+        "Signals a DHCP failure or disconnected network cable"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q049",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "What is the purpose of NAT (Network Address Translation) in a home or office router?",
+      "questionHi": "घर या कार्यालय के राउटर में NAT (नेटवर्क एड्रेस ट्रांसलेशन) का उद्देश्य क्या है?",
+      "optionsEn": [
+        "Encrypts hard drive files",
+        "Converts analog Wi-Fi to digital cables",
+        "Assigns MAC addresses to printers",
+        "Maps multiple private LAN IP addresses to one shared public IP address"
+      ],
+      "optionsHi": [
+        "Encrypts hard drive files",
+        "Converts analog Wi-Fi to digital cables",
+        "Assigns MAC addresses to printers",
+        "Maps multiple private LAN IP addresses to one shared public IP address"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek public building gate (1 public IP) ke andar 50 flats (private IPs)",
+      "solutionSteps": [
+        "Conserves scarce public IPv4 addresses",
+        "Adds a basic layer of hiding internal device IPs from the internet"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q050",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "How many usable host IP addresses are available in a `/24` IPv4 subnet?",
+      "questionHi": "एक `/24` IPv4 सबनेट में कितने उपयोग योग्य होस्ट IP पते उपलब्ध होते हैं?",
+      "optionsEn": [
+        "254",
+        "252",
+        "255",
+        "256"
+      ],
+      "optionsHi": [
+        "254",
+        "252",
+        "255",
+        "256"
+      ],
+      "correctIndex": 0,
+      "trick": "256 total mein se 2 minus karo (Network ID aur Broadcast)",
+      "solutionSteps": [
+        "32 - 24 = 8 host bits -> 2^8 = 256 total addresses",
+        "Subtract 2 reserved addresses = 254 usable hosts"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q051",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "Which IPv4 class is reserved specifically for Multicasting?",
+      "questionHi": "कौन सी IPv4 क्लास विशेष रूप से मल्टीकास्टिंग के लिए आरक्षित है?",
+      "optionsEn": [
+        "Class D (224.0.0.0 - 239.255.255.255)",
+        "Class C",
+        "Class B",
+        "Class A"
+      ],
+      "optionsHi": [
+        "Class D (224.0.0.0 - 239.255.255.255)",
+        "Class C",
+        "Class B",
+        "Class A"
+      ],
+      "correctIndex": 0,
+      "trick": "D = Dher saare logon ko ek group message (Multicast)",
+      "solutionSteps": [
+        "Not assigned to individual unicast host interfaces",
+        "Used for streaming, routing updates (e.g., OSPF 224.0.0.5)"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q052",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "Which IPv4 address is known as the 'Limited Broadcast Address'?",
+      "questionHi": "किस IPv4 पते को 'लिमिटेड ब्रॉडकास्ट एड्रेस' के रूप में जाना जाता है?",
+      "optionsEn": [
+        "192.168.0.1",
+        "255.255.255.255",
+        "127.0.0.1",
+        "0.0.0.0"
+      ],
+      "optionsHi": [
+        "192.168.0.1",
+        "255.255.255.255",
+        "127.0.0.1",
+        "0.0.0.0"
+      ],
+      "correctIndex": 1,
+      "trick": "Charon 255 = Sabhi ko chillakar bolo (Local Broadcast)",
+      "solutionSteps": [
+        "Targets all devices inside the current local LAN segment",
+        "Routers drop limited broadcasts instead of forwarding them"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q053",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "In IPv4, what does `0.0.0.0` typically represent when binding a server or before DHCP assignment?",
+      "questionHi": "IPv4 में सर्वर बाइंड करते समय या DHCP असाइनमेंट से पहले `0.0.0.0` सामान्यतः क्या दर्शाता है?",
+      "optionsEn": [
+        "Broadcast address",
+        "Loopback address",
+        "Unspecified address / All available IPv4 interfaces on host",
+        "Public Google DNS"
+      ],
+      "optionsHi": [
+        "Broadcast address",
+        "Loopback address",
+        "Unspecified address / All available IPv4 interfaces on host",
+        "Public Google DNS"
+      ],
+      "correctIndex": 2,
+      "trick": "0.0.0.0 = Mera koi fix naam nahi / sabhi doors khule hain",
+      "solutionSteps": [
+        "Clients use it before obtaining an IP via DHCP",
+        "Servers bind to it to listen on all local network adapters"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q054",
+      "ruleId": 0,
+      "topic": "IP_ADDR",
+      "questionEn": "What is the IPv4 address of Google's famous public DNS server?",
+      "questionHi": "Google के प्रसिद्ध सार्वजनिक DNS सर्वर का IPv4 पता क्या है?",
+      "optionsEn": [
+        "127.0.0.1",
+        "8.8.8.8",
+        "1.1.1.1",
+        "192.168.1.1"
+      ],
+      "optionsHi": [
+        "127.0.0.1",
+        "8.8.8.8",
+        "1.1.1.1",
+        "192.168.1.1"
+      ],
+      "correctIndex": 1,
+      "trick": "Google = 8.8.8.8, Cloudflare = 1.1.1.1",
+      "solutionSteps": [
+        "Secondary Google DNS is 8.8.4.4",
+        "Resolves domain names quickly worldwide"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q055",
+      "ruleId": 0,
+      "topic": "TOPOLOGY",
+      "questionEn": "In which network topology are all devices connected to a single central device (Switch or Hub)?",
+      "questionHi": "किस नेटवर्क टोपोलॉजी में सभी डिवाइस एक ही केंद्रीय डिवाइस (स्विच या हब) से जुड़े होते हैं?",
+      "optionsEn": [
+        "Star Topology",
+        "Ring Topology",
+        "Mesh Topology",
+        "Bus Topology"
+      ],
+      "optionsHi": [
+        "Star Topology",
+        "Ring Topology",
+        "Mesh Topology",
+        "Bus Topology"
+      ],
+      "correctIndex": 0,
+      "trick": "Star = Beech mein neta ji (Switch), chaaron taraf janta (PCs)",
+      "solutionSteps": [
+        "Most widely used LAN topology today",
+        "If one cable breaks, only that PC drops; if central Switch fails, whole LAN stops"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_network_topologies.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q056",
+      "ruleId": 0,
+      "topic": "TOPOLOGY",
+      "questionEn": "In which network topology does every device have a dedicated point-to-point link to every other device?",
+      "questionHi": "किस नेटवर्क टोपोलॉजी में प्रत्येक डिवाइस का हर दूसरे डिवाइस के साथ समर्पित पॉइंट-टू-पॉइंट लिंक होता है?",
+      "optionsEn": [
+        "Bus Topology",
+        "Star Topology",
+        "Mesh Topology (Full Mesh)",
+        "Ring Topology"
+      ],
+      "optionsHi": [
+        "Bus Topology",
+        "Star Topology",
+        "Mesh Topology (Full Mesh)",
+        "Ring Topology"
+      ],
+      "correctIndex": 2,
+      "trick": "Full Mesh = Sabne sabka haath pakda hai, full backup",
+      "solutionSteps": [
+        "Formula for total cables in full mesh of n nodes is n(n-1)/2",
+        "Highest fault tolerance but highest cabling cost"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_network_topologies.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q057",
+      "ruleId": 0,
+      "topic": "TOPOLOGY",
+      "questionEn": "For a full Mesh topology with 6 computers, how many physical cables/links are required?",
+      "questionHi": "6 कंप्यूटरों वाले पूर्ण मेश टोपोलॉजी के लिए कितने भौतिक केबल/लिंक की आवश्यकता होती है?",
+      "optionsEn": [
+        "6",
+        "12",
+        "30",
+        "15"
+      ],
+      "optionsHi": [
+        "6",
+        "12",
+        "30",
+        "15"
+      ],
+      "correctIndex": 3,
+      "trick": "Formula n(n-1)/2 -> 6x5/2 = 15 cables",
+      "solutionSteps": [
+        "Each of the 6 nodes connects to 5 other nodes",
+        "Dividing by 2 avoids double-counting bidirectional links"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_network_topologies.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q058",
+      "ruleId": 0,
+      "topic": "TOPOLOGY",
+      "questionEn": "In which network topology do all nodes share a single central backbone cable with terminators at both ends?",
+      "questionHi": "किस नेटवर्क टोपोलॉजी में सभी नोड दोनों सिरों पर टर्मिनेटर के साथ एक एकल केंद्रीय बैकबोन केबल साझा करते हैं?",
+      "optionsEn": [
+        "Tree Topology",
+        "Mesh Topology",
+        "Star Topology",
+        "Bus Topology"
+      ],
+      "optionsHi": [
+        "Tree Topology",
+        "Mesh Topology",
+        "Star Topology",
+        "Bus Topology"
+      ],
+      "correctIndex": 3,
+      "trick": "Bus = Ek hi sadak, dono side signal terminator",
+      "solutionSteps": [
+        "Cheap and simple for small legacy LANs",
+        "A single break in the main backbone brings down the entire network"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_network_topologies.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q059",
+      "ruleId": 0,
+      "topic": "TOPOLOGY",
+      "questionEn": "Why are terminators required at both ends of a coaxial Bus topology cable?",
+      "questionHi": "समाक्षीय (coaxial) बस टोपोलॉजी केबल के दोनों सिरों पर टर्मिनेटर की आवश्यकता क्यों होती है?",
+      "optionsEn": [
+        "To assign IP addresses",
+        "To absorb signals and prevent signal reflection/echo",
+        "To connect to the internet",
+        "To boost Wi-Fi range"
+      ],
+      "optionsHi": [
+        "To assign IP addresses",
+        "To absorb signals and prevent signal reflection/echo",
+        "To connect to the internet",
+        "To boost Wi-Fi range"
+      ],
+      "correctIndex": 1,
+      "trick": "Deewar se aawaz takra kar wapas na aaye isliye terminator lagao",
+      "solutionSteps": [
+        "Reflected signals collide with new transmissions causing errors",
+        "Matches the cable's impedance"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_network_topologies.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q060",
+      "ruleId": 0,
+      "topic": "TOPOLOGY",
+      "questionEn": "In which network topology does data travel around a closed loop in one direction, often controlled by a 'Token'?",
+      "questionHi": "किस नेटवर्क टोपोलॉजी में डेटा एक ही दिशा में बंद लूप में घूमता है, जिसे अक्सर 'टोकन' द्वारा नियंत्रित किया जाता है?",
+      "optionsEn": [
+        "Bus Topology",
+        "Star Topology",
+        "Hybrid Topology",
+        "Ring Topology"
+      ],
+      "optionsHi": [
+        "Bus Topology",
+        "Star Topology",
+        "Hybrid Topology",
+        "Ring Topology"
+      ],
+      "correctIndex": 3,
+      "trick": "Ring = Gol chakkar mein ek baton (Token) paas karo",
+      "solutionSteps": [
+        "Only the station holding the token can transmit, avoiding collisions",
+        "Single cable break disrupts classic unidirectional ring"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_network_topologies.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q061",
+      "ruleId": 0,
+      "topic": "TOPOLOGY",
+      "questionEn": "What is a combination of two or more different topologies (e.g., Star + Bus = Tree) called?",
+      "questionHi": "दो या दो से अधिक विभिन्न टोपोलॉजी (जैसे स्टार + बस = ट्री) के संयोजन को क्या कहा जाता है?",
+      "optionsEn": [
+        "Peer Topology",
+        "Linear Topology",
+        "Meshless Topology",
+        "Hybrid Topology"
+      ],
+      "optionsHi": [
+        "Peer Topology",
+        "Linear Topology",
+        "Meshless Topology",
+        "Hybrid Topology"
+      ],
+      "correctIndex": 3,
+      "trick": "Hybrid = Mix veg (Enterprise offices mein sab milakar)",
+      "solutionSteps": [
+        "Combines benefits of multiple topologies for scalability",
+        "Easy to expand across floors and departments"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_network_topologies.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q062",
+      "ruleId": 0,
+      "topic": "DEVICES",
+      "questionEn": "Which network device operates at Layer 1 (Physical) and broadcasts incoming data to ALL ports blindly?",
+      "questionHi": "कौन सा नेटवर्क डिवाइस लेयर 1 (फिजिकल) पर काम करता है और आने वाले डेटा को बिना देखे सभी पोर्ट्स पर ब्रॉडकास्ट करता है?",
+      "optionsEn": [
+        "Switch",
+        "Bridge",
+        "Hub",
+        "Router"
+      ],
+      "optionsHi": [
+        "Switch",
+        "Bridge",
+        "Hub",
+        "Router"
+      ],
+      "correctIndex": 2,
+      "trick": "Hub bewakoof hai: ek se suna, sabko chillakar bataya",
+      "solutionSteps": [
+        "Hubs create one big collision domain",
+        "Largely replaced by intelligent Layer 2 Switches"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q063",
+      "ruleId": 0,
+      "topic": "DEVICES",
+      "questionEn": "Which network device operates at Layer 2 (Data Link) and uses MAC addresses to forward frames only to the intended port?",
+      "questionHi": "कौन सा नेटवर्क डिवाइस लेयर 2 (डेटा लिंक) पर काम करता है और केवल इच्छित पोर्ट पर फ़्रेम भेजने के लिए MAC पते का उपयोग करता है?",
+      "optionsEn": [
+        "Switch",
+        "Repeater",
+        "Modem",
+        "Hub"
+      ],
+      "optionsHi": [
+        "Switch",
+        "Repeater",
+        "Modem",
+        "Hub"
+      ],
+      "correctIndex": 0,
+      "trick": "Switch smart hai: MAC table dekhkar sirf sahi PC ko bhejta hai",
+      "solutionSteps": [
+        "Each switch port is its own separate collision domain",
+        "Eliminates unnecessary broadcast collisions on LANs"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q064",
+      "ruleId": 0,
+      "topic": "DEVICES",
+      "questionEn": "Which network device operates at Layer 3 (Network) and connects two or more different IP networks?",
+      "questionHi": "कौन सा नेटवर्क डिवाइस लेयर 3 (नेटवर्क) पर काम करता है और दो या दो से अधिक अलग-अलग IP नेटवर्क को जोड़ता है?",
+      "optionsEn": [
+        "Router",
+        "Repeater",
+        "Switch",
+        "Hub"
+      ],
+      "optionsHi": [
+        "Router",
+        "Repeater",
+        "Switch",
+        "Hub"
+      ],
+      "correctIndex": 0,
+      "trick": "Router = Chauraha traffic police jo IP dekhkar dusre shehar (network) bheje",
+      "solutionSteps": [
+        "Separates broadcast domains between subnets",
+        "Uses routing tables to pick the best path"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_osi_7_layers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q065",
+      "ruleId": 0,
+      "topic": "DEVICES",
+      "questionEn": "Which network device regenerates and amplifies weak electrical/optical signals to extend cable distance?",
+      "questionHi": "केबल की दूरी बढ़ाने के लिए कौन सा नेटवर्क डिवाइस कमजोर विद्युत/ऑप्टिकल सिग्नल को पुनः उत्पन्न और प्रवर्धित करता है?",
+      "optionsEn": [
+        "Firewall",
+        "NIC",
+        "Repeater",
+        "Router"
+      ],
+      "optionsHi": [
+        "Firewall",
+        "NIC",
+        "Repeater",
+        "Router"
+      ],
+      "correctIndex": 2,
+      "trick": "Repeater = Relay runner jo thake signal ko fresh energy de",
+      "solutionSteps": [
+        "Operates at Layer 1 (Physical)",
+        "Restores signal shape without inspecting frames or IPs"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q066",
+      "ruleId": 0,
+      "topic": "DEVICES",
+      "questionEn": "What is the primary function of a Modem (Modulator-Demodulator)?",
+      "questionHi": "मॉडेम (मॉड्यूलेटर-डीमॉड्यूलेटर) का प्राथमिक कार्य क्या है?",
+      "optionsEn": [
+        "Blocks viruses",
+        "Splits Wi-Fi into 5 ports",
+        "Assigns IP addresses",
+        "Converts digital computer signals to analog for transmission over lines and back to digital"
+      ],
+      "optionsHi": [
+        "Blocks viruses",
+        "Splits Wi-Fi into 5 ports",
+        "Assigns IP addresses",
+        "Converts digital computer signals to analog for transmission over lines and back to digital"
+      ],
+      "correctIndex": 3,
+      "trick": "MO = Digital se Analog, DEM = Analog se Digital",
+      "solutionSteps": [
+        "Needed for DSL, cable, and dial-up broadband lines",
+        "Bridges digital home devices to analog ISP media"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q067",
+      "ruleId": 0,
+      "topic": "DEVICES",
+      "questionEn": "Which network device connects two completely different networks using dissimilar protocols (acting as a protocol translator)?",
+      "questionHi": "कौन सा नेटवर्क डिवाइस असमान प्रोटोकॉल का उपयोग करने वाले दो पूरी तरह से अलग नेटवर्क को जोड़ता है?",
+      "optionsEn": [
+        "Patch Panel",
+        "Gateway",
+        "Repeater",
+        "Hub"
+      ],
+      "optionsHi": [
+        "Patch Panel",
+        "Gateway",
+        "Repeater",
+        "Hub"
+      ],
+      "correctIndex": 1,
+      "trick": "Gateway = Translator jo alag bhasha wale deshon ki baat karaye",
+      "solutionSteps": [
+        "Can operate up to Layer 7 (Application)",
+        "Home routers also serve as the LAN's default gateway"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q068",
+      "ruleId": 0,
+      "topic": "DEVICES",
+      "questionEn": "What is the hardware card installed in a computer that gives it a unique MAC address and connects it to a network?",
+      "questionHi": "कंप्यूटर में लगा वह हार्डवेयर कार्ड कौन सा है जो इसे एक अद्वितीय MAC पता देता है और नेटवर्क से जोड़ता है?",
+      "optionsEn": [
+        "GPU",
+        "SMPS",
+        "Sound Card",
+        "NIC (Network Interface Card)"
+      ],
+      "optionsHi": [
+        "GPU",
+        "SMPS",
+        "Sound Card",
+        "NIC (Network Interface Card)"
+      ],
+      "correctIndex": 3,
+      "trick": "NIC = PC ka Ethernet/Wi-Fi darwaza (MAC ispe chhapa hota hai)",
+      "solutionSteps": [
+        "Provides physical RJ-45 or wireless antenna interface",
+        "Operates across Layer 1 and Layer 2"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q069",
+      "ruleId": 0,
+      "topic": "NET_TYPE",
+      "questionEn": "Which network type covers a small geographic area such as a single room, home, or office building?",
+      "questionHi": "कौन सा नेटवर्क प्रकार एक कमरे, घर या कार्यालय भवन जैसे छोटे भौगोलिक क्षेत्र को कवर करता है?",
+      "optionsEn": [
+        "WAN",
+        "MAN",
+        "PAN",
+        "LAN (Local Area Network)"
+      ],
+      "optionsHi": [
+        "WAN",
+        "MAN",
+        "PAN",
+        "LAN (Local Area Network)"
+      ],
+      "correctIndex": 3,
+      "trick": "Area order: PAN < LAN < MAN < WAN",
+      "solutionSteps": [
+        "LANs offer high speed (100 Mbps - 10 Gbps) with low latency",
+        "Typically owned and managed by a single organization"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q070",
+      "ruleId": 0,
+      "topic": "NET_TYPE",
+      "questionEn": "Which network type spans a few meters around an individual (e.g., Bluetooth earbuds connected to a phone)?",
+      "questionHi": "कौन सा नेटवर्क प्रकार एक व्यक्ति के आसपास कुछ मीटर तक फैला होता है (जैसे फ़ोन से जुड़े ब्लूटूथ ईयरबड्स)?",
+      "optionsEn": [
+        "MAN",
+        "LAN",
+        "WAN",
+        "PAN (Personal Area Network)"
+      ],
+      "optionsHi": [
+        "MAN",
+        "LAN",
+        "WAN",
+        "PAN (Personal Area Network)"
+      ],
+      "correctIndex": 3,
+      "trick": "PAN = Personal (10 meter ke andar Bluetooth/Hotspot)",
+      "solutionSteps": [
+        "Connects wearables, phones, and laptops wirelessly",
+        "Bluetooth (IEEE 802.15.1) is classic PAN tech"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q071",
+      "ruleId": 0,
+      "topic": "NET_TYPE",
+      "questionEn": "Which network type spans an entire city or large metropolitan campus (e.g., cable TV network)?",
+      "questionHi": "कौन सा नेटवर्क प्रकार पूरे शहर या बड़े महानगरीय परिसर (जैसे केबल टीवी नेटवर्क) में फैला होता है?",
+      "optionsEn": [
+        "MAN (Metropolitan Area Network)",
+        "LAN",
+        "WAN",
+        "PAN"
+      ],
+      "optionsHi": [
+        "MAN (Metropolitan Area Network)",
+        "LAN",
+        "WAN",
+        "PAN"
+      ],
+      "correctIndex": 0,
+      "trick": "MAN = Mahanagar (poore city ka network)",
+      "solutionSteps": [
+        "Connects multiple LANs across a city using fiber backbones",
+        "Larger than LAN, smaller than WAN"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q072",
+      "ruleId": 0,
+      "topic": "NET_TYPE",
+      "questionEn": "Which is the largest example of a WAN (Wide Area Network) in the world?",
+      "questionHi": "विश्व में WAN (वाइड एरिया नेटवर्क) का सबसे बड़ा उदाहरण कौन सा है?",
+      "optionsEn": [
+        "Campus Intranet",
+        "The Internet",
+        "Bluetooth",
+        "Office Wi-Fi"
+      ],
+      "optionsHi": [
+        "Campus Intranet",
+        "The Internet",
+        "Bluetooth",
+        "Office Wi-Fi"
+      ],
+      "correctIndex": 1,
+      "trick": "WAN = World-wide area (desh-videsh jodta hai)",
+      "solutionSteps": [
+        "Spans countries and continents via undersea fiber cables and satellites",
+        "Interconnects millions of LANs and MANs"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q073",
+      "ruleId": 0,
+      "topic": "NET_TYPE",
+      "questionEn": "What is the key difference between an Intranet and an Extranet?",
+      "questionHi": "इंट्रानेट और एक्स्ट्रानेट के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Intranet is private to employees; Extranet grants limited controlled access to external partners/vendors",
+        "Both mean public web",
+        "Extranet is faster than the Internet",
+        "Intranet is public; Extranet is offline"
+      ],
+      "optionsHi": [
+        "Intranet is private to employees; Extranet grants limited controlled access to external partners/vendors",
+        "Both mean public web",
+        "Extranet is faster than the Internet",
+        "Intranet is public; Extranet is offline"
+      ],
+      "correctIndex": 0,
+      "trick": "Intranet = Ghar ke andar (staff only), Extranet = Invited mehmaan (vendors)",
+      "solutionSteps": [
+        "Both use private web technologies and authentication",
+        "Extranet allows suppliers/clients to check orders safely"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q074",
+      "ruleId": 0,
+      "topic": "CABLES",
+      "questionEn": "Which transmission medium carries data as pulses of light and is immune to electromagnetic interference (EMI)?",
+      "questionHi": "कौन सा ट्रांसमिशन माध्यम डेटा को प्रकाश की तरंगों के रूप में ले जाता है और विद्युत चुंबकीय हस्तक्षेप (EMI) से प्रतिरक्षित होता है?",
+      "optionsEn": [
+        "Optical Fiber Cable",
+        "Twisted Pair (UTP)",
+        "Coaxial Cable",
+        "Copper Wire"
+      ],
+      "optionsHi": [
+        "Optical Fiber Cable",
+        "Twisted Pair (UTP)",
+        "Coaxial Cable",
+        "Copper Wire"
+      ],
+      "correctIndex": 0,
+      "trick": "Fiber = Bijli nahi, light bhejta hai (zero noise, super speed)",
+      "solutionSteps": [
+        "Uses total internal reflection inside glass/plastic core",
+        "Best choice for long-distance internet backbones"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q075",
+      "ruleId": 0,
+      "topic": "CABLES",
+      "questionEn": "What standard connector is commonly used at the end of Ethernet (Cat5e/Cat6) twisted-pair cables?",
+      "questionHi": "ईथरनेट (Cat5e/Cat6) ट्विस्टेड-पेयर केबल के सिरे पर सामान्यतः किस मानक कनेक्टर का उपयोग किया जाता है?",
+      "optionsEn": [
+        "RJ-45",
+        "RJ-11",
+        "HDMI",
+        "USB-C"
+      ],
+      "optionsHi": [
+        "RJ-45",
+        "RJ-11",
+        "HDMI",
+        "USB-C"
+      ],
+      "correctIndex": 0,
+      "trick": "RJ-45 = mota 8-pin Internet plug; RJ-11 = patla 4-pin telephone plug",
+      "solutionSteps": [
+        "8-pin modular connector for wired LAN Ethernet",
+        "RJ-11 is smaller and used for legacy landline phones"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q076",
+      "ruleId": 0,
+      "topic": "CABLES",
+      "questionEn": "What is the main advantage of STP (Shielded Twisted Pair) over UTP (Unshielded Twisted Pair)?",
+      "questionHi": "UTP (अनशील्डेड ट्विस्टेड पेयर) की तुलना में STP (शील्डेड ट्विस्टेड पेयर) का मुख्य लाभ क्या है?",
+      "optionsEn": [
+        "Much cheaper than UTP",
+        "Wireless capability",
+        "Carries light instead of electricity",
+        "Better protection against electromagnetic interference (EMI) and crosstalk"
+      ],
+      "optionsHi": [
+        "Much cheaper than UTP",
+        "Wireless capability",
+        "Carries light instead of electricity",
+        "Better protection against electromagnetic interference (EMI) and crosstalk"
+      ],
+      "correctIndex": 3,
+      "trick": "STP pe metallic foil jacket hai = EMI/noise se safety",
+      "solutionSteps": [
+        "Shielding wraps copper pairs to block electrical noise",
+        "Used in factories or noisy environments"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q077",
+      "ruleId": 0,
+      "topic": "CABLES",
+      "questionEn": "Which wireless transmission mode requires a clear, unobstructed line-of-sight between transmitter and receiver?",
+      "questionHi": "किस वायरलेस ट्रांसमिशन मोड को ट्रांसमीटर और रिसीवर के बीच स्पष्ट सीधी दृष्टि रेखा (line-of-sight) की आवश्यकता होती है?",
+      "optionsEn": [
+        "Bluetooth",
+        "Infrared (and Microwave)",
+        "FM Radio",
+        "Ethernet"
+      ],
+      "optionsHi": [
+        "Bluetooth",
+        "Infrared (and Microwave)",
+        "FM Radio",
+        "Ethernet"
+      ],
+      "correctIndex": 1,
+      "trick": "TV remote (Infrared) beech mein hath aaye toh kaam band",
+      "solutionSteps": [
+        "Infrared cannot pass through walls or solid objects",
+        "Used in TV remotes and short-range point links"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q078",
+      "ruleId": 0,
+      "topic": "IEEE",
+      "questionEn": "Which IEEE standard governs Ethernet wired LAN technology?",
+      "questionHi": "कौन सा IEEE मानक ईथरनेट वायर्ड LAN तकनीक को नियंत्रित करता है?",
+      "optionsEn": [
+        "IEEE 802.15",
+        "IEEE 802.3",
+        "IEEE 802.1",
+        "IEEE 802.11"
+      ],
+      "optionsHi": [
+        "IEEE 802.15",
+        "IEEE 802.3",
+        "IEEE 802.1",
+        "IEEE 802.11"
+      ],
+      "correctIndex": 1,
+      "trick": "802.3 = Wired Ethernet, 802.11 = Wi-Fi, 802.15 = Bluetooth",
+      "solutionSteps": [
+        "Defines physical cabling and MAC rules for Ethernet",
+        "Most widely deployed wired office networking standard"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q079",
+      "ruleId": 0,
+      "topic": "IEEE",
+      "questionEn": "Which IEEE standard family governs Wi-Fi (Wireless LAN)?",
+      "questionHi": "कौन सा IEEE मानक परिवार Wi-Fi (वायरलेस LAN) को नियंत्रित करता है?",
+      "optionsEn": [
+        "IEEE 802.11",
+        "IEEE 802.3",
+        "IEEE 802.15.1",
+        "IEEE 802.16"
+      ],
+      "optionsHi": [
+        "IEEE 802.11",
+        "IEEE 802.3",
+        "IEEE 802.15.1",
+        "IEEE 802.16"
+      ],
+      "correctIndex": 0,
+      "trick": "802.11 = Wi-Fi (a/b/g/n/ac/ax)",
+      "solutionSteps": [
+        "802.11ax is branded Wi-Fi 6; 802.11ac is Wi-Fi 5",
+        "Operates primarily in 2.4 GHz, 5 GHz, and 6 GHz bands"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q080",
+      "ruleId": 0,
+      "topic": "IEEE",
+      "questionEn": "Which IEEE standard is associated with Bluetooth short-range wireless PAN?",
+      "questionHi": "कौन सा IEEE मानक ब्लूटूथ कम-दूरी वायरलेस PAN से संबंधित है?",
+      "optionsEn": [
+        "IEEE 802.3",
+        "IEEE 802.15.1",
+        "IEEE 802.16",
+        "IEEE 802.11"
+      ],
+      "optionsHi": [
+        "IEEE 802.3",
+        "IEEE 802.15.1",
+        "IEEE 802.16",
+        "IEEE 802.11"
+      ],
+      "correctIndex": 1,
+      "trick": "15.1 = Bluetooth (10 meter chhota circle)",
+      "solutionSteps": [
+        "Operates in the 2.4 GHz ISM band",
+        "Commonly connects audio gear, mice, and wearables"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q081",
+      "ruleId": 0,
+      "topic": "MODES",
+      "questionEn": "In which data transmission mode can data flow in only ONE direction (e.g., radio broadcast, keyboard to PC)?",
+      "questionHi": "किस डेटा ट्रांसमिशन मोड में डेटा केवल एक दिशा में प्रवाहित हो सकता है (जैसे रेडियो प्रसारण, कीबोर्ड से PC)?",
+      "optionsEn": [
+        "Half-Duplex",
+        "Full-Duplex",
+        "Multiplex",
+        "Simplex"
+      ],
+      "optionsHi": [
+        "Half-Duplex",
+        "Full-Duplex",
+        "Multiplex",
+        "Simplex"
+      ],
+      "correctIndex": 3,
+      "trick": "Simplex = One-way road (Radio/TV)",
+      "solutionSteps": [
+        "Receiver cannot transmit back on the same channel",
+        "Keyboard only sends; monitor only displays"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q082",
+      "ruleId": 0,
+      "topic": "MODES",
+      "questionEn": "In which data transmission mode can data flow in both directions, but ONLY one at a time (e.g., walkie-talkie)?",
+      "questionHi": "किस डेटा ट्रांसमिशन मोड में डेटा दोनों दिशाओं में प्रवाहित हो सकता है, लेकिन एक समय में केवल एक ओर (जैसे वॉकी-टॉकी)?",
+      "optionsEn": [
+        "Full-Duplex",
+        "Simplex",
+        "Half-Duplex",
+        "Broadcast"
+      ],
+      "optionsHi": [
+        "Full-Duplex",
+        "Simplex",
+        "Half-Duplex",
+        "Broadcast"
+      ],
+      "correctIndex": 2,
+      "trick": "Half-Duplex = 'Over!' bolkar chup raho (Walkie-Talkie)",
+      "solutionSteps": [
+        "Two parties take turns sharing the channel",
+        "Avoids collisions by switching transmit/receive direction"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q083",
+      "ruleId": 0,
+      "topic": "MODES",
+      "questionEn": "In which data transmission mode can data flow in both directions SIMULTANEOUSLY (e.g., telephone call)?",
+      "questionHi": "किस डेटा ट्रांसमिशन मोड में डेटा दोनों दिशाओं में एक साथ प्रवाहित हो सकता है (जैसे टेलीफोन कॉल)?",
+      "optionsEn": [
+        "Half-Duplex",
+        "Full-Duplex",
+        "Simplex-Duo",
+        "Simplex"
+      ],
+      "optionsHi": [
+        "Half-Duplex",
+        "Full-Duplex",
+        "Simplex-Duo",
+        "Simplex"
+      ],
+      "correctIndex": 1,
+      "trick": "Full-Duplex = Phone call (dono ek saath bol-sun sakte hain)",
+      "solutionSteps": [
+        "Dedicated send and receive paths allow simultaneous traffic",
+        "Modern switched Ethernet operates in Full-Duplex"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q084",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What does URL stand for?",
+      "questionHi": "URL का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Uniform Resource Locator",
+        "User Reference List",
+        "Universal Routing Link",
+        "Unified Record Location"
+      ],
+      "optionsHi": [
+        "Uniform Resource Locator",
+        "User Reference List",
+        "Universal Routing Link",
+        "Unified Record Location"
+      ],
+      "correctIndex": 0,
+      "trick": "URL = Website ka poora ghar ka pata",
+      "solutionSteps": [
+        "Consists of protocol (https://), domain name, path, and optional query",
+        "Tells browsers exact location and access method"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q085",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "Which protocol allows browsers to retrieve web pages securely from servers?",
+      "questionHi": "कौन सा प्रोटोकॉल ब्राउज़रों को सर्वर से सुरक्षित रूप से वेब पेज प्राप्त करने की अनुमति देता है?",
+      "optionsEn": [
+        "FTP",
+        "HTTPS",
+        "HTTP",
+        "SMTP"
+      ],
+      "optionsHi": [
+        "FTP",
+        "HTTPS",
+        "HTTP",
+        "SMTP"
+      ],
+      "correctIndex": 1,
+      "trick": "HTTPS = S matlab Security (padlock icon)",
+      "solutionSteps": [
+        "Runs HTTP over TLS encryption",
+        "Prevents eavesdropping and man-in-the-middle tampering"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q086",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What is a 'Cookie' stored by a web browser?",
+      "questionHi": "वेब ब्राउज़र द्वारा संग्रहीत 'कुकी' क्या होती है?",
+      "optionsEn": [
+        "A small text file storing session state, login info, or preferences",
+        "A hardware USB drive",
+        "A computer virus by definition",
+        "An image caching chip"
+      ],
+      "optionsHi": [
+        "A small text file storing session state, login info, or preferences",
+        "A hardware USB drive",
+        "A computer virus by definition",
+        "An image caching chip"
+      ],
+      "correctIndex": 0,
+      "trick": "Cookie = website ka token slip taaki login/cart yaad rahe",
+      "solutionSteps": [
+        "Sent back to the server with future HTTP requests",
+        "Third-party cookies are often used for ad tracking"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q087",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What is the difference between a Web Browser and a Search Engine?",
+      "questionHi": "वेब ब्राउज़र और सर्च इंजन के बीच क्या अंतर है?",
+      "optionsEn": [
+        "Search engine is an operating system",
+        "Browser is software to view web pages (Chrome); Search Engine is a website that indexes/finds pages (Google)",
+        "Browser requires no internet",
+        "Both are identical"
+      ],
+      "optionsHi": [
+        "Search engine is an operating system",
+        "Browser is software to view web pages (Chrome); Search Engine is a website that indexes/finds pages (Google)",
+        "Browser requires no internet",
+        "Both are identical"
+      ],
+      "correctIndex": 1,
+      "trick": "Browser = TV (Chrome/Edge), Search Engine = Channel guide (Google/Bing)",
+      "solutionSteps": [
+        "You open a Search Engine inside a Web Browser",
+        "Examples of browsers: Chrome, Firefox, Edge, Safari"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q088",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What does HTTP status code `404` mean?",
+      "questionHi": "HTTP स्टेटस कोड `404` का क्या अर्थ है?",
+      "optionsEn": [
+        "OK / Success",
+        "Forbidden",
+        "Not Found",
+        "Internal Server Error"
+      ],
+      "optionsHi": [
+        "OK / Success",
+        "Forbidden",
+        "Not Found",
+        "Internal Server Error"
+      ],
+      "correctIndex": 2,
+      "trick": "404 = Page gumshuda hai (Not Found)",
+      "solutionSteps": [
+        "Server was reached, but the requested resource URL doesn't exist",
+        "200 means OK; 500 means Internal Server Error"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q089",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What does HTTP status code `200` mean?",
+      "questionHi": "HTTP स्टेटस कोड `200` का क्या अर्थ है?",
+      "optionsEn": [
+        "Unauthorized",
+        "Not Found",
+        "OK (Request succeeded)",
+        "Redirect"
+      ],
+      "optionsHi": [
+        "Unauthorized",
+        "Not Found",
+        "OK (Request succeeded)",
+        "Redirect"
+      ],
+      "correctIndex": 2,
+      "trick": "200 = Sab changa si (OK Success)",
+      "solutionSteps": [
+        "Standard positive response for successful HTTP GET/POST",
+        "3xx codes indicate redirection; 4xx client errors; 5xx server errors"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q090",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What does HTTP status code `500` indicate?",
+      "questionHi": "HTTP स्टेटस कोड `500` क्या दर्शाता है?",
+      "optionsEn": [
+        "Page Not Found",
+        "Internal Server Error",
+        "Forbidden",
+        "Redirect"
+      ],
+      "optionsHi": [
+        "Page Not Found",
+        "Internal Server Error",
+        "Forbidden",
+        "Redirect"
+      ],
+      "correctIndex": 1,
+      "trick": "4xx = Tumhari galti (Client), 5xx = Server ki tabiyat kharab",
+      "solutionSteps": [
+        "500 means an unexpected server-side crash or bug occurred",
+        "User usually cannot fix a 500 error directly"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    },
+    {
+      "id": "comp_networking_internet_100_q091",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "In a domain name like `www.rbi.org.in`, what is `.in` called?",
+      "questionHi": "डोमेन नाम `www.rbi.org.in` में `.in` को क्या कहा जाता है?",
+      "optionsEn": [
+        "Subdomain",
+        "ccTLD (Country-Code Top-Level Domain)",
+        "Protocol",
+        "MAC Address"
+      ],
+      "optionsHi": [
+        "Subdomain",
+        "ccTLD (Country-Code Top-Level Domain)",
+        "Protocol",
+        "MAC Address"
+      ],
+      "correctIndex": 1,
+      "trick": "Last part .in = Country India, .org = Organization",
+      "solutionSteps": [
+        ".com = commercial, .gov = government, .edu = education",
+        ".in is India's official country-code top-level domain"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q092",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What is the primary role of an ISP (Internet Service Provider)?",
+      "questionHi": "ISP (इंटरनेट सेवा प्रदाता) की प्राथमिक भूमिका क्या है?",
+      "optionsEn": [
+        "Creates MS Word documents",
+        "Deletes local viruses",
+        "Provides customers connectivity/access to the Internet",
+        "Manufactures CPU processors"
+      ],
+      "optionsHi": [
+        "Creates MS Word documents",
+        "Deletes local viruses",
+        "Provides customers connectivity/access to the Internet",
+        "Manufactures CPU processors"
+      ],
+      "correctIndex": 2,
+      "trick": "ISP = Jio/Airtel/BSNL jo ghar tak internet ki taar/signal laye",
+      "solutionSteps": [
+        "Acts as the gateway between end users and global internet backbones",
+        "Assigns dynamic or static public IPs to subscribers"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q093",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What does CSS stand for in web development alongside HTML?",
+      "questionHi": "वेब डेवलपमेंट में HTML के साथ CSS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Code Script Syntax",
+        "Central Style Server",
+        "Computer System Security",
+        "Cascading Style Sheets"
+      ],
+      "optionsHi": [
+        "Code Script Syntax",
+        "Central Style Server",
+        "Computer System Security",
+        "Cascading Style Sheets"
+      ],
+      "correctIndex": 3,
+      "trick": "HTML = Makan ka dhanche, CSS = Paint aur sajawat, JS = Bijli/dimag",
+      "solutionSteps": [
+        "CSS controls colors, fonts, spacing, and responsive layout",
+        "HTML provides structural elements like headings and tables"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q094",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What is the purpose of HTML (HyperText Markup Language)?",
+      "questionHi": "HTML (हाइपरटेक्स्ट मार्कअप लैंग्वेज) का उद्देश्य क्या है?",
+      "optionsEn": [
+        "Manages CPU threads",
+        "Encrypts bank passwords",
+        "Structures the content and elements of web pages",
+        "Routes packets across routers"
+      ],
+      "optionsHi": [
+        "Manages CPU threads",
+        "Encrypts bank passwords",
+        "Structures the content and elements of web pages",
+        "Routes packets across routers"
+      ],
+      "correctIndex": 2,
+      "trick": "HTML = Webpage ka skeleton (markup tags se bana)",
+      "solutionSteps": [
+        "Uses tags like `<html>`, `<head>`, `<body>`, `<p>`, `<a>`",
+        "It is a markup language, NOT a programming language"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q095",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What is the name of the world's first packet-switching computer network that laid the foundation for the Internet?",
+      "questionHi": "दुनिया के पहले पैकेट-स्विचिंग कंप्यूटर नेटवर्क का नाम क्या है जिसने इंटरनेट की नींव रखी?",
+      "optionsEn": [
+        "ARPANET",
+        "Ethernet",
+        "ENIACNET",
+        "Intranet"
+      ],
+      "optionsHi": [
+        "ARPANET",
+        "Ethernet",
+        "ENIACNET",
+        "Intranet"
+      ],
+      "correctIndex": 0,
+      "trick": "ARPANET = Internet ke dadaji (1969 US defense)",
+      "solutionSteps": [
+        "Funded by US DoD Advanced Research Projects Agency",
+        "Sent its first message between UCLA and Stanford in 1969"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q096",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "Who is credited with inventing the World Wide Web (WWW) in 1989?",
+      "questionHi": "1989 में वर्ल्ड वाइड वेब (WWW) के आविष्कार का श्रेय किसे दिया जाता है?",
+      "optionsEn": [
+        "Vint Cerf",
+        "Bill Gates",
+        "Larry Page",
+        "Tim Berners-Lee"
+      ],
+      "optionsHi": [
+        "Vint Cerf",
+        "Bill Gates",
+        "Larry Page",
+        "Tim Berners-Lee"
+      ],
+      "correctIndex": 3,
+      "trick": "Tim Berners-Lee ne WWW banaya, Vint Cerf = Father of Internet",
+      "solutionSteps": [
+        "Developed WWW at CERN along with HTML, HTTP, and URL concepts",
+        "Vint Cerf and Bob Kahn co-designed TCP/IP"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q097",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "Who are widely called the 'Fathers of the Internet' for designing the TCP/IP protocol suite?",
+      "questionHi": "TCP/IP प्रोटोकॉल सुइट डिजाइन करने के लिए किन्हें व्यापक रूप से 'इंटरनेट का जनक' कहा जाता है?",
+      "optionsEn": [
+        "Charles Babbage and Alan Turing",
+        "Bill Gates and Paul Allen",
+        "Vint Cerf and Bob Kahn",
+        "Tim Berners-Lee and Steve Jobs"
+      ],
+      "optionsHi": [
+        "Charles Babbage and Alan Turing",
+        "Bill Gates and Paul Allen",
+        "Vint Cerf and Bob Kahn",
+        "Tim Berners-Lee and Steve Jobs"
+      ],
+      "correctIndex": 2,
+      "trick": "Internet ke sadak engineer = Cerf & Kahn (TCP/IP)",
+      "solutionSteps": [
+        "Co-authored TCP/IP specification in the 1970s",
+        "Enabled different networks to interconnect as one Internet"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q098",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "What is the default speed of Fast Ethernet (100BASE-TX)?",
+      "questionHi": "फ़ास्ट ईथरनेट (100BASE-TX) की डिफ़ॉल्ट गति क्या है?",
+      "optionsEn": [
+        "10 Mbps",
+        "100 Mbps",
+        "10 Gbps",
+        "1 Gbps"
+      ],
+      "optionsHi": [
+        "10 Mbps",
+        "100 Mbps",
+        "10 Gbps",
+        "1 Gbps"
+      ],
+      "correctIndex": 1,
+      "trick": "Naam mein hi 100 chhupa hai = 100 Mbps",
+      "solutionSteps": [
+        "Standard Ethernet = 10 Mbps, Fast Ethernet = 100 Mbps",
+        "Gigabit Ethernet = 1000 Mbps (1 Gbps)"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q099",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "Which device/feature allows a home computer to join a private encrypted tunnel over the public internet?",
+      "questionHi": "कौन सी सुविधा घर के कंप्यूटर को सार्वजनिक इंटरनेट पर एक निजी एन्क्रिप्टेड सुरंग से जुड़ने की अनुमति देती है?",
+      "optionsEn": [
+        "VPN (Virtual Private Network)",
+        "DNS",
+        "DHCP",
+        "Hub"
+      ],
+      "optionsHi": [
+        "VPN (Virtual Private Network)",
+        "DNS",
+        "DHCP",
+        "Hub"
+      ],
+      "correctIndex": 0,
+      "trick": "VPN = Public sadak pe kaali sheeshe wali gupt gadi",
+      "solutionSteps": [
+        "Encrypts traffic between user and VPN server",
+        "Masks real IP address and protects data on public Wi-Fi"
+      ]
+    },
+    {
+      "id": "comp_networking_internet_100_q100",
+      "ruleId": 0,
+      "topic": "WEB",
+      "questionEn": "Which protocol allows secure file transfer directly over SSH on TCP port 22?",
+      "questionHi": "कौन सा प्रोटोकॉल TCP पोर्ट 22 पर सीधे SSH के माध्यम से सुरक्षित फ़ाइल ट्रांसफ़र की अनुमति देता है?",
+      "optionsEn": [
+        "TFTP",
+        "SMTP",
+        "SFTP (SSH File Transfer Protocol)",
+        "FTP"
+      ],
+      "optionsHi": [
+        "TFTP",
+        "SMTP",
+        "SFTP (SSH File Transfer Protocol)",
+        "FTP"
+      ],
+      "correctIndex": 2,
+      "trick": "SFTP = SSH + FTP (Port 22 par safe file transfer)",
+      "solutionSteps": [
+        "Encrypts both credentials and file contents over a single SSH channel",
+        "Replaces insecure plaintext FTP (ports 20/21)"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_port_numbers.png"
+    }
+  ]
+}

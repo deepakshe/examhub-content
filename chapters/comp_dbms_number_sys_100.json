@@ -1,0 +1,2546 @@
+{
+  "id": "comp_dbms_number_sys_100",
+  "section": "computer",
+  "subject": "Computer Awareness",
+  "title": "DBMS, SQL, Binary/Hex & Logic Gates (100 Qs)",
+  "subtitle": "DDL/DML, Keys, Number Conversions & Boolean Logic",
+  "tier": "mains",
+  "exams": [
+    "banking",
+    "ssc",
+    "railway"
+  ],
+  "questions": [
+    {
+      "id": "comp_dbms_number_sys_100_q001",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What does DBMS stand for?",
+      "questionHi": "DBMS का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Digital Binary Management Software",
+        "Data Backup Memory System",
+        "Distributed Base Memory Service",
+        "Database Management System"
+      ],
+      "optionsHi": [
+        "Digital Binary Management Software",
+        "Data Backup Memory System",
+        "Distributed Base Memory Service",
+        "Database Management System"
+      ],
+      "correctIndex": 3,
+      "trick": "DBMS = Data ko almirah ki tarah sahi sajane wala software",
+      "solutionSteps": [
+        "Creates, queries, updates, and secures structured databases",
+        "Examples: MySQL, Oracle, PostgreSQL, SQL Server"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q002",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "In a Relational Database (RDBMS), what is a single Row (record) formally called?",
+      "questionHi": "रिलेशनल डेटाबेस (RDBMS) में एक एकल पंक्ति (रिकॉर्ड) को औपचारिक रूप से क्या कहा जाता है?",
+      "optionsEn": [
+        "Domain",
+        "Attribute",
+        "Schema",
+        "Tuple"
+      ],
+      "optionsHi": [
+        "Domain",
+        "Attribute",
+        "Schema",
+        "Tuple"
+      ],
+      "correctIndex": 3,
+      "trick": "Row = Tuple (ek student ka poora record), Column = Attribute",
+      "solutionSteps": [
+        "Number of rows in a table is called Cardinality",
+        "Number of columns is called Degree"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q003",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "In an RDBMS table, what is a single Column (field) formally called?",
+      "questionHi": "RDBMS तालिका में एक एकल स्तंभ (फ़ील्ड) को औपचारिक रूप से क्या कहा जाता है?",
+      "optionsEn": [
+        "Cardinality",
+        "Attribute",
+        "Tuple",
+        "Relation"
+      ],
+      "optionsHi": [
+        "Cardinality",
+        "Attribute",
+        "Tuple",
+        "Relation"
+      ],
+      "correctIndex": 1,
+      "trick": "Attribute = Gun/Feature (Name, Age, RollNo)",
+      "solutionSteps": [
+        "Each attribute takes values from an allowed Domain",
+        "Columns count equals the table's Degree"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q004",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What is the 'Degree' of a relational table with 6 columns and 20 rows?",
+      "questionHi": "6 कॉलम और 20 रो वाली रिलेशनल तालिका की 'डिग्री' (Degree) क्या है?",
+      "optionsEn": [
+        "6",
+        "120",
+        "26",
+        "20"
+      ],
+      "optionsHi": [
+        "6",
+        "120",
+        "26",
+        "20"
+      ],
+      "correctIndex": 0,
+      "trick": "D = Degree = Column count (6), C = Cardinality = Row count (20)",
+      "solutionSteps": [
+        "Degree counts attributes (columns) in a relation",
+        "Cardinality counts tuples (rows)"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q005",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What is the 'Cardinality' of a relational table with 6 columns and 20 rows?",
+      "questionHi": "6 कॉलम और 20 रो वाली रिलेशनल तालिका की 'कार्डिनैलिटी' (Cardinality) क्या है?",
+      "optionsEn": [
+        "14",
+        "6",
+        "20",
+        "120"
+      ],
+      "optionsHi": [
+        "14",
+        "6",
+        "20",
+        "120"
+      ],
+      "correctIndex": 2,
+      "trick": "Cardinality = Record ki ginti (kitni rows hain = 20)",
+      "solutionSteps": [
+        "Rows represent individual entities stored in the table",
+        "Degree is the count of columns (6)"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q006",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "In database design, what is 'Data Redundancy'?",
+      "questionHi": "डेटाबेस डिज़ाइन में 'डेटा रिडंडेंसी' क्या है?",
+      "optionsEn": [
+        "Deleting old backup logs",
+        "Sorting rows alphabetically",
+        "Encrypting sensitive records",
+        "Unnecessary duplication of the same data across multiple places/tables"
+      ],
+      "optionsHi": [
+        "Deleting old backup logs",
+        "Sorting rows alphabetically",
+        "Encrypting sensitive records",
+        "Unnecessary duplication of the same data across multiple places/tables"
+      ],
+      "correctIndex": 3,
+      "trick": "Redundancy = ek hi phone number 5 register mein baar-baar likhna",
+      "solutionSteps": [
+        "Wastes storage and causes update/delete anomalies",
+        "Solved through database Normalization"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q007",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What does the 'ACID' acronym stand for in database transactions?",
+      "questionHi": "डेटाबेस ट्रांज़ैक्शन में संक्षिप्त नाम 'ACID' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Atomicity, Consistency, Isolation, Durability",
+        "Automatic, Cached, Indexed, Distributed",
+        "Access, Control, Index, Data",
+        "Atomic, Clear, Independent, Dynamic"
+      ],
+      "optionsHi": [
+        "Atomicity, Consistency, Isolation, Durability",
+        "Automatic, Cached, Indexed, Distributed",
+        "Access, Control, Index, Data",
+        "Atomic, Clear, Independent, Dynamic"
+      ],
+      "correctIndex": 0,
+      "trick": "ACID = Bank transfer ke 4 pakke waade",
+      "solutionSteps": [
+        "Atomicity: all or nothing; Consistency: valid state",
+        "Isolation: no interference; Durability: survives crashes"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q008",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "Which ACID property ensures that a bank transfer either completes 100% (debit AND credit) or rolls back completely?",
+      "questionHi": "कौन सा ACID गुण सुनिश्चित करता है कि बैंक ट्रांसफ़र या तो 100% पूरा हो या पूरी तरह वापस (rollback) हो जाए?",
+      "optionsEn": [
+        "Consistency",
+        "Isolation",
+        "Atomicity",
+        "Durability"
+      ],
+      "optionsHi": [
+        "Consistency",
+        "Isolation",
+        "Atomicity",
+        "Durability"
+      ],
+      "correctIndex": 2,
+      "trick": "Atomicity = Ya toh poora kaam hoga ya bilkul nahi (0% or 100%)",
+      "solutionSteps": [
+        "Prevents half-done debit without matching credit",
+        "Enforced by transaction commit/rollback logs"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q009",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "Which ACID property guarantees that once a transaction is committed, it stays saved even after a power outage?",
+      "questionHi": "कौन सा ACID गुण गारंटी देता है कि एक बार ट्रांज़ैक्शन कमिट हो जाने पर बिजली जाने के बाद भी वह सहेजा रहता है?",
+      "optionsEn": [
+        "Atomicity",
+        "Durability",
+        "Isolation",
+        "Consistency"
+      ],
+      "optionsHi": [
+        "Atomicity",
+        "Durability",
+        "Isolation",
+        "Consistency"
+      ],
+      "correctIndex": 1,
+      "trick": "Durability = Pathar ki lakeer (commit ke baad pakka save)",
+      "solutionSteps": [
+        "Database writes committed changes to non-volatile redo logs/disk",
+        "Survives crashes and restarts"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q010",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "In the ANSI-SPARC 3-level database architecture, which level describes HOW data is physically stored on disk?",
+      "questionHi": "ANSI-SPARC 3-स्तरीय डेटाबेस आर्किटेक्चर में कौन सा स्तर बताता है कि डेटा डिस्क पर भौतिक रूप से कैसे संग्रहीत है?",
+      "optionsEn": [
+        "External (View) Level",
+        "Internal (Physical) Level",
+        "Conceptual (Logical) Level",
+        "Application Level"
+      ],
+      "optionsHi": [
+        "External (View) Level",
+        "Internal (Physical) Level",
+        "Conceptual (Logical) Level",
+        "Application Level"
+      ],
+      "correctIndex": 1,
+      "trick": "Internal = HDD/SSD pe byte storage, External = User ki screen",
+      "solutionSteps": [
+        "Conceptual level sits in the middle defining tables/relationships",
+        "External level shows customized views per user role"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q011",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What is 'Metadata' in a DBMS?",
+      "questionHi": "DBMS में 'मेटाडेटा' क्या है?",
+      "optionsEn": [
+        "Data about data (table names, column types, constraints, indexes)",
+        "Deleted rows in trash",
+        "Backup tapes stored offsite",
+        "Encrypted user passwords"
+      ],
+      "optionsHi": [
+        "Data about data (table names, column types, constraints, indexes)",
+        "Deleted rows in trash",
+        "Backup tapes stored offsite",
+        "Encrypted user passwords"
+      ],
+      "correctIndex": 0,
+      "trick": "Metadata = Kitab ka index aur chapter info (data ke baare mein data)",
+      "solutionSteps": [
+        "Stored in the DBMS Data Dictionary / System Catalog",
+        "Helps query optimizer validate and speed up SQL"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q012",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What does 'ER Diagram' stand for in database modeling?",
+      "questionHi": "डेटाबेस मॉडलिंग में 'ER डायग्राम' का पूर्ण रूप क्या है?",
+      "optionsEn": [
+        "Electronic-Routing Diagram",
+        "Error-Recovery Diagram",
+        "Entity-Relationship Diagram",
+        "External-Record Diagram"
+      ],
+      "optionsHi": [
+        "Electronic-Routing Diagram",
+        "Error-Recovery Diagram",
+        "Entity-Relationship Diagram",
+        "External-Record Diagram"
+      ],
+      "correctIndex": 2,
+      "trick": "ER = Naksha jo bataye kaun kisse juda hai (Student - Enrolled - Course)",
+      "solutionSteps": [
+        "Rectangles = Entities, Ellipses = Attributes",
+        "Diamonds = Relationships"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q013",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "In an ER Diagram, which symbol represents a 'Relationship' between entities?",
+      "questionHi": "ER डायग्राम में कौन सा प्रतीक संस्थाओं (Entities) के बीच 'संबंध' (Relationship) दर्शाता है?",
+      "optionsEn": [
+        "Circle",
+        "Rectangle",
+        "Diamond",
+        "Oval (Ellipse)"
+      ],
+      "optionsHi": [
+        "Circle",
+        "Rectangle",
+        "Diamond",
+        "Oval (Ellipse)"
+      ],
+      "correctIndex": 2,
+      "trick": "Heera (Diamond) = Rishta/Relationship, Dabba (Rectangle) = Entity",
+      "solutionSteps": [
+        "Attributes are drawn as Ovals",
+        "Primary key attributes are underlined"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q014",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "Which term describes a database object (like a book's index) used to speed up data retrieval queries?",
+      "questionHi": "तेज़ डेटा प्राप्ति प्रश्नों के लिए उपयोग किए जाने वाले डेटाबेस ऑब्जेक्ट (जैसे किताब का इंडेक्स) को क्या कहते हैं?",
+      "optionsEn": [
+        "Trigger",
+        "Index (B-Tree / Hash)",
+        "Constraint",
+        "Cursor"
+      ],
+      "optionsHi": [
+        "Trigger",
+        "Index (B-Tree / Hash)",
+        "Constraint",
+        "Cursor"
+      ],
+      "correctIndex": 1,
+      "trick": "Index = Kitab ka anukramanika, sidhe page 240 par jao",
+      "solutionSteps": [
+        "Avoids slow full-table scans on SELECT queries",
+        "Slightly slows down INSERT/UPDATE because index must stay updated"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q015",
+      "ruleId": 0,
+      "topic": "DBMS",
+      "questionEn": "What is a 'Data Warehouse' primarily used for?",
+      "questionHi": "'डेटा वेयरहाउस' का मुख्य रूप से किस लिए उपयोग किया जाता है?",
+      "optionsEn": [
+        "Hosting web HTML pages",
+        "Managing printer queues",
+        "Storing large historical data from multiple sources for analytical reporting (OLAP)",
+        "Handling rapid daily ATM withdrawals (OLTP)"
+      ],
+      "optionsHi": [
+        "Hosting web HTML pages",
+        "Managing printer queues",
+        "Storing large historical data from multiple sources for analytical reporting (OLAP)",
+        "Handling rapid daily ATM withdrawals (OLTP)"
+      ],
+      "correctIndex": 2,
+      "trick": "OLTP = Dukaan ka daily bill (fast live), Warehouse/OLAP = Saal bhar ka Munafa analysis",
+      "solutionSteps": [
+        "Optimized for complex read-heavy aggregation queries",
+        "Combines ETL (Extract, Transform, Load) pipelines"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q016",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "Which key uniquely identifies every row in a table and CANNOT contain NULL values?",
+      "questionHi": "कौन सी कुंजी (key) किसी तालिका की प्रत्येक पंक्ति को विशिष्ट रूप से पहचानती है और इसमें NULL मान नहीं हो सकता?",
+      "optionsEn": [
+        "Candidate Key",
+        "Composite Key",
+        "Primary Key",
+        "Foreign Key"
+      ],
+      "optionsHi": [
+        "Candidate Key",
+        "Composite Key",
+        "Primary Key",
+        "Foreign Key"
+      ],
+      "correctIndex": 2,
+      "trick": "Primary Key = Aadhaar number (unique + NOT NULL)",
+      "solutionSteps": [
+        "Each table can have only ONE Primary Key",
+        "Can be single column or composite (multiple columns)"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q017",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "Which key in one table references the Primary Key of another table to maintain referential integrity?",
+      "questionHi": "एक तालिका में कौन सी कुंजी रेफरेंशियल इंटीग्रिटी बनाए रखने के लिए दूसरी तालिका की प्राइमरी कुंजी को संदर्भित करती है?",
+      "optionsEn": [
+        "Foreign Key",
+        "Alternate Key",
+        "Primary Key",
+        "Super Key"
+      ],
+      "optionsHi": [
+        "Foreign Key",
+        "Alternate Key",
+        "Primary Key",
+        "Super Key"
+      ],
+      "correctIndex": 0,
+      "trick": "Foreign Key = Padosi table ka Aadhaar number (rishta jodne ko)",
+      "solutionSteps": [
+        "Can contain duplicate values and NULLs",
+        "Prevents orphan records referencing non-existent parents"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q018",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "What is a 'Candidate Key'?",
+      "questionHi": "'कैंडिडेट की' (Candidate Key) क्या होती है?",
+      "optionsEn": [
+        "A minimal set of attributes that can uniquely identify a row (eligible to be Primary Key)",
+        "A key that must allow NULLs",
+        "A copy of a Foreign Key",
+        "Any column containing numbers"
+      ],
+      "optionsHi": [
+        "A minimal set of attributes that can uniquely identify a row (eligible to be Primary Key)",
+        "A key that must allow NULLs",
+        "A copy of a Foreign Key",
+        "Any column containing numbers"
+      ],
+      "correctIndex": 0,
+      "trick": "Primary Key ke chunav mein khade sabhi yogy ummedwaar = Candidate Keys",
+      "solutionSteps": [
+        "No proper subset of a candidate key can still uniquely identify rows",
+        "One candidate key is chosen as Primary Key; rest become Alternate Keys"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q019",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "What is an 'Alternate Key'?",
+      "questionHi": "'ऑल्टरनेट की' (Alternate Key) क्या होती है?",
+      "optionsEn": [
+        "Any Candidate Key that was NOT chosen as the Primary Key",
+        "A deleted Primary Key",
+        "A key containing duplicate values",
+        "A Foreign Key with NULLs"
+      ],
+      "optionsHi": [
+        "Any Candidate Key that was NOT chosen as the Primary Key",
+        "A deleted Primary Key",
+        "A key containing duplicate values",
+        "A Foreign Key with NULLs"
+      ],
+      "correctIndex": 0,
+      "trick": "Chunav haarne wala yogy candidate (backup unique key) = Alternate Key",
+      "solutionSteps": [
+        "Formula: Alternate Keys = Candidate Keys - Primary Key",
+        "Still uniquely identifies every tuple in the table"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q020",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "What is a 'Super Key'?",
+      "questionHi": "'सुपर की' (Super Key) क्या होती है?",
+      "optionsEn": [
+        "Any set of attributes (minimal or containing extra attributes) that uniquely identifies rows",
+        "A key used only by database admins",
+        "A backup password",
+        "Only a single integer column"
+      ],
+      "optionsHi": [
+        "Any set of attributes (minimal or containing extra attributes) that uniquely identifies rows",
+        "A key used only by database admins",
+        "A backup password",
+        "Only a single integer column"
+      ],
+      "correctIndex": 0,
+      "trick": "Primary Key + koi bhi extra column chipka do = Super Key",
+      "solutionSteps": [
+        "Every Candidate Key is a Super Key, but not every Super Key is minimal",
+        "Super Key can contain redundant attributes"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q021",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "What is a 'Composite Key'?",
+      "questionHi": "'कंपोजिट की' (Composite Key) क्या होती है?",
+      "optionsEn": [
+        "A numeric auto-increment column",
+        "A key stored in two separate databases",
+        "An encrypted password key",
+        "A Primary/Candidate Key made up of TWO or more columns combined together"
+      ],
+      "optionsHi": [
+        "A numeric auto-increment column",
+        "A key stored in two separate databases",
+        "An encrypted password key",
+        "A Primary/Candidate Key made up of TWO or more columns combined together"
+      ],
+      "correctIndex": 3,
+      "trick": "Ek akela kafi nahi toh 2 column ki jodi (RollNo + SubjectCode) = Composite Key",
+      "solutionSteps": [
+        "Neither column alone is unique, but their pair is unique",
+        "Common in junction/enrollment tables"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q022",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "What is the 'Entity Integrity' rule in RDBMS?",
+      "questionHi": "RDBMS में 'एंटिटी इंटीग्रिटी' नियम क्या है?",
+      "optionsEn": [
+        "Foreign keys cannot repeat",
+        "All columns must be text",
+        "No attribute participating in the Primary Key can contain a NULL value",
+        "Every table must have at least 10 rows"
+      ],
+      "optionsHi": [
+        "Foreign keys cannot repeat",
+        "All columns must be text",
+        "No attribute participating in the Primary Key can contain a NULL value",
+        "Every table must have at least 10 rows"
+      ],
+      "correctIndex": 2,
+      "trick": "Aadhaar (Primary Key) kabhi khaali (NULL) nahi chhod sakte",
+      "solutionSteps": [
+        "Guarantees every entity (row) is distinctly identifiable",
+        "Companion rule to Referential Integrity (Foreign Key)"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q023",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "Which rule ensures that a Foreign Key value must either match an existing Primary Key in the parent table or be NULL?",
+      "questionHi": "कौन सा नियम सुनिश्चित करता है कि फ़ॉरेन की मान या तो पैरेंट तालिका की मौजूदा प्राइमरी की से मेल खाए या NULL हो?",
+      "optionsEn": [
+        "Domain Integrity",
+        "Entity Integrity",
+        "Referential Integrity",
+        "Syntax Integrity"
+      ],
+      "optionsHi": [
+        "Domain Integrity",
+        "Entity Integrity",
+        "Referential Integrity",
+        "Syntax Integrity"
+      ],
+      "correctIndex": 2,
+      "trick": "Jis StudentID ko Marks table mein likho, wo Student table mein zinda hona chahiye",
+      "solutionSteps": [
+        "Prevents broken links between related tables",
+        "Controlled via ON DELETE CASCADE / RESTRICT"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q024",
+      "ruleId": 0,
+      "topic": "KEYS",
+      "questionEn": "How many Primary Keys can a single relational database table have?",
+      "questionHi": "एक एकल रिलेशनल डेटाबेस तालिका में कितनी प्राइमरी की (Primary Keys) हो सकती हैं?",
+      "optionsEn": [
+        "At most 1 (though it may span multiple columns)",
+        "Maximum 2",
+        "Minimum 3",
+        "Unlimited"
+      ],
+      "optionsHi": [
+        "At most 1 (though it may span multiple columns)",
+        "Maximum 2",
+        "Minimum 3",
+        "Unlimited"
+      ],
+      "correctIndex": 0,
+      "trick": "Ek class mein ek hi Monitor (Primary Key) hota hai",
+      "solutionSteps": [
+        "Multiple columns combined still count as ONE composite Primary Key",
+        "A table can have multiple Candidate Keys and Foreign Keys"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q025",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "What is the main requirement for a table to be in First Normal Form (1NF)?",
+      "questionHi": "किसी तालिका के फर्स्ट नॉर्मल फ़ॉर्म (1NF) में होने की मुख्य शर्त क्या है?",
+      "optionsEn": [
+        "All column values must be atomic (indivisible) with no repeating groups or multi-valued cells",
+        "No transitive dependencies",
+        "No Foreign Keys",
+        "No partial dependencies"
+      ],
+      "optionsHi": [
+        "All column values must be atomic (indivisible) with no repeating groups or multi-valued cells",
+        "No transitive dependencies",
+        "No Foreign Keys",
+        "No partial dependencies"
+      ],
+      "correctIndex": 0,
+      "trick": "1NF = Ek dibbe mein ek hi cheez (comma lagakar 2 phone number mat likho)",
+      "solutionSteps": [
+        "Eliminates arrays/lists stored inside a single cell",
+        "Every cell holds a single scalar value"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q026",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "Second Normal Form (2NF) primarily eliminates which type of dependency?",
+      "questionHi": "सेकंड नॉर्मल फ़ॉर्म (2NF) मुख्य रूप से किस प्रकार की निर्भरता (dependency) को समाप्त करता है?",
+      "optionsEn": [
+        "Join Dependency",
+        "Partial Dependency (non-key attribute depending on part of a composite key)",
+        "Transitive Dependency",
+        "Multi-valued Dependency"
+      ],
+      "optionsHi": [
+        "Join Dependency",
+        "Partial Dependency (non-key attribute depending on part of a composite key)",
+        "Transitive Dependency",
+        "Multi-valued Dependency"
+      ],
+      "correctIndex": 1,
+      "trick": "Order yaad: 1NF=Atomic, 2NF=No Partial, 3NF=No Transitive",
+      "solutionSteps": [
+        "A table must already be in 1NF to qualify for 2NF",
+        "Any single-column Primary Key table in 1NF is automatically in 2NF"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q027",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "Third Normal Form (3NF) primarily eliminates which type of dependency?",
+      "questionHi": "थर्ड नॉर्मल फ़ॉर्म (3NF) मुख्य रूप से किस प्रकार की निर्भरता को समाप्त करता है?",
+      "optionsEn": [
+        "Multi-valued cells",
+        "Transitive Dependency (non-key attribute depending on another non-key attribute)",
+        "Partial Dependency",
+        "Primary Key duplicates"
+      ],
+      "optionsHi": [
+        "Multi-valued cells",
+        "Transitive Dependency (non-key attribute depending on another non-key attribute)",
+        "Partial Dependency",
+        "Primary Key duplicates"
+      ],
+      "correctIndex": 1,
+      "trick": "3NF: A->B->C wali chain todo (sirf key se seedha rishta rakho)",
+      "solutionSteps": [
+        "Every non-prime attribute must depend on 'the key, the whole key, and nothing but the key'",
+        "Must already be in 2NF"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q028",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "Which normal form is a stricter version of 3NF where every determinant must be a Candidate Key?",
+      "questionHi": "कौन सा नॉर्मल फ़ॉर्म 3NF का अधिक सख्त संस्करण है जहाँ हर निर्धारक (determinant) एक कैंडिडेट की होना चाहिए?",
+      "optionsEn": [
+        "1NF",
+        "BCNF (Boyce-Codd Normal Form)",
+        "2NF",
+        "0NF"
+      ],
+      "optionsHi": [
+        "1NF",
+        "BCNF (Boyce-Codd Normal Form)",
+        "2NF",
+        "0NF"
+      ],
+      "correctIndex": 1,
+      "trick": "BCNF = 3.5NF (3NF ka bada strict boss)",
+      "solutionSteps": [
+        "Addresses rare anomalies remaining in 3NF when overlapping composite candidate keys exist",
+        "Every BCNF table is guaranteed to be in 3NF"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q029",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "Fourth Normal Form (4NF) eliminates which type of dependency?",
+      "questionHi": "फोर्थ नॉर्मल फ़ॉर्म (4NF) किस प्रकार की निर्भरता को समाप्त करता है?",
+      "optionsEn": [
+        "Partial Dependency",
+        "Multi-Valued Dependency (MVD)",
+        "Atomic violation",
+        "Transitive Dependency"
+      ],
+      "optionsHi": [
+        "Partial Dependency",
+        "Multi-Valued Dependency (MVD)",
+        "Atomic violation",
+        "Transitive Dependency"
+      ],
+      "correctIndex": 1,
+      "trick": "4NF = MVD hatao (2 independent list ko ek table mein mat milao)",
+      "solutionSteps": [
+        "Must already be in BCNF",
+        "Splits independent multi-valued facts into separate tables"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q030",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "What is an 'Insertion Anomaly' in an unnormalized database?",
+      "questionHi": "अन-नॉर्मलाइज्ड डेटाबेस में 'इंसर्शन अनॉमली' क्या होती है?",
+      "optionsEn": [
+        "Duplicate index error",
+        "Slow SSD write speed",
+        "Inability to add data about one entity without simultaneously providing data for another unrelated entity",
+        "Crash while inserting numbers"
+      ],
+      "optionsHi": [
+        "Duplicate index error",
+        "Slow SSD write speed",
+        "Inability to add data about one entity without simultaneously providing data for another unrelated entity",
+        "Crash while inserting numbers"
+      ],
+      "correctIndex": 2,
+      "trick": "Naya course add karna hai par koi student nahi mila toh add nahi kar pa rahe",
+      "solutionSteps": [
+        "Solved by splitting combined entities into separate normalized tables",
+        "Paired with Update and Deletion anomalies"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q031",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "When deliberately introducing controlled redundancy back into tables to speed up read queries, what is the process called?",
+      "questionHi": "रीड प्रश्नों को तेज़ करने के लिए जानबूझकर तालिकाओं में नियंत्रित रिडंडेंसी वापस लाने की प्रक्रिया को क्या कहते हैं?",
+      "optionsEn": [
+        "Normalization",
+        "Fragmentation",
+        "Denormalization",
+        "Indexing"
+      ],
+      "optionsHi": [
+        "Normalization",
+        "Fragmentation",
+        "Denormalization",
+        "Indexing"
+      ],
+      "correctIndex": 2,
+      "trick": "Read speed badhani hai toh kabhi-kabhi 2 tables wapas jod do = Denormalization",
+      "solutionSteps": [
+        "Reduces expensive SQL JOIN operations in reporting/analytics",
+        "Trades extra storage and write complexity for faster reads"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q032",
+      "ruleId": 0,
+      "topic": "NORM",
+      "questionEn": "What is a 'Functional Dependency' denoted as `X -> Y`?",
+      "questionHi": "फ़ंक्शनल डिपेंडेंसी `X -> Y` का क्या अर्थ है?",
+      "optionsEn": [
+        "X deletes Y",
+        "Attribute X uniquely determines attribute Y",
+        "Y is greater than X",
+        "X and Y are in different databases"
+      ],
+      "optionsHi": [
+        "X deletes Y",
+        "Attribute X uniquely determines attribute Y",
+        "Y is greater than X",
+        "X and Y are in different databases"
+      ],
+      "correctIndex": 1,
+      "trick": "RollNo -> Name (RollNo batao toh pakka ek hi Name milega)",
+      "solutionSteps": [
+        "If two rows share the same X value, they must share the same Y value",
+        "Foundation of 2NF, 3NF, and BCNF decomposition"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q033",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL sub-language category includes `CREATE`, `ALTER`, `DROP`, and `TRUNCATE`?",
+      "questionHi": "किस SQL उप-भाषा श्रेणी में `CREATE`, `ALTER`, `DROP` और `TRUNCATE` शामिल हैं?",
+      "optionsEn": [
+        "DCL",
+        "DML",
+        "DDL (Data Definition Language)",
+        "TCL"
+      ],
+      "optionsHi": [
+        "DCL",
+        "DML",
+        "DDL (Data Definition Language)",
+        "TCL"
+      ],
+      "correctIndex": 2,
+      "trick": "DDL = Dhancha (Structure) badlo: CREATE, ALTER, DROP, TRUNCATE",
+      "solutionSteps": [
+        "Modifies table schemas/structures rather than individual rows",
+        "DDL statements auto-commit in most RDBMS like Oracle/MySQL"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q034",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL sub-language category includes `SELECT`, `INSERT`, `UPDATE`, and `DELETE`?",
+      "questionHi": "किस SQL उप-भाषा श्रेणी में `SELECT`, `INSERT`, `UPDATE` और `DELETE` शामिल हैं?",
+      "optionsEn": [
+        "DCL",
+        "DML (Data Manipulation Language)",
+        "TCL",
+        "DDL"
+      ],
+      "optionsHi": [
+        "DCL",
+        "DML (Data Manipulation Language)",
+        "TCL",
+        "DDL"
+      ],
+      "correctIndex": 1,
+      "trick": "DML = Maal/Data andar-bahar karo (INSERT, UPDATE, DELETE)",
+      "solutionSteps": [
+        "Manipulates rows inside existing tables",
+        "Note: `SELECT` is sometimes classified separately as DQL"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q035",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL sub-language category includes `GRANT` and `REVOKE`?",
+      "questionHi": "किस SQL उप-भाषा श्रेणी में `GRANT` और `REVOKE` शामिल हैं?",
+      "optionsEn": [
+        "TCL",
+        "DML",
+        "DDL",
+        "DCL (Data Control Language)"
+      ],
+      "optionsHi": [
+        "TCL",
+        "DML",
+        "DDL",
+        "DCL (Data Control Language)"
+      ],
+      "correctIndex": 3,
+      "trick": "DCL = Permission do (GRANT) ya chheen lo (REVOKE)",
+      "solutionSteps": [
+        "Controls user access privileges on databases and tables",
+        "Essential for database security roles"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q036",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL sub-language category includes `COMMIT`, `ROLLBACK`, and `SAVEPOINT`?",
+      "questionHi": "किस SQL उप-भाषा श्रेणी में `COMMIT`, `ROLLBACK` और `SAVEPOINT` शामिल हैं?",
+      "optionsEn": [
+        "DDL",
+        "DCL",
+        "DML",
+        "TCL (Transaction Control Language)"
+      ],
+      "optionsHi": [
+        "DDL",
+        "DCL",
+        "DML",
+        "TCL (Transaction Control Language)"
+      ],
+      "correctIndex": 3,
+      "trick": "TCL = Save game (COMMIT), Undo (ROLLBACK), Checkpoint (SAVEPOINT)",
+      "solutionSteps": [
+        "Manages changes made by DML statements as atomic transactions",
+        "Keeps database consistent during errors"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q037",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "What is the key difference between SQL `DELETE` and `TRUNCATE`?",
+      "questionHi": "SQL `DELETE` और `TRUNCATE` के बीच मुख्य अंतर क्या है?",
+      "optionsEn": [
+        "Both behave identically",
+        "DELETE is DML (supports WHERE & rollback); TRUNCATE is DDL (removes all rows fast, resets table)",
+        "TRUNCATE uses WHERE clause",
+        "DELETE drops the table structure too"
+      ],
+      "optionsHi": [
+        "Both behave identically",
+        "DELETE is DML (supports WHERE & rollback); TRUNCATE is DDL (removes all rows fast, resets table)",
+        "TRUNCATE uses WHERE clause",
+        "DELETE drops the table structure too"
+      ],
+      "correctIndex": 1,
+      "trick": "DELETE = ek-ek panna phaadna (WHERE lagao, rollback possible); TRUNCATE = Poora register saaf",
+      "solutionSteps": [
+        "DROP goes even further by removing the entire table schema from the database",
+        "TRUNCATE is usually much faster than DELETE without WHERE"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q038",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL command completely removes BOTH the data AND the table definition/structure from the database?",
+      "questionHi": "कौन सा SQL कमांड डेटाबेस से डेटा और तालिका की संरचना दोनों को पूरी तरह हटा देता है?",
+      "optionsEn": [
+        "DELETE FROM",
+        "TRUNCATE TABLE",
+        "ALTER TABLE",
+        "DROP TABLE"
+      ],
+      "optionsHi": [
+        "DELETE FROM",
+        "TRUNCATE TABLE",
+        "ALTER TABLE",
+        "DROP TABLE"
+      ],
+      "correctIndex": 3,
+      "trick": "DROP = table ko jadd se mita do (na data, na dhancha)",
+      "solutionSteps": [
+        "Unlike TRUNCATE or DELETE, the table itself no longer exists",
+        "Cannot be queried afterward without recreating it"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q039",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL clause filters groups AFTER `GROUP BY` aggregation has been applied?",
+      "questionHi": "कौन सा SQL क्लॉज़ `GROUP BY` एग्रीगेशन लागू होने के बाद समूहों (groups) को फ़िल्टर करता है?",
+      "optionsEn": [
+        "ORDER BY",
+        "DISTINCT",
+        "HAVING",
+        "WHERE"
+      ],
+      "optionsHi": [
+        "ORDER BY",
+        "DISTINCT",
+        "HAVING",
+        "WHERE"
+      ],
+      "correctIndex": 2,
+      "trick": "WHERE = row filter (pehle); HAVING = group filter (baad mein)",
+      "solutionSteps": [
+        "`WHERE` cannot contain aggregate functions like `COUNT()` or `SUM()`",
+        "`HAVING` filters using those aggregate conditions"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q040",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL keyword removes duplicate rows from a `SELECT` query result set?",
+      "questionHi": "कौन सा SQL कीवर्ड `SELECT` क्वेरी परिणाम से डुप्लीकेट पंक्तियों को हटा देता है?",
+      "optionsEn": [
+        "ONLY",
+        "PRIMARY",
+        "UNIQUE",
+        "DISTINCT"
+      ],
+      "optionsHi": [
+        "ONLY",
+        "PRIMARY",
+        "UNIQUE",
+        "DISTINCT"
+      ],
+      "correctIndex": 3,
+      "trick": "DISTINCT = Har naam sirf ek baar dikhao",
+      "solutionSteps": [
+        "Example: `SELECT DISTINCT city FROM customers;`",
+        "Returns each unique value once"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q041",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL wildcard character matches ANY sequence of zero or more characters in a `LIKE` clause?",
+      "questionHi": "कौन सा SQL वाइल्डकार्ड वर्ण `LIKE` क्लॉज़ में शून्य या अधिक वर्णों के किसी भी अनुक्रम से मेल खाता है?",
+      "optionsEn": [
+        "% (Percent)",
+        "? (Question Mark)",
+        "_ (Underscore)",
+        "* (Asterisk)"
+      ],
+      "optionsHi": [
+        "% (Percent)",
+        "? (Question Mark)",
+        "_ (Underscore)",
+        "* (Asterisk)"
+      ],
+      "correctIndex": 0,
+      "trick": "SQL mein `%` = kitne bhi akshar; `_` = exact ek akshar",
+      "solutionSteps": [
+        "Example: `LIKE 'A%'` matches 'Amit', 'Anjali', 'A'",
+        "`_` matches exactly one single character"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q042",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL JOIN returns ALL rows from the left table and matching rows from the right table (filling NULL where no match)?",
+      "questionHi": "कौन सा SQL JOIN बाईं तालिका की सभी पंक्तियाँ और दाईं तालिका की मेल खाने वाली पंक्तियाँ लौटाता है?",
+      "optionsEn": [
+        "CROSS JOIN",
+        "LEFT JOIN (LEFT OUTER JOIN)",
+        "RIGHT JOIN",
+        "INNER JOIN"
+      ],
+      "optionsHi": [
+        "CROSS JOIN",
+        "LEFT JOIN (LEFT OUTER JOIN)",
+        "RIGHT JOIN",
+        "INNER JOIN"
+      ],
+      "correctIndex": 1,
+      "trick": "LEFT JOIN = Left wali sab rakho, right se match mile toh jodo warna NULL",
+      "solutionSteps": [
+        "INNER JOIN returns only rows matching in both tables",
+        "FULL OUTER JOIN keeps unmatched rows from both sides"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q043",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL clause sorts the query output in ascending (default) or descending order?",
+      "questionHi": "कौन सा SQL क्लॉज़ क्वेरी आउटपुट को आरोही (डिफ़ॉल्ट) या अवरोही क्रम में क्रमबद्ध करता है?",
+      "optionsEn": [
+        "HAVING",
+        "SORT BY",
+        "GROUP BY",
+        "ORDER BY"
+      ],
+      "optionsHi": [
+        "HAVING",
+        "SORT BY",
+        "GROUP BY",
+        "ORDER BY"
+      ],
+      "correctIndex": 3,
+      "trick": "ORDER BY = Line mein lagao (ASC default, DESC ulta)",
+      "solutionSteps": [
+        "Appears near the end of a SQL SELECT statement",
+        "Can sort by multiple columns in sequence"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q044",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "In SQL, which aggregate function returns the total number of non-NULL rows for a column?",
+      "questionHi": "SQL में कौन सा एग्रीगेट फ़ंक्शन किसी कॉलम के लिए गैर-NULL पंक्तियों की कुल संख्या लौटाता है?",
+      "optionsEn": [
+        "SUM(col)",
+        "MAX(col)",
+        "AVG(col)",
+        "COUNT(col)"
+      ],
+      "optionsHi": [
+        "SUM(col)",
+        "MAX(col)",
+        "AVG(col)",
+        "COUNT(col)"
+      ],
+      "correctIndex": 3,
+      "trick": "`COUNT(*)` sab rows ginega, `COUNT(col)` NULL chhod dega",
+      "solutionSteps": [
+        "SUM adds numeric values; AVG calculates mean",
+        "MIN and MAX find smallest and largest values"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q045",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "Which SQL operator checks if a column value falls between two endpoints (inclusive)?",
+      "questionHi": "कौन सा SQL ऑपरेटर जाँचता है कि कोई कॉलम मान दो सीमाओं के बीच (दोनों सहित) आता है या नहीं?",
+      "optionsEn": [
+        "BETWEEN ... AND ...",
+        "EXISTS ...",
+        "IN (...)",
+        "LIKE ..."
+      ],
+      "optionsHi": [
+        "BETWEEN ... AND ...",
+        "EXISTS ...",
+        "IN (...)",
+        "LIKE ..."
+      ],
+      "correctIndex": 0,
+      "trick": "BETWEEN 10 AND 20 = 10 se 20 tak (dono shaamil)",
+      "solutionSteps": [
+        "Works with numbers, text, and dates",
+        "Both lower and upper bounds are inclusive"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q046",
+      "ruleId": 0,
+      "topic": "SQL",
+      "questionEn": "How must you properly test for a missing/NULL value in a SQL `WHERE` clause?",
+      "questionHi": "SQL `WHERE` क्लॉज़ में गुम/NULL मान की सही जाँच कैसे की जानी चाहिए?",
+      "optionsEn": [
+        "LIKE NULL",
+        "= NULL",
+        "IS NULL",
+        "== NULL"
+      ],
+      "optionsHi": [
+        "LIKE NULL",
+        "= NULL",
+        "IS NULL",
+        "== NULL"
+      ],
+      "correctIndex": 2,
+      "trick": "NULL kisi ke barabar nahi hota — hamesha `IS NULL` ya `IS NOT NULL` likho",
+      "solutionSteps": [
+        "`WHERE phone = NULL` always evaluates to UNKNOWN (returns 0 rows)",
+        "Use `IS NULL` or `IS NOT NULL`"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_sql_commands.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q047",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 10?",
+      "questionHi": "दशमलव संख्या 10 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "1010",
+        "1100",
+        "1011",
+        "1001"
+      ],
+      "optionsHi": [
+        "1010",
+        "1100",
+        "1011",
+        "1001"
+      ],
+      "correctIndex": 0,
+      "trick": "8-4-2-1 power jodo: 8+2 = 1010",
+      "solutionSteps": [
+        "Divide 10 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (1010)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q048",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 13?",
+      "questionHi": "दशमलव संख्या 13 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "10001",
+        "1111",
+        "1101",
+        "1100"
+      ],
+      "optionsHi": [
+        "10001",
+        "1111",
+        "1101",
+        "1100"
+      ],
+      "correctIndex": 2,
+      "trick": "8-4-2-1 power jodo: 8+4+1 = 1101",
+      "solutionSteps": [
+        "Divide 13 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (1101)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q049",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 25?",
+      "questionHi": "दशमलव संख्या 25 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "11000",
+        "11001",
+        "11101",
+        "11011"
+      ],
+      "optionsHi": [
+        "11000",
+        "11001",
+        "11101",
+        "11011"
+      ],
+      "correctIndex": 1,
+      "trick": "8-4-2-1 power jodo: 16+8+1 = 11001",
+      "solutionSteps": [
+        "Divide 25 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (11001)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q050",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 42?",
+      "questionHi": "दशमलव संख्या 42 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "101010",
+        "101001",
+        "101100",
+        "101011"
+      ],
+      "optionsHi": [
+        "101010",
+        "101001",
+        "101100",
+        "101011"
+      ],
+      "correctIndex": 0,
+      "trick": "8-4-2-1 power jodo: 32+8+2 = 101010",
+      "solutionSteps": [
+        "Divide 42 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (101010)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q051",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 58?",
+      "questionHi": "दशमलव संख्या 58 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "111001",
+        "111100",
+        "111010",
+        "111011"
+      ],
+      "optionsHi": [
+        "111001",
+        "111100",
+        "111010",
+        "111011"
+      ],
+      "correctIndex": 2,
+      "trick": "8-4-2-1 power jodo: 32+16+8+2 = 111010",
+      "solutionSteps": [
+        "Divide 58 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (111010)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q052",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 75?",
+      "questionHi": "दशमलव संख्या 75 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "1001111",
+        "1001010",
+        "1001011",
+        "1001101"
+      ],
+      "optionsHi": [
+        "1001111",
+        "1001010",
+        "1001011",
+        "1001101"
+      ],
+      "correctIndex": 2,
+      "trick": "8-4-2-1 power jodo: 64+8+2+1 = 1001011",
+      "solutionSteps": [
+        "Divide 75 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (1001011)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q053",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 100?",
+      "questionHi": "दशमलव संख्या 100 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "1100101",
+        "1100110",
+        "1100100",
+        "1100011"
+      ],
+      "optionsHi": [
+        "1100101",
+        "1100110",
+        "1100100",
+        "1100011"
+      ],
+      "correctIndex": 2,
+      "trick": "8-4-2-1 power jodo: 64+32+4 = 1100100",
+      "solutionSteps": [
+        "Divide 100 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (1100100)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q054",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary equivalent of decimal number 127?",
+      "questionHi": "दशमलव संख्या 127 का बाइनरी (Binary) समतुल्य क्या है?",
+      "optionsEn": [
+        "10000011",
+        "1111111",
+        "1111110",
+        "10000001"
+      ],
+      "optionsHi": [
+        "10000011",
+        "1111111",
+        "1111110",
+        "10000001"
+      ],
+      "correctIndex": 1,
+      "trick": "8-4-2-1 power jodo: 128-1 = 7 baar 1 (1111111)",
+      "solutionSteps": [
+        "Divide 127 repeatedly by 2 noting remainders",
+        "Read remainders bottom-to-top: (1111111)₂"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q055",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (1011)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (1011)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "9",
+        "11",
+        "15",
+        "13"
+      ],
+      "optionsHi": [
+        "9",
+        "11",
+        "15",
+        "13"
+      ],
+      "correctIndex": 1,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 11",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 11"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q056",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (11010)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (11010)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "26",
+        "30",
+        "28",
+        "24"
+      ],
+      "optionsHi": [
+        "26",
+        "30",
+        "28",
+        "24"
+      ],
+      "correctIndex": 0,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 26",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 26"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q057",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (101101)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (101101)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "49",
+        "47",
+        "43",
+        "45"
+      ],
+      "optionsHi": [
+        "49",
+        "47",
+        "43",
+        "45"
+      ],
+      "correctIndex": 3,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 45",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 45"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q058",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (111001)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (111001)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "61",
+        "55",
+        "59",
+        "57"
+      ],
+      "optionsHi": [
+        "61",
+        "55",
+        "59",
+        "57"
+      ],
+      "correctIndex": 3,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 57",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 57"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q059",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (1001101)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (1001101)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "77",
+        "79",
+        "75",
+        "81"
+      ],
+      "optionsHi": [
+        "77",
+        "79",
+        "75",
+        "81"
+      ],
+      "correctIndex": 0,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 77",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 77"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q060",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (1100110)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (1100110)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "100",
+        "104",
+        "102",
+        "106"
+      ],
+      "optionsHi": [
+        "100",
+        "104",
+        "102",
+        "106"
+      ],
+      "correctIndex": 2,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 102",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 102"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q061",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (10101010)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (10101010)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "168",
+        "174",
+        "170",
+        "172"
+      ],
+      "optionsHi": [
+        "168",
+        "174",
+        "170",
+        "172"
+      ],
+      "correctIndex": 2,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 170",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 170"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q062",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary number (11111111)₂ to its decimal equivalent.",
+      "questionHi": "बाइनरी संख्या (11111111)₂ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "255",
+        "253",
+        "259",
+        "257"
+      ],
+      "optionsHi": [
+        "255",
+        "253",
+        "259",
+        "257"
+      ],
+      "correctIndex": 0,
+      "trick": "Right se 1,2,4,8... likho aur sirf '1' wale jodo = 255",
+      "solutionSteps": [
+        "Multiply each bit by 2^position from right (0)",
+        "Sum the active powers of 2 to get 255"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q063",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the hexadecimal (Base 16) equivalent of decimal 26?",
+      "questionHi": "दशमलव संख्या 26 का हेक्साडेसिमल (बेस 16) समतुल्य क्या है?",
+      "optionsEn": [
+        "1B",
+        "19",
+        "2A",
+        "1A"
+      ],
+      "optionsHi": [
+        "1B",
+        "19",
+        "2A",
+        "1A"
+      ],
+      "correctIndex": 3,
+      "trick": "10=A, 11=B, 12=C, 13=D, 14=E, 15=F — 16 se bhag do",
+      "solutionSteps": [
+        "Divide 26 repeatedly by 16 recording hex remainders",
+        "Read bottom-to-top to get (1A)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q064",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the hexadecimal (Base 16) equivalent of decimal 45?",
+      "questionHi": "दशमलव संख्या 45 का हेक्साडेसिमल (बेस 16) समतुल्य क्या है?",
+      "optionsEn": [
+        "3D",
+        "2C",
+        "2D",
+        "2E"
+      ],
+      "optionsHi": [
+        "3D",
+        "2C",
+        "2D",
+        "2E"
+      ],
+      "correctIndex": 2,
+      "trick": "10=A, 11=B, 12=C, 13=D, 14=E, 15=F — 16 se bhag do",
+      "solutionSteps": [
+        "Divide 45 repeatedly by 16 recording hex remainders",
+        "Read bottom-to-top to get (2D)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q065",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the hexadecimal (Base 16) equivalent of decimal 92?",
+      "questionHi": "दशमलव संख्या 92 का हेक्साडेसिमल (बेस 16) समतुल्य क्या है?",
+      "optionsEn": [
+        "6C",
+        "5C",
+        "5D",
+        "5B"
+      ],
+      "optionsHi": [
+        "6C",
+        "5C",
+        "5D",
+        "5B"
+      ],
+      "correctIndex": 1,
+      "trick": "10=A, 11=B, 12=C, 13=D, 14=E, 15=F — 16 se bhag do",
+      "solutionSteps": [
+        "Divide 92 repeatedly by 16 recording hex remainders",
+        "Read bottom-to-top to get (5C)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q066",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the hexadecimal (Base 16) equivalent of decimal 165?",
+      "questionHi": "दशमलव संख्या 165 का हेक्साडेसिमल (बेस 16) समतुल्य क्या है?",
+      "optionsEn": [
+        "B5",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "optionsHi": [
+        "B5",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "correctIndex": 2,
+      "trick": "10=A, 11=B, 12=C, 13=D, 14=E, 15=F — 16 se bhag do",
+      "solutionSteps": [
+        "Divide 165 repeatedly by 16 recording hex remainders",
+        "Read bottom-to-top to get (A5)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q067",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the hexadecimal (Base 16) equivalent of decimal 255?",
+      "questionHi": "दशमलव संख्या 255 का हेक्साडेसिमल (बेस 16) समतुल्य क्या है?",
+      "optionsEn": [
+        "FE",
+        "100",
+        "FF",
+        "10F"
+      ],
+      "optionsHi": [
+        "FE",
+        "100",
+        "FF",
+        "10F"
+      ],
+      "correctIndex": 2,
+      "trick": "10=A, 11=B, 12=C, 13=D, 14=E, 15=F — 16 se bhag do",
+      "solutionSteps": [
+        "Divide 255 repeatedly by 16 recording hex remainders",
+        "Read bottom-to-top to get (FF)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q068",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the hexadecimal (Base 16) equivalent of decimal 2748?",
+      "questionHi": "दशमलव संख्या 2748 का हेक्साडेसिमल (बेस 16) समतुल्य क्या है?",
+      "optionsEn": [
+        "ACC",
+        "ABD",
+        "ABC",
+        "ABB"
+      ],
+      "optionsHi": [
+        "ACC",
+        "ABD",
+        "ABC",
+        "ABB"
+      ],
+      "correctIndex": 2,
+      "trick": "10=A, 11=B, 12=C, 13=D, 14=E, 15=F — 16 se bhag do",
+      "solutionSteps": [
+        "Divide 2748 repeatedly by 16 recording hex remainders",
+        "Read bottom-to-top to get (ABC)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q069",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert hexadecimal (1F)₁₆ to its decimal equivalent.",
+      "questionHi": "हेक्साडेसिमल (1F)₁₆ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "31",
+        "41",
+        "29",
+        "32"
+      ],
+      "optionsHi": [
+        "31",
+        "41",
+        "29",
+        "32"
+      ],
+      "correctIndex": 0,
+      "trick": "Left×16 + Right: 1×16 + 15 = 31",
+      "solutionSteps": [
+        "Expand 1F as 1*16¹ + 15*16⁰",
+        "Result equals 31"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q070",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert hexadecimal (2A)₁₆ to its decimal equivalent.",
+      "questionHi": "हेक्साडेसिमल (2A)₁₆ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "40",
+        "52",
+        "43",
+        "42"
+      ],
+      "optionsHi": [
+        "40",
+        "52",
+        "43",
+        "42"
+      ],
+      "correctIndex": 3,
+      "trick": "Left×16 + Right: 2×16 + 10 = 42",
+      "solutionSteps": [
+        "Expand 2A as 2*16¹ + 10*16⁰",
+        "Result equals 42"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q071",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert hexadecimal (3C)₁₆ to its decimal equivalent.",
+      "questionHi": "हेक्साडेसिमल (3C)₁₆ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "70",
+        "58",
+        "60",
+        "61"
+      ],
+      "optionsHi": [
+        "70",
+        "58",
+        "60",
+        "61"
+      ],
+      "correctIndex": 2,
+      "trick": "Left×16 + Right: 3×16 + 12 = 60",
+      "solutionSteps": [
+        "Expand 3C as 3*16¹ + 12*16⁰",
+        "Result equals 60"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q072",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert hexadecimal (7B)₁₆ to its decimal equivalent.",
+      "questionHi": "हेक्साडेसिमल (7B)₁₆ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "123",
+        "133",
+        "124",
+        "121"
+      ],
+      "optionsHi": [
+        "123",
+        "133",
+        "124",
+        "121"
+      ],
+      "correctIndex": 0,
+      "trick": "Left×16 + Right: 7×16 + 11 = 123",
+      "solutionSteps": [
+        "Expand 7B as 7*16¹ + 11*16⁰",
+        "Result equals 123"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q073",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert hexadecimal (A5)₁₆ to its decimal equivalent.",
+      "questionHi": "हेक्साडेसिमल (A5)₁₆ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "175",
+        "166",
+        "165",
+        "163"
+      ],
+      "optionsHi": [
+        "175",
+        "166",
+        "165",
+        "163"
+      ],
+      "correctIndex": 2,
+      "trick": "Left×16 + Right: 10×16 + 5 = 165",
+      "solutionSteps": [
+        "Expand A5 as 10*16¹ + 5*16⁰",
+        "Result equals 165"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q074",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert hexadecimal (FF)₁₆ to its decimal equivalent.",
+      "questionHi": "हेक्साडेसिमल (FF)₁₆ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "255",
+        "256",
+        "253",
+        "265"
+      ],
+      "optionsHi": [
+        "255",
+        "256",
+        "253",
+        "265"
+      ],
+      "correctIndex": 0,
+      "trick": "Left×16 + Right: 15×16 + 15 = 255",
+      "solutionSteps": [
+        "Expand FF as 15*16¹ + 15*16⁰",
+        "Result equals 255"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q075",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary (10111110)₂ directly to hexadecimal (Base 16).",
+      "questionHi": "बाइनरी (10111110)₂ को सीधे हेक्साडेसिमल (बेस 16) में बदलें।",
+      "optionsEn": [
+        "BF",
+        "BD",
+        "CE",
+        "BE"
+      ],
+      "optionsHi": [
+        "BF",
+        "BD",
+        "CE",
+        "BE"
+      ],
+      "correctIndex": 3,
+      "trick": "4-4 bit ka group banao (nibble) = 1 hex digit",
+      "solutionSteps": [
+        "Split 10111110 into 4-bit groups: 1011 (B) and 1110 (E)",
+        "Combine to get (BE)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q076",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary (11010111)₂ directly to hexadecimal (Base 16).",
+      "questionHi": "बाइनरी (11010111)₂ को सीधे हेक्साडेसिमल (बेस 16) में बदलें।",
+      "optionsEn": [
+        "E7",
+        "D7",
+        "D8",
+        "D6"
+      ],
+      "optionsHi": [
+        "E7",
+        "D7",
+        "D8",
+        "D6"
+      ],
+      "correctIndex": 1,
+      "trick": "4-4 bit ka group banao (nibble) = 1 hex digit",
+      "solutionSteps": [
+        "Split 11010111 into 4-bit groups: 1101 (D) and 0111 (7)",
+        "Combine to get (D7)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q077",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary (10100101)₂ directly to hexadecimal (Base 16).",
+      "questionHi": "बाइनरी (10100101)₂ को सीधे हेक्साडेसिमल (बेस 16) में बदलें।",
+      "optionsEn": [
+        "A4",
+        "B5",
+        "A6",
+        "A5"
+      ],
+      "optionsHi": [
+        "A4",
+        "B5",
+        "A6",
+        "A5"
+      ],
+      "correctIndex": 3,
+      "trick": "4-4 bit ka group banao (nibble) = 1 hex digit",
+      "solutionSteps": [
+        "Split 10100101 into 4-bit groups: 1010 (A) and 0101 (5)",
+        "Combine to get (A5)₁₆"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q078",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary (101110)₂ directly to octal (Base 8).",
+      "questionHi": "बाइनरी (101110)₂ को सीधे ऑक्टल (बेस 8) में बदलें।",
+      "optionsEn": [
+        "57",
+        "66",
+        "56",
+        "55"
+      ],
+      "optionsHi": [
+        "57",
+        "66",
+        "56",
+        "55"
+      ],
+      "correctIndex": 2,
+      "trick": "Octal ke liye right se 3-3 bit ke group banao",
+      "solutionSteps": [
+        "Group 101110 into 3-bit chunks from the right",
+        "Convert each chunk to 0-7 giving (56)₈"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q079",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary (111010)₂ directly to octal (Base 8).",
+      "questionHi": "बाइनरी (111010)₂ को सीधे ऑक्टल (बेस 8) में बदलें।",
+      "optionsEn": [
+        "72",
+        "102",
+        "71",
+        "73"
+      ],
+      "optionsHi": [
+        "72",
+        "102",
+        "71",
+        "73"
+      ],
+      "correctIndex": 0,
+      "trick": "Octal ke liye right se 3-3 bit ke group banao",
+      "solutionSteps": [
+        "Group 111010 into 3-bit chunks from the right",
+        "Convert each chunk to 0-7 giving (72)₈"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q080",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert binary (110101100)₂ directly to octal (Base 8).",
+      "questionHi": "बाइनरी (110101100)₂ को सीधे ऑक्टल (बेस 8) में बदलें।",
+      "optionsEn": [
+        "655",
+        "654",
+        "664",
+        "653"
+      ],
+      "optionsHi": [
+        "655",
+        "654",
+        "664",
+        "653"
+      ],
+      "correctIndex": 1,
+      "trick": "Octal ke liye right se 3-3 bit ke group banao",
+      "solutionSteps": [
+        "Group 110101100 into 3-bit chunks from the right",
+        "Convert each chunk to 0-7 giving (654)₈"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q081",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the octal (Base 8) equivalent of decimal 65?",
+      "questionHi": "दशमलव संख्या 65 का ऑक्टल (बेस 8) समतुल्य क्या है?",
+      "optionsEn": [
+        "101",
+        "102",
+        "111",
+        "100"
+      ],
+      "optionsHi": [
+        "101",
+        "102",
+        "111",
+        "100"
+      ],
+      "correctIndex": 0,
+      "trick": "8 se baar-baar bhag do aur sheshphal neeche se upar padho",
+      "solutionSteps": [
+        "Repeatedly divide 65 by 8 collecting remainders",
+        "Bottom-to-top gives (101)₈"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q082",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the octal (Base 8) equivalent of decimal 100?",
+      "questionHi": "दशमलव संख्या 100 का ऑक्टल (बेस 8) समतुल्य क्या है?",
+      "optionsEn": [
+        "143",
+        "154",
+        "145",
+        "144"
+      ],
+      "optionsHi": [
+        "143",
+        "154",
+        "145",
+        "144"
+      ],
+      "correctIndex": 3,
+      "trick": "8 se baar-baar bhag do aur sheshphal neeche se upar padho",
+      "solutionSteps": [
+        "Repeatedly divide 100 by 8 collecting remainders",
+        "Bottom-to-top gives (144)₈"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q083",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert octal (75)₈ to its decimal equivalent.",
+      "questionHi": "ऑक्टल (75)₈ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "69",
+        "59",
+        "61",
+        "63"
+      ],
+      "optionsHi": [
+        "69",
+        "59",
+        "61",
+        "63"
+      ],
+      "correctIndex": 2,
+      "trick": "Right se 8^0, 8^1, 8^2 se multiply karke jodo",
+      "solutionSteps": [
+        "Expand each octal digit times powers of 8",
+        "Total decimal value is 61"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q084",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "Convert octal (144)₈ to its decimal equivalent.",
+      "questionHi": "ऑक्टल (144)₈ को उसके दशमलव समतुल्य में बदलें।",
+      "optionsEn": [
+        "108",
+        "100",
+        "98",
+        "102"
+      ],
+      "optionsHi": [
+        "108",
+        "100",
+        "98",
+        "102"
+      ],
+      "correctIndex": 1,
+      "trick": "Right se 8^0, 8^1, 8^2 se multiply karke jodo",
+      "solutionSteps": [
+        "Expand each octal digit times powers of 8",
+        "Total decimal value is 100"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q085",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the binary sum of (1011)₂ + (1101)₂?",
+      "questionHi": "(1011)₂ + (1101)₂ का बाइनरी योग क्या है?",
+      "optionsEn": [
+        "11000",
+        "10110",
+        "10100",
+        "11010"
+      ],
+      "optionsHi": [
+        "11000",
+        "10110",
+        "10100",
+        "11010"
+      ],
+      "correctIndex": 0,
+      "trick": "Check: 11 + 13 = 24 -> 16+8 = 11000",
+      "solutionSteps": [
+        "1011 (11) + 1101 (13) = 24 in decimal",
+        "24 in binary is 11000"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q086",
+      "ruleId": 0,
+      "topic": "NUM_SYS",
+      "questionEn": "What is the 2's complement of the 8-bit binary number 10101100?",
+      "questionHi": "8-बिट बाइनरी संख्या 10101100 का 2's कॉम्प्लीमेंट क्या है?",
+      "optionsEn": [
+        "01010101",
+        "01010100",
+        "01010010",
+        "01010011"
+      ],
+      "optionsHi": [
+        "01010101",
+        "01010100",
+        "01010010",
+        "01010011"
+      ],
+      "correctIndex": 1,
+      "trick": "Pehle sab ult do (1's complement), phir +1 jod do",
+      "solutionSteps": [
+        "1's complement of 10101100 is 01010011",
+        "Add 1 to get 2's complement 01010100"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q087",
+      "ruleId": 0,
+      "topic": "CODES",
+      "questionEn": "What is the standard ASCII decimal code for uppercase letter 'A'?",
+      "questionHi": "बड़े अक्षर 'A' का मानक ASCII दशमलव कोड क्या है?",
+      "optionsEn": [
+        "48",
+        "97",
+        "65",
+        "64"
+      ],
+      "optionsHi": [
+        "48",
+        "97",
+        "65",
+        "64"
+      ],
+      "correctIndex": 2,
+      "trick": "A=65, a=97, 0=48 (teenon golden numbers yaad rakho)",
+      "solutionSteps": [
+        "Uppercase A-Z spans 65 to 90",
+        "Lowercase a-z spans 97 to 122 (difference = 32)"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q088",
+      "ruleId": 0,
+      "topic": "CODES",
+      "questionEn": "What is the standard ASCII decimal code for lowercase letter 'a'?",
+      "questionHi": "छोटे अक्षर 'a' का मानक ASCII दशमलव कोड क्या है?",
+      "optionsEn": [
+        "48",
+        "97",
+        "96",
+        "65"
+      ],
+      "optionsHi": [
+        "48",
+        "97",
+        "96",
+        "65"
+      ],
+      "correctIndex": 1,
+      "trick": "A(65) + 32 = a(97)",
+      "solutionSteps": [
+        "Standard 7-bit ASCII assigns 97-122 to a-z",
+        "Adding 32 converts uppercase to lowercase"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q089",
+      "ruleId": 0,
+      "topic": "CODES",
+      "questionEn": "What is the standard ASCII decimal code for digit character '0'?",
+      "questionHi": "अंक वर्ण '0' का मानक ASCII दशमलव कोड क्या है?",
+      "optionsEn": [
+        "0",
+        "32",
+        "65",
+        "48"
+      ],
+      "optionsHi": [
+        "0",
+        "32",
+        "65",
+        "48"
+      ],
+      "correctIndex": 3,
+      "trick": "'0'=48, '9'=57 (65 aur 97 ke saath 48 zaroor yaad rakho)",
+      "solutionSteps": [
+        "ASCII digits '0' through '9' occupy codes 48 to 57",
+        "Space character is ASCII 32"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q090",
+      "ruleId": 0,
+      "topic": "CODES",
+      "questionEn": "How many bits does standard ASCII use vs Extended ASCII?",
+      "questionHi": "मानक ASCII और एक्सटेंडेड ASCII कितने बिट्स का उपयोग करते हैं?",
+      "optionsEn": [
+        "7 bits (128 chars) vs 8 bits (256 chars)",
+        "8 bits vs 16 bits",
+        "6 bits vs 8 bits",
+        "16 bits vs 32 bits"
+      ],
+      "optionsHi": [
+        "7 bits (128 chars) vs 8 bits (256 chars)",
+        "8 bits vs 16 bits",
+        "6 bits vs 8 bits",
+        "16 bits vs 32 bits"
+      ],
+      "correctIndex": 0,
+      "trick": "Standard ASCII = 7 bit (128), Extended = 8 bit (256)",
+      "solutionSteps": [
+        "7 bits support 2^7 = 128 English symbols/controls",
+        "Unicode (UTF-8) supports all world scripts including Hindi"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q091",
+      "ruleId": 0,
+      "topic": "CODES",
+      "questionEn": "Which universal encoding standard supports Hindi (Devanagari), emojis, and nearly all world languages?",
+      "questionHi": "कौन सा सार्वभौमिक एन्कोडिंग मानक हिंदी (देवनागरी), इमोजी और दुनिया की लगभग सभी भाषाओं का समर्थन करता है?",
+      "optionsEn": [
+        "Unicode (UTF-8)",
+        "ASCII",
+        "EBCDIC",
+        "BCD"
+      ],
+      "optionsHi": [
+        "Unicode (UTF-8)",
+        "ASCII",
+        "EBCDIC",
+        "BCD"
+      ],
+      "correctIndex": 0,
+      "trick": "Unicode = Poori duniya ki bhasha ek hi standard mein",
+      "solutionSteps": [
+        "UTF-8 is variable-width (1-4 bytes) and backward-compatible with ASCII",
+        "Replaces fragmented regional encodings"
+      ]
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q092",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "Which logic gate outputs 1 ONLY when ALL of its inputs are 1?",
+      "questionHi": "कौन सा लॉजिक गेट केवल तभी 1 आउटपुट देता है जब उसके सभी इनपुट 1 हों?",
+      "optionsEn": [
+        "NAND Gate",
+        "OR Gate",
+        "AND Gate",
+        "XOR Gate"
+      ],
+      "optionsHi": [
+        "NAND Gate",
+        "OR Gate",
+        "AND Gate",
+        "XOR Gate"
+      ],
+      "correctIndex": 2,
+      "trick": "AND = Multiplication (1×0=0, 1×1=1)",
+      "solutionSteps": [
+        "Boolean expression Y = A · B",
+        "Only (1,1) yields output 1"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q093",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "Which logic gate outputs 1 whenever AT LEAST ONE input is 1?",
+      "questionHi": "कौन सा लॉजिक गेट तब 1 आउटपुट देता है जब कम से कम एक इनपुट 1 हो?",
+      "optionsEn": [
+        "NOR Gate",
+        "XNOR Gate",
+        "OR Gate",
+        "AND Gate"
+      ],
+      "optionsHi": [
+        "NOR Gate",
+        "XNOR Gate",
+        "OR Gate",
+        "AND Gate"
+      ],
+      "correctIndex": 2,
+      "trick": "OR = Addition (0+0=0, baaki sab 1)",
+      "solutionSteps": [
+        "Boolean expression Y = A + B",
+        "Outputs 0 only when all inputs are 0"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q094",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "Which logic gate outputs 1 ONLY when its two inputs are DIFFERENT (0,1 or 1,0)?",
+      "questionHi": "कौन सा लॉजिक गेट केवल तभी 1 आउटपुट देता है जब उसके दो इनपुट भिन्न (0,1 या 1,0) हों?",
+      "optionsEn": [
+        "XNOR Gate",
+        "XOR Gate (Exclusive OR)",
+        "OR Gate",
+        "AND Gate"
+      ],
+      "optionsHi": [
+        "XNOR Gate",
+        "XOR Gate (Exclusive OR)",
+        "OR Gate",
+        "AND Gate"
+      ],
+      "correctIndex": 1,
+      "trick": "XOR = Alag-alag toh 1, same toh 0",
+      "solutionSteps": [
+        "Used heavily in binary half-adders (Sum bit) and parity checks",
+        "Expression Y = A ⊕ B"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q095",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "Which two logic gates are called 'Universal Gates' because any other gate can be built using only one of them?",
+      "questionHi": "किन दो लॉजिक गेटों को 'यूनिवर्सल गेट' कहा जाता है क्योंकि केवल उनमें से एक से कोई भी अन्य गेट बनाया जा सकता है?",
+      "optionsEn": [
+        "NOT and AND",
+        "XOR and XNOR",
+        "NAND and NOR",
+        "AND and OR"
+      ],
+      "optionsHi": [
+        "NOT and AND",
+        "XOR and XNOR",
+        "NAND and NOR",
+        "AND and OR"
+      ],
+      "correctIndex": 2,
+      "trick": "NAND & NOR = All-rounder gate (kisi ka bhi substitute)",
+      "solutionSteps": [
+        "Using only NAND gates or only NOR gates suffices for all Boolean logic",
+        "Widely used in real IC chip fabrication"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q096",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "What is the output of a 2-input NAND gate when both inputs are A=1 and B=1?",
+      "questionHi": "जब दोनों इनपुट A=1 और B=1 हों, तो 2-इनपुट NAND गेट का आउटपुट क्या होगा?",
+      "optionsEn": [
+        "0",
+        "1",
+        "Undefined",
+        "2"
+      ],
+      "optionsHi": [
+        "0",
+        "1",
+        "Undefined",
+        "2"
+      ],
+      "correctIndex": 0,
+      "trick": "NAND = NOT(AND): 1 AND 1 = 1, ulta karo = 0",
+      "solutionSteps": [
+        "Outputs 0 only when all inputs are 1",
+        "Outputs 1 for (0,0), (0,1), and (1,0)"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q097",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "What is the output of a 2-input NOR gate when inputs are A=0 and B=0?",
+      "questionHi": "जब इनपुट A=0 और B=0 हों, तो 2-इनपुट NOR गेट का आउटपुट क्या होगा?",
+      "optionsEn": [
+        "0",
+        "-1",
+        "Undefined",
+        "1"
+      ],
+      "optionsHi": [
+        "0",
+        "-1",
+        "Undefined",
+        "1"
+      ],
+      "correctIndex": 3,
+      "trick": "NOR = NOT(OR): 0 OR 0 = 0, ulta karo = 1",
+      "solutionSteps": [
+        "Outputs 1 only when ALL inputs are 0",
+        "Any input equal to 1 forces NOR output to 0"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q098",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "Which logic gate simply inverts (flips) its single input (0 becomes 1, 1 becomes 0)?",
+      "questionHi": "कौन सा लॉजिक गेट अपने एकल इनपुट को केवल उलट (invert) देता है?",
+      "optionsEn": [
+        "AND Gate",
+        "OR Gate",
+        "Buffer Gate",
+        "NOT Gate (Inverter)"
+      ],
+      "optionsHi": [
+        "AND Gate",
+        "OR Gate",
+        "Buffer Gate",
+        "NOT Gate (Inverter)"
+      ],
+      "correctIndex": 3,
+      "trick": "NOT = Ziddi bachha (jo bolo uska ulta)",
+      "solutionSteps": [
+        "Single-input gate written as Y = A' or Ā",
+        "Symbol is a triangle with a small inversion bubble"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q099",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "According to De Morgan's First Law, what is `(A + B)'` equivalent to?",
+      "questionHi": "डी मॉर्गन के पहले नियम के अनुसार `(A + B)'` किसके बराबर है?",
+      "optionsEn": [
+        "A' · B'",
+        "A · B",
+        "A + B",
+        "A' + B'"
+      ],
+      "optionsHi": [
+        "A' · B'",
+        "A · B",
+        "A + B",
+        "A' + B'"
+      ],
+      "correctIndex": 0,
+      "trick": "Break the line, change the sign (OR ban gaya AND)",
+      "solutionSteps": [
+        "Complement of a sum equals product of complements",
+        "Second Law: `(A · B)' = A' + B'`"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    },
+    {
+      "id": "comp_dbms_number_sys_100_q100",
+      "ruleId": 0,
+      "topic": "GATES",
+      "questionEn": "In a Half-Adder binary circuit adding two bits A and B, which gates produce Sum and Carry?",
+      "questionHi": "दो बिट्स A और B को जोड़ने वाले हाफ-एडर बाइनरी सर्किट में कौन से गेट Sum और Carry उत्पन्न करते हैं?",
+      "optionsEn": [
+        "Sum = AND gate, Carry = OR gate",
+        "Sum = OR gate, Carry = XOR gate",
+        "Sum = NAND gate, Carry = NOR gate",
+        "Sum = XOR gate, Carry = AND gate"
+      ],
+      "optionsHi": [
+        "Sum = AND gate, Carry = OR gate",
+        "Sum = OR gate, Carry = XOR gate",
+        "Sum = NAND gate, Carry = NOR gate",
+        "Sum = XOR gate, Carry = AND gate"
+      ],
+      "correctIndex": 3,
+      "trick": "Half-Adder formula yaad rakho: S = A⊕B (XOR), C = A·B (AND)",
+      "solutionSteps": [
+        "1+1 gives Sum 0 (XOR) and Carry 1 (AND)",
+        "Full-Adder combines two half-adders to include Carry-In"
+      ],
+      "imageUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/diagrams/comp_logic_gates_table.png"
+    }
+  ]
+}

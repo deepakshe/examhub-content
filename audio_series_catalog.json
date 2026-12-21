@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "remoteFeedUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio_series_catalog.json",
   "dailyCaHero": {
     "dateLabel": "Daily 20-Min Current Affairs",
@@ -1608,6 +1608,113 @@
           "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_mains_dream_motivation_night_sleep6.m4a",
           "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
           "description": "Deeply calming emotional bedtime motivation for every aspirant."
+        },
+        {
+          "id": "audio_comp_hw_os_night_sleep1",
+          "packNumber": 26,
+          "title": "Night Pack 26: Computer Hardware Sleep Revision (Aoede)",
+          "durationSec": 41.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_hw_os_night_sleep1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Calm bedtime revision — memory speed & generations."
+        },
+        {
+          "id": "audio_comp_shortcuts_night_sleep2",
+          "packNumber": 27,
+          "title": "Night Pack 27: MS Office Shortcuts Sleep Revision (Aoede)",
+          "durationSec": 40.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_shortcuts_night_sleep2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Calm bedtime revision — F1-F12 & Ctrl keys."
+        },
+        {
+          "id": "audio_comp_network_osi_night_sleep3",
+          "packNumber": 28,
+          "title": "Night Pack 28: OSI Layers & Ports Sleep Revision (Aoede)",
+          "durationSec": 47.8,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_network_osi_night_sleep3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Calm bedtime revision — 7 layers & TCP ports."
+        },
+        {
+          "id": "audio_comp_dbms_binary_night_sleep4",
+          "packNumber": 29,
+          "title": "Night Pack 29: SQL & Logic Gates Sleep Revision (Aoede)",
+          "durationSec": 39.4,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_dbms_binary_night_sleep4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Calm bedtime revision — DDL/DML & gates."
+        },
+        {
+          "id": "audio_comp_cyber_ai_night_sleep5",
+          "packNumber": 30,
+          "title": "Night Pack 30: Cyber Security & PARAM Sleep Revision (Aoede)",
+          "durationSec": 42.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_cyber_ai_night_sleep5.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Calm bedtime revision — malware, firewall & PARAM."
+        }
+      ]
+    },
+    {
+      "id": "series_computer_audio",
+      "title": "Computer Awareness Audio",
+      "subtitle": "OSI, Shortcuts, SQL, Malware & Supercomputers (Desi Tricks)",
+      "episodes": [
+        {
+          "id": "audio_comp_hw_os_day1",
+          "packNumber": 1,
+          "title": "Computer Day 1: Hardware, Memory & Generations (Orus)",
+          "durationSec": 48.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_hw_os_day1.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Memory speed hierarchy, volatile vs non-volatile & V-T-I-M-A."
+        },
+        {
+          "id": "audio_comp_shortcuts_day2",
+          "packNumber": 2,
+          "title": "Computer Day 2: MS Office & Shortcuts (Orus)",
+          "durationSec": 36.0,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_shortcuts_day2.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "F1-F12, Ctrl shortcuts & Excel formula rules."
+        },
+        {
+          "id": "audio_comp_network_osi_day3",
+          "packNumber": 3,
+          "title": "Computer Day 3: OSI 7 Layers & Port Numbers (Orus)",
+          "durationSec": 46.7,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_network_osi_day3.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Sausage Pizza Away mnemonic + must-know TCP ports."
+        },
+        {
+          "id": "audio_comp_dbms_binary_day4",
+          "packNumber": 4,
+          "title": "Computer Day 4: DBMS, SQL & Logic Gates (Orus)",
+          "durationSec": 36.3,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_dbms_binary_day4.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "DDL/DML/DCL/TCL, primary key & AND/OR/XOR gates."
+        },
+        {
+          "id": "audio_comp_cyber_ai_day5",
+          "packNumber": 5,
+          "title": "Computer Day 5: Cyber Security, Malware & PARAM (Orus)",
+          "durationSec": 33.6,
+          "rawResName": "",
+          "streamUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/audio/audio_comp_cyber_ai_day5.m4a",
+          "youtubeUrl": "https://www.youtube.com/@exammasterviphub",
+          "description": "Virus vs Worm, Trojan, Ransomware, Firewall & AI."
         }
       ]
     }

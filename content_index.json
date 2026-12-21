@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "remoteIndexUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/content_index.json",
   "sections": [
     {
@@ -1359,6 +1359,88 @@
           ],
           "assetPath": "chapters/mains_rail_reas_logic_100.json",
           "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/mains_rail_reas_logic_100.json"
+        }
+      ]
+    },
+    {
+      "id": "computer",
+      "title": "Computer Awareness",
+      "subtitle": "RRB Mains & SSC Tier-2 Scoring Booster (500 Qs)",
+      "chapters": [
+        {
+          "id": "comp_hardware_os_100",
+          "subject": "Computer Awareness",
+          "title": "Hardware, CPU, Memory & Operating Systems (100 Qs)",
+          "subtitle": "Registers, Cache/RAM/ROM, I/O, Generations & OS",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/comp_hardware_os_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/comp_hardware_os_100.json"
+        },
+        {
+          "id": "comp_msoffice_shortcuts_100",
+          "subject": "Computer Awareness",
+          "title": "MS Office, Excel Formulas & Shortcuts (100 Qs)",
+          "subtitle": "Word, Excel, PowerPoint, F1-F12 & Extensions",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/comp_msoffice_shortcuts_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/comp_msoffice_shortcuts_100.json"
+        },
+        {
+          "id": "comp_networking_internet_100",
+          "subject": "Computer Awareness",
+          "title": "Networking, OSI Layers, Ports & Internet (100 Qs)",
+          "subtitle": "TCP/IP, HTTP/HTTPS, Topologies, Routers & Web",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/comp_networking_internet_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/comp_networking_internet_100.json"
+        },
+        {
+          "id": "comp_dbms_number_sys_100",
+          "subject": "Computer Awareness",
+          "title": "DBMS, SQL, Binary/Hex & Logic Gates (100 Qs)",
+          "subtitle": "DDL/DML, Keys, Number Conversions & Boolean Logic",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/comp_dbms_number_sys_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/comp_dbms_number_sys_100.json"
+        },
+        {
+          "id": "comp_cyber_ai_modern_100",
+          "subject": "Computer Awareness",
+          "title": "Cyber Security, AI & Supercomputers (100 Qs)",
+          "subtitle": "Malware, Firewalls, Encryption, Cloud & PARAM",
+          "questionCount": 100,
+          "tier": "mains",
+          "exams": [
+            "banking",
+            "ssc",
+            "railway"
+          ],
+          "assetPath": "chapters/comp_cyber_ai_modern_100.json",
+          "remoteUrl": "https://raw.githubusercontent.com/deepakshe/examhub-content/main/chapters/comp_cyber_ai_modern_100.json"
         }
       ]
     }
